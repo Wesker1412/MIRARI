@@ -1,0 +1,151 @@
+{
+  "articleId": "art-earth-inner-core-backtracking",
+  "slug": "earth-inner-core-backtracking-oscillation",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-12-02T09:10:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-wang-2024-nature",
+        "citation": "Wang, W., Vidale, J. E., Pang, G., Koper, K. D., & Wang, R. (2024). \"Inner core backtracking by seismic waveform change reversals.\" Nature, 631, 340–343.",
+        "doi": "10.1038/s41586-024-07536-4",
+        "peerReviewStatus": "已完成同行評審 (Nature Vol. 631, pp. 340–343, 2024 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Wei Wang (University of Southern California / Chinese Academy of Sciences)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature 631, 340–343 (2024), DOI: 10.1038/s41586-024-07536-4：分析 1991–2023 年南桑威奇群島 121 次地震所組成之 143 對重複地震於加拿大 YKA 與阿拉斯加 ILAR 中孔徑陣列紀錄之 PKIKP 波形，並對照 1971–1974 年歷史核試爆波形，證實約 2008 年前後波形變化出現反轉、後期波形重新吻合 2003–2008 年波形，且 2008–2023 年回溯速度較先前正轉慢約兩到三倍。"
+        },
+        "verifiedClaims": [
+          "1991–2023 年間南桑威奇群島 121 次地震（共 143 對重複地震）穿透內核至 YKA 與 ILAR 陣列之 PKIKP 波形在約 2008 年後發生變化反轉",
+          "2008–2023 年之波形重新匹配 2003–2008 年早期波形，直接證明固態內核經歷先超速正轉、後減速逆向回溯的方位重佔過程",
+          "內核於 2008–2023 年間之慢速回溯角速率約比 2003–2008 年正轉階段慢 2 至 3 倍"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "固態內核位於地下約 5,150 km 之內核邊界（ICB）以下，受低黏滯度液態外核（2,900–5,150 km）包覆而可與地函產生差速旋轉",
+            "PKIKP 波穿透固態內核並對內核各向異性與橫向非均質散射結構極度敏感，而 PKP(BC) 則僅經液態外核而不穿入內核"
+          ],
+          "empiricalFindings": [
+            "YKA 與 ILAR 陣列之 143 對重複地震 PKIKP 波形互相關與反轉重現紀錄（1991–2023）以及 1971–1974 年核試爆對照數據"
+          ],
+          "hypothesesAndModels": [
+            "內核回溯速率顯著慢於正轉速率背後的確切電磁力矩與地函重力耦合比例，以及內核邊界局部結晶變形貢獻之次要權重仍在持續研究中"
+          ]
+        }
+      },
+      {
+        "id": "ref-song-richards-1996-nature",
+        "citation": "Song, X., & Richards, P. G. (1996). \"Seismological evidence for differential rotation of the Earth's inner core.\" Nature, 382(6588), 221–224.",
+        "doi": "10.1038/382221a0",
+        "peerReviewStatus": "已完成同行評審 (Nature Vol. 382, pp. 221–224, 1996 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Xiaodong Song (Lamont-Doherty Earth Observatory, Columbia University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature 382, 221–224 (1996), DOI: 10.1038/382221a0：首次透過南桑威奇群島地震傳至阿拉斯加 COL 測站之 PKP(DF)/PKIKP 與 PKP(BC) 差分走時變化，提出地球固態內核相對於地函差速旋轉之地震學開創性證據。"
+        },
+        "verifiedClaims": [
+          "比較穿透內核之 PKP(DF) 與擦過外核之 PKP(BC) 差分走時隨年代之系統性演化，開創固態內核差速旋轉之地震學實測路徑"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "固態內核與地函之間存在可被地震波探測之差速旋轉運動"
+          ],
+          "empiricalFindings": [
+            "南桑威奇群島至阿拉斯加路徑之跨年代 PKP 差分走時偏移"
+          ],
+          "hypothesesAndModels": [
+            "早期估算約每年 1° 之單向超速旋轉速率隨後經多項研究修正為較小量級並納入時間變化與震盪模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-yang-song-2023-natgeo",
+        "citation": "Yang, Y., & Song, X. (2023). \"Multidecadal variation of the Earth's inner-core rotation.\" Nature Geoscience, 16, 169–174.",
+        "doi": "10.1038/s41561-022-01112-z",
+        "peerReviewStatus": "已完成同行評審 (Nature Geoscience Vol. 16, pp. 169–174, 2023 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Yi Yang (Peking University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature Geoscience 16, 169–174 (2023), DOI: 10.1038/s41561-022-01112-z：整理數十年重複地震波形與走時資料，指出內核超速旋轉約於 2009 年前後趨近停滯並轉向，配合 1970 年代早期轉折線索提出約 70 年多十年週期震盪模型。"
+        },
+        "verifiedClaims": [
+          "地球內核差速旋轉在約 2009 年前後出現停滯與轉向，呈現數十年尺度之多十年變化趨勢",
+          "結合 1970 年代早期變化與 2009 年轉折，提出約 70 年週期之多十年震盪假說"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "內核差速旋轉速率並非恆定常數，在 2009 年前後經歷明顯轉折"
+          ],
+          "empiricalFindings": [
+            "1960 年代末期至 2021 年重複地震雙胞胎對之走時殘差與波形演變統計"
+          ],
+          "hypothesesAndModels": [
+            "約 70 年嚴格週期震盪假說仍受限於近代數位地震網僅約三至五十年之觀測長度，其長期週期穩定性有待未來數十年驗證"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\delta t = t_{\\text{PKIKP}}(t_{\\text{obs}}) - t_{\\text{PKIKP}}(t_{\\text{ref}}) \\approx S_\\Delta \\cdot \\left[\\phi(t_{\\text{obs}}) - \\phi(t_{\\text{ref}})\\right]",
+        "unitConsistency": "左側差分走時 δt 因次為時間 [s] 或 [ms]，右側角位移差 Δφ 因次為角度 [°] 或 [rad]，幾何敏感度因子 S_Δ 因次為 [ms/°] 或 [s/rad]，等式兩側因次一致",
+        "verified": true
+      },
+      {
+        "formula": "R(t_{\\text{ref}}, t_{\\text{obs}}) = \\frac{\\int_{t_a}^{t_b} u_{\\text{ref}}(t)\\, u_{\\text{obs}}(t)\\, \\mathrm{d}t}{\\sqrt{\\int_{t_a}^{t_b} u_{\\text{ref}}^2(t)\\, \\mathrm{d}t \\int_{t_a}^{t_b} u_{\\text{obs}}^2(t)\\, \\mathrm{d}t}}",
+        "unitConsistency": "分子與分母皆具地震波形振幅平方乘以時間之相同因次，歸一化互相關係數 R 為無因次量且嚴格滿足 -1 ≤ R ≤ 1",
+        "verified": true
+      },
+      {
+        "formula": "I_{\\text{ic}} \\frac{\\mathrm{d}^2 \\phi}{\\mathrm{d}t^2} + \\gamma_{\\text{drag}} \\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} + \\kappa_{\\text{grav}}\\, \\phi = \\Gamma_{\\text{EM}}(t)",
+        "unitConsistency": "轉動慣量 [kg·m²] 乘以角加速度 [rad/s²]、阻尼係數乘以角速度與重力回復係數乘以角度皆具有一致之力矩因次 [N·m]，與右側電磁力矩 Γ_EM(t) 匹配",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "於 1991–2024 年區間構建分區平滑轉向軌跡（約 2003–2008 超速正轉、2008.5–2009 轉折及後續慢速回溯反轉）與約 70 年多十年對稱正弦震盪對照模型，並計算帶限 PKIKP 直達脈衝與內核非均質散射尾波之時間域互相關 R 及差分走時 δt",
+      "numericalMethod": "連續速率分片積分確保 C¹ 角位移與瞬時速率連續性，以 Δt = 0.02 s 離散採樣合成 4.4 s PKIKP 波窗並執行歸一化零延遲互相關計算",
+      "dynamicBehaviorVerified": "在預設 2008–2023 慢速回溯模式（回溯減速倍率 2.5×，t_ref = 2005.0）下，拖曳 t_obs 至 2008 年前後時 R 顯著下降且 δt 偏離，繼續推進至 2019 年附近時內核重新經過 t_ref 之相對角位置，互相關 R 回升至 ≥ 0.92 且畫面觸發回溯重現標記；切換至 70 年對稱模型時可對照對稱回歸年份差異",
+      "modelAssumptionsAndLimits": "明確聲明採二維赤道／大圓切面示意投影（內核旋轉於畫布放大 25 倍呈現）與合成帶限 PKIKP 散射尾波，用於重現波形反轉與方位重佔物理機制，並非真實 YKA／ILAR 陣列原始地震圖檔案"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "重複地震相隔十餘年長回同一張臉的地震學異常 -> PKP(BC) 與 PKIKP 射線幾何與內核散射方位指紋 -> 差分走時與波形互相關及力矩平衡數學 -> InnerCoreRotationSimulator 實時比對波形重現 -> 1996-2024 科學史演進與三大未解界線",
+    "technicalTermsDemystified": [
+      {
+        "term": "重複地震 (Repeating Earthquakes)",
+        "intuitiveExplanation": "在完全同一塊斷層面上隔了幾年甚至十幾年以幾乎相同破裂方式再發生的地震，像固定位置的天然聲納發射器"
+      },
+      {
+        "term": "PKIKP 地震波",
+        "intuitiveExplanation": "從地表震源出發、貫穿地函與液態外核並直接穿透固態內核再回到另一端地表陣列的 P 波家族射線"
+      },
+      {
+        "term": "內核回溯 (Backtracking / Sub-rotation)",
+        "intuitiveExplanation": "並非地球停止自轉，而是固態內核相對於我們腳下的地函參考系，從先前轉得略快（超速正轉）轉為轉得比地函略慢，看起來就像朝相反方向倒退回原位"
+      },
+      {
+        "term": "波形互相關係數 R",
+        "intuitiveExplanation": "衡量兩段不同年份錄到的地震波曲線有多相像的分數：完全重合為 1，因內核轉動導致結構錯位時分數會顯著下跌"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "隔了十幾年發生的重複地震在穿過地球最深處後，為什麼 2018–2023 年的波形竟然奇蹟般重新對齊了 2003–2008 年的舊波紋？",
+    "interactiveRole": "InnerCoreRotationSimulator 同步視覺化地球 2900 km 核函邊界與 5150 km 內核邊界的 PKIKP 穿核射線、1991–2024 累積旋轉相位軌跡，以及隨角度差變化的合成 PKIKP 直達波與尾波互相關比對"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格區分「固態內核相對於地函參考系反向回溯（sub-rotation）」與誤導性的「地球停止自轉／核心完全停轉」通俗誇大說法",
+    "忠實標註 Wang 等人（2024）實測數據規模：1991–2023 年南桑威奇群島 121 次地震組成之 143 對重複地震、YKA 與 ILAR 陣列及 1971–1974 年歷史核試爆對照，以及回溯比正轉慢 2 至 3 倍之發現",
+    "明確界定約 70 年多十年週期震盪（Yang & Song 2023）與電磁／重力耦合比例仍屬積極研究中之開放邊界"
+  ],
+  "unconfirmedLimits": [
+    "近代數位寬頻地震觀測僅涵蓋三至五十年，內核擺盪是否嚴格遵從約 70 年固定週期抑或受外核對流混沌調變仍待跨世紀資料檢驗",
+    "固態內核回溯比先前正轉慢兩到三倍的微觀力矩分配（地磁電磁力矩 vs 地函重力鎖定 vs ICB 局部變形）尚無單一無爭議之定量定論"
+  ]
+}

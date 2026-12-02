@@ -1,0 +1,77 @@
+{
+  "articleId": "art-lagrange-points-cr3bp",
+  "slug": "lagrange-points-restricted-three-body",
+  "title": "拉格朗日點與三體禁區：為什麼太空船能穩穩停在「位勢山峰頂端」而不滾落？",
+  "knowledgePoints": [
+    {
+      "id": "kp-cr3bp-synodic-jacobi",
+      "label": "會合座標系、雅可比常數與零速度曲線禁區",
+      "suggestedQuestion": "什麼是雅可比常數？為什麼它能像地圖上的等高線一樣，把宇宙空間封鎖成太空船永遠飛不進去的「禁區」？",
+      "keywords": [
+        "CR3BP",
+        "會合座標系",
+        "雅可比常數",
+        "零速度曲線",
+        "Forbidden Region"
+      ],
+      "plainExplanation": "在跟雙星同步旋轉的會合座標系裡，離心力與雙星引力可合併成有效位勢 U(x,y)，而科氏力永遠垂直速度不做功，因而留下唯一精確守恆的雅可比常數 C_J = 2U(x,y) - v²。因為速率平方 v² 不可能為負，測試粒子只能待在 2U(x,y) ≥ C_J 的區域，邊界 2U(x,y) = C_J 就是無法跨越的零速度曲線牆壁。",
+      "anchorSentenceId": "sent-f3e650e5"
+    },
+    {
+      "id": "kp-l4-l5-potential-hilltops",
+      "label": "L₄ 與 L₅ 是有效位能山峰頂端而非引力低谷",
+      "suggestedQuestion": "大家常說 L₄ 和 L₅ 是重力穩定點，它們在有效位能地形圖上真的是把物體兜在裡面的凹槽嗎？",
+      "keywords": [
+        "L4",
+        "L5",
+        "有效位能",
+        "局部極大值",
+        "拉格朗日"
+      ],
+      "plainExplanation": "剛好相反！檢驗實體有效位能 V_eff = -U 的二階導數會發現，L₄ 與 L₅ 呈現的是往四面八方都往下傾斜的「局部極大值山峰頂端」，而不是重力盆地。若沒有旋轉座標系裡的額外物理機制，任何偏離峰頂的小行星都會順著山坡加速滾落。",
+      "anchorSentenceId": "sent-1fa05b45"
+    },
+    {
+      "id": "kp-coriolis-deflection-tadpole",
+      "label": "科氏力側向偏轉將山峰滑落彎成穩定蝌蚪軌道",
+      "suggestedQuestion": "既然 L₄ 和 L₅ 是往外傾斜的山峰頂端，為什麼特洛伊小行星和太空船偏離一點點後沒有滑走，反而繞著峰頂打轉？",
+      "keywords": [
+        "科氏力",
+        "周轉圓",
+        "蝌蚪軌道",
+        "特洛伊小行星",
+        "高壓中心氣流"
+      ],
+      "plainExplanation": "當物體受山峰坡度推擠開始往外滑行並獲得速度 v 時，垂直於速度的科氏力 (-2ω × v) 會立刻將它的路徑橫向拐彎。這就像大氣高壓中心周圍的氣流不直接衝向外圍、而是繞著等壓線盤旋一樣，科氏力把原本的直線滾落連續彎折成沿著山腰迴旋的周轉圓與封閉蝌蚪軌道。",
+      "anchorSentenceId": "sent-340ad1f0"
+    },
+    {
+      "id": "kp-routh-critical-mass-ratio",
+      "label": "勞斯臨界質量比 μ_crit ≈ 0.03852 的穩定分水嶺",
+      "suggestedQuestion": "任何質量的雙星系統都能在 L₄ 與 L₅ 穩穩留住衛星嗎？超過什麼條件這座山峰會瞬間失穩？",
+      "keywords": [
+        "勞斯臨界質量比",
+        "0.03852",
+        "特徵值",
+        "指數失穩",
+        "雙星系統"
+      ],
+      "plainExplanation": "對 L₄ 附近微擾求解四次特徵方程 λ⁴ + λ² + (27/4)μ(1-μ) = 0 可知，唯有當次天體質量比 μ = m₂/(m₁+m₂) 小於 (1 - √(23/27))/2 ≈ 0.0385209 時，四個特徵值才會全部落在純虛軸上維持振盪穩定。一旦超過此門檻（如質量相近的雙星或冥王星－凱倫系統），特徵值會彈入正實部區域，軌道以指數螺旋發散逃逸。",
+      "anchorSentenceId": "sent-fa429f63"
+    },
+    {
+      "id": "kp-l1-l2-saddle-stationkeeping",
+      "label": "L₁/L₂ 共線馬鞍點與太空望遠鏡的位置保持策略",
+      "suggestedQuestion": "既然日地 L₁ 和 L₂ 都是不穩定的馬鞍點，為什麼我們還特地把 SOHO 和韋伯太空望遠鏡（JWST）送過去？",
+      "keywords": [
+        "L1",
+        "L2",
+        "馬鞍點",
+        "JWST",
+        "位置保持"
+      ],
+      "plainExplanation": "L₁ 與 L₂ 具備一對正負實數不穩定特徵值，讓物體容易沿馬鞍山脊滑落，卻因此擁有極佳的天文觀測幾何優勢（例如 JWST 在日地 L₂ 能把太陽、地球與月球全部擋在遮陽罩同一側）。透過週期性的微量 Δv 推進脈衝位置保持，太空船只需極少燃料就能長期停留在 L₂ 附近的暈軌道或李薩如軌道上。",
+      "anchorSentenceId": "sent-52ddbd9a"
+    }
+  ]
+}

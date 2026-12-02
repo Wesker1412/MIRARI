@@ -1,0 +1,72 @@
+{
+  "articleId": "art-lotka-volterra-cycles",
+  "slug": "lotka-volterra-predator-prey-cycles",
+  "title": "洛特卡－沃爾泰拉方程式與富集悖論：為何停漁讓鯊魚變多、施肥卻讓生態系崩盤？",
+  "knowledgePoints": [
+    {
+      "id": "kp-lv-adriatic-war-puzzle",
+      "label": "一戰亞得里亞海停漁與板鰓類捕食者比例攀升之謎",
+      "suggestedQuestion": "為什麼第一次世界大戰亞得里亞海停止商業捕漁後，市場上反而是鯊魚和鰩魚這類捕食者的比例升高了？",
+      "keywords": [
+        "達恩科納",
+        "亞得里亞海",
+        "板鰓類",
+        "停漁效應"
+      ],
+      "plainExplanation": "動物學家達恩科納整理 1905 至 1923 年北亞得里亞海漁港拍賣紀錄時發現，一戰停漁期間，不挑食的商業拖網停航反而使鯊魚、鰩魚等捕食性板鰓魚佔總漁獲的百分比大幅攀升，戰後復漁後佔比才回落，促使沃爾泰拉於 1926 年建立數學模型解析此一反直覺現象。",
+      "anchorSentenceId": "sent-95539950"
+    },
+    {
+      "id": "kp-lv-neutral-closed-orbits",
+      "label": "守恆不變量 V(x,y) 與中性穩定閉軌的結構脆弱性",
+      "suggestedQuestion": "為什麼經典洛特卡－沃爾泰拉方程式裡的獵物與捕食者會永遠繞圈循環，卻又被稱為「結構脆弱」？",
+      "keywords": [
+        "保守閉軌",
+        "不變量",
+        "零生長線",
+        "結構脆弱性"
+      ],
+      "plainExplanation": "經典方程式存在如同力學能量的守恆量 V(x,y) = δx - (γ+h)ln(x) + βy - (α-h)ln(y)，迫使每組初態永遠在封閉軌道上逆時針循環而不收斂也不發散；但這種中性中心點對模型修正極為敏感，一旦加入承載力或飽和效應，嵌套閉軌便會改組為穩定點或極限環。",
+      "anchorSentenceId": "sent-376c870e"
+    },
+    {
+      "id": "kp-lv-volterra-principle-mean",
+      "label": "沃爾泰拉捕獲原理與週期時間平均定理",
+      "suggestedQuestion": "為什麼噴灑同時殺死害蟲和瓢蟲的廣譜殺蟲劑，最後反而會讓害蟲的平均數量不降反升？",
+      "keywords": [
+        "沃爾泰拉原理",
+        "廣譜殺蟲劑",
+        "時間平均值",
+        "次生害蟲復燃"
+      ],
+      "plainExplanation": "將運動方程沿任一閉合週期積分後可證得長期平均密度精確等於平衡座標 x̄ = (γ+h)/δ 與 ȳ = (α-h)/β。當均勻捕殺率 h 提高時，捕食者密度 ȳ 下降、失去天敵壓制的獵物反而需要更高的平均數量 x̄ 才能養活捕食者，解釋了廣譜殺蟲劑引發害蟲反彈的生態機制。",
+      "anchorSentenceId": "sent-932d6af5"
+    },
+    {
+      "id": "kp-lv-rosenzweig-hopf-paradox",
+      "label": "Rosenzweig–MacArthur 駝峰與富集悖論霍普夫分岔",
+      "suggestedQuestion": "替生態系提供更多肥料與養分、提高環境承載力 K，為什麼反而會讓系統失穩甚至崩潰？",
+      "keywords": [
+        "富集悖論",
+        "霍普夫分岔",
+        "極限環",
+        "Holling II"
+      ],
+      "plainExplanation": "納入承載力 K 與捕食處理時間 T_h 後，獵物零生長線彎曲成一座駝峰。當營養富集將 K 推過臨界值 K_Hopf 時，駝峰頂點向右越過垂直捕食者零生長線，平衡點失穩觸發霍普夫分岔並誕生大振幅極限環，讓族群在暴衝後跌入貼近零軸的極低谷而面臨隨機滅絕風險。",
+      "anchorSentenceId": "sent-71f3ecf6"
+    },
+    {
+      "id": "kp-lv-attofox-continuum-limit",
+      "label": "連續確定性 ODE 與人口統計隨機滅絕邊界",
+      "suggestedQuestion": "模擬器裡族群低谷已經跌到 0.2 以下還能反彈，真實自然界也是這樣嗎？",
+      "keywords": [
+        "阿托狐現象",
+        "隨機滅絕",
+        "連續近似",
+        "人口統計隨機性"
+      ],
+      "plainExplanation": "連續常微分方程式把生物數量視為可無限細分的實數，即使低谷跌到 0.2 甚至極小值仍能在數學上復活；但真實生物以整數個體存在，在富集極限環壓低波谷時，寒流或隨機死亡等人口統計隨機性會直接導致局部滅絕。",
+      "anchorSentenceId": "sent-7e9d375d"
+    }
+  ]
+}

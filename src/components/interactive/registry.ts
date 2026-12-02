@@ -93,6 +93,9 @@ import { DonnanOsmosisSimulator } from '../article/DonnanOsmosisSimulator';
 import { MicroRnaThresholdSimulator } from '../article/MicroRnaThresholdSimulator';
 import { DopplerCoolingSimulator } from '../article/DopplerCoolingSimulator';
 import { FputRecurrenceSimulator } from '../article/FputRecurrenceSimulator';
+import { InnerCoreRotationSimulator } from '../article/InnerCoreRotationSimulator';
+import { LagrangePointsOrbitSimulator } from '../article/LagrangePointsOrbitSimulator';
+import { LotkaVolterraPhaseSimulator } from '../article/LotkaVolterraPhaseSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1266,6 +1269,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['FPUT 悖論', 'Mary Tsingou', '非線性簡正模能量回歸', '均分熱化破壞', '孤立子與 KAM 理論起源'],
     component: FputRecurrenceSimulator,
+  },
+  InnerCoreRotationSimulator: {
+    id: 'InnerCoreRotationSimulator',
+    nameZh: '地球固態內核 PKIKP 重複地震波形回溯與多十年差速震盪模擬器',
+    descriptionZh: '追蹤南桑威奇群島 1991–2023 年重複地震穿透內核至北美 YKA / ILAR 陣列之 PKIKP 波形反轉與互相關係數變化，重現 2003–2008 超速正轉與 2008–2023 慢速逆向回溯。',
+    parameters: [],
+    keyConcepts: ['地球內核差速旋轉', 'PKIKP 穿核地震波', '波形反轉回溯 (Backtracking)', 'YKA / ILAR 地震陣列', '多十年震盪週期'],
+    component: InnerCoreRotationSimulator,
+  },
+  LagrangePointsOrbitSimulator: {
+    id: 'LagrangePointsOrbitSimulator',
+    nameZh: '圓形限制性三體問題 (CR3BP) 拉格朗日點 L₁–L₅ 與零速度禁區模擬器',
+    descriptionZh: '於會合共轉座標系以 RK4 即時積分軌道與雅可比常數，呈現零速度曲線禁區、位勢山峰頂端 L₄/L₅ 科氏力蝌蚪軌道與勞斯臨界質量比失穩門檻。',
+    parameters: [],
+    keyConcepts: ['拉格朗日點 L₁–L₅', '圓形限制性三體問題', '雅可比常數與零速度曲線', '科氏力穩定機制', '勞斯臨界質量比 (~0.03852)'],
+    component: LagrangePointsOrbitSimulator,
+  },
+  LotkaVolterraPhaseSimulator: {
+    id: 'LotkaVolterraPhaseSimulator',
+    nameZh: '洛特卡－沃爾泰拉相平面與富集悖論霍普夫極限環模擬器',
+    descriptionZh: '以 RK4 雙面板同步呈現獵物與捕食者時間序列與相平面軌跡，對照沃爾泰拉捕獲原理與 Rosenzweig–MacArthur 飽和反應下高環境承載力觸發之富集悖論極限環。',
+    parameters: [],
+    keyConcepts: ['洛特卡－沃爾泰拉方程式', '沃爾泰拉捕獲原理', '相平面零生長線', 'Rosenzweig–MacArthur 模型', '富集悖論與霍普夫分岔'],
+    component: LotkaVolterraPhaseSimulator,
   },
 };
 

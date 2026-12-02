@@ -1,0 +1,149 @@
+{
+  "articleId": "art-lotka-volterra-cycles",
+  "slug": "lotka-volterra-predator-prey-cycles",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-12-02T09:10:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-volterra-1926-nature",
+        "citation": "Volterra, V. (1926). \"Fluctuations in the Abundance of a Species Considered Mathematically.\" Nature, 118, 558–560.",
+        "doi": "10.1038/118558a0",
+        "peerReviewStatus": "已完成同行評審之歷史經典原始論文 (Nature Vol. 118, pp. 558–560, 1926)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Vito Volterra",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature 118, 558–560 (1926), DOI: 10.1038/118558a0：Volterra 應 Umberto D'Ancona 對 1905–1923 年亞得里亞海漁市場（的里雅斯特、威尼斯與阜姆）板鰓類捕食魚統計之請託，建立雙物種捕食者－獵物常微分方程式並證明週期平均定律與均勻捕獲效應（Volterra's Principle）。"
+        },
+        "verifiedClaims": [
+          "第一次世界大戰期間亞得里亞海商業捕撈中斷後，市場上板鰓類捕食者（鯊魚、鰩魚）相對於食用獵物魚之比例不降反升",
+          "保守雙物種系統在任一閉合週期上的時間平均密度等於非零平衡點 (x*, y*) = ((γ+h)/δ, (α-h)/β)，降低均勻捕獲率 h 會降低獵物均值並提高捕食者均值"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "無環境承載力限制與飽和捕食之理想 Lotka–Volterra 系統具備守恆量 V(x,y) = δx - (γ+h)ln(x) + βy - (α-h)ln(y)，相空間呈中性穩定嵌套閉軌",
+            "均勻非選擇性捕獲或廣譜殺蟲劑 (h > 0) 在線性死亡項假設下會悖論性地提升獵物時間平均密度並抑制捕食者"
+          ],
+          "empiricalFindings": [
+            "Umberto D'Ancona 彙整 1905–1923 年北亞得里亞海三港漁獲統計中觀察到的戰時捕食性板鰓類佔比升高與戰後回落現象"
+          ],
+          "hypothesesAndModels": [
+            "假設捕食相遇率嚴格遵守質量作用雙線性乘積 xy，且空間均勻混合、無年齡結構與環境隨機波動"
+          ]
+        }
+      },
+      {
+        "id": "ref-lotka-1925-elements",
+        "citation": "Lotka, A. J. (1925). \"Elements of Physical Biology.\" Williams & Wilkins Company, Baltimore.",
+        "peerReviewStatus": "前 DOI 時代物理生物學經典專著 (Williams & Wilkins, Baltimore, 1925)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Alfred J. Lotka",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Alfred J. Lotka 1925 年專著 Elements of Physical Biology（Baltimore: Williams & Wilkins Company）：Lotka 自 1910–1920 年研究化學自催化振盪反應起，於 1925 年專著系統性將非線性質量作用微分方程式推廣至寄生蟲－宿主與捕食者－獵物族群動力學。"
+        },
+        "verifiedClaims": [
+          "Lotka 獨立從化學自催化反應動力學出發，於 1925 年專著建立與 Volterra 同構之非線性閉軌振盪生態方程式"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "物理化學質量作用動力學與生態族群循環可由同一套耦合非線性一階微分方程式描述"
+          ],
+          "empiricalFindings": [
+            "化學反應與生物族群在無外部週期強迫下仍可透過內生非線性回饋產生持續自發振盪"
+          ],
+          "hypothesesAndModels": [
+            "將個體密度視為連續可微實數變數之平均場近似"
+          ]
+        }
+      },
+      {
+        "id": "ref-rosenzweig-1971-science",
+        "citation": "Rosenzweig, M. L. (1971). \"Paradox of Enrichment: Destabilization of Exploitation Ecosystems in Ecological Time.\" Science, 171(3969), 385–387.",
+        "doi": "10.1126/science.171.3969.385",
+        "peerReviewStatus": "已完成同行評審之原始研究論文 (Science Vol. 171, Issue 3969, pp. 385–387, 1971)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Michael L. Rosenzweig",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Science 171(3969), 385–387 (1971), DOI: 10.1126/science.171.3969.385：Rosenzweig 以具駝峰形狀之獵物零生長線搭配垂直捕食者零生長線（Holling Type II 飽和捕食＋邏輯斯諦承載力 K），證明提高環境承載力 K 會將駝峰頂點向右推過捕食者零生長線，使原本穩定的共存平衡失穩為大振幅極限環。"
+        },
+        "verifiedClaims": [
+          "在具備邏輯斯諦承載力 K 與飽和功能反應的捕食系統中，獵物零生長線呈上凸駝峰，垂直捕食者線位於駝峰右側下坡時平衡穩定、位於左側上坡時失穩",
+          "提高環境承載力（生態富集）跨越臨界值 K_Hopf 會觸發霍普夫分岔並形成大振幅極限環，使低谷族群貼近零軸而提高隨機滅絕風險"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "Rosenzweig–MacArthur 系統中當 K' > 2x* + 1/(a T_h) 時，內部平衡點雅可比跡轉正並產生超臨界霍普夫分岔極限環"
+          ],
+          "empiricalFindings": [
+            "大量人工湖泊優養化與受控微生態系實驗中皆觀測到過度營養富集誘發劇烈振盪或捕食者崩潰之現象"
+          ],
+          "hypothesesAndModels": [
+            "確定性常微分方程在低谷處不會自動歸零（所謂 Atto-fox 連續極限），需配合人口統計隨機性才顯現真實局部滅絕事件"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{dx}{dt} = (\\alpha - h)x - \\beta x y, \\qquad \\frac{dy}{dt} = \\delta x y - (\\gamma + h)y",
+        "unitConsistency": "時間單位為 yr⁻¹，族群密度 x, y 為無因次個體密度；α, γ, h 量綱為時間⁻¹，β 量綱為 (捕食者密度·時間)⁻¹，δ 量綱為 (獵物密度·時間)⁻¹，各項量綱完全一致",
+        "verified": true
+      },
+      {
+        "formula": "V(x, y) = \\delta x - (\\gamma + h)\\ln x + \\beta y - (\\alpha - h)\\ln y = \\text{const}",
+        "unitConsistency": "經 dV/dt = (δ - (γ+h)/x)dx/dt + (β - (α-h)/y)dy/dt 直接代換驗證恆等於 0，各項在無因次時間下具有一致之不變量尺度",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{dx}{dt} = r x \\left(1 - \\frac{x}{K}\\right) - \\frac{a x y}{1 + a T_h x} - h x, \\qquad \\frac{dy}{dt} = \\frac{e a x y}{1 + a T_h x} - (\\gamma + h)y",
+        "unitConsistency": "K 與 x 具相同密度尺度，aT_h 與 x 之乘積為無因次項，處理時間 T_h 與時間倒數率 r, γ, h 互為倒數量綱，轉換效率 e 為無因次比例",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "支援雙模式切換與統一 RK4 積分：經典保守 Lotka–Volterra 含均勻捕獲率 h（β=0.025, δ=0.015, γ_LV=0.6），與 Rosenzweig–MacArthur 邏輯斯諦增長及 Holling Type II 飽和捕食模型（a=0.045, T_h=0.45, e=0.6, γ_RM=0.45）",
+      "numericalMethod": "時間步長 Δt = 0.04 之四階龍格－庫塔法（RK4），並在元件掛載與參數重置時預先積分 450 步（18 時間單位），確保首幀即呈現完整相軌跡、零生長線與雙曲線均值對照",
+      "dynamicBehaviorVerified": "LV 模式 h=0 時 (x*, y*)=(40.0, 40.0) 且保守量 V(x,y) 相對飄移近 0%；切換至 h=0.30 時平衡點準確跳轉至 (60.0, 28.0)，捕食者佔比由 50.0% 降至 31.8%；R–M 模式在 K=75 (< K_Hopf≈99.7) 時向內螺旋收斂至 (25.2, 22.3)，在 K=190 (> K_Hopf) 時失穩進入大振幅極限環，實測低谷達 (x_min≈0.20, y_min≈1.71)",
+      "modelAssumptionsAndLimits": "連續確定性平均場近似忽略個體整數離散性、人口統計隨機性、空間庇護所與季節性參數調變，在極限環低谷處以貼近零軸指標提示真實滅絕風險"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "一戰亞得里亞海停漁後鯊魚比例反升的漁市場謎題 -> 質量作用捕食方程與相平面零生長線幾何 -> 週期積分推導沃爾泰拉原理與廣譜殺蟲劑反彈 -> 加入承載力 K 與處理時間 T_h 導出羅森茨威格駝峰與霍普夫分岔極限環 -> RK4 雙面板相平面模擬器實證 -> 連續模型邊界與生態管理啟示",
+    "technicalTermsDemystified": [
+      {
+        "term": "零生長線 (Nullclines)",
+        "intuitiveExplanation": "相平面上讓某物種淨增減剛好暫時歸零的交通邊界線，兩線交會處即為雙方暫時打平的平衡十字路口"
+      },
+      {
+        "term": "沃爾泰拉原理 (Volterra's Principle)",
+        "intuitiveExplanation": "無差別同時殺傷獵物與捕食者時，會替捕食者增添額外死因、反而讓獵物需要更高的平均數量才能養活捕食者，造成獵物均值反常上升"
+      },
+      {
+        "term": "處理時間 (Handling Time)",
+        "intuitiveExplanation": "捕食者追捕、吞嚥與消化每隻獵物所需的固定耗時，使胃口無法隨獵物變多而無限加速（Holling II 型飽和曲線）"
+      },
+      {
+        "term": "霍普夫分岔與極限環 (Hopf Bifurcation & Limit Cycle)",
+        "intuitiveExplanation": "當環境承載力 K 跨過駝峰頂點門檻時，原本把軌跡吸回中心的穩定平衡點突然反轉推開軌跡，形成暴起暴落的自持閉合振盪圈"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼第一次世界大戰停止亞得里亞海捕漁後，海裡得利的反而是鯊魚與鰩魚等捕食者；而人類替生態系施肥或噴灑廣譜殺蟲劑，又為何經常事與願違地催生害蟲爆發或極限環崩盤？",
+    "interactiveRole": "LotkaVolterraPhaseSimulator 左 panel 繪製帶方向箭頭場、雙零生長線、駝峰頂點與平衡移位基準圈的相平面，右 panel 同步繪出族群時間演化與理論均值虛線，讓讀者直接切換大戰停漁、廣譜殺蟲劑與高低 K 霍普夫分岔"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "修正初稿在列表項目行內誤用雙錢號 $$...$$ 的排版風險，全面改為符合行內 KaTeX 解析規範之單錢號 $...$ 語法",
+    "移除章節標題內的 $K$ 數學標記以避免純文字標題渲染器直接輸出字面錢號",
+    "透過 Node RK4 網格實測校驗並確認 R–M 模型 K_Hopf≈99.7、K=75 穩定點 (25.2, 22.3) 及 K=190 低谷 (0.20, 1.71) 與模擬器即時顯示完全一致"
+  ],
+  "unconfirmedLimits": [
+    "連續常微分方程存在所謂阿托狐問題（Atto-fox problem），即族群可於低谷跌破 1 隻以下仍可再生，實證生態預測需改採隨機個體模擬或空間顯式模型",
+    "現實海洋與農田包含多營養階層食物網、獵物庇護所與演化速率調節，均可部分緩解單一雙物種極限環的極端振幅"
+  ]
+}

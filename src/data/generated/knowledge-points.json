@@ -2165,6 +2165,78 @@
     ]
   },
   {
+    "articleId": "art-earth-inner-core-backtracking",
+    "slug": "earth-inner-core-backtracking-oscillation",
+    "title": "地球內核真的倒車了？從 PKIKP 重複地震波的「時間倒帶」，揭開地心回溯與多十年震盪",
+    "knowledgePoints": [
+      {
+        "id": "kp-inner-core-repeating-eq-evidence",
+        "label": "南桑威奇群島 143 對重複地震與北美陣列觀測",
+        "suggestedQuestion": "2024 年《Nature》研究究竟用了什麼地震資料，才讓科學家抓到地球內核轉動反轉的證據？",
+        "keywords": [
+          "重複地震",
+          "南桑威奇群島",
+          "YKA",
+          "ILAR"
+        ],
+        "plainExplanation": "Wang、Vidale 等人（2024）分析了 1991 至 2023 年間南桑威奇群島 121 次地震組成的 143 對重複地震，追蹤穿過地心的 PKIKP 波在加拿大 YKA 與阿拉斯加 ILAR 陣列的波形紀錄，並輔以 1971–1974 年歷史核試爆資料，從同一位置震源波形隨年代的變化反轉直接反推內核方位。",
+        "anchorSentenceId": "sent-9f3875a3"
+      },
+      {
+        "id": "kp-inner-core-asymmetric-backtracking",
+        "label": "2008 年後波形反轉重現與 2–3 倍慢速回溯",
+        "suggestedQuestion": "新聞說地球內核「倒車」，這代表地心真的反過來轉嗎？回溯的速度跟之前一樣快嗎？",
+        "keywords": [
+          "內核回溯",
+          "超速正轉",
+          "波形反轉",
+          "差速旋轉"
+        ],
+        "plainExplanation": "內核並非整個地球停轉，而是「相對於地函參考系」的轉速改變：2003–2008 年間內核略快於地函超速正轉，2008 年後減速並相對於地函向後回溯（次旋轉），使 2018–2023 年波形重新吻合 2003–2008 年的波形；且 2008–2023 年的回溯速率比先前正轉階段大約慢兩到三倍。",
+        "anchorSentenceId": "sent-583f14bb"
+      },
+      {
+        "id": "kp-inner-core-pkikp-vs-pkpbc",
+        "label": "PKIKP 穿核射線與散射尾波的方位指紋機制",
+        "suggestedQuestion": "為什麼科學家要靠 PKIKP 地震波而不是一般地表震波來偵測內核轉動？",
+        "keywords": [
+          "PKIKP",
+          "PKP(BC)",
+          "散射尾波",
+          "橫向非均質性"
+        ],
+        "plainExplanation": "PKP(BC) 射線只在液態外核折返、不進入內核，可當作地函路徑的穩定對照基準；而 PKIKP 直接穿透固態內核，對內核結晶各向異性與小尺度非均質團塊極度敏感。內核轉動會讓不同團塊掃過射線，只有當內核回溯轉回同一角方位時，直達波與散射尾波才會重新吻合。",
+        "anchorSentenceId": "sent-7ab4c696"
+      },
+      {
+        "id": "kp-inner-core-em-grav-torque-balance",
+        "label": "外核電磁力矩與地函重力鎖定的深部拔河",
+        "suggestedQuestion": "地球內部是什麼力量推著固態內核忽快忽慢、甚至相對地函倒退擺盪？",
+        "keywords": [
+          "地磁電磁力矩",
+          "重力耦合",
+          "地球發電機",
+          "阻尼擺盪"
+        ],
+        "plainExplanation": "液態外核對流產生的地球發電機磁場會透過電磁力矩拖曳固態內核旋轉，而下地函不均勻密度分布產生的重力耦合則像隱形彈簧般試圖將內核鎖定在重力位能最低方位。這兩股力矩隨數十年外核流場強弱起伏而拔河，驅動內核前進、停滯或反向回溯。",
+        "anchorSentenceId": "sent-c7be2174"
+      },
+      {
+        "id": "kp-inner-core-multidecadal-history-limits",
+        "label": "1996 差速發現到約 70 年多十年震盪假說與界線",
+        "suggestedQuestion": "從 1996 年首次發現內核差速旋轉到今天，科學家已經確定內核每 70 年固定擺盪一次了嗎？",
+        "keywords": [
+          "Song & Richards 1996",
+          "Yang & Song 2023",
+          "多十年震盪",
+          "開放界線"
+        ],
+        "plainExplanation": "1996 年 Song 與 Richards 率先提出內核差速旋轉證據；2023 年 Yang 與 Song 指出 2009 年前後的轉向與 1970 年代早期線索相呼應，提出約 70 年多十年週期震盪圖像；2024 年 Wang 等人則以波形重現坐實回溯與 2–3 倍速差不對稱性，但精確長週期是否固定及力矩比例仍待更長期觀測。",
+        "anchorSentenceId": "sent-4fbcff57"
+      }
+    ]
+  },
+  {
     "articleId": "art-entorhinal-grid-cells",
     "slug": "entorhinal-grid-cells-spatial-map",
     "title": "大腦內建的六角測量網：內嗅皮層網格細胞與空間座標系",
@@ -3534,6 +3606,83 @@
     ]
   },
   {
+    "articleId": "art-lagrange-points-cr3bp",
+    "slug": "lagrange-points-restricted-three-body",
+    "title": "拉格朗日點與三體禁區：為什麼太空船能穩穩停在「位勢山峰頂端」而不滾落？",
+    "knowledgePoints": [
+      {
+        "id": "kp-cr3bp-synodic-jacobi",
+        "label": "會合座標系、雅可比常數與零速度曲線禁區",
+        "suggestedQuestion": "什麼是雅可比常數？為什麼它能像地圖上的等高線一樣，把宇宙空間封鎖成太空船永遠飛不進去的「禁區」？",
+        "keywords": [
+          "CR3BP",
+          "會合座標系",
+          "雅可比常數",
+          "零速度曲線",
+          "Forbidden Region"
+        ],
+        "plainExplanation": "在跟雙星同步旋轉的會合座標系裡，離心力與雙星引力可合併成有效位勢 U(x,y)，而科氏力永遠垂直速度不做功，因而留下唯一精確守恆的雅可比常數 C_J = 2U(x,y) - v²。因為速率平方 v² 不可能為負，測試粒子只能待在 2U(x,y) ≥ C_J 的區域，邊界 2U(x,y) = C_J 就是無法跨越的零速度曲線牆壁。",
+        "anchorSentenceId": "sent-f3e650e5"
+      },
+      {
+        "id": "kp-l4-l5-potential-hilltops",
+        "label": "L₄ 與 L₅ 是有效位能山峰頂端而非引力低谷",
+        "suggestedQuestion": "大家常說 L₄ 和 L₅ 是重力穩定點，它們在有效位能地形圖上真的是把物體兜在裡面的凹槽嗎？",
+        "keywords": [
+          "L4",
+          "L5",
+          "有效位能",
+          "局部極大值",
+          "拉格朗日"
+        ],
+        "plainExplanation": "剛好相反！檢驗實體有效位能 V_eff = -U 的二階導數會發現，L₄ 與 L₅ 呈現的是往四面八方都往下傾斜的「局部極大值山峰頂端」，而不是重力盆地。若沒有旋轉座標系裡的額外物理機制，任何偏離峰頂的小行星都會順著山坡加速滾落。",
+        "anchorSentenceId": "sent-1fa05b45"
+      },
+      {
+        "id": "kp-coriolis-deflection-tadpole",
+        "label": "科氏力側向偏轉將山峰滑落彎成穩定蝌蚪軌道",
+        "suggestedQuestion": "既然 L₄ 和 L₅ 是往外傾斜的山峰頂端，為什麼特洛伊小行星和太空船偏離一點點後沒有滑走，反而繞著峰頂打轉？",
+        "keywords": [
+          "科氏力",
+          "周轉圓",
+          "蝌蚪軌道",
+          "特洛伊小行星",
+          "高壓中心氣流"
+        ],
+        "plainExplanation": "當物體受山峰坡度推擠開始往外滑行並獲得速度 v 時，垂直於速度的科氏力 (-2ω × v) 會立刻將它的路徑橫向拐彎。這就像大氣高壓中心周圍的氣流不直接衝向外圍、而是繞著等壓線盤旋一樣，科氏力把原本的直線滾落連續彎折成沿著山腰迴旋的周轉圓與封閉蝌蚪軌道。",
+        "anchorSentenceId": "sent-340ad1f0"
+      },
+      {
+        "id": "kp-routh-critical-mass-ratio",
+        "label": "勞斯臨界質量比 μ_crit ≈ 0.03852 的穩定分水嶺",
+        "suggestedQuestion": "任何質量的雙星系統都能在 L₄ 與 L₅ 穩穩留住衛星嗎？超過什麼條件這座山峰會瞬間失穩？",
+        "keywords": [
+          "勞斯臨界質量比",
+          "0.03852",
+          "特徵值",
+          "指數失穩",
+          "雙星系統"
+        ],
+        "plainExplanation": "對 L₄ 附近微擾求解四次特徵方程 λ⁴ + λ² + (27/4)μ(1-μ) = 0 可知，唯有當次天體質量比 μ = m₂/(m₁+m₂) 小於 (1 - √(23/27))/2 ≈ 0.0385209 時，四個特徵值才會全部落在純虛軸上維持振盪穩定。一旦超過此門檻（如質量相近的雙星或冥王星－凱倫系統），特徵值會彈入正實部區域，軌道以指數螺旋發散逃逸。",
+        "anchorSentenceId": "sent-fa429f63"
+      },
+      {
+        "id": "kp-l1-l2-saddle-stationkeeping",
+        "label": "L₁/L₂ 共線馬鞍點與太空望遠鏡的位置保持策略",
+        "suggestedQuestion": "既然日地 L₁ 和 L₂ 都是不穩定的馬鞍點，為什麼我們還特地把 SOHO 和韋伯太空望遠鏡（JWST）送過去？",
+        "keywords": [
+          "L1",
+          "L2",
+          "馬鞍點",
+          "JWST",
+          "位置保持"
+        ],
+        "plainExplanation": "L₁ 與 L₂ 具備一對正負實數不穩定特徵值，讓物體容易沿馬鞍山脊滑落，卻因此擁有極佳的天文觀測幾何優勢（例如 JWST 在日地 L₂ 能把太陽、地球與月球全部擋在遮陽罩同一側）。透過週期性的微量 Δv 推進脈衝位置保持，太空船只需極少燃料就能長期停留在 L₂ 附近的暈軌道或李薩如軌道上。",
+        "anchorSentenceId": "sent-52ddbd9a"
+      }
+    ]
+  },
+  {
     "articleId": "art-laser-doppler-cooling",
     "slug": "laser-doppler-cooling-optical-molasses",
     "title": "雷射都卜勒冷卻與光學黏膠：光子動量如何把原子「撞冷」到微克氏溫標？",
@@ -3654,6 +3803,78 @@
         ],
         "plainExplanation": "隨機合成的化學多肽往往充滿相互矛盾的吸引力（受挫），會像玻璃一樣凍結在錯亂形狀中。然而天然蛋白質經歷了數十億年自然選擇的極致打磨，遵循最小受挫原理：天然構象所需的相互作用具備極高的協同優勢，將能量漏斗內壁的顛簸能壘降到極小，使分子能在室溫熱擾動下輕鬆躍過微小陷阱、順暢入軌。",
         "anchorSentenceId": "sent-6b809ddc"
+      }
+    ]
+  },
+  {
+    "articleId": "art-lotka-volterra-cycles",
+    "slug": "lotka-volterra-predator-prey-cycles",
+    "title": "洛特卡－沃爾泰拉方程式與富集悖論：為何停漁讓鯊魚變多、施肥卻讓生態系崩盤？",
+    "knowledgePoints": [
+      {
+        "id": "kp-lv-adriatic-war-puzzle",
+        "label": "一戰亞得里亞海停漁與板鰓類捕食者比例攀升之謎",
+        "suggestedQuestion": "為什麼第一次世界大戰亞得里亞海停止商業捕漁後，市場上反而是鯊魚和鰩魚這類捕食者的比例升高了？",
+        "keywords": [
+          "達恩科納",
+          "亞得里亞海",
+          "板鰓類",
+          "停漁效應"
+        ],
+        "plainExplanation": "動物學家達恩科納整理 1905 至 1923 年北亞得里亞海漁港拍賣紀錄時發現，一戰停漁期間，不挑食的商業拖網停航反而使鯊魚、鰩魚等捕食性板鰓魚佔總漁獲的百分比大幅攀升，戰後復漁後佔比才回落，促使沃爾泰拉於 1926 年建立數學模型解析此一反直覺現象。",
+        "anchorSentenceId": "sent-95539950"
+      },
+      {
+        "id": "kp-lv-neutral-closed-orbits",
+        "label": "守恆不變量 V(x,y) 與中性穩定閉軌的結構脆弱性",
+        "suggestedQuestion": "為什麼經典洛特卡－沃爾泰拉方程式裡的獵物與捕食者會永遠繞圈循環，卻又被稱為「結構脆弱」？",
+        "keywords": [
+          "保守閉軌",
+          "不變量",
+          "零生長線",
+          "結構脆弱性"
+        ],
+        "plainExplanation": "經典方程式存在如同力學能量的守恆量 V(x,y) = δx - (γ+h)ln(x) + βy - (α-h)ln(y)，迫使每組初態永遠在封閉軌道上逆時針循環而不收斂也不發散；但這種中性中心點對模型修正極為敏感，一旦加入承載力或飽和效應，嵌套閉軌便會改組為穩定點或極限環。",
+        "anchorSentenceId": "sent-376c870e"
+      },
+      {
+        "id": "kp-lv-volterra-principle-mean",
+        "label": "沃爾泰拉捕獲原理與週期時間平均定理",
+        "suggestedQuestion": "為什麼噴灑同時殺死害蟲和瓢蟲的廣譜殺蟲劑，最後反而會讓害蟲的平均數量不降反升？",
+        "keywords": [
+          "沃爾泰拉原理",
+          "廣譜殺蟲劑",
+          "時間平均值",
+          "次生害蟲復燃"
+        ],
+        "plainExplanation": "將運動方程沿任一閉合週期積分後可證得長期平均密度精確等於平衡座標 x̄ = (γ+h)/δ 與 ȳ = (α-h)/β。當均勻捕殺率 h 提高時，捕食者密度 ȳ 下降、失去天敵壓制的獵物反而需要更高的平均數量 x̄ 才能養活捕食者，解釋了廣譜殺蟲劑引發害蟲反彈的生態機制。",
+        "anchorSentenceId": "sent-932d6af5"
+      },
+      {
+        "id": "kp-lv-rosenzweig-hopf-paradox",
+        "label": "Rosenzweig–MacArthur 駝峰與富集悖論霍普夫分岔",
+        "suggestedQuestion": "替生態系提供更多肥料與養分、提高環境承載力 K，為什麼反而會讓系統失穩甚至崩潰？",
+        "keywords": [
+          "富集悖論",
+          "霍普夫分岔",
+          "極限環",
+          "Holling II"
+        ],
+        "plainExplanation": "納入承載力 K 與捕食處理時間 T_h 後，獵物零生長線彎曲成一座駝峰。當營養富集將 K 推過臨界值 K_Hopf 時，駝峰頂點向右越過垂直捕食者零生長線，平衡點失穩觸發霍普夫分岔並誕生大振幅極限環，讓族群在暴衝後跌入貼近零軸的極低谷而面臨隨機滅絕風險。",
+        "anchorSentenceId": "sent-71f3ecf6"
+      },
+      {
+        "id": "kp-lv-attofox-continuum-limit",
+        "label": "連續確定性 ODE 與人口統計隨機滅絕邊界",
+        "suggestedQuestion": "模擬器裡族群低谷已經跌到 0.2 以下還能反彈，真實自然界也是這樣嗎？",
+        "keywords": [
+          "阿托狐現象",
+          "隨機滅絕",
+          "連續近似",
+          "人口統計隨機性"
+        ],
+        "plainExplanation": "連續常微分方程式把生物數量視為可無限細分的實數，即使低谷跌到 0.2 甚至極小值仍能在數學上復活；但真實生物以整數個體存在，在富集極限環壓低波谷時，寒流或隨機死亡等人口統計隨機性會直接導致局部滅絕。",
+        "anchorSentenceId": "sent-7e9d375d"
       }
     ]
   },

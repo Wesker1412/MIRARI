@@ -1,5 +1,5 @@
 {
-  "lastRunTimestamp": "2026-12-01T09:00:00.000Z",
+  "lastRunTimestamp": "2026-12-02T09:00:00.000Z",
   "scheduledCron": "0 9 * * *",
   "timezone": "Asia/Taipei (UTC+8)",
   "creationModel": "gemini-2.5-pro",
@@ -1571,6 +1571,53 @@
             "Dauxois, T. (2008). \"Fermi, Pasta, Ulam, and a mysterious lady.\" Physics Today, 61(1), 55–57. doi:10.1063/1.2835154"
           ],
           "editorialRecordPath": "content/editorial-records/fput-paradox-nonlinear-recurrence.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261202-0900",
+      "timestamp": "2026-12-02T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-earth-inner-core-backtracking",
+          "slug": "earth-inner-core-backtracking-oscillation",
+          "title": "地球內核真的倒車了？從 PKIKP 重複地震波的「時間倒帶」，揭開地心回溯與多十年震盪",
+          "interactiveComponent": "InnerCoreRotationSimulator",
+          "status": "published",
+          "sources": [
+            "Wang, W., Vidale, J. E., Pang, G., Koper, K. D., & Wang, R. (2024). \"Inner core backtracking by seismic waveform change reversals.\" Nature, 631, 340–343. doi:10.1038/s41586-024-07536-4",
+            "Song, X., & Richards, P. G. (1996). \"Seismological evidence for differential rotation of the Earth's inner core.\" Nature, 382(6588), 221–224. doi:10.1038/382221a0",
+            "Yang, Y., & Song, X. (2023). \"Multidecadal variation of the Earth's inner-core rotation.\" Nature Geoscience, 16, 169–174. doi:10.1038/s41561-022-01112-z"
+          ],
+          "editorialRecordPath": "content/editorial-records/earth-inner-core-backtracking-oscillation.json"
+        },
+        {
+          "id": "art-lagrange-points-cr3bp",
+          "slug": "lagrange-points-restricted-three-body",
+          "title": "拉格朗日點與三體禁區：為什麼太空船能穩穩停在「位勢山峰頂端」而不滾落？",
+          "interactiveComponent": "LagrangePointsOrbitSimulator",
+          "status": "published",
+          "sources": [
+            "Murray, C. D., & Dermott, S. F. (1999). \"Solar System Dynamics.\" Cambridge University Press. doi:10.1017/CBO9781139174817",
+            "Szebehely, V. (1967). \"Theory of Orbits: The Restricted Problem of Three Bodies.\" Academic Press."
+          ],
+          "editorialRecordPath": "content/editorial-records/lagrange-points-restricted-three-body.json"
+        },
+        {
+          "id": "art-lotka-volterra-cycles",
+          "slug": "lotka-volterra-predator-prey-cycles",
+          "title": "洛特卡－沃爾泰拉方程式與富集悖論：為何停漁讓鯊魚變多、施肥卻讓生態系崩盤？",
+          "interactiveComponent": "LotkaVolterraPhaseSimulator",
+          "status": "published",
+          "sources": [
+            "Volterra, V. (1926). \"Fluctuations in the Abundance of a Species Considered Mathematically.\" Nature, 118, 558–560. doi:10.1038/118558a0",
+            "Lotka, A. J. (1925). \"Elements of Physical Biology.\" Williams & Wilkins Company.",
+            "Rosenzweig, M. L. (1971). \"Paradox of Enrichment: Destabilization of Exploitation Ecosystems in Ecological Time.\" Science, 171(3969), 385–387. doi:10.1126/science.171.3969.385"
+          ],
+          "editorialRecordPath": "content/editorial-records/lotka-volterra-predator-prey-cycles.json"
         }
       ]
     }

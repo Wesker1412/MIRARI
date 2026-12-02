@@ -1,0 +1,72 @@
+{
+  "articleId": "art-earth-inner-core-backtracking",
+  "slug": "earth-inner-core-backtracking-oscillation",
+  "title": "地球內核真的倒車了？從 PKIKP 重複地震波的「時間倒帶」，揭開地心回溯與多十年震盪",
+  "knowledgePoints": [
+    {
+      "id": "kp-inner-core-repeating-eq-evidence",
+      "label": "南桑威奇群島 143 對重複地震與北美陣列觀測",
+      "suggestedQuestion": "2024 年《Nature》研究究竟用了什麼地震資料，才讓科學家抓到地球內核轉動反轉的證據？",
+      "keywords": [
+        "重複地震",
+        "南桑威奇群島",
+        "YKA",
+        "ILAR"
+      ],
+      "plainExplanation": "Wang、Vidale 等人（2024）分析了 1991 至 2023 年間南桑威奇群島 121 次地震組成的 143 對重複地震，追蹤穿過地心的 PKIKP 波在加拿大 YKA 與阿拉斯加 ILAR 陣列的波形紀錄，並輔以 1971–1974 年歷史核試爆資料，從同一位置震源波形隨年代的變化反轉直接反推內核方位。",
+      "anchorSentenceId": "sent-9f3875a3"
+    },
+    {
+      "id": "kp-inner-core-asymmetric-backtracking",
+      "label": "2008 年後波形反轉重現與 2–3 倍慢速回溯",
+      "suggestedQuestion": "新聞說地球內核「倒車」，這代表地心真的反過來轉嗎？回溯的速度跟之前一樣快嗎？",
+      "keywords": [
+        "內核回溯",
+        "超速正轉",
+        "波形反轉",
+        "差速旋轉"
+      ],
+      "plainExplanation": "內核並非整個地球停轉，而是「相對於地函參考系」的轉速改變：2003–2008 年間內核略快於地函超速正轉，2008 年後減速並相對於地函向後回溯（次旋轉），使 2018–2023 年波形重新吻合 2003–2008 年的波形；且 2008–2023 年的回溯速率比先前正轉階段大約慢兩到三倍。",
+      "anchorSentenceId": "sent-583f14bb"
+    },
+    {
+      "id": "kp-inner-core-pkikp-vs-pkpbc",
+      "label": "PKIKP 穿核射線與散射尾波的方位指紋機制",
+      "suggestedQuestion": "為什麼科學家要靠 PKIKP 地震波而不是一般地表震波來偵測內核轉動？",
+      "keywords": [
+        "PKIKP",
+        "PKP(BC)",
+        "散射尾波",
+        "橫向非均質性"
+      ],
+      "plainExplanation": "PKP(BC) 射線只在液態外核折返、不進入內核，可當作地函路徑的穩定對照基準；而 PKIKP 直接穿透固態內核，對內核結晶各向異性與小尺度非均質團塊極度敏感。內核轉動會讓不同團塊掃過射線，只有當內核回溯轉回同一角方位時，直達波與散射尾波才會重新吻合。",
+      "anchorSentenceId": "sent-7ab4c696"
+    },
+    {
+      "id": "kp-inner-core-em-grav-torque-balance",
+      "label": "外核電磁力矩與地函重力鎖定的深部拔河",
+      "suggestedQuestion": "地球內部是什麼力量推著固態內核忽快忽慢、甚至相對地函倒退擺盪？",
+      "keywords": [
+        "地磁電磁力矩",
+        "重力耦合",
+        "地球發電機",
+        "阻尼擺盪"
+      ],
+      "plainExplanation": "液態外核對流產生的地球發電機磁場會透過電磁力矩拖曳固態內核旋轉，而下地函不均勻密度分布產生的重力耦合則像隱形彈簧般試圖將內核鎖定在重力位能最低方位。這兩股力矩隨數十年外核流場強弱起伏而拔河，驅動內核前進、停滯或反向回溯。",
+      "anchorSentenceId": "sent-c7be2174"
+    },
+    {
+      "id": "kp-inner-core-multidecadal-history-limits",
+      "label": "1996 差速發現到約 70 年多十年震盪假說與界線",
+      "suggestedQuestion": "從 1996 年首次發現內核差速旋轉到今天，科學家已經確定內核每 70 年固定擺盪一次了嗎？",
+      "keywords": [
+        "Song & Richards 1996",
+        "Yang & Song 2023",
+        "多十年震盪",
+        "開放界線"
+      ],
+      "plainExplanation": "1996 年 Song 與 Richards 率先提出內核差速旋轉證據；2023 年 Yang 與 Song 指出 2009 年前後的轉向與 1970 年代早期線索相呼應，提出約 70 年多十年週期震盪圖像；2024 年 Wang 等人則以波形重現坐實回溯與 2–3 倍速差不對稱性，但精確長週期是否固定及力矩比例仍待更長期觀測。",
+      "anchorSentenceId": "sent-4fbcff57"
+    }
+  ]
+}
