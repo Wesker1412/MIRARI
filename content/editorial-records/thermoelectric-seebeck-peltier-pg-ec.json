@@ -1,0 +1,95 @@
+{
+  "articleId": "art-thermoelectric-zt",
+  "slug": "thermoelectric-seebeck-peltier-pg-ec",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "mirari-editorial-condensed-matter-author",
+  "editorialPassDate": "2026-11-28T08:30:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-snyder-toberer-2008",
+        "citation": "Snyder, G. J., & Toberer, E. S. (2008). \"Complex thermoelectric materials.\" Nature Materials, 7(2), 105–114.",
+        "doi": "10.1038/nmat2090",
+        "peerReviewStatus": "已完成同行評審 (Nature Materials Vol. 7, 2008 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "G. Jeffrey Snyder",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature Materials 7(2), 105–114 (2008), DOI: 10.1038/nmat2090。系統闡釋熱電優值 ZT = S²σT / (κ_e + κ_l) 受載子濃度 n 在電導率 σ、皮薩連科關係塞貝克係數 S 及維德曼－夫蘭茲電子熱導 κ_e = LσT 間的耦合權衡（峰值落於簡併半導體 10¹⁹–10²⁰ cm⁻³ 區間），並詳述「聲子玻璃－電子晶體」（PGEC）如何透過方鈷礦／籠形化合物搖晃原子、Zintl 複雜大晶胞、合金點缺陷與奈米結構界面選擇性散射聲子壓低 κ_l。"
+        },
+        "verifiedClaims": [
+          "熱電優值 ZT = S²σT / (κ_e + κ_l) 中的載子輸運參數受載子濃度強烈耦合：提高 n 雖增加 σ，卻壓低塞貝克係數 S（簡併態 S ∝ n⁻²/³）並經維德曼－夫蘭茲定律 κ_e = LσT 推高電子熱導",
+          "功率因子 S²σ 與 ZT 的黃金峰值一致出現於載子濃度約 10¹⁹ 至 10²⁰ cm⁻³ 的重摻雜簡併半導體區間，而非一般高導電金屬或絕緣體",
+          "「聲子玻璃－電子晶體」（PGEC）設計原則透過籠內搖晃原子、複雜晶胞、合金點缺陷與奈米晶界獨立壓低晶格熱導 κ_l 同時維持電子通道完整",
+          "實際熱電發電效率受制於 (√(1+ZT)−1)/(√(1+ZT)+T_C/T_H) 之卡諾折減因子，並受高溫雙極效應與非晶最小晶格熱導極限限制"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "塞貝克係數 S = −ΔV/ΔT、佩爾蒂埃凱爾文關係 Π = ST 與維德曼－夫蘭茲定律 κ_e = LσT 構成線性不可逆熱電輸運之熱力學基礎",
+            "簡併拋物線能帶下之皮薩連科關係顯示 S 隨載子濃度 n⁻²/³ 遞減"
+          ],
+          "empiricalFindings": [
+            "多數高效能熱電材料（Bi₂Te₃、PbTe、方鈷礦、籠形化合物與 Zintl 相）皆驗證最佳摻雜濃度位於 ~10¹⁹–10²⁰ cm⁻³，且引入搖晃客體或奈米結構可將 κ_l 顯著壓低並推升 ZT 至 1–2 以上"
+          ],
+          "hypothesesAndModels": [
+            "以「聲子玻璃－電子晶體」（PGEC）多尺度平均自由徑分流框架指導晶格熱導與電子遷移率之解耦設計"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "ZT = \\frac{S^2 \\sigma T}{\\kappa_e + \\kappa_l}",
+        "unitConsistency": "S² [V²·K⁻²] × σ [S·m⁻¹ = Ω⁻¹·m⁻¹] × T [K] 分子單位為 [W·m⁻¹·K⁻¹]，與分母熱導率 κ_e + κ_l [W·m⁻¹·K⁻¹] 相除得嚴格無因次優值 ZT",
+        "verified": true
+      },
+      {
+        "formula": "\\kappa_e = L \\sigma T",
+        "unitConsistency": "羅倫茲數 L [W·Ω·K⁻²] × 電導率 σ [Ω⁻¹·m⁻¹] × 溫度 T [K] = [W·m⁻¹·K⁻¹]，與電子熱導率 κ_e 量綱嚴格一致",
+        "verified": true
+      },
+      {
+        "formula": "\\eta_{\\max} = \\frac{T_H - T_C}{T_H} \\cdot \\frac{\\sqrt{1 + Z\\bar{T}} - 1}{\\sqrt{1 + Z\\bar{T}} + T_C / T_H}",
+        "unitConsistency": "卡諾因子與平方根折減因子均為無因次比值，轉換效率 η_max 為無因次純數",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "採用單拋物線能帶（SPB, m* = 1.1 m₀）與聲學聲子散射機制（散射參數 r = −1/2）之精確 Fermi–Dirac 輸運積分模型，對 n ∈ [10¹⁷, 10²¹] cm⁻³ 反解約化費米能階 η，計算 S(η)、L(η)、σ = neμ(n,T)、κ_e = LσT 與 ZT = S²σT / (κ_e + κ_l)",
+      "numericalMethod": "以二分法求解 F_{1/2}(η) 反函數，對 η ≤ 10 採 180 階中點積分、對 η > 10 採四階 Sommerfeld 漸近展開確保簡併區羅倫茲數精確收斂至 2.44×10⁻⁸ W·Ω·K⁻²，並於雙畫布即時繪製權衡曲線與 PGEC 電子／聲子散射輸運場",
+      "modelAssumptionsAndLimits": "明確標註為單拋物線能帶（SPB）聲學散射近似，不包含真實材料於高溫區出現之雙極少數載子激發、多能谷能帶收斂或晶界能量過濾效應"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "銅線與玻璃兩端極限失靈之提問 -> 塞貝克與佩爾蒂埃雙生機制及熱損耗 -> ZT 公式與載子濃度三重耦合衝突 -> ThermoelectricZTSimulator 親自尋找 10¹⁹–10²⁰ cm⁻³ 峰值與 PGEC 效應 -> 搖晃客體與奈米結構如何拆解電子/聲子通道 -> 卡諾折減極限與高溫雙極邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "維德曼－夫蘭茲定律 (κ_e = LσT)",
+        "intuitiveExplanation": "同一批搬運電荷的自由電子同時也幫忙搬運熱量，所以把材料調得太會導電時，電子自己就會把溫差短路拉平"
+      },
+      {
+        "term": "聲子玻璃－電子晶體 (PGEC)",
+        "intuitiveExplanation": "讓傳導電子像走在無阻高架鐵道上順暢奔跑，同時把攜帶晶格廢熱的聲子引進充滿減速帶與障礙物的迷宮裡散射消耗"
+      },
+      {
+        "term": "晶籠搖晃客體原子 (Rattlers)",
+        "intuitiveExplanation": "被塞進寬大晶格多面體籠子裡的鬆動重原子，像失去彈簧緊箍的擺錘般劇烈晃動，專挑熱聲子碰撞散射"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼極佳的導電金屬銅幾乎沒有溫差電壓，極佳的隔熱玻璃又無法導電，使高效固態熱電轉換非得擠進「聲子玻璃－電子晶體」這道狹窄設計門縫？",
+    "interactiveRole": "ThermoelectricZTSimulator 允許讀者橫跨四個數量級調節載子濃度 n 與晶格熱導阻尼 κ_l，在單一視圖中同時見證 S 下降、σ 與 κ_e 上升如何共同塑出 10¹⁹–10²⁰ cm⁻³ 的 ZT 黃金峰值，以及壓低 κ_l 對整體優值的決定性放大作用"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格區分羅倫茲數 L 在簡併金屬極限（2.44×10⁻⁸ W·Ω·K⁻²）與非簡併半導體區間（~1.5×10⁻⁸ W·Ω·K⁻²）的物理差異，避免當作全域恆定常數",
+    "明確說明為何即便達到 ZT = 1.0，熱電轉換效率依舊遠低於卡諾極限，並補足高溫雙極效應與最小非晶熱導率下限"
+  ],
+  "unconfirmedLimits": [
+    "單一能帶與單純降 κ_l 策略仍受非晶極限下限與材料高溫化學穩定性、熱膨脹匹配及稀有元素成本約束",
+    "真實器件模組在高溫差下的相容性因子匹配與電極介面接觸電阻，常使元件級實際效能低於材料單晶實驗室峰值 ZT"
+  ]
+}

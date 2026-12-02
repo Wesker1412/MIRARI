@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-27T09:00:00.000Z",
+  "lastUpdated": "2026-12-01T09:00:00.000Z",
   "editorialMemoryDescription": "MIRARI 自主編輯品質管理記憶庫：記錄近期篇章學科分佈、敘事風格、互動模式與編輯檢查規則，提供每日自主創作管線跨日延續性與防重複依據。",
   "recentArticles": [
     {
@@ -983,6 +983,150 @@
       "coreConcept": "晶格與磁通不可通約性引發哈珀方程自相似碎形能譜及莫爾超晶格低場實驗實現",
       "pedagogyKey": "即時 Jacobi 矩陣對角化與普通晶體 15,000 T vs 莫爾 10 T 磁場門檻換算",
       "limitsIdentified": "無交互作用單帶方晶格近似，忽略真實石墨烯狄拉克錐與多體分數量子霍爾態"
+    },
+    {
+      "articleId": "art-rfdiffusion-protein-design",
+      "slug": "rfdiffusion-de-novo-protein-design",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "計算結構生物學與生成設計",
+      "narrativeStyle": "generative_structural_design",
+      "interactiveType": "se3_backbone_denoising",
+      "interactiveComponent": "ProteinRfdiffusionSimulator",
+      "coreConcept": "RFdiffusion 對 SE(3) 剛體殘基進行結構空間擴散去噪搭配 ProteinMPNN 生成全新結合靶點蛋白骨架",
+      "pedagogyKey": "釐清結構預測（已知序列摺疊）與從頭設計（靶點形狀逆向雕刻）的數學逆問題差異",
+      "limitsIdentified": "高度仰賴後續實驗篩選驗證，計算生成骨架尚無法單憑擴散步驟直接保證催化／結合功能"
+    },
+    {
+      "articleId": "art-karman-vortex-street",
+      "slug": "karman-vortex-street-strouhal",
+      "editorialCategory": "scientific_principles",
+      "discipline": "黏性流體穩定性力學",
+      "narrativeStyle": "wake_instability",
+      "interactiveType": "cylinder_wake_vortices",
+      "interactiveComponent": "KarmanVortexSimulator",
+      "coreConcept": "圓柱尾流經 Re ≈ 47 霍普夫分岔交替剝離形成錯列卡門渦街與常數斯特勞哈爾數 St ≈ 0.20",
+      "pedagogyKey": "對照爬行流、對稱雙渦與交替渦團發振呈現渦致振動橋樑風鳴共物理",
+      "limitsIdentified": "二維近似，高雷諾數三維展向不穩定性與尾流紊流轉捩未完全展開"
+    },
+    {
+      "articleId": "art-thermoelectric-zt",
+      "slug": "thermoelectric-seebeck-peltier-pg-ec",
+      "editorialCategory": "scientific_principles",
+      "discipline": "固態輸運與熱電物理",
+      "narrativeStyle": "coupled_transport",
+      "interactiveType": "thermoelectric_transport",
+      "interactiveComponent": "ThermoelectricZTSimulator",
+      "coreConcept": "耦合載子濃度對電導 σ、塞貝克係數 S 與維德曼－夫蘭茲電子熱導 κ_e 之消長及 PGEC 聖杯",
+      "pedagogyKey": "透過單一載子濃度滑桿即時展現為何金屬與絕緣體皆不及重摻雜簡併半導體",
+      "limitsIdentified": "單拋物線能帶鬆弛時間近似，忽略雙極擴散與多能谷收斂高階能帶工程"
+    },
+    {
+      "articleId": "art-nif-inertial-ignition",
+      "slug": "nif-inertial-fusion-target-gain-ignition",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "高能量密度電漿與核融合",
+      "narrativeStyle": "implosion_energetics",
+      "interactiveType": "icf_hohlraum_implosion",
+      "interactiveComponent": "InertialFusionIgnitionSimulator",
+      "coreConcept": "NIF N221205 以 2.05 MJ 雷射取得 3.15 MJ 融合產出 (G ≈ 1.54 > 1) 與阿爾法自加熱點火突破",
+      "pedagogyKey": "嚴格辨析「靶丸入腔雷射目標增益 >1」與「300 MJ 電網插牆總耗能」之物理與工程鴻溝",
+      "limitsIdentified": "科學點火里程碑展示，尚非高重複率發電廠商業淨電力輸出架構"
+    },
+    {
+      "articleId": "art-mcmc-metropolis-hastings",
+      "slug": "mcmc-metropolis-hastings-bayesian-sampling",
+      "editorialCategory": "scientific_principles",
+      "discipline": "計算統計與貝葉斯推論",
+      "narrativeStyle": "stochastic_sampling",
+      "interactiveType": "mcmc_2d_posterior",
+      "interactiveComponent": "McmcSamplingSimulator",
+      "coreConcept": "以細緻平衡約分消去無法計算的高維歸一化常數 Z 並用建議步長平衡局部探索與高維收斂",
+      "pedagogyKey": "對比 20^d 暴力網格維度災難與二維香蕉後驗地形隨機漫步接受率調諧",
+      "limitsIdentified": "各向同性高斯隨機漫步示範，極高維實務常需搭配梯度輔助 HMC/NUTS 避免擴散慢爬"
+    },
+    {
+      "articleId": "art-faraday-parametric-waves",
+      "slug": "faraday-waves-parametric-instability",
+      "editorialCategory": "scientific_principles",
+      "discipline": "非線性波動與參數共振",
+      "narrativeStyle": "parametric_resonance",
+      "interactiveType": "parametric_surface_patterns",
+      "interactiveComponent": "FaradayWaveSimulator",
+      "coreConcept": "垂直週期振盪調製有效重力觸發馬蒂厄弗洛凱半頻率 ω=Ω/2 次諧波駐波圖案",
+      "pedagogyKey": "以蕩鞦韆倍頻踩踏類比弗洛凱舌區圖與條紋／方格／準晶駐波對稱湧現",
+      "limitsIdentified": "線性黏性阻尼馬蒂厄穩定界線搭配三波弱非線性圖案示意渲染"
+    },
+    {
+      "articleId": "art-katrin-neutrino-mass",
+      "slug": "katrin-neutrino-mass-tritium-endpoint",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "粒子實驗物理與弱作用計量",
+      "narrativeStyle": "precision_spectrum",
+      "interactiveType": "beta_decay_endpoint",
+      "interactiveComponent": "KatrinNeutrinoMassSimulator",
+      "coreConcept": "KATRIN 259 天數據精測氚 β 衰變 18.57 keV 終點，給出不依賴宇宙學模型之直接上限 m_ν < 0.45 eV",
+      "pedagogyKey": "放大最後數十電子伏特 Kurie 彎折區解釋極小質量對極少數高能末端事件的影響",
+      "limitsIdentified": "僅壓低有效電子反微中子質量上限，尚無法區分正常或倒置質量排序"
+    },
+    {
+      "articleId": "art-gibbs-fourier-overshoot",
+      "slug": "gibbs-phenomenon-fourier-overshoot",
+      "editorialCategory": "scientific_principles",
+      "discipline": "調和分析與訊號處理",
+      "narrativeStyle": "harmonic_analysis",
+      "interactiveType": "fourier_partial_sums",
+      "interactiveComponent": "GibbsFourierSimulator",
+      "coreConcept": "傅立葉級數在間斷跳躍旁逼近正弦積分極限約 8.95% 永不消退過衝（1848 Wilbraham 常數）",
+      "pedagogyKey": "透過局部放大顯示階數推到 199 時尖角僅變窄卻不變矮，並以 Fejér 平均平抑",
+      "limitsIdentified": "一維分段連續週期訊號截斷示範模型"
+    },
+    {
+      "articleId": "art-donnan-osmosis",
+      "slug": "donnan-equilibrium-cellular-osmosis",
+      "editorialCategory": "scientific_principles",
+      "discipline": "電化學與細胞生理物理",
+      "narrativeStyle": "electrochemical_balance",
+      "interactiveType": "donnan_membrane_balance",
+      "interactiveComponent": "DonnanOsmosisSimulator",
+      "coreConcept": "胞內不可透大分子迫使小離子產生唐南不對稱分配、唐南電位與 ΔΠ > 0 必漲破危機，證成 Na⁺/K⁺ 幫浦必要性",
+      "pedagogyKey": "用算術－幾何平均不等式直覺證明為何被動平衡一定脹水，並親手開啟 ATP 幫浦急救",
+      "limitsIdentified": "單一不可透多價陰離子與理想稀溶液單層膜近似，忽略細胞骨架與細胞壁張力"
+    },
+    {
+      "articleId": "art-microrna-threshold-dynamics",
+      "slug": "microrna-post-transcriptional-threshold",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "基因調控系統生物學",
+      "narrativeStyle": "regulatory_kinetics",
+      "interactiveType": "microrna_titration_ode",
+      "interactiveComponent": "MicroRnaThresholdSimulator",
+      "coreConcept": "2024 諾獎線蟲 lin-4 微 RNA 轉錄後滴定形成分子海綿閾值閥並濾除低劑量漏轉錄雜訊",
+      "pedagogyKey": "透過 RK4 滴定曲線揭示微小 RNA 如何把緩慢漸變輸入銳化成精密發育開關",
+      "limitsIdentified": "單一目標與單一 miRNA 質量作用定律簡化模型，實務具多靶標競爭內源 RNA 網絡"
+    },
+    {
+      "articleId": "art-laser-doppler-cooling",
+      "slug": "laser-doppler-cooling-optical-molasses",
+      "editorialCategory": "scientific_principles",
+      "discipline": "原子光學與雷射冷卻",
+      "narrativeStyle": "photon_momentum_brake",
+      "interactiveType": "optical_molasses_velocity",
+      "interactiveComponent": "DopplerCoolingSimulator",
+      "coreConcept": "紅失諧對射雷射利用都卜勒頻移形成速度黏滯阻尼並在反衝加熱平衡於 ħΓ/2 都卜勒極限",
+      "pedagogyKey": "使用鈉原子 D₂ 線實際物理常數呈現紅失諧聚縮與誤轉藍失諧爆散對照",
+      "limitsIdentified": "一維二能級半經典朗之萬模型，未納入塞曼亞都卜勒西西弗斯極化梯度冷卻機制"
+    },
+    {
+      "articleId": "art-fput-recurrence",
+      "slug": "fput-paradox-nonlinear-recurrence",
+      "editorialCategory": "scientific_principles",
+      "discipline": "非線性統計與計算物理史",
+      "narrativeStyle": "computational_surprise",
+      "interactiveType": "fput_normal_modes",
+      "interactiveComponent": "FputRecurrenceSimulator",
+      "coreConcept": "1955 LA-1940 非線性彈簧鏈拒絕均分熱化並在 t≈10,160 回歸初態簡正模（催生孤立子與 KAM 定理）",
+      "pedagogyKey": "重現 Mary Tsingou 真空管計算數值實驗並對照突破隨機門檻後的均分熱化",
+      "limitsIdentified": "有限 32 質點無黏滯 α-FPUT 模型，極長時間尺度實質存在慢速阿諾德擴散熱化"
     }
   ],
   "cumulativeGuidelines": {
@@ -1000,14 +1144,14 @@
           "displayName": "科學原理與思想實驗",
           "scope": "收錄一般科普、經典科學知識、科學現象、數學原理、理論解釋及思想實驗",
           "purpose": "主要目的是讓讀者理解科學，而非追逐最新消息。不限制物理學，也不要求每篇一定具有思想實驗",
-          "currentArticles": 53
+          "currentArticles": 61
         },
         "journal_interpretation": {
           "displayName": "期刊解讀",
           "scope": "最新科學發現、重要研究成果、研發技術突破及具有話題性的科學事件",
           "selectionCriteria": "以新聞時效性、科學價值與話題性作為選題依據。涵蓋最新學術研究、重大科學發現、技術研發突破、科學機構發布的重要成果及值得公眾關注的科學事件",
           "rigorRule": "不要求每篇都必須以單篇同儕審查論文為主題，但必須核對可信來源，清楚區分：已完成同行審查的研究、尚未同行審查的預印本、機構或企業提出但尚待獨立驗證的成果。不得為了追逐話題性誇大研究結果",
-          "currentArticles": 29
+          "currentArticles": 33
         }
       },
       "classificationPrinciple": "根據文章的主要編輯目的分類：主要在解釋某個科學知識或原理 -> scientific_principles；主要在報導或解讀近期科學發現、研究成果、技術突破或科學事件 -> journal_interpretation。不能僅因引用了新論文就歸類為期刊解讀，不能僅因內容涉及經典科學原理就排除其作為最新研究報導的可能。兩大分類互斥且與學科標籤獨立",

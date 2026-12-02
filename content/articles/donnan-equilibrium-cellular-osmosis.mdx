@@ -1,0 +1,123 @@
+---
+id: "art-donnan-osmosis"
+slug: "donnan-equilibrium-cellular-osmosis"
+version: 1
+publishedDate: "2026-11-30"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "electrochemical_balance"
+format: "depth"
+formatBadgeText: "電化學與細胞生理物理"
+title: "唐南膜平衡（Donnan Equilibrium）：為什麼細胞裡面裝滿大分子蛋白質卻不會輕易因滲透壓漲破？"
+subtitle: "從 1911 年弗雷德里克·唐南的半透膜算式到「幫浦－漏洩」活細胞穩態——破解熱力學死亡平衡與耗能存活的滲透壓密碼"
+topicIds:
+  - "topic-biophysics"
+  - "topic-thermodynamics"
+tags:
+  - "唐南平衡"
+  - "滲透壓"
+  - "膜電位"
+  - "幫浦漏洩模型"
+  - "鈉鉀幫浦"
+  - "細胞生理物理"
+difficultyLevel: "intermediate"
+interactiveComponent: "DonnanOsmosisSimulator"
+interactiveType: "donnan_membrane_balance"
+estimatedReadTimeMinutes: 14
+summary: "動物細胞內部塞滿帶大量負電荷且無法穿透細胞膜的大分子蛋白質與有機磷酸鹽，而水分子與小型離子卻能穿梭細胞膜。1911 年愛爾蘭物理化學家弗雷德里克·唐南推導出半透膜兩側的電化學平衡律（Donnan Equilibrium），卻得出一個令早期生理學家冷汗直流的結論：只要細胞內部存在帶電不可透大分子，被動熱力學平衡下胞內總滲透粒子數永遠嚴格大於外界（ΔΠ > 0），細胞必定不斷吸水腫脹直至膜破裂！本文完整推導唐南離子比、唐南膜電位與算術－幾何平均不等式的滲透壓必爆定理，並結合 Tosteson 與 Hoffman（1960）提出的「幫浦－漏洩（Pump–Leak）」穩態模型，揭示活細胞如何靠持續消耗 ATP 驅動 Na⁺/K⁺-ATPase 打破熱力學死亡平衡，在脆弱的脂質雙層膜上守住恆定體積。"
+leadParagraph: "動物細胞的外膜是一層厚度僅約五奈米、脆弱得像肥皂泡般的磷脂質雙層，裡面卻塞滿了體積龐大、動輒攜帶數十個負電荷的蛋白質與核酸大分子，根本擠不出細胞膜；同時，水分子卻能透過水通道蛋白自由進出。按照國中課本學過的滲透壓直覺，塞滿溶質的氣球泡在鹽水裡應該立刻吸水膨脹到撐破才對——更糟的是，連電化學熱力學都鐵口直斷「這顆細胞在被動平衡下非爆不可」！為什麼你體內數十兆顆沒有細胞壁保護的紅血球與神經元，此時此刻卻能安穩維持體積、沒有當場原地漲破？"
+quoteLead: "被動唐南平衡是熱力學替無壁細胞寫好的滲透壓死刑判決；活細胞之所以沒有漲破，全靠 Na⁺/K⁺-ATPase 幫浦日夜燃燒 ATP，硬生生把細胞拉離熱力學平衡。"
+authors:
+  - name: "MIRARI 生物物理與熱力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-donnan-1911-zfe"
+    citation: "Donnan, F. G. (1911). \"Theorie der Membrangleichgewichte und Membranpotentiale bei Vorhandensein von nicht dialysierenden Elektrolyten. Ein Beitrag zur physikalisch-chemischen Physiologie.\" Zeitschrift für Elektrochemie und angewandte physikalische Chemie, 17(14), 572–581."
+    doi: "10.1002/bbpc.19110171405"
+  - id: "ref-tosteson-1960-jgp"
+    citation: "Tosteson, D. C., & Hoffman, J. F. (1960). \"Regulation of cell volume by active cation transport in high and low potassium sheep red cells.\" The Journal of General Physiology, 44(1), 169–194."
+    doi: "10.1085/jgp.44.1.169"
+---
+
+## 一、被鎖在半透膜裡的負電巨獸，與兩難的離子遷徙
+
+想像一個被半透膜（Semipermeable Membrane）隔開的雙室水槽：左室代表**細胞內液（$i$）**，右室代表體積龐大、濃度恆定的**細胞外液（$o$）**。水分子、鈉離子（$\text{Na}^+$）、鉀離子（$\text{K}^+$）與氯離子（$\text{Cl}^-$）都能穿過膜上的被動孔道自由遷移；唯有在細胞內部合成的蛋白質與多聚磷酸鹽大分子 $P^{z_P-}$（例如在生理 pH 下通常攜帶淨負電荷 $z_P < 0$，宛如一群戴著手銬、無法通過窄門的大型帶電貨物）被永遠關在左室。
+
+1911 年，愛爾蘭化學家**弗雷德里克·唐南（Frederick George Donnan）**在《Zeitschrift für Elektrochemie》發表經典論文，問了一個看似單純卻撼動整個細胞生理學的問題（Donnan, 1911）：如果系統完全不消耗任何額外能量，純粹讓小型離子自由擴散到熱力學平衡，膜兩側會發生什麼事？
+
+表面上只有兩股力量互相拉扯：
+
+1. **濃度擴散梯度（化學勢趨同）**：帶負電的大分子 $P^{z_P-}$ 必須吸引等量的帶正電反離子（如 $\text{K}^+$ 或 $\text{Na}^+$）留在胞內以維持宏觀電中性；這使得胞內陽離子濃度偏高，想往外擴散，但同時又受到靜電吸力拉扯。
+2. **電中性與電位約束（庫倫力守護）**：只要有極微量陽離子逃出膜外，胞內就會立刻累積多餘負電荷、建立起內負外正的膜電位，把陽離子拉回來並把帶負電的 $\text{Cl}^-$ 推向胞外。
+
+這兩條剛性定律同時成立時，系統就鎖進了著名的**唐南平衡（Donnan Equilibrium）**。
+
+## 二、電中性＋化學勢等式：唐南比 $r$ 與唐南膜電位
+
+讓我們用幾行簡潔的高中代數，精準解出這座雙室電化學天平的平衡點。設外界大浴槽只有單價陽離子 $\text{M}^+$（例如 $\text{Na}^+ + \text{K}^+$ 總濃度）與單價陰離子 $\text{Cl}^-$，滿足外界電中性 $[\text{M}^+]_o = [\text{Cl}^-]_o = C_o$（人體血漿典型值 $C_o \approx 150\,\text{mM}$）。胞內則有不可透蛋白質負電荷密度 $X = |z_P|\,[P]_i$（單位 $\text{mEq/L}$）。
+
+在被動熱力學平衡下，每一種可穿透膜的離子在內外兩側的**電化學勢（Electrochemical Potential）**（衡量物質「化學擁擠推力」與「靜電推拉力」總和的熱力學位能）必須相等：
+
+$$\mu_i^{\text{ec}} = \mu_o^{\text{ec}} \implies RT \ln [j]_i + z_j F V_m = RT \ln [j]_o$$
+
+這裡 $V_m = \phi_i - \phi_o$ 是跨膜電位，$R$ 為氣體常數，$T$ 為絕對溫度，$F$ 為法拉第常數。把正離子（$z_+ = +1$）與負離子（$z_- = -1$）的平衡式相乘，膜電位 $V_m$ 恰好完美消去，留下極其優美的**唐南乘積定律**：
+
+$$[\text{K}^+]_i \, [\text{Cl}^-]_i = [\text{K}^+]_o \, [\text{Cl}^-]_o, \qquad r \equiv \frac{[\text{K}^+]_i}{[\text{K}^+]_o} = \frac{[\text{Cl}^-]_o}{[\text{Cl}^-]_i} > 1$$
+
+這個大於 1 的無因次比例 $r$ 就稱為**唐南分配比（Donnan Ratio）**（彷彿大分子負電荷對小陽離子產生的「磁鐵聚攏倍率」與對小陰離子的「排斥倍率」）。一旦求得 $r$，膜兩側自然就會湧現一個完全不需要任何生物幫浦就能自發維持的被動電位差——**唐南膜電位（Donnan Potential）**：
+
+$$V_{\text{Donnan}} = -\frac{RT}{F} \ln r < 0$$
+
+接著把胞內電中性條件 $[\text{M}^+]_i = [\text{Cl}^-]_i + X$ 與乘積條件 $[\text{M}^+]_i [\text{Cl}^-]_i = C_o^2$ 聯立，得到一元二次方程式 $[\text{Cl}^-]_i^2 + X [\text{Cl}^-]_i - C_o^2 = 0$，精確解出胞內自由離子濃度：
+
+$$[\text{Cl}^-]_i = \frac{-X + \sqrt{X^2 + 4 C_o^2}}{2}, \qquad [\text{M}^+]_i = \frac{X + \sqrt{X^2 + 4 C_o^2}}{2}$$
+
+一切看起來似乎和平落幕了——直到我們把胞內所有的粒子數加起來，去計算**滲透壓（Osmotic Pressure）**。
+
+## 三、算術－幾何平均的「死亡判決」：為何 $\Delta \Pi > 0$ 必然發生？
+
+依范特霍夫（van 't Hoff）滲透壓定律，決定水分子往哪裡流的關鍵不是電荷總數，而是**自由懸浮粒子的總莫耳濃度（Osmolarity）**——無論一顆大蛋白質帶 $-30$ 個電荷還是一顆小小的氯離子只帶 $-1$ 個電荷，在推擠水分子方面大家一律「一顆算一票」。
+
+把胞內所有粒子（可透陽離子、可透陰離子加上大分子蛋白質本身）全部加起來：
+
+$$C_i^{\text{Donnan}} = [\text{M}^+]_i + [\text{Cl}^-]_i + [P]_i = \sqrt{X^2 + 4 C_o^2} + [P]_i$$
+
+而細胞外部總粒子濃度則為 $C_o^{\text{total}} = [\text{M}^+]_o + [\text{Cl}^-]_o = 2 C_o$。兩者相減，胞內外滲透濃度差 $\Delta C_{\text{osm}} = C_i^{\text{Donnan}} - C_o^{\text{total}}$ 為：
+
+$$\Delta C_{\text{osm}} = \left(\sqrt{X^2 + 4 C_o^2} - 2 C_o\right) + [P]_i$$
+
+請盯緊括號裡的這項數學式！只要不可透巨分子帶有哪怕一丁點淨電荷（$X > 0$），根據最基本的代數不等式（等同於說一對固定乘積 $[\text{M}^+]_i [\text{Cl}^-]_i = C_o^2$ 的正數，當兩者不相等時，它們的算術平均數永遠**嚴格大於**幾何平均數 $C_o$）：
+
+$$\sqrt{X^2 + 4 C_o^2} > 2 C_o \implies \Delta \Pi = R T \, \Delta C_{\text{osm}} > 0$$
+
+這道沒有任何漏洞的數學鐵律，等於向所有沒有堅硬細胞壁保護的動物細胞宣判了熱力學死刑：在被動唐南平衡下，胞內滲透壓**永遠嚴格大於**胞外液！水分子會源源不絕穿過脂質膜湧入細胞，稀釋胞內離子；而無論稀釋多少，新的唐南平衡依然維持 $\Delta \Pi > 0$，直到細胞像吹過頭的氣球般發生**膠體滲透裂解（Colloid Osmotic Lysis）**。
+
+## 四、親手實驗：從被動唐南膨脹危機到「幫浦－漏洩」穩態
+
+在下方即時電化學雙室模擬器中，你可以先點選「純被動唐南雙室（幫浦 0%）」親眼檢驗不論怎麼調整蛋白質濃度 $[P]_i$ 或負電荷價數 $|z_P|$，胞內滲透壓柱狀圖永遠高出外界基準線一截（$\Delta \Pi > 0$）；接著拖動 **$\text{Na}^+/\text{K}^+$-ATPase 幫浦活性滑桿**至 100% 或切換至「活細胞幫浦－漏洩穩態」，觀察主動幫浦如何將鈉離子與氯離子逐出細胞、建立約 $-70\,\text{mV}$ 靜止膜電位並把滲透壓差精準拉回零點：
+
+<InteractiveExperiment id="DonnanOsmosisSimulator" />
+
+## 五、活細胞的救命解方：用 ATP 打造「幫浦－漏洩（Pump–Leak）」穩態
+
+既然植物細胞與細菌可以靠外面那層厚實的纖維素或肽聚醣細胞壁硬扛幾大氣壓的膨壓，軟綿綿的動物紅血球、神經元與肝細胞又是怎麼逃過唐南死亡判決的？
+
+1960 年，生理學家**丹尼爾·托斯特森（Daniel C. Tosteson）與約瑟夫·霍夫曼（Joseph F. Hoffman）**在《The Journal of General Physiology》發表了一篇開創性的定量模型（Tosteson & Hoffman, 1960），徹底解開了這道謎題——**雙重唐南／幫浦－漏洩機制（Double Donnan / Pump–Leak Steady State）**。
+
+活細胞並沒有違反熱力學，而是**拒絕進入熱力學平衡**。鑲嵌在細胞膜上的 **$\text{Na}^+/\text{K}^+$-ATPase 離子幫浦**（彷彿一組永不歇息的雙向抽水機，每水解一分子 ATP 就強行將 3 顆 $\text{Na}^+$ 泵出細胞外、並泵入 2 顆 $\text{K}^+$），在滲透壓物理上達成了兩件救命工程：
+
+1. **讓胞外 $\text{Na}^+$ 表現得像「等效不可透陽離子」**：雖然細胞膜上仍有微量 $\text{Na}^+$ 漏洩通道，但只要幫浦持續把滲進來的 $\text{Na}^+$ 抽出去，細胞外的大量 $\text{Na}^+$ 就無法在胞內累積（胞內 $[\text{Na}^+]_i$ 被壓低至約 $10\text{–}15\,\text{mM}$）。這相當於在細胞膜**外側**人工安插了一批「實質無法進入胞內的陽離子」，從幾何上直接抗衡胞內無法逃出的負電蛋白質！
+2. **透過電中性將 $\text{Cl}^-$ 大幅逐出胞外**：當幫浦建立起高鉀低鈉梯度，鉀離子外流傾向使靜止膜電位從原本微弱的唐南電位（約 $-10\,\text{mV}$）大幅極化到 $-70\,\text{mV}$ 左右；這股強烈的內負電位像掃把一樣把可穿透膜的 $\text{Cl}^-$ 狠狠排斥出細胞，使胞內 $[\text{Cl}^-]_i$ 暴跌至約 $5\text{–}15\,\text{mM}$。
+
+別忘了由胞內電中性直接保證的恆等式 $C_i = X + [P]_i + 2[\text{Cl}^-]_i$：一旦 $[\text{Cl}^-]_i$ 被壓低了近百毫莫耳，就瞬間替細胞騰出了高達近兩百毫滲耳的滲透壓配額，讓細胞既能裝滿高濃度的功能性蛋白質與代謝小分子，又能精準維持胞內外總滲透壓相等（$\Delta \Pi = 0$）！
+
+> 動物細胞的恆定體積不是靜態的熱力學平衡，而是不斷燃燒 ATP 維持的「幫浦－漏洩」動態穩態！
+
+## 六、醫學與模型邊界：當細胞失去 ATP 時為何會迅速水腫？
+
+理解唐南平衡與幫浦－漏洩的對決，能立刻解釋臨床醫學中最致命的細胞水腫機制：
+
+1. **缺血、缺氧與毒毛旋花苷（Ouabain）中毒**：無論是腦中風缺血導致細胞耗盡 ATP，還是藥理實驗加入專一性抑制劑 Ouabain 關掉 $\text{Na}^+/\text{K}^+$-ATPase，細胞的幫浦就會在幾分鐘內熄火。此時 $\text{Na}^+$ 與 $\text{Cl}^-$ 順著電化學梯度狂湧回胞內，整個系統毫不留情地滑向 1911 年唐南算出的熱力學終點——胞內滲透壓飆升、細胞迅速吸水腫脹並最終破裂壞死（**細胞毒性水腫 Cytotoxic Edema**）。
+2. **生物物理模型的理想化邊界**：上方理論推導與模擬器採用了稀薄理想溶液（離子活度係數 $\gamma = 1$）、定容瞬時滲透壓快照與單價主要離子簡化假設。真實細胞內部還存在細胞骨架彈性張力、多價二價陽離子（$\text{Mg}^{2+}, \text{Ca}^{2+}$）與蛋白質的結合遮蔽效應，以及細胞體積受刺激改變後透過有機滲透質（如牛磺酸、肌醇）調節的長時程體積代償機制（RVD / RVI）。
+
+所以下次當我們讚嘆生命體內數十兆顆細胞安穩運轉時，請記得這份看似平靜的圓潤體積背後，其實正進行著一場永不停歇的能量拉鋸戰——一旦能量供應中斷，1911 年唐南寫在紙上的那條滲透壓不等式，隨時準備把每顆細胞拉向膨脹破滅的終局。

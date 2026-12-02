@@ -1,0 +1,76 @@
+{
+  "articleId": "art-nif-inertial-ignition",
+  "slug": "nif-inertial-fusion-target-gain-ignition",
+  "title": "把恆星心臟壓進兩毫米胡椒粒：NIF 實現目標能量增益 G > 1 的核融合點火突破",
+  "knowledgePoints": [
+    {
+      "id": "kp-nif-n221205-target-gain",
+      "label": "N221205 實驗與目標能量增益 G ≈ 1.54",
+      "suggestedQuestion": "2022 年 12 月 NIF 的點火實驗究竟注入了多少雷射能量、又產出了多少核融合能量？",
+      "keywords": [
+        "N221205",
+        "NIF",
+        "2.05 MJ",
+        "3.15 MJ",
+        "目標能量增益"
+      ],
+      "plainExplanation": "在 2022 年 12 月 5 日的 N221205 實驗中，NIF 將 192 束總能量 2.05 百萬焦耳的紫外線雷射注入黑腔，驅動微米級氘氚靶丸內爆並釋放出 3.15 百萬焦耳融合能，首度在實驗室達成目標能量增益 G = 3.15 / 2.05 ≈ 1.54 > 1 的熱核點火里程碑。",
+      "anchorSentenceId": "sent-9e4002fb"
+    },
+    {
+      "id": "kp-nif-hohlraum-indirect-drive",
+      "label": "黃金黑腔（Hohlraum）間接驅動內爆",
+      "suggestedQuestion": "為什麼 NIF 不直接用雷射照射燃料球，反而要先打進一只黃金小桶轉換成 X 射線？",
+      "keywords": [
+        "黑腔",
+        "Hohlraum",
+        "軟 X 射線",
+        "燒蝕層",
+        "對稱壓縮"
+      ],
+      "plainExplanation": "直接用雷射照射毫米級靶丸會因光斑不均勻把燃料球殼戳破；透過將紫外線雷射射入黃金圓柱黑腔內壁，腔體會化為均勻包圍靶丸的 300 eV 軟 X 射線烤箱，靠高密度碳燒蝕層向外噴發的反衝力把球心燃料均勻壓縮數十倍。",
+      "anchorSentenceId": "sent-3d12a9d3"
+    },
+    {
+      "id": "kp-nif-lawson-alpha-self-heating",
+      "label": "阿爾法粒子自加熱與勞森點火平衡",
+      "suggestedQuestion": "核融合反應產生的能量要如何自己維持高溫？為什麼熱斑面密度 ρR 這麼重要？",
+      "keywords": [
+        "阿爾法自加熱",
+        "勞森準則",
+        "面密度 ρR",
+        "制動輻射",
+        "熱失控"
+      ],
+      "plainExplanation": "D–T 反應釋放的高能中子會直接逃出靶丸，只有帶電的阿爾法粒子能留在中心熱斑碰撞加溫。當熱斑同時具備夠高的離子溫度 T_i 與足夠擋住粒子的面密度 ρR 時，阿爾法自加熱功率便會壓過制動輻射與熱傳導損失，引發正回饋點火。",
+      "anchorSentenceId": "sent-7e1f11ac"
+    },
+    {
+      "id": "kp-nif-rayleigh-taylor-mix",
+      "label": "瑞利－泰勒不穩定性與高原子序混雜陷阱",
+      "suggestedQuestion": "靶丸表面只有幾十奈米的小瑕疵，為什麼會讓整場上億度核融合點火失敗？",
+      "keywords": [
+        "瑞利－泰勒不穩定性",
+        "高 Z 混雜",
+        "制動輻射冷卻",
+        "靶丸平滑度"
+      ],
+      "plainExplanation": "內爆減速煞車時，外層沉重的碳燒蝕層與冷燃料壓在中心輕薄熱斑上，微小粗糙凸起會被瑞利－泰勒不穩定性放大成指狀尖刺。一旦高原子序碳原子混入核心熱斑，正比於 Z_eff 平方的制動輻射損失就會劇增並把電漿冷卻熄火。",
+      "anchorSentenceId": "sent-3178f481"
+    },
+    {
+      "id": "kp-nif-wall-plug-boundary",
+      "label": "目標增益 G > 1 與 300 MJ 電網插牆耗電的真實鴻溝",
+      "suggestedQuestion": "NIF 已經實現 G > 1，是不是代表核融合發電廠已經可以開始淨賺電力了？",
+      "keywords": [
+        "插牆效率",
+        "300 MJ",
+        "工程增益",
+        "科學誠實",
+        "商業發電"
+      ],
+      "plainExplanation": "必須誠實區分計算分母：G ≈ 1.54 是「融合產出 3.15 MJ ÷ 入腔雷射 2.05 MJ」的物理靶增益；但整座閃光燈玻璃雷射系統從電網抽走的電能高達約 300 MJ 量級。這證明了靶丸物理可被點燃，卻仍遠不等於商業電廠的全系統淨發電。",
+      "anchorSentenceId": "sent-9a40f8f2"
+    }
+  ]
+}

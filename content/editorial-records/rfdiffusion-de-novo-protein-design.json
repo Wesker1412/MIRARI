@@ -1,0 +1,90 @@
+{
+  "articleId": "art-rfdiffusion-protein-design",
+  "slug": "rfdiffusion-de-novo-protein-design",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "mirari-editorial-structural-bio-author",
+  "editorialPassDate": "2026-11-28T08:30:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-watson-2023-nature",
+        "citation": "Watson, J. L., Juergens, D., Bennett, N. R., Trippe, B. L., Yim, J., Eisenach, H. E., Ahern, W., Borst, A. J., Ragotte, R. J., Milles, L. F., Wicky, B. I. M., Hanikel, N., Pellock, S. J., Courbet, A., Sheffler, W., Wang, J., Venkatesh, P., Sappington, I., Torres, S. V., ... Baker, D. (2023). \"De novo design of protein structure and function with RFdiffusion.\" Nature, 620(7976), 1089–1100.",
+        "doi": "10.1038/s41586-023-06415-8",
+        "peerReviewStatus": "已完成同行評審 (Nature Vol. 620, 2023 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Joseph L. Watson",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature 620(7976), 1089–1100 (2023), DOI: 10.1038/s41586-023-06415-8。將結構預測模型 RoseTTAFold 微調為作用於特殊歐幾里得群 SE(3) 剛體殘基框架（R³ 平移與 SO(3) 旋轉）的去噪擴散生成模型，配合自條件機制生成無天然同源模板之全新單體、對稱低聚體、模體支架與靶點結合蛋白，並接續以 ProteinMPNN 設計胺基酸序列、AF2/RoseTTAFold 自洽過濾及大腸桿菌表現、SEC、Cryo-EM 與 BLI 生化結合驗證。"
+        },
+        "verifiedClaims": [
+          "RFdiffusion 透過將 RoseTTAFold 微調為 SE(3) 剛體框架去噪擴散模型，從純幾何條件、對稱群約束或結合熱點逆向生成無天然同源模板的新蛋白質主鏈骨架",
+          "相較於從已知胺基酸序列預測摺疊的結構預測問題，從頭蛋白質設計屬於一對多的不適定數學逆問題",
+          "RFdiffusion 僅輸出幾何主鏈座標（不含側鏈序列身分），需與 ProteinMPNN 逆向摺疊序列設計網路搭配，並經計算自洽過濾與大腸桿菌低溫表現、結構與親和力生化篩選驗證",
+          "即便模型大幅提升實驗成功率，仍無法保證單次生成的設計必具折疊穩定性或生物活性，高度仰賴後續實驗篩選"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "蛋白質多肽鏈每個殘基的 N–Cα–C 主鏈局部鍵長與鍵角剛硬，可用 SE(3) = R³ ⋊ SO(3) 剛體框架精準參數化",
+            "AlphaFold2 與 RoseTTAFold 等結構預測網路以已知序列（常結合 MSA 共演化資訊）推演三維摺疊，屬於順向結構預測"
+          ],
+          "empiricalFindings": [
+            "Watson 等人（2023）實驗證實經 RFdiffusion 生成骨架並由 ProteinMPNN 填序的單體、對稱組裝體與多種疾病靶點結合蛋白可在濕實驗室可溶表現並達成奈莫耳至皮莫耳級結合親和力"
+          ],
+          "hypothesesAndModels": [
+            "利用微調後之等變結構預測權重執行 SE(3) 擴散去噪向量場採樣，能有效探索天然演化抽樣以外的新蛋白質拓撲空間"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "T_i = (\\mathbf{x}_i, R_i) \\in SE(3) = \\mathbb{R}^3 \\rtimes SO(3)",
+        "unitConsistency": "Cα 平移座標 x_i 具長度單位 [Å]（10⁻¹⁰ m）；局部旋轉矩陣 R_i ∈ SO(3) 為無因次正交矩陣（det R_i = +1）",
+        "verified": true
+      },
+      {
+        "formula": "f_{\\text{design}} : \\mathcal{C} \\longmapsto \\mathbf{X} \\longmapsto \\mathbf{s}",
+        "unitConsistency": "從幾何／對稱條件空間 C 映至三維骨架空間 X（座標單位 Å）再映至離散 20 種胺基酸序列空間 s 的兩階段逆設計映射",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以三種典型幾何目標結構（36 殘基自由三螺旋束單體、4×10 殘基 C4 對稱低聚環、固定受體表面熱點口袋＋28 殘基互補結合器）作為 t=0 收斂流形，依反向擴散步數 t ∈ [0, 50] 控制 R³ 高斯位置標準差 σ_x(t) 與 SO(3) 局部朝向擾動方差 σ_R(t)，並在 C4 模式強制對稱等變雜訊投影",
+      "numericalMethod": "確定性種子 Box-Muller 離散化反向去噪軌跡評估與三維透視畫家演算法投影，同步繪製平移雜訊、旋轉方差與螺旋骨架有序度衰減／收斂曲線",
+      "modelAssumptionsAndLimits": "明確標註為低維幾何示意模型，並未在瀏覽器中執行完整 RoseTTAFold 等變神經網路權重或立體碰撞能量優化；真實設計尚須 ProteinMPNN 填入側鏈序列及濕實驗室生化篩選"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "結構預測與從頭設計之數學逆問題差異 -> 胺基酸 N-Cα-C 剛體積木與 SE(3) 擴散去噪流程 -> ProteinRfdiffusionSimulator 切換單體/對稱環/靶點口袋設計 -> ProteinMPNN 序列設計與大腸桿菌濕實驗室驗證管線 -> 篩選依賴與誘導契合邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "SE(3) 剛體框架",
+        "intuitiveExplanation": "把每個胺基酸主鏈想像成一塊固定三角形樂高積木，既記錄它在空間中的位置座標，也記錄它朝哪個方向轉動"
+      },
+      {
+        "term": "反向去噪擴散 (Reverse Denoising)",
+        "intuitiveExplanation": "像把炸成一團亂飛積木雲的錄影帶倒帶播放，每一步都把偏離合法幾何的積木微調歸位，直到浮現整齊的螺旋與結合口袋"
+      },
+      {
+        "term": "ProteinMPNN 逆向摺疊",
+        "intuitiveExplanation": "骨架蓋好後負責挑建材的配對師，根據每個位置的空間寬窄與疏水親水環境，回推最適合填入的 20 種胺基酸序列"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "既然 AlphaFold 已經能把已知胺基酸序列的立體結構算得極準，為什麼為特定靶點憑空造出一把全新蛋白鑰匙，不能只把結構預測模型反過來用？",
+    "interactiveRole": "ProteinRfdiffusionSimulator 讓讀者切換自由單體、C4 對稱低聚體與固定靶點熱點條件，拖動去噪步數觀察 Cα 座標與 SO(3) 朝向向量從隨機雲收斂成互補骨架，直觀對照後續 ProteinMPNN 與實驗篩選管線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格區分『結構預測（已知序列推演結構）』與『從頭設計（給定幾何功能逆向採樣無同源新骨架）』的數學問題方向差異",
+    "明確釐清 RFdiffusion 本身僅產出不含序列標籤的主鏈骨架，必須銜接 ProteinMPNN 序列設計與大腸桿菌表現、生化親和力篩選，不可宣稱模型生成即保證完美生物活性"
+  ],
+  "unconfirmedLimits": [
+    "計算設計後仍高度仰賴濕實驗室表現與生物化學篩選以排除聚集、低表現量或親和力不足樣本",
+    "對涉及劇烈誘導契合變形、高度無序長環區或精細小分子催化過渡態的目標，靜態主鏈剛體去噪架構仍具本質物理限制"
+  ]
+}

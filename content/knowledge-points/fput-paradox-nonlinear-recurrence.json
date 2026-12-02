@@ -1,0 +1,72 @@
+{
+  "articleId": "art-fput-recurrence",
+  "slug": "fput-paradox-nonlinear-recurrence",
+  "title": "費米－烏拉姆－帕斯塔－清戈悖論（FPUT）：為何非線性彈簧鏈拒絕走向熱平衡？",
+  "knowledgePoints": [
+    {
+      "id": "kp-fput-equipartition-expectation",
+      "label": "線性簡正模獨立性與非線性熱化預期衝突",
+      "suggestedQuestion": "為什麼物理學家原本以為只要在彈簧鏈裡加入一點點非線性，能量就會迅速均分給所有振動模式？",
+      "keywords": [
+        "簡正模態",
+        "能量均分定理",
+        "非線性耦合",
+        "熱平衡"
+      ],
+      "plainExplanation": "純線性簡諧彈簧鏈的各階簡正模態彼此完全獨立、互不傳遞能量；按照傳統統計力學的遍歷假說與能量均分定理，一旦加入非線性耦合項，模態之間便會打開能量交換通道，使集中於單一初態模態的能量迅速擴散並平分到全部 N 個自由度。",
+      "anchorSentenceId": "sent-b3180d92"
+    },
+    {
+      "id": "kp-fput-mary-tsingou-maniac",
+      "label": "Mary Tsingou 在 MANIAC I 上的運算與名稱正名",
+      "suggestedQuestion": "為什麼近年物理界把原本的「FPU 問題」改稱為「FPUT 悖論」？T 代表的是誰？",
+      "keywords": [
+        "Mary Tsingou",
+        "MANIAC I",
+        "LA-1940",
+        "Thierry Dauxois"
+      ],
+      "plainExplanation": "1955 年洛斯阿拉莫斯報告 LA-1940 封面僅列出 Fermi、Pasta 與 Ulam 三位作者，但實際在 MANIAC I 真空管電腦上撰寫機器碼、執行數值積分並最早觀測到回歸異常的關鍵先驅是數學程式員 Mary Tsingou。2008 年 Thierry Dauxois 在《Physics Today》專文重新考證後，學界逐漸改以 FPUT 表彰她的核心貢獻。",
+      "anchorSentenceId": "sent-ead040ce"
+    },
+    {
+      "id": "kp-fput-recurrence-phenomenon",
+      "label": "α-FPUT 彈簧鏈超越 97% 的能量回歸奇蹟",
+      "suggestedQuestion": "FPUT 實驗在 MANIAC I 上究竟出現了什麼違反直覺的曲線，讓費米稱之為「微小的發現」？",
+      "keywords": [
+        "α-FPUT",
+        "FPUT 回歸",
+        "準週期運動",
+        "第一簡正模"
+      ],
+      "plainExplanation": "在 N=32 質點、α=0.25 的一維 α-FPUT 彈簧鏈從第一簡正模 k=1 出發後，能量確實先流向 k=2, 3, 4, 5 等低階模態，但高階模態始終未被均分；約在 t ≈ 10,160 的回歸時間點，高達 97%–98% 以上的總能量竟神奇地全數倒流回最初的 k=1 正弦波，完全拒絕熱化。",
+      "anchorSentenceId": "sent-8fcc7e8b"
+    },
+    {
+      "id": "kp-fput-kdv-soliton-explanation",
+      "label": "連續極限下 KdV 方程式與孤立子波包重逢機制",
+      "suggestedQuestion": "散開到多個模態的能量為什麼還找得到回家的路，在特定時刻精準重組成原本的正弦波？",
+      "keywords": [
+        "KdV 方程式",
+        "孤立子",
+        "Zabusky Kruskal",
+        "色散與非線性"
+      ],
+      "plainExplanation": "1965 年 Zabusky 與 Kruskal 證明 α-FPUT 鏈在長波連續極限下會化為可積的 Korteweg–de Vries（KdV）方程式，初始正弦波會分裂為數個彼此穿透不變形的「孤立子」；因不同振幅的孤立子波速不同，經過一段時間後會在週期結構中重新於同相位疊合，使系統週期性回歸初態。",
+      "anchorSentenceId": "sent-16593062"
+    },
+    {
+      "id": "kp-fput-kam-stochasticity-threshold",
+      "label": "KAM 不變環面與跨過隨機性門檻後的混沌熱化",
+      "suggestedQuestion": "難道非線性彈簧鏈永遠都不會走向熱平衡嗎？在什麼條件下它才會遵守能量均分定理？",
+      "keywords": [
+        "KAM 定理",
+        "隨機性門檻",
+        "混沌海",
+        "辛積分器"
+      ],
+      "plainExplanation": "依 KAM 定理，弱非線性與低能量下相空間中的準週期不變環面不會立刻瓦解，故能維持 FPUT 回歸；唯有當非線性耦合強度或初始能量跨越臨界「隨機性門檻」時，共振重疊才會撕裂不變環面使系統進入混沌海，讓 32 階模態能量真正均分至 1/32 的熱平衡極限。",
+      "anchorSentenceId": "sent-3e9b3acc"
+    }
+  ]
+}

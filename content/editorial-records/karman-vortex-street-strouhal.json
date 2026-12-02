@@ -1,0 +1,95 @@
+{
+  "articleId": "art-karman-vortex-street",
+  "slug": "karman-vortex-street-strouhal",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "mirari-editorial-fluid-physics-author",
+  "editorialPassDate": "2026-11-28T08:30:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-williamson-1996-arfm",
+        "citation": "Williamson, C. H. K. (1996). \"Vortex Dynamics in the Cylinder Wake.\" Annual Review of Fluid Mechanics, 28, 477–539.",
+        "doi": "10.1146/annurev.fl.28.010196.002401",
+        "peerReviewStatus": "已完成同行評審 (Annual Review of Fluid Mechanics Vol. 28, 1996 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "C. H. K. Williamson",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Annual Review of Fluid Mechanics, 28, 477–539 (1996), DOI: 10.1146/annurev.fl.28.010196.002401。系統梳理二維圓柱繞流隨雷諾數 Re = UD/ν 之轉變圖譜：Re < 5 貼附蠕流、5 ≲ Re < 47 定常對稱 Föppl 雙渦回流氣泡、Re_c ≈ 47 超臨界霍普夫分岔觸發週期性交替卡門渦街、斯特勞哈爾數 St = fD/U 隨 Re 演變與 Re ≈ 180–260 間之 Mode A／Mode B 三維展向失穩。"
+        },
+        "verifiedClaims": [
+          "二維圓柱繞流在 Re < 5 為不分離之貼附蠕流，在約 5 至 47 之間形成長度隨 Re 增長之定常對稱 Föppl 雙渦",
+          "跨越臨界雷諾數 Re_c ≈ 47 時，圓柱尾跡發生超臨界霍普夫分岔（可由 Stuart-Landau 振幅方程刻畫），自發破壞上下對稱性並進入交替剝離的卡門渦街",
+          "卡門渦街的剝離頻率受無因次斯特勞哈爾數 St = fD/U 控制（於亞臨界與典型層流－過渡區間趨近 St ≈ 0.20，層流起始依 Roshko/Williamson 曲線隨 Re 爬升）",
+          "在經典無黏性二維點渦列線性穩定性理論中，錯列渦街需滿足幾何間距比 h/l = (1/π)arsinh(1) ≈ 0.281；而真實黏性尾跡超過 Re ≈ 180–190 後將發生 Mode A／Mode B 三維轉捩"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "雷諾數 Re = UD/ν 為控制牛頓不可壓縮流體繞圓柱幾何相似性的核心無因次參數",
+            "馮·卡門點渦列穩定性條件 h/l ≈ 0.281 源自二維勢流線性穩定性分析"
+          ],
+          "empiricalFindings": [
+            "大量風洞與水槽實驗確認圓柱尾跡於 Re_c ≈ 47 發生霍普夫分岔、層流渦街區 St(Re) 經驗曲線及 Re ≈ 180–260 區間之 Mode A／Mode B 三維展向失穩模態"
+          ],
+          "hypothesesAndModels": [
+            "以 Stuart–Landau 全局非線性振盪模態與降階 Lamb–Oseen 渦核模型捕捉霍普夫分岔後的飽和極限環與下游速度場誘導特性"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "Re = \\frac{U D}{\\nu}",
+        "unitConsistency": "來流速度 U [m/s] 乘圓柱直徑 D [m] 單位為 [m²/s]，除以運動黏度 ν [m²/s] 得無因次雷諾數 Re",
+        "verified": true
+      },
+      {
+        "formula": "St = \\frac{f D}{U}",
+        "unitConsistency": "剝離頻率 f [s⁻¹] 乘直徑 D [m] 單位為 [m/s]，除以流速 U [m/s] 得無因次斯特勞哈爾數 St",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{h}{l} = \\frac{1}{\\pi}\\operatorname{arsinh}(1) \\approx 0.281",
+        "unitConsistency": "兩排渦旋橫向間距 h [m] 除以同排縱向間距 l [m]，為無因次幾何縱橫比",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以二維圓柱勢流疊加鏡像點渦確保柱面零法向穿透邊界條件，並結合 Lamb-Oseen 高斯擴散渦核與 Williamson (1996) / Roshko 經驗 St(Re) 分岔律（Re_c = 47 霍普夫分岔振幅與頻率）建構即時尾跡速度場 u(x,y,t) 與渦量場 ω_z(x,y,t)",
+      "numericalMethod": "二階龍格－庫塔（RK2）示蹤粒子流線追蹤搭配 140×70 離散渦量網格雙線性平滑渲染，並同步繪製 St(Re) 經驗分岔曲線與橫向升力振盪波形 C_L(t)",
+      "modelAssumptionsAndLimits": "明確標註為降階二維渦旋動力學示意模型（非直接網格離散求解完整 2D/3D Navier-Stokes 方程）；未包含高雷諾數 Re > 185 之後的三維展向模態耦合與結構流固耦合鎖頻動態"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "對稱風洞裡的對稱破缺悖論 -> Re 控制之蠕流、Föppl 雙渦與 Re ≈ 47 霍普夫分岔 -> KarmanVortexSimulator 即時觀察渦量場與 St(Re) 曲線 -> St = fD/U 解釋電線風鳴音高與 h/l ≈ 0.281 幾何穩定條件 -> 工程渦激振動鎖頻與三維化物理邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "Föppl 定常雙渦",
+        "intuitiveExplanation": "Re 介於 5 到 47 之間時，躲在圓柱背面遮風區裡的一對左右對稱、安靜打轉而不脫離的閉合小旋渦"
+      },
+      {
+        "term": "霍普夫分岔 (Hopf Bifurcation)",
+        "intuitiveExplanation": "原本左右對稱平衡的流場狀態在 Re ≈ 47 突然像指尖立不住的鉛筆般失去穩定，被迫切換成如鐘擺般週期擺盪的極限環運動"
+      },
+      {
+        "term": "斯特勞哈爾數 (St = fD/U)",
+        "intuitiveExplanation": "把風速與電線粗細歸一化之後的無因次「節拍器常數」，決定流體每秒拍打結構幾次"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "當來流速度完全平穩均勻、障礙物又左右完全對稱時，究竟是誰在平靜的風裡按下了讓旗幟飄揚、讓電線發出固定音高嗚鳴的週期節拍器？",
+    "interactiveRole": "KarmanVortexSimulator 讓讀者拖動雷諾數 Re 跨越 Re = 5 與 Re_c = 47 兩道分岔門檻，實時對照渦量場 ω_z、錯列比 h/l ≈ 0.281 與右側 St(Re) 分岔曲線及 C_L(t) 橫向升力振盪"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "修正僅用單一『St ≈ 0.20』概稱所有卡門渦街雷諾數的過度簡化，依 Williamson (1996) 精確區分 Re_c ≈ 47 起跳的層流 Roshko/Williamson St(Re) 爬升段與高雷諾數趨近 0.20 的行為",
+    "明確區分理想無黏點渦理論比值 h/l ≈ 0.281 與真實黏性尾跡下游擴散、Re > 180 三維展向失穩（Mode A/B）之間的適用界線"
+  ],
+  "unconfirmedLimits": [
+    "超過 Re ≈ 180–190 後的真實圓柱尾跡受三維展向渦絲失穩與寬頻湍流調製，純二維模型無法重現阻力危機（Drag Crisis）與展向相干長度縮減",
+    "實際旗幟飄揚與彈性導線振動屬於流固雙向耦合問題，大振幅下結構運動本身會反饋改寫渦街鎖頻區間寬度"
+  ]
+}

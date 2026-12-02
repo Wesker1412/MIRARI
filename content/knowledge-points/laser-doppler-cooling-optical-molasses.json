@@ -1,0 +1,72 @@
+{
+  "articleId": "art-laser-doppler-cooling",
+  "slug": "laser-doppler-cooling-optical-molasses",
+  "title": "雷射都卜勒冷卻與光學黏膠：光子動量如何把原子「撞冷」到微克氏溫標？",
+  "knowledgePoints": [
+    {
+      "id": "kp-doppler-photon-momentum-brake",
+      "label": "光子的動量反衝與高頻率輻射壓減速",
+      "suggestedQuestion": "光子沒有靜止質量，為什麼一束雷射光能對比它重上億倍的原子產生顯著煞車力？",
+      "keywords": [
+        "光子動量",
+        "反衝速度",
+        "輻射壓",
+        "鈉原子 D2 線"
+      ],
+      "plainExplanation": "每顆波長為 λ 的光子都攜帶動量 p = h/λ。以鈉原子 589 nm 光線為例，吸收單顆光子只會改變約 2.95 cm/s 的反衝速度；但因原子激發態壽命僅約 16 ns，原子每秒能吸收並吐出將近三千萬顆光子，疊加出的總減速度高達地球重力的十萬倍。",
+      "anchorSentenceId": "sent-839de1a9"
+    },
+    {
+      "id": "kp-doppler-red-detuning-selectivity",
+      "label": "紅失諧與都卜勒效應創造的速度選擇性吸收",
+      "suggestedQuestion": "為什麼雷射冷卻一定要將光頻率調到比原子共振頻率略低的「紅失諧」，調高一點反而會讓原子炸開？",
+      "keywords": [
+        "紅失諧",
+        "都卜勒頻移",
+        "藍失諧加熱",
+        "共振吸收"
+      ],
+      "plainExplanation": "把對射雷射頻率 ω_L 調低於原子共振頻率 ω_0（Δ < 0）後，靜止原子對兩側光子都不感興趣；一旦原子朝某一側移動，迎面飛來的光束會因都卜勒效應藍移並精準撞進共振峰，使原子只優先迎面吸收反方向光子而減速。若誤切藍失諧（Δ > 0），原子會追著順向光子猛吸而反被加速加熱。",
+      "anchorSentenceId": "sent-4c84fab1"
+    },
+    {
+      "id": "kp-doppler-optical-molasses-damping",
+      "label": "光學黏膠的線性黏滯阻尼力 F ≈ -αv",
+      "suggestedQuestion": "什麼是「光學黏膠（Optical Molasses）」？為什麼六束交會的雷射會讓原子像陷進糖漿一樣？",
+      "keywords": [
+        "光學黏膠",
+        "黏滯阻尼",
+        "相向對射雷射",
+        "朱棣文 1985"
+      ],
+      "plainExplanation": "在低速極限與紅失諧條件下，將兩束相向雷射的勞倫茲散射力相減後展開，淨力可近似為與速度反向成正比的線性阻尼 F ≈ -αv。這讓交會光海在空間中表現得宛如濃稠冷糖漿，1985 年朱棣文團隊據此成功將三維鈉原子雲滯留並冷卻至約 240 μK。",
+      "anchorSentenceId": "sent-f2335fde"
+    },
+    {
+      "id": "kp-doppler-cooling-limit-recoil",
+      "label": "自發輻射各向同性反衝加熱與都卜勒極限",
+      "suggestedQuestion": "既然光學黏膠一直給原子施加煞車阻力，為什麼不能一路把原子冷卻到絕對零度 0 K？",
+      "keywords": [
+        "自發輻射",
+        "動量擴散",
+        "都卜勒冷卻極限",
+        "自然線寬"
+      ],
+      "plainExplanation": "原子吸收光子雖具方向性，但隨後透過自發輻射吐出光子的方向卻是空間隨機各向同性的；雖然吐出光子的平均動量推力為零，卻不斷製造隨機動量反衝擴散加熱。當紅失諧阻尼冷卻率與自發輻射加熱率平衡時，最低理論溫度鎖定於 k_B T_D = ħΓ/2（鈉原子約 235–240 μK）。",
+      "anchorSentenceId": "sent-f8839300"
+    },
+    {
+      "id": "kp-doppler-power-broadening-and-subdoppler",
+      "label": "強雷射功率展寬效應與後續亞都卜勒冷卻",
+      "suggestedQuestion": "把雷射功率調到非常強能讓冷卻溫度比都卜勒極限更低嗎？實際實驗又怎麼突破這道極限？",
+      "keywords": [
+        "功率展寬",
+        "飽和參數",
+        "西西弗斯冷卻",
+        "亞都卜勒冷卻"
+      ],
+      "plainExplanation": "過度提高單束飽和參數 s₀ 會引發譜線功率展寬並加劇隨機散射加熱，反而使平衡溫度高於 T_D；然而在具備多重磁次能階的真實原子中，正交偏振雷射形成的空間偏振梯度會觸發「西西弗斯冷卻」等亞都卜勒機制，使原子能一路降溫至數微克氏甚至邁向玻色－愛因斯坦凝聚。",
+      "anchorSentenceId": "sent-63da09da"
+    }
+  ]
+}

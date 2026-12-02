@@ -1,0 +1,72 @@
+{
+  "articleId": "art-donnan-osmosis",
+  "slug": "donnan-equilibrium-cellular-osmosis",
+  "title": "唐南膜平衡（Donnan Equilibrium）：為什麼細胞裡面裝滿大分子蛋白質卻不會輕易因滲透壓漲破？",
+  "knowledgePoints": [
+    {
+      "id": "kp-donnan-impermeant-polyanion",
+      "label": "不可透帶電大分子與半透膜兩難",
+      "suggestedQuestion": "細胞內的大分子蛋白質明明穿不過細胞膜，為什麼會影響 Na⁺、K⁺ 和 Cl⁻ 這些小離子的分佈？",
+      "keywords": [
+        "唐南平衡",
+        "半透膜",
+        "電中性",
+        "不可透巨分子"
+      ],
+      "plainExplanation": "在生理酸鹼度下，細胞內的蛋白質與有機磷酸鹽大分子通常帶淨負電（z_P < 0）且體積過大無法穿過細胞膜。為了維持細胞內部宏觀電中性，這些負電巨分子必須吸引大量自由陽離子留駐胞內，同時透過建立內負外正的膜電位排斥可透陰離子 Cl⁻。",
+      "anchorSentenceId": "sent-99465227"
+    },
+    {
+      "id": "kp-donnan-ratio-and-potential",
+      "label": "唐南分配比 r 與被動唐南膜電位",
+      "suggestedQuestion": "「唐南分配比 r」和「唐南膜電位」是什麼？需要消耗細胞能量才能產生嗎？",
+      "keywords": [
+        "唐南分配比",
+        "電化學勢",
+        "唐南膜電位",
+        "能斯特平衡"
+      ],
+      "plainExplanation": "當可透正負離子達被動電化學勢平衡時，內外濃度滿足乘積定律 [K⁺]_i[Cl⁻]_i = [K⁺]_o[Cl⁻]_o，定義唐南比 r = [K⁺]_i/[K⁺]_o = [Cl⁻]_o/[Cl⁻]_i > 1。只要存在不可透負電荷，膜兩側就會自發湧現負值被動膜電位 V_Donnan = -(RT/F) ln r，完全不需額外耗能。",
+      "anchorSentenceId": "sent-22a5b1be"
+    },
+    {
+      "id": "kp-donnan-amgm-burst-theorem",
+      "label": "算術－幾何平均不等式導致 ΔΠ > 0 必爆定理",
+      "suggestedQuestion": "為什麼純粹被動的唐南平衡一定會讓細胞吸水漲破，沒辦法自己停下來？",
+      "keywords": [
+        "滲透壓",
+        "ΔΠ > 0",
+        "膠體滲透裂解",
+        "算術幾何平均"
+      ],
+      "plainExplanation": "依電中性與唐南乘積，胞內總滲透粒子數等於 √(X² + 4C_o²) + [P]_i。由算術－幾何平均不等式可知，只要不可透電荷 X > 0，√(X² + 4C_o²) 永遠嚴格大於外界總濃度 2C_o，使淨滲透壓 ΔΠ > 0 永遠存在，水會不斷湧入直到無壁動物細胞脹破。",
+      "anchorSentenceId": "sent-52b9bed2"
+    },
+    {
+      "id": "kp-donnan-pump-leak-steady-state",
+      "label": "Na⁺/K⁺-ATPase 驅動的幫浦－漏洩（Pump–Leak）穩態",
+      "suggestedQuestion": "既然熱力學說被動平衡必爆，活生生的動物細胞是靠什麼機制維持體積恆定的？",
+      "keywords": [
+        "Pump-Leak",
+        "Na+/K+-ATPase",
+        "Tosteson Hoffman",
+        "非平衡穩態"
+      ],
+      "plainExplanation": "Tosteson 與 Hoffman（1960）揭示活細胞依靠消耗 ATP 的 Na⁺/K⁺-ATPase 幫浦持續泵出 3 個 Na⁺、泵入 2 個 K⁺。這使外界 Na⁺ 宛如被擋在膜外的等效不可透陽離子，同時把靜止膜電位極化至約 -70 mV 並將大量 Cl⁻ 逐出胞外，精準將總滲透壓差拉回 ΔΠ = 0。",
+      "anchorSentenceId": "sent-fa3cfaaf"
+    },
+    {
+      "id": "kp-donnan-ischemia-cell-swelling",
+      "label": "缺氧耗竭 ATP 與細胞毒性水腫的物理本質",
+      "suggestedQuestion": "為什麼腦中風缺氧或加入抑制鈉鉀幫浦的藥物後，細胞會在短時間內迅速水腫破裂？",
+      "keywords": [
+        "細胞水腫",
+        "ATP 耗竭",
+        "Ouabain",
+        "熱力學平衡"
+      ],
+      "plainExplanation": "動物細胞的正常體積並非靜態熱力學平衡，而是持續耗能維持的非平衡穩態。一旦缺血缺氧耗盡 ATP 或遭毒毛旋花苷（Ouabain）阻斷幫浦，Na⁺ 與 Cl⁻ 便順梯度湧入胞內，細胞迅速退化回 1911 年唐南平衡的 ΔΠ > 0 狀態而劇烈吸水腫脹。",
+      "anchorSentenceId": "sent-98a6f6f0"
+    }
+  ]
+}

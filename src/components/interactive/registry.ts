@@ -81,6 +81,18 @@ import { CellularAutomatonRulesSimulator } from '../article/CellularAutomatonRul
 import { MassGapMergerSimulator } from '../article/MassGapMergerSimulator';
 import { AttosecondHhgSimulator } from '../article/AttosecondHhgSimulator';
 import { HofstadterButterflySimulator } from '../article/HofstadterButterflySimulator';
+import { ProteinRfdiffusionSimulator } from '../article/ProteinRfdiffusionSimulator';
+import { KarmanVortexSimulator } from '../article/KarmanVortexSimulator';
+import { ThermoelectricZTSimulator } from '../article/ThermoelectricZTSimulator';
+import { InertialFusionIgnitionSimulator } from '../article/InertialFusionIgnitionSimulator';
+import { McmcSamplingSimulator } from '../article/McmcSamplingSimulator';
+import { FaradayWaveSimulator } from '../article/FaradayWaveSimulator';
+import { KatrinNeutrinoMassSimulator } from '../article/KatrinNeutrinoMassSimulator';
+import { GibbsFourierSimulator } from '../article/GibbsFourierSimulator';
+import { DonnanOsmosisSimulator } from '../article/DonnanOsmosisSimulator';
+import { MicroRnaThresholdSimulator } from '../article/MicroRnaThresholdSimulator';
+import { DopplerCoolingSimulator } from '../article/DopplerCoolingSimulator';
+import { FputRecurrenceSimulator } from '../article/FputRecurrenceSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1158,6 +1170,102 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['霍夫施塔特蝴蝶', '哈珀緊束縛方程', '不可通約磁通與晶格', '碎形能譜與陳數', '莫爾超晶格實證'],
     component: HofstadterButterflySimulator,
+  },
+  ProteinRfdiffusionSimulator: {
+    id: 'ProteinRfdiffusionSimulator',
+    nameZh: 'RFdiffusion 剛體骨架 SE(3) 擴散去噪從頭蛋白質設計模擬器',
+    descriptionZh: '展現剛體殘基雜訊雲在 SE(3) 平移與旋轉擴散去噪步進下收斂成互補結合靶點的新骨架與對稱環狀低聚體，對比天然演化解構與擴散設計限制。',
+    parameters: [],
+    keyConcepts: ['RFdiffusion', 'SE(3) 剛體擴散', '從頭蛋白質設計', 'ProteinMPNN 序列設計', '結合靶點互補性'],
+    component: ProteinRfdiffusionSimulator,
+  },
+  KarmanVortexSimulator: {
+    id: 'KarmanVortexSimulator',
+    nameZh: '卡門渦街 (Kármán Vortex Street) 圓柱繞流交替剝離與斯特勞哈爾數模擬器',
+    descriptionZh: '調節雷諾數 Re 即時觀察圓柱尾流從對稱定常 Föppl 雙渦越過 Re ≈ 47 霍普夫分岔進入交替卡門渦街，驗證 St = fD/U ≈ 0.20 與 h/l ≈ 0.281 幾何關係。',
+    parameters: [],
+    keyConcepts: ['卡門渦街', '雷諾數門檻', '霍普夫分岔', '斯特勞哈爾數 St', '渦致振動與風鳴琴'],
+    component: KarmanVortexSimulator,
+  },
+  ThermoelectricZTSimulator: {
+    id: 'ThermoelectricZTSimulator',
+    nameZh: '熱電優值 ZT 與「聲子玻璃－電子晶體」多參數輸運耦合模擬器',
+    descriptionZh: '調整載子濃度 n 與晶格熱導阻尼（PGEC 聲子散射），直觀權衡電導 σ、塞貝克係數 S、維德曼－夫蘭茲電子熱導 κ_e 與總優值 ZT = S²σT/(κ_e+κ_l) 峰值。',
+    parameters: [],
+    keyConcepts: ['塞貝克與佩爾蒂埃效應', '熱電優值 ZT', '聲子玻璃－電子晶體', '維德曼－夫蘭茲定律', '簡併半導體摻雜最佳化'],
+    component: ThermoelectricZTSimulator,
+  },
+  InertialFusionIgnitionSimulator: {
+    id: 'InertialFusionIgnitionSimulator',
+    nameZh: 'NIF 黃金黑腔間接驅動慣性融合內爆與目標能量增益 G > 1 模擬器',
+    descriptionZh: '對照 2.05 MJ 雷射注入與 3.15 MJ 融合產能（G ≈ 1.54）、瑞利－泰勒混雜與射束對稱度對中心熱斑面密度 ρR 及阿爾法自加熱點火崖的影響。',
+    parameters: [],
+    keyConcepts: ['慣性約束核融合', '黃金黑腔 (Hohlraum)', '目標能量增益 G > 1', '阿爾法自加熱點火', '電網總耗能 vs 靶丸增益'],
+    component: InertialFusionIgnitionSimulator,
+  },
+  McmcSamplingSimulator: {
+    id: 'McmcSamplingSimulator',
+    nameZh: 'Metropolis–Hastings 馬可夫鏈蒙地卡羅二維香蕉形後驗採樣模擬器',
+    descriptionZh: '在二維彎曲／雙峰後驗分佈地形即時追蹤隨機漫步軌跡、調整步長 σ_prop 觀察黃金 23–45% 接受率、Burn-in 預燒收斂與維度災難對比。',
+    parameters: [],
+    keyConcepts: ['MCMC 隨機採樣', 'Metropolis–Hastings 演算法', '細緻平衡約分消 Z', '建議步長調諧', '高維度災難'],
+    component: McmcSamplingSimulator,
+  },
+  FaradayWaveSimulator: {
+    id: 'FaradayWaveSimulator',
+    nameZh: '法拉第波 (Faraday Waves) 馬蒂厄弗洛凱不穩定舌區與次諧波駐波模擬器',
+    descriptionZh: '以 RK4 積分馬蒂厄方程 2×2 單值矩陣即時繪製不穩定舌區相圖，並呈現條紋、方形、六邊形與 12 重準晶半頻率次諧波駐波干涉場。',
+    parameters: [],
+    keyConcepts: ['法拉第波', '馬蒂厄方程參數共振', '次諧波頻率 Ω/2', '弗洛凱舌區相圖', '非線性圖案選擇'],
+    component: FaradayWaveSimulator,
+  },
+  KatrinNeutrinoMassSimulator: {
+    id: 'KatrinNeutrinoMassSimulator',
+    nameZh: 'KATRIN 氚 β 衰變終點能譜與微中子有效質量上限 (< 0.45 eV) 模擬器',
+    descriptionZh: '呈現氚 18.57 keV β 衰變終點放大區之能量譜線曲率與 Kurie 圖切線對比，可調 m_ν 與背景計數率感受精測 0.45 eV 直接運動學上限的統計挑戰。',
+    parameters: [],
+    keyConcepts: ['KATRIN 微中子精測', '氚 β 衰變終點', 'MAC-E 電磁延遲濾波器', '0.45 eV 直接運動學上限', 'Kurie 曲線彎折'],
+    component: KatrinNeutrinoMassSimulator,
+  },
+  GibbsFourierSimulator: {
+    id: 'GibbsFourierSimulator',
+    nameZh: '吉布斯－威爾布拉漢現象傅立葉級數部分和 ~8.95% 過衝與 Fejér 抑制模擬器',
+    descriptionZh: '即時累加高達 N=199 階方波與鋸齒波傅立葉部分和並在間斷跳變邊緣局部放大，驗證正弦積分 0.08949 不消退尖角及 Lanczos σ／Fejér 平均抑振效應。',
+    parameters: [],
+    keyConcepts: ['吉布斯－威爾布拉漢現象', '傅立葉級數部分和', 'Wilbraham 1848 常數 (~8.95%)', 'L² 收斂 vs 一致收斂', 'Lanczos / Fejér 平滑'],
+    component: GibbsFourierSimulator,
+  },
+  DonnanOsmosisSimulator: {
+    id: 'DonnanOsmosisSimulator',
+    nameZh: '唐南膜平衡 (Donnan Equilibrium) 細胞滲透壓漲爆與 Na⁺/K⁺ 幫浦模擬器',
+    descriptionZh: '精確求解含帶電不可透大分子之半透膜化學勢與電中性平衡，計算唐南電位、滲透壓差 ΔΠ > 0 膨脹趨勢與開啟 Na⁺/K⁺-ATPase 幫浦－漏洩穩態救援。',
+    parameters: [],
+    keyConcepts: ['唐南膜平衡', '電中性與化學勢平衡', '滲透壓爆裂危機', '唐南電位', '幫浦－漏洩 (Pump-Leak) 穩態'],
+    component: DonnanOsmosisSimulator,
+  },
+  MicroRnaThresholdSimulator: {
+    id: 'MicroRnaThresholdSimulator',
+    nameZh: 'microRNA 分子滴定轉錄後超敏閾值開關與漏轉錄濾噪動力學模擬器',
+    descriptionZh: '以 RK4 即時積分 mRNA–miRNA–複合物雙向滴定常微分方程，對比線性表達與 miRNA 閾值－線性開關效應及低劑量轉錄突波雜訊濾除表現。',
+    parameters: [],
+    keyConcepts: ['microRNA (lin-4)', '3′ UTR 轉錄後調控', '分子海綿與滴定閾值', '超敏開關響應', '轉錄漏噪濾除'],
+    component: MicroRnaThresholdSimulator,
+  },
+  DopplerCoolingSimulator: {
+    id: 'DopplerCoolingSimulator',
+    nameZh: '鈉原子 D₂ 線雷射都卜勒冷卻相空間坍縮與極限溫度模擬器',
+    descriptionZh: '採用 ²³Na D₂ 線實際光子物理參數執行一維半經典朗之萬動力學，驗證紅失諧黏膠制動與自發反衝加熱如何平衡於 235 μK 都卜勒冷卻極限。',
+    parameters: [],
+    keyConcepts: ['雷射都卜勒冷卻', '光學黏膠 (Optical Molasses)', '紅失諧共振選擇性吸收', '自發輻射反衝加熱', '都卜勒溫度極限'],
+    component: DopplerCoolingSimulator,
+  },
+  FputRecurrenceSimulator: {
+    id: 'FputRecurrenceSimulator',
+    nameZh: '費米－烏拉姆－帕斯塔－清戈 (FPUT) 32 質點非線性彈簧鏈簡正模回歸模擬器',
+    descriptionZh: '以二階辛幾何 Velocity Verlet 即時積分 α-FPUT 非線性鏈，驗證 LA-1940 原參數於 t ≈ 10,160 高達 ~98% 能量奇蹟回歸與強非線性熱化門檻。',
+    parameters: [],
+    keyConcepts: ['FPUT 悖論', 'Mary Tsingou', '非線性簡正模能量回歸', '均分熱化破壞', '孤立子與 KAM 理論起源'],
+    component: FputRecurrenceSimulator,
   },
 };
 

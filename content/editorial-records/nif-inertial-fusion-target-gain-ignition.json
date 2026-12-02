@@ -1,0 +1,117 @@
+{
+  "articleId": "art-nif-inertial-ignition",
+  "slug": "nif-inertial-fusion-target-gain-ignition",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-29T08:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-abu-shawareb-2024-prl",
+        "citation": "Abu-Shawareb, H., et al. (Indirect Drive ICF Collaboration) (2024). \"Achievement of Target Gain Larger than Unity in an Inertial Fusion Experiment.\" Physical Review Letters, 132(6), 065102.",
+        "doi": "10.1103/PhysRevLett.132.065102",
+        "peerReviewStatus": "已完成同行評審 (Physical Review Letters Vol. 132, No. 6, 065102, 2024)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "H. Abu-Shawareb (Indirect Drive ICF Collaboration / Lawrence Livermore National Laboratory)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Physical Review Letters 132(6), 065102 (2024), DOI: 10.1103/PhysRevLett.132.065102：NIF 實驗 N221205（2022 年 12 月 5 日）使用 192 束 351 nm UV 雷射注入約 2.05 MJ 進入黃金黑腔間接驅動氘氚靶丸，產出約 3.15 MJ 核融合能，達成目標能量增益 G = 3.15 / 2.05 ≈ 1.54 > 1 並觸發 α 粒子自加熱點火；同時明確區分此增益以入腔雷射能量為分母，全雷射設施電網插牆總耗電約 300 MJ 量級。"
+        },
+        "verifiedClaims": [
+          "NIF 實驗 N221205 注入約 2.05 MJ 紫外線雷射能量於黑腔，產出約 3.15 MJ 氘氚核融合能量，實現目標能量增益 G ≈ 1.54 > 1",
+          "阿爾法粒子自加熱速率在中心熱斑內超越制動輻射與電子熱傳導損失，觸發熱核點火正回饋",
+          "目標增益 G > 1 以抵達黑腔之雷射能量為分母，若改計入電網抽牆輸入約 300 MJ 量級電能，全系統工程增益仍遠小於 1%"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "D + T -> He-4 (3.5 MeV) + n (14.1 MeV) 總反應能 17.6 MeV，僅帶電阿爾法粒子能對中心熱斑進行停駐自加熱",
+            "勞森準則要求熱斑面密度 ρR 與離子溫度 T_i 足以使 P_α 壓過制動輻射（正比於 Z_eff²）與熱傳導損失"
+          ],
+          "empiricalFindings": [
+            "N221205 實驗實測產出 3.15 MJ（G ≈ 1.54 > 1），並經多項中子能譜與 X 射線成像診斷確認為點火級熱核自加熱"
+          ],
+          "hypothesesAndModels": [
+            "高增益與高重覆率商轉慣性融合電廠所需之 DPSSL 高效率雷射與 10 Hz 連續打靶工程路徑仍在研發階段"
+          ]
+        }
+      },
+      {
+        "id": "ref-kritcher-2024-pre",
+        "citation": "Kritcher, A. L., et al. (2024). \"Design of the first fusion experiment to achieve target energy gain G > 1.\" Physical Review E, 109(2), 025204.",
+        "doi": "10.1103/PhysRevE.109.025204",
+        "peerReviewStatus": "已完成同行評審 (Physical Review E Vol. 109, 2024)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Andrea L. Kritcher (Lawrence Livermore National Laboratory)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Physical Review E 109(2), 025204 (2024), DOI: 10.1103/PhysRevE.109.025204：詳述 N221205 將雷射提升至 2.05 MJ、加厚 HDC 鑽石燒蝕層、抑制瑞利－泰勒混雜並調節交叉束能量轉移（CBET）改善黑腔對稱性的實驗物理設計。"
+        },
+        "verifiedClaims": [
+          "加厚高密度碳燒蝕層與表面缺陷控制有效降低高原子序碳混雜（RT mix）進入中心熱斑所引發的制動輻射冷卻",
+          "透過雷射波長差微調交叉束能量轉移可改善黑腔軟 X 射線浴的低階 P2 對稱性"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "內爆減速期重燒蝕殼壓迫輕熱斑必然引發瑞利－泰勒流體不穩定性"
+          ],
+          "empiricalFindings": [
+            "調整靶丸壁厚與 2.05 MJ 脈衝設計成功將先前燃燒電漿實驗推進至 G > 1 點火狀態"
+          ],
+          "hypothesesAndModels": [
+            "輻射流體力學模擬對特定靶丸微觀缺陷成長率仍需以實際射擊實驗進行參數校準"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "G = \\frac{E_{\\text{fusion}}}{E_{\\text{laser}}} = \\frac{3.15\\text{ MJ}}{2.05\\text{ MJ}} \\approx 1.54 > 1",
+        "unitConsistency": "分子融合產出能與分母入腔雷射能皆具能量單位 [MJ]，相除為嚴格無因次目標增益比值",
+        "verified": true
+      },
+      {
+        "formula": "P_\\alpha(\\rho R, T_i) > P_{\\text{rad}}(\\rho R, T_i, Z_{\\text{eff}}) + P_{\\text{cond}}(\\rho R, T_i) + P_{\\text{mech}}",
+        "unitConsistency": "不等式左右各項皆為熱斑能量變化速率／功率密度（[W] 或 [W/m³]），單位完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "一維等壓熱斑功率平衡（D–T 反應率 <σv>(T_i)、α 停駐率 f_α = ρR / (ρR + 0.28 g/cm²)、制動輻射 P_rad ∝ (1 + c Z_mix)、熱傳導 P_cond）結合 P2 低階非對稱與瑞利－泰勒混雜對水動力壓縮品質之耦合",
+      "numericalMethod": "參數化物理尺度律與勞森相圖邊界計算，搭配雙 Canvas 即時渲染：黑腔內爆幾何截面 + 勞森 (ρR, T_i) 點火崖／電網 300 MJ 能量對數階梯",
+      "dynamicBehaviorVerified": "N221205 預設參數 (E_laser = 2.05 MJ, symmetry = 97%, mix = 6%) 輸出 ~3.15 MJ (G ≈ 1.54 > 1) 且熱斑跨越勞森點火崖；拉高 RT 混雜或降低對稱度則熱斑溫度下降、G 跌破 1；能量階梯視圖誠實展示 ~320 MJ 電網輸入遠大於 3.15 MJ 融合輸出",
+      "modelAssumptionsAndLimits": "採用校準於 N221205 實驗點之一維唯象 α 自加熱反饋模型，未運行全三維輻射流體力學網格與雷射電漿交叉束能量轉移波動力學"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "N221205 2.05→3.15 MJ 現場 -> 黃金黑腔與燒蝕火箭原理 -> 勞森點火崖與瑞利－泰勒混雜風險 -> InertialFusionIgnitionSimulator 互動調控 -> 誠實辨析靶增益 vs 300 MJ 電網能耗鴻溝",
+    "technicalTermsDemystified": [
+      {
+        "term": "黑腔（Hohlraum）",
+        "intuitiveExplanation": "一只比橡皮擦還小的鍍金空心圓柱筒，把 192 束集中照射的紫外線雷射轉成四面八方均勻包圍靶丸的軟 X 射線烤箱，避免直接打穿燃料球"
+      },
+      {
+        "term": "面密度（ρR）",
+        "intuitiveExplanation": "密度乘以半徑的乘積，衡量帶電阿爾法粒子想逃出熱斑前要穿過多少層原子核擋板，擋板夠厚才能留住熱量點燃連鎖反應"
+      },
+      {
+        "term": "瑞利－泰勒不穩定性",
+        "intuitiveExplanation": "重流體被輕流體頂著減速時長出指狀突刺的現象，就像把重水倒扣在輕油上；外層碳殼刺進熱斑會讓制動輻射暴增並熄火"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "192 束雷射如何靠一只小金桶在百億分之一秒內點燃 G > 1 的核融合烈焰，又為何這個物理點火里程碑仍不等於電廠發電淨賺？",
+    "interactiveRole": "InertialFusionIgnitionSimulator 讓讀者拖動雷射能量、對稱度與瑞利－泰勒混雜，親眼看見熱斑跨過勞森懸崖並切換至 300 MJ 電網能耗對數階梯圖"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格區分 2.05 MJ（抵達黑腔雷射輸入）、3.15 MJ（核融合能量產出，G ≈ 1.54）與 ~300 MJ（電網插牆總耗電），杜絕混淆為商業發電淨增益",
+    "修正初稿模擬器 JSX 文本中殘留的純文字 LaTeX 錢字號，統一改為乾淨可讀 Unicode 符號",
+    "嚴格核實 PRL 132(6), 065102 (2024) 與 PRE 109(2), 025204 (2024) 之第一作者、卷期與 DOI"
+  ],
+  "unconfirmedLimits": [
+    "NIF 單發實驗冷卻週期長且雷射插牆轉換效率低於 1%，距離 10 Hz 高重覆率商轉慣性融合電廠仍待高效率 DPSSL 雷射與低成本靶丸量產技術突破",
+    "本模擬器之一維熱斑模型無法重現真實靶室中靶丸充氣管與支撐薄膜造成之局部三維射流擾動"
+  ]
+}

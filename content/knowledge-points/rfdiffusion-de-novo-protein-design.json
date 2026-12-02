@@ -1,0 +1,77 @@
+{
+  "articleId": "art-rfdiffusion-protein-design",
+  "slug": "rfdiffusion-de-novo-protein-design",
+  "title": "RFdiffusion 蛋白質從頭設計：從自然界億年演化的抽樣中解放結構空間",
+  "knowledgePoints": [
+    {
+      "id": "kp-rfdiff-inverse-problem",
+      "label": "結構預測與從頭設計的數學逆問題",
+      "suggestedQuestion": "既然 AlphaFold 已經能把蛋白質結構算得很準了，為什麼還需要 RFdiffusion 來做從頭設計？",
+      "keywords": [
+        "從頭蛋白質設計",
+        "結構預測",
+        "數學逆問題",
+        "同源模板",
+        "RoseTTAFold"
+      ],
+      "plainExplanation": "結構預測是「看著已知胺基酸序列算出三維摺疊」，像讀出既定劇本；而從頭設計是「先設定目標結合口袋或對稱性等幾何任務，再逆向憑空創造地球未曾演化過的新骨架與相容序列」，屬於一對多的不適定數學逆問題。",
+      "anchorSentenceId": "sent-6282ad0e"
+    },
+    {
+      "id": "kp-rfdiff-se3-frames",
+      "label": "SE(3) 剛體框架與擴散去噪",
+      "suggestedQuestion": "RFdiffusion 怎麼在三維空間裡從一團亂七八糟的雜訊『長出』合法的蛋白質主鏈？",
+      "keywords": [
+        "SE(3)",
+        "SO(3)旋轉群",
+        "剛體框架",
+        "擴散去噪",
+        "自條件機制"
+      ],
+      "plainExplanation": "由於每個胺基酸主鏈 N–Cα–C 三原子鍵角極為剛硬，可視為特殊歐幾里得群 SE(3) 中的一塊剛體積木（包含 Cα 平移座標與 SO(3) 旋轉朝向矩陣）。RFdiffusion 從隨機平移與隨機旋轉的剛體雲出發，藉微調後的 RoseTTAFold 等變網路與自條件機制反覆去噪，逐步梳理出合法螺旋與摺疊片。",
+      "anchorSentenceId": "sent-c7f9e940"
+    },
+    {
+      "id": "kp-rfdiff-conditioning",
+      "label": "對稱群與靶點熱點條件約束",
+      "suggestedQuestion": "RFdiffusion 如何只靠幾何條件就設計出能咬合特定病源蛋白或自組裝成對稱環的新蛋白？",
+      "keywords": [
+        "條件擴散",
+        "熱點殘基",
+        "對稱低聚體",
+        "結合蛋白",
+        "形狀互補"
+      ],
+      "plainExplanation": "設計結合蛋白時，模型會將靶點骨架與研究者標定的結合熱點固定在原位不加噪，只對待設計鏈執行去噪，迫使新骨架沿著靶點表面溝槽雕琢出互補介面；設計對稱組裝體時，則在每步去噪後施加 Cn 等旋轉對稱群投影，讓多條蛋白鏈協同收斂。",
+      "anchorSentenceId": "sent-5762b9c1"
+    },
+    {
+      "id": "kp-rfdiff-proteinmpnn-wetlab",
+      "label": "ProteinMPNN 序列設計與濕實驗驗證",
+      "suggestedQuestion": "RFdiffusion 跑出來的結果是不是就能直接合成來當藥物？還需要哪些步驟？",
+      "keywords": [
+        "ProteinMPNN",
+        "逆向摺疊",
+        "自洽過濾",
+        "大腸桿菌表現",
+        "生化篩選"
+      ],
+      "plainExplanation": "RFdiffusion 只生成沒有胺基酸身分標籤的幾何主鏈骨架，必須接著交由 ProteinMPNN 依據骨架環境填入穩定摺疊的胺基酸序列，再經過 AlphaFold2／RoseTTAFold 自洽計算過濾，最後送入大腸桿菌低溫表現、純化與結合親和力實驗篩選。",
+      "anchorSentenceId": "sent-7bb6705f"
+    },
+    {
+      "id": "kp-rfdiff-limits",
+      "label": "篩選依賴與剛性骨架邊界",
+      "suggestedQuestion": "RFdiffusion 已經這麼強了，現在蛋白質設計還有什麼做不到或失敗率高的地方？",
+      "keywords": [
+        "實驗篩選",
+        "誘導契合",
+        "無序環區",
+        "模型邊界",
+        "非保證活性"
+      ],
+      "plainExplanation": "計算機生成的骨架與序列仍高度依賴後續濕實驗室表現與生物化學篩選，無法保證單次生成即具完美活性或可溶性；此外，剛性主鏈框架對靶點大型誘導契合變形、柔性無序環區與需要精細小分子催化過渡態的任務仍有顯著局限。",
+      "anchorSentenceId": "sent-571ad903"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "articleId": "art-microrna-threshold-dynamics",
+  "slug": "microrna-post-transcriptional-threshold",
+  "title": "基因體裡的隱形音量旋鈕：從線蟲 lin-4 到諾貝爾獎的微 RNA 轉錄後調控定量動力學",
+  "knowledgePoints": [
+    {
+      "id": "kp-mirna-lin4-lin14-1993",
+      "label": "1993 年線蟲 lin-4 與 lin-14 的反義互補發現",
+      "suggestedQuestion": "為什麼科學家在發現 lin-4 基因時找不到它製造的任何蛋白質，後來卻因此拿到 2024 年諾貝爾獎？",
+      "keywords": [
+        "lin-4",
+        "lin-14",
+        "秀麗隱桿線蟲",
+        "非編碼 RNA",
+        "2024 諾貝爾獎"
+      ],
+      "plainExplanation": "1993 年 Victor Ambros 與 Gary Ruvkun 團隊在《Cell》同步揭示：調控線蟲幼蟲發育時序的 lin-4 基因並不轉譯成蛋白質，而是只產生長度約 22 個核苷酸的非編碼微 RNA，藉由反義鹼基互補結合到靶基因 lin-14 信使 RNA 的 3' 非轉譯區，從轉錄後階段截斷 LIN-14 蛋白質產量。",
+      "anchorSentenceId": "sent-1851f20e"
+    },
+    {
+      "id": "kp-mirna-risc-dual-action",
+      "label": "RISC 複合物與 3' UTR 結合後的雙重沉默機制",
+      "suggestedQuestion": "微 RNA 帶著 RISC 複合物抓住 mRNA 尾巴後，究竟是直接剪碎 mRNA 還是阻止核糖體翻譯？",
+      "keywords": [
+        "RISC 複合物",
+        "Argonaute",
+        "種子區",
+        "翻譯抑制",
+        "mRNA 降解"
+      ],
+      "plainExplanation": "在動物細胞內，僅約 22 核苷酸的微 RNA 會裝載進以 Argonaute 蛋白為核心的 RISC 複合物，依靠 5' 端第 2 到第 8 個核苷酸組成的「種子區」辨識靶 mRNA 的 3' UTR。結合後會同步啟動翻譯抑制（阻斷核糖體工作）與去腺苷酸化誘導之 mRNA 加速降解雙重制動。",
+      "anchorSentenceId": "sent-52243fd9"
+    },
+    {
+      "id": "kp-mirna-molecular-titration-ode",
+      "label": "分子滴定與化學計量消耗產生的海綿閾值閥",
+      "suggestedQuestion": "microRNA 為什麼不只是把蛋白質產量按固定比例調小，而是能產生類似數位開關的閾值濾噪效應？",
+      "keywords": [
+        "分子滴定",
+        "質量作用定律",
+        "閾值線性",
+        "超敏開關",
+        "共降解消耗"
+      ],
+      "plainExplanation": "當 miRNA-RISC 與靶 mRNA 具備高結合親和力且複合物降解時有一部分 miRNA 會被共降解消耗（β < 1），miRNA 就像河道裡的乾海綿：在靶 mRNA 轉錄速率低於臨界閾值 k_M* ≈ k_R/(1-β) 之前，多數 mRNA 會被迅速結合隔離使蛋白輸出幾近於零；一旦轉錄超過海綿吸納上限，自由 miRNA 耗竭便引發蛋白產量陡升。",
+      "anchorSentenceId": "sent-4d2a0ff2"
+    },
+    {
+      "id": "kp-mirna-leaky-noise-filtering",
+      "label": "亞閾值濾噪死區對抗隨機漏轉錄突波",
+      "suggestedQuestion": "細胞核偶爾因熱擾動誤印出幾份不需要的 mRNA 時，microRNA 怎麼幫忙消音而不影響正式發育指令？",
+      "keywords": [
+        "漏轉錄雜訊",
+        "轉錄突波",
+        "亞閾值緩衝",
+        "發育穩健性"
+      ],
+      "plainExplanation": "只要細胞維持足量基礎 miRNA 池，來自轉錄啟動子偶發漏轉錄的小幅度 mRNA 突波都會被空餘的 miRNA 吸收成無活性的雙體複合物並加速清除，使蛋白輸出紋風不動；只有真正持續且高於閾值的發育訊號才能耗盡海綿並開啟下游蛋白表現。",
+      "anchorSentenceId": "sent-cab7278d"
+    },
+    {
+      "id": "kp-mirna-cerna-competition",
+      "label": "多靶點競爭性內源 RNA（ceRNA）調控網路",
+      "suggestedQuestion": "如果細胞裡出現另一種帶有相同結合位點的非編碼 RNA，會如何影響原本被壓制的目標基因？",
+      "keywords": [
+        "ceRNA",
+        "分子海綿",
+        "微調網路",
+        "系統生物學"
+      ],
+      "plainExplanation": "因為同一種 miRNA 分子海綿總數有限，當其他轉錄本、環狀 RNA 或假基因共享相同 miRNA 結合位點並大量表現時，它們會搶先滴定吸飽自由 miRNA，間接降低目標基因所需跨過的轉錄閾值，形成跨轉錄本的競爭性內源 RNA（ceRNA）聯動調控網路。",
+      "anchorSentenceId": "sent-e713ca76"
+    }
+  ]
+}

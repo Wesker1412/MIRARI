@@ -1,0 +1,119 @@
+{
+  "articleId": "art-katrin-neutrino-mass",
+  "slug": "katrin-neutrino-mass-tritium-endpoint",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "mirari-editorial-particle-cosmology-author",
+  "editorialPassDate": "2026-11-30T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-katrin-2025-science",
+        "citation": "KATRIN Collaboration (Aker, M., et al.) (2025). \"Direct neutrino-mass measurement based on 259 days of KATRIN data.\" Science, 388(6743), 180–185.",
+        "doi": "10.1126/science.adq9592",
+        "peerReviewStatus": "已完成同行評審 (Science Vol. 388, Issue 6743, 2025 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "M. Aker (KATRIN Collaboration)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Science 388(6743), 180–185 (2025), DOI: 10.1126/science.adq9592：彙整 2019–2021 年間 259 天 KATRIN 觀測數據（約 3,600 萬顆終點區電子），透過 70 公尺 MAC-E 光譜儀量測氚 β 衰變 18.57 keV 終點形變，得出最佳擬合 m_ν² = -0.14 (+0.13/-0.15) eV² 及直接運動學上限 m_ν < 0.45 eV/c²（90% 信心水準）。"
+        },
+        "verifiedClaims": [
+          "在卡爾斯魯厄 70 公尺長的 MAC-E 電磁延遲光譜儀中量測氚（³H）β 衰變 18.574 keV 終點區能譜形變，所得上限完全不依賴宇宙學模型或微中子是否為馬約拉納粒子",
+          "2025 年基於 259 天觀測數據將直接運動學有效微中子質量上限壓縮至 m_ν < 0.45 eV/c²（90% CL），將此前上限收緊將近兩倍",
+          "此直接運動學上限尚不足以區分微中子正常質量排序或倒置質量排序"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "微中子風味震盪證實三個質量本徵態 m_1, m_2, m_3 不完全為零，但震盪實驗僅能給出平方質量差 Δm²",
+            "β 衰變相空間因子 (E_0 - E)√((E_0 - E)² - m_ν² c⁴) 決定最高能量終點處的運動學截斷 E_max = E_0 - m_ν c²"
+          ],
+          "empiricalFindings": [
+            "KATRIN 前五次測量戰役共 259 天收集 3,600 萬顆電子給出 m_ν² = -0.14 (+0.13/-0.15) eV² 與 90% CL 上限 m_ν < 0.45 eV/c²"
+          ],
+          "hypothesesAndModels": [
+            "KATRIN 0.45 eV 上限（對應準簡併總質量 ∑m_ν ≈ 1.35 eV）與 DESI + CMB 宇宙學反演偏緊總和上限間的張力，究竟源自系統誤差抑或宇宙學模型（如動態暗能量）擴展需求仍在檢驗中"
+          ]
+        }
+      },
+      {
+        "id": "ref-desi-2024-vi",
+        "citation": "DESI Collaboration (Adame, A. G., et al.) (2025). \"DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations.\" Journal of Cosmology and Astroparticle Physics (JCAP), 2025(02), 021 (arXiv:2404.03002).",
+        "doi": "10.1088/1475-7516/2025/02/021",
+        "peerReviewStatus": "已完成同行評審 (JCAP 2025(02), 021)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "A. G. Adame (DESI Collaboration)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 JCAP 2025(02), 021, DOI: 10.1088/1475-7516/2025/02/021 中 DESI DR1 BAO 聯合 CMB 對微中子質量總和 ∑m_ν 的緊縮宇宙學限制背景。"
+        },
+        "verifiedClaims": [
+          "DESI DR1 BAO 聯合 CMB 在標準平坦 ΛCDM 假設下給出極為緊縮的微中子總和上限（約 0.07 eV 量級），且上限結果對暗能量模型（如 w₀–wₐ）存在敏感依賴"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "大質量微中子在早期宇宙的自由流動效應會抑制小尺度物質密度擾動成長"
+          ],
+          "empiricalFindings": [
+            "DESI DR1 結合 CMB 數據在 ΛCDM 下高度壓縮微中子質量總和允許空間"
+          ],
+          "hypothesesAndModels": [
+            "宇宙學 ∑m_ν 上限取決於背景膨脹史、光學深度 τ 與暗能量狀態方程先驗假設"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "E_{\\max} = E_0 - m_\\nu c^2",
+        "unitConsistency": "終點動能 E_max, E_0 與靜止質能 m_ν c² 兩側因次皆為能量 [eV]（或自然單位制下 [eV]）",
+        "verified": true
+      },
+      {
+        "formula": "m_\\nu^2 = \\sum_{i=1}^{3} |U_{ei}|^2 m_i^2",
+        "unitConsistency": "PMNS 混合矩陣元平方 |U_ei|² 為無因次機率權重，兩側因次均為質量平方 [eV²/c⁴]",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "氚 ³H β⁻ 衰變全能譜（含 Z=2 庫倫費米函數 F(Z,E)）與末段 30 eV 微分相空間因子 (E_0 - E)√((E_0 - E)² - m_ν²) 及 MAC-E 積分計數率 R(qU) ∝ ((E_0 - qU)² - m_ν²)^(3/2) + R_bg",
+      "numericalMethod": "以解析費米相空間公式即時計算並以數值梯形法積算末段 30 eV 佔全能譜比例（約 10⁻¹² 量級），於右側視窗提供微分截斷顯微特寫 [-3.2, +0.4] eV 與 MAC-E 積分曲線雙模式切換",
+      "dynamicBehaviorVerified": "調整 m_ν ∈ [0, 1.5] eV 時可見電子最高動能精準向左退縮至 E_0 - m_ν，右側顯微視窗呈現與 m_ν = 0 基準線的虧損缺口；調高背景雜訊 R_bg 時可清楚觀察末端訊號沒入紅線雜訊的臨界能量向上移",
+      "modelAssumptionsAndLimits": "採用單一有效質量 m_ν（準簡併近似）與理想單態終端能譜，未計入氣態分子源 T₂ → (³HeT)⁺ 轉動振動終態分佈（FSD）與約 0.93 eV MAC-E 傳輸函數摺積"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "太陽微中子穿身直覺提問 -> 震盪只給體重差 vs 三種絕對秤重探針 -> 氚 18.57 keV 能量分配與 Kurie 圖終點截斷 -> 70 公尺 MAC-E 電磁濾網與 2025 年 0.45 eV 成果 -> KatrinNeutrinoMassSimulator 實測終點彎折與背景競爭 -> 與 DESI 宇宙學總和上限的張力及 1,000 天展望",
+    "technicalTermsDemystified": [
+      {
+        "term": "β 衰變終點（Endpoint, E₀）",
+        "intuitiveExplanation": "好比電子與微中子合領一筆固定 18,574 元的現金，終點區就是電子幾乎搶光全部現金、微中子只帶走自身「最低出場費（靜止質能）」的極端邊緣"
+      },
+      {
+        "term": "Kurie 圖（Kurie Plot）",
+        "intuitiveExplanation": "一種把彎曲的能譜相空間拉直成斜直線的數學放大鏡，只要微中子有質量，這條斜線在最後一哩路就會突然垂頭彎折截斷"
+      },
+      {
+        "term": "MAC-E 電磁延遲光譜儀",
+        "intuitiveExplanation": "結合強力磁場導引跑道與精準靜電跳高橫桿的 70 公尺巨型濾網，把低能電子雜訊全部反彈淘汰，只讓最接近終點的高能電子通過計數"
+      }
+    ],
+    "toneReview": "忠實呈現 KATRIN 2025 年《Science》論文數值與方法細節，嚴謹區分直接運動學上限與模型依賴的宇宙學限制，明確指出尚無法判定正常或倒置質量排序"
+  },
+  "aestheticsAndNarrative": {
+    "avoidFormulaicCliches": "開篇以每秒數百兆顆太陽微中子穿透指甲蓋的身體尺度感直切實驗難題，全文零套話",
+    "coreQuestion": "在無法直接抓住微中子的情況下，KATRIN 如何僅靠守望氚 β 衰變最後幾電子伏特的電子終點把質量上限壓低至 0.45 eV，又為何讓宇宙學陷入更深的緊張？",
+    "interactiveRole": "KatrinNeutrinoMassSimulator 讓讀者同時看見完整 18.574 keV 能譜與放大數十億倍的 E₀ - 30 eV 末段，親手測試 m_ν 與背景雜訊如何決定最後幾電子伏特的可偵測性",
+    "narrativeStyle": "precision_spectrum",
+    "interactiveType": "beta_decay_endpoint"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格釐清 0.45 eV 為單一有效電子反微中子質量 m_ν（90% CL）上限，在準簡併區間對應三世代總和約 1.35 eV，避免與宇宙學 ∑m_ν 直接混淆單位刻度",
+    "明確說明 KATRIN 僅用 259 天數據尚無法判定正常或倒置質量排序，且實務上受氣態 T₂ 分子終態分佈（FSD）與殘餘背景影響"
+  ],
+  "unconfirmedLimits": [
+    "目前 m_ν² = -0.14 (+0.13/-0.15) eV² 仍屬零質量相容區間，尚未觀測到非零絕對質量訊號，完整 1,000 天數據預期靈敏度約達 0.2–0.3 eV",
+    "若真實有效質量位於 0.05 eV 以下的正常排序或倒置排序極限，須仰賴 Project 8 等原子氚 CRES 新世代技術才能直接檢驗"
+  ]
+}

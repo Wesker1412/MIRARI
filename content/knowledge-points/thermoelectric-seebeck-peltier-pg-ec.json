@@ -1,0 +1,77 @@
+{
+  "articleId": "art-thermoelectric-zt",
+  "slug": "thermoelectric-seebeck-peltier-pg-ec",
+  "title": "塞貝克與佩爾蒂埃熱電效應：為何「聲子玻璃－電子晶體」是熱電轉換效率 ZT 的聖杯？",
+  "knowledgePoints": [
+    {
+      "id": "kp-te-seebeck-peltier",
+      "label": "塞貝克與佩爾蒂埃雙生熱電效應",
+      "suggestedQuestion": "溫差為什麼能直接產生電壓，而通電流又為什麼能在接面上吸熱製冷？",
+      "keywords": [
+        "塞貝克效應",
+        "佩爾蒂埃效應",
+        "凱爾文關係",
+        "熱電勢",
+        "載子擴散"
+      ],
+      "plainExplanation": "在溫差下，熱端自由載子的熱運動推力較大，會自發向冷端擴散累積出抵抗靜電位差 ΔV = −SΔT（塞貝克效應）；反過來通入電流強迫載子跨過不同能帶材料的接面時，載子須向晶格吸熱或放熱以補足能階熵差，即為遵守 Π = ST 的佩爾蒂埃效應。",
+      "anchorSentenceId": "sent-7f0d53df"
+    },
+    {
+      "id": "kp-te-zt-carrier-tradeoff",
+      "label": "熱電優值 ZT 與載子濃度黃金窗口",
+      "suggestedQuestion": "為什麼導電最好的銅線與最隔熱的玻璃都做不出好熱電材料，反而要找重摻雜半導體？",
+      "keywords": [
+        "熱電優值ZT",
+        "載子濃度",
+        "簡併半導體",
+        "皮薩連科關係",
+        "功率因子"
+      ],
+      "plainExplanation": "金屬載子濃度過高，雖有極高電導率 σ，卻依皮薩連科關係使塞貝克係數 S ∝ n⁻²/³ 暴跌；絕緣體的 S 極大但 σ 幾近於零。兩者拉扯下，功率因子 S²σ 與 ZT 僅在載子濃度約 10¹⁹–10²⁰ cm⁻³ 的簡併重摻雜半導體區間形成黃金峰值。",
+      "anchorSentenceId": "sent-f24488ce"
+    },
+    {
+      "id": "kp-te-wiedemann-franz",
+      "label": "維德曼－夫蘭茲定律的耦合枷鎖",
+      "suggestedQuestion": "電子熱導率 κ_e 為什麼總是在電導率變高時一起暴漲，拖垮熱電效率？",
+      "keywords": [
+        "維德曼-夫蘭茲定律",
+        "電子熱導率",
+        "羅倫茲數",
+        "熱短路",
+        "耦合輸運"
+      ],
+      "plainExplanation": "搬運電荷的同一批自由電子同時也攜帶熱能。根據維德曼－夫蘭茲定律 κ_e = LσT（簡併極限下羅倫茲數 L₀ ≈ 2.44×10⁻⁸ W·Ω·K⁻²），過度提高電導率 σ 會讓電子熱導同步飆升並直接把溫差短路扯平，使 ZT 趨近於零。",
+      "anchorSentenceId": "sent-d0356599"
+    },
+    {
+      "id": "kp-te-pgec-rattlers",
+      "label": "聲子玻璃－電子晶體（PGEC）與晶籠搖晃原子",
+      "suggestedQuestion": "科學家要怎麼在同一塊材料裡，既讓電子順暢跑過又把晶格聲子的傳熱路堵死？",
+      "keywords": [
+        "聲子玻璃電子晶體",
+        "PGEC",
+        "搖晃客體原子",
+        "方鈷礦",
+        "奈米結構"
+      ],
+      "plainExplanation": "Snyder 與 Toberer (2008) 闡述的 PGEC 策略利用電子與聲子的波長及通道差異：例如在方鈷礦或籠形化合物中，以共價晶籠骨幹保留電子高速通道，並在過大籠內塞入低頻非諧振動的「搖晃客體原子」專門散射聲子，搭配複雜大晶胞與奈米晶界獨立壓低晶格熱導 κ_l。",
+      "anchorSentenceId": "sent-9d418251"
+    },
+    {
+      "id": "kp-te-efficiency-bipolar-limits",
+      "label": "熱力學效率折減與雙極效應邊界",
+      "suggestedQuestion": "既然固態熱電元件沒有壓縮機又安靜，為什麼還沒全面取代傳統冷氣和發電機？",
+      "keywords": [
+        "卡諾效率",
+        "雙極效應",
+        "最小晶格熱導",
+        "相容性因素",
+        "固態製冷"
+      ],
+      "plainExplanation": "熱電理論最大效率受 √(1+ZT) 因子折減，ZT = 1 時僅能回收不到兩成卡諾效率；同時高溫下窄帶隙半導體會因電子－電洞成對激發產生「雙極效應」，拉低 S 並增加熱導，且原子間距限制了 κ_l 存在非晶極限下限。",
+      "anchorSentenceId": "sent-972ead01"
+    }
+  ]
+}

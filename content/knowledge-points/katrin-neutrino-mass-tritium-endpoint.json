@@ -1,0 +1,72 @@
+{
+  "articleId": "art-katrin-neutrino-mass",
+  "slug": "katrin-neutrino-mass-tritium-endpoint",
+  "title": "KATRIN 將微中子質量上限壓縮至 0.45 eV：為何這顆「幾乎沒有重量」的幽靈粒子竟讓宇宙學大傷腦筋？",
+  "knowledgePoints": [
+    {
+      "id": "kp-katrin-model-independent-kinematics",
+      "label": "不依賴宇宙學模型的直接運動學秤重",
+      "suggestedQuestion": "微中子震盪實驗和宇宙學都能推測微中子質量，為什麼還需要 KATRIN 做「直接運動學測量」？",
+      "keywords": [
+        "微中子震盪",
+        "絕對質量",
+        "運動學測量",
+        "模型獨立"
+      ],
+      "plainExplanation": "微中子震盪只能測出三個質量本徵態之間的平方質量差，測不出絕對體重；宇宙學總和推論則仰賴標準宇宙學模型假設，無微中子雙貝他衰變又假定微中子是馬約拉納粒子。KATRIN 單純利用愛因斯坦質能與動量守恆檢驗 β 衰變能量分配，完全不依賴微中子本性或任何宇宙學模型。",
+      "anchorSentenceId": "sent-07325b3c"
+    },
+    {
+      "id": "kp-katrin-tritium-endpoint-cutoff",
+      "label": "氚 18.57 keV β 衰變終點彎折與截斷",
+      "suggestedQuestion": "KATRIN 沒有直接抓微中子，它是怎麼從電子能量看出微中子重量的？",
+      "keywords": [
+        "氚 β 衰變",
+        "終點能量",
+        "Kurie 圖",
+        "相空間彎折"
+      ],
+      "plainExplanation": "氚（³H）β⁻ 衰變總釋放動能約 18.574 keV，由電子與電子反微中子瓜分。若微中子質量為零，電子最大動能可達完整的 E₀；若微中子具有有效質量 m_ν，電子最高動能就會被扣掉一段而提前截斷於 E₀ - m_ν c²，使能譜最後幾電子伏特向下彎折。",
+      "anchorSentenceId": "sent-5f16400b"
+    },
+    {
+      "id": "kp-katrin-mace-filter-spectrometer",
+      "label": "70 公尺 MAC-E 電磁延遲光譜儀",
+      "suggestedQuestion": "末端 30 eV 電子只佔總衰變的千億分之一，KATRIN 如何過濾掉前面海量低能雜訊電子？",
+      "keywords": [
+        "MAC-E filter",
+        "靜電延遲",
+        "絕熱準直",
+        "高通濾波"
+      ],
+      "plainExplanation": "KATRIN 的 MAC-E 光譜儀結合超導磁場準直與超高精度負高壓靜電延遲電位 qU：磁場先將斜向飛行的電子橫向動能轉為軸向動能，中央靜電橫桿再把能量低於 qU 的海量低能電子全部反彈阻擋，只讓最頂端接近終點的高能電子通過並進入偵測器。",
+      "anchorSentenceId": "sent-32ff92a4"
+    },
+    {
+      "id": "kp-katrin-2025-science-limit",
+      "label": "2025 年 259 天數據壓縮至 m_ν < 0.45 eV",
+      "suggestedQuestion": "KATRIN 在 2025 年《Science》發表的最新微中子質量上限是多少？代表找到微中子質量了嗎？",
+      "keywords": [
+        "Science 2025",
+        "0.45 eV",
+        "259 天",
+        "90% CL"
+      ],
+      "plainExplanation": "KATRIN 團隊分析 2019–2021 年共 259 天、3,600 萬顆終點電子後，測得最佳擬合有效質量平方為 m_ν² = -0.14 (+0.13/-0.15) eV²，確立了 90% 信心水準下 m_ν < 0.45 eV/c² 的最新實驗室上限。這代表尚未偵測到非零絕對質量，但將先前上限推進了將近兩倍。",
+      "anchorSentenceId": "sent-5d6d6b95"
+    },
+    {
+      "id": "kp-katrin-cosmology-tension-hierarchy",
+      "label": "與宇宙學總和上限的張力及質量排序未決",
+      "suggestedQuestion": "為什麼 0.45 eV 已經那麼小了，還會跟宇宙學觀測產生矛盾？KATRIN 能分辨正常與倒置排序嗎？",
+      "keywords": [
+        "DESI",
+        "宇宙學張力",
+        "質量排序",
+        "∑m_ν"
+      ],
+      "plainExplanation": "若單顆有效質量接近 0.45 eV，三代簡併總質量 ∑m_ν 將高達約 1.35 eV，遠高於 DESI 結合 CMB 在 ΛCDM 模型下給出的緊縮上限（約 0.07 eV 量級），迫使學界重新審視暗能量演化與系統誤差。同時，0.45 eV 的靈敏度尚不足以區分微中子是正常排序還是倒置排序。",
+      "anchorSentenceId": "sent-12cb2949"
+    }
+  ]
+}

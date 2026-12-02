@@ -1,0 +1,94 @@
+{
+  "articleId": "art-gibbs-fourier-overshoot",
+  "slug": "gibbs-phenomenon-fourier-overshoot",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "mirari-editorial-harmonic-analysis-author",
+  "editorialPassDate": "2026-11-30T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-hewitt-1979-ahes",
+        "citation": "Hewitt, E., & Hewitt, R. E. (1979). \"The Gibbs-Wilbraham phenomenon: An episode in Fourier analysis.\" Archive for History of Exact Sciences, 21(2), 129–160.",
+        "doi": "10.1007/BF00330404",
+        "peerReviewStatus": "已完成同行評審 (Archive for History of Exact Sciences Vol. 21, 1979 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edwin Hewitt",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Archive for History of Exact Sciences 21(2), 129–160 (1979), DOI: 10.1007/BF00330404：系統性梳理 1848 年 Henry Wilbraham 原始推導、1898–1899 年 Michelson 與 Gibbs 於 Nature 之書信交鋒，以及正弦積分極限常數 (1/π)∫₀^π (sin t)/t dt - 1/2 ≈ 0.08949 的完整分析證明。"
+        },
+        "verifiedClaims": [
+          "亨利·威爾布拉漢（Henry Wilbraham）早於 1848 年即已推導出傅立葉級數在跳變間斷點附近不會消失的過衝常數，比吉布斯 1899 年的《Nature》短函早了半個世紀",
+          "任一第一類跳變間斷點（跳變高度 Δ）之傅立葉部分和在 N → ∞ 時，第一過衝極值必收斂至超出血階 ±0.08949 Δ（約 8.95%），位置趨近 π/(N+1)",
+          "傅立葉部分和在 L² 均方範數下收斂且在連續點處逐點收斂，但在含間斷點之閉區間上必然不滿足一致收斂（L∞）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "傅立葉部分和 S_N(x) 與狄利克雷核 D_N(t) 捲積在跳變間斷點處之極限等於 (2/π)Si(π)，對應跳變高度約 8.95% 的固定過衝",
+            "費耶切薩羅平均因費耶核處處非負而保證無過衝（0%），藍措斯 σ 因子以 sinc 權重將過衝壓抑近九成至 ~1.18%"
+          ],
+          "empiricalFindings": [
+            "模擬器數值掃描至 N = 199 顯示方波與鋸齒波於 x_peak ≈ π/(N+1) 處之實測過衝比例收斂於 8.95%，同時 Parseval L² 均方誤差單調趨近 0"
+          ],
+          "hypothesesAndModels": [
+            "實際離散時間數位訊號與二維影像壓縮（如 JPEG DCT 截斷）除連續吉布斯振鈴外，尚須計入有限點數離散取樣相位與混疊效應"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{1}{\\pi}\\int_0^\\pi \\frac{\\sin t}{t}\\,dt - \\frac{1}{2} \\approx 0.08949",
+        "unitConsistency": "積分變數 t 與三角函數均為無因次弧度量，常數 0.08949 為相對總跳變高度 Δ 的純無因次比例（約 8.95%）",
+        "verified": true
+      },
+      {
+        "formula": "w_k^{\\text{Lanczos}} = \\frac{\\sin\\left(\\frac{\\pi k}{N+1}\\right)}{\\frac{\\pi k}{N+1}}, \\qquad w_k^{\\text{Fejér}} = 1 - \\frac{k}{N+1}",
+        "unitConsistency": "諧波索引 k 與截斷階數 N 均為無因次整數，核權重為無因次縮放係數，不改變原波形實體單位",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "對稱方波 S_N(x) = (4/π)∑_{k odd}^N w_k sin(kx)/k 與鋸齒波 S_N(x) = (2/π)∑_{k=1}^N w_k sin(kx)/k，搭配無濾波 (w_k=1)、Lanczos sinc 因子與 Fejér 線性核",
+      "numericalMethod": "直接疊加前 N ∈ [1, 199] 奇數階諧波並於間斷點特寫區 x ∈ [-0.35, +0.35] 掃描真實峰值與峰值座標 x_peak，同時以帕塞瓦爾恆等式精確計算全域 L² 均方根誤差",
+      "dynamicBehaviorVerified": "將 N 由 1 拉高至 199 時，無濾波過衝比例穩定逼近 8.95%（峰值 1.1790）而 x_peak ≈ π/(N+1) 持續左縮、L² 誤差穩定趨近 0；切換 Lanczos 過衝驟降至 ~1.18%，切換 Fejér 過衝精準歸為 0.00%",
+      "modelAssumptionsAndLimits": "採用理想連續一維週期分段光滑函數（總跳變 Δ = 2），未納入非週期有限長度離散傅立葉轉換（DFT）之柵欄效應與量化雜訊"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "平滑正弦波拼接垂直懸崖的直覺陷阱 -> 邁克生 80 齒輪機械爭議與威爾布拉漢 1848 年先驅推導 -> 導數求極值與正弦積分 Si(π) 常數 8.95% 推演 -> L² 收斂 vs 一致收斂鴻溝 -> GibbsFourierSimulator 互動實驗 -> 藍措斯與費耶平滑核權衡 -> JPEG 振鈴與天文光學切趾延伸",
+    "technicalTermsDemystified": [
+      {
+        "term": "吉布斯－威爾布拉漢過衝常數 (8.95%)",
+        "intuitiveExplanation": "好比把固定體積的黏土推向牆角：你越是把它壓窄成針尖（增加項數 N），黏土的寬度縮成 1/N，但頂端高度始終頂在超過階梯 8.95% 總跳變的天花板上不肯下降"
+      },
+      {
+        "term": "L² 均方收斂 vs. 一致收斂",
+        "intuitiveExplanation": "L² 收斂量的是「整段路面的總誤差面積」，針尖變細時面積確實歸零；一致收斂量的是「整段路最陡最高那顆突出石子的高度」，只要石子不縮水就永遠達不到一致收斂"
+      },
+      {
+        "term": "費耶切薩羅平均與藍措斯因子",
+        "intuitiveExplanation": "與其一刀砍掉高頻諧波（硬截斷），不如給高頻波戴上漸變消音器：藍措斯大幅壓低振鈴近九成，費耶非負核則徹底消滅過衝但會讓懸崖斜坡變緩"
+      }
+    ],
+    "toneReview": "兼顧數學嚴謹度（明確區分相對總跳變 Δ 的 8.95% 與單邊幅度 17.9%）與科學史真實考證，無虛構史料或套話"
+  },
+  "aestheticsAndNarrative": {
+    "avoidFormulaicCliches": "以「用無數圓潤正弦波能否拼出垂直懸崖」的幾何悖論開場，結構緊湊且無任何禁止套話",
+    "coreQuestion": "為什麼用再多平滑正弦波疊加，也消不掉方波跳變邊緣那將近 9% 的頑固尖角過衝？",
+    "interactiveRole": "GibbsFourierSimulator 同步繪製全週期波形與 x ∈ [-0.35, +0.35] 間斷點顯微特寫，讓讀者親眼見證尖峰如何隨 N 擠壓而不降低，以及 Lanczos / Fejér 核如何壓抑振鈴",
+    "narrativeStyle": "harmonic_analysis",
+    "interactiveType": "fourier_partial_sums"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分 8.95% 為相對於總跳變高度 Δ = 2 的過衝比例（(1/π)Si(π) - 1/2 ≈ 0.08949），在 [-1, +1] 對稱方波上對應峰值 +1.1790（單邊超出 17.90%），避免工程文獻常見的基準混淆",
+    "依據 Hewitt & Hewitt (1979) 史料還原 Henry Wilbraham 於 1848 年早於 Gibbs 1899 年半個世紀完成推導的歷史事實"
+  ],
+  "unconfirmedLimits": [
+    "高維幾何邊界（例如二維不連續邊界的多邊形轉角處）會出現超越一維 8.95% 常數的二維吉布斯角點放大效應",
+    "針對真實離散採樣數據的去振鈴濾波器選擇，還需依訊號雜訊比與計算延遲進行系統化工程折衷"
+  ]
+}

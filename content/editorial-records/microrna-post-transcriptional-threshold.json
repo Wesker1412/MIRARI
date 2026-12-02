@@ -1,0 +1,125 @@
+{
+  "articleId": "art-microrna-threshold-dynamics",
+  "slug": "microrna-post-transcriptional-threshold",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-12-01T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-lee-1993-cell",
+        "citation": "Lee, R. C., Feinbaum, R. L., & Ambros, V. (1993). \"The C. elegans heterochronic gene lin-4 encodes small RNAs with antisense complementarity to lin-14.\" Cell, 75(5), 843–854.",
+        "doi": "10.1016/0092-8674(93)90529-Y",
+        "peerReviewStatus": "已完成同行評審 (Cell Vol. 75, 1993 里程碑原創論文，2024 年諾貝爾生理學或醫學獎核心奠基文獻)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Rosalind C. Lee (Harvard University / Dartmouth Medical School, Victor Ambros Lab)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cell 75(5), 843–854 (1993), DOI: 10.1016/0092-8674(93)90529-Y：Lee、Feinbaum 與 Ambros 證實秀麗隱桿線蟲異時性基因 lin-4 不編碼蛋白質，而是轉錄出約 22 nt 與 61 nt 兩段小分子 RNA，並與 lin-14 mRNA 3' UTR 具反義互補序列。"
+        },
+        "verifiedClaims": [
+          "lin-4 基因座不具傳統蛋白質開放閱讀框，而是產生約 22 個與 61 個核苷酸的非編碼小分子 RNA",
+          "lin-4 小 RNA 序列與 lin-14 靶基因 mRNA 之 3' 非轉譯區重複元件呈反義鹼基互補"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "microRNA 裝載進 Argonaute/RISC 複合物後透過 5' 種子區配對靶 mRNA 3' UTR，同時介導翻譯抑制與 mRNA 去穩定降解",
+            "Victor Ambros 與 Gary Ruvkun 因發現 microRNA 及其轉錄後基因調控角色獲頒 2024 年諾貝爾生理學或醫學獎"
+          ],
+          "empiricalFindings": [
+            "1993 年線蟲 lin-4/lin-14 遺傳與分子實驗確立非編碼小 RNA 在轉錄後負向調控發育時序蛋白質產量"
+          ],
+          "hypothesesAndModels": [
+            "文章中用於解釋海綿濾噪閥的單靶點質量作用雙向滴定常微分方程模型，是基於系統生物學理論對高親和力 miRNA–mRNA 化學計量交互作用之定量刻畫"
+          ]
+        }
+      },
+      {
+        "id": "ref-wightman-1993-cell",
+        "citation": "Wightman, B., Ha, I., & Ruvkun, G. (1993). \"Posttranscriptional regulation of the heterochronic gene lin-14 by lin-4 mediates temporal pattern formation in C. elegans.\" Cell, 75(5), 855–862.",
+        "doi": "10.1016/0092-8674(93)90530-4",
+        "peerReviewStatus": "已完成同行評審 (Cell Vol. 75, 1993 同期背靠背原創論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Bruce Wightman (Massachusetts General Hospital / Harvard Medical School, Gary Ruvkun Lab)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cell 75(5), 855–862 (1993), DOI: 10.1016/0092-8674(93)90530-4：Wightman、Ha 與 Ruvkun 證明線蟲由 L1 進入 L2 時，lin-14 的下調屬於轉錄後調控，且依賴其 3' UTR 上與 lin-4 互補的七個演化保守序列位點。"
+        },
+        "verifiedClaims": [
+          "lin-4 對 lin-14 的抑制發生在 mRNA 轉錄完成之後的轉錄後階段，且直接取決於 lin-14 3' UTR 的互補結合元件",
+          "破壞 lin-14 3' UTR 的互補位點會導致異時性發育缺陷，證明 3' UTR 序列為順式調控核心"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "3' UTR 多個結合位點可提供協同沉默效應，強化發育轉折點的開關銳利度"
+          ],
+          "empiricalFindings": [
+            "線蟲 L1 至 L2 發育切換期間 LIN-14 蛋白濃度急劇下降而 lin-14 mRNA 未等比例消失"
+          ],
+          "hypothesesAndModels": [
+            "跨轉錄本共用有限 miRNA 池所衍生之 ceRNA 競爭假說在生理真實濃度下的影響強度，仍視特定細胞內靶點總豐度與結合親和力分布而定"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{dM}{dt} = k_M(t) - \\gamma_M M - k_{\\text{on}} M R + k_{\\text{off}} C",
+        "unitConsistency": "左側 dM/dt 因次為 [nM/min]；轉錄速率 k_M 為 [nM/min]，γ_M M、k_off C 為 [min^-1 · nM] = [nM/min]，結合項 k_on M R 為 [nM^-1·min^-1 · nM · nM] = [nM/min]，全式因次嚴格一致",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{dR}{dt} = k_R - \\gamma_R R - k_{\\text{on}} M R + (k_{\\text{off}} + \\beta \\gamma_C) C",
+        "unitConsistency": "dR/dt 與右側 k_R、γ_R R、k_on M R、(k_off + β γ_C) C 皆具 [nM/min] 濃度變率因次，再循環比例 β ∈ [0, 1] 為無因次量",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{dC}{dt} = k_{\\text{on}} M R - (k_{\\text{off}} + \\gamma_C) C, \\qquad \\frac{dP}{dt} = k_P M - \\gamma_P P",
+        "unitConsistency": "複合物變率 [nM/min] 與蛋白變率 [nM/min] 之各速率常數 γ_C, k_P, γ_P 因次皆為 [min^-1]，完全自洽",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "四維質量作用定律雙向分子滴定常微分方程組（自由靶 mRNA M、自由 miRNA-RISC R、複合物 C 與目標蛋白 P，同步對照無調控 M_ctrl 與 P_ctrl）",
+      "numericalMethod": "固定步長 Δt = 0.25 min 之四階龍格－庫塔法（RK4）時間推進與二次方程式精確穩態劑量－反應解析解",
+      "dynamicBehaviorVerified": "在 k_R = 0.90、β = 0.25 條件下，理論閾值 k_M* = 1.20 nM/min 精確分隔亞閾值靜默區與超敏線性放大區；開啟隨機漏轉錄突波時，亞閾值模式對 P_ctrl 突波抑制率逾 90% 以上，調低 k_on 至 0.10 則清晰退化為圓滑軟開關",
+      "modelAssumptionsAndLimits": "明確標註為單靶點均勻混合反應槽簡化模型，固定降解與再循環參數，未涵蓋多靶點 ceRNA 競爭網路、RISC 裝載飽和及胞內空間區室效應"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "細胞核轉錄雜訊問題與 1993 年線蟲 lin-4/lin-14 雙篇突破 -> RISC 與 3' UTR 雙重轉錄後機制 -> 河道海綿類比與雙向滴定 ODE 推導 -> MicroRnaThresholdSimulator 實時濾噪與閾值翻轉對照 -> 線蟲發育時鐘與 ceRNA 系統生物學視野",
+    "technicalTermsDemystified": [
+      {
+        "term": "轉錄因子 (Transcription Factor)",
+        "intuitiveExplanation": "像站在 DNA 啟動子大門口的工廠廠長，決定哪些基因藍圖可以影印成信使 RNA"
+      },
+      {
+        "term": "RISC 複合物與種子區",
+        "intuitiveExplanation": "以 Argonaute 蛋白為核心的分子剪刀兼剎車鉗，靠 miRNA 前端的 2–8 號核苷酸條碼（種子區）像魔鬼氈一樣鎖定目標 mRNA 的 3' UTR"
+      },
+      {
+        "term": "分子滴定與閾值－線性開關",
+        "intuitiveExplanation": "如擺在河道上的乾海綿，上游轉錄水量未滿前幾乎截留所有水滴使蛋白輸出為零，一旦海綿吸飽後多餘 mRNA 便瞬間潰堤大量翻譯"
+      },
+      {
+        "term": "競爭性內源 RNA (ceRNA)",
+        "intuitiveExplanation": "其他帶有相同 miRNA 結合位點的 RNA 轉錄本會搶先吸乾有限的 miRNA 海綿池，進而間接釋放原本被壓抑的目標 mRNA"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "如果細胞只靠轉錄起點調控基因，偶爾熱擾動漏印出的 mRNA 就會被核糖體放大成雜訊蛋白；僅 22 個核苷酸的微 RNA 究竟如何築起一座既能把背景雜訊徹底消音、又能瞬間翻轉細胞發育命運的閾值閥？",
+    "interactiveRole": "MicroRnaThresholdSimulator 同步呈現穩態閾值劑量－反應曲線（對照線性無調控組與自由 miRNA 耗竭）及四階龍格－庫塔實時時間演化，並透過可控漏轉錄突波直接對比亞閾值濾噪威力"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分 1993 年 Lee 等人與 Wightman 等人各自證實的分子事實（非編碼小 RNA 序列互補 vs 3' UTR 依賴之轉錄後蛋白下調）與後續系統生物學建立的定量滴定模型",
+    "修正僅將 microRNA 視為固定百分比衰減器的常見簡化誤解，突顯共降解消耗（β < 1）產生閾值－線性非線性開關的關鍵條件",
+    "在模擬器註明單靶點均勻混合模型尚未涵蓋多結合位點協同與 RISC 裝載飽和限制"
+  ],
+  "unconfirmedLimits": [
+    "在真實哺乳動物細胞中，不同 miRNA 的催化再循環比例 β 與多靶點競爭（ceRNA 串擾）在生理低拷貝數條件下的實際影響強度仍具高度細胞類型特異性",
+    "翻譯抑制與去腺苷酸化 mRNA 降解兩者在時間軸上的因果先後權重在不同物種與發育時期仍有細部機制差異"
+  ]
+}

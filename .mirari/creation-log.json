@@ -1,5 +1,5 @@
 {
-  "lastRunTimestamp": "2026-11-27T09:00:00.000Z",
+  "lastRunTimestamp": "2026-12-01T09:00:00.000Z",
   "scheduledCron": "0 9 * * *",
   "timezone": "Asia/Taipei (UTC+8)",
   "creationModel": "gemini-2.5-pro",
@@ -1398,6 +1398,179 @@
             "Dean, C. R., et al. (2013). \"Hofstadter's butterfly and the fractal quantum Hall effect in moiré superlattices.\" Nature, 497(7451), 598–602. doi:10.1038/nature12186"
           ],
           "editorialRecordPath": "content/editorial-records/hofstadter-butterfly-fractal-spectrum.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261128-0900",
+      "timestamp": "2026-11-28T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-rfdiffusion-protein-design",
+          "slug": "rfdiffusion-de-novo-protein-design",
+          "title": "RFdiffusion 蛋白質從頭設計：從自然界億年演化的抽樣中解放結構空間",
+          "interactiveComponent": "ProteinRfdiffusionSimulator",
+          "status": "published",
+          "sources": [
+            "Watson, J. L., et al. (2023). \"De novo design of protein structure and function with RFdiffusion.\" Nature, 620(7976), 1089–1100. doi:10.1038/s41586-023-06415-8"
+          ],
+          "editorialRecordPath": "content/editorial-records/rfdiffusion-de-novo-protein-design.json"
+        },
+        {
+          "id": "art-karman-vortex-street",
+          "slug": "karman-vortex-street-strouhal",
+          "title": "卡門渦街與斯特勞哈爾數：為何旗幟會飄揚、電線會在強風裡嗚鳴？",
+          "interactiveComponent": "KarmanVortexSimulator",
+          "status": "published",
+          "sources": [
+            "Williamson, C. H. K. (1996). \"Vortex Dynamics in the Cylinder Wake.\" Annual Review of Fluid Mechanics, 28, 477–539. doi:10.1146/annurev.fl.28.010196.002401"
+          ],
+          "editorialRecordPath": "content/editorial-records/karman-vortex-street-strouhal.json"
+        },
+        {
+          "id": "art-thermoelectric-zt",
+          "slug": "thermoelectric-seebeck-peltier-pg-ec",
+          "title": "塞貝克與佩爾蒂埃熱電效應：為何「聲子玻璃－電子晶體」是熱電轉換效率 ZT 的聖杯？",
+          "interactiveComponent": "ThermoelectricZTSimulator",
+          "status": "published",
+          "sources": [
+            "Snyder, G. J., & Toberer, E. S. (2008). \"Complex thermoelectric materials.\" Nature Materials, 7(2), 105–114. doi:10.1038/nmat2090"
+          ],
+          "editorialRecordPath": "content/editorial-records/thermoelectric-seebeck-peltier-pg-ec.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261129-0900",
+      "timestamp": "2026-11-29T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-nif-inertial-ignition",
+          "slug": "nif-inertial-fusion-target-gain-ignition",
+          "title": "把恆星心臟壓進兩毫米胡椒粒：NIF 實現目標能量增益 G > 1 的核融合點火突破",
+          "interactiveComponent": "InertialFusionIgnitionSimulator",
+          "status": "published",
+          "sources": [
+            "Abu-Shawareb, H., et al. (2024). \"Achievement of Target Gain Larger than Unity in an Inertial Fusion Experiment.\" Physical Review Letters, 132(6), 065102. doi:10.1103/PhysRevLett.132.065102"
+          ],
+          "editorialRecordPath": "content/editorial-records/nif-inertial-fusion-target-gain-ignition.json"
+        },
+        {
+          "id": "art-mcmc-metropolis-hastings",
+          "slug": "mcmc-metropolis-hastings-bayesian-sampling",
+          "title": "只靠一根盲杖探索百維山脈：馬可夫鏈蒙地卡羅與 Metropolis–Hastings 採樣法",
+          "interactiveComponent": "McmcSamplingSimulator",
+          "status": "published",
+          "sources": [
+            "Metropolis, N., et al. (1953). \"Equation of State Calculations by Fast Computing Machines.\" J. Chem. Phys., 21(6), 1087–1092. doi:10.1063/1.1699114",
+            "Hastings, W. K. (1970). \"Monte Carlo sampling methods using Markov chains and their applications.\" Biometrika, 57(1), 97–109. doi:10.1093/biomet/57.1.97"
+          ],
+          "editorialRecordPath": "content/editorial-records/mcmc-metropolis-hastings-bayesian-sampling.json"
+        },
+        {
+          "id": "art-faraday-parametric-waves",
+          "slug": "faraday-waves-parametric-instability",
+          "title": "垂直搖晃為何會長出星形波紋？法拉第波與馬蒂厄參數共振的幾何奇蹟",
+          "interactiveComponent": "FaradayWaveSimulator",
+          "status": "published",
+          "sources": [
+            "Faraday, M. (1831). \"On a peculiar class of Acoustical Figures; and on certain Forms assumed by groups of particles upon vibrating elastic Surfaces.\" Phil. Trans. R. Soc. Lond., 121, 299–340.",
+            "Benjamin, T. B., & Ursell, F. (1954). \"The stability of the plane free surface of a liquid in vertical periodic motion.\" Proc. R. Soc. Lond. A, 225(1163), 505–515. doi:10.1098/rspa.1954.0218"
+          ],
+          "editorialRecordPath": "content/editorial-records/faraday-waves-parametric-instability.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261130-0900",
+      "timestamp": "2026-11-30T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-katrin-neutrino-mass",
+          "slug": "katrin-neutrino-mass-tritium-endpoint",
+          "title": "KATRIN 將微中子質量上限壓縮至 0.45 eV：為何這顆「幾乎沒有重量」的幽靈粒子竟讓宇宙學大傷腦筋？",
+          "interactiveComponent": "KatrinNeutrinoMassSimulator",
+          "status": "published",
+          "sources": [
+            "KATRIN Collaboration (Aker, M., et al.) (2025). \"Direct neutrino-mass measurement based on 259 days of KATRIN data.\" Science, 388(6743), 180–185. doi:10.1126/science.adq9592"
+          ],
+          "editorialRecordPath": "content/editorial-records/katrin-neutrino-mass-tritium-endpoint.json"
+        },
+        {
+          "id": "art-gibbs-fourier-overshoot",
+          "slug": "gibbs-phenomenon-fourier-overshoot",
+          "title": "吉布斯現象：為何用再多平滑正弦波也消不掉方波邊緣那 9% 的頑固尖角過衝？",
+          "interactiveComponent": "GibbsFourierSimulator",
+          "status": "published",
+          "sources": [
+            "Hewitt, E., & Hewitt, R. E. (1979). \"The Gibbs-Wilbraham phenomenon: An episode in Fourier analysis.\" Archive for History of Exact Sciences, 21(2), 129–160. doi:10.1007/BF00330404"
+          ],
+          "editorialRecordPath": "content/editorial-records/gibbs-phenomenon-fourier-overshoot.json"
+        },
+        {
+          "id": "art-donnan-osmosis",
+          "slug": "donnan-equilibrium-cellular-osmosis",
+          "title": "唐南膜平衡（Donnan Equilibrium）：為什麼細胞裡面裝滿大分子蛋白質卻不會輕易因滲透壓漲破？",
+          "interactiveComponent": "DonnanOsmosisSimulator",
+          "status": "published",
+          "sources": [
+            "Donnan, F. G. (1911). \"Theorie der Membrangleichgewichte und Membranpotentiale bei Vorhandensein von nicht dialysierenden Elektrolyten.\" Z. Elektrochem., 17(14), 572–581. doi:10.1002/bbpc.19110171405"
+          ],
+          "editorialRecordPath": "content/editorial-records/donnan-equilibrium-cellular-osmosis.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261201-0900",
+      "timestamp": "2026-12-01T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-microrna-threshold-dynamics",
+          "slug": "microrna-post-transcriptional-threshold",
+          "title": "基因體裡的隱形音量旋鈕：從線蟲 lin-4 到諾貝爾獎的微 RNA 轉錄後調控定量動力學",
+          "interactiveComponent": "MicroRnaThresholdSimulator",
+          "status": "published",
+          "sources": [
+            "Lee, R. C., Feinbaum, R. L., & Ambros, V. (1993). \"The C. elegans heterochronic gene lin-4 encodes small RNAs with antisense complementarity to lin-14.\" Cell, 75(5), 843–854. doi:10.1016/0092-8674(93)90529-Y",
+            "Wightman, B., Ha, I., & Ruvkun, G. (1993). \"Posttranscriptional regulation of the heterochronic gene lin-14 by lin-4 mediates temporal pattern formation in C. elegans.\" Cell, 75(5), 855–862. doi:10.1016/0092-8674(93)90530-4"
+          ],
+          "editorialRecordPath": "content/editorial-records/microrna-post-transcriptional-threshold.json"
+        },
+        {
+          "id": "art-laser-doppler-cooling",
+          "slug": "laser-doppler-cooling-optical-molasses",
+          "title": "雷射都卜勒冷卻與光學黏膠：光子動量如何把原子「撞冷」到微克氏溫標？",
+          "interactiveComponent": "DopplerCoolingSimulator",
+          "status": "published",
+          "sources": [
+            "Hänsch, T. W., & Schawlow, A. L. (1975). \"Cooling of gases by laser radiation.\" Optics Communications, 13(1), 68–69. doi:10.1016/0030-4018(75)90159-5",
+            "Chu, S., et al. (1985). \"Three-dimensional viscous confinement and cooling of atoms by resonance radiation pressure.\" Physical Review Letters, 55(1), 48–51. doi:10.1103/PhysRevLett.55.48"
+          ],
+          "editorialRecordPath": "content/editorial-records/laser-doppler-cooling-optical-molasses.json"
+        },
+        {
+          "id": "art-fput-recurrence",
+          "slug": "fput-paradox-nonlinear-recurrence",
+          "title": "費米－烏拉姆－帕斯塔－清戈悖論（FPUT）：為何非線性彈簧鏈拒絕走向熱平衡？",
+          "interactiveComponent": "FputRecurrenceSimulator",
+          "status": "published",
+          "sources": [
+            "Fermi, E., Pasta, J., Ulam, S., & Tsingou, M. (1955). \"Studies of Nonlinear Problems.\" Los Alamos Report LA-1940.",
+            "Dauxois, T. (2008). \"Fermi, Pasta, Ulam, and a mysterious lady.\" Physics Today, 61(1), 55–57. doi:10.1063/1.2835154"
+          ],
+          "editorialRecordPath": "content/editorial-records/fput-paradox-nonlinear-recurrence.json"
         }
       ]
     }

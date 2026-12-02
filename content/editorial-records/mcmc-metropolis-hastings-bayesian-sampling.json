@@ -1,0 +1,117 @@
+{
+  "articleId": "art-mcmc-metropolis-hastings",
+  "slug": "mcmc-metropolis-hastings-bayesian-sampling",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-29T08:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-metropolis-1953-jcp",
+        "citation": "Metropolis, N., Rosenbluth, A. W., Rosenbluth, M. N., Teller, A. H., & Teller, E. (1953). \"Equation of State Calculations by Fast Computing Machines.\" The Journal of Chemical Physics, 21(6), 1087–1092.",
+        "doi": "10.1063/1.1699114",
+        "peerReviewStatus": "已完成同行評審 (The Journal of Chemical Physics Vol. 21, 1953 奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Nicholas Metropolis (Los Alamos Scientific Laboratory)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 J. Chem. Phys. 21(6), 1087–1092 (1953), DOI: 10.1063/1.1699114：於 MANIAC 電腦提出對稱提案分佈之重要性採樣馬可夫鏈方法計算高維組態空間狀態積分，無須計算正規化配分函數。"
+        },
+        "verifiedClaims": [
+          "透過滿足遍歷性與細緻平衡的馬可夫鏈轉移，可直接採樣目標玻爾茲曼／後驗分佈而無須求解高維配分函數積分 Z",
+          "對稱隨機提議下僅依據新舊能量差或機率比即可計算接受機率"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "細緻平衡條件 π(θ) T(θ→θ') = π(θ') T(θ'→θ) 足以保證目標分佈 π 為馬可夫鏈之不變平穩分佈",
+            "d 維均勻網格積分計算量隨維度呈 M^d 指數爆炸（維度災難）"
+          ],
+          "empiricalFindings": [],
+          "hypothesesAndModels": [
+            "有限步長模擬仍存在初始暫態記憶（預燒期）與連續樣本自相關，需以收斂診斷評估有效樣本數"
+          ]
+        }
+      },
+      {
+        "id": "ref-hastings-1970-biometrika",
+        "citation": "Hastings, W. K. (1970). \"Monte Carlo sampling methods using Markov chains and their applications.\" Biometrika, 57(1), 97–109.",
+        "doi": "10.1093/biomet/57.1.97",
+        "peerReviewStatus": "已完成同行評審 (Biometrika Vol. 57, 1970 奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "W. K. Hastings (University of Toronto)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Biometrika 57(1), 97–109 (1970), DOI: 10.1093/biomet/57.1.97：將 1953 年 Metropolis 演算法推廣至一般非對稱建議分佈 q(θ'|θ)，加入 Hastings 比值修正項 q(θ|θ') / q(θ'|θ) 以維持細緻平衡，並建立統計推論與抽樣變異數分析。"
+        },
+        "verifiedClaims": [
+          "加入建議分佈比值 q(θ|θ*)/q(θ*|θ) 修正後，即使採用非對稱建議分佈仍能嚴格滿足細緻平衡",
+          "拒絕提案時必須保留並重複記錄當前狀態座標，否則會破壞目標平穩分佈"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "Metropolis–Hastings 接受機率 α = min(1, [π(θ*) q(θ|θ*)] / [π(θ) q(θ*|θ)]) 精確消去未知正規化常數"
+          ],
+          "empiricalFindings": [],
+          "hypothesesAndModels": [
+            "Roberts et al. (1997) 針對高維各向同性高斯目標推導出最佳漸近接受率約 23.4%（二維等目標實務常落在 23%–45% 區間）"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "P(\\boldsymbol{\\theta} \\mid D) = \\frac{P(D \\mid \\boldsymbol{\\theta})\\, P(\\boldsymbol{\\theta})}{Z}, \\qquad Z = \\int P(D \\mid \\boldsymbol{\\theta})\\, P(\\boldsymbol{\\theta}) \\, d^d\\boldsymbol{\\theta}",
+        "unitConsistency": "假設參數 θ 具單位 [θ]，機率密度 P(θ|D) 單位為 [θ⁻ᵈ]，積分微元 dᵈθ 單位為 [θᵈ]，積分子 Z 與總機率無因次且兩側自洽",
+        "verified": true
+      },
+      {
+        "formula": "\\pi(\\boldsymbol{\\theta})\\, T(\\boldsymbol{\\theta} \\to \\boldsymbol{\\theta}') = \\pi(\\boldsymbol{\\theta}')\\, T(\\boldsymbol{\\theta}' \\to \\boldsymbol{\\theta})",
+        "unitConsistency": "兩側皆為機率密度乘以轉移機率密度，在連續空間同為 [θ⁻²ᵈ]，量綱嚴格相等",
+        "verified": true
+      },
+      {
+        "formula": "\\alpha(\\boldsymbol{\\theta}^{(t)} \\to \\boldsymbol{\\theta}^*) = \\min\\left(1, \\, \\frac{\\tilde{\\pi}(\\boldsymbol{\\theta}^*)\\, q(\\boldsymbol{\\theta}^{(t)} \\mid \\boldsymbol{\\theta}^*)}{\\tilde{\\pi}(\\boldsymbol{\\theta}^{(t)})\\, q(\\boldsymbol{\\theta}^* \\mid \\boldsymbol{\\theta}^{(t)})} \\right)",
+        "unitConsistency": "分子分母同為機率密度乘積，且未知常數 Z 在 π = π̃ / Z 相除下嚴格消去，整體為 [0, 1] 無因次機率",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "二維彎曲香蕉形（Rosenbrock 變形）與雙峰隔離高斯混合對數後驗密度，搭配對稱高斯隨機漫步建議核 θ* = θ + σ_prop N(0, I₂) 與 Metropolis–Hastings 接受準則",
+      "numericalMethod": "使用確定性 Mulberry32 偽隨機數生成器與 Box-Muller 高斯轉換執行完整序列鏈採樣，並以 lag-1 自相關估算有效樣本數 ESS，同步繪製二維等高線熱圖、預燒期／平穩期軌跡、雙軸邊際直方圖、Trace Plot 與維度災難對數對照條圖",
+      "dynamicBehaviorVerified": "σ_prop = 0.06 時接受率 >90% 但路徑黏滯且 ESS 極低；σ_prop = 2.40 時接受率驟降且 Trace Plot 出現大量平坦罰站階梯；σ_prop = 0.55 接受率落於 23%–45% 黃金區且邊際直方圖迅速收斂，預燒期軌跡清楚展現從邊陲離群點爬向主山脊的過程",
+      "modelAssumptionsAndLimits": "採用固定各向同性高斯隨機漫步建議分佈，未納入梯度導引（HMC/NUTS）或平行回火跨峰採樣機制"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "高維網格 20^d 維度災難與配分函數 Z 瓶頸 -> 細緻平衡與馬可夫鏈設計思想 -> Metropolis–Hastings 消去 Z 與預燒期概念 -> McmcSamplingSimulator 調步長親測接受率與 ESS -> 隨機漫步極限與 HMC/平行回火演進",
+    "technicalTermsDemystified": [
+      {
+        "term": "維度災難（Curse of Dimensionality）",
+        "intuitiveExplanation": "維度一多，空間體積呈指數級空洞化，均勻撒網就像灑遍整座太平洋去找一條十公尺長的鰻魚，絕大多數格子全空無一物"
+      },
+      {
+        "term": "細緻平衡（Detailed Balance）",
+        "intuitiveExplanation": "兩座山頭之間的人口進出守恆律：大城人口是小鎮十倍，只要規定大城搬去小鎮的機率只有反方向的十分之一，兩地人口比例就能永遠穩定不變"
+      },
+      {
+        "term": "預燒期（Burn-in）",
+        "intuitiveExplanation": "空降到偏遠山腳下的探險者一開始往山頂爬的那段路程，因為還記得起點位置而不代表整體地形分布，必須在統計前先切掉捨棄"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "當連機率分佈的總分母都因為維度災難而算不出來時，一根盲眼的隨機漫步者憑什麼能準確畫出高維山脈的輪廓？",
+    "interactiveRole": "McmcSamplingSimulator 在彎曲香蕉與雙峰地形上即時執行真實 MH 採樣，讓讀者親眼見證高接受率卻慢爬、低接受率卻罰站，以及 23%–45% 黃金步長如何拉高有效樣本數與收斂出邊際直方圖"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格核實 1953 年原論文為五位作者（Metropolis, Rosenbluth, Rosenbluth, Teller, Teller）發表於 J. Chem. Phys.，1970 年 Hastings 發表於 Biometrika",
+    "明確區分二維高接受區間與高維高斯漸近理論值 23.4%（Roberts et al., 1997）的適用條件，避免把 23.4% 過度簡化為所有維度的唯一硬指標",
+    "強調提案遭拒時必須重複記錄當前狀態而非忽略跳過，確保模擬器與正文教學一致守住細緻平衡"
+  ],
+  "unconfirmedLimits": [
+    "當雙峰分佈之間存在寬廣極低機率海峽時，單一局部高斯隨機漫步在有限步數內可能受困於單一模態而未能達成跨峰遍歷",
+    "高維極度各向異性狹谷問題須依賴梯度資訊（HMC）或適應性協方差調校才能避免 O(d²) 擴散瓶頸"
+  ]
+}

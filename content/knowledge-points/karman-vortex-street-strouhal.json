@@ -1,0 +1,77 @@
+{
+  "articleId": "art-karman-vortex-street",
+  "slug": "karman-vortex-street-strouhal",
+  "title": "卡門渦街與斯特勞哈爾數：為何旗幟會飄揚、電線會在強風裡嗚鳴？",
+  "knowledgePoints": [
+    {
+      "id": "kp-karman-reynolds-foppl",
+      "label": "雷諾數與定常 Föppl 雙渦",
+      "suggestedQuestion": "風吹過圓柱時，背後的流體在低速與中速分別長成什麼樣子？",
+      "keywords": [
+        "雷諾數",
+        "貼附蠕流",
+        "Föppl雙渦",
+        "邊界層分離",
+        "對稱尾跡"
+      ],
+      "plainExplanation": "雷諾數 Re = UD/ν 衡量慣性力與黏滯力的比值。當 Re < 5 時流體緊貼圓柱平順繞過（蠕流）；當 Re 介於約 5 至 47 之間時，圓柱背面會分離出一對左右鏡像對稱、安靜打轉的定常 Föppl 回流雙渦，上下壓力依舊彼此抵銷。",
+      "anchorSentenceId": "sent-6534f125"
+    },
+    {
+      "id": "kp-karman-hopf-bifurcation",
+      "label": "Re ≈ 47 霍普夫分岔與卡門渦街",
+      "suggestedQuestion": "既然風跟電線都是完全左右對稱的，為什麼雷諾數一超過 47 就會自己開始左右擺動甩出渦旋？",
+      "keywords": [
+        "霍普夫分岔",
+        "卡門渦街",
+        "對稱破缺",
+        "極限環",
+        "交替剝離"
+      ],
+      "plainExplanation": "在臨界雷諾數 Re_c ≈ 47 處，原本對稱的定常雙渦失去線性穩定性並發生超臨界霍普夫分岔。微小的流場擾動被放大後，兩側剪切層開始輪流把對側拉斷剪下，形成上下交替剝離且週期穩定的卡門渦街。",
+      "anchorSentenceId": "sent-98e6040d"
+    },
+    {
+      "id": "kp-karman-strouhal-aeolian",
+      "label": "斯特勞哈爾數 St 與風鳴聲頻率",
+      "suggestedQuestion": "強風吹過電線發出的「嗚嗚」音高是由什麼物理公式決定的？",
+      "keywords": [
+        "斯特勞哈爾數",
+        "風鳴聲",
+        "Aeolian Tone",
+        "剝離頻率",
+        "Strouhal"
+      ],
+      "plainExplanation": "無因次斯特勞哈爾數 St = fD/U 就像圓柱繞流的普適節拍器，在廣泛亞臨界區間穩定於 St ≈ 0.20 附近。因此渦旋剝離頻率 f ≈ 0.20 U/D 會隨風速 U 線性上升、隨電線直徑 D 縮小而變高，並以交替升力驅動電線與空氣振動發聲。",
+      "anchorSentenceId": "sent-8fe4e505"
+    },
+    {
+      "id": "kp-karman-stability-ratio",
+      "label": "渦街錯列幾何穩定比 h/l ≈ 0.281",
+      "suggestedQuestion": "為什麼卡門渦街裡的兩排旋渦總是錯開排列，而且前後左右距離似乎維持固定比例？",
+      "keywords": [
+        "h/l ≈ 0.281",
+        "點渦穩定性",
+        "錯列排列",
+        "勢流理論",
+        "馮卡門"
+      ],
+      "plainExplanation": "馮·卡門以勢流線性穩定性分析證明，兩排並排對齊的反向點渦列遇到任何微擾都會瞬間散架；唯有兩排彼此錯開半個波長、且橫向間距 h 與縱向間距 l 滿足 h/l = (1/π)arsinh(1) ≈ 0.281 時，陣列才能維持中性穩定。",
+      "anchorSentenceId": "sent-f46a5a29"
+    },
+    {
+      "id": "kp-karman-viv-3d-limits",
+      "label": "渦激振動鎖頻與三維展向失穩邊界",
+      "suggestedQuestion": "為什麼工廠高煙囪常要焊上螺旋鐵片？二維卡門渦街在多高的雷諾數會失效？",
+      "keywords": [
+        "渦激振動",
+        "鎖頻效應",
+        "螺旋擾流片",
+        "三維失穩",
+        "Williamson 1996"
+      ],
+      "plainExplanation": "當渦旋剝離頻率接近結構固有頻率時會引發破壞性的渦激振動鎖頻，煙囪外壁加裝螺旋擾流片可打亂沿軸向的同步剝離。此外，依據 Williamson (1996) 圖譜，純二維整齊渦街在 Re ≈ 180–190 以上就會出現三維 Mode A/B 失穩並逐漸步入三維湍流尾跡。",
+      "anchorSentenceId": "sent-c77664ad"
+    }
+  ]
+}

@@ -1991,6 +1991,78 @@
     ]
   },
   {
+    "articleId": "art-donnan-osmosis",
+    "slug": "donnan-equilibrium-cellular-osmosis",
+    "title": "唐南膜平衡（Donnan Equilibrium）：為什麼細胞裡面裝滿大分子蛋白質卻不會輕易因滲透壓漲破？",
+    "knowledgePoints": [
+      {
+        "id": "kp-donnan-impermeant-polyanion",
+        "label": "不可透帶電大分子與半透膜兩難",
+        "suggestedQuestion": "細胞內的大分子蛋白質明明穿不過細胞膜，為什麼會影響 Na⁺、K⁺ 和 Cl⁻ 這些小離子的分佈？",
+        "keywords": [
+          "唐南平衡",
+          "半透膜",
+          "電中性",
+          "不可透巨分子"
+        ],
+        "plainExplanation": "在生理酸鹼度下，細胞內的蛋白質與有機磷酸鹽大分子通常帶淨負電（z_P < 0）且體積過大無法穿過細胞膜。為了維持細胞內部宏觀電中性，這些負電巨分子必須吸引大量自由陽離子留駐胞內，同時透過建立內負外正的膜電位排斥可透陰離子 Cl⁻。",
+        "anchorSentenceId": "sent-99465227"
+      },
+      {
+        "id": "kp-donnan-ratio-and-potential",
+        "label": "唐南分配比 r 與被動唐南膜電位",
+        "suggestedQuestion": "「唐南分配比 r」和「唐南膜電位」是什麼？需要消耗細胞能量才能產生嗎？",
+        "keywords": [
+          "唐南分配比",
+          "電化學勢",
+          "唐南膜電位",
+          "能斯特平衡"
+        ],
+        "plainExplanation": "當可透正負離子達被動電化學勢平衡時，內外濃度滿足乘積定律 [K⁺]_i[Cl⁻]_i = [K⁺]_o[Cl⁻]_o，定義唐南比 r = [K⁺]_i/[K⁺]_o = [Cl⁻]_o/[Cl⁻]_i > 1。只要存在不可透負電荷，膜兩側就會自發湧現負值被動膜電位 V_Donnan = -(RT/F) ln r，完全不需額外耗能。",
+        "anchorSentenceId": "sent-22a5b1be"
+      },
+      {
+        "id": "kp-donnan-amgm-burst-theorem",
+        "label": "算術－幾何平均不等式導致 ΔΠ > 0 必爆定理",
+        "suggestedQuestion": "為什麼純粹被動的唐南平衡一定會讓細胞吸水漲破，沒辦法自己停下來？",
+        "keywords": [
+          "滲透壓",
+          "ΔΠ > 0",
+          "膠體滲透裂解",
+          "算術幾何平均"
+        ],
+        "plainExplanation": "依電中性與唐南乘積，胞內總滲透粒子數等於 √(X² + 4C_o²) + [P]_i。由算術－幾何平均不等式可知，只要不可透電荷 X > 0，√(X² + 4C_o²) 永遠嚴格大於外界總濃度 2C_o，使淨滲透壓 ΔΠ > 0 永遠存在，水會不斷湧入直到無壁動物細胞脹破。",
+        "anchorSentenceId": "sent-52b9bed2"
+      },
+      {
+        "id": "kp-donnan-pump-leak-steady-state",
+        "label": "Na⁺/K⁺-ATPase 驅動的幫浦－漏洩（Pump–Leak）穩態",
+        "suggestedQuestion": "既然熱力學說被動平衡必爆，活生生的動物細胞是靠什麼機制維持體積恆定的？",
+        "keywords": [
+          "Pump-Leak",
+          "Na+/K+-ATPase",
+          "Tosteson Hoffman",
+          "非平衡穩態"
+        ],
+        "plainExplanation": "Tosteson 與 Hoffman（1960）揭示活細胞依靠消耗 ATP 的 Na⁺/K⁺-ATPase 幫浦持續泵出 3 個 Na⁺、泵入 2 個 K⁺。這使外界 Na⁺ 宛如被擋在膜外的等效不可透陽離子，同時把靜止膜電位極化至約 -70 mV 並將大量 Cl⁻ 逐出胞外，精準將總滲透壓差拉回 ΔΠ = 0。",
+        "anchorSentenceId": "sent-fa3cfaaf"
+      },
+      {
+        "id": "kp-donnan-ischemia-cell-swelling",
+        "label": "缺氧耗竭 ATP 與細胞毒性水腫的物理本質",
+        "suggestedQuestion": "為什麼腦中風缺氧或加入抑制鈉鉀幫浦的藥物後，細胞會在短時間內迅速水腫破裂？",
+        "keywords": [
+          "細胞水腫",
+          "ATP 耗竭",
+          "Ouabain",
+          "熱力學平衡"
+        ],
+        "plainExplanation": "動物細胞的正常體積並非靜態熱力學平衡，而是持續耗能維持的非平衡穩態。一旦缺血缺氧耗盡 ATP 或遭毒毛旋花苷（Ouabain）阻斷幫浦，Na⁺ 與 Cl⁻ 便順梯度湧入胞內，細胞迅速退化回 1911 年唐南平衡的 ΔΠ > 0 狀態而劇烈吸水腫脹。",
+        "anchorSentenceId": "sent-98a6f6f0"
+      }
+    ]
+  },
+  {
     "articleId": "art-drosophila-connectome-flywire",
     "slug": "drosophila-whole-brain-connectome-flywire",
     "title": "五千萬個突觸繪就的果蠅全腦地圖：FlyWire 連結體揭示了什麼，又不能回答什麼？",
@@ -2194,6 +2266,79 @@
     ]
   },
   {
+    "articleId": "art-faraday-parametric-waves",
+    "slug": "faraday-waves-parametric-instability",
+    "title": "垂直搖晃為何會長出星形波紋？法拉第波與馬蒂厄參數共振的幾何奇蹟",
+    "knowledgePoints": [
+      {
+        "id": "kp-faraday-1831-subharmonic",
+        "label": "法拉第 1831 年發現與半頻率次諧波魔咒",
+        "suggestedQuestion": "上下搖晃水盤時，為什麼液面駐波的擺動頻率只有馬達震動頻率的一半？",
+        "keywords": [
+          "法拉第波",
+          "次諧波共振",
+          "對稱破缺",
+          "Michael Faraday"
+        ],
+        "plainExplanation": "法拉第於 1831 年發現，垂直震動平面液體會在超過臨界強度後自發長出對稱駐波格子，且液面波峰與波谷交換完成的週期恰好是驅動週期的兩倍（ω = Ω / 2），因為外部震動是在每個振盪半週期調變一次恢復力，如同盪鞦韆時每盪一趟蹲站兩次。",
+        "anchorSentenceId": "sent-4cf49fba"
+      },
+      {
+        "id": "kp-faraday-benjamin-ursell-mathieu",
+        "label": "班傑明－烏塞爾推導：有效重力脈動與馬蒂厄方程",
+        "suggestedQuestion": "水平面完全沒有外力去推，垂直晃動到底是如何透過數學機制放大表面波的？",
+        "keywords": [
+          "班傑明－烏塞爾",
+          "馬蒂厄方程",
+          "有效重力",
+          "參數共振",
+          "色散關係"
+        ],
+        "plainExplanation": "1954 年班傑明與烏塞爾證明，在隨容器一起上下加速的座標系裡，垂直震動會使有效重力 g_eff(t) = g - a₀ cos(Ωt) 隨時間脈動。將表面波模態展開後，每個波數的振幅恰好服從阻尼馬蒂厄方程，使平面波透過參數共振自我放大。",
+        "anchorSentenceId": "sent-3f15d257"
+      },
+      {
+        "id": "kp-faraday-mathieu-first-tongue",
+        "label": "第一不穩定舌區 p = 1 決定次諧波最先失穩",
+        "suggestedQuestion": "馬蒂厄方程明明有好多條不穩定舌區，為什麼水波永遠先挑 ω = Ω/2 那一條長出來？",
+        "keywords": [
+          "弗洛凱理論",
+          "馬蒂厄舌區",
+          "p = 1",
+          "同頻諧波"
+        ],
+        "plainExplanation": "透過弗洛凱單值矩陣分析可知，對應次諧波 ω = Ω/2 的第一舌區（p = 1）在參數空間中最寬闊且啟動門檻最低；對應同頻諧波 ω = Ω 的第二舌區（p = 4）不僅極窄，臨界加速度門檻也高得多，因此次諧波駐波總會搶先勝出。",
+        "anchorSentenceId": "sent-456a5526"
+      },
+      {
+        "id": "kp-faraday-viscous-threshold",
+        "label": "流體黏滯阻尼 γ 與臨界加速度閾值 a_c / g",
+        "suggestedQuestion": "為什麼輕輕搖晃咖啡杯時水面不會長出花紋，非要搖超過某個門檻才突然出現？",
+        "keywords": [
+          "黏滯阻尼",
+          "臨界閾值",
+          "弗洛凱乘子",
+          "甘油與水"
+        ],
+        "plainExplanation": "理想無黏滯液體只要有一丁點晃動就會在 p = 1 處長出波紋；真實流體的黏滯阻尼 γ 會把所有馬蒂厄不穩定舌尖向上抬離橫軸，只有當垂直加速度跨過臨界閾值 a_c / g（約正比於阻尼）使弗洛凱乘子超過 1 時，駐波才會瞬間湧現。",
+        "anchorSentenceId": "sent-ae8e3ad1"
+      },
+      {
+        "id": "kp-faraday-pattern-quasicrystal",
+        "label": "非線性模式選擇與雙頻 12 重準晶圖騰",
+        "suggestedQuestion": "條紋、正方形、六邊形甚至十二重準晶星形花紋，是如何從同一條馬蒂厄方程裡挑出來的？",
+        "keywords": [
+          "圖案形成",
+          "三波耦合",
+          "雙頻驅動",
+          "十二重準晶"
+        ],
+        "plainExplanation": "線性馬蒂厄方程只選定波長大小卻對所有方向一視同仁；真正決定空間對稱性的是波幅長大後的非線性多波耦合。不同黏滯度與層深會選出條紋、正方形或六邊形，若改用雙頻合成垂直振動（例如 4Ω 與 5Ω），三波共振更能在液盤上凍結出罕見的 12 重準晶星紋。",
+        "anchorSentenceId": "sent-01e61692"
+      }
+    ]
+  },
+  {
     "articleId": "art-feynman-path-integral",
     "slug": "feynman-path-integral-stationary-phase",
     "title": "費曼路徑積分：為何量子粒子「把所有可能路徑都走過一遍」卻恰好導出古典最小作用量？",
@@ -2267,6 +2412,78 @@
         ],
         "plainExplanation": "量子行為與古典行為的差別不是定律不同，而是作用量 S 與 ħ 的比值不同。電子在奈米尺度下的作用量變化與 ħ 相近，寬廣路徑皆能同相干涉展現波動性；宏觀棒球的 S 比 ħ 大上三十多個數量級，同相隧道窄到極限，因此看起來只有唯一的古典軌道存活。",
         "anchorSentenceId": "sent-8321fb49"
+      }
+    ]
+  },
+  {
+    "articleId": "art-fput-recurrence",
+    "slug": "fput-paradox-nonlinear-recurrence",
+    "title": "費米－烏拉姆－帕斯塔－清戈悖論（FPUT）：為何非線性彈簧鏈拒絕走向熱平衡？",
+    "knowledgePoints": [
+      {
+        "id": "kp-fput-equipartition-expectation",
+        "label": "線性簡正模獨立性與非線性熱化預期衝突",
+        "suggestedQuestion": "為什麼物理學家原本以為只要在彈簧鏈裡加入一點點非線性，能量就會迅速均分給所有振動模式？",
+        "keywords": [
+          "簡正模態",
+          "能量均分定理",
+          "非線性耦合",
+          "熱平衡"
+        ],
+        "plainExplanation": "純線性簡諧彈簧鏈的各階簡正模態彼此完全獨立、互不傳遞能量；按照傳統統計力學的遍歷假說與能量均分定理，一旦加入非線性耦合項，模態之間便會打開能量交換通道，使集中於單一初態模態的能量迅速擴散並平分到全部 N 個自由度。",
+        "anchorSentenceId": "sent-b3180d92"
+      },
+      {
+        "id": "kp-fput-mary-tsingou-maniac",
+        "label": "Mary Tsingou 在 MANIAC I 上的運算與名稱正名",
+        "suggestedQuestion": "為什麼近年物理界把原本的「FPU 問題」改稱為「FPUT 悖論」？T 代表的是誰？",
+        "keywords": [
+          "Mary Tsingou",
+          "MANIAC I",
+          "LA-1940",
+          "Thierry Dauxois"
+        ],
+        "plainExplanation": "1955 年洛斯阿拉莫斯報告 LA-1940 封面僅列出 Fermi、Pasta 與 Ulam 三位作者，但實際在 MANIAC I 真空管電腦上撰寫機器碼、執行數值積分並最早觀測到回歸異常的關鍵先驅是數學程式員 Mary Tsingou。2008 年 Thierry Dauxois 在《Physics Today》專文重新考證後，學界逐漸改以 FPUT 表彰她的核心貢獻。",
+        "anchorSentenceId": "sent-ead040ce"
+      },
+      {
+        "id": "kp-fput-recurrence-phenomenon",
+        "label": "α-FPUT 彈簧鏈超越 97% 的能量回歸奇蹟",
+        "suggestedQuestion": "FPUT 實驗在 MANIAC I 上究竟出現了什麼違反直覺的曲線，讓費米稱之為「微小的發現」？",
+        "keywords": [
+          "α-FPUT",
+          "FPUT 回歸",
+          "準週期運動",
+          "第一簡正模"
+        ],
+        "plainExplanation": "在 N=32 質點、α=0.25 的一維 α-FPUT 彈簧鏈從第一簡正模 k=1 出發後，能量確實先流向 k=2, 3, 4, 5 等低階模態，但高階模態始終未被均分；約在 t ≈ 10,160 的回歸時間點，高達 97%–98% 以上的總能量竟神奇地全數倒流回最初的 k=1 正弦波，完全拒絕熱化。",
+        "anchorSentenceId": "sent-8fcc7e8b"
+      },
+      {
+        "id": "kp-fput-kdv-soliton-explanation",
+        "label": "連續極限下 KdV 方程式與孤立子波包重逢機制",
+        "suggestedQuestion": "散開到多個模態的能量為什麼還找得到回家的路，在特定時刻精準重組成原本的正弦波？",
+        "keywords": [
+          "KdV 方程式",
+          "孤立子",
+          "Zabusky Kruskal",
+          "色散與非線性"
+        ],
+        "plainExplanation": "1965 年 Zabusky 與 Kruskal 證明 α-FPUT 鏈在長波連續極限下會化為可積的 Korteweg–de Vries（KdV）方程式，初始正弦波會分裂為數個彼此穿透不變形的「孤立子」；因不同振幅的孤立子波速不同，經過一段時間後會在週期結構中重新於同相位疊合，使系統週期性回歸初態。",
+        "anchorSentenceId": "sent-16593062"
+      },
+      {
+        "id": "kp-fput-kam-stochasticity-threshold",
+        "label": "KAM 不變環面與跨過隨機性門檻後的混沌熱化",
+        "suggestedQuestion": "難道非線性彈簧鏈永遠都不會走向熱平衡嗎？在什麼條件下它才會遵守能量均分定理？",
+        "keywords": [
+          "KAM 定理",
+          "隨機性門檻",
+          "混沌海",
+          "辛積分器"
+        ],
+        "plainExplanation": "依 KAM 定理，弱非線性與低能量下相空間中的準週期不變環面不會立刻瓦解，故能維持 FPUT 回歸；唯有當非線性耦合強度或初始能量跨越臨界「隨機性門檻」時，共振重疊才會撕裂不變環面使系統進入混沌海，讓 32 階模態能量真正均分至 1/32 的熱平衡極限。",
+        "anchorSentenceId": "sent-3e9b3acc"
       }
     ]
   },
@@ -2358,6 +2575,78 @@
         ],
         "plainExplanation": "目前還不行。GenCast 訓練與起報仍依賴物理模式結合全球觀測同化生成的 ERA5 再分析資料與初始化場；此外，神經網路權重沒有硬性寫入質量、總能量或角動量守恆定律，面對氣候變遷下突破歷史紀錄的分布外極端天氣與物理因果歸因仍存在開放挑戰。",
         "anchorSentenceId": "sent-cb7df5a7"
+      }
+    ]
+  },
+  {
+    "articleId": "art-gibbs-fourier-overshoot",
+    "slug": "gibbs-phenomenon-fourier-overshoot",
+    "title": "吉布斯現象：為何用再多平滑正弦波也消不掉方波邊緣那 9% 的頑固尖角過衝？",
+    "knowledgePoints": [
+      {
+        "id": "kp-gibbs-wilbraham-history",
+        "label": "1848 年威爾布拉漢比吉布斯早半世紀的發現",
+        "suggestedQuestion": "「吉布斯現象」真的是吉布斯第一個算出來的嗎？為什麼又叫吉布斯－威爾布拉漢現象？",
+        "keywords": [
+          "威爾布拉漢",
+          "吉布斯",
+          "邁克生",
+          "Hewitt 1979"
+        ],
+        "plainExplanation": "吉布斯在 1898–1899 年因釐清邁克生機械諧波分析機在方波邊緣的尖刺爭議而使該現象廣為人知。但 Hewitt 與 Hewitt（1979）的數學史考證證實，英國數學家亨利·威爾布拉漢早在 1848 年便已在論文中推導出完全相同的過衝尖峰與積分極限，比吉布斯整整早了 51 年。",
+        "anchorSentenceId": "sent-177932e7"
+      },
+      {
+        "id": "kp-gibbs-sine-integral-constant",
+        "label": "正弦積分 Si(π) 與 8.95% 過衝極限常數",
+        "suggestedQuestion": "方波邊緣那個怎麼壓也壓不掉的 9% 尖角高度，究竟是怎麼從數學式子裡算出來的？",
+        "keywords": [
+          "正弦積分",
+          "8.95%",
+          "Si(π)",
+          "部分和極值"
+        ],
+        "plainExplanation": "對對稱方波前 N 階傅立葉部分和求導數可知，第一個過衝尖峰出現在距離間斷點 π/(N+1) 處。當 N 趨近無窮大時，該點函數值的極限等於 (2/π)∫₀^π (sin t)/t dt ≈ 1.17898，減去階梯高度 1 再除以總跳變 Δ=2，即得永不消失的過衝常數 (1/π)Si(π) - 1/2 ≈ 0.08949（約 8.95%）。",
+        "anchorSentenceId": "sent-a3b60335"
+      },
+      {
+        "id": "kp-gibbs-l2-vs-uniform-convergence",
+        "label": "L² 能量收斂與一致收斂（L∞）之別",
+        "suggestedQuestion": "既然尖角永遠高出將近 9%，為什麼數學還說傅立葉級數會「收斂」回原本的方波？",
+        "keywords": [
+          "L² 收斂",
+          "一致收斂",
+          "逐點收斂",
+          "間斷點"
+        ],
+        "plainExplanation": "隨著諧波階數 N 增加，過衝尖峰的位置 π/(N+1) 不斷擠向間斷點、寬度縮成 1/N，因此尖峰所含的「面積與平方誤差能量」（L² 範數）確實趨近於零，間斷點外的每一固定位置也逐點收斂。但整條曲線上最壞點的最大誤差（一致收斂 L∞ 範數）永遠卡在約 8.95% 的跳變比例，無法歸零。",
+        "anchorSentenceId": "sent-ce461f04"
+      },
+      {
+        "id": "kp-gibbs-lanczos-sigma-factor",
+        "label": "藍措斯 σ 因子（Lanczos Sigma）抑制振鈴",
+        "suggestedQuestion": "在訊號處理實務中，該怎麼修正傅立葉部分和才能大幅壓低吉布斯過衝？",
+        "keywords": [
+          "藍措斯 σ 因子",
+          "sinc 權重",
+          "振鈴抑制",
+          "頻域窗函數"
+        ],
+        "plainExplanation": "藍措斯 σ 因子在每項高頻諧波上乘以衰減權重 sinc(k/(N+1)) = sin(πk/(N+1)) / (πk/(N+1))，在空間域等價於用一個寬度為 2π/(N+1) 的微小平滑滑動平均框進行捲積，能將吉布斯過衝從 8.95% 大幅壓低至約 1.18%，同時仍保有相當銳利的邊緣。",
+        "anchorSentenceId": "sent-0df93c2d"
+      },
+      {
+        "id": "kp-gibbs-fejer-cesaro-kernel",
+        "label": "費耶切薩羅平均的零過衝代價",
+        "suggestedQuestion": "有沒有辦法把那剩下的 1% 過衝也徹底歸零？代價是什麼？",
+        "keywords": [
+          "費耶平均",
+          "切薩羅平均",
+          "正核函數",
+          "邊緣模糊"
+        ],
+        "plainExplanation": "費耶切薩羅平均將前 N 項部分和再取算術平均，相當於對第 k 項乘以線性遞減權重 1 - k/(N+1)。由於其空間捲積核函數處處嚴格非負，合成波形絕不會超出原本方波的上下界，過衝徹底降為 0%；但代價是跳變邊緣的上升斜率會明顯變緩。",
+        "anchorSentenceId": "sent-6f890a89"
       }
     ]
   },
@@ -2826,6 +3115,155 @@
     ]
   },
   {
+    "articleId": "art-karman-vortex-street",
+    "slug": "karman-vortex-street-strouhal",
+    "title": "卡門渦街與斯特勞哈爾數：為何旗幟會飄揚、電線會在強風裡嗚鳴？",
+    "knowledgePoints": [
+      {
+        "id": "kp-karman-reynolds-foppl",
+        "label": "雷諾數與定常 Föppl 雙渦",
+        "suggestedQuestion": "風吹過圓柱時，背後的流體在低速與中速分別長成什麼樣子？",
+        "keywords": [
+          "雷諾數",
+          "貼附蠕流",
+          "Föppl雙渦",
+          "邊界層分離",
+          "對稱尾跡"
+        ],
+        "plainExplanation": "雷諾數 Re = UD/ν 衡量慣性力與黏滯力的比值。當 Re < 5 時流體緊貼圓柱平順繞過（蠕流）；當 Re 介於約 5 至 47 之間時，圓柱背面會分離出一對左右鏡像對稱、安靜打轉的定常 Föppl 回流雙渦，上下壓力依舊彼此抵銷。",
+        "anchorSentenceId": "sent-6534f125"
+      },
+      {
+        "id": "kp-karman-hopf-bifurcation",
+        "label": "Re ≈ 47 霍普夫分岔與卡門渦街",
+        "suggestedQuestion": "既然風跟電線都是完全左右對稱的，為什麼雷諾數一超過 47 就會自己開始左右擺動甩出渦旋？",
+        "keywords": [
+          "霍普夫分岔",
+          "卡門渦街",
+          "對稱破缺",
+          "極限環",
+          "交替剝離"
+        ],
+        "plainExplanation": "在臨界雷諾數 Re_c ≈ 47 處，原本對稱的定常雙渦失去線性穩定性並發生超臨界霍普夫分岔。微小的流場擾動被放大後，兩側剪切層開始輪流把對側拉斷剪下，形成上下交替剝離且週期穩定的卡門渦街。",
+        "anchorSentenceId": "sent-98e6040d"
+      },
+      {
+        "id": "kp-karman-strouhal-aeolian",
+        "label": "斯特勞哈爾數 St 與風鳴聲頻率",
+        "suggestedQuestion": "強風吹過電線發出的「嗚嗚」音高是由什麼物理公式決定的？",
+        "keywords": [
+          "斯特勞哈爾數",
+          "風鳴聲",
+          "Aeolian Tone",
+          "剝離頻率",
+          "Strouhal"
+        ],
+        "plainExplanation": "無因次斯特勞哈爾數 St = fD/U 就像圓柱繞流的普適節拍器，在廣泛亞臨界區間穩定於 St ≈ 0.20 附近。因此渦旋剝離頻率 f ≈ 0.20 U/D 會隨風速 U 線性上升、隨電線直徑 D 縮小而變高，並以交替升力驅動電線與空氣振動發聲。",
+        "anchorSentenceId": "sent-8fe4e505"
+      },
+      {
+        "id": "kp-karman-stability-ratio",
+        "label": "渦街錯列幾何穩定比 h/l ≈ 0.281",
+        "suggestedQuestion": "為什麼卡門渦街裡的兩排旋渦總是錯開排列，而且前後左右距離似乎維持固定比例？",
+        "keywords": [
+          "h/l ≈ 0.281",
+          "點渦穩定性",
+          "錯列排列",
+          "勢流理論",
+          "馮卡門"
+        ],
+        "plainExplanation": "馮·卡門以勢流線性穩定性分析證明，兩排並排對齊的反向點渦列遇到任何微擾都會瞬間散架；唯有兩排彼此錯開半個波長、且橫向間距 h 與縱向間距 l 滿足 h/l = (1/π)arsinh(1) ≈ 0.281 時，陣列才能維持中性穩定。",
+        "anchorSentenceId": "sent-f46a5a29"
+      },
+      {
+        "id": "kp-karman-viv-3d-limits",
+        "label": "渦激振動鎖頻與三維展向失穩邊界",
+        "suggestedQuestion": "為什麼工廠高煙囪常要焊上螺旋鐵片？二維卡門渦街在多高的雷諾數會失效？",
+        "keywords": [
+          "渦激振動",
+          "鎖頻效應",
+          "螺旋擾流片",
+          "三維失穩",
+          "Williamson 1996"
+        ],
+        "plainExplanation": "當渦旋剝離頻率接近結構固有頻率時會引發破壞性的渦激振動鎖頻，煙囪外壁加裝螺旋擾流片可打亂沿軸向的同步剝離。此外，依據 Williamson (1996) 圖譜，純二維整齊渦街在 Re ≈ 180–190 以上就會出現三維 Mode A/B 失穩並逐漸步入三維湍流尾跡。",
+        "anchorSentenceId": "sent-c77664ad"
+      }
+    ]
+  },
+  {
+    "articleId": "art-katrin-neutrino-mass",
+    "slug": "katrin-neutrino-mass-tritium-endpoint",
+    "title": "KATRIN 將微中子質量上限壓縮至 0.45 eV：為何這顆「幾乎沒有重量」的幽靈粒子竟讓宇宙學大傷腦筋？",
+    "knowledgePoints": [
+      {
+        "id": "kp-katrin-model-independent-kinematics",
+        "label": "不依賴宇宙學模型的直接運動學秤重",
+        "suggestedQuestion": "微中子震盪實驗和宇宙學都能推測微中子質量，為什麼還需要 KATRIN 做「直接運動學測量」？",
+        "keywords": [
+          "微中子震盪",
+          "絕對質量",
+          "運動學測量",
+          "模型獨立"
+        ],
+        "plainExplanation": "微中子震盪只能測出三個質量本徵態之間的平方質量差，測不出絕對體重；宇宙學總和推論則仰賴標準宇宙學模型假設，無微中子雙貝他衰變又假定微中子是馬約拉納粒子。KATRIN 單純利用愛因斯坦質能與動量守恆檢驗 β 衰變能量分配，完全不依賴微中子本性或任何宇宙學模型。",
+        "anchorSentenceId": "sent-07325b3c"
+      },
+      {
+        "id": "kp-katrin-tritium-endpoint-cutoff",
+        "label": "氚 18.57 keV β 衰變終點彎折與截斷",
+        "suggestedQuestion": "KATRIN 沒有直接抓微中子，它是怎麼從電子能量看出微中子重量的？",
+        "keywords": [
+          "氚 β 衰變",
+          "終點能量",
+          "Kurie 圖",
+          "相空間彎折"
+        ],
+        "plainExplanation": "氚（³H）β⁻ 衰變總釋放動能約 18.574 keV，由電子與電子反微中子瓜分。若微中子質量為零，電子最大動能可達完整的 E₀；若微中子具有有效質量 m_ν，電子最高動能就會被扣掉一段而提前截斷於 E₀ - m_ν c²，使能譜最後幾電子伏特向下彎折。",
+        "anchorSentenceId": "sent-5f16400b"
+      },
+      {
+        "id": "kp-katrin-mace-filter-spectrometer",
+        "label": "70 公尺 MAC-E 電磁延遲光譜儀",
+        "suggestedQuestion": "末端 30 eV 電子只佔總衰變的千億分之一，KATRIN 如何過濾掉前面海量低能雜訊電子？",
+        "keywords": [
+          "MAC-E filter",
+          "靜電延遲",
+          "絕熱準直",
+          "高通濾波"
+        ],
+        "plainExplanation": "KATRIN 的 MAC-E 光譜儀結合超導磁場準直與超高精度負高壓靜電延遲電位 qU：磁場先將斜向飛行的電子橫向動能轉為軸向動能，中央靜電橫桿再把能量低於 qU 的海量低能電子全部反彈阻擋，只讓最頂端接近終點的高能電子通過並進入偵測器。",
+        "anchorSentenceId": "sent-32ff92a4"
+      },
+      {
+        "id": "kp-katrin-2025-science-limit",
+        "label": "2025 年 259 天數據壓縮至 m_ν < 0.45 eV",
+        "suggestedQuestion": "KATRIN 在 2025 年《Science》發表的最新微中子質量上限是多少？代表找到微中子質量了嗎？",
+        "keywords": [
+          "Science 2025",
+          "0.45 eV",
+          "259 天",
+          "90% CL"
+        ],
+        "plainExplanation": "KATRIN 團隊分析 2019–2021 年共 259 天、3,600 萬顆終點電子後，測得最佳擬合有效質量平方為 m_ν² = -0.14 (+0.13/-0.15) eV²，確立了 90% 信心水準下 m_ν < 0.45 eV/c² 的最新實驗室上限。這代表尚未偵測到非零絕對質量，但將先前上限推進了將近兩倍。",
+        "anchorSentenceId": "sent-5d6d6b95"
+      },
+      {
+        "id": "kp-katrin-cosmology-tension-hierarchy",
+        "label": "與宇宙學總和上限的張力及質量排序未決",
+        "suggestedQuestion": "為什麼 0.45 eV 已經那麼小了，還會跟宇宙學觀測產生矛盾？KATRIN 能分辨正常與倒置排序嗎？",
+        "keywords": [
+          "DESI",
+          "宇宙學張力",
+          "質量排序",
+          "∑m_ν"
+        ],
+        "plainExplanation": "若單顆有效質量接近 0.45 eV，三代簡併總質量 ∑m_ν 將高達約 1.35 eV，遠高於 DESI 結合 CMB 在 ΛCDM 模型下給出的緊縮上限（約 0.07 eV 量級），迫使學界重新審視暗能量演化與系統誤差。同時，0.45 eV 的靈敏度尚不足以區分微中子是正常排序還是倒置排序。",
+        "anchorSentenceId": "sent-12cb2949"
+      }
+    ]
+  },
+  {
     "articleId": "art-kdv-soliton",
     "slug": "kdv-soliton-nonlinear-collision",
     "title": "孤立子與 KdV 非線性淺水波：為何兩道巨浪互撞穿過彼此卻能毫髮無傷？",
@@ -3092,6 +3530,78 @@
         ],
         "plainExplanation": "在交流電網中，各座發電機轉子相當於具轉動慣量的耦合振盪子，必須共同鎖相在 60 赫茲上；一旦關鍵輸電線跳脫使等效耦合跌破臨界閾值，機組便會在數秒內失步引發連鎖大停電。反之在大腦皮層，過度跨越同步閾值則可能將正常節律推向癲癇般的病理性全體同步。",
         "anchorSentenceId": "sent-5be06e1c"
+      }
+    ]
+  },
+  {
+    "articleId": "art-laser-doppler-cooling",
+    "slug": "laser-doppler-cooling-optical-molasses",
+    "title": "雷射都卜勒冷卻與光學黏膠：光子動量如何把原子「撞冷」到微克氏溫標？",
+    "knowledgePoints": [
+      {
+        "id": "kp-doppler-photon-momentum-brake",
+        "label": "光子的動量反衝與高頻率輻射壓減速",
+        "suggestedQuestion": "光子沒有靜止質量，為什麼一束雷射光能對比它重上億倍的原子產生顯著煞車力？",
+        "keywords": [
+          "光子動量",
+          "反衝速度",
+          "輻射壓",
+          "鈉原子 D2 線"
+        ],
+        "plainExplanation": "每顆波長為 λ 的光子都攜帶動量 p = h/λ。以鈉原子 589 nm 光線為例，吸收單顆光子只會改變約 2.95 cm/s 的反衝速度；但因原子激發態壽命僅約 16 ns，原子每秒能吸收並吐出將近三千萬顆光子，疊加出的總減速度高達地球重力的十萬倍。",
+        "anchorSentenceId": "sent-839de1a9"
+      },
+      {
+        "id": "kp-doppler-red-detuning-selectivity",
+        "label": "紅失諧與都卜勒效應創造的速度選擇性吸收",
+        "suggestedQuestion": "為什麼雷射冷卻一定要將光頻率調到比原子共振頻率略低的「紅失諧」，調高一點反而會讓原子炸開？",
+        "keywords": [
+          "紅失諧",
+          "都卜勒頻移",
+          "藍失諧加熱",
+          "共振吸收"
+        ],
+        "plainExplanation": "把對射雷射頻率 ω_L 調低於原子共振頻率 ω_0（Δ < 0）後，靜止原子對兩側光子都不感興趣；一旦原子朝某一側移動，迎面飛來的光束會因都卜勒效應藍移並精準撞進共振峰，使原子只優先迎面吸收反方向光子而減速。若誤切藍失諧（Δ > 0），原子會追著順向光子猛吸而反被加速加熱。",
+        "anchorSentenceId": "sent-4c84fab1"
+      },
+      {
+        "id": "kp-doppler-optical-molasses-damping",
+        "label": "光學黏膠的線性黏滯阻尼力 F ≈ -αv",
+        "suggestedQuestion": "什麼是「光學黏膠（Optical Molasses）」？為什麼六束交會的雷射會讓原子像陷進糖漿一樣？",
+        "keywords": [
+          "光學黏膠",
+          "黏滯阻尼",
+          "相向對射雷射",
+          "朱棣文 1985"
+        ],
+        "plainExplanation": "在低速極限與紅失諧條件下，將兩束相向雷射的勞倫茲散射力相減後展開，淨力可近似為與速度反向成正比的線性阻尼 F ≈ -αv。這讓交會光海在空間中表現得宛如濃稠冷糖漿，1985 年朱棣文團隊據此成功將三維鈉原子雲滯留並冷卻至約 240 μK。",
+        "anchorSentenceId": "sent-f2335fde"
+      },
+      {
+        "id": "kp-doppler-cooling-limit-recoil",
+        "label": "自發輻射各向同性反衝加熱與都卜勒極限",
+        "suggestedQuestion": "既然光學黏膠一直給原子施加煞車阻力，為什麼不能一路把原子冷卻到絕對零度 0 K？",
+        "keywords": [
+          "自發輻射",
+          "動量擴散",
+          "都卜勒冷卻極限",
+          "自然線寬"
+        ],
+        "plainExplanation": "原子吸收光子雖具方向性，但隨後透過自發輻射吐出光子的方向卻是空間隨機各向同性的；雖然吐出光子的平均動量推力為零，卻不斷製造隨機動量反衝擴散加熱。當紅失諧阻尼冷卻率與自發輻射加熱率平衡時，最低理論溫度鎖定於 k_B T_D = ħΓ/2（鈉原子約 235–240 μK）。",
+        "anchorSentenceId": "sent-f8839300"
+      },
+      {
+        "id": "kp-doppler-power-broadening-and-subdoppler",
+        "label": "強雷射功率展寬效應與後續亞都卜勒冷卻",
+        "suggestedQuestion": "把雷射功率調到非常強能讓冷卻溫度比都卜勒極限更低嗎？實際實驗又怎麼突破這道極限？",
+        "keywords": [
+          "功率展寬",
+          "飽和參數",
+          "西西弗斯冷卻",
+          "亞都卜勒冷卻"
+        ],
+        "plainExplanation": "過度提高單束飽和參數 s₀ 會引發譜線功率展寬並加劇隨機散射加熱，反而使平衡溫度高於 T_D；然而在具備多重磁次能階的真實原子中，正交偏振雷射形成的空間偏振梯度會觸發「西西弗斯冷卻」等亞都卜勒機制，使原子能一路降溫至數微克氏甚至邁向玻色－愛因斯坦凝聚。",
+        "anchorSentenceId": "sent-63da09da"
       }
     ]
   },
@@ -3510,6 +4020,80 @@
     ]
   },
   {
+    "articleId": "art-mcmc-metropolis-hastings",
+    "slug": "mcmc-metropolis-hastings-bayesian-sampling",
+    "title": "只靠一根盲杖探索百維山脈：馬可夫鏈蒙地卡羅與 Metropolis–Hastings 採樣法",
+    "knowledgePoints": [
+      {
+        "id": "kp-mcmc-curse-of-dimensionality",
+        "label": "高維配分函數積分與維度災難",
+        "suggestedQuestion": "為什麼計算高維度模型的後驗分佈時，不能直接用均勻網格把所有參數算一遍就好？",
+        "keywords": [
+          "維度災難",
+          "貝葉斯推論",
+          "配分函數",
+          "指數爆炸",
+          "典型集合"
+        ],
+        "plainExplanation": "若每個參數軸只切 20 格，50 維空間就需要評估 20⁵⁰ ≈ 10⁶⁵ 個網格點，遠超過任何超級電腦的極限；且高維空間絕大部分體積都集中在機率為零的外殼沙漠，直接網格掃描會把全部算力浪費在無意義的空區。",
+        "anchorSentenceId": "sent-f3f22567"
+      },
+      {
+        "id": "kp-mcmc-detailed-balance",
+        "label": "無記憶隨機漫步與細緻平衡守恆律",
+        "suggestedQuestion": "隨機亂走的馬可夫鏈憑什麼保證最後停留下來的樣本密度，會剛好等於真實目標機率分佈？",
+        "keywords": [
+          "馬可夫鏈",
+          "細緻平衡",
+          "平穩分佈",
+          "遍歷性",
+          "轉移核"
+        ],
+        "plainExplanation": "只要鏈的移動規則具備遍歷性（能走到所有區域）並滿足細緻平衡 π(θ) T(θ→θ') = π(θ') T(θ'→θ)，任何兩點之間每單位時間的進出流量便嚴格相等，長時間演化後鏈在各處停留的比例自然收斂成目標機率分佈。",
+        "anchorSentenceId": "sent-218429f7"
+      },
+      {
+        "id": "kp-mcmc-cancel-normalizer",
+        "label": "接受率公式如何一刀約掉未知正規化常數 Z",
+        "suggestedQuestion": "既然連機率分佈的分母 Z 都算不出來，Metropolis–Hastings 演算法要怎麼算出每一步的移動機率？",
+        "keywords": [
+          "Metropolis-Hastings",
+          "接受機率",
+          "正規化常數",
+          "建議分佈"
+        ],
+        "plainExplanation": "Metropolis–Hastings 在決定是否接受新提議時，比較的是新位置與舊位置的機率比值 π(θ*) / π(θ)。由於分子與分母都帶有同一個算不出來的總正規化常數 Z，兩者在除法中直接約分抵銷，因此只需計算未正規化高度即可開走。",
+        "anchorSentenceId": "sent-0b24890d"
+      },
+      {
+        "id": "kp-mcmc-burn-in-convergence",
+        "label": "預燒期（Burn-in）與拒絕時原地重複紀錄",
+        "suggestedQuestion": "為什麼 MCMC 跑出來的前幾百步通常要丟掉？遇到被拒絕的提議步又為什麼不能直接忽略？",
+        "keywords": [
+          "預燒期",
+          "Burn-in",
+          "平穩態",
+          "原地重複紀錄"
+        ],
+        "plainExplanation": "隨機空降的初始點往往落在機率極低的偏遠區，前段往高機率山脊爬行的軌跡仍殘留起點記憶，必須作為預燒期剔除；而當新提案被拒絕時，必須在原地重複寫下當前座標而非跳過不記，否則高機率山頭的權重會被低估而破壞細緻平衡。",
+        "anchorSentenceId": "sent-64a63ecd"
+      },
+      {
+        "id": "kp-mcmc-step-size-tuning",
+        "label": "建議步長調校與黃金 23%–45% 接受率",
+        "suggestedQuestion": "在 MCMC 裡是不是提案接受率越接近 100% 就越好？",
+        "keywords": [
+          "建議步長",
+          "接受率",
+          "自相關",
+          "有效樣本數 ESS"
+        ],
+        "plainExplanation": "恰恰相反：接受率接近 100% 往往代表步長過小，鏈像水蛭一樣原地慢爬、樣本高度自相關；步長過大又會頻頻撞進機率沙漠遭拒絕。調校出約 23%–45% 的平衡接受率，才能讓探索距離與有效獨立樣本數 ESS 雙贏。",
+        "anchorSentenceId": "sent-11c56967"
+      }
+    ]
+  },
+  {
     "articleId": "art-cof-carbon-capture",
     "slug": "metal-organic-frameworks-carbon-capture",
     "title": "把二氧化碳從空氣裡撈出來：網格化學與 COF-999 的吸附熱力學",
@@ -3573,6 +4157,81 @@
         ],
         "plainExplanation": "實驗室百次戶外循環證明了克級粉末樣品的化學耐用性，但真正放大到百萬噸級氣候工程時，還必須克服將粉末成型為低阻力整塊體以降低鼓風機電耗、壓低芳香單體的精細化工合成成本，以及因應含硫氮氧化物等工業污染空氣的長期耐受挑戰。",
         "anchorSentenceId": "sent-00beca8d"
+      }
+    ]
+  },
+  {
+    "articleId": "art-microrna-threshold-dynamics",
+    "slug": "microrna-post-transcriptional-threshold",
+    "title": "基因體裡的隱形音量旋鈕：從線蟲 lin-4 到諾貝爾獎的微 RNA 轉錄後調控定量動力學",
+    "knowledgePoints": [
+      {
+        "id": "kp-mirna-lin4-lin14-1993",
+        "label": "1993 年線蟲 lin-4 與 lin-14 的反義互補發現",
+        "suggestedQuestion": "為什麼科學家在發現 lin-4 基因時找不到它製造的任何蛋白質，後來卻因此拿到 2024 年諾貝爾獎？",
+        "keywords": [
+          "lin-4",
+          "lin-14",
+          "秀麗隱桿線蟲",
+          "非編碼 RNA",
+          "2024 諾貝爾獎"
+        ],
+        "plainExplanation": "1993 年 Victor Ambros 與 Gary Ruvkun 團隊在《Cell》同步揭示：調控線蟲幼蟲發育時序的 lin-4 基因並不轉譯成蛋白質，而是只產生長度約 22 個核苷酸的非編碼微 RNA，藉由反義鹼基互補結合到靶基因 lin-14 信使 RNA 的 3' 非轉譯區，從轉錄後階段截斷 LIN-14 蛋白質產量。",
+        "anchorSentenceId": "sent-1851f20e"
+      },
+      {
+        "id": "kp-mirna-risc-dual-action",
+        "label": "RISC 複合物與 3' UTR 結合後的雙重沉默機制",
+        "suggestedQuestion": "微 RNA 帶著 RISC 複合物抓住 mRNA 尾巴後，究竟是直接剪碎 mRNA 還是阻止核糖體翻譯？",
+        "keywords": [
+          "RISC 複合物",
+          "Argonaute",
+          "種子區",
+          "翻譯抑制",
+          "mRNA 降解"
+        ],
+        "plainExplanation": "在動物細胞內，僅約 22 核苷酸的微 RNA 會裝載進以 Argonaute 蛋白為核心的 RISC 複合物，依靠 5' 端第 2 到第 8 個核苷酸組成的「種子區」辨識靶 mRNA 的 3' UTR。結合後會同步啟動翻譯抑制（阻斷核糖體工作）與去腺苷酸化誘導之 mRNA 加速降解雙重制動。",
+        "anchorSentenceId": "sent-52243fd9"
+      },
+      {
+        "id": "kp-mirna-molecular-titration-ode",
+        "label": "分子滴定與化學計量消耗產生的海綿閾值閥",
+        "suggestedQuestion": "microRNA 為什麼不只是把蛋白質產量按固定比例調小，而是能產生類似數位開關的閾值濾噪效應？",
+        "keywords": [
+          "分子滴定",
+          "質量作用定律",
+          "閾值線性",
+          "超敏開關",
+          "共降解消耗"
+        ],
+        "plainExplanation": "當 miRNA-RISC 與靶 mRNA 具備高結合親和力且複合物降解時有一部分 miRNA 會被共降解消耗（β < 1），miRNA 就像河道裡的乾海綿：在靶 mRNA 轉錄速率低於臨界閾值 k_M* ≈ k_R/(1-β) 之前，多數 mRNA 會被迅速結合隔離使蛋白輸出幾近於零；一旦轉錄超過海綿吸納上限，自由 miRNA 耗竭便引發蛋白產量陡升。",
+        "anchorSentenceId": "sent-4d2a0ff2"
+      },
+      {
+        "id": "kp-mirna-leaky-noise-filtering",
+        "label": "亞閾值濾噪死區對抗隨機漏轉錄突波",
+        "suggestedQuestion": "細胞核偶爾因熱擾動誤印出幾份不需要的 mRNA 時，microRNA 怎麼幫忙消音而不影響正式發育指令？",
+        "keywords": [
+          "漏轉錄雜訊",
+          "轉錄突波",
+          "亞閾值緩衝",
+          "發育穩健性"
+        ],
+        "plainExplanation": "只要細胞維持足量基礎 miRNA 池，來自轉錄啟動子偶發漏轉錄的小幅度 mRNA 突波都會被空餘的 miRNA 吸收成無活性的雙體複合物並加速清除，使蛋白輸出紋風不動；只有真正持續且高於閾值的發育訊號才能耗盡海綿並開啟下游蛋白表現。",
+        "anchorSentenceId": "sent-cab7278d"
+      },
+      {
+        "id": "kp-mirna-cerna-competition",
+        "label": "多靶點競爭性內源 RNA（ceRNA）調控網路",
+        "suggestedQuestion": "如果細胞裡出現另一種帶有相同結合位點的非編碼 RNA，會如何影響原本被壓制的目標基因？",
+        "keywords": [
+          "ceRNA",
+          "分子海綿",
+          "微調網路",
+          "系統生物學"
+        ],
+        "plainExplanation": "因為同一種 miRNA 分子海綿總數有限，當其他轉錄本、環狀 RNA 或假基因共享相同 miRNA 結合位點並大量表現時，它們會搶先滴定吸飽自由 miRNA，間接降低目標基因所需跨過的轉錄閾值，形成跨轉錄本的競爭性內源 RNA（ceRNA）聯動調控網路。",
+        "anchorSentenceId": "sent-e713ca76"
       }
     ]
   },
@@ -3702,6 +4361,82 @@
         ],
         "plainExplanation": "還沒有。受限於目前毫秒級的螢光讀出速度與中途補原子技術，Bluvstein 等人（2024）的展示屬於「編碼後執行橫向邏輯門、於電路末端測量並進行後選擇（丟棄測出錯誤的樣本），搭配局部區域讀出的初階前饋」，尚未達到在深層任意電路中不間斷循環執行的連續即時主動糾錯。",
         "anchorSentenceId": "sent-751a83a4"
+      }
+    ]
+  },
+  {
+    "articleId": "art-nif-inertial-ignition",
+    "slug": "nif-inertial-fusion-target-gain-ignition",
+    "title": "把恆星心臟壓進兩毫米胡椒粒：NIF 實現目標能量增益 G > 1 的核融合點火突破",
+    "knowledgePoints": [
+      {
+        "id": "kp-nif-n221205-target-gain",
+        "label": "N221205 實驗與目標能量增益 G ≈ 1.54",
+        "suggestedQuestion": "2022 年 12 月 NIF 的點火實驗究竟注入了多少雷射能量、又產出了多少核融合能量？",
+        "keywords": [
+          "N221205",
+          "NIF",
+          "2.05 MJ",
+          "3.15 MJ",
+          "目標能量增益"
+        ],
+        "plainExplanation": "在 2022 年 12 月 5 日的 N221205 實驗中，NIF 將 192 束總能量 2.05 百萬焦耳的紫外線雷射注入黑腔，驅動微米級氘氚靶丸內爆並釋放出 3.15 百萬焦耳融合能，首度在實驗室達成目標能量增益 G = 3.15 / 2.05 ≈ 1.54 > 1 的熱核點火里程碑。",
+        "anchorSentenceId": "sent-9e4002fb"
+      },
+      {
+        "id": "kp-nif-hohlraum-indirect-drive",
+        "label": "黃金黑腔（Hohlraum）間接驅動內爆",
+        "suggestedQuestion": "為什麼 NIF 不直接用雷射照射燃料球，反而要先打進一只黃金小桶轉換成 X 射線？",
+        "keywords": [
+          "黑腔",
+          "Hohlraum",
+          "軟 X 射線",
+          "燒蝕層",
+          "對稱壓縮"
+        ],
+        "plainExplanation": "直接用雷射照射毫米級靶丸會因光斑不均勻把燃料球殼戳破；透過將紫外線雷射射入黃金圓柱黑腔內壁，腔體會化為均勻包圍靶丸的 300 eV 軟 X 射線烤箱，靠高密度碳燒蝕層向外噴發的反衝力把球心燃料均勻壓縮數十倍。",
+        "anchorSentenceId": "sent-3d12a9d3"
+      },
+      {
+        "id": "kp-nif-lawson-alpha-self-heating",
+        "label": "阿爾法粒子自加熱與勞森點火平衡",
+        "suggestedQuestion": "核融合反應產生的能量要如何自己維持高溫？為什麼熱斑面密度 ρR 這麼重要？",
+        "keywords": [
+          "阿爾法自加熱",
+          "勞森準則",
+          "面密度 ρR",
+          "制動輻射",
+          "熱失控"
+        ],
+        "plainExplanation": "D–T 反應釋放的高能中子會直接逃出靶丸，只有帶電的阿爾法粒子能留在中心熱斑碰撞加溫。當熱斑同時具備夠高的離子溫度 T_i 與足夠擋住粒子的面密度 ρR 時，阿爾法自加熱功率便會壓過制動輻射與熱傳導損失，引發正回饋點火。",
+        "anchorSentenceId": "sent-7e1f11ac"
+      },
+      {
+        "id": "kp-nif-rayleigh-taylor-mix",
+        "label": "瑞利－泰勒不穩定性與高原子序混雜陷阱",
+        "suggestedQuestion": "靶丸表面只有幾十奈米的小瑕疵，為什麼會讓整場上億度核融合點火失敗？",
+        "keywords": [
+          "瑞利－泰勒不穩定性",
+          "高 Z 混雜",
+          "制動輻射冷卻",
+          "靶丸平滑度"
+        ],
+        "plainExplanation": "內爆減速煞車時，外層沉重的碳燒蝕層與冷燃料壓在中心輕薄熱斑上，微小粗糙凸起會被瑞利－泰勒不穩定性放大成指狀尖刺。一旦高原子序碳原子混入核心熱斑，正比於 Z_eff 平方的制動輻射損失就會劇增並把電漿冷卻熄火。",
+        "anchorSentenceId": "sent-3178f481"
+      },
+      {
+        "id": "kp-nif-wall-plug-boundary",
+        "label": "目標增益 G > 1 與 300 MJ 電網插牆耗電的真實鴻溝",
+        "suggestedQuestion": "NIF 已經實現 G > 1，是不是代表核融合發電廠已經可以開始淨賺電力了？",
+        "keywords": [
+          "插牆效率",
+          "300 MJ",
+          "工程增益",
+          "科學誠實",
+          "商業發電"
+        ],
+        "plainExplanation": "必須誠實區分計算分母：G ≈ 1.54 是「融合產出 3.15 MJ ÷ 入腔雷射 2.05 MJ」的物理靶增益；但整座閃光燈玻璃雷射系統從電網抽走的電能高達約 300 MJ 量級。這證明了靶丸物理可被點燃，卻仍遠不等於商業電廠的全系統淨發電。",
+        "anchorSentenceId": "sent-9a40f8f2"
       }
     ]
   },
@@ -4354,6 +5089,83 @@
     ]
   },
   {
+    "articleId": "art-rfdiffusion-protein-design",
+    "slug": "rfdiffusion-de-novo-protein-design",
+    "title": "RFdiffusion 蛋白質從頭設計：從自然界億年演化的抽樣中解放結構空間",
+    "knowledgePoints": [
+      {
+        "id": "kp-rfdiff-inverse-problem",
+        "label": "結構預測與從頭設計的數學逆問題",
+        "suggestedQuestion": "既然 AlphaFold 已經能把蛋白質結構算得很準了，為什麼還需要 RFdiffusion 來做從頭設計？",
+        "keywords": [
+          "從頭蛋白質設計",
+          "結構預測",
+          "數學逆問題",
+          "同源模板",
+          "RoseTTAFold"
+        ],
+        "plainExplanation": "結構預測是「看著已知胺基酸序列算出三維摺疊」，像讀出既定劇本；而從頭設計是「先設定目標結合口袋或對稱性等幾何任務，再逆向憑空創造地球未曾演化過的新骨架與相容序列」，屬於一對多的不適定數學逆問題。",
+        "anchorSentenceId": "sent-6282ad0e"
+      },
+      {
+        "id": "kp-rfdiff-se3-frames",
+        "label": "SE(3) 剛體框架與擴散去噪",
+        "suggestedQuestion": "RFdiffusion 怎麼在三維空間裡從一團亂七八糟的雜訊『長出』合法的蛋白質主鏈？",
+        "keywords": [
+          "SE(3)",
+          "SO(3)旋轉群",
+          "剛體框架",
+          "擴散去噪",
+          "自條件機制"
+        ],
+        "plainExplanation": "由於每個胺基酸主鏈 N–Cα–C 三原子鍵角極為剛硬，可視為特殊歐幾里得群 SE(3) 中的一塊剛體積木（包含 Cα 平移座標與 SO(3) 旋轉朝向矩陣）。RFdiffusion 從隨機平移與隨機旋轉的剛體雲出發，藉微調後的 RoseTTAFold 等變網路與自條件機制反覆去噪，逐步梳理出合法螺旋與摺疊片。",
+        "anchorSentenceId": "sent-c7f9e940"
+      },
+      {
+        "id": "kp-rfdiff-conditioning",
+        "label": "對稱群與靶點熱點條件約束",
+        "suggestedQuestion": "RFdiffusion 如何只靠幾何條件就設計出能咬合特定病源蛋白或自組裝成對稱環的新蛋白？",
+        "keywords": [
+          "條件擴散",
+          "熱點殘基",
+          "對稱低聚體",
+          "結合蛋白",
+          "形狀互補"
+        ],
+        "plainExplanation": "設計結合蛋白時，模型會將靶點骨架與研究者標定的結合熱點固定在原位不加噪，只對待設計鏈執行去噪，迫使新骨架沿著靶點表面溝槽雕琢出互補介面；設計對稱組裝體時，則在每步去噪後施加 Cn 等旋轉對稱群投影，讓多條蛋白鏈協同收斂。",
+        "anchorSentenceId": "sent-5762b9c1"
+      },
+      {
+        "id": "kp-rfdiff-proteinmpnn-wetlab",
+        "label": "ProteinMPNN 序列設計與濕實驗驗證",
+        "suggestedQuestion": "RFdiffusion 跑出來的結果是不是就能直接合成來當藥物？還需要哪些步驟？",
+        "keywords": [
+          "ProteinMPNN",
+          "逆向摺疊",
+          "自洽過濾",
+          "大腸桿菌表現",
+          "生化篩選"
+        ],
+        "plainExplanation": "RFdiffusion 只生成沒有胺基酸身分標籤的幾何主鏈骨架，必須接著交由 ProteinMPNN 依據骨架環境填入穩定摺疊的胺基酸序列，再經過 AlphaFold2／RoseTTAFold 自洽計算過濾，最後送入大腸桿菌低溫表現、純化與結合親和力實驗篩選。",
+        "anchorSentenceId": "sent-7bb6705f"
+      },
+      {
+        "id": "kp-rfdiff-limits",
+        "label": "篩選依賴與剛性骨架邊界",
+        "suggestedQuestion": "RFdiffusion 已經這麼強了，現在蛋白質設計還有什麼做不到或失敗率高的地方？",
+        "keywords": [
+          "實驗篩選",
+          "誘導契合",
+          "無序環區",
+          "模型邊界",
+          "非保證活性"
+        ],
+        "plainExplanation": "計算機生成的骨架與序列仍高度依賴後續濕實驗室表現與生物化學篩選，無法保證單次生成即具完美活性或可溶性；此外，剛性主鏈框架對靶點大型誘導契合變形、柔性無序環區與需要精細小分子催化過渡態的任務仍有顯著局限。",
+        "anchorSentenceId": "sent-571ad903"
+      }
+    ]
+  },
+  {
     "articleId": "art-rna-world-ribozyme",
     "slug": "rna-world-ribozyme-catalysis",
     "title": "生命黎明的自催化奇蹟：RNA 世界假說與核酶的分子演化",
@@ -4978,6 +5790,83 @@
         ],
         "plainExplanation": "當破裂前緣跑得比自己輻射出的 S 波還快，沿途釋放的無數 S 波子波會在切線包絡面上互相疊加成一道銳利的 V 形剪力馬赫錐衝擊波。這股相長干涉波束不會像普通球面地震波那樣隨距離快速衰減，而是把高頻劇烈的地面速度脈衝直接灌向遠方城市。",
         "anchorSentenceId": "sent-b836d6de"
+      }
+    ]
+  },
+  {
+    "articleId": "art-thermoelectric-zt",
+    "slug": "thermoelectric-seebeck-peltier-pg-ec",
+    "title": "塞貝克與佩爾蒂埃熱電效應：為何「聲子玻璃－電子晶體」是熱電轉換效率 ZT 的聖杯？",
+    "knowledgePoints": [
+      {
+        "id": "kp-te-seebeck-peltier",
+        "label": "塞貝克與佩爾蒂埃雙生熱電效應",
+        "suggestedQuestion": "溫差為什麼能直接產生電壓，而通電流又為什麼能在接面上吸熱製冷？",
+        "keywords": [
+          "塞貝克效應",
+          "佩爾蒂埃效應",
+          "凱爾文關係",
+          "熱電勢",
+          "載子擴散"
+        ],
+        "plainExplanation": "在溫差下，熱端自由載子的熱運動推力較大，會自發向冷端擴散累積出抵抗靜電位差 ΔV = −SΔT（塞貝克效應）；反過來通入電流強迫載子跨過不同能帶材料的接面時，載子須向晶格吸熱或放熱以補足能階熵差，即為遵守 Π = ST 的佩爾蒂埃效應。",
+        "anchorSentenceId": "sent-7f0d53df"
+      },
+      {
+        "id": "kp-te-zt-carrier-tradeoff",
+        "label": "熱電優值 ZT 與載子濃度黃金窗口",
+        "suggestedQuestion": "為什麼導電最好的銅線與最隔熱的玻璃都做不出好熱電材料，反而要找重摻雜半導體？",
+        "keywords": [
+          "熱電優值ZT",
+          "載子濃度",
+          "簡併半導體",
+          "皮薩連科關係",
+          "功率因子"
+        ],
+        "plainExplanation": "金屬載子濃度過高，雖有極高電導率 σ，卻依皮薩連科關係使塞貝克係數 S ∝ n⁻²/³ 暴跌；絕緣體的 S 極大但 σ 幾近於零。兩者拉扯下，功率因子 S²σ 與 ZT 僅在載子濃度約 10¹⁹–10²⁰ cm⁻³ 的簡併重摻雜半導體區間形成黃金峰值。",
+        "anchorSentenceId": "sent-f24488ce"
+      },
+      {
+        "id": "kp-te-wiedemann-franz",
+        "label": "維德曼－夫蘭茲定律的耦合枷鎖",
+        "suggestedQuestion": "電子熱導率 κ_e 為什麼總是在電導率變高時一起暴漲，拖垮熱電效率？",
+        "keywords": [
+          "維德曼-夫蘭茲定律",
+          "電子熱導率",
+          "羅倫茲數",
+          "熱短路",
+          "耦合輸運"
+        ],
+        "plainExplanation": "搬運電荷的同一批自由電子同時也攜帶熱能。根據維德曼－夫蘭茲定律 κ_e = LσT（簡併極限下羅倫茲數 L₀ ≈ 2.44×10⁻⁸ W·Ω·K⁻²），過度提高電導率 σ 會讓電子熱導同步飆升並直接把溫差短路扯平，使 ZT 趨近於零。",
+        "anchorSentenceId": "sent-d0356599"
+      },
+      {
+        "id": "kp-te-pgec-rattlers",
+        "label": "聲子玻璃－電子晶體（PGEC）與晶籠搖晃原子",
+        "suggestedQuestion": "科學家要怎麼在同一塊材料裡，既讓電子順暢跑過又把晶格聲子的傳熱路堵死？",
+        "keywords": [
+          "聲子玻璃電子晶體",
+          "PGEC",
+          "搖晃客體原子",
+          "方鈷礦",
+          "奈米結構"
+        ],
+        "plainExplanation": "Snyder 與 Toberer (2008) 闡述的 PGEC 策略利用電子與聲子的波長及通道差異：例如在方鈷礦或籠形化合物中，以共價晶籠骨幹保留電子高速通道，並在過大籠內塞入低頻非諧振動的「搖晃客體原子」專門散射聲子，搭配複雜大晶胞與奈米晶界獨立壓低晶格熱導 κ_l。",
+        "anchorSentenceId": "sent-9d418251"
+      },
+      {
+        "id": "kp-te-efficiency-bipolar-limits",
+        "label": "熱力學效率折減與雙極效應邊界",
+        "suggestedQuestion": "既然固態熱電元件沒有壓縮機又安靜，為什麼還沒全面取代傳統冷氣和發電機？",
+        "keywords": [
+          "卡諾效率",
+          "雙極效應",
+          "最小晶格熱導",
+          "相容性因素",
+          "固態製冷"
+        ],
+        "plainExplanation": "熱電理論最大效率受 √(1+ZT) 因子折減，ZT = 1 時僅能回收不到兩成卡諾效率；同時高溫下窄帶隙半導體會因電子－電洞成對激發產生「雙極效應」，拉低 S 並增加熱導，且原子間距限制了 κ_l 存在非晶極限下限。",
+        "anchorSentenceId": "sent-972ead01"
       }
     ]
   },

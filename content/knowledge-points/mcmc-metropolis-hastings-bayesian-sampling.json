@@ -1,0 +1,74 @@
+{
+  "articleId": "art-mcmc-metropolis-hastings",
+  "slug": "mcmc-metropolis-hastings-bayesian-sampling",
+  "title": "只靠一根盲杖探索百維山脈：馬可夫鏈蒙地卡羅與 Metropolis–Hastings 採樣法",
+  "knowledgePoints": [
+    {
+      "id": "kp-mcmc-curse-of-dimensionality",
+      "label": "高維配分函數積分與維度災難",
+      "suggestedQuestion": "為什麼計算高維度模型的後驗分佈時，不能直接用均勻網格把所有參數算一遍就好？",
+      "keywords": [
+        "維度災難",
+        "貝葉斯推論",
+        "配分函數",
+        "指數爆炸",
+        "典型集合"
+      ],
+      "plainExplanation": "若每個參數軸只切 20 格，50 維空間就需要評估 20⁵⁰ ≈ 10⁶⁵ 個網格點，遠超過任何超級電腦的極限；且高維空間絕大部分體積都集中在機率為零的外殼沙漠，直接網格掃描會把全部算力浪費在無意義的空區。",
+      "anchorSentenceId": "sent-f3f22567"
+    },
+    {
+      "id": "kp-mcmc-detailed-balance",
+      "label": "無記憶隨機漫步與細緻平衡守恆律",
+      "suggestedQuestion": "隨機亂走的馬可夫鏈憑什麼保證最後停留下來的樣本密度，會剛好等於真實目標機率分佈？",
+      "keywords": [
+        "馬可夫鏈",
+        "細緻平衡",
+        "平穩分佈",
+        "遍歷性",
+        "轉移核"
+      ],
+      "plainExplanation": "只要鏈的移動規則具備遍歷性（能走到所有區域）並滿足細緻平衡 π(θ) T(θ→θ') = π(θ') T(θ'→θ)，任何兩點之間每單位時間的進出流量便嚴格相等，長時間演化後鏈在各處停留的比例自然收斂成目標機率分佈。",
+      "anchorSentenceId": "sent-218429f7"
+    },
+    {
+      "id": "kp-mcmc-cancel-normalizer",
+      "label": "接受率公式如何一刀約掉未知正規化常數 Z",
+      "suggestedQuestion": "既然連機率分佈的分母 Z 都算不出來，Metropolis–Hastings 演算法要怎麼算出每一步的移動機率？",
+      "keywords": [
+        "Metropolis-Hastings",
+        "接受機率",
+        "正規化常數",
+        "建議分佈"
+      ],
+      "plainExplanation": "Metropolis–Hastings 在決定是否接受新提議時，比較的是新位置與舊位置的機率比值 π(θ*) / π(θ)。由於分子與分母都帶有同一個算不出來的總正規化常數 Z，兩者在除法中直接約分抵銷，因此只需計算未正規化高度即可開走。",
+      "anchorSentenceId": "sent-0b24890d"
+    },
+    {
+      "id": "kp-mcmc-burn-in-convergence",
+      "label": "預燒期（Burn-in）與拒絕時原地重複紀錄",
+      "suggestedQuestion": "為什麼 MCMC 跑出來的前幾百步通常要丟掉？遇到被拒絕的提議步又為什麼不能直接忽略？",
+      "keywords": [
+        "預燒期",
+        "Burn-in",
+        "平穩態",
+        "原地重複紀錄"
+      ],
+      "plainExplanation": "隨機空降的初始點往往落在機率極低的偏遠區，前段往高機率山脊爬行的軌跡仍殘留起點記憶，必須作為預燒期剔除；而當新提案被拒絕時，必須在原地重複寫下當前座標而非跳過不記，否則高機率山頭的權重會被低估而破壞細緻平衡。",
+      "anchorSentenceId": "sent-64a63ecd"
+    },
+    {
+      "id": "kp-mcmc-step-size-tuning",
+      "label": "建議步長調校與黃金 23%–45% 接受率",
+      "suggestedQuestion": "在 MCMC 裡是不是提案接受率越接近 100% 就越好？",
+      "keywords": [
+        "建議步長",
+        "接受率",
+        "自相關",
+        "有效樣本數 ESS"
+      ],
+      "plainExplanation": "恰恰相反：接受率接近 100% 往往代表步長過小，鏈像水蛭一樣原地慢爬、樣本高度自相關；步長過大又會頻頻撞進機率沙漠遭拒絕。調校出約 23%–45% 的平衡接受率，才能讓探索距離與有效獨立樣本數 ESS 雙贏。",
+      "anchorSentenceId": "sent-11c56967"
+    }
+  ]
+}

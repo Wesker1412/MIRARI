@@ -1,0 +1,72 @@
+{
+  "articleId": "art-gibbs-fourier-overshoot",
+  "slug": "gibbs-phenomenon-fourier-overshoot",
+  "title": "吉布斯現象：為何用再多平滑正弦波也消不掉方波邊緣那 9% 的頑固尖角過衝？",
+  "knowledgePoints": [
+    {
+      "id": "kp-gibbs-wilbraham-history",
+      "label": "1848 年威爾布拉漢比吉布斯早半世紀的發現",
+      "suggestedQuestion": "「吉布斯現象」真的是吉布斯第一個算出來的嗎？為什麼又叫吉布斯－威爾布拉漢現象？",
+      "keywords": [
+        "威爾布拉漢",
+        "吉布斯",
+        "邁克生",
+        "Hewitt 1979"
+      ],
+      "plainExplanation": "吉布斯在 1898–1899 年因釐清邁克生機械諧波分析機在方波邊緣的尖刺爭議而使該現象廣為人知。但 Hewitt 與 Hewitt（1979）的數學史考證證實，英國數學家亨利·威爾布拉漢早在 1848 年便已在論文中推導出完全相同的過衝尖峰與積分極限，比吉布斯整整早了 51 年。",
+      "anchorSentenceId": "sent-177932e7"
+    },
+    {
+      "id": "kp-gibbs-sine-integral-constant",
+      "label": "正弦積分 Si(π) 與 8.95% 過衝極限常數",
+      "suggestedQuestion": "方波邊緣那個怎麼壓也壓不掉的 9% 尖角高度，究竟是怎麼從數學式子裡算出來的？",
+      "keywords": [
+        "正弦積分",
+        "8.95%",
+        "Si(π)",
+        "部分和極值"
+      ],
+      "plainExplanation": "對對稱方波前 N 階傅立葉部分和求導數可知，第一個過衝尖峰出現在距離間斷點 π/(N+1) 處。當 N 趨近無窮大時，該點函數值的極限等於 (2/π)∫₀^π (sin t)/t dt ≈ 1.17898，減去階梯高度 1 再除以總跳變 Δ=2，即得永不消失的過衝常數 (1/π)Si(π) - 1/2 ≈ 0.08949（約 8.95%）。",
+      "anchorSentenceId": "sent-a3b60335"
+    },
+    {
+      "id": "kp-gibbs-l2-vs-uniform-convergence",
+      "label": "L² 能量收斂與一致收斂（L∞）之別",
+      "suggestedQuestion": "既然尖角永遠高出將近 9%，為什麼數學還說傅立葉級數會「收斂」回原本的方波？",
+      "keywords": [
+        "L² 收斂",
+        "一致收斂",
+        "逐點收斂",
+        "間斷點"
+      ],
+      "plainExplanation": "隨著諧波階數 N 增加，過衝尖峰的位置 π/(N+1) 不斷擠向間斷點、寬度縮成 1/N，因此尖峰所含的「面積與平方誤差能量」（L² 範數）確實趨近於零，間斷點外的每一固定位置也逐點收斂。但整條曲線上最壞點的最大誤差（一致收斂 L∞ 範數）永遠卡在約 8.95% 的跳變比例，無法歸零。",
+      "anchorSentenceId": "sent-ce461f04"
+    },
+    {
+      "id": "kp-gibbs-lanczos-sigma-factor",
+      "label": "藍措斯 σ 因子（Lanczos Sigma）抑制振鈴",
+      "suggestedQuestion": "在訊號處理實務中，該怎麼修正傅立葉部分和才能大幅壓低吉布斯過衝？",
+      "keywords": [
+        "藍措斯 σ 因子",
+        "sinc 權重",
+        "振鈴抑制",
+        "頻域窗函數"
+      ],
+      "plainExplanation": "藍措斯 σ 因子在每項高頻諧波上乘以衰減權重 sinc(k/(N+1)) = sin(πk/(N+1)) / (πk/(N+1))，在空間域等價於用一個寬度為 2π/(N+1) 的微小平滑滑動平均框進行捲積，能將吉布斯過衝從 8.95% 大幅壓低至約 1.18%，同時仍保有相當銳利的邊緣。",
+      "anchorSentenceId": "sent-0df93c2d"
+    },
+    {
+      "id": "kp-gibbs-fejer-cesaro-kernel",
+      "label": "費耶切薩羅平均的零過衝代價",
+      "suggestedQuestion": "有沒有辦法把那剩下的 1% 過衝也徹底歸零？代價是什麼？",
+      "keywords": [
+        "費耶平均",
+        "切薩羅平均",
+        "正核函數",
+        "邊緣模糊"
+      ],
+      "plainExplanation": "費耶切薩羅平均將前 N 項部分和再取算術平均，相當於對第 k 項乘以線性遞減權重 1 - k/(N+1)。由於其空間捲積核函數處處嚴格非負，合成波形絕不會超出原本方波的上下界，過衝徹底降為 0%；但代價是跳變邊緣的上升斜率會明顯變緩。",
+      "anchorSentenceId": "sent-6f890a89"
+    }
+  ]
+}

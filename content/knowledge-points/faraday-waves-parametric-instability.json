@@ -1,0 +1,73 @@
+{
+  "articleId": "art-faraday-parametric-waves",
+  "slug": "faraday-waves-parametric-instability",
+  "title": "垂直搖晃為何會長出星形波紋？法拉第波與馬蒂厄參數共振的幾何奇蹟",
+  "knowledgePoints": [
+    {
+      "id": "kp-faraday-1831-subharmonic",
+      "label": "法拉第 1831 年發現與半頻率次諧波魔咒",
+      "suggestedQuestion": "上下搖晃水盤時，為什麼液面駐波的擺動頻率只有馬達震動頻率的一半？",
+      "keywords": [
+        "法拉第波",
+        "次諧波共振",
+        "對稱破缺",
+        "Michael Faraday"
+      ],
+      "plainExplanation": "法拉第於 1831 年發現，垂直震動平面液體會在超過臨界強度後自發長出對稱駐波格子，且液面波峰與波谷交換完成的週期恰好是驅動週期的兩倍（ω = Ω / 2），因為外部震動是在每個振盪半週期調變一次恢復力，如同盪鞦韆時每盪一趟蹲站兩次。",
+      "anchorSentenceId": "sent-4cf49fba"
+    },
+    {
+      "id": "kp-faraday-benjamin-ursell-mathieu",
+      "label": "班傑明－烏塞爾推導：有效重力脈動與馬蒂厄方程",
+      "suggestedQuestion": "水平面完全沒有外力去推，垂直晃動到底是如何透過數學機制放大表面波的？",
+      "keywords": [
+        "班傑明－烏塞爾",
+        "馬蒂厄方程",
+        "有效重力",
+        "參數共振",
+        "色散關係"
+      ],
+      "plainExplanation": "1954 年班傑明與烏塞爾證明，在隨容器一起上下加速的座標系裡，垂直震動會使有效重力 g_eff(t) = g - a₀ cos(Ωt) 隨時間脈動。將表面波模態展開後，每個波數的振幅恰好服從阻尼馬蒂厄方程，使平面波透過參數共振自我放大。",
+      "anchorSentenceId": "sent-3f15d257"
+    },
+    {
+      "id": "kp-faraday-mathieu-first-tongue",
+      "label": "第一不穩定舌區 p = 1 決定次諧波最先失穩",
+      "suggestedQuestion": "馬蒂厄方程明明有好多條不穩定舌區，為什麼水波永遠先挑 ω = Ω/2 那一條長出來？",
+      "keywords": [
+        "弗洛凱理論",
+        "馬蒂厄舌區",
+        "p = 1",
+        "同頻諧波"
+      ],
+      "plainExplanation": "透過弗洛凱單值矩陣分析可知，對應次諧波 ω = Ω/2 的第一舌區（p = 1）在參數空間中最寬闊且啟動門檻最低；對應同頻諧波 ω = Ω 的第二舌區（p = 4）不僅極窄，臨界加速度門檻也高得多，因此次諧波駐波總會搶先勝出。",
+      "anchorSentenceId": "sent-456a5526"
+    },
+    {
+      "id": "kp-faraday-viscous-threshold",
+      "label": "流體黏滯阻尼 γ 與臨界加速度閾值 a_c / g",
+      "suggestedQuestion": "為什麼輕輕搖晃咖啡杯時水面不會長出花紋，非要搖超過某個門檻才突然出現？",
+      "keywords": [
+        "黏滯阻尼",
+        "臨界閾值",
+        "弗洛凱乘子",
+        "甘油與水"
+      ],
+      "plainExplanation": "理想無黏滯液體只要有一丁點晃動就會在 p = 1 處長出波紋；真實流體的黏滯阻尼 γ 會把所有馬蒂厄不穩定舌尖向上抬離橫軸，只有當垂直加速度跨過臨界閾值 a_c / g（約正比於阻尼）使弗洛凱乘子超過 1 時，駐波才會瞬間湧現。",
+      "anchorSentenceId": "sent-ae8e3ad1"
+    },
+    {
+      "id": "kp-faraday-pattern-quasicrystal",
+      "label": "非線性模式選擇與雙頻 12 重準晶圖騰",
+      "suggestedQuestion": "條紋、正方形、六邊形甚至十二重準晶星形花紋，是如何從同一條馬蒂厄方程裡挑出來的？",
+      "keywords": [
+        "圖案形成",
+        "三波耦合",
+        "雙頻驅動",
+        "十二重準晶"
+      ],
+      "plainExplanation": "線性馬蒂厄方程只選定波長大小卻對所有方向一視同仁；真正決定空間對稱性的是波幅長大後的非線性多波耦合。不同黏滯度與層深會選出條紋、正方形或六邊形，若改用雙頻合成垂直振動（例如 4Ω 與 5Ω），三波共振更能在液盤上凍結出罕見的 12 重準晶星紋。",
+      "anchorSentenceId": "sent-01e61692"
+    }
+  ]
+}

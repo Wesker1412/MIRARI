@@ -1,0 +1,125 @@
+{
+  "articleId": "art-laser-doppler-cooling",
+  "slug": "laser-doppler-cooling-optical-molasses",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-12-01T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-hansch-1975-oc",
+        "citation": "Hänsch, T. W., & Schawlow, A. L. (1975). \"Cooling of gases by laser radiation.\" Optics Communications, 13(1), 68–69.",
+        "doi": "10.1016/0030-4018(75)90159-5",
+        "peerReviewStatus": "已完成同行評審 (Optics Communications Vol. 13, 1975 原創理論論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Theodor W. Hänsch (Stanford University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Optics Communications 13(1), 68–69 (1975), DOI: 10.1016/0030-4018(75)90159-5：Hänsch 與 Schawlow 首次提出利用低於原子共振頻率的紅失諧各向同性／對射雷射光場，結合都卜勒效應選擇性對運動氣體原子施加光子動量阻力以進行冷卻。"
+        },
+        "verifiedClaims": [
+          "紅失諧（低於原子共振線之頻率）雷射場可使運動原子優先吸收迎面光子並承受輻射壓減速",
+          "自發輻射方向各向同性而提供隨機反衝，決定原子能達到的平衡低溫極限尺度"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "光子動量 p = ħk 透過高頻率共振散射可對中性原子產生遠超重力加速度的輻射壓減速度",
+            "雙能階光學黏膠之都卜勒冷卻理論極限溫度為 k_B T_D = ħΓ / 2"
+          ],
+          "empiricalFindings": [
+            "鈉原子 D₂ 線（λ = 589 nm，Γ/2π ≈ 9.8 MHz）對應之理論都卜勒極限溫度約為 235–240 μK"
+          ],
+          "hypothesesAndModels": [
+            "本模擬器採用的一維雙能階半經典 Langevin 動力學模型忽略了多能階塞曼簡併引起之偏振梯度亞都卜勒冷卻機制與重吸收效應"
+          ]
+        }
+      },
+      {
+        "id": "ref-chu-1985-prl",
+        "citation": "Chu, S., Hollberg, L., Bjorkholm, J. E., Cable, A., & Ashkin, A. (1985). \"Three-dimensional viscous confinement and cooling of atoms by resonance radiation pressure.\" Physical Review Letters, 55(1), 48–51.",
+        "doi": "10.1103/PhysRevLett.55.48",
+        "peerReviewStatus": "已完成同行評審 (Physical Review Letters Vol. 55, 1985 實驗里程碑論文，1997 年諾貝爾物理學獎關鍵成果)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Steven Chu (AT&T Bell Laboratories)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Physical Review Letters 55(1), 48–51 (1985), DOI: 10.1103/PhysRevLett.55.48：朱棣文與貝爾實驗室團隊首度以三組正交對射紅失諧雷射實現三維鈉原子光學黏膠，將原子雲冷卻並黏滯滯留至約 240 μK（約 0.1 s 級停留時間）。"
+        },
+        "verifiedClaims": [
+          "三對正交對射紅失諧雷射構成的三維光學黏膠可將預減速鈉原子冷卻至約 240 μK",
+          "原子因速度受光場黏滯阻尼 F ≈ -αv 抑制，於約 0.2 cm³ 光交會區形成長達十分之一秒以上的黏稠擴散滯留"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "光學黏膠僅在速度空間提供阻尼冷卻，並無空間回復勢阱（需搭配磁場梯度構成磁光阱 MOT 才具空間束縛力）"
+          ],
+          "empiricalFindings": [
+            "1985 年實驗測得約 240 μK 鈉原子溫度與雙能階都卜勒理論預期一致；後續更精細偏振實驗進一步揭露亞都卜勒冷卻現象"
+          ],
+          "hypothesesAndModels": [
+            "單一速度空間 1D 模型以週期邊界條件代表黏膠中央區域，未模擬三維原子向黏膠外圍的有限擴散逃逸壽命"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{1}{2} m \\langle v_x^2 \\rangle = \\frac{1}{2} k_B T",
+        "unitConsistency": "左側動能 m⟨v_x²⟩/2 因次為 [kg·m²/s²] = [J]；右側 k_B T/2 為 [(J/K)·K] = [J]，一維能量均分完全一致",
+        "verified": true
+      },
+      {
+        "formula": "F(v) = \\hbar k \\frac{\\Gamma}{2} \\left[ \\frac{s_0}{1 + s_0 + 4(\\Delta - k v)^2 / \\Gamma^2} - \\frac{s_0}{1 + s_0 + 4(\\Delta + k v)^2 / \\Gamma^2} \\right]",
+        "unitConsistency": "光子動量 ħk 因次為 [kg·m/s]，散射率係數 Γ 因次為 [s^-1]，乘積 ħkΓ 因次為 [kg·m/s²] = [N]；括號內 s₀ 與 (Δ ± kv)/Γ 皆為嚴格無因次量",
+        "verified": true
+      },
+      {
+        "formula": "k_B T_D = \\frac{\\hbar \\Gamma}{2}",
+        "unitConsistency": "左側 k_B T_D 為熱能 [J]；右側 ħΓ/2 為 [J·s · s^-1] = [J]，對 ²³Na D₂ 線得出 T_D ≈ 235 μK",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 ²³Na D₂ 線真實常數（λ = 589 nm, Γ/2π = 9.795 MHz, v_r = 2.95 cm/s）建立一維對射光場勞倫茲散射阻力與自發輻射反衝隨機微分方程（Langevin equation）",
+      "numericalMethod": "固定步長 Δt = 2 μs 之 Euler–Maruyama 半經典朗之萬積分器，同步追蹤 160 顆原子相空間軌跡與有效溫度 T(t) = m⟨v²⟩/k_B",
+      "dynamicBehaviorVerified": "最佳紅失諧 Δ = -0.5Γ、s₀ = 0.45 下原子雲於 200 μs 內從數 m/s 坍縮至 v_rms ≈ 0.29 m/s 且 T(t) 穩定平衡於 T_D ≈ 235 μK；拉高 s₀ 至 3.2 呈現功率展寬升溫；切換為藍失諧 Δ = +0.5Γ 時阻力翻正並劇烈加熱爆散",
+      "modelAssumptionsAndLimits": "一維雙能階半經典近似，未納入三維多磁次能階之西西弗斯亞都卜勒冷卻機制、光偶極駐波效應與光緻碰撞損失"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "溫度即分子平均動能與光子動量連續煞車概念 -> 紅失諧與都卜勒效應選擇性迎面吸收（光學黏膠）-> 自發輻射隨機反衝加熱與都卜勒極限平衡 -> DopplerCoolingSimulator 相空間收斂與藍失諧對照實驗 -> 亞都卜勒西西弗斯冷卻與 BEC 應用延伸",
+    "technicalTermsDemystified": [
+      {
+        "term": "反衝速度 (Recoil Velocity)",
+        "intuitiveExplanation": "原子吞下一顆光子被撞退的微幅速度變化（鈉原子約每秒 3 公分），單次像乒乓球撞卡車，但每秒撞三千萬次就能產生十萬倍重力減速度"
+      },
+      {
+        "term": "紅失諧 (Red Detuning)",
+        "intuitiveExplanation": "刻意把雷射頻率調低到原子共振峰值下方一點，讓原子只有迎頭朝光束跑去時才會靠都卜勒藍移剛好對準吸收峰"
+      },
+      {
+        "term": "光學黏膠 (Optical Molasses)",
+        "intuitiveExplanation": "多束相向紅失諧雷射交會時，運動原子不論往哪邊動都會承受 F ≈ -αv 的阻力，就像被困在一池濃稠的無形冷糖漿裡"
+      },
+      {
+        "term": "自發輻射反衝加熱",
+        "intuitiveExplanation": "原子吸收光子後會向四面八方隨機吐出光子，就像閉眼在冰場四處開槍，雖然平均推力為零卻持續製造動能擴散，鎖住了都卜勒最低溫下限"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "平常只用來切割與加熱的雷射光子，為什麼換個方向對射、把頻率調低一點，竟能反過來把上百度高溫的原子「撞冷」到逼近絕對零度的兩百多微克氏？",
+    "interactiveRole": "DopplerCoolingSimulator 使用鈉原子 D₂ 線實測物理常數，將 (x, v_x) 相空間坍縮、淨阻尼力 F(v) 與即時速度直方圖、以及對數溫度收斂曲線並列呈現，直觀對照紅失諧極限與藍失諧爆散"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格確認光學黏膠是速度空間阻尼而非空間位能勢阱（無空間回復力）之物理邊界",
+    "區分 1985 年朱棣文雙能階都卜勒理論（~240 μK）與後來發現的多能階偏振梯度亞都卜勒冷卻機制，避免把後者誤植為都卜勒極限本身",
+    "準確校對 Hänsch & Schawlow (1975) 之光通訊期刊 13(1), 68–69 頁碼與 Chu et al. (1985) PRL 55(1), 48–51 數據"
+  ],
+  "unconfirmedLimits": [
+    "高原子密度冷原子團會出現自發輻射光子在團內被鄰近原子二次吸收（Multiple Scattering）之輻射壓排斥效應，限制光學黏膠最高原子密度",
+    "真實鹼金屬原子（如 ²³Na, ⁸⁷Rb）因具備超精細能階分裂，實際三維實驗常需額外雷射進行「再抽運（Repumper）」以防原子掉入暗態而脫離冷卻循環"
+  ]
+}
