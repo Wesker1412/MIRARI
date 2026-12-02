@@ -1,5 +1,5 @@
 {
-  "lastRunTimestamp": "2026-11-23T09:00:00.000Z",
+  "lastRunTimestamp": "2026-11-27T09:00:00.000Z",
   "scheduledCron": "0 9 * * *",
   "timezone": "Asia/Taipei (UTC+8)",
   "creationModel": "gemini-2.5-pro",
@@ -1226,6 +1226,178 @@
             "Billy, J., et al. (2008). \"Direct observation of Anderson localization of matter waves in a controlled disorder.\" Nature, 453(7197), 891–894. doi:10.1038/nature07000"
           ],
           "editorialRecordPath": "content/editorial-records/anderson-localization-disorder-waves.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261124-0900",
+      "timestamp": "2026-11-24T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-desi-bao-dark-energy",
+          "slug": "desi-bao-dynamic-dark-energy-test",
+          "title": "宇宙膨脹正在踩煞車嗎？DESI 重子聲學振盪測量對動態暗能量的試煉",
+          "interactiveComponent": "DesiBaoExpansionSimulator",
+          "status": "published",
+          "sources": [
+            "DESI Collaboration (Adame, A. G., et al.) (2025). \"DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations.\" JCAP, 2025(02), 021. doi:10.1088/1475-7516/2025/02/021"
+          ],
+          "editorialRecordPath": "content/editorial-records/desi-bao-dynamic-dark-energy-test.json"
+        },
+        {
+          "id": "art-kdv-soliton",
+          "slug": "kdv-soliton-nonlinear-collision",
+          "title": "孤立子與 KdV 非線性淺水波：為何兩道巨浪互撞穿過彼此卻能毫髮無傷？",
+          "interactiveComponent": "KdvSolitonSimulator",
+          "status": "published",
+          "sources": [
+            "Zabusky, N. J., & Kruskal, M. D. (1965). \"Interaction of 'Solitons' in a Collisionless Plasma and the Recurrence of Initial States.\" Physical Review Letters, 15(6), 240–243. doi:10.1103/PhysRevLett.15.240"
+          ],
+          "editorialRecordPath": "content/editorial-records/kdv-soliton-nonlinear-collision.json"
+        },
+        {
+          "id": "art-cherenkov-radiation",
+          "slug": "cherenkov-radiation-frank-tamm-cone",
+          "title": "契倫科夫輻射（Cherenkov Radiation）：粒子在水中跑得比光快為何會亮起幽藍錐形輝光？",
+          "interactiveComponent": "CherenkovConeSimulator",
+          "status": "published",
+          "sources": [
+            "Frank, I., & Tamm, I. (1937). \"Coherent Visible Radiation of Fast Electrons Passing Through Matter.\" Comptes Rendus (Doklady) URSS, 14(3), 109–114."
+          ],
+          "editorialRecordPath": "content/editorial-records/cherenkov-radiation-frank-tamm-cone.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261125-0900",
+      "timestamp": "2026-11-25T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-abyssal-dark-oxygen",
+          "slug": "abyssal-dark-oxygen-nodules-debate",
+          "title": "深海「暗氧（Dark Oxygen）」假說與科學界激辯：無光洋底多金屬結核真的在電解海水嗎？",
+          "interactiveComponent": "AbyssalDarkOxygenSimulator",
+          "status": "published",
+          "sources": [
+            "Sweetman, A. K., et al. (2024). \"Evidence of dark oxygen production at the abyssal seafloor.\" Nature Geoscience, 17(8), 737–739. doi:10.1038/s41561-024-01480-8"
+          ],
+          "editorialRecordPath": "content/editorial-records/abyssal-dark-oxygen-nodules-debate.json"
+        },
+        {
+          "id": "art-feynman-path-integral",
+          "slug": "feynman-path-integral-stationary-phase",
+          "title": "費曼路徑積分：為何量子粒子「把所有可能路徑都走過一遍」卻恰好導出古典最小作用量？",
+          "interactiveComponent": "PathIntegralAmplitudeSimulator",
+          "status": "published",
+          "sources": [
+            "Feynman, R. P. (1948). \"Space-Time Approach to Non-Relativistic Quantum Mechanics.\" Reviews of Modern Physics, 20(2), 367–387. doi:10.1103/RevModPhys.20.367"
+          ],
+          "editorialRecordPath": "content/editorial-records/feynman-path-integral-stationary-phase.json"
+        },
+        {
+          "id": "art-marangoni-tears-of-wine",
+          "slug": "marangoni-convection-tears-of-wine",
+          "title": "吉布斯－馬朗戈尼效應與「酒淚」：為何高腳杯裡的葡萄酒會違背重力自己往上爬？",
+          "interactiveComponent": "MarangoniWineSimulator",
+          "status": "published",
+          "sources": [
+            "Thomson, J. (1855). \"On certain curious Motions observable at the Surfaces of Wine and other Alcoholic Liquors.\" Phil. Mag., 10(67), 330–333.",
+            "Venerus, D. C., & Nieto Simavilla, D. (2015). \"Tears of wine: new insights on an old phenomenon.\" Scientific Reports, 5, 16162. doi:10.1038/srep16162"
+          ],
+          "editorialRecordPath": "content/editorial-records/marangoni-convection-tears-of-wine.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261126-0900",
+      "timestamp": "2026-11-26T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-quantum-mpemba-effect",
+          "slug": "quantum-mpemba-effect-ion-trap",
+          "title": "量子莫佩巴效應：為何偏離對稱性越遠的量子態反而更快恢復對稱？",
+          "interactiveComponent": "QuantumMpembaSimulator",
+          "status": "published",
+          "sources": [
+            "Joshi, L. K., et al. (2024). \"Observing the Quantum Mpemba Effect in Quantum Simulations.\" Physical Review Letters, 133(1), 010402. doi:10.1103/PhysRevLett.133.010402"
+          ],
+          "editorialRecordPath": "content/editorial-records/quantum-mpemba-effect-ion-trap.json"
+        },
+        {
+          "id": "art-rutherford-scattering",
+          "slug": "rutherford-scattering-impact-parameter",
+          "title": "拉塞福散射與庫侖雙曲線探針：百分之一萬的彈回機率如何揭開原子核存在？",
+          "interactiveComponent": "RutherfordScatteringSimulator",
+          "status": "published",
+          "sources": [
+            "Rutherford, E. (1911). \"The Scattering of α and β Particles by Matter and the Structure of the Atom.\" Phil. Mag., 21(125), 669–688. doi:10.1080/14786440508637080"
+          ],
+          "editorialRecordPath": "content/editorial-records/rutherford-scattering-impact-parameter.json"
+        },
+        {
+          "id": "art-cellular-automata-universality",
+          "slug": "cellular-automata-rule110-universality",
+          "title": "Rule 110 與生命遊戲：極簡二值格子規則如何在規則邊緣誕生通用計算？",
+          "interactiveComponent": "CellularAutomatonRulesSimulator",
+          "status": "published",
+          "sources": [
+            "Gardner, M. (1970). \"Mathematical Games: The fantastic combinations of John Conway's new solitaire game 'life'.\" Scientific American, 223(4), 120–123.",
+            "Cook, M. (2004). \"Universality in Elementary Cellular Automata.\" Complex Systems, 15(1), 1–40. doi:10.25088/ComplexSystems.15.1.1"
+          ],
+          "editorialRecordPath": "content/editorial-records/cellular-automata-rule110-universality.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261127-0900",
+      "timestamp": "2026-11-27T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-gw230529-mass-gap",
+          "slug": "gw230529-mass-gap-compact-merger",
+          "title": "撞進質量間隙的神秘併合：GW230529 與致密星演化斷層",
+          "interactiveComponent": "MassGapMergerSimulator",
+          "status": "published",
+          "sources": [
+            "Abac, A. G., et al. (LIGO/Virgo/KAGRA Collaborations) (2024). \"Observation of Gravitational Waves from the Coalescence of a 2.5–4.5 M☉ Compact Object and a Neutron Star.\" ApJL, 970(2), L34. doi:10.3847/2041-8213/ad5beb"
+          ],
+          "editorialRecordPath": "content/editorial-records/gw230529-mass-gap-compact-merger.json"
+        },
+        {
+          "id": "art-attosecond-hhg",
+          "slug": "attosecond-hhg-three-step-model",
+          "title": "阿秒雷射與強場三步模型：強雷射如何把電子扯出原子再撞回原子核換取十億分之十億分之一秒閃光？",
+          "interactiveComponent": "AttosecondHhgSimulator",
+          "status": "published",
+          "sources": [
+            "Corkum, P. B. (1993). \"Plasma perspective on strong field multiphoton ionization.\" Physical Review Letters, 71(13), 1994–1997. doi:10.1103/PhysRevLett.71.1994",
+            "Paul, P. M., et al. (2001). \"Observation of a Train of Attosecond Pulses from High Harmonic Generation.\" Science, 292(5522), 1689–1692. doi:10.1126/science.1059413"
+          ],
+          "editorialRecordPath": "content/editorial-records/attosecond-hhg-three-step-model.json"
+        },
+        {
+          "id": "art-hofstadter-butterfly",
+          "slug": "hofstadter-butterfly-fractal-spectrum",
+          "title": "霍夫施塔特蝴蝶（Hofstadter Butterfly）：磁通量子與晶格週期競爭下的碎形量子能譜",
+          "interactiveComponent": "HofstadterButterflySimulator",
+          "status": "published",
+          "sources": [
+            "Hofstadter, D. R. (1976). \"Energy levels and wave functions of Bloch electrons in rational and irrational magnetic fields.\" PRB, 14(6), 2239–2249. doi:10.1103/PhysRevB.14.2239",
+            "Dean, C. R., et al. (2013). \"Hofstadter's butterfly and the fractal quantum Hall effect in moiré superlattices.\" Nature, 497(7451), 598–602. doi:10.1038/nature12186"
+          ],
+          "editorialRecordPath": "content/editorial-records/hofstadter-butterfly-fractal-spectrum.json"
         }
       ]
     }

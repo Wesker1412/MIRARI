@@ -1,0 +1,74 @@
+{
+  "articleId": "art-kdv-soliton",
+  "slug": "kdv-soliton-nonlinear-collision",
+  "title": "孤立子與 KdV 非線性淺水波：為何兩道巨浪互撞穿過彼此卻能毫髮無傷？",
+  "knowledgePoints": [
+    {
+      "id": "kp-kdv-equation-balance",
+      "label": "陡峭化與色散的雙力平衡",
+      "suggestedQuestion": "為什麼普通水波容易消散或碎裂，而 KdV 孤立波卻能在淺水渠裡長距離保持原形？",
+      "keywords": [
+        "KdV方程式",
+        "非線性平流",
+        "色散",
+        "陡峭化",
+        "平衡"
+      ],
+      "plainExplanation": "KdV 方程中的非線性項 6uu_x 讓高波峰跑得比低波谷快，迫使波前不斷變陡；而三階色散項 u_xxx 則把尖銳凸起拆成不同波速的短波並往兩側鋪平。當這兩股原本會各自毀掉波形的逆向力量精確打成平手時，就形成了穩定不變形的孤立波。",
+      "anchorSentenceId": "sent-834dfa16"
+    },
+    {
+      "id": "kp-sech2-amplitude-speed",
+      "label": "sech² 孤立波：高浪更快更窄",
+      "suggestedQuestion": "一道孤立波的傳播速度和寬度，跟它的高度有什麼數學關係？",
+      "keywords": [
+        "sech2",
+        "波速與振幅",
+        "孤立波",
+        "解析解"
+      ],
+      "plainExplanation": "標準化 KdV 方程的單孤立波解析解呈現 sech² 鐘形輪廓，具有鮮明的非線性特徵：波速 c = 2A 嚴格正比於振幅 A，而且寬度反比於振幅平方根。換句話說，越高大的巨浪不僅跑得越快，身形也越纖細緊緻。",
+      "anchorSentenceId": "sent-da5ddcf7"
+    },
+    {
+      "id": "kp-zabusky-kruskal-soliton",
+      "label": "Zabusky–Kruskal 碰撞與「孤立子」命名",
+      "suggestedQuestion": "「孤立子（Soliton）」這個詞是怎麼在 1965 年的電腦模擬裡誕生的？",
+      "keywords": [
+        "Zabusky-Kruskal",
+        "1965",
+        "孤立子",
+        "非線性碰撞",
+        "電漿"
+      ],
+      "plainExplanation": "1965 年 Zabusky 與 Kruskal 數值求解週期 KdV 方程時，發現高快浪從後方追撞矮慢浪並短暫融合後，雙方竟能完美恢復原本的高度、寬度與速度繼續前進。為彰顯這種像撞球粒子般撞不散的穩定性，他們將這類波包命名為「孤立子（Soliton）」。",
+      "anchorSentenceId": "sent-6bfc71bc"
+    },
+    {
+      "id": "kp-soliton-phase-shift",
+      "label": "碰撞後的超前與滯後相位位移",
+      "suggestedQuestion": "既然兩道孤立子相撞後形狀與速度都沒變，那我們怎麼知道它們曾經撞過？",
+      "keywords": [
+        "相位位移",
+        "Phase Shift",
+        "超前",
+        "滯後"
+      ],
+      "plainExplanation": "碰撞後唯一的痕跡是空間位置上的「相位位移」：比起兩道波沒有互撞時的虛擬路線，大而快的孤立子會在超越瞬間被向前拉一把（超前位移 Δx₁ > 0），而小而慢的孤立子則會被向後拖慢一拍（滯後位移 Δx₂ < 0）。",
+      "anchorSentenceId": "sent-14e0f784"
+    },
+    {
+      "id": "kp-infinite-conservation-laws",
+      "label": "完全可積系統與無窮多守恆律",
+      "suggestedQuestion": "為什麼 KdV 孤立子互撞不會碎裂成亂七八糟的小水花？",
+      "keywords": [
+        "完全可積系統",
+        "無窮守恆律",
+        "反散射變換",
+        "等譜演化"
+      ],
+      "plainExplanation": "一維 KdV 方程式是罕見的「完全可積系統」，同時擁有無窮多個彼此獨立的守恆積分（質量、動量、能量以及無窮高階幾何不變量）。這些守恆律像無形鋼軌般鎖死了碰撞後的波形自由度，不允許能量散射成雜波，迫使孤立子原封不動地重現。",
+      "anchorSentenceId": "sent-ebbe143e"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-23T09:00:00.000Z",
+  "lastUpdated": "2026-11-27T09:00:00.000Z",
   "editorialMemoryDescription": "MIRARI 自主編輯品質管理記憶庫：記錄近期篇章學科分佈、敘事風格、互動模式與編輯檢查規則，提供每日自主創作管線跨日延續性與防重複依據。",
   "recentArticles": [
     {
@@ -839,6 +839,150 @@
       "coreConcept": "無序晶格多重散射路徑相消干涉鎖死量子擴散並產生指數局域波函數包絡",
       "pedagogyKey": "用 Crank–Nicolson 波包時間演化在調高亂度時從彈道奔馳瞬間凍成指數尖峰",
       "limitsIdentified": "一維無交互作用緊束縛模型，忽略電子庫侖排斥與高維金屬－絕緣體移動率邊界"
+    },
+    {
+      "articleId": "art-desi-bao-dark-energy",
+      "slug": "desi-bao-dynamic-dark-energy-test",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "觀測宇宙學與動態暗能量",
+      "narrativeStyle": "cosmological_ruler",
+      "interactiveType": "cosmological_bao_ruler",
+      "interactiveComponent": "DesiBaoExpansionSimulator",
+      "coreConcept": "DESI 2024 BAO 標準尺測量結合 CMB／超新星對動態暗能量 (w₀, w_a) 展現 2.5σ–3.9σ 偏差且尚未達 5σ",
+      "pedagogyKey": "以聲學凍結化石尺度對比哈伯速率曲線，示範資料集系統誤差對偏差顯著度之敏感性",
+      "limitsIdentified": "CPL 雙參數經驗展開，對超新星校正與模型先驗高度敏感且未越 5σ 閾值"
+    },
+    {
+      "articleId": "art-kdv-soliton",
+      "slug": "kdv-soliton-nonlinear-collision",
+      "editorialCategory": "scientific_principles",
+      "discipline": "非線性波動與數學物理",
+      "narrativeStyle": "solitary_wave_collision",
+      "interactiveType": "kdv_soliton_pde",
+      "interactiveComponent": "KdvSolitonSimulator",
+      "coreConcept": "KdV 方程中非線性陡峭與三階色散平衡造就彈性穿過且僅保留相位位移的孤立子",
+      "pedagogyKey": "結合未碰撞虛擬位置虛線對比實時偽譜法演化凸顯相位躍遷",
+      "limitsIdentified": "一維無黏滯週期域淺水長波微弱非線性展開近似"
+    },
+    {
+      "articleId": "art-cherenkov-radiation",
+      "slug": "cherenkov-radiation-frank-tamm-cone",
+      "editorialCategory": "scientific_principles",
+      "discipline": "經典電動力學與粒子探測光學",
+      "narrativeStyle": "electrodynamic_shockwave",
+      "interactiveType": "cherenkov_wavefront",
+      "interactiveComponent": "CherenkovConeSimulator",
+      "coreConcept": "電子超越介質相速度 c/n 時極化偶極相干疊加產生馬赫藍光錐與 Frank–Tamm 產額公式",
+      "pedagogyKey": "嚴格釐清介質相速度 c/n 與真空極限光速 c，呈現惠更斯包絡光錐",
+      "limitsIdentified": "無吸收各向同性非磁化介質與恆速粒子近似"
+    },
+    {
+      "articleId": "art-abyssal-dark-oxygen",
+      "slug": "abyssal-dark-oxygen-nodules-debate",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "深海地球化學與電化學爭議",
+      "narrativeStyle": "scientific_controversy",
+      "interactiveType": "benthic_chamber_oxygen",
+      "interactiveComponent": "AbyssalDarkOxygenSimulator",
+      "coreConcept": "CCZ 底棲培育艙測得溶氧上升與約 0.95 V 結核電位，及對照 1.23 V 海水分解理論門檻的學界激辯",
+      "pedagogyKey": "同圖展示多條相互競爭機制與實驗控制誤差，訓練科學懷疑與實證界線意識",
+      "limitsIdentified": "現行證據受培育艙密封與原位重複性檢驗限制，尚屬爭議假說非定論"
+    },
+    {
+      "articleId": "art-feynman-path-integral",
+      "slug": "feynman-path-integral-stationary-phase",
+      "editorialCategory": "scientific_principles",
+      "discipline": "量子力學基本原理",
+      "narrativeStyle": "quantum_phasor_sum",
+      "interactiveType": "phasor_path_integral",
+      "interactiveComponent": "PathIntegralAmplitudeSimulator",
+      "coreConcept": "所有路徑複數相量 e^(iS/ħ) 在宏觀極限自我相消，唯穩態相位 δS=0 軌道建設性保留",
+      "pedagogyKey": "以 Cornu 螺線箭頭串連幾何揭示量子疊加如何自然過渡至古典最小作用量",
+      "limitsIdentified": "低維定性路徑微擾示範，未含無窮維泛函測度正規化細節"
+    },
+    {
+      "articleId": "art-marangoni-tears-of-wine",
+      "slug": "marangoni-convection-tears-of-wine",
+      "editorialCategory": "scientific_principles",
+      "discipline": "介面熱流體動力學",
+      "narrativeStyle": "interfacial_hydrodynamics",
+      "interactiveType": "surface_tension_gradient",
+      "interactiveComponent": "MarangoniWineSimulator",
+      "coreConcept": "酒精選擇性揮發建立表面張力梯度推升酒膜並觸發瑞利－泰勒液滴墜落循環",
+      "pedagogyKey": "由覆蓋杯口即停止流淚之居家實驗推演馬朗戈尼剪應力平衡",
+      "limitsIdentified": "一維潤滑液膜簡化對流模型，實測受酒杯親水性與氣流擾動影響"
+    },
+    {
+      "articleId": "art-quantum-mpemba-effect",
+      "slug": "quantum-mpemba-effect-ion-trap",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "量子多體非平衡動力學",
+      "narrativeStyle": "symmetry_relaxation",
+      "interactiveType": "entanglement_asymmetry",
+      "interactiveComponent": "QuantumMpembaSimulator",
+      "coreConcept": "離子阱自旋鏈中初態偏離 U(1) 對稱較多者在局部子系統反而更快恢復對稱之量子莫佩巴交叉",
+      "pedagogyKey": "透過實時 N=10 自旋鏈 RK4 演化捕獲兩條糾纏不對稱度曲線交叉反超點",
+      "limitsIdentified": "僅與熱水經典莫佩巴呈現象類比，實為封閉系統局部子空間準粒子散開效應"
+    },
+    {
+      "articleId": "art-rutherford-scattering",
+      "slug": "rutherford-scattering-impact-parameter",
+      "editorialCategory": "scientific_principles",
+      "discipline": "核物理與幾何散射理論",
+      "narrativeStyle": "inverse_probe",
+      "interactiveType": "coulomb_hyperbolic_scattering",
+      "interactiveComponent": "RutherfordScatteringSimulator",
+      "coreConcept": "以瞄準偏置與庫侖雙曲線推導 csc⁴(θ/2) 截面積統計並否定湯姆森均勻正電球模型",
+      "pedagogyKey": "結合 4,000 發統計樣本直觀再現為何一萬分之一大角彈回震撼原子物理",
+      "limitsIdentified": "忽略原子核反衝與超越庫侖障壁後的強核力偏離（莫特／核結構散射）"
+    },
+    {
+      "articleId": "art-cellular-automata-universality",
+      "slug": "cellular-automata-rule110-universality",
+      "editorialCategory": "scientific_principles",
+      "discipline": "離散計算理論與細胞自動機",
+      "narrativeStyle": "discrete_computation",
+      "interactiveType": "elementary_cellular_automaton",
+      "interactiveComponent": "CellularAutomatonRulesSimulator",
+      "coreConcept": "Wolfram 四分類、Rule 110 週期以太背景滑翔機碰撞之弱圖靈完備性與生命遊戲滑翔機邏輯",
+      "pedagogyKey": "同台切換 1D 時空圖與 2D 生命遊戲，嚴格界定弱通用性對無限週期背景之依賴",
+      "limitsIdentified": "有限週期網格演示，理論圖靈完備證明依賴無窮週期邊界標籤編碼"
+    },
+    {
+      "articleId": "art-gw230529-mass-gap",
+      "slug": "gw230529-mass-gap-compact-merger",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "重力波天文物理",
+      "narrativeStyle": "gravitational_forensics",
+      "interactiveType": "chirp_waveform_mass_gap",
+      "interactiveComponent": "MassGapMergerSimulator",
+      "coreConcept": "GW230529 首度以 2.5–4.5 M☉ 主星落入下質量間隙並透過啁啾質量鎖定致密雙星演化問題",
+      "pedagogyKey": "固定實測啁啾質量 1.94 M☉ 反推分量邊界，並誠實標明黑洞／重中子星判別尚無定論",
+      "limitsIdentified": "單探測器低訊噪比偵測缺電磁對應體，潮汐極化度上限無法徹底排除極端中子星狀態方程"
+    },
+    {
+      "articleId": "art-attosecond-hhg",
+      "slug": "attosecond-hhg-three-step-model",
+      "editorialCategory": "scientific_principles",
+      "discipline": "強場超快阿秒光學",
+      "narrativeStyle": "ultrafast_quantum_trajectory",
+      "interactiveType": "three_step_recollision",
+      "interactiveComponent": "AttosecondHhgSimulator",
+      "coreConcept": "Corkum 強場隧道電離－加速－回撞三步模型導出 Ip + 3.17 Up 截止律與阿秒脈衝列",
+      "pedagogyKey": "對照短軌道與長軌道回撞時間分支直觀揭示高次諧波平台區與截止牆物理",
+      "limitsIdentified": "半經典單電子強場近似忽略多電子關聯與巨觀相位匹配傳播效應"
+    },
+    {
+      "articleId": "art-hofstadter-butterfly",
+      "slug": "hofstadter-butterfly-fractal-spectrum",
+      "editorialCategory": "scientific_principles",
+      "discipline": "量子凝態碎形與拓撲",
+      "narrativeStyle": "fractal_topology",
+      "interactiveType": "harper_hofstadter_spectrum",
+      "interactiveComponent": "HofstadterButterflySimulator",
+      "coreConcept": "晶格與磁通不可通約性引發哈珀方程自相似碎形能譜及莫爾超晶格低場實驗實現",
+      "pedagogyKey": "即時 Jacobi 矩陣對角化與普通晶體 15,000 T vs 莫爾 10 T 磁場門檻換算",
+      "limitsIdentified": "無交互作用單帶方晶格近似，忽略真實石墨烯狄拉克錐與多體分數量子霍爾態"
     }
   ],
   "cumulativeGuidelines": {
@@ -856,14 +1000,14 @@
           "displayName": "科學原理與思想實驗",
           "scope": "收錄一般科普、經典科學知識、科學現象、數學原理、理論解釋及思想實驗",
           "purpose": "主要目的是讓讀者理解科學，而非追逐最新消息。不限制物理學，也不要求每篇一定具有思想實驗",
-          "currentArticles": 45
+          "currentArticles": 53
         },
         "journal_interpretation": {
           "displayName": "期刊解讀",
           "scope": "最新科學發現、重要研究成果、研發技術突破及具有話題性的科學事件",
           "selectionCriteria": "以新聞時效性、科學價值與話題性作為選題依據。涵蓋最新學術研究、重大科學發現、技術研發突破、科學機構發布的重要成果及值得公眾關注的科學事件",
           "rigorRule": "不要求每篇都必須以單篇同儕審查論文為主題，但必須核對可信來源，清楚區分：已完成同行審查的研究、尚未同行審查的預印本、機構或企業提出但尚待獨立驗證的成果。不得為了追逐話題性誇大研究結果",
-          "currentArticles": 25
+          "currentArticles": 29
         }
       },
       "classificationPrinciple": "根據文章的主要編輯目的分類：主要在解釋某個科學知識或原理 -> scientific_principles；主要在報導或解讀近期科學發現、研究成果、技術突破或科學事件 -> journal_interpretation。不能僅因引用了新論文就歸類為期刊解讀，不能僅因內容涉及經典科學原理就排除其作為最新研究報導的可能。兩大分類互斥且與學科標籤獨立",

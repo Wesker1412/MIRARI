@@ -1,0 +1,63 @@
+{
+  "articleId": "art-cellular-automata-universality",
+  "slug": "cellular-automata-rule110-universality",
+  "title": "Rule 110 與生命遊戲：極簡二值格子規則如何在規則邊緣誕生通用計算？",
+  "knowledgePoints": [
+    {
+      "id": "kp-ca-wolfram-four-classes",
+      "label": "一維初等規則的 8 位元查表與 Wolfram 四大分類",
+      "suggestedQuestion": "一維初等細胞自動機的「Rule 110」這個數字是怎麼編出來的？它跟混沌規則有什麼差別？",
+      "keywords": [
+        "初等細胞自動機",
+        "Wolfram分類",
+        "Rule 110",
+        "Rule 30",
+        "秩序邊緣"
+      ],
+      "plainExplanation": "一維初等自動機每格只看自己與左右共 3 格的黑白組合（共 8 種），將對應輸出 0 或 1 排成 8 位元二進位碼便得到 0 至 255 的規則編號。Rule 250 與 190 分別凍結成靜態或短週期條紋，Rule 30 陷入攪碎訊號的混沌，唯獨 Rule 110 卡在秩序與混沌邊緣，能讓穩定結構長途行走並互動。",
+      "anchorSentenceId": "sent-bfb03511"
+    },
+    {
+      "id": "kp-ca-life-glider-gun",
+      "label": "Conway 生命遊戲 B3/S23 與滑翔機邏輯訊號",
+      "suggestedQuestion": "只靠「鄰居數等於 3 誕生、2 或 3 存活」的二維格子，怎麼有辦法搭建邏輯閘和電腦？",
+      "keywords": [
+        "Conway生命遊戲",
+        "B3/S23",
+        "Gosper滑翔機槍",
+        "滑翔機",
+        "邏輯閘"
+      ],
+      "plainExplanation": "1970 年代發現的 Gosper 滑翔機槍打破了生命遊戲族群必然有限的猜想，它能每 30 代穩定射出斜向飛行的滑翔機作為脈衝位元；當兩道滑翔機流在特定相位對撞或遇到靜態吞噬器（Eater）時，可實現訊號湮滅與轉向，從而組裝出完整的 AND、OR、NOT 布林邏輯閘。",
+      "anchorSentenceId": "sent-ca5c890f"
+    },
+    {
+      "id": "kp-ca-cook-cyclic-tag",
+      "label": "Cook 2004 證明：以太背景與循環標籤系統",
+      "suggestedQuestion": "一維線段上的訊號迎面相撞躲無可躲，馬修·庫克是怎麼證明 Rule 110 具備圖靈完備性的？",
+      "keywords": [
+        "Matthew Cook",
+        "循環標籤系統",
+        "週期以太背景",
+        "滑翔機碰撞",
+        "圖靈完備"
+      ],
+      "plainExplanation": "Cook 先將計算目標化簡為不需要讀寫頭來回移動的單向「循環標籤系統」，接著在 Rule 110 中利用特定 14 位元重複字串（00010011011111）構築週期閃爍的「以太背景」，讓多款固定速度的滑翔機得以穩定行駛並藉碰撞模擬資料讀取與規則追加。",
+      "anchorSentenceId": "sent-f829280d"
+    },
+    {
+      "id": "kp-ca-weak-universality-boundary",
+      "label": "Rule 110 弱通用性的無限週期背景邊界條件",
+      "suggestedQuestion": "這是否代表在全空白的一維紙帶上隨便點一點，Rule 110 就能自動運算任何程式？",
+      "keywords": [
+        "弱通用性",
+        "背景填充條件",
+        "不動點",
+        "計算複雜度",
+        "有限邊界"
+      ],
+      "plainExplanation": "不是的。Rule 110 的全 0 空白態完全死寂不會演化，因此 Cook 證明的是「弱通用性」：必須在計算區域兩側的無窮遠處預先鋪滿週期以太背景及重複發射的規則滑翔機序列，才能進行任意通用計算；這也提醒我們模擬中初態設定與邊界條件的決定性角色。",
+      "anchorSentenceId": "sent-b0c72c90"
+    }
+  ]
+}

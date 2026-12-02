@@ -1,0 +1,75 @@
+{
+  "articleId": "art-cherenkov-radiation",
+  "slug": "cherenkov-radiation-frank-tamm-cone",
+  "title": "契倫科夫輻射（Cherenkov Radiation）：粒子在水中跑得比光快為何會亮起幽藍錐形輝光？",
+  "knowledgePoints": [
+    {
+      "id": "kp-phase-velocity-vs-vacuum-c",
+      "label": "超越介質相速度 c/n 而非真空光速 c",
+      "suggestedQuestion": "契倫科夫輻射說粒子在水中跑得比光快，這樣不就違反愛因斯坦相對論了嗎？",
+      "keywords": [
+        "真空光速 c",
+        "相速度 c/n",
+        "折射率 n",
+        "相對論",
+        "門檻條件"
+      ],
+      "plainExplanation": "完全沒有違反相對論。狹義相對論限制的是粒子永遠無法超越「真空光速 c」；但在折射率 n > 1 的純水中，光波的相速度降至 c/n（約 0.75c）。只要高能粒子的速度比滿足 1/n < β < 1，它便在不打破宇宙速限的前提下超越了水中的光相速度。",
+      "anchorSentenceId": "sent-f17150ac"
+    },
+    {
+      "id": "kp-dipole-polarization-huygens",
+      "label": "介質分子暫態電偶極極化輻射",
+      "suggestedQuestion": "在水中直線飛行的粒子為什麼會發光？光究竟是粒子自己發的還是水分子發的？",
+      "keywords": [
+        "電偶極",
+        "極化",
+        "電子雲",
+        "介質分子",
+        "偶極輻射"
+      ],
+      "plainExplanation": "在真空中勻速運動的帶電粒子不會輻射，真正發出電磁波的是沿途被粒子電場擾動的水分子。帶電粒子掠過時會將兩側電中性分子短暫拉扯成不對稱的電偶極，當分子電子雲彈回平衡位置時便向外釋放出微弱的球面電磁小波。",
+      "anchorSentenceId": "sent-39acad0a"
+    },
+    {
+      "id": "kp-cherenkov-mach-cone-angle",
+      "label": "惠更斯波前包絡與契倫科夫角 θ_C",
+      "suggestedQuestion": "為什麼超出介質光速後，散開的小波會聚焦成圓錐形的光束？夾角怎麼算？",
+      "keywords": [
+        "惠更斯球面波",
+        "馬赫錐",
+        "契倫科夫角",
+        "相干疊加",
+        "cosθ_C = 1/(nβ)"
+      ],
+      "plainExplanation": "當粒子速度超過球面光波擴張速度 c/n 時，所有先後激發的惠更斯球面波會在粒子後方切線上發生相干建設性疊加，形成如同超音速戰機音爆般的圓錐波前。垂直於波前的光子出射方向與粒子軌跡夾角嚴格滿足 cos θ_C = 1/(nβ)。",
+      "anchorSentenceId": "sent-df82a19d"
+    },
+    {
+      "id": "kp-frank-tamm-blue-spectrum",
+      "label": "Frank–Tamm λ⁻² 頻譜與電藍紫光",
+      "suggestedQuestion": "為什麼核反應爐水池裡的契倫科夫輻射總是呈現幽藍色，而不是白光或紅光？",
+      "keywords": [
+        "Frank-Tamm公式",
+        "光子產額",
+        "λ⁻²",
+        "藍紫光"
+      ],
+      "plainExplanation": "根據 Frank–Tamm 公式，每單位路徑長度和單位波長區間的光子產額 d²N/(dx dλ) 正比於 1/λ²。波長較短的紫藍光（約 400 nm）產額將近紅光（680 nm）的三倍，加上水對紅光的吸收特性，使其呈現標誌性的電藍紫輝光。",
+      "anchorSentenceId": "sent-248895da"
+    },
+    {
+      "id": "kp-uv-dispersion-cutoff",
+      "label": "真實介質色散與極紫外自然截止",
+      "suggestedQuestion": "既然波長越短產額按 1/λ² 越強，為什麼伽瑪射線或 X 光能量不會無限大發散？",
+      "keywords": [
+        "色散",
+        "紫外截止",
+        "電漿頻率",
+        "折射率 n(ω)"
+      ],
+      "plainExplanation": "真實介質的折射率是頻率函數 n(ω)。當頻率進入遠紫外與 X 光波段時，原子電子雲跟不上高頻電場振盪，折射率會迅速跌落至 n(ω) ≤ 1，此時 n(ω)β < 1 使契倫科夫條件自動失效，輻射產額自然歸零，不會產生無窮大發散。",
+      "anchorSentenceId": "sent-6ba79c40"
+    }
+  ]
+}

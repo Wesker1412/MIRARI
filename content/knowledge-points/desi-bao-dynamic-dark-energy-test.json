@@ -1,0 +1,76 @@
+{
+  "articleId": "art-desi-bao-dark-energy",
+  "slug": "desi-bao-dynamic-dark-energy-test",
+  "title": "宇宙膨脹正在踩煞車嗎？DESI 重子聲學振盪測量對動態暗能量的試煉",
+  "knowledgePoints": [
+    {
+      "id": "kp-bao-standard-ruler",
+      "label": "重子聲學振盪標準尺 r_d",
+      "suggestedQuestion": "早期宇宙留下的「147 百萬秒差距標準尺」究竟是怎麼形成的？",
+      "keywords": [
+        "重子聲學振盪",
+        "BAO",
+        "聲學視界",
+        "標準尺",
+        "147 Mpc"
+      ],
+      "plainExplanation": "在大爆炸後三十八萬年前，光子與重子物質緊密耦合，受輻射壓與引力對抗激發出球面聲波；當宇宙冷卻結合為中性氫原子時，聲波驟然熄火，將物質殼層原地凍結在半徑約 147 百萬秒差距（Mpc）的共動尺度上，成為一把跟著宇宙一起膨脹、可用來量測百億年距離演化的標準尺。",
+      "anchorSentenceId": "sent-5cf75677"
+    },
+    {
+      "id": "kp-desi-dr1-redshift-range",
+      "label": "DESI 跨越紅移 0.1–4.2 的雙向測繪",
+      "suggestedQuestion": "DESI 如何同時量出不同紅移時代的橫向距離與宇宙膨脹速率 H(z)？",
+      "keywords": [
+        "DESI",
+        "DR1",
+        "哈伯參數 H(z)",
+        "角直徑距離",
+        "萊曼阿爾法森林"
+      ],
+      "plainExplanation": "DESI 利用五千條光纖測繪超過六百萬個星系、類星體與萊曼阿爾法森林，將 BAO 測繪推進至 0.1 < z < 4.2。橫向測量標準尺張開的夾角可定出共動角直徑距離 D_M(z)/r_d，沿視線方向測量紅移厚度則可直接讀取當時的膨脹速率 H(z)。",
+      "anchorSentenceId": "sent-ee6ca98d"
+    },
+    {
+      "id": "kp-cpl-w0-wa-model",
+      "label": "w₀–wₐ 動態狀態方程參數化",
+      "suggestedQuestion": "什麼是 w₀–wₐ 模型？它和標準宇宙常數 ΛCDM 有什麼差別？",
+      "keywords": [
+        "w0-wa",
+        "CPL參數化",
+        "狀態方程",
+        "ΛCDM",
+        "動態暗能量"
+      ],
+      "plainExplanation": "標準 ΛCDM 假設宇宙常數的狀態方程永遠固定在 w = -1（對應 w₀ = -1, wₐ = 0），代表暗能量密度萬古不變。CPL 雙參數模型 w(a) = w₀ + wₐ(1 - a) 則允許暗能量壓力密度比隨宇宙尺度因子演化，藉此檢驗暗能量是否正隨時間減弱或變化。",
+      "anchorSentenceId": "sent-5d8a356d"
+    },
+    {
+      "id": "kp-desi-sigma-threshold",
+      "label": "2.5σ–3.9σ 偏差與超新星資料集敏感度",
+      "suggestedQuestion": "為什麼 DESI 結合不同超新星資料集時，偏離宇宙常數的統計顯著性會從 2.5σ 變到 3.9σ？",
+      "keywords": [
+        "Pantheon+",
+        "Union3",
+        "DES Y5",
+        "超新星",
+        "系統誤差"
+      ],
+      "plainExplanation": "DESI DR1 BAO 單獨測量與 ΛCDM 仍屬相容；只有在聯合 CMB 與 Ia 型超新星資料集時才浮現 w₀ > -1, wₐ < 0 的動態偏好。由於 Pantheon+（約 2.5σ）、Union3（約 3.5σ）與 DES Y5（約 3.9σ）在測光定標與低紅移樣本處理上存在系統誤差差異，顯著性明顯受超新星目錄影響。",
+      "anchorSentenceId": "sent-8361d6e4"
+    },
+    {
+      "id": "kp-no-five-sigma-overthrow",
+      "label": "未達 5σ 發現門檻的科學界線",
+      "suggestedQuestion": "DESI 的結果是否已經推翻了愛因斯坦的宇宙常數？",
+      "keywords": [
+        "5σ門檻",
+        "宇宙常數",
+        "科學邊界",
+        "審慎判讀"
+      ],
+      "plainExplanation": "絕對還沒。在物理學中，2.5σ 至 3.9σ 僅屬於值得高度追蹤的重要線索，距離確立新物理發現所需的 5σ 黃金門檻仍有距離，且受超新星系統校正與雙參數模型選擇影響甚深，因此絕不能宣稱已經推翻愛因斯坦宇宙常數。",
+      "anchorSentenceId": "sent-64dad135"
+    }
+  ]
+}

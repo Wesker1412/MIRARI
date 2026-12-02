@@ -1,0 +1,77 @@
+{
+  "articleId": "art-abyssal-dark-oxygen",
+  "slug": "abyssal-dark-oxygen-nodules-debate",
+  "title": "深海「暗氧（Dark Oxygen）」假說與科學界激辯：無光洋底多金屬結核真的在電解海水嗎？",
+  "knowledgePoints": [
+    {
+      "id": "kp-ccz-benthic-chamber-anomaly",
+      "label": "CCZ 深海底棲培育艙溶氧異常上升的觀測現象",
+      "suggestedQuestion": "在沒有陽光的 4,000 公尺深海，Sweetman 等人在培育艙裡究竟測到了什麼反常現象？",
+      "keywords": [
+        "克拉里昂克利珀頓區",
+        "底棲培育艙",
+        "暗氧",
+        "氯化汞對照組",
+        "Sweetman 2024"
+      ],
+      "plainExplanation": "在太平洋約 4,000 公尺深海的底棲培育艙實驗中，溶解氧原本應該隨沉積物微生物呼吸而下降，但 Sweetman 等人（2024）觀測到多組培育艙溶氧在 48 小時內反而上升，即使加入氯化汞抑制生物呼吸後依然出現淨增氧現象，因此推測可能與多金屬結核的非生物機制有關。",
+      "anchorSentenceId": "sent-deb16d65"
+    },
+    {
+      "id": "kp-nodule-surface-voltage-geobattery",
+      "label": "多金屬結核表面 0.95 V 電位差與「地質電池」推測",
+      "suggestedQuestion": "科學家為什麼會聯想到「地質電池」來解釋深海暗氧？結核表面真的有電壓嗎？",
+      "keywords": [
+        "多金屬結核",
+        "地質電池",
+        "0.95 V",
+        "表面電位差",
+        "氧化錳礦物"
+      ],
+      "plainExplanation": "作者團隊將打撈上船的錳鐵多金屬結核以探針量測表面電位差，記錄到最高約 0.95 V 的電壓。由於結核由多種過渡金屬氧化物層狀交錯構成，研究團隊推測多顆結核若以某種方式耦合或串聯，或許能構成驅動海水電解的天然地質電池——但這目前仍屬假說而非實證定論。",
+      "anchorSentenceId": "sent-7b621122"
+    },
+    {
+      "id": "kp-water-splitting-123v-overpotential-gap",
+      "label": "1.23 V 水分解熱力學底線與過電位的現實鴻溝",
+      "suggestedQuestion": "為什麼 0.95 V 的電位差無法直接電解海水？1.23 V 和「過電位」分別代表什麼門檻？",
+      "keywords": [
+        "1.23 V",
+        "熱力學分解電壓",
+        "過電位",
+        "析氧反應",
+        "電解海水門檻"
+      ],
+      "plainExplanation": "在電化學熱力學中，把水分解為氧氣與氫氣的標準理論最低電壓為 1.23 V；而在真實海水中，由於四電子析氧反應（OER）動力學阻力（即過電位）與氯離子競爭氧化，實際往往需要 1.6 V 以上才能穩定產氧。單顆結核測得的 0.95 V 低於 1.23 V 理論底線，且在導電海水中如何避免短路達成串聯仍缺乏原位證據。",
+      "anchorSentenceId": "sent-b810f9b8"
+    },
+    {
+      "id": "kp-missing-hydrogen-stoichiometry",
+      "label": "能量守恆上限與化學計量氫氣（H₂）缺席檢驗",
+      "suggestedQuestion": "如果結核真的在電解海水產生氧氣，照理說還應該同時測到什麼關鍵氣體？",
+      "keywords": [
+        "化學計量比",
+        "2:1 產氫",
+        "能量守恆",
+        "有限礦物電容",
+        "還原副產物"
+      ],
+      "plainExplanation": "根據 2H₂O → O₂ + 2H₂ 的化學計量關係，每生成 1 莫耳氧氣就必須同時在陰極生成 2 莫耳氫氣（或對應還原產物）；同時在沒有外部光能輸入的深海，純化學電池受有限礦物存量約束無法無限產氧。原論文並未同步證實 2:1 的氫氣累積，使真實電解說仍有關鍵證據缺口。",
+      "anchorSentenceId": "sent-735b3e80"
+    },
+    {
+      "id": "kp-benthic-chamber-bubble-artifact",
+      "label": "培育艙殘留氣泡高壓溶入與密封擾動偽訊號",
+      "suggestedQuestion": "如果不是電解產氧，還有什麼實驗誤差可能讓深海培育艙裡的氧氣讀數不降反升？",
+      "keywords": [
+        "氣泡殘留",
+        "高壓溶解",
+        "實驗偽訊號",
+        "氮氣示蹤",
+        "獨立重複驗證"
+      ],
+      "plainExplanation": "多名深海地球化學家指出，培育艙從船上降落至約 40 MPa 高壓海底時，頂蓋或管路死角殘留的微小空氣氣泡會受高壓強制溶入水體，造成純物理性的溶氧上升，且不會被氯化汞毒殺生物抑制。因此未來必須搭配同步偵測 H₂ 與大氣惰性氣體 N₂/Ar 的新型原位實驗重複驗證。",
+      "anchorSentenceId": "sent-a6f51c93"
+    }
+  ]
+}

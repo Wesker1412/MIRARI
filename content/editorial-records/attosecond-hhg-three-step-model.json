@@ -1,0 +1,121 @@
+{
+  "articleId": "art-attosecond-hhg",
+  "slug": "attosecond-hhg-three-step-model",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-27T08:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-corkum-1993-prl",
+        "citation": "Corkum, P. B. (1993). \"Plasma perspective on strong field multiphoton ionization.\" Physical Review Letters, 71(13), 1994–1997.",
+        "doi": "10.1103/PhysRevLett.71.1994",
+        "peerReviewStatus": "已完成同行評審 (Physical Review Letters Vol. 71, 1993 奠基性原創論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Paul B. Corkum (National Research Council of Canada)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Physical Review Letters 71(13), 1994–1997 (1993), DOI: 10.1103/PhysRevLett.71.1994：建立準靜態隧道電離—外場自由加速—電子回撞母離子複合的三步模型，導出線性極化雷射場最大回撞動能 3.17 U_p 與高次諧波截止能量定律 E_max = I_p + 3.17 U_p。"
+        },
+        "verifiedClaims": [
+          "強雷射場下原子高次諧波產生可拆解為隧道電離、自由空間振盪加速與回撞複合輻射三步驟",
+          "有質動力能定義為 U_p = e² E₀² / (4 m_e ω²)，線性極化光最大回撞動能出現在電離相位約 18° 時達 3.17 U_p",
+          "高次諧波平台截止光子能量滿足 E_max = I_p + 3.17 U_p"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "自由電子在單色簡諧電場 E₀ cos(ωt) 中的週期平均擺盪動能為 U_p = e² E₀² / (4 m_e ω²)"
+          ],
+          "empiricalFindings": [
+            "惰性氣體在強紅外雷射下呈現從微擾區急降後接續平坦高次諧波平台、再於 I_p + 3.17 U_p 附近急劇截止的特徵光譜"
+          ],
+          "hypothesesAndModels": [
+            "強場近似 (SFA) 忽略電子電離後母離子庫侖尾勢對連續態軌跡的長期吸引偏折"
+          ]
+        }
+      },
+      {
+        "id": "ref-paul-2001-science",
+        "citation": "Paul, P. M., Toma, E. S., Breger, P., Mullot, G., Augé, F., Balcou, Ph., Muller, H. G., & Agostini, P. (2001). \"Observation of a Train of Attosecond Pulses from High Harmonic Generation.\" Science, 292(5522), 1689–1692.",
+        "doi": "10.1126/science.1059413",
+        "peerReviewStatus": "已完成同行評審 (Science Vol. 292, 2001 里程碑實驗論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "P. M. Paul (CEA Saclay / Pierre Agostini team)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Science 292(5522), 1689–1692 (2001), DOI: 10.1126/science.1059413：利用 RABBITT 雙光子干涉技術對氬氣產生的第 11–19 階高次諧波測量相對相位，重建出寬度約 250 as、間距 1.35 fs 之阿秒脈衝序列。"
+        },
+        "verifiedClaims": [
+          "氬氣高次諧波 11–19 階之間具有高度相位鎖定關係，而非隨機相位雜訊",
+          "合成脈衝列實測單脈衝寬度約 250 阿秒（半週期間隔 1.35 飛秒）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "時頻傅立葉關係要求極短阿秒脈衝必須由鎖相的多階極紫外頻譜分量疊加而成"
+          ],
+          "empiricalFindings": [
+            "RABBITT 光電子邊帶振盪實驗直接測出多階奇數諧波幾乎同相發射並構成 250 as 脈衝序列"
+          ],
+          "hypothesesAndModels": [
+            "氣體聚焦位置對短軌道與長軌道宏觀相位匹配的空間濾波效應"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "U_p = \\frac{e^2 E_0^2}{4 m_e \\omega^2}",
+        "unitConsistency": "e² E₀² 因次為 [C²·V²/m² = N² = kg²·m²/s⁴]；分母 m_e ω² 因次為 [kg·s⁻²]；相除得 [kg·m²/s² = J]（能量因次），除以 e 換算為 eV",
+        "verified": true
+      },
+      {
+        "formula": "E_{\\text{max}} = I_p + 3.17\\,U_p",
+        "unitConsistency": "游離能 I_p 與有質動力能 U_p 皆具能量因次 [eV] 或 [J]，線性疊加因次嚴格自洽",
+        "verified": true
+      },
+      {
+        "formula": "x(\\phi) = \\frac{e E_0}{m_e \\omega^2} \\left[ \\cos\\phi - \\cos\\phi_i + (\\phi - \\phi_i)\\sin\\phi_i \\right]",
+        "unitConsistency": "前置振盪振幅 e E₀ / (m_e ω²) 因次為 [N / (kg·s⁻²) = m]（長度因次），括弧內三角函數與相位差均無因次",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "強場線性極化電場 E(t) = E₀ cos(ωt) 下單電子牛頓運動方程式解析積分 x̃(φ) = cos φ - cos φ_i + (φ - φ_i) sin φ_i、返還動能 E_kin = 2 U_p (sin φ_r - sin φ_i)² 與截止定律 E_max = I_p + 3.17 U_p",
+      "numericalMethod": "二分法高精度求根解算電子回撞相位 φ_r（精度 < 10⁻⁹ rad），搭配奇數次諧波平台唯象頻譜繪製與實時運動軌跡動畫",
+      "dynamicBehaviorVerified": "φ_i = 18° 時回撞相位 φ_r ≈ 252° 且回撞動能精確給出 3.173 U_p；φ_i = 32° 與 8° 分別對應短軌道與長軌道且具相同回撞能量交點；φ_i ≤ 0° 呈現單調漂離無回撞；800 nm / 2×10¹⁴ W/cm² 給出 U_p ≈ 11.95 eV 與 Ar 截止 ≈ 53.7 eV",
+      "modelAssumptionsAndLimits": "嚴格標註為 Corkum 1993 強場近似 (SFA) 古典單電子模型，不含離子庫侖勢尾修正、量子擴散波包衰減率與氣室宏觀相位匹配傳播效應"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "子彈快門比喻與光週期天花板困境 -> Corkum 強場三步模型與 U_p 物理意義 -> 短軌道 vs 長軌道分岔與 3.17 U_p 極值來源 -> AttosecondHhgSimulator 互動實驗 -> Paul et al. (2001) RABBITT 阿秒脈衝序列實驗實證",
+    "technicalTermsDemystified": [
+      {
+        "term": "有質動力能 (Ponderomotive Energy, U_p)",
+        "intuitiveExplanation": "自由電子被振盪雷射電場抓住後，在電場海浪裡來回擺盪所獲得的週期平均動能，隨雷射強度與波長平方成正比"
+      },
+      {
+        "term": "高次諧波截止定律 (E_max = I_p + 3.17 U_p)",
+        "intuitiveExplanation": "電子剛剛好在雷射過峰後 18° 時穿隧出發並精準回撞時所能榨出的極限動能（3.17 倍 U_p）加上回家歸還的電離能 I_p，決定極紫外光譜的最高能量邊界"
+      },
+      {
+        "term": "短軌道與長軌道 (Short vs. Long Trajectories)",
+        "intuitiveExplanation": "分別在 18° 之後或之前誕生卻撞回母離子時速度恰好相同的兩條電子飛行路徑；短軌道飛得近且時間短、較容易維持光束品質，長軌道繞遠路且較易發散"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "既然連可見光雷射單一光波震盪一圈都要兩千七百阿秒，物理學家如何借用原子自己的電子當成迴力鏢，產生只有幾百阿秒的超快極紫外閃光？",
+    "interactiveRole": "AttosecondHhgSimulator 即時求算任意電離相位下的牛頓回撞軌跡，將短軌道、長軌道與 18° 截止極值同台對照，並連動更新 I_p + 3.17 U_p 諧波平台光譜"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格檢驗 U_p = e² E₀² / (4 m_e ω²) 與實務換算常數 9.337 × 10⁻¹⁴ I λ² 精確一致（800 nm, 10¹⁴ W/cm² 時為 5.98 eV；2×10¹⁴ W/cm² 時為 11.95 eV）",
+    "確認 Corkum 1993 論文精確卷期頁碼為 PRL 71(13), 1994–1997，並明確區分 Paul et al. (2001) Science 實測的 250 as 脈衝序列與後續單一孤立阿秒脈衝技術",
+    "確認所有 > blockquote 僅包含單一句號以完全相容 MIRARI 句子錨點渲染規則"
+  ],
+  "unconfirmedLimits": [
+    "古典三步牛頓模型未包含離子穿隧電離機率對強度與電場相位的指數相依性（ADK 穿隧率）",
+    "高密度氣體目標下的相位匹配與自相位調制（SPM）會進一步篩選實際實驗測得之高次諧波截止階次"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "articleId": "art-feynman-path-integral",
+  "slug": "feynman-path-integral-stationary-phase",
+  "title": "費曼路徑積分：為何量子粒子「把所有可能路徑都走過一遍」卻恰好導出古典最小作用量？",
+  "knowledgePoints": [
+    {
+      "id": "kp-action-functional-ledger",
+      "label": "拉格朗日作用量 S[x] 作為時空路徑的總帳本",
+      "suggestedQuestion": "什麼是「作用量（Action）」？為什麼古典力學總說粒子會挑作用量極值的路線走？",
+      "keywords": [
+        "作用量",
+        "拉格朗日函數",
+        "最小作用量原理",
+        "變分法",
+        "δS = 0"
+      ],
+      "plainExplanation": "作用量 S 是把粒子沿著整條路徑每一瞬間的動能減去位能（L = T − V）隨時間累加起來的總數值。古典分析力學發現，真實運動軌跡永遠滿足一階變分為零（δS = 0）的極值條件，例如自由粒子走直線、重力拋體走拋物線。",
+      "anchorSentenceId": "sent-e2c44662"
+    },
+    {
+      "id": "kp-feynman-phasor-equal-magnitude",
+      "label": "每條量子路徑等長且帶有旋轉相位 e^{iS/ħ}",
+      "suggestedQuestion": "既然費曼路徑積分說每條路徑的振幅大小都一樣是 1，為什麼繞去月球的離譜路線不會出現？",
+      "keywords": [
+        "費曼路徑積分",
+        "複數相量",
+        "e^{iS/ħ}",
+        "量子傳播子",
+        "等振幅權重"
+      ],
+      "plainExplanation": "在費曼的 1948 年表象中，每條路徑都對應一根長度固定為 1、但指向角度等於 S[x]/ħ 弧度的複數小箭頭（相量）。粒子抵達終點的總機率不是單看一條路，而是把所有路徑的箭頭首尾相接後看總和長度平方，因此方向不一致的箭頭就會互相抵銷。",
+      "anchorSentenceId": "sent-57b5462f"
+    },
+    {
+      "id": "kp-destructive-cornu-spiral-tails",
+      "label": "非古典斜坡區劇烈旋轉相消捲成的 Cornu 螺線",
+      "suggestedQuestion": "為什麼遠離古典軌道的路徑相加起來會捲成「Cornu 螺線」並且互相抵銷歸零？",
+      "keywords": [
+        "Cornu 螺線",
+        "相消干涉",
+        "宏觀極限",
+        "普朗克常數",
+        "相位快速振盪"
+      ],
+      "plainExplanation": "在遠離極值軌道的區域，作用量 S(u) 隨路徑微調快速改變；當作用量遠大於普朗克常數 ħ 時，緊鄰路徑的相位角就會狂轉好幾百圈。把這群方向亂轉的箭頭首尾串聯起來，會在複數平面不斷原地打轉捲成緊密的 Cornu 螺線，淨向量貢獻幾乎完全歸零。",
+      "anchorSentenceId": "sent-5fa8b580"
+    },
+    {
+      "id": "kp-stationary-phase-constructive-bridge",
+      "label": "δS = 0 穩態相位谷底的建設性同相疊加",
+      "suggestedQuestion": "古典軌道為什麼剛好出現在「穩態相位（Stationary Phase）」那一點？",
+      "keywords": [
+        "穩態相位",
+        "建設性干涉",
+        "同調寬度",
+        "極值谷底",
+        "量子至古典過渡"
+      ],
+      "plainExplanation": "在作用量極值點（δS = 0）處，作用量曲線像碗底一樣平坦，因此附近一小束鄰近路徑的 S 值幾乎不變，對應的相量箭頭全都指向幾乎同一個方向並肩疊加，形成貫穿 Cornu 螺線兩端漩渦的筆直主幹道，撐起整個總振幅向量。",
+      "anchorSentenceId": "sent-3af6adef"
+    },
+    {
+      "id": "kp-macroscopic-quantum-scale-ratio",
+      "label": "S 與 ħ 的比值決定量子波動與古典軌道的界線",
+      "suggestedQuestion": "同樣都遵守費曼路徑積分，為什麼電子能穿過雙縫繞射，棒球卻只走單一拋物線？",
+      "keywords": [
+        "量子古典界線",
+        "雙縫繞射",
+        "有效普朗克常數",
+        "S/ħ 比值",
+        "半經典近似"
+      ],
+      "plainExplanation": "量子行為與古典行為的差別不是定律不同，而是作用量 S 與 ħ 的比值不同。電子在奈米尺度下的作用量變化與 ħ 相近，寬廣路徑皆能同相干涉展現波動性；宏觀棒球的 S 比 ħ 大上三十多個數量級，同相隧道窄到極限，因此看起來只有唯一的古典軌道存活。",
+      "anchorSentenceId": "sent-8321fb49"
+    }
+  ]
+}

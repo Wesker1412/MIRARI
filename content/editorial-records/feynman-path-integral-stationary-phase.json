@@ -1,0 +1,117 @@
+{
+  "articleId": "art-feynman-path-integral",
+  "slug": "feynman-path-integral-stationary-phase",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-25T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-feynman-1948-rmp",
+        "citation": "Feynman, R. P. (1948). \"Space-Time Approach to Non-Relativistic Quantum Mechanics.\" Reviews of Modern Physics, 20(2), 367–387.",
+        "doi": "10.1103/RevModPhys.20.367",
+        "peerReviewStatus": "經典量子力學開山原典 (Reviews of Modern Physics 1948 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Richard P. Feynman (Cornell University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Reviews of Modern Physics 20(2), 367–387 (1948)：費曼以時間切片空間座標多重積分提出非相對論量子力學之路徑積分表象，證明每一條路徑貢獻等模複數相位因子 exp(iS[x]/ħ)，並在 ħ → 0 的古典極限下透過穩態相位干涉還原 δS = 0 之最小作用量軌道。"
+        },
+        "verifiedClaims": [
+          "量子傳播子 K(b, a) 可表為對所有連接起終點之時空路徑求取相位因子 exp(iS[x]/ħ) 的連續時間切片泛函積分",
+          "當 S[x] 遠大於普朗克常數 ħ 時，遠離 δS = 0 路徑之相鄰相位劇烈震盪彼此抵銷，唯獨穩態相位鄰域建設性干涉導出古典力學軌道"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "費曼路徑積分與薛丁格波動力學及海森堡矩陣力學在非相對論量子力學中完全數學等價",
+            "作用量 S[x] = ∫ L(x, ẋ, t) dt 的一階變分 δS = 0 等價於古典歐拉－拉格朗日運動方程"
+          ],
+          "empiricalFindings": [
+            "電子雙縫干涉、AB 效應與量子穿隧實驗直接驗證了複數相位疊加及非古典路徑的物理實在性"
+          ],
+          "hypothesesAndModels": [
+            "互動模擬器採用單參數拋物形變族 x_u(t) = 4u·t(1 − t) 作為無窮維路徑空間之一維精確剖面以視覺化 Cornu 螺線收斂機制"
+          ]
+        }
+      },
+      {
+        "id": "ref-feynman-hibbs-1965",
+        "citation": "Feynman, R. P., & Hibbs, A. R. (1965). Quantum Mechanics and Path Integrals. McGraw-Hill.",
+        "peerReviewStatus": "經典路徑積分權威專著",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Richard P. Feynman",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Feynman & Hibbs (1965) 對相量箭頭疊加教學表象及穩態相位寬度 √(ħ) 縮放關係之闡述。"
+        },
+        "verifiedClaims": [
+          "相干路徑束寬度在穩態相位極值點附近按 √ħ 縮放，故在宏觀極限下收縮為無窮細的古典軌道"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "自由粒子與二次型拉格朗日系統（如均勻重力場）之半經典穩態相位積分給出精確幾何路徑"
+          ],
+          "empiricalFindings": [
+            "宏觀物體 S/ħ 比值極大，導致繞射角與路徑擴散小至無法觀測"
+          ],
+          "hypothesesAndModels": [
+            "對實數時間軸上之高度振盪積分，嚴格數學定義需依賴時間切片極限或維克旋轉（Wick Rotation）解析延拓"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "S[x(t)] = \\int_{t_a}^{t_b} \\left[\\frac{1}{2}m\\dot{x}^2 - V(x)\\right] dt",
+        "unitConsistency": "動能與位能因次為焦耳 [J]，對時間 [s] 積分後作用量 S 因次為 [J·s]，與普朗克常數 ħ 因次 [J·s] 完全一致",
+        "verified": true
+      },
+      {
+        "formula": "\\psi_{\\text{path}}[x] = e^{i S[x]/\\hbar}",
+        "unitConsistency": "指數函數引數 S[x]/ħ 為 [J·s]/[J·s] = 無因次弧度（rad），複數指數結果為無因次單位相量",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "對路徑族 x_u(t) = 4u·t(1 − t)（t ∈ [0,1], m=1）求得精確作用量解析式 S(u) = (8/3)u² − (2/3)gu，穩態極值為 u* = g/8（自由粒子 g=0 → u*=0 直線；重力場 g=6.4 → u*=0.80 精確拋物線），相位角 θ(u) = S(u)/ħ_eff",
+      "numericalMethod": "離散均勻參數取樣 N ∈ [25, 141] 首尾累積複數向量和 K = (1/N) ∑ exp(i S(u_k)/ħ_eff) 並繪製複數平面 Cornu 螺線與單一焦點探測路徑映射",
+      "dynamicBehaviorVerified": "實測降低 ħ_eff 從 1.60 至 0.05 時，Cornu 螺線兩端迅速收捲抵銷，同相寬度 Δu_coh = √(3πħ/8) 按 √ħ 收縮；切換 V = mgx 時古典極值點與螺線直線橋精確從 u*=0 移至 u*=0.80",
+      "modelAssumptionsAndLimits": "明確標註單參數路徑族為無窮維路徑積分之教學剖面投影，略去維度時間切片正規化常數 A_N 與高頻鋸齒路徑貢獻"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "最小作用量原理「粒子如何預知總帳本」的哲學謎題 -> 1948 費曼時空積分與等長旋轉時鐘相量意象 -> 穩態相位斜坡螺線抵銷 vs 谷底同相並肩 -> PathIntegralAmplitudeSimulator 操控 ħ_eff 與重力場拋物線驗證 -> S/ħ 尺度決定的量子到宏觀統一圖景",
+    "technicalTermsDemystified": [
+      {
+        "term": "作用量 (Action, S)",
+        "intuitiveExplanation": "沿整條路徑把每一瞬間的動能減去位能累加起來的「旅程總帳本」數字"
+      },
+      {
+        "term": "複數相量 (Phasor)",
+        "intuitiveExplanation": "長度永遠等於 1、但會隨著作用量 S/ħ 像時鐘指針般不斷旋轉方向的小箭頭"
+      },
+      {
+        "term": "穩態相位 (Stationary Phase)",
+        "intuitiveExplanation": "作用量拋物線平坦的谷底地帶，附近的箭頭幾乎不再轉彎而朝同一方向整齊疊加出最大合向量"
+      },
+      {
+        "term": "柯努螺線 (Cornu Spiral)",
+        "intuitiveExplanation": "當相鄰箭頭轉速越轉越快並首尾相接時，會在複數平面內原地繞圈捲縮成對稱蝸牛殼而互相抵銷的幾何曲線"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "若量子粒子從起點到終點時把每一條彎曲繞遠的軌道都走過一遍，且每條軌道的權重振幅長度完全相等，為何我們在宏觀世界卻只看見唯一一條古典最小作用量軌道？",
+    "interactiveRole": "PathIntegralAmplitudeSimulator 將時空路徑族、作用量拋物線與複數平面 Cornu 螺線即時連動，更提供單一探測路徑 u_probe 追蹤箭頭與自由粒子／重力拋體切換，把穩態相位消去機制徹底視覺化"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "刻意選用拋物形變基底 x_u(t) = 4u·t(1−t) 取代近似正弦基底，使重力場 V = mgx 下穩態極值路徑 u* = g/8 成為牛頓運動方程的精確解而非近似解",
+    "於正文中嚴謹說明「最小作用量原理」更精確應稱為「穩態作用量原理（Stationary Action Principle, δS = 0）」，避免誤導讀者以為必然是全域極小值"
+  ],
+  "unconfirmedLimits": [
+    "單參數平滑路徑族無法表現費曼路徑積分中典型無規路徑（Wiener / Brownian-like paths）之處處不可微碎形維度行為",
+    "強耦合與多峰非線性雙井位能系統會存在多條複數或實數穩態路徑（如穿隧瞬子），需推廣至複平面鞍點分析"
+  ]
+}

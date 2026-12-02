@@ -1,0 +1,63 @@
+{
+  "articleId": "art-hofstadter-butterfly",
+  "slug": "hofstadter-butterfly-fractal-spectrum",
+  "title": "霍夫施塔特蝴蝶（Hofstadter Butterfly）：磁通量子與晶格週期競爭下的碎形量子能譜",
+  "knowledgePoints": [
+    {
+      "id": "kp-hofstadter-flux-ratio",
+      "label": "磁通量子與晶格週期的長度競爭",
+      "suggestedQuestion": "為什麼把磁場和晶格同時加到電子上，能譜會碎成蝴蝶，而不是單純的能帶或朗道能階？",
+      "keywords": [
+        "磁通量子",
+        "晶格常數",
+        "阿哈羅諾夫－玻姆效應",
+        "磁長度",
+        "不可通約"
+      ],
+      "plainExplanation": "零磁場晶體只有晶格常數 a 這個空間節拍，無晶格磁場則只有迴旋磁長度 l_B。兩者同時存在時，電子繞一個晶胞一圈會撿回與磁通比 Φ/Φ₀ = Ba²/(h/e) 成正比的量子相位；當這兩道空間節拍無法整除時，平移算符不再對易，原本光滑的能帶被迫碎裂重組。",
+      "anchorSentenceId": "sent-3e213a73"
+    },
+    {
+      "id": "kp-hofstadter-harper-splitting",
+      "label": "哈珀方程與有理分數 p/q 的 q 條子能帶",
+      "suggestedQuestion": "磁通比 Φ/Φ₀ = p/q 的分母 q，如何決定能帶會分裂成幾條？",
+      "keywords": [
+        "哈珀方程",
+        "緊束縛模型",
+        "磁超胞",
+        "有理磁通",
+        "康托爾集"
+      ],
+      "plainExplanation": "當磁通比為互質分數 p/q 時，哈珀方程裡的餘弦相位調變每隔 q 個晶格才終於重複一次，電子被迫使用擴大 q 倍的磁超胞，使哈密頓矩陣變成 q×q 大小並將單一能帶嚴格劈裂成 q 條子能帶。微調分數讓 q 跳升時，能帶瞬間碎出無窮嵌套的自相似蝴蝶碎形。",
+      "anchorSentenceId": "sent-0ad138cb"
+    },
+    {
+      "id": "kp-hofstadter-wannier-chern",
+      "label": "萬尼爾圖與丟番圖能隙陳數",
+      "suggestedQuestion": "蝴蝶翅膀之間空白的能隙裡藏著什麼拓撲秘密？陳數為什麼會出現負整數？",
+      "keywords": [
+        "萬尼爾圖",
+        "丟番圖方程",
+        "陳數",
+        "量子霍爾效應",
+        "能隙"
+      ],
+      "plainExplanation": "蝴蝶留白處是受拓撲保護的絕緣能隙，對應精確量子化的霍爾電導 σ_xy = C(e²/h)。根據萬尼爾 1978 年的丟番圖關係 r = q s_r + p t_r，每個能隙的整數斜率 t_r 就是該處的陳數 C，因此在 α = 1/3 時填滿第一條子能帶陳數為 +1，填滿兩條子能帶時陳數會翻轉成 -1。",
+      "anchorSentenceId": "sent-048d5fec"
+    },
+    {
+      "id": "kp-hofstadter-moire-breakthrough",
+      "label": "莫爾超晶格破解上萬特斯拉磁場門檻",
+      "suggestedQuestion": "為什麼霍夫施塔特蝴蝶 1976 年就預測了，卻等到 2013 年才在石墨烯實驗室真正抓到？",
+      "keywords": [
+        "莫爾超晶格",
+        "石墨烯",
+        "六方氮化硼",
+        "30 特斯拉",
+        "Dean 2013"
+      ],
+      "plainExplanation": "普通晶體原子間距只有幾埃米，要讓單個晶胞塞進一顆磁通量子需要超過一萬特斯拉的毀滅級磁場。2013 年 Dean 等人將石墨烯疊在六方氮化硼上形成週期放大到約 10 奈米的莫爾超晶格，讓晶胞面積暴增千倍，終於在真實實驗室約 30 特斯拉磁場下抓下整隻量子蝴蝶。",
+      "anchorSentenceId": "sent-b1ac5666"
+    }
+  ]
+}

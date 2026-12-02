@@ -1,0 +1,93 @@
+{
+  "articleId": "art-rutherford-scattering",
+  "slug": "rutherford-scattering-impact-parameter",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-26T08:30:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-rutherford-1911-philmag",
+        "citation": "Rutherford, E. (1911). \"The Scattering of α and β Particles by Matter and the Structure of the Atom.\" Philosophical Magazine, Series 6, 21(125), 669–688.",
+        "doi": "10.1080/14786440508637080",
+        "peerReviewStatus": "經典歷史原創論文 (Philosophical Magazine Vol. 21, 1911 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Ernest Rutherford (University of Manchester)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Philosophical Magazine, Series 6, 21(125), 669–688 (1911), DOI: 10.1080/14786440508637080：拉塞福提出極小中心電荷核模型，證明湯姆森均勻正電球在多層小角散射下不可能產生實驗觀測到的大於 90° 背向彈回，並推導出雙曲線散射角公式與 csc⁴(θ/2) 分佈律。"
+        },
+        "verifiedClaims": [
+          "均勻正電球（湯姆森模型）內部電場極弱，單次最大偏折不足一度，兩千層薄箔小角隨機累加無法解釋約萬分之一的大角背散射現象",
+          "將原子正電荷與主要質量集中於微小中心核後，1/r² 庫侖斥力推導出 tan(θ/2) = zZe²/(8πε₀Eb) 與正比於 csc⁴(θ/2) 的微分散射截面積"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "能量與角動量守恆下，排斥反平方中心力場的散射軌道為嚴格雙曲線",
+            "在純 1/r 庫侖場中（忽略全同粒子交換），古典截面公式與非相對論量子波恩近似／分波展開完全一致"
+          ],
+          "empiricalFindings": [
+            "蓋革與馬斯登金箔 α 粒子散射實驗測得之角度計數分佈在寬角度區間嚴格符合 csc⁴(θ/2) 比例關係"
+          ],
+          "hypothesesAndModels": [
+            "1911 年拉塞福原始論文假設純點電荷與無靶核反衝近似；真實高能碰撞超過庫侖障壁時需納入強核力短程交互作用與核有限半徑修正"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "d_{\\min} = \\frac{z Z e^2}{4\\pi \\varepsilon_0 E}",
+        "unitConsistency": "e²/(4πε₀) = 1.44 MeV·fm，除以入射動能 E [MeV]，分子電荷數 z, Z 無因次，結果 d_min 單位嚴格為飛米 [fm]（或 [m]）",
+        "verified": true
+      },
+      {
+        "formula": "\\tan\\!\\left(\\frac{\\theta}{2}\\right) = \\frac{z Z e^2}{8\\pi \\varepsilon_0 E b} = \\frac{d_{\\min}}{2 b}",
+        "unitConsistency": "等號右側 d_min [fm] 除以 2b [fm] 為無因次純數，與左側三角函數 tan(θ/2) 因次一致",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{d\\sigma}{d\\Omega} = \\left(\\frac{z Z e^2}{16\\pi \\varepsilon_0 E}\\right)^2 \\csc^4\\!\\left(\\frac{\\theta}{2}\\right)",
+        "unitConsistency": "括號內因次為長度 [fm]（[m]），平方後為面積 [fm²]（[m²]），與 dσ/dΩ [m²/sr] 因次一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "二維靜電散射動力學：拉塞福點核模型為 d²r/dt² = (v₀² d_min / 2) r / r³；湯姆森均勻球模型在 r < R_atom 內部依高斯定律滿足線性回復／斥力場 d²r/dt² = (v₀² d_min / 2 R_atom³) r",
+      "numericalMethod": "自適應步長四階龍格－庫塔（RK4）二維軌道積分器結合核近域窗口（b ≤ 350 fm）4,000 顆面積加權射束統計對照解析 csc⁴(θ/2) 曲線",
+      "dynamicBehaviorVerified": "在 Z=79、E=5.5 MeV 下算得 d_min = 41.37 fm；設定 b = 20.7 fm 時 RK4 數值軌跡與解析公式一致給出 θ ≈ 90°；切換至湯姆森模型時全部粒子直線穿過且 θ > 90° 計數嚴格為 0",
+      "modelAssumptionsAndLimits": "採無限重固定靶核、非相對論與無外層電子屏蔽之純庫侖散射近似；明確標註右側統計圖採核近域 b ≤ 350 fm 窗口以清楚呈現 csc⁴(θ/2) 分布，而實際 ~450 nm 金箔因大部分截面屬空曠區域，總彈回率約萬分之一"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "棉花糖藏鋼珠直覺與湯姆森模型統計死結 -> 瞄準偏置 b 與正面最小接近距離 d_min 雙曲線幾何 -> 環帶映射導出 csc⁴(θ/2) 截面積 -> RutherfordScatteringSimulator 即時 RK4 模型對比實驗 -> 量子波恩巧合與高能強核力半徑邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "瞄準偏置 (Impact Parameter b)",
+        "intuitiveExplanation": "狙擊手射線與靶心之間的垂直偏心距，b 越小代表子彈越靠近靶心擦肩而過，受庫侖推開的角度就越大"
+      },
+      {
+        "term": "微分散射截面積 (dσ/dΩ)",
+        "intuitiveExplanation": "把入射靶平面上的一圈細圓環面積映射成散射後飛往特定角度環帶的機率密度，可用來反推出看不見的力場長相"
+      },
+      {
+        "term": "正面最小接近距離 (d_min)",
+        "intuitiveExplanation": "α 粒子正面朝核撞去、在動能完全換成靜電位能並停下來折返的那一刻，距離原子核中心的極限煞車距離"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在沒有任何顯微鏡能看進飛米尺度的 1911 年，僅憑約萬分之一的 α 粒子彈回紀錄，物理學家如何推翻均勻原子模型並精準反演出原子核存在？",
+    "interactiveRole": "RutherfordScatteringSimulator 即時積分點核雙曲線與湯姆森均勻球軌道，讓讀者拖曳瞄準偏置 b 觀察 θ 跨過 90° 的瞬間，並直接檢視粒子統計柱狀圖緊貼 csc⁴(θ/2) 理論曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "精確區分「單原子核近域視窗散射率」與「400–450 nm 實測多層金箔 ~1/8000 至 1/10000 累積彈回率」的幾何尺度差別，避免讀者誤以為每射一萬顆都得正中一顆單核",
+    "清楚補充電子屏蔽（極小角度修正）、靶核反衝（輕核修正）與高能超過庫侖障壁後的強核力偏差作為測量核半徑的工具"
+  ],
+  "unconfirmedLimits": [
+    "高能輕核碰撞與深層非彈性散射（例如電子轟擊質子探測夸克結構）需進一步升級至相對論性量子電動力學與量子色動力學形狀因子模型"
+  ]
+}

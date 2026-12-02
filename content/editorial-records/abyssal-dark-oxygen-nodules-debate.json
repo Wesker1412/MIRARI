@@ -1,0 +1,115 @@
+{
+  "articleId": "art-abyssal-dark-oxygen",
+  "slug": "abyssal-dark-oxygen-nodules-debate",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-25T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-sweetman-2024-dark-oxygen",
+        "citation": "Sweetman, A. K., Smith, A. J., de Jonge, D. S. W., Hahn, T., Schroedl, P., Silverstein, M., Andrade, C., Edwards, R. L., Lough, A. J. M., Woulds, C., Homoky, W. B., Koschinsky, A., Fuchs, S., Kuhn, T., Geiger, F., & Marlow, J. J. (2024). \"Evidence of dark oxygen production at the abyssal seafloor.\" Nature Geoscience, 17(8), 737–739.",
+        "doi": "10.1038/s41561-024-01480-8",
+        "peerReviewStatus": "已完成同行評審刊登於 Nature Geoscience (2024 年 7 月線上發表、8 月期號 737–739 頁)，後續引發多篇學界技術評議與待重複驗證檢驗",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Andrew K. Sweetman (Scottish Association for Marine Science)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature Geoscience 17(8), 737–739 (2024) 報導內容：於太平洋 CCZ 約 4,000 m 深海多組底棲培育艙（含 HgCl₂ 滅菌組）測得溶氧隨時間淨上升，並於結核表面探針量測到最高約 0.95 V 電位差，作者推測可能存在驅動海水電解的地質電池機制；同時依科學審慎原則明確標記此宣稱目前正受學界熱烈質疑且尚未獲獨立原位重複驗證。"
+        },
+        "verifiedClaims": [
+          "在太平洋克拉里昂－克利珀頓區（CCZ）約 4,000 公尺深海底棲培育艙中，Sweetman 等人報告多組樣品溶氧濃度呈淨上升（與常規底棲耗氧相反），且含 HgCl₂ 滅菌對照組亦見上升",
+          "於打撈之多金屬結核表面測得最高約 0.95 V 電位差，論文作者據此推測結核串聯或可驅動非生物海水電解（暗氧假說）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "標準狀態下液態水電解之熱力學平衡分解電位為 1.23 V，真實海水中受四電子析氧反應（OER）動力過電位及氯離子競爭氧化影響，實務所需電壓通常顯著高於 1.23 V（常逾 1.6 V）",
+            "水電解化學計量比為每生成 1 莫耳 O₂ 必伴隨 2 莫耳 H₂（或等當量陰極還原產物），且封閉礦物化學電池受總氧化還原電容量與能量守恆約束"
+          ],
+          "empiricalFindings": [
+            "CCZ 部分底棲培育艙錄得溶解氧於約 48 小時內不降反升，與結核表面積呈現統計相關性",
+            "多金屬結核表面測得達 ~0.95 V 之局部電位讀數"
+          ],
+          "hypothesesAndModels": [
+            "結核組在導電海水中串聯形成「地質電池」驅動海水電解產生暗氧仍屬推測性假說，尚未在原位測得串聯迴路或對應化學計量 H₂",
+            "學界評議提出培育艙於 40 MPa 深海高壓下頂蓋/管路殘留空氣氣泡加速溶入、密封與沉積物擾動或電表極化人工誤差等替代解釋，目前亟待獨立團隊原位重複實驗裁決"
+          ]
+        }
+      },
+      {
+        "id": "ref-bard-faulkner-2001",
+        "citation": "Bard, A. J., & Faulkner, L. R. (2001). Electrochemical Methods: Fundamentals and Applications (2nd ed.). John Wiley & Sons.",
+        "peerReviewStatus": "電化學領域標準權威教科書",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Allen J. Bard (University of Texas at Austin)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "依據標準電化學熱力學與動力學原理，確立標準水分解平衡電位 ΔE° = 1.23 V 與電極反應動力學過電位 η 之物理定義。"
+        },
+        "verifiedClaims": [
+          "水分解平衡電位 E° = ΔG° / (4F) ≈ 1.23 V，真實氣體析出反應須克服額外活化過電位 η"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "吉布斯自由能與能斯特電位關係以及 Butler–Volmer 過電位門檻為電化學確立定律"
+          ],
+          "empiricalFindings": [
+            "金屬氧化物電極上的四電子析氧反應（OER）通常具有顯著的動力學過電位"
+          ],
+          "hypothesesAndModels": [
+            "將過電位門檻直接應用於天然多金屬結核孔隙表面時，具體局部 pH 微環境與催化位點活性仍屬估計範圍"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "E^\\circ_{\\text{cell}} = \\frac{\\Delta G^\\circ}{n F} \\approx 1.23\\text{ V}",
+        "unitConsistency": "ΔG° 因次為 [J/mol]，n 為無因次轉移電子數（4），法拉第常數 F 因次為 [C/mol]，[J/mol] / [C/mol] = [J/C = V]，與電位單位伏特完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "培育艙一維溶氧質量平衡 d[O₂]/dt = -R_resp + J_elec(V_eff, η, C_cap) + J_bubble(t)，其中熱力學與過電位門檻 V_th = 1.23 + η_OER，產氫化學計量 ΔH₂ = 2 ΔO₂_elec，氣泡壓溶伴隨 N₂ 同步上升 ΔN₂ = 3.2 ΔO₂_bubble",
+      "numericalMethod": "48 小時區間 96 步顯式數值推進並受限於有限礦物電池庫存容量 C_cap，即時輸出淨溶氧、純耗氧基準與無容量上限對照曲線",
+      "dynamicBehaviorVerified": "當 V_eff = 0.95 V 且無氣泡偽訊號時，電化學產氧為 0，溶氧按底棲呼吸單向下降；調高 V_eff > 1.23 + η 時顯示有限電容量飽和曲線與 2:1 產氫柱狀指標；開啟氣泡偽訊號且勾選 HgCl₂ 滅菌時，即使 V_eff = 0.95 V 仍復現溶氧上升並揭露 ΔH₂ = 0 而 ΔN₂ 上升之鑑別特徵",
+      "modelAssumptionsAndLimits": "明確標註為一維唯象質量平衡與電化學門檻模型，旨在對照爭議假說與實驗偽訊號控制組邏輯，並非三維深海微流場與多離子遷移模擬"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "深海無光帶傳統碳氧定律與 CCZ 反常上升觀測衝突 -> 0.95 V 表面電位與地質電池推測由來 -> 1.23 V 水分解門檻與過電位卡關解析 -> 有限電池容量、消失的氫氣與氣泡高壓溶解三大質疑 -> AbyssalDarkOxygenSimulator 控制組對照實驗 -> 學界未定論共識表",
+    "technicalTermsDemystified": [
+      {
+        "term": "多金屬結核 (Polymetallic Nodules)",
+        "intuitiveExplanation": "散落在 4,000 公尺深海泥床上的錳鐵礦物球，像在海底經過數百萬年一層層慢火滾雪球凝結出的金屬鵝卵石"
+      },
+      {
+        "term": "底棲培育艙 (Benthic Chamber)",
+        "intuitiveExplanation": "把一只透明或遮光的方形盒子倒扣壓進海底泥層裡，密封追蹤裡面海水氧氣變化約 48 小時的原位測量罩"
+      },
+      {
+        "term": "過電位 (Overpotential)",
+        "intuitiveExplanation": "除了克服水分子分解的理論高度差 1.23 V 之外，還得額外付出的反應活化能「過路費」，就像推車上坡時還要克服輪胎與齒輪摩擦"
+      },
+      {
+        "term": "實驗偽訊號 (Artifact)",
+        "intuitiveExplanation": "看起來像大自然新發現的儀器異常讀數，實際上卻是由儀器夾帶微氣泡、壓力變化或採樣擾動製造出的假訊號"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在沒有陽光行光合作用的 4,000 公尺深海，多金屬結核表面約 0.95 V 的電位究竟真能電解海水產生「暗氧」，還是這項讀數低於 1.23 V 門檻的異常訊號來自尚未排除的實驗誤差與能量悖論？",
+    "interactiveRole": "AbyssalDarkOxygenSimulator 把傳統耗氧基準、假定串聯產氧（含有限容量衰減）與氣泡壓溶偽訊號（含 HgCl₂ 滅菌與 H₂/N₂ 化學計量鑑別）置於同一座培育艙時間軸中，讓讀者親手操作科學界用來檢驗極端宣稱的控制組邏輯"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格查核爭議邊界：全文避免將 Sweetman et al. (2024) 報導成「已證實深海地質電池定論」，反覆明確標記 0.95 V 低於 1.23 V 水分解底線及氣泡誤差／缺氫氣爭議",
+    "嚴禁虛構未核實之特定評論論文作者或假 DOI，僅準確引用經查證之 Sweetman et al. (2024) 與標準電化學教科書 Bard & Faulkner (2001) 並如實闡述學界物理化學質疑",
+    "校核模擬器中 1.23 V 理論線與過電位門檻計算及 H₂:O₂ = 2:1 化學計量顯示一致"
+  ],
+  "unconfirmedLimits": [
+    "結核在天然導電海水環境下是否能藉由微區氧化還原異質性或偶發接觸產生局部超過 1.23 V 的微尺度電位差，尚待更高空間解析度原位探測",
+    "不同海域與不同結構設計的深海著陸器培育艙，其微氣泡滯留與密封擾動比例各異，仍待跨團隊盲測比對"
+  ]
+}

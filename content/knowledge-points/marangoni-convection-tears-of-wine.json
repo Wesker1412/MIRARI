@@ -1,0 +1,77 @@
+{
+  "articleId": "art-marangoni-tears-of-wine",
+  "slug": "marangoni-convection-tears-of-wine",
+  "title": "吉布斯－馬朗戈尼效應與「酒淚」：為何高腳杯裡的葡萄酒會違背重力自己往上爬？",
+  "knowledgePoints": [
+    {
+      "id": "kp-thomson-1855-wine-tears-origin",
+      "label": "詹姆斯·湯姆森破解「酒淚」並非糖分或甘油黏附",
+      "suggestedQuestion": "品酒常說「酒淚越多代表酒越濃稠甜美」，物理學家的實驗怎麼證明這其實是誤解？",
+      "keywords": [
+        "詹姆斯湯姆森",
+        "酒淚",
+        "吉布斯馬朗戈尼效應",
+        "1855",
+        "純伏特加對照"
+      ],
+      "plainExplanation": "1855 年詹姆斯·湯姆森率先指出，酒淚與糖分或甘油無關（沒有糖的水稀釋伏特加一樣會有明顯酒淚，濃稠糖水卻不會），真正的幕後推手是水與酒精在杯壁不均勻蒸發所引起的表面張力梯度流動。",
+      "anchorSentenceId": "sent-caebdbc9"
+    },
+    {
+      "id": "kp-ethanol-water-volatility-tension-asymmetry",
+      "label": "乙醇高蒸氣壓與低表面張力的雙重不對稱",
+      "suggestedQuestion": "為什麼杯壁薄液膜會變得比杯底的酒更接近純水，而且表面張力反而變大？",
+      "keywords": [
+        "飽和蒸氣壓",
+        "表面張力",
+        "72.8 mN/m",
+        "22.3 mN/m",
+        "薄液膜揮發"
+      ],
+      "plainExplanation": "20 °C 時乙醇飽和蒸氣壓約為水的兩倍半以上，且杯壁薄液膜面積對體積比極大，導致上方薄膜中的乙醇搶先揮發，成分趨近純水。而純水表面張力（約 72.8 mN/m）遠高於純乙醇（約 22.3 mN/m），使得高處液膜的表面張力顯著高於下方含酒區。",
+      "anchorSentenceId": "sent-5bbf2040"
+    },
+    {
+      "id": "kp-marangoni-shear-stress-pull",
+      "label": "表面張力梯度產生的向上馬朗戈尼剪應力 τ = dγ/dz",
+      "suggestedQuestion": "表面張力差究竟是怎麼轉化為一股把液體「往上拉」的真實流體推力？",
+      "keywords": [
+        "馬朗戈尼剪應力",
+        "dγ/dz",
+        "介面流體力學",
+        "切向應力",
+        "無形曳引"
+      ],
+      "plainExplanation": "當液氣自由表面的張力沿高度增加（dγ/dz > 0）時，介面處會出現一道切向剪應力 τ_s = dγ/dz = μ(∂u/∂y)。上方高表面張力的富水區就像拉緊的橡皮筋，沿著液面持續把下方低表面張力的酒液往上拖曳攀升。",
+      "anchorSentenceId": "sent-a9672a2e"
+    },
+    {
+      "id": "kp-lubrication-h2-vs-h3-rayleigh-taylor",
+      "label": "薄膜潤滑 h² 與重力 h³ 角力及瑞利－泰勒落淚",
+      "suggestedQuestion": "既然馬朗戈尼剪應力把酒一路往上拉，為什麼最後又會聚成水珠滴下來？",
+      "keywords": [
+        "潤滑近似",
+        "毛細液脊",
+        "瑞利泰勒不穩定性",
+        "Venerus 2015",
+        "重力排水"
+      ],
+      "plainExplanation": "在薄膜潤滑方程中，向上拉升的馬朗戈尼通量正比於厚度平方 h²，向下重力排水則正比於 h³。當液膜極薄時 h² 佔優把酒液不斷推高；抵達頂端後液體堆積成厚液脊，一旦超過臨界厚度，h³ 重力項反超並觸發類似瑞利－泰勒失穩的集聚成滴，化作酒淚滑落。",
+      "anchorSentenceId": "sent-7eef6917"
+    },
+    {
+      "id": "kp-covered-glass-evaporation-control",
+      "label": "杯口加蓋抑制蒸發對照實驗與工業應用",
+      "suggestedQuestion": "要怎麼在餐桌上用最簡單的一個動作，立刻證明酒淚完全靠蒸發驅動？",
+      "keywords": [
+        "加蓋對照實驗",
+        "蒸氣飽和",
+        "純水 0% ABV",
+        "馬朗戈尼乾燥",
+        "蒸發抑制"
+      ],
+      "plainExplanation": "只要用杯蓋或手掌蓋住酒杯口幾秒鐘，杯內乙醇蒸氣迅速達到飽和平衡而停止淨蒸發，表面張力梯度隨即消失，爬在半空的酒液便會停止上攀並受重力滑回杯底；同一原理也應用於半導體晶圓的無水漬馬朗戈尼乾燥製程。",
+      "anchorSentenceId": "sent-edd2821e"
+    }
+  ]
+}

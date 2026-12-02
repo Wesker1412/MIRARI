@@ -69,6 +69,18 @@ import { ShearThickeningSimulator } from '../article/ShearThickeningSimulator';
 import { NickelateThinFilmSimulator } from '../article/NickelateThinFilmSimulator';
 import { BrachistochroneOpticsSimulator } from '../article/BrachistochroneOpticsSimulator';
 import { AndersonLocalizationSimulator } from '../article/AndersonLocalizationSimulator';
+import { DesiBaoExpansionSimulator } from '../article/DesiBaoExpansionSimulator';
+import { KdvSolitonSimulator } from '../article/KdvSolitonSimulator';
+import { CherenkovConeSimulator } from '../article/CherenkovConeSimulator';
+import { AbyssalDarkOxygenSimulator } from '../article/AbyssalDarkOxygenSimulator';
+import { PathIntegralAmplitudeSimulator } from '../article/PathIntegralAmplitudeSimulator';
+import { MarangoniWineSimulator } from '../article/MarangoniWineSimulator';
+import { QuantumMpembaSimulator } from '../article/QuantumMpembaSimulator';
+import { RutherfordScatteringSimulator } from '../article/RutherfordScatteringSimulator';
+import { CellularAutomatonRulesSimulator } from '../article/CellularAutomatonRulesSimulator';
+import { MassGapMergerSimulator } from '../article/MassGapMergerSimulator';
+import { AttosecondHhgSimulator } from '../article/AttosecondHhgSimulator';
+import { HofstadterButterflySimulator } from '../article/HofstadterButterflySimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1050,6 +1062,102 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['安德森局域化', '緊束縛晶格漢米頓量', '相消干涉', '指數局域長度 ξ', '彈道擴散 vs 局域封鎖'],
     component: AndersonLocalizationSimulator,
+  },
+  DesiBaoExpansionSimulator: {
+    id: 'DesiBaoExpansionSimulator',
+    nameZh: 'DESI 重子聲學振盪 (BAO) 標準尺與 CPL 動態暗能量狀態方程模擬器',
+    descriptionZh: '展示早期宇宙聲學視界標準尺 r_d ≈ 147 Mpc 與可調 (w₀, w_a) 動態暗能量對 H(z)/(1+z) 膨脹速率及暗能量密度演化的調變，並對照 ΛCDM 基準。',
+    parameters: [],
+    keyConcepts: ['重子聲學振盪 (BAO)', '標準尺 r_d', '動態暗能量 (w₀, w_a)', 'DESI 2024 觀測', 'ΛCDM 偏差邊界'],
+    component: DesiBaoExpansionSimulator,
+  },
+  KdvSolitonSimulator: {
+    id: 'KdvSolitonSimulator',
+    nameZh: 'KdV 非線性淺水波方程式、雙孤立子碰撞與相位位移 (Phase Shift) 模擬器',
+    descriptionZh: '以 256 格點 IF-RK4 偽譜法即時求解 KdV 方程式 u_t + 6uu_x + u_xxx = 0，對照雙孤立子追撞穿透復形相位位移、Zabusky–Kruskal 餘弦裂解與純色散崩解。',
+    parameters: [],
+    keyConcepts: ['孤立子 (Soliton)', 'KdV 方程式', '非線性與色散平衡', '碰撞相位位移', '時空世界線圖'],
+    component: KdvSolitonSimulator,
+  },
+  CherenkovConeSimulator: {
+    id: 'CherenkovConeSimulator',
+    nameZh: '契倫科夫輻射 (Cherenkov Radiation) 馬赫藍光錐與 Frank–Tamm 頻譜模擬器',
+    descriptionZh: '可視化帶電粒子以低於 c 但高於介質相速度 c/n 運動時惠更斯球面波包絡形成的錐角 cosθ_C = 1/(nβ)，並同步計算 Frank–Tamm 頻譜產額。',
+    parameters: [],
+    keyConcepts: ['契倫科夫輻射', '介質相速度 c/n', '馬赫光錐角度', 'Frank–Tamm 公式', '偶極極化相干疊加'],
+    component: CherenkovConeSimulator,
+  },
+  AbyssalDarkOxygenSimulator: {
+    id: 'AbyssalDarkOxygenSimulator',
+    nameZh: '深海「暗氧」培育艙溶氧平衡與多重競爭假說檢驗模擬器',
+    descriptionZh: '在克拉里昂－克利珀頓區 (CCZ) 深海培育艙模型中對比底棲呼吸耗氧、假定多金屬結核電位產氧與氣泡／擾動人工誤差，釐清現行科學爭議與驗證方法。',
+    parameters: [],
+    keyConcepts: ['深海暗氧假說', '多金屬結核', '海水電解電位門檻', '底棲培育艙實驗', '可重複性與爭議邊界'],
+    component: AbyssalDarkOxygenSimulator,
+  },
+  PathIntegralAmplitudeSimulator: {
+    id: 'PathIntegralAmplitudeSimulator',
+    nameZh: '費曼路徑積分複數相量 e^(iS/ħ) 螺線疊加與穩態相位古典極限模擬器',
+    descriptionZh: '同步顯示彎曲空間路徑與對應複數相量箭頭串連（Cornu 螺線），揭示降低有效 ℏ_eff 時非極值路徑相位相消、唯有 δS = 0 穩態軌道存留的量子到古典過渡。',
+    parameters: [],
+    keyConcepts: ['費曼路徑積分', '作用量泛函 S[x]', '穩態相位法', '相消干涉', '最小作用量原理'],
+    component: PathIntegralAmplitudeSimulator,
+  },
+  MarangoniWineSimulator: {
+    id: 'MarangoniWineSimulator',
+    nameZh: '吉布斯－馬朗戈尼效應 (Marangoni Convection) 表面張力梯度與「酒淚」模擬器',
+    descriptionZh: '對比純水、葡萄酒與烈酒在酒杯壁薄液膜因乙醇揮發形成的表面張力梯度驅動爬升、彎月面隆起與瑞利－泰勒重力液滴墜落動態。',
+    parameters: [],
+    keyConcepts: ['馬朗戈尼效應', '酒淚 (Tears of Wine)', '表面張力梯度', '揮發驅動對流', '瑞利－泰勒重力滴落'],
+    component: MarangoniWineSimulator,
+  },
+  QuantumMpembaSimulator: {
+    id: 'QuantumMpembaSimulator',
+    nameZh: '離子阱長程 XY 自旋鏈量子莫佩巴效應與糾纏不對稱度反超模擬器',
+    descriptionZh: '精確求解 N=10 自旋鏈在 U(1) 對稱演化下兩組初態傾角的局部 Rényi-2 糾纏不對稱度 ΔS_A^(2)(t)，即時捕捉破缺更強者反超率先恢復對稱的交叉點 t*。',
+    parameters: [],
+    keyConcepts: ['量子莫佩巴效應', '糾纏不對稱度', 'U(1) 對稱恢復', '磁荷扇區機率譜', '準粒子退相干'],
+    component: QuantumMpembaSimulator,
+  },
+  RutherfordScatteringSimulator: {
+    id: 'RutherfordScatteringSimulator',
+    nameZh: '拉塞福庫侖雙曲線散射與湯姆森布丁模型截面積統計對決模擬器',
+    descriptionZh: '以自適應 RK4 即時追蹤不同瞄準偏置 b 的 α 粒子撞擊金／銀／鋁核軌跡，統計大角背散射分佈並與 csc⁴(θ/2) 截面積理論及湯姆森模型對比。',
+    parameters: [],
+    keyConcepts: ['拉塞福散射', '瞄準偏置 b', '庫侖雙曲線軌道', 'csc⁴(θ/2) 微分散射截面', '原子核半徑上限'],
+    component: RutherfordScatteringSimulator,
+  },
+  CellularAutomatonRulesSimulator: {
+    id: 'CellularAutomatonRulesSimulator',
+    nameZh: '一維 Rule 110 滑翔機以太碰撞與二維康威生命遊戲圖靈通用性模擬器',
+    descriptionZh: '切換 Wolfram 四類一維初等細胞自動機（含週期 14 以太背景下 Rule 110 滑翔機碰撞）與可點繪 2D 生命遊戲（含 Gosper 滑翔機槍與吞噬閘預設）。',
+    parameters: [],
+    keyConcepts: ['初等細胞自動機 Rule 110', '康威生命遊戲', '弱圖靈完備性', '週期以太滑翔機碰撞', 'Wolfram 四分類'],
+    component: CellularAutomatonRulesSimulator,
+  },
+  MassGapMergerSimulator: {
+    id: 'MassGapMergerSimulator',
+    nameZh: 'GW230529 下質量間隙致密雙星併合啁啾波形與潮汐變形模擬器',
+    descriptionZh: '鎖定實測啁啾質量 M = 1.94 M☉ 反解組分質量並投射於雙星質量斷層直方圖，即時模擬質量比 q 與潮汐極化度 Λ̃ 對併合前啁啾波形及截斷的影響。',
+    parameters: [],
+    keyConcepts: ['GW230529 重力波事件', '下質量間隙 (2.5–5 M☉)', '啁啾質量 (Chirp Mass)', 'TOV 極限質量', '潮汐極化度'],
+    component: MassGapMergerSimulator,
+  },
+  AttosecondHhgSimulator: {
+    id: 'AttosecondHhgSimulator',
+    nameZh: '阿秒高次諧波強場三步模型 (Three-Step Model) 電子回撞軌跡與截止光譜模擬器',
+    descriptionZh: '以二分法求解線性極化雷射場下的三步古典電子軌跡，對照短軌道、長軌道與 3.17 U_p 最大回撞動能，並繪製 I_p + 3.17 U_p 諧波平台截止光譜。',
+    parameters: [],
+    keyConcepts: ['阿秒雷射脈衝', '高次諧波 (HHG)', '三步模型', '有質動力能 U_p', 'I_p + 3.17 U_p 截止律'],
+    component: AttosecondHhgSimulator,
+  },
+  HofstadterButterflySimulator: {
+    id: 'HofstadterButterflySimulator',
+    nameZh: '霍夫施塔特蝴蝶 (Hofstadter Butterfly) 哈珀矩陣碎形能譜與陳數模擬器',
+    descriptionZh: '在瀏覽器即時對角化各分數磁通 Φ/Φ₀ = p/q 的 q×q 哈珀緊束縛矩陣繪製完整碎形蝴蝶能譜，支援碎形放大與普通晶體 vs 莫爾超晶格磁場換算。',
+    parameters: [],
+    keyConcepts: ['霍夫施塔特蝴蝶', '哈珀緊束縛方程', '不可通約磁通與晶格', '碎形能譜與陳數', '莫爾超晶格實證'],
+    component: HofstadterButterflySimulator,
   },
 };
 

@@ -1,0 +1,63 @@
+{
+  "articleId": "art-rutherford-scattering",
+  "slug": "rutherford-scattering-impact-parameter",
+  "title": "拉塞福散射與庫侖雙曲線探針：百分之一萬的彈回機率如何揭開原子核存在？",
+  "knowledgePoints": [
+    {
+      "id": "kp-ruth-thomson-failure",
+      "label": "湯姆森葡萄乾布丁模型與小角隨機漫步極限",
+      "suggestedQuestion": "為什麼約萬分之一的 α 粒子反彈事件，就能直接判處湯姆森葡萄乾布丁模型死刑？",
+      "keywords": [
+        "湯姆森模型",
+        "葡萄乾布丁",
+        "高斯定律",
+        "多次小角散射",
+        "背向反彈"
+      ],
+      "plainExplanation": "在湯姆森均勻正電球模型裡，正電荷稀釋在整個埃級原子半徑內，內部電場極為微弱，α 粒子穿過單顆原子最大偏折僅約 0.016°；即使連續穿過兩千層金箔原子做隨機累加，大於 90° 彈回的機率仍小於 10⁻³⁵⁰⁰，與蓋革和馬斯登實測的約八千至一萬分之一完全矛盾。",
+      "anchorSentenceId": "sent-4e1f666d"
+    },
+    {
+      "id": "kp-ruth-impact-parameter",
+      "label": "瞄準偏置 b 與庫侖雙曲線散射關係",
+      "suggestedQuestion": "瞄準偏置 b 是什麼？它如何決定 α 粒子飛過原子核旁邊時會拐彎多少度？",
+      "keywords": [
+        "瞄準偏置",
+        "衝擊參數",
+        "庫侖雙曲線",
+        "正面最小接近距離",
+        "飛米尺度"
+      ],
+      "plainExplanation": "瞄準偏置 b 是入射粒子初始飛行路線與原子核中心之間的垂直偏心距。當正電荷集中於點狀核心時，1/r² 庫侖斥力驅使粒子走出嚴格雙曲線軌道，滿足 tan(θ/2) = d_min / (2b)；越貼近核心（b 小於 d_min/2），偏折角就越快飆升超過 90°。",
+      "anchorSentenceId": "sent-c906b7b1"
+    },
+    {
+      "id": "kp-ruth-differential-cross-section",
+      "label": "csc⁴(θ/2) 微分散射截面積定律",
+      "suggestedQuestion": "既然實驗沒辦法瞄準單顆粒子的 b，物理學家怎麼用角度統計曲線驗證原子核是點狀力場？",
+      "keywords": [
+        "微分散射截面積",
+        "csc^4(θ/2)",
+        "立體角分佈",
+        "能量標度率",
+        "原子序Z"
+      ],
+      "plainExplanation": "實驗射束均勻灑向整片金箔，透過將面積環帶 2π b db 幾何映射到立體角 2π sinθ dθ，可直接導出每單位立體角的散射機率正比於 (z Z / E)² · csc⁴(θ/2)。這解釋了為何小角穿透佔絕大多數，卻仍有可精確預言的萬分之一大角度彈回計數。",
+      "anchorSentenceId": "sent-ae64f669"
+    },
+    {
+      "id": "kp-ruth-nuclear-radius-deviation",
+      "label": "超高能散射偏離與強核力半徑邊界",
+      "suggestedQuestion": "拉塞福公式在所有能量下都永遠成立嗎？什麼時候 α 粒子會開始偏離這條雙曲線預測？",
+      "keywords": [
+        "庫侖障壁",
+        "強核力",
+        "原子核半徑",
+        "電子屏蔽",
+        "Mott散射"
+      ],
+      "plainExplanation": "當入射粒子動能高到使最小接近距離 d_min 縮短並小於原子核真實幾何半徑（約數飛米）時，粒子就會闖入短程強核力的作用範圍，導致大角散射計數明顯偏離純靜電 csc⁴(θ/2) 預測。這道偏離轉折點反而成了人類測量原子核真實尺寸的黃金尺度。",
+      "anchorSentenceId": "sent-55e8d976"
+    }
+  ]
+}

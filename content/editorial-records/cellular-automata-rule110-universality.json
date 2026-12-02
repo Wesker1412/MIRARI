@@ -1,0 +1,107 @@
+{
+  "articleId": "art-cellular-automata-universality",
+  "slug": "cellular-automata-rule110-universality",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-26T08:30:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-gardner-1970-sciam",
+        "citation": "Gardner, M. (1970). \"Mathematical Games: The fantastic combinations of John Conway's new solitaire game 'life'.\" Scientific American, 223(4), 120–123.",
+        "doi": "10.1038/scientificamerican1070-120",
+        "peerReviewStatus": "科學普及經典原創專欄 (Scientific American Vol. 223, 1970 正式刊載)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Martin Gardner",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Scientific American 223(4), 120–123 (1970), DOI: 10.1038/scientificamerican1070-120：首次公開發表 John Conway 設計的二維 B3/S23 生命遊戲規則，帶動後續 Gosper 滑翔機槍與二維邏輯閘通用計算構造。"
+        },
+        "verifiedClaims": [
+          "Conway 生命遊戲僅依賴 8 鄰域活細胞計數之 B3/S23 規則即可湧現靜態體、振盪子與可移動之滑翔機結構",
+          "隨後的滑翔機槍與吞噬器（Eater）碰撞構造證明該二維細胞自動機可搭建布林邏輯閘與通用圖靈計算結構"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "在無窮二維方格平面上，B3/S23 生命遊戲可模擬任意有限邏輯電路與通用圖靈機"
+          ],
+          "empiricalFindings": [
+            "36 細胞組成的 Gosper 滑翔機槍每 30 世代固定發射一架對角移動的滑翔機"
+          ],
+          "hypothesesAndModels": []
+        }
+      },
+      {
+        "id": "ref-cook-2004-complex",
+        "citation": "Cook, M. (2004). \"Universality in Elementary Cellular Automata.\" Complex Systems, 15(1), 1–40.",
+        "doi": "10.25088/ComplexSystems.15.1.1",
+        "peerReviewStatus": "已完成同行評審 (Complex Systems Vol. 15, 2004 正式發表)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Matthew Cook",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Complex Systems 15(1), 1–40 (2004), DOI: 10.25088/ComplexSystems.15.1.1：嚴格證明一維初等細胞自動機 Rule 110 透過在週期 14 空間以太背景（00010011011111）上操控多類滑翔機碰撞，能精確模擬具圖靈完備性之循環標籤系統（Cyclic Tag System）。"
+        },
+        "verifiedClaims": [
+          "Rule 110 為少數落於 Class IV 秩序邊緣並完成數學證明具備通用計算能力的一維初等細胞自動機",
+          "該證明依賴循環標籤系統之等價歸約，且嚴格要求無窮遠背景預先填入特定週期以太與重複滑翔機規則序列（弱通用性）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "256 種一維三鄰域初等細胞自動機依其動力學長期行為可劃分為靜態、週期、混沌與複雜四類",
+            "循環標籤系統（Cyclic Tag System）與標準通用圖靈機在可計算性理論上嚴格等價"
+          ],
+          "empiricalFindings": [
+            "在空間週期 14、時間週期 7 的 Rule 110 以太背景中插入 A-glider (0001110111) 等局部缺陷可穩定傳播並與對向滑翔機碰撞互動"
+          ],
+          "hypothesesAndModels": [
+            "是否存在其他極簡一維二值初等規則（如極少數未決規則 Rule 54）具類似弱通用性仍在複雜系統理論探索中"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "s_i^{t+1} = F\\!\\left(s_{i-1}^t,\\, s_i^t,\\, s_{i+1}^t\\right)",
+        "unitConsistency": "離散空間索引 i、時間步長 t 與二值細胞狀態 s_i^t ∈ {0, 1} 皆為無因次整數與離散布林量",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "1D 初等細胞自動機 s_i^{t+1} = (Rule >> ((s_{i-1}^t << 2) | (s_i^t << 1) | s_{i+1}^t)) & 1；2D Conway 生命遊戲 B3/S23（3 鄰居誕生，2 或 3 鄰居存活）",
+      "numericalMethod": "140 格點（10×14 對齊以太週期）120 世代同步演化繪製時空瀑布圖及以太差分高光；72×48 環面網格即時互動更新",
+      "dynamicBehaviorVerified": "已於 Node.js 驗證 00010011011111 在 Rule 110 下嚴格以時間週期 t = 7 自我復現；插入 A-glider 與對向缺陷 B 在 140 格週期環上產生清晰斜向傳播與對撞；2D 視圖確認 36 細胞 Gosper 滑翔機槍與 7 細胞 Eater 吞噬阻斷正常運作",
+      "modelAssumptionsAndLimits": "明確標註瀏覽器為有限格數週期邊界條件，並於正文與模擬器獨立章節交代 Cook (2004) 之圖靈完備性屬「弱通用性」，必須依賴無限週期以太與循環輸入流填充，無法在全零空白背景啟動"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "硬體極簡化問題與 8 行查表初等規則 -> Wolfram 四分類矩陣比較 -> Conway 生命遊戲 B3/S23 與滑翔機邏輯流 -> CellularAutomatonRulesSimulator 雙視圖實作體驗 -> Cook 2004 循環標籤系統與以太背景結構 -> 弱通用性邊界釐清",
+    "technicalTermsDemystified": [
+      {
+        "term": "初等細胞自動機與 Wolfram 編碼",
+        "intuitiveExplanation": "每格細胞只看自己跟左右兩格的 8 種黑白排列，把對應下一回合結果排成 8 位元小抄，整組二進位數字就是規則名稱"
+      },
+      {
+        "term": "週期以太背景 (Periodic Ether)",
+        "intuitiveExplanation": "Rule 110 並非在純白紙上跑程式，而是先鋪滿一層每 7 步閃爍復位的斜紋地毯，滑翔機就是地毯上能穩定移動的皺褶缺陷"
+      },
+      {
+        "term": "循環標籤系統 (Cyclic Tag System)",
+        "intuitiveExplanation": "拿掉來回移動讀寫頭的極簡計算模型，只看隊伍最前端是 1 還是 0，決定要不要把循環規則字串排到隊伍尾端"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "如果把電腦拆到只剩黑白方格和一張八行查表小抄，局部規則如何剛好停在死寂與混沌的邊緣並孕育出通用計算能力？",
+    "interactiveRole": "CellularAutomatonRulesSimulator 整合 1D Rule 0–255 互動位元查表（含 Rule 110 以太差分高光凸顯滑翔機對撞）與 2D Conway 生命遊戲即時編輯棋盤（含 Gosper 滑翔機槍與 Eater 閘阻斷），讓讀者直觀看見計算如何從極簡局部規則湧現"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴正區分通用圖靈機之標準空白紙帶啟動條件與 Cook (2004) 證明 Rule 110 所要求的無限週期以太填充條件（弱通用性），杜絕常見科普過度簡化",
+    "在 Node 實測校準 140 格以太區塊與 A/B 滑翔機相位移（-4 與 +4 總和模 14 為 0），確保模擬器中滑翔機不破壞週期邊界條件"
+  ],
+  "unconfirmedLimits": [
+    "部分極簡低維度初等規則（如 Rule 54）是否同樣具弱通用性，以及有限格點資源對模擬實際演算法之時間空間下界仍在理論計算複雜度研究中"
+  ]
+}

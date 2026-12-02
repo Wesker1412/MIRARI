@@ -1,0 +1,116 @@
+{
+  "articleId": "art-cherenkov-radiation",
+  "slug": "cherenkov-radiation-frank-tamm-cone",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "mirari-editorial-electrodynamics-author",
+  "editorialPassDate": "2026-11-24T09:20:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-frank-tamm-1937",
+        "citation": "Frank, I., & Tamm, I. (1937). \"Coherent Visible Radiation of Fast Electrons Passing Through Matter.\" Comptes Rendus (Doklady) de l'Académie des Sciences de l'URSS, 14(3), 109–114.",
+        "peerReviewStatus": "經典電動力學院刊論文 (C. R. Acad. Sci. URSS, 1937)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Ilya Frank",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Frank & Tamm 1937 年發表於蘇聯科學院院刊第 14 卷第 3 期 109–114 頁原著，利用宏觀麥克斯韋方程組導出相干輻射條件 cos θ_C = 1/(nβ) 與頻譜能量產額公式（Frank 與 Tamm 亦因此與 Cherenkov 共同獲頒 1958 年諾貝爾物理學獎）。"
+        },
+        "verifiedClaims": [
+          "當帶電粒子在折射率為 n(ω) 的透明介質中以速度 v > c/n(ω) 運動時，產生沿 cos θ_C = 1/(nβ) 方向射出的相干錐形電磁輻射",
+          "單位路徑與頻率區間之輻射能量正比於 ω(1 - 1/(β²n²(ω)))，換算為波長譜則呈現 1/λ² 短波主導趨勢"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "狹義相對論保證任何具靜止質量之粒子速度 v 嚴格小於真空光速 c",
+            "透明介質之極化響應使電磁波相速度降至 c/n，而色散介質中之輻射條件取決於相速度而非群速度"
+          ],
+          "empiricalFindings": [
+            "核反應爐冷卻水池藍光及 Super-Kamiokande / RICH 等探測器之圓環角度幾何已獲大量高能物理與微中子實驗精密驗證"
+          ],
+          "hypothesesAndModels": [
+            "Frank–Tamm 連續介質宏觀電動力學近似，忽略極高頻原子離散共振與單一微觀碰撞游離能量損失細節"
+          ]
+        }
+      },
+      {
+        "id": "ref-cherenkov-1934",
+        "citation": "Cherenkov, P. A. (1934). \"Visible luminescence of pure liquids under the influence of γ-radiation.\" Doklady Akademii Nauk SSSR, 2, 451–454.",
+        "peerReviewStatus": "經典實驗物理院刊論文 (Dokl. Akad. Nauk SSSR, 1934)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Pavel A. Cherenkov",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cherenkov 1934 年關於純液體在伽瑪射線照射下產生非螢光型偏振藍光之原始實驗報告。"
+        },
+        "verifiedClaims": [
+          "證實純液體於高能射線照射下發出的藍光不同於一般螢光，具備特定方向性與偏振特徵"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "實驗區分相干電磁極化輻射與傳統原子能階躍遷螢光之時間、溫度與偏振特性差異"
+          ],
+          "empiricalFindings": [
+            "發現多種純淨透明液體皆會發出特徵藍色冷光"
+          ],
+          "hypothesesAndModels": [
+            "原始實驗尚未建立完整的宏觀電磁理論（後續由 Frank 與 Tamm 於 1937 年完成）"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\cos\\theta_C = \\frac{1}{n\\beta}",
+        "unitConsistency": "折射率 n 與速度比 β = v/c 皆為無因次純數，右側 1/(nβ) 無因次，與角度餘弦 cos θ_C 一致",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{d^2 N}{dx\\, d\\lambda} = \\frac{2\\pi \\alpha z^2}{\\lambda^2} \\left(1 - \\frac{1}{\\beta^2 n^2(\\lambda)}\\right)",
+        "unitConsistency": "右側精細結構常數 α 與電荷數 z 皆無因次；1/λ² 量綱為 [m⁻²]，與左側單位徑跡長度 [m⁻¹] 乘以單位波長 [m⁻¹] 之光子密度量綱 [m⁻²] 完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "介質相速度門檻 β > 1/n、契倫科夫角 cos θ_C = 1/(nβ) 與 Frank–Tamm 光子產額頻譜 d²N/(dx dλ) = (2πα/λ²)(1 - 1/(β²n²(λ)))",
+      "numericalMethod": "以 requestAnimationFrame 繪製粒子以速度 βc 前進並以相速度 c/n 擴張之惠更斯球面波列與馬赫切線錐面，右側結合柯西正常色散模型計算 280–720 nm 連續光子產額曲線與可見光積分總量",
+      "dynamicBehaviorVerified": "當 β ≤ 1/n 時球面波互不相交且光子產額為零；一旦調升 β > 1/n，相干藍光錐與黃色法線波向量箭頭立即浮現，且角度 θ_C 與 λ⁻² 藍紫主導頻譜隨 n 與 β 即時更新",
+      "modelAssumptionsAndLimits": "左圖呈現二維剖面之惠更斯波列與概念化分子電偶極極化場；右圖於 280–720 nm 光學視窗採用柯西正常色散近似，未模擬遠紫外原子共振吸收帶與 X 光波段 n(ω) < 1 之自然截止"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "反應爐藍光與相對論速限衝突之問 -> 真空光速 c 與介質相速度 c/n 之別 -> 分子電偶極極化與惠更斯馬赫錐 -> 相速度門檻 vs 群速度傳能 -> Frank–Tamm λ⁻² 藍光頻譜 -> 互動模擬驗證 -> 超級神岡與 LHC 應用 -> 極紫外截止與游離損耗邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "介質相速度 c/n",
+        "intuitiveExplanation": "就像短跑選手從跑道衝進齊腰深的泳池裡速度大幅變慢，光波在水中因與電子雲交互作用而降速至約 0.75c"
+      },
+      {
+        "term": "電偶極極化 (Electric Dipoles)",
+        "intuitiveExplanation": "帶電粒子像磁鐵般掠過水分子時，把原本對稱的分子拉扯成一端微正、一端微負的微型電荷天線"
+      },
+      {
+        "term": "惠更斯球面波包絡與馬赫錐",
+        "intuitiveExplanation": "如同水面上一連串中心不斷往前移動、半徑越來越小的圓形漣漪共同切出的 V 字形船尾浪痕"
+      }
+    ],
+    "toneReview": "清楚有力地破除「超光速違背相對論」之常見誤解，公式推導與物理圖像絲絲入扣，並嚴謹交代紫外截止邊界"
+  },
+  "aestheticsAndNarrative": {
+    "avoidFormulaicCliches": "從核反應爐冷卻池底的藍光與教科書相對論鐵律的視覺矛盾直接破題，絕無套話",
+    "coreQuestion": "既然宇宙中沒有有質量粒子能超越真空光速 c，為什麼高能粒子衝進純水裡「跑得比光快」時不會違反相對論，反而亮起幽藍色錐形輝光？",
+    "interactiveRole": "CherenkovConeSimulator 同步呈現粒子速度跨越 1/n 門檻前後的惠更斯波包絡幾何變化與 Frank–Tamm λ⁻² 藍紫光譜，讓抽象角度公式與電藍視覺色澤直接連通",
+    "narrativeStyle": "electrodynamic_shockwave",
+    "interactiveType": "cherenkov_wavefront"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格區分契倫科夫輻射角 θ_C（光子傳播波向量與粒子軌跡夾角，滿足 cos θ_C = 1/(nβ)）與波前錐面半頂角（90° - θ_C，滿足 sin α = 1/(nβ)），並在模擬器畫布上同時繪出錐面與黃色法線出射箭頭以防讀者混淆",
+    "明確釐清激發門檻取決於介質相速度 c/n(ω) 而非群速度 v_g，並補充真實介質於極紫外／X 光波段 n(ω) ≤ 1 的自然截止機制"
+  ],
+  "unconfirmedLimits": [
+    "真實探測器中粒子同時承受 Bethe–Bloch 游離能損與庫侖多重散射，會導致實際軌跡上的契倫科夫角度隨徑跡減速而逐漸收窄",
+    "強色散與雙折射晶體或極端超材料中可能出現異常色散與反向契倫科夫輻射，不在基本各向同性介質模型範圍內"
+  ]
+}

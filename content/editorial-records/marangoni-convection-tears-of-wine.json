@@ -1,0 +1,118 @@
+{
+  "articleId": "art-marangoni-tears-of-wine",
+  "slug": "marangoni-convection-tears-of-wine",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-25T09:10:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-thomson-1855-philmag",
+        "citation": "Thomson, J. (1855). \"On certain curious Motions observable at the Surfaces of Wine and other Alcoholic Liquors.\" Philosophical Magazine, 10(67), 330–333.",
+        "peerReviewStatus": "經典流體物理原典 (Philosophical Magazine 1855 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "James Thomson (Queen's College, Belfast)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Philosophical Magazine 10(67), 330–333 (1855)：詹姆斯·湯姆森首次精確闡明酒精飲料沿杯壁爬升與成淚並非糖分黏性或單純毛細吸濕，而是源自水與乙醇揮發差異引起的表面張力梯度驅動對流，並透過加蓋實驗驗證蒸發一旦停止爬升即止。"
+        },
+        "verifiedClaims": [
+          "乙醇與水混合物在玻璃壁薄液膜上的優先揮發會造成局部表面張力升高，從而向上拉曳酒液形成攀升薄膜與液滴",
+          "酒淚現象源自表面張力梯度而非糖分或甘油濃度"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "20 °C 時純水表面張力約 72.8 mN/m、飽和蒸氣壓約 2.3 kPa；純乙醇表面張力約 22.3 mN/m、飽和蒸氣壓約 5.9 kPa",
+            "自由液面切向應力平衡條件為 τ_s = dγ/dz = μ(∂u/∂y)"
+          ],
+          "empiricalFindings": [
+            "無糖的稀釋酒精溶液在乾淨玻璃杯壁一樣會形成酒淚，而純水或密閉加蓋抑制蒸發的酒杯則不產生攀升"
+          ],
+          "hypothesesAndModels": [
+            "早期半定量解釋未完整耦合薄液膜內的非線性厚度演化與液脊失穩衝擊結構"
+          ]
+        }
+      },
+      {
+        "id": "ref-venerus-2015-scirep",
+        "citation": "Venerus, D. C., & Nieto Simavilla, D. (2015). \"Tears of wine: new insights on an old phenomenon.\" Scientific Reports, 5, 16162.",
+        "doi": "10.1038/srep16162",
+        "peerReviewStatus": "已完成同行評審 (Scientific Reports 2015 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David C. Venerus (Illinois Institute of Technology)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Scientific Reports 5, 16162 (2015) 之薄膜潤滑流體力學框架：透過定量光學厚度測量與潤滑方程建模，分析馬朗戈尼通量與重力回流之動態平衡及毛細液脊結構演化。"
+        },
+        "verifiedClaims": [
+          "薄膜潤滑通量結合向上馬朗戈尼剪切項 h²(dγ/dz)/(2μ) 與向下重力排水項 ρg sinα·h³/(3μ)",
+          "前緣堆積形成之厚液脊受重力與類似瑞利－泰勒失穩機制裂解為下墜酒淚"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "長波長薄膜潤滑近似（Lubrication Approximation）為黏性薄膜塗層與毛細爬升流動標準流體力學模型"
+          ],
+          "empiricalFindings": [
+            "薄膜在攀升前緣累積出明顯隆起液脊，並隨後觸發成滴脫離回流"
+          ],
+          "hypothesesAndModels": [
+            "本互動模擬器以一維沿壁潤滑方程式結合 20 °C 經驗表面張力公式及臨界厚度成滴門檻模擬現象，略去三維周向指狀失穩與蒸發潛熱冷卻之熱毛細修正"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\tau_s = \\frac{d\\gamma}{dz} = \\mu \\left.\\frac{\\partial u}{\\partial y}\\right|_{y=h}",
+        "unitConsistency": "表面張力 γ 因次為 [N/m]，高度 z 為 [m]，故 dγ/dz 因次為 [N/m² = Pa]；右側黏度 μ 為 [Pa·s]，速度梯度 ∂u/∂y 為 [1/s]，乘積亦為 [Pa]，兩側完全一致",
+        "verified": true
+      },
+      {
+        "formula": "q(z,t) = \\frac{h^2}{2\\mu}\\frac{d\\gamma}{dz} - \\frac{\\rho g \\sin\\alpha\\, h^3}{3\\mu}",
+        "unitConsistency": "h² [m²] · (dγ/dz) [Pa] / μ [Pa·s] = [m²/s]（單位寬度體積通量）；第二項 ρg [N/m³] · h³ [m³] / μ [Pa·s] = [m²/s]，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "1D 薄膜潤滑演化方程 ∂h/∂t + ∂q/∂z = 0，耦合 20 °C 乙醇-水表面張力經驗式 γ(w) = 22.3 + 50.5/(1 + 10.5w) mN/m 及選擇性乙醇揮發衰減剖面",
+      "numericalMethod": "65 格點有限體積法沿 z ∈ [0, 32 mm] 步進（dt 依目標時間分割且設 CFL 限幅防發散），含前驅潤濕薄膜 h_pre = 2.0 μm 與超過臨界液脊厚度時之酒淚液滴週期性模擬",
+      "dynamicBehaviorVerified": "實測 0% ABV 純水模式下 τ_max = 0 Pa 且液膜零攀升；14% ABV 葡萄酒清楚爬升形成凸脊與下墜液滴；40% ABV 烈酒攀升速度與張力落差更大；點擊「已加蓋（蒸發抑制）」後 γ(z) 迅速拉平、剪應力趨零並停止落淚",
+      "modelAssumptionsAndLimits": "明確標註為一維薄膜潤滑近似與唯象蒸發衰減模型，未計入氣相自然對流、三維周向指狀波長選取或蒸發冷卻引起的熱馬朗戈尼效應"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "品酒「酒腳與糖分」常見誤解 -> 1855 詹姆斯·湯姆森破解真相 -> 乙醇高揮發率與低表面張力雙重不對稱 -> 剪應力 τ = dγ/dz 與 h² vs h³ 潤滑失穩機制 -> MarangoniWineSimulator 實測 0%/14%/40% ABV 與加蓋驗證 -> 半導體晶圓馬朗戈尼乾燥與肺泡應用",
+    "technicalTermsDemystified": [
+      {
+        "term": "表面張力 (Surface Tension)",
+        "intuitiveExplanation": "液體最表層分子彼此緊拉形成的一張「繃緊橡皮筋表皮」，純水的橡皮筋比酒精繃得緊三倍以上"
+      },
+      {
+        "term": "馬朗戈尼剪應力 (Marangoni Shear Stress)",
+        "intuitiveExplanation": "當上方液皮橡皮筋比下方緊時，沿著液面產生的一股向上拖曳液體的切向拉力"
+      },
+      {
+        "term": "潤滑近似 (Lubrication Approximation)",
+        "intuitiveExplanation": "描述極薄液膜像塗在牆上的微米級油漆一樣流動時，黏滯摩擦、表面拉力與重力之間如何結算流速的流體簡化法則"
+      },
+      {
+        "term": "瑞利－泰勒不穩定性 (Rayleigh–Taylor Instability)",
+        "intuitiveExplanation": "較重的液體懸在較輕的空氣上方積聚太厚時，會自動裂解成一顆顆懸垂水珠墜落的重力失穩現象"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼高腳杯裡的純水只會往下流，只要混入乙醇的葡萄酒卻能違背重力自己沿著杯壁往上爬、聚成凸脊後又一滴滴垂淚墜落？",
+    "interactiveRole": "MarangoniWineSimulator 並排呈現高腳杯壁側視薄膜攀升與沿壁高度的 γ(z)、ABV(z)、h(z)、τ(z) 剖面圖，讓讀者即時切換 0% 純水、14% 葡萄酒、40% 烈酒與杯口加蓋蒸發抑制對照實驗"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "校核單位換算：驗證 (1 mN/m) / (1 mm) = 1 N/m² = 1 Pa，確保模擬器與正文公式單位完全自洽",
+    "修正僅用抽象線性插值計算表面張力之誤差：改採雙親分子介面吸附曲線 γ(w) = 22.3 + 50.5/(1 + 10.5w) 貼合 14% 與 40% ABV 真實乙醇-水溶液張力值"
+  ],
+  "unconfirmedLimits": [
+    "高酒精濃度且極低濕度環境下，杯壁強烈蒸發冷卻引起的溫度梯度（熱馬朗戈尼效應）可能與濃度馬朗戈尼效應疊加或部分耦合",
+    "酒液中微量酚類、蛋白質與表面活性分子可能稍微改變實際接觸角與液脊成滴臨界尺寸"
+  ]
+}

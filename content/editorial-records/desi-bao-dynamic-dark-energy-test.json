@@ -1,0 +1,119 @@
+{
+  "articleId": "art-desi-bao-dark-energy",
+  "slug": "desi-bao-dynamic-dark-energy-test",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "mirari-editorial-cosmology-author",
+  "editorialPassDate": "2026-11-24T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-desi-2024-vi",
+        "citation": "DESI Collaboration (Adame, A. G., et al.) (2025). \"DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations.\" Journal of Cosmology and Astroparticle Physics (JCAP), 2025(02), 021 (arXiv:2404.03002).",
+        "doi": "10.1088/1475-7516/2025/02/021",
+        "peerReviewStatus": "已完成同行評審 (JCAP 2025(02), 021；2024 年 4 月先以 arXiv:2404.03002 發布)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "A. G. Adame (DESI Collaboration)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 DESI 2024 VI 正式期刊出刊頁碼 JCAP 2025(02), 021 及預印本 arXiv:2404.03002、DOI 10.1088/1475-7516/2025/02/021；確認 DR1 涵蓋紅移 0.1 < z < 4.2、標準尺 r_d ≈ 147 Mpc，以及聯合 CMB 與 Pantheon+ / Union3 / DES Y5 在 w₀–wₐ 模型對 ΛCDM 約 2.5σ、3.5σ、3.9σ 偏差數值。"
+        },
+        "verifiedClaims": [
+          "DESI DR1 BAO 以早期宇宙凍結聲學視界 r_d ≈ 147 Mpc 作為標準尺，在 0.1 < z < 4.2 紅移範圍測繪共動角直徑距離 D_M(z)/r_d 與哈伯距離 D_H(z)/r_d",
+          "DESI DR1 BAO 單獨測量與標準平坦 ΛCDM 模型仍屬相容",
+          "聯合 CMB 與三組 Ia 型超新星資料集在 w₀–wₐ 模型下，對 ΛCDM (w₀=-1, wₐ=0) 呈現約 2.5σ (Pantheon+)、3.5σ (Union3) 與 3.9σ (DES Y5) 之偏好偏差，尚未達 5σ 發現門檻"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "重子拖拽時期光子與重子退耦凍結出聲學視界 r_d ≈ 147 Mpc，並於星系兩點相關函數中留下特徵峰",
+            "廣義相對論平坦宇宙傅里德曼方程連結哈伯參數 H(z) 與物質、暗能量密度演化"
+          ],
+          "empiricalFindings": [
+            "DESI DR1 結合 CMB 與 Pantheon+/Union3/DES Y5 給出 w₀ > -1 且 wₐ < 0 的 2.5σ–3.9σ 偏好區間"
+          ],
+          "hypothesesAndModels": [
+            "Chevallier–Polarski–Linder 雙參數線性狀態方程 w(a) = w₀ + wₐ(1 - a) 屬於唯象數學參數化，高紅移跨越 w < -1 魅影邊界尚待理論與後續數據釐清"
+          ]
+        }
+      },
+      {
+        "id": "ref-chevallier-polarski-2001",
+        "citation": "Chevallier, M., & Polarski, D. (2001). \"Accelerating universes with scaling dark matter.\" International Journal of Modern Physics D, 10(2), 213–223.",
+        "doi": "10.1142/S0218271801000822",
+        "peerReviewStatus": "已完成同行評審 (Int. J. Mod. Phys. D 2001)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Michel Chevallier",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 CPL 狀態方程參數化 w(z) = w₀ + w₁ z/(1+z) 原始定義與頁面。"
+        },
+        "verifiedClaims": [
+          "提出對尺度因子線性展開之無發散雙參數暗能量狀態方程形式"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "流體能量守恆方程連結狀態方程 w(a) 與暗能量密度積分形式"
+          ],
+          "empiricalFindings": [
+            "成為現代宇宙學 BAO 與超新星聯合限制動態暗能量的標準基準參數化"
+          ],
+          "hypothesesAndModels": [
+            "低階泰勒展開於尺度因子 a 的唯象模型近似"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "w(a) = w_0 + w_a (1 - a) = w_0 + w_a \\frac{z}{1 + z}",
+        "unitConsistency": "壓力 P [Pa] 與能量密度 ρc² [J/m³ = Pa] 之比值 w 為嚴格無因次純數，尺度因子 a 與紅移 z 亦無因次",
+        "verified": true
+      },
+      {
+        "formula": "H(z) = H_0 \\sqrt{\\Omega_m (1+z)^3 + (1 - \\Omega_m) (1+z)^{3(1 + w_0 + w_a)} \\exp\\left(-\\frac{3 w_a z}{1 + z}\\right)}",
+        "unitConsistency": "平方根內所有密度比 Ω 與紅移因子皆為無因次純數，整體量綱由 H₀ [km s⁻¹ Mpc⁻¹] 決定，兩側單位一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "平坦宇宙 CPL 動態暗能量傅里德曼方程 H(z)、暗能量密度比 ρ_DE(z)/ρ_DE,0、體積平均距離 D_V(z) 及 BAO 兩點相關函數特徵峰模型",
+      "numericalMethod": "以數值梯形積分計算共動角直徑距離 D_M(z) 與 D_V(z)，即時呈現標準尺 r_d ≈ 147.09 Mpc 於相關函數之視尺度位移與 H(z)/(1+z) 膨脹速率曲線",
+      "dynamicBehaviorVerified": "切換 Pantheon+、Union3、DES Y5 參數組時，w(z) 在低紅移處大於 -1 且 ρ_DE(z) 於中紅移呈現隆起並往今日衰減，H(z)/(1+z) 曲線相對於 ΛCDM 基準出現可辨識分歧",
+      "modelAssumptionsAndLimits": "固定基準幾何平坦度、聲學視界 r_d = 147.09 Mpc 及 Ω_m = 0.315；左側星系兩點相關函數採用含高斯聲學峰的現象學示意曲線，用以直觀呈現標準尺縮放效應"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "海洋航行標準量尺提問 -> 早期光子-重子電漿聲波凍結為 147 Mpc 化石 -> DESI 0.1 < z < 4.2 橫向與徑向測繪 -> CPL w₀–wₐ 模型方程 -> 互動模擬對照 -> 2.5σ–3.9σ 偏好結果與未達 5σ 紅線 -> 超新星系統誤差與未來巡天邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "重子聲學振盪 (BAO) 與聲學視界 r_d",
+        "intuitiveExplanation": "如同池塘表面擴散的環狀水波在結冰瞬間被原地鎖死，宇宙嬰兒期的聲波在電漿退耦時凍結成半徑約 147 Mpc 的球形物質殼層"
+      },
+      {
+        "term": "標準尺 (Standard Ruler)",
+        "intuitiveExplanation": "像空拍照片裡大小已知的籃球場，只要量出它在不同距離看起來有多大，就能精確反推宇宙膨脹速率與幾何距離"
+      },
+      {
+        "term": "暗能量狀態方程參數 w",
+        "intuitiveExplanation": "衡量真空暗能量這條無形彈簧是恆定不變（w = -1），還是會隨著宇宙拉開而逐漸失去彈性的比例指標"
+      }
+    ],
+    "toneReview": "極度嚴謹客觀，在介紹 DESI 2024 VI 突破的同時堅守 5σ 判準與對超新星系統校正的依賴性，無任何誇大或標題黨用語"
+  },
+  "aestheticsAndNarrative": {
+    "avoidFormulaicCliches": "開篇以黑暗大海拋下固定標準量尺的物理類比切入，全篇無任何禁用套話",
+    "coreQuestion": "以早期宇宙 147 百萬秒差距的聲波標準尺橫跨百億年丈量膨脹史後，暗能量究竟是恆定的宇宙常數 Λ，還是正悄悄隨時間衰減？",
+    "interactiveRole": "DesiBaoExpansionSimulator 讓讀者一鍵比對 DESI 聯合 Pantheon+、Union3 與 DES Y5 的擬合曲線，並直觀看見暗能量密度在過去隆起與今日衰減的動態行為",
+    "narrativeStyle": "cosmological_ruler",
+    "interactiveType": "cosmological_bao_ruler"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格區分 DESI DR1 BAO 單獨測量（與 ΛCDM 相容）及聯合 CMB 與不同超新星樣本後出現的 2.5σ（Pantheon+）、3.5σ（Union3）、3.9σ（DES Y5）偏好差異，杜絕將其誤報為已推翻愛因斯坦宇宙常數",
+    "同時標註 arXiv:2404.03002 發布與 2025 年 JCAP 正式出刊卷期 2025(02), 021（DOI: 10.1088/1475-7516/2025/02/021）以確保文獻精確可追溯"
+  ],
+  "unconfirmedLimits": [
+    "DESI DR1 僅涵蓋五年巡天約五分之一曝光數據，後續 DR3 與 DR5 完整統計誤差縮小前尚無法確認動態暗能量是否可達 5σ 門檻",
+    "Pantheon+、Union3 與 DES Y5 三組超新星目錄在低紅移校準與宿主星系系統誤差上的分歧仍在天文學界持續複核中"
+  ]
+}

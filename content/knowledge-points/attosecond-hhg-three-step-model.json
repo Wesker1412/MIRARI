@@ -1,0 +1,77 @@
+{
+  "articleId": "art-attosecond-hhg",
+  "slug": "attosecond-hhg-three-step-model",
+  "title": "阿秒雷射與強場三步模型：強雷射如何把電子扯出原子再撞回原子核換取十億分之十億分之一秒閃光？",
+  "knowledgePoints": [
+    {
+      "id": "kp-attosecond-tunnel-ionization",
+      "label": "第一步：強場壓斜位能牆與隧道電離",
+      "suggestedQuestion": "為什麼強紅外雷射光子能量遠小於游離能，卻能把電子從原子裡扯出來？",
+      "keywords": [
+        "隧道電離",
+        "強場三步模型",
+        "位能壁壘",
+        "量子穿隧",
+        "科克姆"
+      ],
+      "plainExplanation": "單顆紅外光子的能量只有約 1.55 電子伏特，遠低於惰性氣體十幾電子伏特的束縛能。但當雷射峰強度達到每平方公分 10¹⁴ 瓦特等級時，外加電場會把原子原本對稱的庫侖位能深井大幅壓斜，讓壁壘變得又薄又矮，使價電子直接透過量子穿隧滲漏到自由空間。",
+      "anchorSentenceId": "sent-0c79102d"
+    },
+    {
+      "id": "kp-attosecond-ponderomotive-energy",
+      "label": "第二步：有質動力能 U_p 與波長平方律",
+      "suggestedQuestion": "決定電子回撞威力的「有質動力能 U_p」是什麼？為什麼用中紅外長波長雷射可以讓能量暴增？",
+      "keywords": [
+        "有質動力能",
+        "U_p",
+        "振盪加速",
+        "波長平方",
+        "強場近似"
+      ],
+      "plainExplanation": "自由電子在振盪雷射電場裡來回擺盪獲得的週期平均動能就是有質動力能 U_p = e²E₀²/(4m_e ω²)。它與雷射強度及波長平方成正比，波長越長代表電場反轉前的加速時間越久，電子被甩出去再拉回來時累積的衝撞速度也就越驚人。",
+      "anchorSentenceId": "sent-225a11da"
+    },
+    {
+      "id": "kp-attosecond-short-long-trajectories",
+      "label": "短軌道與長軌道的相干分岔",
+      "suggestedQuestion": "高次諧波的「短軌道」和「長軌道」有什麼差別？為什麼只有電場峰後誕生的電子能回家？",
+      "keywords": [
+        "短軌道",
+        "長軌道",
+        "電離相位",
+        "回撞",
+        "相位匹配"
+      ],
+      "plainExplanation": "只有電場剛過峰值（0° 到 90°）才穿隧出發的電子，反轉後的電場才拉得回來；在峰前出發的電子只會永久漂走。回撞家族又分兩支：18° 之後出發的「短軌道」飛得近且滯空短，光束較易聚焦篩選；0° 到 18° 出發的「長軌道」繞遠路滯空久，較容易發散。",
+      "anchorSentenceId": "sent-af7f0ec8"
+    },
+    {
+      "id": "kp-attosecond-cutoff-law",
+      "label": "高次諧波截止定律 E_max = I_p + 3.17 U_p",
+      "suggestedQuestion": "高次諧波平台最高能衝到多少能量？3.17 U_p 這個神秘數字是怎麼來的？",
+      "keywords": [
+        "截止定律",
+        "3.17 U_p",
+        "高次諧波平台",
+        "極紫外光",
+        "電離相位 18 度"
+      ],
+      "plainExplanation": "用牛頓定律積分電子在交變電場的回撞速度，恰好會在電離相位約 18°、長短軌道交會處達到最大回撞動能 3.17 倍有質動力能。加上電子復合歸還的原子游離能 I_p，便精準鎖定了整排諧波頻譜突然斷崖截止的極限光子能量 E_max = I_p + 3.17 U_p。",
+      "anchorSentenceId": "sent-82fb61f9"
+    },
+    {
+      "id": "kp-attosecond-rabbitt-train",
+      "label": "從高次諧波頻梳合成阿秒脈衝序列",
+      "suggestedQuestion": "高次諧波光譜是一排奇數倍頻光子，科學家怎麼證明它們真的組成了幾百阿秒的閃光？",
+      "keywords": [
+        "阿秒脈衝序列",
+        "RABBITT",
+        "相位鎖定",
+        "250 阿秒",
+        "Agostini"
+      ],
+      "plainExplanation": "2001 年皮埃爾·阿戈斯蒂尼等人於《Science》利用 RABBITT 雙光子干涉技術，測量氬氣產生的第 11 到 19 階高次諧波相對相位，證實這些寬頻諧波在時間上高度同步鎖相，合成了彼此間隔 1.35 飛秒、單顆寬度僅約 250 阿秒的超快閃光序列。",
+      "anchorSentenceId": "sent-df75384b"
+    }
+  ]
+}

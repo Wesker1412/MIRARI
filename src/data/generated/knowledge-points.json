@@ -1,5 +1,82 @@
 [
   {
+    "articleId": "art-abyssal-dark-oxygen",
+    "slug": "abyssal-dark-oxygen-nodules-debate",
+    "title": "深海「暗氧（Dark Oxygen）」假說與科學界激辯：無光洋底多金屬結核真的在電解海水嗎？",
+    "knowledgePoints": [
+      {
+        "id": "kp-ccz-benthic-chamber-anomaly",
+        "label": "CCZ 深海底棲培育艙溶氧異常上升的觀測現象",
+        "suggestedQuestion": "在沒有陽光的 4,000 公尺深海，Sweetman 等人在培育艙裡究竟測到了什麼反常現象？",
+        "keywords": [
+          "克拉里昂克利珀頓區",
+          "底棲培育艙",
+          "暗氧",
+          "氯化汞對照組",
+          "Sweetman 2024"
+        ],
+        "plainExplanation": "在太平洋約 4,000 公尺深海的底棲培育艙實驗中，溶解氧原本應該隨沉積物微生物呼吸而下降，但 Sweetman 等人（2024）觀測到多組培育艙溶氧在 48 小時內反而上升，即使加入氯化汞抑制生物呼吸後依然出現淨增氧現象，因此推測可能與多金屬結核的非生物機制有關。",
+        "anchorSentenceId": "sent-deb16d65"
+      },
+      {
+        "id": "kp-nodule-surface-voltage-geobattery",
+        "label": "多金屬結核表面 0.95 V 電位差與「地質電池」推測",
+        "suggestedQuestion": "科學家為什麼會聯想到「地質電池」來解釋深海暗氧？結核表面真的有電壓嗎？",
+        "keywords": [
+          "多金屬結核",
+          "地質電池",
+          "0.95 V",
+          "表面電位差",
+          "氧化錳礦物"
+        ],
+        "plainExplanation": "作者團隊將打撈上船的錳鐵多金屬結核以探針量測表面電位差，記錄到最高約 0.95 V 的電壓。由於結核由多種過渡金屬氧化物層狀交錯構成，研究團隊推測多顆結核若以某種方式耦合或串聯，或許能構成驅動海水電解的天然地質電池——但這目前仍屬假說而非實證定論。",
+        "anchorSentenceId": "sent-7b621122"
+      },
+      {
+        "id": "kp-water-splitting-123v-overpotential-gap",
+        "label": "1.23 V 水分解熱力學底線與過電位的現實鴻溝",
+        "suggestedQuestion": "為什麼 0.95 V 的電位差無法直接電解海水？1.23 V 和「過電位」分別代表什麼門檻？",
+        "keywords": [
+          "1.23 V",
+          "熱力學分解電壓",
+          "過電位",
+          "析氧反應",
+          "電解海水門檻"
+        ],
+        "plainExplanation": "在電化學熱力學中，把水分解為氧氣與氫氣的標準理論最低電壓為 1.23 V；而在真實海水中，由於四電子析氧反應（OER）動力學阻力（即過電位）與氯離子競爭氧化，實際往往需要 1.6 V 以上才能穩定產氧。單顆結核測得的 0.95 V 低於 1.23 V 理論底線，且在導電海水中如何避免短路達成串聯仍缺乏原位證據。",
+        "anchorSentenceId": "sent-b810f9b8"
+      },
+      {
+        "id": "kp-missing-hydrogen-stoichiometry",
+        "label": "能量守恆上限與化學計量氫氣（H₂）缺席檢驗",
+        "suggestedQuestion": "如果結核真的在電解海水產生氧氣，照理說還應該同時測到什麼關鍵氣體？",
+        "keywords": [
+          "化學計量比",
+          "2:1 產氫",
+          "能量守恆",
+          "有限礦物電容",
+          "還原副產物"
+        ],
+        "plainExplanation": "根據 2H₂O → O₂ + 2H₂ 的化學計量關係，每生成 1 莫耳氧氣就必須同時在陰極生成 2 莫耳氫氣（或對應還原產物）；同時在沒有外部光能輸入的深海，純化學電池受有限礦物存量約束無法無限產氧。原論文並未同步證實 2:1 的氫氣累積，使真實電解說仍有關鍵證據缺口。",
+        "anchorSentenceId": "sent-735b3e80"
+      },
+      {
+        "id": "kp-benthic-chamber-bubble-artifact",
+        "label": "培育艙殘留氣泡高壓溶入與密封擾動偽訊號",
+        "suggestedQuestion": "如果不是電解產氧，還有什麼實驗誤差可能讓深海培育艙裡的氧氣讀數不降反升？",
+        "keywords": [
+          "氣泡殘留",
+          "高壓溶解",
+          "實驗偽訊號",
+          "氮氣示蹤",
+          "獨立重複驗證"
+        ],
+        "plainExplanation": "多名深海地球化學家指出，培育艙從船上降落至約 40 MPa 高壓海底時，頂蓋或管路死角殘留的微小空氣氣泡會受高壓強制溶入水體，造成純物理性的溶氧上升，且不會被氯化汞毒殺生物抑制。因此未來必須搭配同步偵測 H₂ 與大氣惰性氣體 N₂/Ar 的新型原位實驗重複驗證。",
+        "anchorSentenceId": "sent-a6f51c93"
+      }
+    ]
+  },
+  {
     "articleId": "art-neuron-action-potential",
     "slug": "action-potential-hodgkin-huxley",
     "title": "神經元的數位之火：動作電位的全或無定律與離子閘門",
@@ -456,6 +533,83 @@
         ],
         "plainExplanation": "1997 年日本科學家野地博行將 ATP 合成酶催化頭固定在載玻片上，在露出的旋轉軸末端掛上一根微米長螢光肌動蛋白絲作為指針，親眼目睹指針在 ATP 驅動下連續旋轉超過百圈並展現 120 度步進；2001 年安田涼平等人進一步利用微小膠體金珠去除流阻，測得飽和轉速高達每秒 130 圈並解析出 90 度與 30 度子步進。",
         "anchorSentenceId": "sent-3ef31b1c"
+      }
+    ]
+  },
+  {
+    "articleId": "art-attosecond-hhg",
+    "slug": "attosecond-hhg-three-step-model",
+    "title": "阿秒雷射與強場三步模型：強雷射如何把電子扯出原子再撞回原子核換取十億分之十億分之一秒閃光？",
+    "knowledgePoints": [
+      {
+        "id": "kp-attosecond-tunnel-ionization",
+        "label": "第一步：強場壓斜位能牆與隧道電離",
+        "suggestedQuestion": "為什麼強紅外雷射光子能量遠小於游離能，卻能把電子從原子裡扯出來？",
+        "keywords": [
+          "隧道電離",
+          "強場三步模型",
+          "位能壁壘",
+          "量子穿隧",
+          "科克姆"
+        ],
+        "plainExplanation": "單顆紅外光子的能量只有約 1.55 電子伏特，遠低於惰性氣體十幾電子伏特的束縛能。但當雷射峰強度達到每平方公分 10¹⁴ 瓦特等級時，外加電場會把原子原本對稱的庫侖位能深井大幅壓斜，讓壁壘變得又薄又矮，使價電子直接透過量子穿隧滲漏到自由空間。",
+        "anchorSentenceId": "sent-0c79102d"
+      },
+      {
+        "id": "kp-attosecond-ponderomotive-energy",
+        "label": "第二步：有質動力能 U_p 與波長平方律",
+        "suggestedQuestion": "決定電子回撞威力的「有質動力能 U_p」是什麼？為什麼用中紅外長波長雷射可以讓能量暴增？",
+        "keywords": [
+          "有質動力能",
+          "U_p",
+          "振盪加速",
+          "波長平方",
+          "強場近似"
+        ],
+        "plainExplanation": "自由電子在振盪雷射電場裡來回擺盪獲得的週期平均動能就是有質動力能 U_p = e²E₀²/(4m_e ω²)。它與雷射強度及波長平方成正比，波長越長代表電場反轉前的加速時間越久，電子被甩出去再拉回來時累積的衝撞速度也就越驚人。",
+        "anchorSentenceId": "sent-225a11da"
+      },
+      {
+        "id": "kp-attosecond-short-long-trajectories",
+        "label": "短軌道與長軌道的相干分岔",
+        "suggestedQuestion": "高次諧波的「短軌道」和「長軌道」有什麼差別？為什麼只有電場峰後誕生的電子能回家？",
+        "keywords": [
+          "短軌道",
+          "長軌道",
+          "電離相位",
+          "回撞",
+          "相位匹配"
+        ],
+        "plainExplanation": "只有電場剛過峰值（0° 到 90°）才穿隧出發的電子，反轉後的電場才拉得回來；在峰前出發的電子只會永久漂走。回撞家族又分兩支：18° 之後出發的「短軌道」飛得近且滯空短，光束較易聚焦篩選；0° 到 18° 出發的「長軌道」繞遠路滯空久，較容易發散。",
+        "anchorSentenceId": "sent-af7f0ec8"
+      },
+      {
+        "id": "kp-attosecond-cutoff-law",
+        "label": "高次諧波截止定律 E_max = I_p + 3.17 U_p",
+        "suggestedQuestion": "高次諧波平台最高能衝到多少能量？3.17 U_p 這個神秘數字是怎麼來的？",
+        "keywords": [
+          "截止定律",
+          "3.17 U_p",
+          "高次諧波平台",
+          "極紫外光",
+          "電離相位 18 度"
+        ],
+        "plainExplanation": "用牛頓定律積分電子在交變電場的回撞速度，恰好會在電離相位約 18°、長短軌道交會處達到最大回撞動能 3.17 倍有質動力能。加上電子復合歸還的原子游離能 I_p，便精準鎖定了整排諧波頻譜突然斷崖截止的極限光子能量 E_max = I_p + 3.17 U_p。",
+        "anchorSentenceId": "sent-82fb61f9"
+      },
+      {
+        "id": "kp-attosecond-rabbitt-train",
+        "label": "從高次諧波頻梳合成阿秒脈衝序列",
+        "suggestedQuestion": "高次諧波光譜是一排奇數倍頻光子，科學家怎麼證明它們真的組成了幾百阿秒的閃光？",
+        "keywords": [
+          "阿秒脈衝序列",
+          "RABBITT",
+          "相位鎖定",
+          "250 阿秒",
+          "Agostini"
+        ],
+        "plainExplanation": "2001 年皮埃爾·阿戈斯蒂尼等人於《Science》利用 RABBITT 雙光子干涉技術，測量氬氣產生的第 11 到 19 階高次諧波相對相位，證實這些寬頻諧波在時間上高度同步鎖相，合成了彼此間隔 1.35 飛秒、單顆寬度僅約 250 阿秒的超快閃光序列。",
+        "anchorSentenceId": "sent-df75384b"
       }
     ]
   },
@@ -1275,6 +1429,69 @@
     ]
   },
   {
+    "articleId": "art-cellular-automata-universality",
+    "slug": "cellular-automata-rule110-universality",
+    "title": "Rule 110 與生命遊戲：極簡二值格子規則如何在規則邊緣誕生通用計算？",
+    "knowledgePoints": [
+      {
+        "id": "kp-ca-wolfram-four-classes",
+        "label": "一維初等規則的 8 位元查表與 Wolfram 四大分類",
+        "suggestedQuestion": "一維初等細胞自動機的「Rule 110」這個數字是怎麼編出來的？它跟混沌規則有什麼差別？",
+        "keywords": [
+          "初等細胞自動機",
+          "Wolfram分類",
+          "Rule 110",
+          "Rule 30",
+          "秩序邊緣"
+        ],
+        "plainExplanation": "一維初等自動機每格只看自己與左右共 3 格的黑白組合（共 8 種），將對應輸出 0 或 1 排成 8 位元二進位碼便得到 0 至 255 的規則編號。Rule 250 與 190 分別凍結成靜態或短週期條紋，Rule 30 陷入攪碎訊號的混沌，唯獨 Rule 110 卡在秩序與混沌邊緣，能讓穩定結構長途行走並互動。",
+        "anchorSentenceId": "sent-bfb03511"
+      },
+      {
+        "id": "kp-ca-life-glider-gun",
+        "label": "Conway 生命遊戲 B3/S23 與滑翔機邏輯訊號",
+        "suggestedQuestion": "只靠「鄰居數等於 3 誕生、2 或 3 存活」的二維格子，怎麼有辦法搭建邏輯閘和電腦？",
+        "keywords": [
+          "Conway生命遊戲",
+          "B3/S23",
+          "Gosper滑翔機槍",
+          "滑翔機",
+          "邏輯閘"
+        ],
+        "plainExplanation": "1970 年代發現的 Gosper 滑翔機槍打破了生命遊戲族群必然有限的猜想，它能每 30 代穩定射出斜向飛行的滑翔機作為脈衝位元；當兩道滑翔機流在特定相位對撞或遇到靜態吞噬器（Eater）時，可實現訊號湮滅與轉向，從而組裝出完整的 AND、OR、NOT 布林邏輯閘。",
+        "anchorSentenceId": "sent-ca5c890f"
+      },
+      {
+        "id": "kp-ca-cook-cyclic-tag",
+        "label": "Cook 2004 證明：以太背景與循環標籤系統",
+        "suggestedQuestion": "一維線段上的訊號迎面相撞躲無可躲，馬修·庫克是怎麼證明 Rule 110 具備圖靈完備性的？",
+        "keywords": [
+          "Matthew Cook",
+          "循環標籤系統",
+          "週期以太背景",
+          "滑翔機碰撞",
+          "圖靈完備"
+        ],
+        "plainExplanation": "Cook 先將計算目標化簡為不需要讀寫頭來回移動的單向「循環標籤系統」，接著在 Rule 110 中利用特定 14 位元重複字串（00010011011111）構築週期閃爍的「以太背景」，讓多款固定速度的滑翔機得以穩定行駛並藉碰撞模擬資料讀取與規則追加。",
+        "anchorSentenceId": "sent-f829280d"
+      },
+      {
+        "id": "kp-ca-weak-universality-boundary",
+        "label": "Rule 110 弱通用性的無限週期背景邊界條件",
+        "suggestedQuestion": "這是否代表在全空白的一維紙帶上隨便點一點，Rule 110 就能自動運算任何程式？",
+        "keywords": [
+          "弱通用性",
+          "背景填充條件",
+          "不動點",
+          "計算複雜度",
+          "有限邊界"
+        ],
+        "plainExplanation": "不是的。Rule 110 的全 0 空白態完全死寂不會演化，因此 Cook 證明的是「弱通用性」：必須在計算區域兩側的無窮遠處預先鋪滿週期以太背景及重複發射的規則滑翔機序列，才能進行任意通用計算；這也提醒我們模擬中初態設定與邊界條件的決定性角色。",
+        "anchorSentenceId": "sent-b0c72c90"
+      }
+    ]
+  },
+  {
     "articleId": "art-chandrasekhar-limit",
     "slug": "chandrasekhar-limit-white-dwarf",
     "title": "恆星命運的重力休止符：錢德拉塞卡極限與電子簡併壓的極致博弈",
@@ -1377,6 +1594,81 @@
         ],
         "plainExplanation": "雙擺的翻滾不是外來噪聲，它的每一幀運動都嚴格服從完全確定的牛頓力學方程，總機械能分毫不差地守恆。由完全精確、沒有任何隨機項的物理定律，自發誕生出無法長久預測的混沌行為，這正是經典物理學最迷人的哲學意涵。",
         "anchorSentenceId": "sent-df6a59db"
+      }
+    ]
+  },
+  {
+    "articleId": "art-cherenkov-radiation",
+    "slug": "cherenkov-radiation-frank-tamm-cone",
+    "title": "契倫科夫輻射（Cherenkov Radiation）：粒子在水中跑得比光快為何會亮起幽藍錐形輝光？",
+    "knowledgePoints": [
+      {
+        "id": "kp-phase-velocity-vs-vacuum-c",
+        "label": "超越介質相速度 c/n 而非真空光速 c",
+        "suggestedQuestion": "契倫科夫輻射說粒子在水中跑得比光快，這樣不就違反愛因斯坦相對論了嗎？",
+        "keywords": [
+          "真空光速 c",
+          "相速度 c/n",
+          "折射率 n",
+          "相對論",
+          "門檻條件"
+        ],
+        "plainExplanation": "完全沒有違反相對論。狹義相對論限制的是粒子永遠無法超越「真空光速 c」；但在折射率 n > 1 的純水中，光波的相速度降至 c/n（約 0.75c）。只要高能粒子的速度比滿足 1/n < β < 1，它便在不打破宇宙速限的前提下超越了水中的光相速度。",
+        "anchorSentenceId": "sent-f17150ac"
+      },
+      {
+        "id": "kp-dipole-polarization-huygens",
+        "label": "介質分子暫態電偶極極化輻射",
+        "suggestedQuestion": "在水中直線飛行的粒子為什麼會發光？光究竟是粒子自己發的還是水分子發的？",
+        "keywords": [
+          "電偶極",
+          "極化",
+          "電子雲",
+          "介質分子",
+          "偶極輻射"
+        ],
+        "plainExplanation": "在真空中勻速運動的帶電粒子不會輻射，真正發出電磁波的是沿途被粒子電場擾動的水分子。帶電粒子掠過時會將兩側電中性分子短暫拉扯成不對稱的電偶極，當分子電子雲彈回平衡位置時便向外釋放出微弱的球面電磁小波。",
+        "anchorSentenceId": "sent-39acad0a"
+      },
+      {
+        "id": "kp-cherenkov-mach-cone-angle",
+        "label": "惠更斯波前包絡與契倫科夫角 θ_C",
+        "suggestedQuestion": "為什麼超出介質光速後，散開的小波會聚焦成圓錐形的光束？夾角怎麼算？",
+        "keywords": [
+          "惠更斯球面波",
+          "馬赫錐",
+          "契倫科夫角",
+          "相干疊加",
+          "cosθ_C = 1/(nβ)"
+        ],
+        "plainExplanation": "當粒子速度超過球面光波擴張速度 c/n 時，所有先後激發的惠更斯球面波會在粒子後方切線上發生相干建設性疊加，形成如同超音速戰機音爆般的圓錐波前。垂直於波前的光子出射方向與粒子軌跡夾角嚴格滿足 cos θ_C = 1/(nβ)。",
+        "anchorSentenceId": "sent-df82a19d"
+      },
+      {
+        "id": "kp-frank-tamm-blue-spectrum",
+        "label": "Frank–Tamm λ⁻² 頻譜與電藍紫光",
+        "suggestedQuestion": "為什麼核反應爐水池裡的契倫科夫輻射總是呈現幽藍色，而不是白光或紅光？",
+        "keywords": [
+          "Frank-Tamm公式",
+          "光子產額",
+          "λ⁻²",
+          "藍紫光"
+        ],
+        "plainExplanation": "根據 Frank–Tamm 公式，每單位路徑長度和單位波長區間的光子產額 d²N/(dx dλ) 正比於 1/λ²。波長較短的紫藍光（約 400 nm）產額將近紅光（680 nm）的三倍，加上水對紅光的吸收特性，使其呈現標誌性的電藍紫輝光。",
+        "anchorSentenceId": "sent-248895da"
+      },
+      {
+        "id": "kp-uv-dispersion-cutoff",
+        "label": "真實介質色散與極紫外自然截止",
+        "suggestedQuestion": "既然波長越短產額按 1/λ² 越強，為什麼伽瑪射線或 X 光能量不會無限大發散？",
+        "keywords": [
+          "色散",
+          "紫外截止",
+          "電漿頻率",
+          "折射率 n(ω)"
+        ],
+        "plainExplanation": "真實介質的折射率是頻率函數 n(ω)。當頻率進入遠紫外與 X 光波段時，原子電子雲跟不上高頻電場振盪，折射率會迅速跌落至 n(ω) ≤ 1，此時 n(ω)β < 1 使契倫科夫條件自動失效，輻射產額自然歸零，不會產生無窮大發散。",
+        "anchorSentenceId": "sent-6ba79c40"
       }
     ]
   },
@@ -1623,6 +1915,82 @@
     ]
   },
   {
+    "articleId": "art-desi-bao-dark-energy",
+    "slug": "desi-bao-dynamic-dark-energy-test",
+    "title": "宇宙膨脹正在踩煞車嗎？DESI 重子聲學振盪測量對動態暗能量的試煉",
+    "knowledgePoints": [
+      {
+        "id": "kp-bao-standard-ruler",
+        "label": "重子聲學振盪標準尺 r_d",
+        "suggestedQuestion": "早期宇宙留下的「147 百萬秒差距標準尺」究竟是怎麼形成的？",
+        "keywords": [
+          "重子聲學振盪",
+          "BAO",
+          "聲學視界",
+          "標準尺",
+          "147 Mpc"
+        ],
+        "plainExplanation": "在大爆炸後三十八萬年前，光子與重子物質緊密耦合，受輻射壓與引力對抗激發出球面聲波；當宇宙冷卻結合為中性氫原子時，聲波驟然熄火，將物質殼層原地凍結在半徑約 147 百萬秒差距（Mpc）的共動尺度上，成為一把跟著宇宙一起膨脹、可用來量測百億年距離演化的標準尺。",
+        "anchorSentenceId": "sent-5cf75677"
+      },
+      {
+        "id": "kp-desi-dr1-redshift-range",
+        "label": "DESI 跨越紅移 0.1–4.2 的雙向測繪",
+        "suggestedQuestion": "DESI 如何同時量出不同紅移時代的橫向距離與宇宙膨脹速率 H(z)？",
+        "keywords": [
+          "DESI",
+          "DR1",
+          "哈伯參數 H(z)",
+          "角直徑距離",
+          "萊曼阿爾法森林"
+        ],
+        "plainExplanation": "DESI 利用五千條光纖測繪超過六百萬個星系、類星體與萊曼阿爾法森林，將 BAO 測繪推進至 0.1 < z < 4.2。橫向測量標準尺張開的夾角可定出共動角直徑距離 D_M(z)/r_d，沿視線方向測量紅移厚度則可直接讀取當時的膨脹速率 H(z)。",
+        "anchorSentenceId": "sent-ee6ca98d"
+      },
+      {
+        "id": "kp-cpl-w0-wa-model",
+        "label": "w₀–wₐ 動態狀態方程參數化",
+        "suggestedQuestion": "什麼是 w₀–wₐ 模型？它和標準宇宙常數 ΛCDM 有什麼差別？",
+        "keywords": [
+          "w0-wa",
+          "CPL參數化",
+          "狀態方程",
+          "ΛCDM",
+          "動態暗能量"
+        ],
+        "plainExplanation": "標準 ΛCDM 假設宇宙常數的狀態方程永遠固定在 w = -1（對應 w₀ = -1, wₐ = 0），代表暗能量密度萬古不變。CPL 雙參數模型 w(a) = w₀ + wₐ(1 - a) 則允許暗能量壓力密度比隨宇宙尺度因子演化，藉此檢驗暗能量是否正隨時間減弱或變化。",
+        "anchorSentenceId": "sent-5d8a356d"
+      },
+      {
+        "id": "kp-desi-sigma-threshold",
+        "label": "2.5σ–3.9σ 偏差與超新星資料集敏感度",
+        "suggestedQuestion": "為什麼 DESI 結合不同超新星資料集時，偏離宇宙常數的統計顯著性會從 2.5σ 變到 3.9σ？",
+        "keywords": [
+          "Pantheon+",
+          "Union3",
+          "DES Y5",
+          "超新星",
+          "系統誤差"
+        ],
+        "plainExplanation": "DESI DR1 BAO 單獨測量與 ΛCDM 仍屬相容；只有在聯合 CMB 與 Ia 型超新星資料集時才浮現 w₀ > -1, wₐ < 0 的動態偏好。由於 Pantheon+（約 2.5σ）、Union3（約 3.5σ）與 DES Y5（約 3.9σ）在測光定標與低紅移樣本處理上存在系統誤差差異，顯著性明顯受超新星目錄影響。",
+        "anchorSentenceId": "sent-8361d6e4"
+      },
+      {
+        "id": "kp-no-five-sigma-overthrow",
+        "label": "未達 5σ 發現門檻的科學界線",
+        "suggestedQuestion": "DESI 的結果是否已經推翻了愛因斯坦的宇宙常數？",
+        "keywords": [
+          "5σ門檻",
+          "宇宙常數",
+          "科學邊界",
+          "審慎判讀"
+        ],
+        "plainExplanation": "絕對還沒。在物理學中，2.5σ 至 3.9σ 僅屬於值得高度追蹤的重要線索，距離確立新物理發現所需的 5σ 黃金門檻仍有距離，且受超新星系統校正與雙參數模型選擇影響甚深，因此絕不能宣稱已經推翻愛因斯坦宇宙常數。",
+        "anchorSentenceId": "sent-64dad135"
+      }
+    ]
+  },
+  {
     "articleId": "art-drosophila-connectome-flywire",
     "slug": "drosophila-whole-brain-connectome-flywire",
     "title": "五千萬個突觸繪就的果蠅全腦地圖：FlyWire 連結體揭示了什麼，又不能回答什麼？",
@@ -1822,6 +2190,83 @@
         ],
         "plainExplanation": "旋轉黑洞外圍存在一個時空本身都在飛速旋轉的區域（能層）。當磁阻滯盤帶來的強大磁力線穿透這個區域時，旋轉的時空會像擰麻花一樣扭曲磁力線，將黑洞本身的自旋動能沿著轉軸方向抽取出來，轉化為威力無比的電磁能流，將周圍粒子加速到 99% 光速並噴向宇宙深空。",
         "anchorSentenceId": "sent-ed273842"
+      }
+    ]
+  },
+  {
+    "articleId": "art-feynman-path-integral",
+    "slug": "feynman-path-integral-stationary-phase",
+    "title": "費曼路徑積分：為何量子粒子「把所有可能路徑都走過一遍」卻恰好導出古典最小作用量？",
+    "knowledgePoints": [
+      {
+        "id": "kp-action-functional-ledger",
+        "label": "拉格朗日作用量 S[x] 作為時空路徑的總帳本",
+        "suggestedQuestion": "什麼是「作用量（Action）」？為什麼古典力學總說粒子會挑作用量極值的路線走？",
+        "keywords": [
+          "作用量",
+          "拉格朗日函數",
+          "最小作用量原理",
+          "變分法",
+          "δS = 0"
+        ],
+        "plainExplanation": "作用量 S 是把粒子沿著整條路徑每一瞬間的動能減去位能（L = T − V）隨時間累加起來的總數值。古典分析力學發現，真實運動軌跡永遠滿足一階變分為零（δS = 0）的極值條件，例如自由粒子走直線、重力拋體走拋物線。",
+        "anchorSentenceId": "sent-e2c44662"
+      },
+      {
+        "id": "kp-feynman-phasor-equal-magnitude",
+        "label": "每條量子路徑等長且帶有旋轉相位 e^{iS/ħ}",
+        "suggestedQuestion": "既然費曼路徑積分說每條路徑的振幅大小都一樣是 1，為什麼繞去月球的離譜路線不會出現？",
+        "keywords": [
+          "費曼路徑積分",
+          "複數相量",
+          "e^{iS/ħ}",
+          "量子傳播子",
+          "等振幅權重"
+        ],
+        "plainExplanation": "在費曼的 1948 年表象中，每條路徑都對應一根長度固定為 1、但指向角度等於 S[x]/ħ 弧度的複數小箭頭（相量）。粒子抵達終點的總機率不是單看一條路，而是把所有路徑的箭頭首尾相接後看總和長度平方，因此方向不一致的箭頭就會互相抵銷。",
+        "anchorSentenceId": "sent-57b5462f"
+      },
+      {
+        "id": "kp-destructive-cornu-spiral-tails",
+        "label": "非古典斜坡區劇烈旋轉相消捲成的 Cornu 螺線",
+        "suggestedQuestion": "為什麼遠離古典軌道的路徑相加起來會捲成「Cornu 螺線」並且互相抵銷歸零？",
+        "keywords": [
+          "Cornu 螺線",
+          "相消干涉",
+          "宏觀極限",
+          "普朗克常數",
+          "相位快速振盪"
+        ],
+        "plainExplanation": "在遠離極值軌道的區域，作用量 S(u) 隨路徑微調快速改變；當作用量遠大於普朗克常數 ħ 時，緊鄰路徑的相位角就會狂轉好幾百圈。把這群方向亂轉的箭頭首尾串聯起來，會在複數平面不斷原地打轉捲成緊密的 Cornu 螺線，淨向量貢獻幾乎完全歸零。",
+        "anchorSentenceId": "sent-5fa8b580"
+      },
+      {
+        "id": "kp-stationary-phase-constructive-bridge",
+        "label": "δS = 0 穩態相位谷底的建設性同相疊加",
+        "suggestedQuestion": "古典軌道為什麼剛好出現在「穩態相位（Stationary Phase）」那一點？",
+        "keywords": [
+          "穩態相位",
+          "建設性干涉",
+          "同調寬度",
+          "極值谷底",
+          "量子至古典過渡"
+        ],
+        "plainExplanation": "在作用量極值點（δS = 0）處，作用量曲線像碗底一樣平坦，因此附近一小束鄰近路徑的 S 值幾乎不變，對應的相量箭頭全都指向幾乎同一個方向並肩疊加，形成貫穿 Cornu 螺線兩端漩渦的筆直主幹道，撐起整個總振幅向量。",
+        "anchorSentenceId": "sent-3af6adef"
+      },
+      {
+        "id": "kp-macroscopic-quantum-scale-ratio",
+        "label": "S 與 ħ 的比值決定量子波動與古典軌道的界線",
+        "suggestedQuestion": "同樣都遵守費曼路徑積分，為什麼電子能穿過雙縫繞射，棒球卻只走單一拋物線？",
+        "keywords": [
+          "量子古典界線",
+          "雙縫繞射",
+          "有效普朗克常數",
+          "S/ħ 比值",
+          "半經典近似"
+        ],
+        "plainExplanation": "量子行為與古典行為的差別不是定律不同，而是作用量 S 與 ħ 的比值不同。電子在奈米尺度下的作用量變化與 ħ 相近，寬廣路徑皆能同相干涉展現波動性；宏觀棒球的 S 比 ħ 大上三十多個數量級，同相隧道窄到極限，因此看起來只有唯一的古典軌道存活。",
+        "anchorSentenceId": "sent-8321fb49"
       }
     ]
   },
@@ -2043,6 +2488,83 @@
     ]
   },
   {
+    "articleId": "art-gw230529-mass-gap",
+    "slug": "gw230529-mass-gap-compact-merger",
+    "title": "撞進質量間隙的神秘併合：GW230529 與致密星演化斷層",
+    "knowledgePoints": [
+      {
+        "id": "kp-gw230529-single-detector",
+        "label": "單機偵測與無三角定位困境",
+        "suggestedQuestion": "為什麼 GW230529 只有 LIGO 利文斯頓一座探測器錄到訊號，也無法找到電磁閃光？",
+        "keywords": [
+          "GW230529",
+          "LIGO Livingston",
+          "單探測器",
+          "天區定位",
+          "千新星"
+        ],
+        "plainExplanation": "2023 年 5 月 29 日 O4 觀測季初期，漢福德、Virgo 與 KAGRA 皆暫時離線，僅剩路易斯安那州的利文斯頓單座干涉儀在線。雖然訊噪比高達 11.6 足以確證重力波信號，但少了跨洲際時間差三角定位，天區誤差擴大至兩萬多平方度，讓光學望遠鏡無從追蹤可能的千新星餘暉。",
+        "anchorSentenceId": "sent-412a79d1"
+      },
+      {
+        "id": "kp-gw230529-lower-mass-gap",
+        "label": "TOV 極限與 2.5–5 M☉ 下質量間隙",
+        "suggestedQuestion": "什麼是致密星的「下質量間隙」？為什麼 2.5 到 4.5 倍太陽質量會震驚天文界？",
+        "keywords": [
+          "下質量間隙",
+          "TOV 極限",
+          "中子星",
+          "X 射線雙星",
+          "演化斷層"
+        ],
+        "plainExplanation": "中子星靠中子簡併壓力與強核力最多只能支撐到約 2.1–2.3 倍太陽質量的 TOV 極限；而過去銀河系 X 射線雙星測量出的黑洞幾乎都重於 5 倍太陽質量。介於 2.5 與 5 倍太陽質量之間的空白斷層長期缺乏明確天體，直到 GW230529 的主星（2.5–4.5 M☉）堂堂正正撞進這段無人區。",
+        "anchorSentenceId": "sent-bee62b9f"
+      },
+      {
+        "id": "kp-gw230529-chirp-mass-degeneracy",
+        "label": "啁啾質量高精度鎖定與質量比簡併",
+        "suggestedQuestion": "LIGO 只靠一座探測器如何精準算出 1.94 倍太陽質量的啁啾質量，卻對單星質量有較大誤差？",
+        "keywords": [
+          "啁啾質量",
+          "質量比",
+          "簡併",
+          "旋近波形",
+          "匹配濾波"
+        ],
+        "plainExplanation": "雙星互繞輻射重力波時，頻率往上飆升的速度嚴格受啁啾質量 M = (m₁ m₂)^(3/5) / (m₁+m₂)^(1/5) 控制，上千個波峰累積起來讓系統總結構鎖死在 1.94 M☉ 附近。但單靠這條公式無法拆解出兩顆星各自的體重，必須靠更高階的質量比與自旋修正才能打破簡併。",
+        "anchorSentenceId": "sent-9fd179eb"
+      },
+      {
+        "id": "kp-gw230529-tidal-deformability",
+        "label": "潮汐極化度與高頻併合截斷",
+        "suggestedQuestion": "純黑洞和中子星在重力波波形上有什麼差別？為什麼在低頻旋近時幾乎看不出來？",
+        "keywords": [
+          "潮汐極化度",
+          "ISCO",
+          "潮汐撕裂",
+          "五次後牛頓修正",
+          "黑洞鈴振"
+        ],
+        "plainExplanation": "純黑洞沒有實體表面且潮汐勒夫數為零，會持續加速繞行直到最後一刻才跌入視界；中子星則具有非零潮汐極化度，在擦肩而過前會被重力拉扯變形，引發波形相位超前與提前截斷衰減。然而潮汐效應屬於高階修正，只在併合前最後幾毫秒高頻段才顯現，低頻旋近時極難分辨。",
+        "anchorSentenceId": "sent-6236a93f"
+      },
+      {
+        "id": "kp-gw230529-statistical-boundary",
+        "label": "最輕黑洞 vs 超重中子星的統計邊界",
+        "suggestedQuestion": "我們現在能百分之百確定 GW230529 的主星是史上最輕的黑洞嗎？",
+        "keywords": [
+          "最輕黑洞",
+          "重中子星",
+          "統計邊界",
+          "核物質狀態方程式",
+          "科學誠實"
+        ],
+        "plainExplanation": "單憑 GW230529 中等訊噪比的重力波數據，由於缺少高頻潮汐變形精確約束與電磁對應體，人類並未直接量到它是否具備固體表面。若結合核物理狀態方程與重脈衝星上限（~2.1–2.3 M☉），它極大機率是人類觀測過最輕的恆星級黑洞，但極端硬核狀態下的重中子星假說仍在統計邊界內未能徹底排除。",
+        "anchorSentenceId": "sent-0d9bbae9"
+      }
+    ]
+  },
+  {
     "articleId": "art-hawk-dove-ess",
     "slug": "hawk-dove-evolutionary-stable-strategy",
     "title": "演化穩定策略與鷹鴿博弈：為什麼動物打鬥大多點到為止？",
@@ -2090,6 +2612,69 @@
         ],
         "plainExplanation": "在受傷代價高於資源價值時，穩定點的族群平均收益是 V/2 乘以 (1 - V/C)，低於全員鴿派的 V/2。天擇找到的是沒有個體想單方面偏離的平衡，而不是對大家最有利的安排。",
         "anchorSentenceId": "sent-8cf3f2e7"
+      }
+    ]
+  },
+  {
+    "articleId": "art-hofstadter-butterfly",
+    "slug": "hofstadter-butterfly-fractal-spectrum",
+    "title": "霍夫施塔特蝴蝶（Hofstadter Butterfly）：磁通量子與晶格週期競爭下的碎形量子能譜",
+    "knowledgePoints": [
+      {
+        "id": "kp-hofstadter-flux-ratio",
+        "label": "磁通量子與晶格週期的長度競爭",
+        "suggestedQuestion": "為什麼把磁場和晶格同時加到電子上，能譜會碎成蝴蝶，而不是單純的能帶或朗道能階？",
+        "keywords": [
+          "磁通量子",
+          "晶格常數",
+          "阿哈羅諾夫－玻姆效應",
+          "磁長度",
+          "不可通約"
+        ],
+        "plainExplanation": "零磁場晶體只有晶格常數 a 這個空間節拍，無晶格磁場則只有迴旋磁長度 l_B。兩者同時存在時，電子繞一個晶胞一圈會撿回與磁通比 Φ/Φ₀ = Ba²/(h/e) 成正比的量子相位；當這兩道空間節拍無法整除時，平移算符不再對易，原本光滑的能帶被迫碎裂重組。",
+        "anchorSentenceId": "sent-3e213a73"
+      },
+      {
+        "id": "kp-hofstadter-harper-splitting",
+        "label": "哈珀方程與有理分數 p/q 的 q 條子能帶",
+        "suggestedQuestion": "磁通比 Φ/Φ₀ = p/q 的分母 q，如何決定能帶會分裂成幾條？",
+        "keywords": [
+          "哈珀方程",
+          "緊束縛模型",
+          "磁超胞",
+          "有理磁通",
+          "康托爾集"
+        ],
+        "plainExplanation": "當磁通比為互質分數 p/q 時，哈珀方程裡的餘弦相位調變每隔 q 個晶格才終於重複一次，電子被迫使用擴大 q 倍的磁超胞，使哈密頓矩陣變成 q×q 大小並將單一能帶嚴格劈裂成 q 條子能帶。微調分數讓 q 跳升時，能帶瞬間碎出無窮嵌套的自相似蝴蝶碎形。",
+        "anchorSentenceId": "sent-0ad138cb"
+      },
+      {
+        "id": "kp-hofstadter-wannier-chern",
+        "label": "萬尼爾圖與丟番圖能隙陳數",
+        "suggestedQuestion": "蝴蝶翅膀之間空白的能隙裡藏著什麼拓撲秘密？陳數為什麼會出現負整數？",
+        "keywords": [
+          "萬尼爾圖",
+          "丟番圖方程",
+          "陳數",
+          "量子霍爾效應",
+          "能隙"
+        ],
+        "plainExplanation": "蝴蝶留白處是受拓撲保護的絕緣能隙，對應精確量子化的霍爾電導 σ_xy = C(e²/h)。根據萬尼爾 1978 年的丟番圖關係 r = q s_r + p t_r，每個能隙的整數斜率 t_r 就是該處的陳數 C，因此在 α = 1/3 時填滿第一條子能帶陳數為 +1，填滿兩條子能帶時陳數會翻轉成 -1。",
+        "anchorSentenceId": "sent-048d5fec"
+      },
+      {
+        "id": "kp-hofstadter-moire-breakthrough",
+        "label": "莫爾超晶格破解上萬特斯拉磁場門檻",
+        "suggestedQuestion": "為什麼霍夫施塔特蝴蝶 1976 年就預測了，卻等到 2013 年才在石墨烯實驗室真正抓到？",
+        "keywords": [
+          "莫爾超晶格",
+          "石墨烯",
+          "六方氮化硼",
+          "30 特斯拉",
+          "Dean 2013"
+        ],
+        "plainExplanation": "普通晶體原子間距只有幾埃米，要讓單個晶胞塞進一顆磁通量子需要超過一萬特斯拉的毀滅級磁場。2013 年 Dean 等人將石墨烯疊在六方氮化硼上形成週期放大到約 10 奈米的莫爾超晶格，讓晶胞面積暴增千倍，終於在真實實驗室約 30 特斯拉磁場下抓下整隻量子蝴蝶。",
+        "anchorSentenceId": "sent-b1ac5666"
       }
     ]
   },
@@ -2237,6 +2822,80 @@
         ],
         "plainExplanation": "凱瑟與斯奎爾斯（Kaiser-Squires）提出了一套優雅的傅立葉轉換演算法，在頻譜空間直接建立了星系剪切形變與前景二維表面質量密度之間的微分幾何關聯。它能直接將星空表面量測到的微弱變形統計場，數學反演重構為一張清晰的二維暗物質宇宙網地圖。",
         "anchorSentenceId": "sent-8bd7915b"
+      }
+    ]
+  },
+  {
+    "articleId": "art-kdv-soliton",
+    "slug": "kdv-soliton-nonlinear-collision",
+    "title": "孤立子與 KdV 非線性淺水波：為何兩道巨浪互撞穿過彼此卻能毫髮無傷？",
+    "knowledgePoints": [
+      {
+        "id": "kp-kdv-equation-balance",
+        "label": "陡峭化與色散的雙力平衡",
+        "suggestedQuestion": "為什麼普通水波容易消散或碎裂，而 KdV 孤立波卻能在淺水渠裡長距離保持原形？",
+        "keywords": [
+          "KdV方程式",
+          "非線性平流",
+          "色散",
+          "陡峭化",
+          "平衡"
+        ],
+        "plainExplanation": "KdV 方程中的非線性項 6uu_x 讓高波峰跑得比低波谷快，迫使波前不斷變陡；而三階色散項 u_xxx 則把尖銳凸起拆成不同波速的短波並往兩側鋪平。當這兩股原本會各自毀掉波形的逆向力量精確打成平手時，就形成了穩定不變形的孤立波。",
+        "anchorSentenceId": "sent-834dfa16"
+      },
+      {
+        "id": "kp-sech2-amplitude-speed",
+        "label": "sech² 孤立波：高浪更快更窄",
+        "suggestedQuestion": "一道孤立波的傳播速度和寬度，跟它的高度有什麼數學關係？",
+        "keywords": [
+          "sech2",
+          "波速與振幅",
+          "孤立波",
+          "解析解"
+        ],
+        "plainExplanation": "標準化 KdV 方程的單孤立波解析解呈現 sech² 鐘形輪廓，具有鮮明的非線性特徵：波速 c = 2A 嚴格正比於振幅 A，而且寬度反比於振幅平方根。換句話說，越高大的巨浪不僅跑得越快，身形也越纖細緊緻。",
+        "anchorSentenceId": "sent-da5ddcf7"
+      },
+      {
+        "id": "kp-zabusky-kruskal-soliton",
+        "label": "Zabusky–Kruskal 碰撞與「孤立子」命名",
+        "suggestedQuestion": "「孤立子（Soliton）」這個詞是怎麼在 1965 年的電腦模擬裡誕生的？",
+        "keywords": [
+          "Zabusky-Kruskal",
+          "1965",
+          "孤立子",
+          "非線性碰撞",
+          "電漿"
+        ],
+        "plainExplanation": "1965 年 Zabusky 與 Kruskal 數值求解週期 KdV 方程時，發現高快浪從後方追撞矮慢浪並短暫融合後，雙方竟能完美恢復原本的高度、寬度與速度繼續前進。為彰顯這種像撞球粒子般撞不散的穩定性，他們將這類波包命名為「孤立子（Soliton）」。",
+        "anchorSentenceId": "sent-6bfc71bc"
+      },
+      {
+        "id": "kp-soliton-phase-shift",
+        "label": "碰撞後的超前與滯後相位位移",
+        "suggestedQuestion": "既然兩道孤立子相撞後形狀與速度都沒變，那我們怎麼知道它們曾經撞過？",
+        "keywords": [
+          "相位位移",
+          "Phase Shift",
+          "超前",
+          "滯後"
+        ],
+        "plainExplanation": "碰撞後唯一的痕跡是空間位置上的「相位位移」：比起兩道波沒有互撞時的虛擬路線，大而快的孤立子會在超越瞬間被向前拉一把（超前位移 Δx₁ > 0），而小而慢的孤立子則會被向後拖慢一拍（滯後位移 Δx₂ < 0）。",
+        "anchorSentenceId": "sent-14e0f784"
+      },
+      {
+        "id": "kp-infinite-conservation-laws",
+        "label": "完全可積系統與無窮多守恆律",
+        "suggestedQuestion": "為什麼 KdV 孤立子互撞不會碎裂成亂七八糟的小水花？",
+        "keywords": [
+          "完全可積系統",
+          "無窮守恆律",
+          "反散射變換",
+          "等譜演化"
+        ],
+        "plainExplanation": "一維 KdV 方程式是罕見的「完全可積系統」，同時擁有無窮多個彼此獨立的守恆積分（質量、動量、能量以及無窮高階幾何不變量）。這些守恆律像無形鋼軌般鎖死了碰撞後的波形自由度，不允許能量散射成雜波，迫使孤立子原封不動地重現。",
+        "anchorSentenceId": "sent-ebbe143e"
       }
     ]
   },
@@ -2611,6 +3270,83 @@
         ],
         "plainExplanation": "現代數值模擬與實驗證實，當 S 超過約 10^4 時，過於狹長的 Sweet–Parker 電流片會因撕裂不穩定性碎裂成一串封閉磁島（電漿體團），把單一長片切分成多個串聯小電流片，直至局部厚度跌破 d_i 後由霍爾無碰撞機制接手引爆快速重聯。",
         "anchorSentenceId": "sent-ca988a39"
+      }
+    ]
+  },
+  {
+    "articleId": "art-marangoni-tears-of-wine",
+    "slug": "marangoni-convection-tears-of-wine",
+    "title": "吉布斯－馬朗戈尼效應與「酒淚」：為何高腳杯裡的葡萄酒會違背重力自己往上爬？",
+    "knowledgePoints": [
+      {
+        "id": "kp-thomson-1855-wine-tears-origin",
+        "label": "詹姆斯·湯姆森破解「酒淚」並非糖分或甘油黏附",
+        "suggestedQuestion": "品酒常說「酒淚越多代表酒越濃稠甜美」，物理學家的實驗怎麼證明這其實是誤解？",
+        "keywords": [
+          "詹姆斯湯姆森",
+          "酒淚",
+          "吉布斯馬朗戈尼效應",
+          "1855",
+          "純伏特加對照"
+        ],
+        "plainExplanation": "1855 年詹姆斯·湯姆森率先指出，酒淚與糖分或甘油無關（沒有糖的水稀釋伏特加一樣會有明顯酒淚，濃稠糖水卻不會），真正的幕後推手是水與酒精在杯壁不均勻蒸發所引起的表面張力梯度流動。",
+        "anchorSentenceId": "sent-caebdbc9"
+      },
+      {
+        "id": "kp-ethanol-water-volatility-tension-asymmetry",
+        "label": "乙醇高蒸氣壓與低表面張力的雙重不對稱",
+        "suggestedQuestion": "為什麼杯壁薄液膜會變得比杯底的酒更接近純水，而且表面張力反而變大？",
+        "keywords": [
+          "飽和蒸氣壓",
+          "表面張力",
+          "72.8 mN/m",
+          "22.3 mN/m",
+          "薄液膜揮發"
+        ],
+        "plainExplanation": "20 °C 時乙醇飽和蒸氣壓約為水的兩倍半以上，且杯壁薄液膜面積對體積比極大，導致上方薄膜中的乙醇搶先揮發，成分趨近純水。而純水表面張力（約 72.8 mN/m）遠高於純乙醇（約 22.3 mN/m），使得高處液膜的表面張力顯著高於下方含酒區。",
+        "anchorSentenceId": "sent-5bbf2040"
+      },
+      {
+        "id": "kp-marangoni-shear-stress-pull",
+        "label": "表面張力梯度產生的向上馬朗戈尼剪應力 τ = dγ/dz",
+        "suggestedQuestion": "表面張力差究竟是怎麼轉化為一股把液體「往上拉」的真實流體推力？",
+        "keywords": [
+          "馬朗戈尼剪應力",
+          "dγ/dz",
+          "介面流體力學",
+          "切向應力",
+          "無形曳引"
+        ],
+        "plainExplanation": "當液氣自由表面的張力沿高度增加（dγ/dz > 0）時，介面處會出現一道切向剪應力 τ_s = dγ/dz = μ(∂u/∂y)。上方高表面張力的富水區就像拉緊的橡皮筋，沿著液面持續把下方低表面張力的酒液往上拖曳攀升。",
+        "anchorSentenceId": "sent-a9672a2e"
+      },
+      {
+        "id": "kp-lubrication-h2-vs-h3-rayleigh-taylor",
+        "label": "薄膜潤滑 h² 與重力 h³ 角力及瑞利－泰勒落淚",
+        "suggestedQuestion": "既然馬朗戈尼剪應力把酒一路往上拉，為什麼最後又會聚成水珠滴下來？",
+        "keywords": [
+          "潤滑近似",
+          "毛細液脊",
+          "瑞利泰勒不穩定性",
+          "Venerus 2015",
+          "重力排水"
+        ],
+        "plainExplanation": "在薄膜潤滑方程中，向上拉升的馬朗戈尼通量正比於厚度平方 h²，向下重力排水則正比於 h³。當液膜極薄時 h² 佔優把酒液不斷推高；抵達頂端後液體堆積成厚液脊，一旦超過臨界厚度，h³ 重力項反超並觸發類似瑞利－泰勒失穩的集聚成滴，化作酒淚滑落。",
+        "anchorSentenceId": "sent-7eef6917"
+      },
+      {
+        "id": "kp-covered-glass-evaporation-control",
+        "label": "杯口加蓋抑制蒸發對照實驗與工業應用",
+        "suggestedQuestion": "要怎麼在餐桌上用最簡單的一個動作，立刻證明酒淚完全靠蒸發驅動？",
+        "keywords": [
+          "加蓋對照實驗",
+          "蒸氣飽和",
+          "純水 0% ABV",
+          "馬朗戈尼乾燥",
+          "蒸發抑制"
+        ],
+        "plainExplanation": "只要用杯蓋或手掌蓋住酒杯口幾秒鐘，杯內乙醇蒸氣迅速達到飽和平衡而停止淨蒸發，表面張力梯度隨即消失，爬在半空的酒液便會停止上攀並受重力滑回杯底；同一原理也應用於半導體晶圓的無水漬馬朗戈尼乾燥製程。",
+        "anchorSentenceId": "sent-edd2821e"
       }
     ]
   },
@@ -3397,6 +4133,69 @@
     ]
   },
   {
+    "articleId": "art-quantum-mpemba-effect",
+    "slug": "quantum-mpemba-effect-ion-trap",
+    "title": "量子莫佩巴效應：為何偏離對稱性越遠的量子態反而更快恢復對稱？",
+    "knowledgePoints": [
+      {
+        "id": "kp-qme-classical-vs-quantum-analogy",
+        "label": "量子與經典莫佩巴效應的機制界線",
+        "suggestedQuestion": "量子莫佩巴效應是不是跟熱水比冷水結冰一樣，依靠散熱與冷空氣對流？",
+        "keywords": [
+          "量子莫佩巴效應",
+          "經典莫佩巴效應",
+          "么正演化",
+          "封閉量子系統",
+          "現象學類比"
+        ],
+        "plainExplanation": "經典熱水結冰莫佩巴效應屬於開放熱力學系統，靠對流、蒸發與環境冷庫散熱達成反超；但離子阱實驗中的量子莫佩巴效應發生在幾乎完全隔離的封閉量子系統內，總能量與總磁化量嚴格守恆，兩者僅在「落後者更快達標」的現象外觀上相似，微觀機制完全不同。",
+        "anchorSentenceId": "sent-531e4601"
+      },
+      {
+        "id": "kp-qme-entanglement-asymmetry",
+        "label": "糾纏不對稱度 ΔS_A 與局部對稱恢復",
+        "suggestedQuestion": "整條離子鏈的總磁化量明明完全守恆，為什麼只看局部子系統卻能測出「恢復對稱性」？",
+        "keywords": [
+          "糾纏不對稱度",
+          "U(1)對稱性",
+          "約化密度矩陣",
+          "子系統",
+          "Rényi-2熵"
+        ],
+        "plainExplanation": "在封閉的 U(1) 對稱演化下，整條離子鏈整體永遠不會恢復對稱；但若只觀察中央一小段子系統 A，鏈條其餘部分會充當量子糾纏環境，透過局部互動把打破對稱性的相位關聯逐步擴散出去。糾纏不對稱度 ΔS_A 比較原始局域態與抹除跨磁荷相干項的對稱化投影之間的熵差，越接近 0 代表局部越對稱。",
+        "anchorSentenceId": "sent-e3b381a3"
+      },
+      {
+        "id": "kp-qme-charge-sectors-quasiparticles",
+        "label": "磁荷扇區寬度與準粒子群速度差異",
+        "suggestedQuestion": "為什麼初始傾斜角較大、對稱破缺更嚴重的量子態，局部恢復對稱性的速度反而比較快？",
+        "keywords": [
+          "磁荷扇區",
+          "準粒子群速度",
+          "退相干",
+          "傅立葉展開",
+          "初始傾斜角"
+        ],
+        "plainExplanation": "當自旋初始傾斜角較小時，激發出的少數準粒子集中在能帶邊緣 k ≈ 0 附近，群速度極慢而滯留於子系統內；相反地，大傾角初態會把量子幅鋪展到寬廣的多個磁荷扇區與高速動量模式，使各扇區間的跨界相位迅速錯開相消，並由高速準粒子把不對稱資訊快速帶離子系統邊界。",
+        "anchorSentenceId": "sent-22df6b05"
+      },
+      {
+        "id": "kp-qme-ion-trap-experiment",
+        "label": "2024 年 12 離子鈣離子阱與隨機旋轉量測",
+        "suggestedQuestion": "因斯布魯克團隊如何不花指數倍資源進行完整量子態斷層掃描，就在 12 顆離子上測出 ΔS_A？",
+        "keywords": [
+          "鈣離子阱",
+          "Joshi 2024",
+          "長程XY模型",
+          "隨機量測協定",
+          "交叉點"
+        ],
+        "plainExplanation": "Joshi 等人在 2024 年 PRL 論文中以 12 顆冷卻鈣離子實作長程冪律 XY 自旋鏈，改用隨機單離子旋轉量測協定：於各時刻施加大量隨機局部旋轉並紀錄投影統計關聯，成功繞過指數級別的完整斷層掃描難題，直接重建子系統的 Rényi-2 糾纏不對稱度與明確交叉反超曲線。",
+        "anchorSentenceId": "sent-58c8d01a"
+      }
+    ]
+  },
+  {
     "articleId": "art-quantum-tunneling-stm",
     "slug": "quantum-tunneling-stm-atomic-imaging",
     "title": "以針尖觸摸電子波：量子穿隧與掃描穿隧顯微鏡的原子成像術",
@@ -3603,6 +4402,69 @@
         ],
         "plainExplanation": "現代所有活細胞用來合成蛋白質的生命工廠——核糖體，其核心催化中心（肽醯轉移酶活性口袋）在 18 埃範圍內完全找不到任何蛋白質氨基酸殘基，百分之百由 23S rRNA 核苷酸鏈折疊而成。這項晶體學突破證明蛋白質是古老核酶的產物，核糖體本身就是遠古 RNA 世界留存在現代生命體的活體化石。",
         "anchorSentenceId": "sent-6b56b523"
+      }
+    ]
+  },
+  {
+    "articleId": "art-rutherford-scattering",
+    "slug": "rutherford-scattering-impact-parameter",
+    "title": "拉塞福散射與庫侖雙曲線探針：百分之一萬的彈回機率如何揭開原子核存在？",
+    "knowledgePoints": [
+      {
+        "id": "kp-ruth-thomson-failure",
+        "label": "湯姆森葡萄乾布丁模型與小角隨機漫步極限",
+        "suggestedQuestion": "為什麼約萬分之一的 α 粒子反彈事件，就能直接判處湯姆森葡萄乾布丁模型死刑？",
+        "keywords": [
+          "湯姆森模型",
+          "葡萄乾布丁",
+          "高斯定律",
+          "多次小角散射",
+          "背向反彈"
+        ],
+        "plainExplanation": "在湯姆森均勻正電球模型裡，正電荷稀釋在整個埃級原子半徑內，內部電場極為微弱，α 粒子穿過單顆原子最大偏折僅約 0.016°；即使連續穿過兩千層金箔原子做隨機累加，大於 90° 彈回的機率仍小於 10⁻³⁵⁰⁰，與蓋革和馬斯登實測的約八千至一萬分之一完全矛盾。",
+        "anchorSentenceId": "sent-4e1f666d"
+      },
+      {
+        "id": "kp-ruth-impact-parameter",
+        "label": "瞄準偏置 b 與庫侖雙曲線散射關係",
+        "suggestedQuestion": "瞄準偏置 b 是什麼？它如何決定 α 粒子飛過原子核旁邊時會拐彎多少度？",
+        "keywords": [
+          "瞄準偏置",
+          "衝擊參數",
+          "庫侖雙曲線",
+          "正面最小接近距離",
+          "飛米尺度"
+        ],
+        "plainExplanation": "瞄準偏置 b 是入射粒子初始飛行路線與原子核中心之間的垂直偏心距。當正電荷集中於點狀核心時，1/r² 庫侖斥力驅使粒子走出嚴格雙曲線軌道，滿足 tan(θ/2) = d_min / (2b)；越貼近核心（b 小於 d_min/2），偏折角就越快飆升超過 90°。",
+        "anchorSentenceId": "sent-c906b7b1"
+      },
+      {
+        "id": "kp-ruth-differential-cross-section",
+        "label": "csc⁴(θ/2) 微分散射截面積定律",
+        "suggestedQuestion": "既然實驗沒辦法瞄準單顆粒子的 b，物理學家怎麼用角度統計曲線驗證原子核是點狀力場？",
+        "keywords": [
+          "微分散射截面積",
+          "csc^4(θ/2)",
+          "立體角分佈",
+          "能量標度率",
+          "原子序Z"
+        ],
+        "plainExplanation": "實驗射束均勻灑向整片金箔，透過將面積環帶 2π b db 幾何映射到立體角 2π sinθ dθ，可直接導出每單位立體角的散射機率正比於 (z Z / E)² · csc⁴(θ/2)。這解釋了為何小角穿透佔絕大多數，卻仍有可精確預言的萬分之一大角度彈回計數。",
+        "anchorSentenceId": "sent-ae64f669"
+      },
+      {
+        "id": "kp-ruth-nuclear-radius-deviation",
+        "label": "超高能散射偏離與強核力半徑邊界",
+        "suggestedQuestion": "拉塞福公式在所有能量下都永遠成立嗎？什麼時候 α 粒子會開始偏離這條雙曲線預測？",
+        "keywords": [
+          "庫侖障壁",
+          "強核力",
+          "原子核半徑",
+          "電子屏蔽",
+          "Mott散射"
+        ],
+        "plainExplanation": "當入射粒子動能高到使最小接近距離 d_min 縮短並小於原子核真實幾何半徑（約數飛米）時，粒子就會闖入短程強核力的作用範圍，導致大角散射計數明顯偏離純靜電 csc⁴(θ/2) 預測。這道偏離轉折點反而成了人類測量原子核真實尺寸的黃金尺度。",
+        "anchorSentenceId": "sent-55e8d976"
       }
     ]
   },
