@@ -1,0 +1,74 @@
+{
+  "articleId": "art-magnetic-reconnection",
+  "slug": "magnetic-reconnection-sweet-parker-petschek",
+  "title": "磁重聯（Magnetic Reconnection）：磁力線如何瞬間剪斷並引爆百萬度日冕閃焰？",
+  "knowledgePoints": [
+    {
+      "id": "kp-mr-frozen-in-lundquist",
+      "label": "磁場凍結定理與日冕超高蘭德奎斯特數的時間悖論",
+      "suggestedQuestion": "在幾乎沒有電阻的太陽日冕電漿裡，磁力線明明該被流體死死鎖住，為什麼閃焰卻能在幾分鐘內剪斷磁場爆發？",
+      "keywords": [
+        "磁場凍結定理",
+        "蘭德奎斯特數",
+        "太陽閃焰",
+        "磁擴散係數",
+        "感應方程式"
+      ],
+      "plainExplanation": "高導電性電漿中，磁力線與流體宛如縫進同一塊果凍的鋼絲互相鎖定，對流與電阻擴散之比由無因次蘭德奎斯特數 S = L v_A / η 衡量。日冕的 S 高達 10^12 至 10^14，全域自然擴散需要數萬年，卻觀測到閃焰在數分鐘內爆發，構成磁流體力學最核心的時間尺度悖論。",
+      "anchorSentenceId": "sent-30e6da41"
+    },
+    {
+      "id": "kp-mr-sweet-parker-bottleneck",
+      "label": "Sweet–Parker 狹長電流片與 S^(-1/2) 幾何瓶頸",
+      "suggestedQuestion": "Sweet–Parker 模型已經把磁場擠進薄電流片加速擴散了，為什麼算出的日冕重聯速率還是比真實閃焰慢了一百萬倍？",
+      "keywords": [
+        "Sweet-Parker 模型",
+        "電流片",
+        "不可壓縮質量守恆",
+        "重聯速率標度"
+      ],
+      "plainExplanation": "在 Sweet–Parker 電流片裡，電漿從長度 2L 的寬邊界進入，卻只能從厚度 2δ 的極窄兩端以阿爾文波速噴出，受不可壓縮質量守恆與擴散平衡雙重約束，導出 v_in / v_A = δ / L = S^(-1/2)。當 S ~ 10^12 時，薄片被壓成極細長縫，重聯速率只剩 10^-6，耗時數月遠慢於閃焰。",
+      "anchorSentenceId": "sent-e0903924"
+    },
+    {
+      "id": "kp-mr-petschek-slow-shock",
+      "label": "Petschek 慢模式震波與對數級快速 X 點幾何",
+      "suggestedQuestion": "Petschek 如何透過改變電流片形狀，把重聯速率從極慢的冪次律救回到與閃焰相符的速度？",
+      "keywords": [
+        "Petschek 模型",
+        "X 點",
+        "慢模式震波",
+        "對數標度"
+      ],
+      "plainExplanation": "Petschek 將高電阻擴散區縮成極小的點狀中心，改由四道張開的駐定慢模式震波楔形邊界直接將磁能轉為熱能與高速噴流，使大部分電漿不必擠過漫長狹縫。重聯速率轉為極緩和的對數標度 v_in / v_A ≈ π / (8 ln S)，即使 S = 10^12 仍保持在 0.01 以上。",
+      "anchorSentenceId": "sent-fc297a2a"
+    },
+    {
+      "id": "kp-mr-hall-quadrupole",
+      "label": "霍爾無碰撞 X 點：離子解耦與四極離面磁場 B_z",
+      "suggestedQuestion": "當電流片薄到微觀離子尺度時，電子與離子分離如何讓磁重聯鎖定在約 0.1 v_A 的高速？",
+      "keywords": [
+        "霍爾重聯",
+        "離子慣性尺度",
+        "四極磁場",
+        "無碰撞電漿",
+        "哨聲波"
+      ],
+      "plainExplanation": "一旦電流片厚度 δ_SP 壓縮到小於離子慣性尺度 d_i，較重的離子率先從磁力線解耦，輕巧的電子仍繼續往更深層的 d_e 區移動。兩者相對漂移產生霍爾環流，在 X 點四周象限感應出標誌性的四極離面磁場 B_z 並藉由哨聲波撐開噴嘴，使重聯速率穩定跳升至 ~0.1 v_A。",
+      "anchorSentenceId": "sent-c6f32ac4"
+    },
+    {
+      "id": "kp-mr-plasmoid-cascade",
+      "label": "高蘭德奎斯特數下的電漿體團撕裂串級",
+      "suggestedQuestion": "在日冕這種極高 S 的真實電漿裡，單一的長電流片能穩定存在嗎？",
+      "keywords": [
+        "電漿體團不穩定性",
+        "次級磁島",
+        "多尺度串級",
+        "Yamada 2010"
+      ],
+      "plainExplanation": "現代數值模擬與實驗證實，當 S 超過約 10^4 時，過於狹長的 Sweet–Parker 電流片會因撕裂不穩定性碎裂成一串封閉磁島（電漿體團），把單一長片切分成多個串聯小電流片，直至局部厚度跌破 d_i 後由霍爾無碰撞機制接手引爆快速重聯。",
+      "anchorSentenceId": "sent-ca988a39"
+    }
+  ]
+}

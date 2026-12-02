@@ -1,0 +1,118 @@
+{
+  "articleId": "art-casimir-vacuum-force",
+  "slug": "casimir-effect-vacuum-zero-point",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "mirari-editorial-qed-author",
+  "editorialPassDate": "2026-11-21T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-casimir-1948",
+        "citation": "Casimir, H. B. G. (1948). \"On the attraction between two perfectly conducting plates.\" Proceedings of the Koninklijke Nederlandse Akademie van Wetenschappen, 51, 793–795.",
+        "peerReviewStatus": "經典學術院刊論文 (Proc. K. Ned. Akad. Wet. 1948)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Hendrik B. G. Casimir",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Casimir 1948 年原著刊於荷蘭皇家藝術與科學學院院刊第 51 卷 793–795 頁，針對理想完全導板計算零點電磁場模態差異並推導出每單位面積吸引能 -π²ℏc/(720 d³) 與壓強 -π²ℏc/(240 d⁴)。"
+        },
+        "verifiedClaims": [
+          "平行理想完全導板間距為 d 時，夾層內電磁模態受到邊界條件離散化限制",
+          "透過高頻調節與歐拉－麥克勞林公式重正化真空能量差，導出每單位面積純淨吸引壓強 F/A = -π²ℏc / (240 d⁴)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "自由空間電磁場每個簡諧振盪模態皆具零點能量 (1/2)ℏω",
+            "理想導體邊界條件要求表面切向電場為零，導致夾層內產生離散駐波條件"
+          ],
+          "empiricalFindings": [
+            "1948 年原論文為純理論量子電動力學推導，未附帶實驗數據"
+          ],
+          "hypothesesAndModels": [
+            "理想完全導電板、零絕對溫度與無表面粗糙度之高度理想化邊界模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-lamoreaux-1997",
+        "citation": "Lamoreaux, S. K. (1997). \"Demonstration of the Casimir Force in the 0.6 to 6 µm Range.\" Physical Review Letters, 78(1), 5–8.",
+        "doi": "10.1103/PhysRevLett.78.5",
+        "peerReviewStatus": "已完成同行評審 (Physical Review Letters 1997)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Steve K. Lamoreaux",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 PRL 78(1), 5–8 (1997), DOI 10.1103/PhysRevLett.78.5；採用鍍金球面透鏡對平面板之扭秤裝置於 0.6 至 6 µm 區間測得與 PFA 卡西米爾力公式吻合約 5% 水準之結果（透鏡曲率半徑於 1998 年勘誤由 11.3 cm 修正為 12.5 cm）。"
+        },
+        "verifiedClaims": [
+          "以球面透鏡對平面板搭配扭秤與靜電回饋補償，成功於 0.6 至 6 µm 間距範圍量測卡西米爾引力",
+          "實測受力行為與鄰近力近似（PFA）推導之球－板力學標度律在約 5% 實驗精度內一致"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "鄰近力近似（PFA）將平行板能量積分轉化為球－板幾何下的 1/d³ 吸引力"
+          ],
+          "empiricalFindings": [
+            "0.6–6 µm 區間內直接測得微牛頓至皮牛頓等級之量子真空吸引力量級與距離依賴關係"
+          ],
+          "hypothesesAndModels": [
+            "殘餘接觸電位差補償與有限電導率／熱修正模型參數處理"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\lambda_n = \\frac{2d}{n}",
+        "unitConsistency": "間距 d 與波長 λ_n 均具長度單位 [m]，模態階數 n 為無因次正整數，單位一致",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{F}{A} = -\\frac{\\pi^2 \\hbar c}{240 d^4}",
+        "unitConsistency": "ℏ [J·s] = [N·m·s] 乘以 c [m·s⁻¹] 單位為 [N·m²]，除以 d⁴ [m⁴] 得 [N·m⁻²] = [Pa]，與壓強 F/A 量綱完全一致",
+        "verified": true
+      },
+      {
+        "formula": "F_{\\text{sp}}(d) = -\\frac{\\pi^3 \\hbar c R}{360 d^3}",
+        "unitConsistency": "ℏc [N·m²] 乘以曲率半徑 R [m] 除以 d³ [m³] 得 [N]，與力量 F_sp 單位一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "即時計算平行理想導板卡西米爾壓強 |F/A| = π²ℏc/(240 d⁴)、總吸力 |F| 與 Lamoreaux 球－板 PFA 近似吸力 F_sp = π³ℏcR/(360 d³)（取 R = 0.125 m）",
+      "numericalMethod": "CODATA 精確常數直接解析計算，結合 requestAnimationFrame 繪製腔內離散駐波模式與板外連續模態對比，並於雙對數坐標繪製 d ∈ [0.15, 6.0] μm 曲線及標註 Lamoreaux 1997 實測視窗",
+      "modelAssumptionsAndLimits": "明確標註解析公式對應零溫理想完全導板模型，真實金屬在電漿頻率以上透明且存在有限溫度熱光子與表面粗糙度修正；左側駐波為 1D 電磁模態裁切教育視覺化"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "深空無電荷金屬板相吸悖論 -> 量子零點能量與吉他弦類比 -> 導板邊界篩選駐波造成輻射壓失衡 -> 重正化與 d⁻⁴ 律 -> 互動實驗對比模式與曲線 -> Lamoreaux 1997 扭秤驗證 -> 真實金屬電漿頻率與有限溫度邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "零點能量 (Zero-Point Energy)",
+        "intuitiveExplanation": "如同拉緊的隱形吉他弦即便沒人去撥，受限於量子不確定性仍無法徹底靜止而保持的最低微弱嗡鳴"
+      },
+      {
+        "term": "真空輻射壓失衡",
+        "intuitiveExplanation": "像兩扇只留一道窄縫的隔音門，門外擠滿各種長短波聲浪不斷撞擊，門縫內卻因寬度不足把長波擋在門外，導致兩扇門被門外推向彼此"
+      },
+      {
+        "term": "球－板幾何與鄰近力近似 (PFA)",
+        "intuitiveExplanation": "用一顆大圓球靠近平坦桌面來取代兩片極難對齊的平面鏡，藉此確保最近距離永遠唯一明確"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在沒有任何空氣、光子與靜電荷的絕對真空裡，為什麼把兩片中性金屬板逼近到微米距離時，虛無本身會產生隨 1/d⁴ 暴增的實測吸引力？",
+    "interactiveRole": "CasimirForceSimulator 同步呈現兩板縮近時板內長波模態如何逐一被切斷排除，並在雙對數圖上標定即時壓強座標與 Lamoreaux（1997）0.6–6 μm 扭秤實驗區間"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴謹納入 Lamoreaux 1997 年論文原始透鏡曲率半徑 11.3 cm 與 1998 年勘誤修正值 12.5 cm 的文獻細節，避免引用不一致",
+    "明確界定理想導板 1/d⁴ 公式與真實金屬電漿頻率截止、室溫熱波長（約 7.6 μm）熱漲落貢獻之間的適用範圍差異"
+  ],
+  "unconfirmedLimits": [
+    "在數十奈米以下極短距離時，真實材料空間色散、表面原子級粗糙度與量子電漿修正仍對精確定量比對構成實驗挑戰",
+    "複雜三維非對稱奈米結構之排斥型與橫向卡西米爾力工程應用仍處於實驗室精密調控階段"
+  ]
+}

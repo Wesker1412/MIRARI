@@ -1,0 +1,149 @@
+{
+  "articleId": "art-parker-alfven-surface",
+  "slug": "parker-solar-probe-alfven-surface",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-20T08:30:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kasper-2021-prl",
+        "citation": "Kasper, J. C., Klein, K. G., Lichko, E., Huang, J., Chen, C. H. K., Badman, S. T., et al. (2021). \"Parker Solar Probe Enters the Magnetically Dominated Solar Corona.\" Physical Review Letters, 127(25), 255101.",
+        "doi": "10.1103/PhysRevLett.127.255101",
+        "peerReviewStatus": "已完成同行評審 (Physical Review Letters 2021 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Justin C. Kasper (University of Michigan & Smithsonian Astrophysical Observatory)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Phys. Rev. Lett. 127(25), 255101 (2021) 正式論文：確認帕克太陽探測器於 2021 年 4 月 28 日第 8 次近距離掠日（Encounter 8）期間，於約 18.8 個太陽半徑（18.8 R_sun）處跨越阿爾文臨界表面（M_A = v_sw / v_A < 1），在約 09:33 至 14:40 UT 近五小時內進入磁壓主導的亞阿爾文日冕，並測得偽冕流帶上方低密度區以及磁力線折返（Switchbacks）顯著減弱。"
+        },
+        "verifiedClaims": [
+          "帕克太陽探測器於 2021 年 4 月 28 日在約 18.8 R_sun 處首次觀測到持續性的亞阿爾文太陽風電漿環境（M_A < 1）",
+          "跨入亞阿爾文區期間伴隨局部低電漿密度通道特徵（偽冕流帶上方）與極端磁場極性折返（Switchbacks）顯著收斂"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "阿爾文波速 v_A = B / √(μ₀ρ) 與阿爾文馬赫數 M_A = v_sw / v_A 的磁流體力學定義",
+            "亞阿爾文區內磁壓大於電漿動壓（β_ram = M_A² < 1），磁流體波可向太陽方向逆流傳播"
+          ],
+          "empiricalFindings": [
+            "SWEAP 與 FIELDS 現場遙測證實 Encounter 8 於 18.8 R_sun 跨越臨界表面，顯示阿爾文表面呈非球對稱波紋起伏"
+          ],
+          "hypothesesAndModels": [
+            "磁力線折返（Switchbacks）究竟主要起源於日冕深處磁重聯噴流抑或太陽風膨脹過程中的波動非線性陡化，仍屬多模型競合與後續軌道檢驗課題"
+          ]
+        }
+      },
+      {
+        "id": "ref-weber-davis-1967-apj",
+        "citation": "Weber, E. J., & Davis, L., Jr. (1967). \"The Angular Momentum of the Solar Wind.\" The Astrophysical Journal, 148, 217-227.",
+        "doi": "10.1086/149138",
+        "peerReviewStatus": "經典同行評審理論論文 (The Astrophysical Journal 1967 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward J. Weber (California Institute of Technology)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Astrophys. J. 148, 217-227 (1967) 經典磁化太陽風角動量模型：確立在徑向太陽風速度等於徑向阿爾文波速處存在臨界點（Alfvénic point），其半徑有效決定太陽風向外帶走的角動量槓桿臂長度。"
+        },
+        "verifiedClaims": [
+          "磁化恆星風在 v_r = v_Ar 處形成阿爾文臨界奇異點，是磁力矩向流體角動量轉換的特徵半徑"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "穩定軸對稱磁流體太陽風解必須平滑穿越阿爾文臨界點"
+          ],
+          "empiricalFindings": [
+            "太陽自轉減慢率與遠場太陽風角動量觀測相容於日冕磁槓桿臂理論"
+          ],
+          "hypothesesAndModels": [
+            "原始 Weber–Davis 模型假設赤道面定常多方過程與單極徑向背景磁場，未包含三維冕流帶與瞬態擾動"
+          ]
+        }
+      },
+      {
+        "id": "ref-alfven-1942-nature",
+        "citation": "Alfvén, H. (1942). \"Existence of Electromagnetic-Hydrodynamic Waves.\" Nature, 150(3805), 405-406.",
+        "doi": "10.1038/150405d0",
+        "peerReviewStatus": "經典同行評審論文 (Nature 1942 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Hannes Alfvén (Royal Institute of Technology, Stockholm)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature 150, 405-406 (1942) 原文：首次推導高導電流體在磁場中的橫向電磁流體波（阿爾文波）相速度為 B / √(μ₀ρ)（CGS 制寫為 H / √(4πρ)）。"
+        },
+        "verifiedClaims": [
+          "高導電性流體在背景磁場存在下可支援沿磁力線傳播之不可壓縮橫向磁張力波"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "阿爾文波速正比於磁場強度並反比於電漿密度平方根"
+          ],
+          "empiricalFindings": [
+            "阿爾文波已於實驗室電漿、地球磁層與太陽日冕觀測中獲得充分證實"
+          ],
+          "hypothesesAndModels": [
+            "理想磁流體推導假設無窮大導電率且忽略位移電流與雙流體霍爾項"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "v_A = \\frac{B}{\\sqrt{\\mu_0 \\rho}}",
+        "unitConsistency": "SI 制下 B 單位為 [T = kg/(A·s²)]，μ₀ 為 [N/A² = kg·m/(A²·s²)]，ρ 為 [kg/m³]；分母 √(μ₀ρ) 因次為 [kg/(A·s·m)]，相除得 [m/s]，速度單位嚴格自洽",
+        "verified": true
+      },
+      {
+        "formula": "M_A = \\frac{v_{\\text{sw}}}{v_A}",
+        "unitConsistency": "太陽風速 v_sw [m/s] 與阿爾文波速 v_A [m/s] 相除，得出嚴格無因次（Dimensionless）馬赫數 M_A",
+        "verified": true
+      },
+      {
+        "formula": "M_A^2 = \\frac{\\mu_0 \\rho v_{\\text{sw}}^2}{B^2} = \\frac{\\mu_0 (\\rho v_{\\text{sw}} r^2)\\, v_{\\text{sw}}}{(B r^2)^2} \\, r^2",
+        "unitConsistency": "分子 μ₀ρv² 單位為 [Pa = J/m³]（電漿動壓兩倍），分母 B² 配合 μ₀ 轉化為磁壓 [Pa]，比值無因次；右側 (ρ v r²) 與 (B r²) 皆為空間徑向守恆通量，與 r² 相乘後因次完全等價",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "一維徑向 Parker 類加速風速剖面 v_sw(r)、磁通與質量通量守恆阿爾文波速 v_A(r) ∝ (B_scale / √n_scale) · (1/r) · √v_sw(r)，配合方位角餘弦調制之非對稱日冕密度通道模型。",
+      "numericalMethod": "二分法數值求解各方位角 M_A(r, θ) = 1 臨界半徑 r_A(θ)，於雙 Canvas（1D/2D 切面與徑向剖面圖）配合 requestAnimationFrame 進行軌道掠日與磁力線折返動畫渲染。",
+      "dynamicBehaviorVerified": "基準參數 (fieldScale=1.0, densityScale=1.0, θ=0°) 下 r_A 精準校準至 18.8 R☉；降低電漿密度或增強磁場時 r_A 外移，探測器進入 r < r_A 後 M_A < 1 且 M_A² < 1，波前圓環偏移向內且折返幅度衰減。",
+      "modelAssumptionsAndLimits": "採用簡化徑向單極磁通守恆 B ∝ r⁻² 與穩態質量流率假設，未包含雙流體離子/電子溫度差異、超徑向磁通管膨脹因子及日冕物質拋射（CME）等非定常瞬變。"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "無固體外殼恆星的物理分界難題 -> 阿爾文波「彈性果凍中的吉他弦」與河水逆流划船比喻 -> M_A = 1 單向因果邊界定義 -> 2021 年 4 月 28 日 PSP Encounter 8 於 18.8 R☉ 實測證據與折返收斂 -> 質量/磁通守恆推導波紋海岸成因 -> SolarCoronaAlfvenSimulator 互動驗證 -> 單點採樣與日冕加熱待解邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "電漿 (Plasma)",
+        "intuitiveExplanation": "電子與離子脫離彼此束縛、像一鍋滾燙帶電粒子湯般共同流動的物質狀態"
+      },
+      {
+        "term": "阿爾文波 (Alfvén Wave)",
+        "intuitiveExplanation": "磁力線與電漿像縫進彈性果凍裡的鋼絲互相鎖定，受到橫向擾動時沿磁力線傳遞的磁張力橫波，猶如撥動緊繃的吉他弦"
+      },
+      {
+        "term": "阿爾文臨界表面 (Alfvén Critical Surface)",
+        "intuitiveExplanation": "太陽風向外流速剛好追過阿爾文波回傳速度的邊界（M_A = 1），好比河水流速超越划槳手逆流最大速度後再也無法把訊息划回上游"
+      },
+      {
+        "term": "磁力線折返 (Switchbacks)",
+        "intuitiveExplanation": "太陽風磁力線突然甩出 S 型急轉彎甚至極性反轉的結構，就像用力抖動長花園水管時甩出的向後反折波浪"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "當熱電漿從太陽表面一路連續膨脹到地球軌道、中間完全沒有相變或固體界面時，究竟哪裡才算「太陽的邊界」，又哪裡開始才算「星際太陽風」？",
+    "interactiveRole": "SolarCoronaAlfvenSimulator 讓讀者駕駛探測器在 9–32 R☉ 間掠過波紋狀阿爾文臨界表面，同時對照日冕切面的磁力線折返減弱與右側 v_sw(r)、v_A(r)、M_A(r) 交會曲線，親眼驗證低密度磁通通道如何把日冕邊界往外推到 18.8 R☉。"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "修正文章 subtitle 欄位原擬使用 LaTeX 語法 $M_A < 1$ 的問題（ArticleView 副標題為純文字渲染，已改為純文字 M_A < 1 避免顯示原始錢字號）",
+    "修正模擬器底部模型說明 JSX 文字中的原生 LaTeX 符號，改為純 Unicode 數學表記（B ∝ r⁻²、ρ·v_sw·r² = const）確保網頁直覺閱讀無原始斜線",
+    "明確區分 Encounter 8 單次穿越低密度偽冕流通道與全域對稱球面假設，避免將 18.8 R☉ 誤解為日冕各方位角均相同的固定半徑"
+  ],
+  "unconfirmedLimits": [
+    "單一探測器僅能沿軌道取得一維時間序列，局部跨界究竟屬長壽命亞阿爾文結構抑或短暫密度空腔仍需後續更深軌道統計累積",
+    "進入 M_A < 1 區域雖確認磁壓主導邊界，但百萬度日冕加熱之主導通道（奈米閃焰重聯 vs. 阿爾文波湍流耗散）尚未有單一定論"
+  ]
+}

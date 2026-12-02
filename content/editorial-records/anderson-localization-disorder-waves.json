@@ -1,0 +1,124 @@
+{
+  "articleId": "art-anderson-localization",
+  "slug": "anderson-localization-disorder-waves",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-23T09:10:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-anderson-1958-pr",
+        "citation": "Anderson, P. W. (1958). \"Absence of Diffusion in Certain Random Lattices.\" Physical Review, 109(5), 1492–1505.",
+        "doi": "10.1103/PhysRev.109.1492",
+        "peerReviewStatus": "已完成同行評審 (Physical Review Vol. 109, 1958 經典原創論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Philip W. Anderson (Bell Telephone Laboratories)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Physical Review 109(5), 1492–1505 (1958), DOI: 10.1103/PhysRev.109.1492：安德森於緊束縛隨機位勢晶格模型中證明，當無序強度相對於躍遷頻寬足夠大（或低維度下任意非零無序）時，波函數因相位干涉呈現空間指數局域化且擴散徹底中止。"
+        },
+        "verifiedClaims": [
+          "在具備隨機在位位能 V_n 之緊束縛晶格模型中，量子波函數的相位干涉可使擴散係數完全歸零",
+          "局域態空間包絡並非古典高斯擴散分佈，而是以特徵局域長度 ξ 呈指數衰減 |ψ(x)|² ∝ exp(-|x|/ξ)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "無交互作用一維與二維時間反演對稱隨機晶格依單參數標度理論對任何 W > 0 在熱力學極限皆呈局域化；三維存在遷移率邊界"
+          ],
+          "empiricalFindings": [
+            "Crank–Nicolson 緊束縛波包時間演化在 W=0 呈現彈道成長 σ(t) ∝ t，在 W > 0 後迅速飽和鎖定並於對數圖呈現線性指數尾"
+          ],
+          "hypothesesAndModels": [
+            "真實固體系統存在多體電子－電子庫倫交互作用與有限溫度聲子去相干，使純單粒子局域化轉入多體局域化 (MBL) 或變程跳躍輸運機制"
+          ]
+        }
+      },
+      {
+        "id": "ref-billy-2008-nature",
+        "citation": "Billy, J., Josse, V., Zuo, Z., Bernard, A., Hambrecht, B., Lugan, P., Clément, D., Sanchez-Palencia, L., Bouyer, P., & Aspect, A. (2008). \"Direct observation of Anderson localization of matter waves in a controlled disorder.\" Nature, 453(7197), 891–894.",
+        "doi": "10.1038/nature07000",
+        "peerReviewStatus": "已完成同行評審 (Nature Vol. 453, 2008 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Juliette Billy (Institut d'Optique, Palaiseau)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature 453(7197), 891–894 (2008), DOI: 10.1038/nature07000：法國阿斯佩與布耶團隊將稀薄 87Rb 玻色－愛因斯坦凝聚態置於一維光學波導與雷射散斑可控無序位勢中，首次直接空間成像觀測到物質波停止膨脹與指數局域化密度分佈。"
+        },
+        "verifiedClaims": [
+          "利用稀薄超冷銣原子與可控雷射散斑光學位勢排除了電子交互作用與熱聲子干擾，直接觀測物質波安德森局域化",
+          "空間密度剖面在自由膨脹停滯後呈現明確的指數衰減尾輪廓"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "安德森局域化屬於波干涉普遍現象，適用於電子波、超冷原子物質波、光子與聲波"
+          ],
+          "empiricalFindings": [
+            "一維光學波導中 87Rb 原子雲在進入散斑無序位勢後停止擴張並形成空間指數衰減包絡"
+          ],
+          "hypothesesAndModels": [
+            "雷射散斑關聯函數的高頻傅立葉截斷會導致一維散斑系統在弱無序玻恩近似下出現有效遷移率邊界"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "(H\\psi)_n = -t(\\psi_{n+1} + \\psi_{n-1}) + V_n \\psi_n",
+        "unitConsistency": "能量算符作用結果 Hψ_n、躍遷振幅 t 與在位隨機位能 V_n 皆具能量因次 [J]（或無因次化以躍遷振幅 t 為能量單位 [t]）",
+        "verified": true
+      },
+      {
+        "formula": "i\\hbar \\frac{\\partial \\psi}{\\partial t} = H\\psi, \\qquad \\left(I + \\frac{i\\Delta t}{2\\hbar} H\\right)\\psi(t+\\Delta t) = \\left(I - \\frac{i\\Delta t}{2\\hbar} H\\right)\\psi(t)",
+        "unitConsistency": "無因次化單位 ħ = 1 時，Δt 因次為 [1/t_hop]，H 因次為 [t_hop]，乘積 Δt·H/ħ 為嚴格無因次量；Crank–Nicolson 算符 (I+iA)⁻¹(I-iA) 為嚴格么正矩陣",
+        "verified": true
+      },
+      {
+        "formula": "|\\psi(x)|^2 \\propto \\exp\\left(-\\frac{|x - x_0|}{\\xi}\\right)",
+        "unitConsistency": "空間位置 x, x_0 與局域長度 ξ 因次皆為長度 [m]（或晶格常數 [a]），指數論證為無因次量",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "一維 161 格點緊束縛安德森漢米頓量 (Hψ)_n = -t(ψ_{n+1}+ψ_{n-1}) + V_n ψ_n，其中 V_n 均勻分佈於 [-W/2, W/2]，t = 1，a = 1，ħ = 1",
+      "numericalMethod": "複數三對角 Crank–Nicolson 隱式么正時間推進法（時間步長 Δt = 0.15 ℏ/t_hop），每步以 O(N) 複數 Thomas 演算法精確求解，嚴格保持總機率範數 ∑|ψ_n|² = 1.000000 守恆",
+      "dynamicBehaviorVerified": "W = 0 時波包呈對稱或具群速度之彈道擴張，均方根寬度 σ(t) 隨時間線性成長；調升至 W = 1.2t 或 W = 3.0t 時波包寬度迅速飽和遠低於 σ ∝ √t 古典擴散曲線，對數模式清晰展現兩側筆直下降之指數衰減尾，且全過程機率範數維持 1.000000",
+      "modelAssumptionsAndLimits": "明確標註為單電子無交互作用、零溫度無聲子去相干之一維 161 格點模型（有限視窗在極弱無序 W < 0.6 時長尺度 ξ 會大於晶格長度並觸及邊界反射）"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "完美晶體彈道傳輸 vs 古典醉漢隨機擴散的直覺衝突 -> 緊束縛跳板模型與相干背散射／相消干涉牢籠 -> AndersonLocalizationSimulator 實時 Crank–Nicolson 實驗與對數指數尾驗證 -> 2008 年 Billy 超冷原子雷射散斑決定性成像 -> 光學、聲學與多體局域化跨領域延伸",
+    "technicalTermsDemystified": [
+      {
+        "term": "緊束縛模型 (Tight-Binding Model)",
+        "intuitiveExplanation": "把晶體想像成一排等距排開的跳水跳板，V_n 是各塊跳板因雜質造成的高低落差，躍遷振幅 t 則是電子跳到隔壁跳板的能力"
+      },
+      {
+        "term": "相干背散射 (Coherent Backscattering)",
+        "intuitiveExplanation": "電子沿著雜質走回原點的任意閉合迴圈與它的時間反演逆向路徑總相位差嚴格為零，使折返原點的機率建設性加倍，而往遠處路徑則互相相消"
+      },
+      {
+        "term": "局域長度 (Localization Length ξ)",
+        "intuitiveExplanation": "波函數被干涉鎖在原點周圍的特徵半徑，超出幾個 ξ 之後機率以指數速度墜落至幾乎為零"
+      },
+      {
+        "term": "遷移率邊界 (Mobility Edge)",
+        "intuitiveExplanation": "在三維無序系統的能帶中，劃分「能自由導電的擴展態」與「被無序鎖死的局域態」之間的臨界能量分界線"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在晶體裡撒入雜質後，古典物理直覺認為電子頂多像醉漢一樣慢慢擴散出去，為什麼量子電子竟然會連一寸都走不出去、徹底停在原地？",
+    "interactiveRole": "AndersonLocalizationSimulator 以真正的 Crank–Nicolson 么正矩陣即時推進波函數演化，提供線性／對數尺度切換、初始波數 k₀ 與無序強度 W 調控，並將實測波包寬度 σ(t) 直接疊加在彈道 (∝ t) 與古典擴散 (∝ √t) 參考曲線上形成無可辯駁的對比"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格區分一維與二維系統（任何 W > 0 在熱力學極限皆局域化）與三維系統（存在臨界無序度與遷移率邊界）之空間維度差異",
+    "說明真實固體中庫倫交互作用與聲子去相干對觀測純指數局域化的干擾，藉此合理鋪陳 2008 年超冷銣原子雷射散斑實驗之科學必要性",
+    "在模擬器註記有限 161 格點尺度對極弱無序（長 ξ）造成的邊界反射限制"
+  ],
+  "unconfirmedLimits": [
+    "真實宏觀多體電子系統中交互作用與強無序並存時之多體局域化（MBL）在無限時間與熱力學極限下是否絕對穩定，目前仍是凝態與量子統計前沿熱議焦點",
+    "高維光學散射實驗中（如三維介電粉末）的純安德森局域化判定須極小心地從吸收損耗與近場偶極交互作用中剝離"
+  ]
+}

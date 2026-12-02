@@ -202,6 +202,83 @@
     ]
   },
   {
+    "articleId": "art-ambient-nickelate-superconductivity",
+    "slug": "ambient-pressure-nickelate-superconductivity-films",
+    "title": "常壓薄膜雙層鎳酸鹽突破 40 K 超導轉變：邁向液氮之外的第三類高溫超導線索",
+    "knowledgePoints": [
+      {
+        "id": "kp-nickelate-high-pressure-bottleneck",
+        "label": "雙層鎳酸鹽塊材的高壓金剛石壓砧枷鎖",
+        "suggestedQuestion": "既然塊材雙層鎳酸鹽 La3Ni2O7 早在 2023 年就測到約 80 K 超導，為什麼科學界還是把常壓薄膜突破視為關鍵一步？",
+        "keywords": [
+          "La3Ni2O7",
+          "金剛石對頂壓砧",
+          "高壓物理",
+          "14 GPa",
+          "密度波競爭序"
+        ],
+        "plainExplanation": "塊材 La3Ni2O7 雖然能在超過 14 GPa（約十四萬倍大氣壓）下展現約 80 K 的超導轉變，但一旦卸除壓力回到 1 atm 常壓，NiO6 八面體便會傾斜並退回電荷／自旋密度波競爭態。此外，被夾在厚重金剛石壓砧裡的微米樣品極難進行光電子能譜或掃描穿隧顯微鏡量測，導致機制難以直接驗證。",
+        "anchorSentenceId": "sent-8c1fa3ce"
+      },
+      {
+        "id": "kp-nickelate-ambient-thin-film-breakthrough",
+        "label": "2025 年常壓外延薄膜突破 40 K 超導轉變",
+        "suggestedQuestion": "2025 年兩篇《Nature》論文分別在純 La3Ni2O7 與 Pr 摻雜雙層鎳酸鹽薄膜上量到了什麼常壓實驗證據？",
+        "keywords": [
+          "Ko 2025",
+          "Zhou 2025",
+          "SrLaAlO4",
+          "常壓超導",
+          "邁斯納抗磁"
+        ],
+        "plainExplanation": "史丹佛大學 Ko 等人（2025）在 SrLaAlO4 基板生長約 3 個單胞層厚的純 La3Ni2O7 薄膜，在 1 atm 常壓下測得超導起始電阻下降並於 2 K 達零電阻；隨後南方科技大學與清華大學團隊 Zhou 等人（2025）以臭氧輔助外延製備 (La,Pr)3Ni2O7 極薄膜，在常壓下不僅讓起始轉變溫度突破 40 K，還補齊了抗磁屏蔽（邁斯納效應）與零電阻的雙重超導證據。",
+        "anchorSentenceId": "sent-df849bbc"
+      },
+      {
+        "id": "kp-nickelate-mcmillan-limit",
+        "label": "40 K 門檻與麥克米蘭常規聲子極限",
+        "suggestedQuestion": "為什麼常壓起始轉變超過 40 K 會被物理學家當成非常規高溫超導的重要指標？",
+        "keywords": [
+          "麥克米蘭極限",
+          "BCS 理論",
+          "聲子耦合",
+          "40 K",
+          "第三類高溫超導"
+        ],
+        "plainExplanation": "在傳統靠晶格振動（聲子）撮合電子配對的 BCS 超導理論架構下，麥克米蘭極限估算常壓材料的臨界溫度上限大約落在 39–40 K（如二硼化鎂 MgB2 為 39 K）。常壓雙層鎳酸鹽薄膜起始轉變越過 40 K，為銅氧化物與鐵基超導體之外的第三類非常規配對機制提供了強有力線索。",
+        "anchorSentenceId": "sent-7592e040"
+      },
+      {
+        "id": "kp-nickelate-epitaxial-strain-apical-oxygen",
+        "label": "外延壓應變拉直層間頂點氧鍵角",
+        "suggestedQuestion": "沒有施加十萬大氣壓，為什麼只靠一塊略小的基板就能讓雙層鎳酸鹽晶格發生和超高壓類似的幾何改變？",
+        "keywords": [
+          "外延壓應變",
+          "頂點氧鍵角",
+          "Ni-O-Ni",
+          "晶格錯配",
+          "八面體傾角"
+        ],
+        "plainExplanation": "SrLaAlO4 基板的面內晶格常數（約 3.756 Å）比常壓塊材 La3Ni2O7（約 3.83 Å）更小，就像把寬鬆毛衣扣進小一號的相框，界面化學鍵會在薄膜底部施加約 -1.9% 的面內壓縮應變。這股應變把原本歪折成約 168° 的上下層間 Ni–O–Ni 頂點氧橋梁強行拉直趨近 180°，在常壓下重現高壓晶格對稱性。",
+        "anchorSentenceId": "sent-e4e109d1"
+      },
+      {
+        "id": "kp-nickelate-dz2-band-and-limits",
+        "label": "d_z² 能帶金屬化與極薄界面薄膜的現實邊界",
+        "suggestedQuestion": "這項突破是否代表人類已經做出常溫常壓或液氮溫區的鎳基超導電線了？目前還存在哪些物理與製程限制？",
+        "keywords": [
+          "d_z2 軌域",
+          "成鍵反鍵分裂",
+          "臨界厚度",
+          "液氮溫區",
+          "應變鬆弛"
+        ],
+        "plainExplanation": "鍵角拉直會大幅增強上下層鎳離子 d_z2 軌域交疊，使成鍵能帶上移跨越費米能階 E_F 並同時壓制密度波競爭序。不過必須誠實區分：目前常壓超導僅限於數奈米厚的極薄外延界面薄膜（膜厚超過臨界厚度會應變鬆弛而退化），零電阻溫度仍遠低於 77 K 液氮沸點，且製程高度仰賴精細氧退火控制，尚未能製成宏觀塊材或超導線材。",
+        "anchorSentenceId": "sent-3afb8bab"
+      }
+    ]
+  },
+  {
     "articleId": "art-amygdala-memory-encoding",
     "slug": "amygdala-memory-encoding-success",
     "title": "情緒的刻痕：杏仁核特定神經元活動如何預測長久記憶的誕生？",
@@ -252,6 +329,83 @@
         ],
         "plainExplanation": "杏仁核並非單打獨鬥的記憶庫，它像是一位精準的信號引導員：當它辨識出重要刺激並產生微觀激發時，會將信號精準對準海馬迴突觸可塑性最容易開啟的時間窗口，引導海馬迴將這段特定的關鍵經歷優先固化為長期記憶。",
         "anchorSentenceId": "sent-ac2790b6"
+      }
+    ]
+  },
+  {
+    "articleId": "art-anderson-localization",
+    "slug": "anderson-localization-disorder-waves",
+    "title": "安德森局域化（Anderson Localization）：為何無序雜質會讓量子波函數與電子徹底停步？",
+    "knowledgePoints": [
+      {
+        "id": "kp-anderson-ballistic-vs-classical-vs-loc",
+        "label": "彈道擴散、古典醉漢擴散與量子停步的差異",
+        "suggestedQuestion": "在晶體裡加入隨機雜質後，為什麼古典物理預測電子會慢慢擴散出去，量子力學卻預測它可能完全停在原地？",
+        "keywords": [
+          "彈道傳輸",
+          "古典擴散",
+          "安德森局域化",
+          "相位干涉",
+          "均方根寬度"
+        ],
+        "plainExplanation": "完美週期晶體中布洛赫波包寬度呈線性彈道成長（σ ∝ t）；古典彈珠台模型下隨機碰撞使波包寬度依平方根擴張（σ ∝ √t），永不停止。但量子電子具有波動相位，安德森於 1958 年證明強烈隨機位勢引發的多重散射干涉會讓遠距離傳播振幅互相抵銷，使擴散係數歸零。",
+        "anchorSentenceId": "sent-631d42a7"
+      },
+      {
+        "id": "kp-anderson-tight-binding-hamiltonian",
+        "label": "一維緊束縛晶格漢米頓量與在位無序振幅",
+        "suggestedQuestion": "一維安德森模型的漢米頓算符 (Hψ)_n = -t(ψ_{n+1} + ψ_{n-1}) + V_n ψ_n 裡的 t 和 W 分別代表什麼物理意義？",
+        "keywords": [
+          "緊束縛模型",
+          "躍遷振幅",
+          "在位無序",
+          "隨機位能",
+          "漢米頓算符"
+        ],
+        "plainExplanation": "在緊束縛模型中，t 代表電子跳往相鄰晶格點的量子躍遷本領（決定能帶寬度與群速度），而隨機位能 V_n ∈ [-W/2, W/2] 則模擬各格點因雜質造成的高低落差。當無序強度 W 相較於躍遷振幅 t 增大時，相鄰格點能階錯開且散射相位劇烈隨機化。",
+        "anchorSentenceId": "sent-9059d83b"
+      },
+      {
+        "id": "kp-anderson-coherent-backscattering-exponential-tail",
+        "label": "相干背散射、相消干涉與指數衰減包絡",
+        "suggestedQuestion": "雜質又沒有蓋出無限高的位能牆，量子波函數究竟是怎麼被鎖死並長出 |ψ|² ∝ exp(-|x|/ξ) 指數尾的？",
+        "keywords": [
+          "相干背散射",
+          "相消干涉",
+          "局域長度",
+          "指數尾",
+          "金屬絕緣體轉變"
+        ],
+        "plainExplanation": "在雜質環境中，任何閉合散射迴圈與其時間反演逆向路徑的總相位差嚴格為零，因此原地折返永遠是建設性干涉（相干背散射）；相反地，通往遠方的無數散射路徑相位混亂、彼此相消抵銷，使機率分佈不是古典高斯鐘形，而是在距離出發點之外以特徵局域長度 ξ 指數衰減。",
+        "anchorSentenceId": "sent-2203db7d"
+      },
+      {
+        "id": "kp-anderson-dimension-and-mobility-edge",
+        "label": "空間維度效應與三維遷移率邊界",
+        "suggestedQuestion": "是不是在所有維度下只要加一點點雜質就會發生安德森局域化？一維和三維晶體有什麼不同？",
+        "keywords": [
+          "標度理論",
+          "一維局域化",
+          "三維系統",
+          "遷移率邊界",
+          "擴展態"
+        ],
+        "plainExplanation": "依單參數標度理論，在無自旋軌道耦合與交互作用的一維和二維系統中，只要存在任何非零無序（W > 0）且樣品尺度大於局域長度 ξ，所有本徵態最終皆會局域化；而在三維晶體中，波能繞過雜質的路徑更多，只有在無序夠強或特定能量區間才會局域，並在能譜上形成區分導電態與絕緣態的遷移率邊界。",
+        "anchorSentenceId": "sent-b987a235"
+      },
+      {
+        "id": "kp-anderson-billy-2008-cold-atoms",
+        "label": "2008 年超冷原子物質波在雷射散斑中的直接觀測",
+        "suggestedQuestion": "為什麼科學家等了五十年，才在 2008 年靠雷射光斑與超冷銣原子直接拍下安德森局域化的指數尾？",
+        "keywords": [
+          "Billy 2008",
+          "阿蘭阿斯佩",
+          "玻色愛因斯坦凝聚",
+          "雷射散斑",
+          "物質波局域化"
+        ],
+        "plainExplanation": "真實固體中的電子充滿庫倫交互作用且容易被熱聲子震動破壞相位相干性。2008 年 Billy 與 Aspect 等人改用無交互作用稀薄銣-87 玻色－愛因斯坦凝聚態物質波，放入由雷射穿透毛玻璃產生的可控光學散斑無序位勢裡，首次直接觀測到原子雲膨脹停滯並拍下精確的指數衰減密度輪廓。",
+        "anchorSentenceId": "sent-040d1a12"
       }
     ]
   },
@@ -774,6 +928,83 @@
     ]
   },
   {
+    "articleId": "art-brachistochrone-variational",
+    "slug": "brachistochrone-fermat-variational-principle",
+    "title": "最速降線與費馬最小時間原理：為什麼直線竟然不是最快的滑道？",
+    "knowledgePoints": [
+      {
+        "id": "kp-brachistochrone-gravity-acceleration",
+        "label": "最短距離不等於最短滑降時間的力學根源",
+        "suggestedQuestion": "在平面上兩點之間直線距離最短，為什麼把滑道做成直線反而跑輸往下深凹甚至先低於終點的曲線？",
+        "keywords": [
+          "最速降線",
+          "約翰伯努利",
+          "重力勢能",
+          "起始加速度",
+          "伽利略"
+        ],
+        "plainExplanation": "無摩擦下滑的質點速度取決於下落高度 v(y) = √(2gy) 而非均速前進。直線斜坡在起點附近傾角過平，使鋼珠在低速區消耗過多時間；最速降線在起點瞬間垂直俯衝以快速累積動能，再憑高速度掠過較長弧長，總耗時反而顯著少於直線。",
+        "anchorSentenceId": "sent-5f40d4c5"
+      },
+      {
+        "id": "kp-bernoulli-fermat-snell-analogy",
+        "label": "伯努利連續分層折射率與司乃耳定律類比",
+        "suggestedQuestion": "約翰·伯努利在 1697 年是怎麼把「重力滑球」變成「光線折射」，連微積分都省下來就解出擺線的？",
+        "keywords": [
+          "費馬最小時間原理",
+          "司乃耳定律",
+          "連續折射介質",
+          "n(y) ∝ 1/√(2gy)",
+          "光學類比"
+        ],
+        "plainExplanation": "伯努利將重力場等效為無窮多層水平透明介質，其等效折射率 n(y) = c / v(y) ∝ 1/√(2gy) 隨深度遞減。依循費馬最小時間原理，穿過分層介質的光線處處服從司乃耳定律 n(y)sinθ = 常數，即 sinθ / √(2gy) = 常數，該微分幾何條件恰好唯一對應半徑 R 的擺線（Cycloid）。",
+        "anchorSentenceId": "sent-194f824f"
+      },
+      {
+        "id": "kp-euler-lagrange-beltrami",
+        "label": "變分法泛函極值與貝爾特拉米守恆等式",
+        "suggestedQuestion": "現代分析力學如何用歐拉－拉格朗日變分法系統性地導出最速降線，結果和光學類比一致嗎？",
+        "keywords": [
+          "變分法",
+          "泛函",
+          "歐拉拉格朗日方程",
+          "貝爾特拉米恆等式",
+          "最小作用量原理"
+        ],
+        "plainExplanation": "總滑降時間 T[y] 是隨整條路徑曲線 y(x) 變化的泛函。對時間積分套用歐拉－拉格朗日方程並利用被積函數不顯含水平座標 x 的平移對稱性（貝爾特拉米恆等式），可直接得出 1 / [√(2gy)√(1 + y'²)] = 常數，這與光學類比裡的 sinθ / √(2gy) = 常數完全等價。",
+        "anchorSentenceId": "sent-90b76e57"
+      },
+      {
+        "id": "kp-cycloid-dip-below-endpoint",
+        "label": "大跨距下擺線「先深潛再回彈」的幾何現象",
+        "suggestedQuestion": "為什麼當終點水平距離夠遠時，最速降線甚至會先掉到比終點更低的地方再往上爬升？",
+        "keywords": [
+          "擺線參數式",
+          "先潛後升",
+          "動能紅利",
+          "水平跨距比",
+          "幾何極值"
+        ],
+        "plainExplanation": "當終點水平跨距與垂直落差比值 X_B / Y_B 大於 π/2（約 1.571）時，擺線參數角 φ_B 超過 180°，軌道會先衝過最低點 y = 2R > Y_B 再利用充足的動能回爬至終點 B。這讓質點在整個長距離中段都維持更高的水平分速，再次擊敗所有單調下降軌道。",
+        "anchorSentenceId": "sent-71fe01d2"
+      },
+      {
+        "id": "kp-cycloid-tautochrone-isochronism",
+        "label": "擺線等時性（Tautochrone）與無近似簡諧運動",
+        "suggestedQuestion": "為什麼在倒擺線軌道上從任意不同高度同時釋放鋼珠，它們竟然會在完全同一時刻抵達谷底？",
+        "keywords": [
+          "等時曲線",
+          "Tautochrone",
+          "惠更斯擺鐘",
+          "簡諧振子",
+          "等時週期"
+        ],
+        "plainExplanation": "將擺線切線重力分力改寫為沿曲線弧長 s_bot 的函數時，回復力精準正比於距離谷底的弧長 m d²s_bot/dt² = -(mg/4R) s_bot，毫無傳統單擺的大角度非線性誤差。因此無論從擺線哪一處靜止放手，到達谷底的耗時永遠鎖定在 T = π√(R/g)。",
+        "anchorSentenceId": "sent-b812fe06"
+      }
+    ]
+  },
+  {
     "articleId": "art-bridge-rna-is110",
     "slug": "bridge-rna-is110-programmable-recombination",
     "title": "IS110 橋接核糖核酸（Bridge RNA）：單一步驟可編程基因組重排的分子架構",
@@ -967,6 +1198,79 @@
         ],
         "plainExplanation": "2012 年晚期白血病兒童艾蜜莉接受首例兒童 CAR-T 治療，經歷劇烈的細胞因子釋放風暴後，以 IL-6 拮抗劑成功控制，數百億癌細胞被徹底掃清並達成完全緩解。她體內的 CAR-T 記憶細胞持續存活超過十年，成為腫瘤細胞療法史上的代表性里程碑。",
         "anchorSentenceId": "sent-c803a0a4"
+      }
+    ]
+  },
+  {
+    "articleId": "art-casimir-vacuum-force",
+    "slug": "casimir-effect-vacuum-zero-point",
+    "title": "「空無一物」的推力：卡西米爾效應與兩片不帶電金屬板間的量子真空輻射壓",
+    "knowledgePoints": [
+      {
+        "id": "kp-quantum-vacuum-zero-point",
+        "label": "量子真空零點能量",
+        "suggestedQuestion": "如果把腔體抽到絕對真空、降到絕對零度且沒有光子，裡面真的什麼能量都沒有嗎？",
+        "keywords": [
+          "零點能量",
+          "量子真空漲落",
+          "海森堡不確定性原理",
+          "量子電動力學"
+        ],
+        "plainExplanation": "在量子電動力學中，真空並不是死寂的空白，而像無數根遍佈空間的隱形吉他弦。受海森堡不確定性原理限制，每個頻率 ω 的電磁場振動模式都無法同時讓場強與變化率精確歸零，因此必然保有最低限度的基態抖動與零點能量 (1/2)ℏω。",
+        "anchorSentenceId": "sent-6c50b287"
+      },
+      {
+        "id": "kp-cavity-mode-cutoff",
+        "label": "導板邊界條件與駐波裁切",
+        "suggestedQuestion": "兩片不帶電的金屬板放進真空裡，為什麼能改變板間的量子漲落模式？",
+        "keywords": [
+          "電磁邊界條件",
+          "離散駐波",
+          "截止波長",
+          "λn = 2d/n"
+        ],
+        "plainExplanation": "理想導電金屬板要求表面切向電場必須為零，宛如按住吉他弦兩端。這使得兩板夾層內只允許波長滿足 λ_n = 2d/n 的離散駐波存活，所有波長超過 2d 的長波真空漲落因無法在兩側表面同時歸零而被切斷排除在板外。",
+        "anchorSentenceId": "sent-afc285ba"
+      },
+      {
+        "id": "kp-vacuum-pressure-imbalance",
+        "label": "板內外輻射壓失衡",
+        "suggestedQuestion": "為什麼模態被切斷之後，兩片金屬板不是互相排斥而是被推向彼此？",
+        "keywords": [
+          "輻射壓失衡",
+          "連續真空模態",
+          "離散模態",
+          "吸引力"
+        ],
+        "plainExplanation": "兩片金屬板外側面向廣闊空間，仍容許所有連續波長的零點電磁漲落自由撞擊外表面；而板內夾層卻因為長波模式被篩除，駐波密度與能量低於自由空間。外側更強大的真空輻射壓壓過內側，於是把兩片不帶電的金屬板往內推向彼此。",
+        "anchorSentenceId": "sent-f5353854"
+      },
+      {
+        "id": "kp-casimir-d4-scaling",
+        "label": "重正化與 1/d⁴ 壓強定律",
+        "suggestedQuestion": "板內外零點能量加起來都是無窮大，物理學家怎麼算出確切的 d⁻⁴ 吸引力公式？",
+        "keywords": [
+          "重正化",
+          "歐拉-麥克勞林公式",
+          "d⁻⁴ 反比律",
+          "MEMS 沾黏"
+        ],
+        "plainExplanation": "卡西米爾引入高頻截止並用歐拉－麥克勞林公式計算「有板夾層」與「自由空間」零點能量的差值，兩個無窮大相減後精確收斂為有限負能。對間距微分後得到壓強 F/A = -π²ℏc / (240 d⁴)：間距每減半，單位面積吸力就暴增 16 倍。",
+        "anchorSentenceId": "sent-bf676308"
+      },
+      {
+        "id": "kp-lamoreaux-1997-torsion",
+        "label": "Lamoreaux 1997 扭秤驗證",
+        "suggestedQuestion": "微米尺度的真空吸力這麼微弱，實驗物理學家是用什麼巧妙裝置首次精確量到它的？",
+        "keywords": [
+          "Lamoreaux 1997",
+          "扭秤",
+          "球-板幾何",
+          "鄰近力近似",
+          "0.6–6 μm"
+        ],
+        "plainExplanation": "1997 年 Lamoreaux 改採大曲率鍍金球面透鏡對平面板幾何，徹底避開兩片大平面難以絕對平行的難題，並透過高靈敏扭秤與壓電回饋系統，在 0.6 至 6 微米距離內精確測得約 5% 誤差水準的卡西米爾引力，完成半世紀後的實驗驗證。",
+        "anchorSentenceId": "sent-528c3da0"
       }
     ]
   },
@@ -1613,6 +1917,81 @@
     ]
   },
   {
+    "articleId": "art-glymphatic-sleep-waves",
+    "slug": "glymphatic-neuronal-ionic-waves-sleep",
+    "title": "大腦的夜間潮汐：睡眠中同步發火的神經元如何化身離子波幫浦？",
+    "knowledgePoints": [
+      {
+        "id": "kp-glymphatic-convection-vs-diffusion",
+        "label": "缺乏淋巴管的腦實質為何必須仰賴對流輸運",
+        "suggestedQuestion": "為什麼大腦不能只靠分子自由擴散來清除代謝廢物，而需要膠淋巴系統的對流沖洗？",
+        "keywords": [
+          "膠淋巴系統",
+          "腦脊髓液",
+          "組織間隙液",
+          "熱擴散",
+          "對流輸運"
+        ],
+        "plainExplanation": "大腦實質內部沒有傳統淋巴管網，若只依靠分子隨機碰撞的熱擴散（如同墨水在靜止水杯裡慢慢暈開），大分子蛋白碎片從深層組織漂移出來的時間太長，跟不上大腦極高的能量代謝產廢速率。因此腦脊髓液必須經由星形膠質細胞終足的水通道蛋白-4（AQP4）流入組織間隙，形成整體水流式的對流沖刷來帶走溶質。",
+        "anchorSentenceId": "sent-1b7dffba"
+      },
+      {
+        "id": "kp-glymphatic-interstitial-expansion",
+        "label": "睡眠時組織間隙擴張約 60% 與水力滲透率劇增",
+        "suggestedQuestion": "睡覺時腦細胞之間的縫隙到底變寬了多少？為什麼只增加幾個百分點就能讓水流快這麼多？",
+        "keywords": [
+          "組織間隙",
+          "孔隙度",
+          "Kozeny-Carman",
+          "正腎上腺素",
+          "水力滲透率"
+        ],
+        "plainExplanation": "Xie 等人（2013）在小鼠皮質測得，組織間隙體積分率 α 從清醒時的約 13–15%（約 14%）在自然睡眠或麻醉時擴張約 60% 至 22–24%（約 23%）。根據多孔介質 Kozeny–Carman 標度律 κ ∝ α³/(1−α)²，孔隙度微幅上升即可讓等效水力滲透率放大逾五倍，大幅降低腦脊髓液穿流深層組織的水力阻力。",
+        "anchorSentenceId": "sent-e51e1d43"
+      },
+      {
+        "id": "kp-glymphatic-ionic-wave-pump",
+        "label": "同步慢波放電疊加出巨觀離子波幫浦",
+        "suggestedQuestion": "既然清醒時神經元發火更頻繁，為什麼反而是深睡時的慢波才能推動腦脊髓液？",
+        "keywords": [
+          "慢波振盪",
+          "巨觀離子波",
+          "非同步放電",
+          "電滲對流",
+          "神經元同步"
+        ],
+        "plainExplanation": "清醒時神經元雖然高頻發火，但彼此步調雜亂、相位不一，局部產生的離子濃度與電場起伏在時空中互相抵銷。進入深睡（NREM）或特定麻醉狀態後，皮質神經元以約 0.5–4 Hz 同步齊唱慢波，集體吞吐鉀、鈉、氯等離子，在組織間隙疊加出方向一致的巨觀離子波，如同無數同步收縮的微型幫浦推動組織間隙液與腦脊髓液灌流。",
+        "anchorSentenceId": "sent-fe6fd9a9"
+      },
+      {
+        "id": "kp-glymphatic-causal-silencing",
+        "label": "化學遺傳學抑制與節律電刺激確立因果驅動",
+        "suggestedQuestion": "科學家怎麼證明神經元離子波真的是推水的動力，而不只是睡覺時的附帶現象？",
+        "keywords": [
+          "化學遺傳學",
+          "慢波同步",
+          "腦脊髓液灌流",
+          "因果驗證"
+        ],
+        "plainExplanation": "Jiang-Xie 等人（2024）利用化學遺傳學選擇性抑制麻醉小鼠皮質神經元的放電同步性，發現一旦巨觀離子波消失，即使腦組織間隙依然存在，腦脊髓液灌流與溶質清除率仍大幅下降；反之，施加模擬慢波節律的人工電刺激以重建巨觀離子波後，組織灌流隨即獲得挽救，確立了神經動力驅動清除的因果環節。",
+        "anchorSentenceId": "sent-ba784893"
+      },
+      {
+        "id": "kp-glymphatic-species-boundaries",
+        "label": "小鼠模型因果實證與人類定量驗證之邊界",
+        "suggestedQuestion": "這些小鼠實驗的離子波幫浦機制，已經在人類大腦裡被直接量出來了嗎？",
+        "keywords": [
+          "小鼠模型",
+          "人類研究邊界",
+          "麻醉對照",
+          "跨物種驗證"
+        ],
+        "plainExplanation": "必須客觀區分：組織間隙擴張約 60% 的直接離子電泳定量與離子波幫浦的化學遺傳學因果幹預，主要建立於小鼠自然睡眠與特定麻醉（如氯胺酮／賽拉嗪）實驗。人類腦部雖已透過功能性磁振造影觀測到慢波與腦脊髓液脈動耦合，但深層腦實質中離子波幫浦相較於動脈搏動與呼吸負壓的精確貢獻比例，仍有待更無創的跨物種人類定量檢驗。",
+        "anchorSentenceId": "sent-f96a7cd8"
+      }
+    ]
+  },
+  {
     "articleId": "art-gravitational-waves-kerr",
     "slug": "gravitational-waves-kerr-black-hole",
     "title": "穿透事件視界的重力迴響：重力波克爾黑洞無毛定理檢驗",
@@ -1917,6 +2296,80 @@
     ]
   },
   {
+    "articleId": "art-kpz-surface-growth",
+    "slug": "kpz-universality-surface-growth",
+    "title": "KPZ 表面生長普適類：從焚燒紙緣、細菌菌落到液晶亂流中的 t^(1/3) 普適律",
+    "knowledgePoints": [
+      {
+        "id": "kp-kpz-universality-scaling",
+        "label": "非平衡動態標度律與普適類概念",
+        "suggestedQuestion": "為什麼燒紙邊緣、細菌菌落和液晶亂流的微觀材質完全不同，卻能歸類進同一個「普適類」？",
+        "keywords": [
+          "普適類",
+          "動態標度律",
+          "介面寬度",
+          "生長指數",
+          "非平衡統計物理"
+        ],
+        "plainExplanation": "在巨觀大尺度下，非平衡生長介面的統計起伏會遺忘分子、化學或生物細節，僅受空間維度、對稱性與關鍵交互作用支配。以均方根介面寬度 w(L, t) 衡量凹凸起伏，在早期演化階段（t ≪ L^z）遵循冪律 w ∝ t^β，飽和後則滿足 w_sat ∝ L^α，分享相同一組標度指數 (α, β, z) 的系統即構成同一個普適類。",
+        "anchorSentenceId": "sent-1af0f44e"
+      },
+      {
+        "id": "kp-kpz-ew-linear-class",
+        "label": "線性 Edwards–Wilkinson 模型為何給出 β = 1/4",
+        "suggestedQuestion": "如果生長介面只有表面張力撫平和隨機雜訊，沒有側向生長，它的粗糙度會怎麼成長？",
+        "keywords": [
+          "Edwards-Wilkinson 模型",
+          "線性隨機偏微分方程",
+          "表面弛豫",
+          "動態指數"
+        ],
+        "plainExplanation": "線性 Edwards–Wilkinson (EW) 方程 ∂_t h = ν∇²h + η 只包含使表面平滑的表面張力擴散項與隨機白雜訊，缺少斜率非線性項（λ = 0）。因為方程完全線性，在 1+1 維中可精確解出粗糙化指數 α = 1/2、動態指數 z = 2，以及較緩慢的生長指數 β = 1/4，對應粒子落下後只會往低處滑落填平凹谷的表面弛豫沉積。",
+        "anchorSentenceId": "sent-4f1157ec"
+      },
+      {
+        "id": "kp-kpz-nonlinear-galilean",
+        "label": "法線側向生長 (∇h)² 與伽利略不變性鎖定 β = 1/3",
+        "suggestedQuestion": "KPZ 方程裡多出來的 (∇h)² 項代表什麼物理意義？為什麼它會把指數從 1/4 變成 1/3？",
+        "keywords": [
+          "KPZ 方程",
+          "側向生長",
+          "彈道沉積",
+          "伽利略不變性",
+          "標度指數"
+        ],
+        "plainExplanation": "真實燃燒火線或彈道沉積會沿著局部表面的「法線方向」向外推進，在垂直高度投影上產生幾何展開項 (λ/2)(∇h)²——無論斜面左傾或右傾，斜率越大推進越快。1986 年 Kardar、Parisi 與 Zhang 證明此非線性方程滿足伽利略傾斜不變性（α + z = 2），結合一維漲落–耗散關係精確得出 α = 1/2、z = 3/2，並將生長指數推高至 β = 1/3。",
+        "anchorSentenceId": "sent-0c0a3e85"
+      },
+      {
+        "id": "kp-kpz-takeuchi-liquid-crystal",
+        "label": "Takeuchi–Sano 液晶亂流實驗與非高斯 Tracy–Widom 分布",
+        "suggestedQuestion": "實驗物理學家是用什麼方法，在實驗室裡毫無爭議地驗證 t^(1/3) 普適律的？",
+        "keywords": [
+          "液晶電對流亂流",
+          "Takeuchi 與 Sano",
+          "Tracy-Widom 分布",
+          "非高斯漲落"
+        ],
+        "plainExplanation": "2010 年 Takeuchi 與 Sano 利用向列型液晶薄膜的電對流亂流（DSM2 亂流液滴吞噬 DSM1 亂流區），在幾十分鐘內累積數千次乾淨、無記憶雜訊的擴張邊界影像。他們不僅精確測出 β = 1/3 與 α = 1/2，更驗證圓形擴張介面的無因次高度漲落完全吻合隨機矩陣理論預言的 GUE Tracy–Widom 非高斯分布。",
+        "anchorSentenceId": "sent-3b51fcd7"
+      },
+      {
+        "id": "kp-kpz-applicability-limits",
+        "label": "標準 KPZ 普適類的適用邊界：淬火雜訊與高維度",
+        "suggestedQuestion": "所有粗糙的生長邊界都一定遵循 t^(1/3) 嗎？什麼情況下 KPZ 理論會失效？",
+        "keywords": [
+          "淬火雜訊",
+          "退火雜訊",
+          "非局域輸運",
+          "高維 KPZ"
+        ],
+        "plainExplanation": "標準 1+1 維 KPZ 要求雜訊隨時間快速翻新（退火白雜訊）且交互作用為局域性。若介質中存在固定不動的障礙物（淬火雜訊，如厚纖維結或岩石孔隙），系統會落入淬火 KPZ 與釘扎相變；若受長程擴散場主導（如枝晶生長）或進入 2+1 維以上高維表面，則標度指數會改變且不再存在一維的精確解析解。",
+        "anchorSentenceId": "sent-c248f0b7"
+      }
+    ]
+  },
+  {
     "articleId": "art-kuramoto-synchronization",
     "slug": "kuramoto-model-collective-synchronization",
     "title": "無聲的指揮家：倉本模型與集體同步的臨界相變",
@@ -2084,6 +2537,80 @@
         ],
         "plainExplanation": "傳統超導需要笨重的低溫聲子輔助配對，而高溫銅氧化物機制因化學雜質紛亂而爭論四十年。魔角石墨烯是純粹由碳原子構成的乾淨晶體，只需微調閘極電壓注入少許載子，莫特絕緣體兩側就會自發湧現一模一樣的超導穹頂，為人類提供了可即時調諧、無化學雜質干擾的理想量子超導沙盒。",
         "anchorSentenceId": "sent-a7789b14"
+      }
+    ]
+  },
+  {
+    "articleId": "art-magnetic-reconnection",
+    "slug": "magnetic-reconnection-sweet-parker-petschek",
+    "title": "磁重聯（Magnetic Reconnection）：磁力線如何瞬間剪斷並引爆百萬度日冕閃焰？",
+    "knowledgePoints": [
+      {
+        "id": "kp-mr-frozen-in-lundquist",
+        "label": "磁場凍結定理與日冕超高蘭德奎斯特數的時間悖論",
+        "suggestedQuestion": "在幾乎沒有電阻的太陽日冕電漿裡，磁力線明明該被流體死死鎖住，為什麼閃焰卻能在幾分鐘內剪斷磁場爆發？",
+        "keywords": [
+          "磁場凍結定理",
+          "蘭德奎斯特數",
+          "太陽閃焰",
+          "磁擴散係數",
+          "感應方程式"
+        ],
+        "plainExplanation": "高導電性電漿中，磁力線與流體宛如縫進同一塊果凍的鋼絲互相鎖定，對流與電阻擴散之比由無因次蘭德奎斯特數 S = L v_A / η 衡量。日冕的 S 高達 10^12 至 10^14，全域自然擴散需要數萬年，卻觀測到閃焰在數分鐘內爆發，構成磁流體力學最核心的時間尺度悖論。",
+        "anchorSentenceId": "sent-30e6da41"
+      },
+      {
+        "id": "kp-mr-sweet-parker-bottleneck",
+        "label": "Sweet–Parker 狹長電流片與 S^(-1/2) 幾何瓶頸",
+        "suggestedQuestion": "Sweet–Parker 模型已經把磁場擠進薄電流片加速擴散了，為什麼算出的日冕重聯速率還是比真實閃焰慢了一百萬倍？",
+        "keywords": [
+          "Sweet-Parker 模型",
+          "電流片",
+          "不可壓縮質量守恆",
+          "重聯速率標度"
+        ],
+        "plainExplanation": "在 Sweet–Parker 電流片裡，電漿從長度 2L 的寬邊界進入，卻只能從厚度 2δ 的極窄兩端以阿爾文波速噴出，受不可壓縮質量守恆與擴散平衡雙重約束，導出 v_in / v_A = δ / L = S^(-1/2)。當 S ~ 10^12 時，薄片被壓成極細長縫，重聯速率只剩 10^-6，耗時數月遠慢於閃焰。",
+        "anchorSentenceId": "sent-e0903924"
+      },
+      {
+        "id": "kp-mr-petschek-slow-shock",
+        "label": "Petschek 慢模式震波與對數級快速 X 點幾何",
+        "suggestedQuestion": "Petschek 如何透過改變電流片形狀，把重聯速率從極慢的冪次律救回到與閃焰相符的速度？",
+        "keywords": [
+          "Petschek 模型",
+          "X 點",
+          "慢模式震波",
+          "對數標度"
+        ],
+        "plainExplanation": "Petschek 將高電阻擴散區縮成極小的點狀中心，改由四道張開的駐定慢模式震波楔形邊界直接將磁能轉為熱能與高速噴流，使大部分電漿不必擠過漫長狹縫。重聯速率轉為極緩和的對數標度 v_in / v_A ≈ π / (8 ln S)，即使 S = 10^12 仍保持在 0.01 以上。",
+        "anchorSentenceId": "sent-fc297a2a"
+      },
+      {
+        "id": "kp-mr-hall-quadrupole",
+        "label": "霍爾無碰撞 X 點：離子解耦與四極離面磁場 B_z",
+        "suggestedQuestion": "當電流片薄到微觀離子尺度時，電子與離子分離如何讓磁重聯鎖定在約 0.1 v_A 的高速？",
+        "keywords": [
+          "霍爾重聯",
+          "離子慣性尺度",
+          "四極磁場",
+          "無碰撞電漿",
+          "哨聲波"
+        ],
+        "plainExplanation": "一旦電流片厚度 δ_SP 壓縮到小於離子慣性尺度 d_i，較重的離子率先從磁力線解耦，輕巧的電子仍繼續往更深層的 d_e 區移動。兩者相對漂移產生霍爾環流，在 X 點四周象限感應出標誌性的四極離面磁場 B_z 並藉由哨聲波撐開噴嘴，使重聯速率穩定跳升至 ~0.1 v_A。",
+        "anchorSentenceId": "sent-c6f32ac4"
+      },
+      {
+        "id": "kp-mr-plasmoid-cascade",
+        "label": "高蘭德奎斯特數下的電漿體團撕裂串級",
+        "suggestedQuestion": "在日冕這種極高 S 的真實電漿裡，單一的長電流片能穩定存在嗎？",
+        "keywords": [
+          "電漿體團不穩定性",
+          "次級磁島",
+          "多尺度串級",
+          "Yamada 2010"
+        ],
+        "plainExplanation": "現代數值模擬與實驗證實，當 S 超過約 10^4 時，過於狹長的 Sweet–Parker 電流片會因撕裂不穩定性碎裂成一串封閉磁島（電漿體團），把單一長片切分成多個串聯小電流片，直至局部厚度跌破 d_i 後由霍爾無碰撞機制接手引爆快速重聯。",
+        "anchorSentenceId": "sent-ca988a39"
       }
     ]
   },
@@ -2366,6 +2893,83 @@
     ]
   },
   {
+    "articleId": "art-neutral-atom-logical-qubits",
+    "slug": "neutral-atom-48-logical-qubits",
+    "title": "會自己排隊的量子積木：可重構中性原子陣列與 48 個容錯邏輯量子位元處理器",
+    "knowledgePoints": [
+      {
+        "id": "kp-zoned-neutral-atom-arch",
+        "label": "三區分區中性原子架構",
+        "suggestedQuestion": "為什麼要把原子處理器刻意分成儲存區、糾纏區與讀出區三個不同區域？",
+        "keywords": [
+          "分區架構",
+          "儲存區",
+          "糾纏區",
+          "讀出區",
+          "雷德堡阻塞"
+        ],
+        "plainExplanation": "把原子分區就像晶圓廠把倉庫、雷射加工台與檢測室徹底隔開：靜待儲存區的原子遠離高能雷德堡雷射與螢光散射光子，能維持更長的量子相干時間；只有需要互動的邏輯區塊才被搬入糾纏區接受全域雷射脈衝，大幅降低環境串擾。",
+        "anchorSentenceId": "sent-fb45a6a6"
+      },
+      {
+        "id": "kp-aod-optical-tweezer-shuttle",
+        "label": "AOD 光鑷物理穿梭",
+        "suggestedQuestion": "沒有導線焊接，處理器究竟怎麼讓距離很遠的邏輯量子位元完成配對？",
+        "keywords": [
+          "聲光偏轉器",
+          "AOD",
+          "光鑷穿梭",
+          "無佈線拓撲",
+          "銣原子"
+        ],
+        "plainExplanation": "聲光偏轉器（AOD）利用高頻聲波即時調變雷射光束角度，像一隻高速機械光學手臂同時夾起一整塊物理原子陣列，沿著真空腔裡的動態路徑無碰撞穿梭移動，讓原本相距遙遠的邏輯量子位元直接並肩靠攏執行運算，免去平面晶片繁瑣的交換門接力。",
+        "anchorSentenceId": "sent-a5a91319"
+      },
+      {
+        "id": "kp-transversal-cnot-fault-tolerance",
+        "label": "橫向邏輯門與錯誤隔離",
+        "suggestedQuestion": "什麼是橫向（Transversal）CNOT？為什麼整個區塊同時對接就能壓低邏輯錯誤率？",
+        "keywords": [
+          "橫向邏輯門",
+          "Transversal CNOT",
+          "碼距縮放",
+          "容錯閾值",
+          "表面碼"
+        ],
+        "plainExplanation": "橫向邏輯門把控制區塊的第 i 顆物理原子直接配對目標區塊的第 i 顆物理原子，在單一全域雷德堡脈衝下完全平行完成所有雙位元運算，彼此不橫向串接。單點故障只會停留在單一位置上不會蔓延整塊邏輯位元，因此在物理誤差低於閾值時，加大碼距 d = 3, 5, 7 便能穩定壓低邏輯錯誤率。",
+        "anchorSentenceId": "sent-a0b8d1ce"
+      },
+      {
+        "id": "kp-48-logical-qubits-color-code",
+        "label": "280 原子與 48 邏輯位元編碼",
+        "suggestedQuestion": "處理器總共只有約 280 顆物理銣原子，為什麼能同時操作高達 48 個邏輯量子位元？",
+        "keywords": [
+          "48 個邏輯量子位元",
+          "280 物理原子",
+          "[[8,3,2]] 色碼",
+          "超立方體連線",
+          "高編碼率"
+        ],
+        "plainExplanation": "48 個邏輯量子位元並不是用龐大的 d = 7 表面碼硬塞出來的，而是採用高編碼率的三維 [[8,3,2]] 色碼區塊——每 8 顆物理原子就能共同編碼出 3 個邏輯量子位元。搭配光鑷超立方體連線拓撲，280 顆銣原子得以在單次實驗中同時運行 48 個邏輯位元與數百個邏輯門。",
+        "anchorSentenceId": "sent-893b4802"
+      },
+      {
+        "id": "kp-post-selection-stage-limit",
+        "label": "後選擇與初階前饋階段邊界",
+        "suggestedQuestion": "這項 48 個邏輯量子位元的突破，代表我們已經實現不間斷的連續即時量子糾錯了嗎？",
+        "keywords": [
+          "後選擇",
+          "初階前饋",
+          "即時主動糾錯",
+          "原子遺失",
+          "實驗邊界"
+        ],
+        "plainExplanation": "還沒有。受限於目前毫秒級的螢光讀出速度與中途補原子技術，Bluvstein 等人（2024）的展示屬於「編碼後執行橫向邏輯門、於電路末端測量並進行後選擇（丟棄測出錯誤的樣本），搭配局部區域讀出的初階前饋」，尚未達到在深層任意電路中不間斷循環執行的連續即時主動糾錯。",
+        "anchorSentenceId": "sent-751a83a4"
+      }
+    ]
+  },
+  {
     "articleId": "art-optical-tweezers-dna",
     "slug": "optical-tweezers-dna-nanomechanics",
     "title": "光鑷與單分子生物力學：一束雷射如何拉直生命雙螺旋？",
@@ -2481,6 +3085,81 @@
         ],
         "plainExplanation": "歐羅巴同樣受拉普拉斯共振維持著約 0.009 的偏心率。雖然它離木星較遠、潮汐熱流不足以熔化整顆岩石，但這股不靠陽光、源於引力耗散的穩定熱能，正好能在厚重水冰殼底下維持一個深達百公里的全球性液態鹽水海洋，將潛在生命搖籃的疆界推向遠離恆星的深空冰衛。",
         "anchorSentenceId": "sent-631f0a82"
+      }
+    ]
+  },
+  {
+    "articleId": "art-parker-alfven-surface",
+    "slug": "parker-solar-probe-alfven-surface",
+    "title": "觸碰太陽的無形海岸線：帕克太陽探測器如何跨入阿爾文臨界表面？",
+    "knowledgePoints": [
+      {
+        "id": "kp-psp-alfven-wave-speed",
+        "label": "阿爾文波速與磁場對電漿的彈性鎖定",
+        "suggestedQuestion": "為什麼太陽日冕裡的磁場能像吉他弦一樣傳遞波動？阿爾文波速又取決於哪些物理量？",
+        "keywords": [
+          "阿爾文波",
+          "電漿",
+          "磁張力",
+          "磁壓",
+          "阿爾文波速"
+        ],
+        "plainExplanation": "在高導電性的太陽日冕電漿裡，磁力線與帶電粒子會互相鎖定，如同縫進同一塊彈性果凍裡的鋼絲。只要電漿發生橫向擾動，磁張力就會把擾動沿磁力線傳遞出去，稱為阿爾文波；其傳遞速度 v_A = B / √(μ₀ρ) 隨磁場 B 增強而變快、隨電漿密度 ρ 升高而變慢。",
+        "anchorSentenceId": "sent-ee9a8dac"
+      },
+      {
+        "id": "kp-psp-alfven-critical-surface",
+        "label": "阿爾文臨界表面與馬赫數 M_A = 1 的單向邊界",
+        "suggestedQuestion": "太陽沒有固體外殼，科學家憑什麼定義哪裡才算真正「飛進太陽大氣層」？",
+        "keywords": [
+          "阿爾文臨界表面",
+          "阿爾文馬赫數",
+          "亞阿爾文區",
+          "超阿爾文太陽風",
+          "因果邊界"
+        ],
+        "plainExplanation": "靠近太陽時磁壓主導空間，太陽風流速 v_sw 慢於阿爾文波速 v_A（即馬赫數 M_A = v_sw / v_A < 1），任何磁波都能逆流回傳給太陽；一旦太陽風向外加速到超越 v_A（M_A > 1），波浪就再也追不上流出的狂風。這道 M_A = 1 的無形分界線就是阿爾文臨界表面，也是日冕與行星際太陽風的物理分界。",
+        "anchorSentenceId": "sent-04d93c27"
+      },
+      {
+        "id": "kp-psp-encounter8-crossing",
+        "label": "2021 年 4 月 28 日第 8 次掠日：18.8 R☉ 實測跨越日冕",
+        "suggestedQuestion": "帕克太陽探測器在 2021 年 4 月 28 日觀測到哪些證據，證明自己真的進入了亞阿爾文日冕？",
+        "keywords": [
+          "帕克太陽探測器",
+          "第八次掠日",
+          "18.8 太陽半徑",
+          "Kasper 2021",
+          "現場遙測"
+        ],
+        "plainExplanation": "2021 年 4 月 28 日在距日心約 18.8 個太陽半徑處，帕克太陽探測器的 SWEAP 與 FIELDS 儀器在約五小時內同步測得太陽風速驟降、阿爾文波速反超使馬赫數 M_A 明確跌破 1（且動壓低於磁壓），證明探測器首次真正進入磁壓主導的亞阿爾文太陽日冕。",
+        "anchorSentenceId": "sent-0278e086"
+      },
+      {
+        "id": "kp-psp-switchbacks-corrugation",
+        "label": "磁力線折返（Switchbacks）在跨界前後的劇烈收斂",
+        "suggestedQuestion": "什麼是太陽風裡的「磁力線折返」？為什麼探測器飛進亞阿爾文日冕後它們會突然安靜下來？",
+        "keywords": [
+          "磁力線折返",
+          "Switchbacks",
+          "磁場極性反轉",
+          "亞阿爾文秩序"
+        ],
+        "plainExplanation": "在超阿爾文太陽風中，磁力線常出現像甩動長水管般的劇烈 S 型反轉，稱為折返（Switchbacks）。然而進入 M_A < 1 的亞阿爾文日冕後，這類超過 90 度的劇烈折返幾乎瞬間減弱，磁場方向恢復平直有序，為折返起源於日冕深處重聯或太陽風外推陡化提供了關鍵限制。",
+        "anchorSentenceId": "sent-4232b68e"
+      },
+      {
+        "id": "kp-psp-pseudostreamer-corrugation",
+        "label": "低密度磁通通道與凹凸波紋狀的日冕海岸線",
+        "suggestedQuestion": "為什麼阿爾文臨界表面不是一顆光滑的球面，而會在 18.8 個太陽半徑處被探測器碰上？",
+        "keywords": [
+          "波紋狀邊界",
+          "偽冕流帶",
+          "低密度區",
+          "日冕結構"
+        ],
+        "plainExplanation": "阿爾文波速反比於電漿密度的平方根（v_A = B / √(μ₀ρ)）。第 8 次掠日當天，探測器剛好穿過偽冕流帶上方一處電漿特別稀薄的低密度通道，當地局部阿爾文波速被大幅拉高，使 M_A = 1 臨界表面像海浪般向外凸起至 18.8 R☉，證實日冕邊界是隨磁通與密度起伏的波紋海岸。",
+        "anchorSentenceId": "sent-0dee6f58"
       }
     ]
   },
@@ -2924,6 +3603,217 @@
         ],
         "plainExplanation": "現代所有活細胞用來合成蛋白質的生命工廠——核糖體，其核心催化中心（肽醯轉移酶活性口袋）在 18 埃範圍內完全找不到任何蛋白質氨基酸殘基，百分之百由 23S rRNA 核苷酸鏈折疊而成。這項晶體學突破證明蛋白質是古老核酶的產物，核糖體本身就是遠古 RNA 世界留存在現代生命體的活體化石。",
         "anchorSentenceId": "sent-6b56b523"
+      }
+    ]
+  },
+  {
+    "articleId": "art-sandpile-soc",
+    "slug": "sandpile-self-organized-criticality",
+    "title": "最後一粒沙的連鎖命運：沙堆模型與自組織臨界性（SOC）如何無需調參便湧現 1/f 冪律雪崩？",
+    "knowledgePoints": [
+      {
+        "id": "kp-soc-no-tuning",
+        "label": "無需調參的自組織臨界性",
+        "suggestedQuestion": "傳統相變需要精確調整溫度與壓力才能抵達臨界點，為什麼沙堆不需要任何外部旋鈕？",
+        "keywords": [
+          "自組織臨界性",
+          "SOC",
+          "臨界相變",
+          "緩慢驅動",
+          "無尺度"
+        ],
+        "plainExplanation": "Bak、Tang 與 Wiesenfeld（1987）指出，只要一個多體系統受到緩慢的外部驅動、具備局部門檻與開放耗散邊界，系統本身就會透過大大小小的崩塌自動調整內部斜率，不需任何外力微調參數便自發演進並停留在臨界狀態。",
+        "anchorSentenceId": "sent-cd785bae"
+      },
+      {
+        "id": "kp-abelian-btw-rules",
+        "label": "Abelian BTW 沙堆與 z_c = 4",
+        "suggestedQuestion": "二維 BTW 沙堆模型具體是怎麼運作的？為什麼它被稱為「阿貝爾（Abelian）」沙堆？",
+        "keywords": [
+          "BTW 沙堆",
+          "Abelian 交換律",
+          "細胞自動機",
+          "門檻 z_c = 4",
+          "開放邊界"
+        ],
+        "plainExplanation": "在二維方形晶格上，每當某格沙粒數達到門檻 z_c = 4，它就會減去 4 並向東西南北四個鄰居各傳送 1 粒沙，觸及開放邊界的沙粒則直接掉出系統。由於無論先處理哪一格崩塌，最終穩定狀態都完全相同（滿足代數交換律），因此被稱為 Abelian 沙堆。",
+        "anchorSentenceId": "sent-4fa868f3"
+      },
+      {
+        "id": "kp-self-regulating-slope",
+        "label": "堆高與洩洪的雙向負回饋",
+        "suggestedQuestion": "沙堆怎麼知道自己太陡了或太緩了，並自動把平均高度鎖定在臨界值？",
+        "keywords": [
+          "負回饋",
+          "臨界斜率",
+          "平均高度 2.125",
+          "邊界耗散"
+        ],
+        "plainExplanation": "當沙堆太平坦時，落下的沙幾乎不會引發崩塌，只能默默累積拉高平均坡度；一旦累積到太陡峭、處處逼近 z = 3 的臨界邊緣，下一粒沙就極易引發跨界大雪崩把大量沙粒掃出邊界。這場堆高與洩洪的雙向負回饋，使平均高度自動鎖定在約 2.125 附近。",
+        "anchorSentenceId": "sent-eb1ff8d4"
+      },
+      {
+        "id": "kp-power-law-1f-noise",
+        "label": "冪律雪崩與 1/f 雜訊橋樑",
+        "suggestedQuestion": "沙堆崩塌次數的冪律分佈 P(s) ∝ s^-τ，怎麼解釋電子與自然界常見的 1/f 雜訊？",
+        "keywords": [
+          "冪律分佈",
+          "1/f 雜訊",
+          "無特徵尺度",
+          "雙對數直線",
+          "功率頻譜"
+        ],
+        "plainExplanation": "臨界沙堆會同時湧現從單格滑落到貫穿全場的各尺度雪崩，在雙對數圖上形成筆直的 P(s) ∝ s^-τ 冪律直線。當無數長短不一的臨界雪崩脈衝在時間軸上疊加並經傅立葉變換後，其功率譜便自然呈現出跨頻段的 1/f^β 寬頻雜訊特徵。",
+        "anchorSentenceId": "sent-fb1cbe32"
+      },
+      {
+        "id": "kp-real-sand-vs-btw-limits",
+        "label": "真實砂礫慣性與模型邊界",
+        "suggestedQuestion": "如果我在桌上真的倒出一堆細沙，它的雪崩大小也會完美符合 BTW 冪律嗎？",
+        "keywords": [
+          "靜摩擦角滯後",
+          "滾動慣性",
+          "有限尺度截斷",
+          "米粒實驗",
+          "多重標度"
+        ],
+        "plainExplanation": "多數真實圓形砂礫堆並不會乖乖呈現純 BTW 冪律，因為真實沙粒具有滾動慣性且開始崩塌與停止崩塌的休止角存在滯後，容易變成準週期大滑坡；只有改用不易滾動的細長米粒實驗或極小阻尼系統，才觀察到清楚的 SOC 標度律，這提醒我們區分極簡玩具模型與真實顆粒力學。",
+        "anchorSentenceId": "sent-1bec0553"
+      }
+    ]
+  },
+  {
+    "articleId": "art-shannon-channel-capacity",
+    "slug": "shannon-channel-capacity-noisy-coding",
+    "title": "香農通道容量定理：為何雜訊中依然能達成趨近零錯誤率的極限通訊？",
+    "knowledgePoints": [
+      {
+        "id": "kp-shannon-coding-theorem",
+        "label": "香農通道容量上限 C = B log₂(1 + S/N) 與有噪編碼定理",
+        "suggestedQuestion": "為什麼不靠無限重複發送（把速度降為零），也能在充滿雜訊的通道裡達成趨近零錯誤率？",
+        "keywords": [
+          "香農定理",
+          "通道容量",
+          "訊雜比",
+          "AWGN",
+          "零錯誤通訊"
+        ],
+        "plainExplanation": "香農於 1948 年證明，每條雜訊通道都有一個嚴格大於零的通道容量 C = B log₂(1 + S/N)。只要將位元打包成長區塊編碼並保持傳輸碼率 R < C，就必然存在編碼使錯誤率隨區塊加長呈指數逼近零；反之若 R > C，任何演算法都註定失敗。",
+        "anchorSentenceId": "sent-8160389d"
+      },
+      {
+        "id": "kp-shannon-measure-concentration",
+        "label": "高維測度集中：無界高斯雜訊鎖死於極薄肥皂泡球殼",
+        "suggestedQuestion": "高斯雜訊的單次誤差明明沒有上限，為什麼把 N 個符號合起來看時，總雜訊長度卻幾乎不會跑偏？",
+        "keywords": [
+          "測度集中",
+          "大數法則",
+          "雜訊球殼",
+          "高維幾何",
+          "高斯白雜訊"
+        ],
+        "plainExplanation": "把持續時間 T 內的波形視為 N = 2BT 維空間裡的向量後，總雜訊能量是 N 個獨立誤差平方之和。由大數法則可知，高維雜訊向量長度相對於平均半徑 √(N P_N) 的相對寬度只有 1 / √(2N)；當 N 很大時，雜訊不再四處彌散，而是緊貼在一層薄如肥皂泡的空心球殼表面。",
+        "anchorSentenceId": "sent-beb1ecf6"
+      },
+      {
+        "id": "kp-shannon-sphere-packing",
+        "label": "高維球體裝填上限與隨機編碼論證",
+        "suggestedQuestion": "大接收球裡面最多能塞進幾顆互不重疊的小雜訊球？這跟 log₂(1 + S/N) 公式有什麼關係？",
+        "keywords": [
+          "球體裝填",
+          "隨機編碼",
+          "體積比",
+          "碼字碰撞"
+        ],
+        "plainExplanation": "所有接收訊號都落在半徑 √(N(P_S + P_N)) 的大球內，而每個碼字的雜訊落點集中於半徑 √(N P_N) 的小球殼。利用 N 維球體積正比於半徑 N 次方，大球最多可裝進 (1 + P_S / P_N)^(N/2) 顆不重疊小球；只要碼率 R < C，即使隨機選碼，小球彼此撞車的機率仍會隨 N 指數蒸發。",
+        "anchorSentenceId": "sent-7dac2240"
+      },
+      {
+        "id": "kp-shannon-finite-blocklength",
+        "label": "有限區塊色散代價與現代 LDPC / 極化碼實踐",
+        "suggestedQuestion": "既然香農極限理論上只要 R < C 就能零錯誤，為何 5G 與實際通訊工程師還要花七十年去設計複雜編碼？",
+        "keywords": [
+          "有限區塊長度",
+          "通道色散",
+          "LDPC",
+          "極化碼",
+          "解碼複雜度"
+        ],
+        "plainExplanation": "香農原初隨機編碼雖能逼近容量，但暴力比對 2^(N r) 個碼字的運算量遠超宇宙壽命，且低延遲短封包因維度 N 有限而保有雜訊球殼厚度（受通道色散懲罰）。從 Turbo 碼到 5G 標準的 LDPC 與極化碼，核心突破就是在多項式運算複雜度下同時逼近這條幾何裝填極限。",
+        "anchorSentenceId": "sent-714edab5"
+      }
+    ]
+  },
+  {
+    "articleId": "art-shear-thickening-jamming",
+    "slug": "shear-thickening-wyart-cates-jamming",
+    "title": "為何玉米澱粉水能讓人「水上飄」？非牛頓流體的不連續剪切增稠",
+    "knowledgePoints": [
+      {
+        "id": "kp-shear-hydroclustering-limit",
+        "label": "為何傳統「液動力聚團」不足以解釋 DST 黏度暴跳",
+        "suggestedQuestion": "以前物理學家以為水膜吸住顆粒就會變稠，為什麼這個理論解釋不了玉米澱粉水突然變硬？",
+        "keywords": [
+          "不連續剪切增稠",
+          "液動力聚團",
+          "連續剪切增稠",
+          "非牛頓流體"
+        ],
+        "plainExplanation": "傳統「液動力聚團」模型認為高速攪拌時顆粒間的液體擠壓阻力會把粒子聚成團塊，但精細流體模擬顯示該效應最多讓黏度上升約 2 到 4 倍，只能說明溫和的連續剪切增稠（CST），完全無法解釋高濃度懸浮液跨越臨界應力時黏度暴跳數十至數百倍的不連續剪切增稠（DST）。",
+        "anchorSentenceId": "sent-0e25d75a"
+      },
+      {
+        "id": "kp-shear-two-jamming-limits",
+        "label": "無摩擦態 φ₀ 與摩擦接觸阻塞態 φ_m 的雙極限落差",
+        "suggestedQuestion": "「有沒有摩擦力」對一堆顆粒的塞車極限有什麼影響？為什麼會出現 φ_m < φ₀？",
+        "keywords": [
+          "體積分率",
+          "阻塞態",
+          "無摩擦極限",
+          "靜摩擦係數",
+          "Wyart-Cates 模型"
+        ],
+        "plainExplanation": "沒有摩擦力的光滑球體可以滑動重新排列，必須堆到接近隨機密堆積（三維球體 φ₀ ≈ 0.64）才會卡死；但一旦顆粒表面啟動靜摩擦力，粒子一碰觸便會咬合架橋，使塞車門檻大幅降低至有摩擦阻塞極限 φ_m < φ₀（典型約 0.55–0.58）。這兩個幾何極限的落差正是剪切增稠相變的物理舞台。",
+        "anchorSentenceId": "sent-6df2e3b7"
+      },
+      {
+        "id": "kp-shear-repulsion-breakdown",
+        "label": "臨界應力 σ* 壓破排斥膜並點燃紅色摩擦接觸力鏈",
+        "suggestedQuestion": "玉米澱粉顆粒原本不是泡在水裡互不干涉嗎？為什麼用力捶打時會突然產生摩擦力？",
+        "keywords": [
+          "臨界剪切應力",
+          "靜電排斥膜",
+          "摩擦接觸力鏈",
+          "阻塞轉變"
+        ],
+        "plainExplanation": "懸浮顆粒表面通常帶有靜電雙電層或高分子排斥膜，低應力（σ ≪ σ*）時這層奈米氣墊阻止顆粒直接碰觸，維持無摩擦潤滑流動。當施加應力超過臨界值 σ*，排斥膜被生生壓潰，顆粒進入直接固體碰撞與靜摩擦接觸，沿壓縮軸方向迅速串聯起跨樣本的摩擦接觸力鏈網絡，使動態阻塞門檻 φ_J(σ) 驟降。",
+        "anchorSentenceId": "sent-9fbbc563"
+      },
+      {
+        "id": "kp-shear-s-shaped-dst",
+        "label": "黃金濃度窗口 φ_m < φ < φ₀ 與 S 形流變跳變",
+        "suggestedQuestion": "什麼濃度範圍下會看到黏度「斷崖式暴跳」？為什麼流變曲線會折返成 S 形？",
+        "keywords": [
+          "S 形流變曲線",
+          "不連續跳變",
+          "剪切阻塞",
+          "本構方程"
+        ],
+        "plainExplanation": "當顆粒體積分率 φ 剛好落在 φ_m < φ < φ₀ 區間時，低應力下 φ < φ₀ 而像牛奶般流動；但當高應力把有效阻塞門檻 φ_J(σ) 壓低至逼近 φ，相對黏度 η_r = (1 − φ/φ_J)^−2 暴漲得比應力本身還快，使剪切率 γ̇(σ) = σ/η 反而倒退、折返出 S 形曲線，在控制轉速時遂於臨界點發生數百倍黏度跳變或全面剪切阻塞。",
+        "anchorSentenceId": "sent-a297079b"
+      },
+      {
+        "id": "kp-shear-oobleck-running-boundary",
+        "label": "從穩態流變儀到「水上飄」瞬態動態凝固波前",
+        "suggestedQuestion": "在玉米澱粉池上奔跑撐住人體重量，除了 Wyart–Cates 的摩擦阻塞之外還涉及什麼效應？",
+        "keywords": [
+          "水上飄",
+          "歐不裂",
+          "動態凝固波前",
+          "非慣性極限"
+        ],
+        "plainExplanation": "Wyart–Cates（2014）確立即使在完全沒有流體慣性（Re ≪ 1）的穩態剪切中，雙態摩擦阻塞已足夠產生不連續剪切增稠；而在開放池面快速奔跑的瞬態衝擊場景下，腳掌猛踩同時結合了此類高應力摩擦阻塞與向下方推進的動態凝固波前，一旦停腳讓應力低於 σ*，力鏈瓦解、排斥膜修復，液體便重新恢復流動。",
+        "anchorSentenceId": "sent-ff50213f"
       }
     ]
   },

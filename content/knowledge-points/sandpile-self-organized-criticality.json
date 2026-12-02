@@ -1,0 +1,76 @@
+{
+  "articleId": "art-sandpile-soc",
+  "slug": "sandpile-self-organized-criticality",
+  "title": "最後一粒沙的連鎖命運：沙堆模型與自組織臨界性（SOC）如何無需調參便湧現 1/f 冪律雪崩？",
+  "knowledgePoints": [
+    {
+      "id": "kp-soc-no-tuning",
+      "label": "無需調參的自組織臨界性",
+      "suggestedQuestion": "傳統相變需要精確調整溫度與壓力才能抵達臨界點，為什麼沙堆不需要任何外部旋鈕？",
+      "keywords": [
+        "自組織臨界性",
+        "SOC",
+        "臨界相變",
+        "緩慢驅動",
+        "無尺度"
+      ],
+      "plainExplanation": "Bak、Tang 與 Wiesenfeld（1987）指出，只要一個多體系統受到緩慢的外部驅動、具備局部門檻與開放耗散邊界，系統本身就會透過大大小小的崩塌自動調整內部斜率，不需任何外力微調參數便自發演進並停留在臨界狀態。",
+      "anchorSentenceId": "sent-cd785bae"
+    },
+    {
+      "id": "kp-abelian-btw-rules",
+      "label": "Abelian BTW 沙堆與 z_c = 4",
+      "suggestedQuestion": "二維 BTW 沙堆模型具體是怎麼運作的？為什麼它被稱為「阿貝爾（Abelian）」沙堆？",
+      "keywords": [
+        "BTW 沙堆",
+        "Abelian 交換律",
+        "細胞自動機",
+        "門檻 z_c = 4",
+        "開放邊界"
+      ],
+      "plainExplanation": "在二維方形晶格上，每當某格沙粒數達到門檻 z_c = 4，它就會減去 4 並向東西南北四個鄰居各傳送 1 粒沙，觸及開放邊界的沙粒則直接掉出系統。由於無論先處理哪一格崩塌，最終穩定狀態都完全相同（滿足代數交換律），因此被稱為 Abelian 沙堆。",
+      "anchorSentenceId": "sent-4fa868f3"
+    },
+    {
+      "id": "kp-self-regulating-slope",
+      "label": "堆高與洩洪的雙向負回饋",
+      "suggestedQuestion": "沙堆怎麼知道自己太陡了或太緩了，並自動把平均高度鎖定在臨界值？",
+      "keywords": [
+        "負回饋",
+        "臨界斜率",
+        "平均高度 2.125",
+        "邊界耗散"
+      ],
+      "plainExplanation": "當沙堆太平坦時，落下的沙幾乎不會引發崩塌，只能默默累積拉高平均坡度；一旦累積到太陡峭、處處逼近 z = 3 的臨界邊緣，下一粒沙就極易引發跨界大雪崩把大量沙粒掃出邊界。這場堆高與洩洪的雙向負回饋，使平均高度自動鎖定在約 2.125 附近。",
+      "anchorSentenceId": "sent-eb1ff8d4"
+    },
+    {
+      "id": "kp-power-law-1f-noise",
+      "label": "冪律雪崩與 1/f 雜訊橋樑",
+      "suggestedQuestion": "沙堆崩塌次數的冪律分佈 P(s) ∝ s^-τ，怎麼解釋電子與自然界常見的 1/f 雜訊？",
+      "keywords": [
+        "冪律分佈",
+        "1/f 雜訊",
+        "無特徵尺度",
+        "雙對數直線",
+        "功率頻譜"
+      ],
+      "plainExplanation": "臨界沙堆會同時湧現從單格滑落到貫穿全場的各尺度雪崩，在雙對數圖上形成筆直的 P(s) ∝ s^-τ 冪律直線。當無數長短不一的臨界雪崩脈衝在時間軸上疊加並經傅立葉變換後，其功率譜便自然呈現出跨頻段的 1/f^β 寬頻雜訊特徵。",
+      "anchorSentenceId": "sent-fb1cbe32"
+    },
+    {
+      "id": "kp-real-sand-vs-btw-limits",
+      "label": "真實砂礫慣性與模型邊界",
+      "suggestedQuestion": "如果我在桌上真的倒出一堆細沙，它的雪崩大小也會完美符合 BTW 冪律嗎？",
+      "keywords": [
+        "靜摩擦角滯後",
+        "滾動慣性",
+        "有限尺度截斷",
+        "米粒實驗",
+        "多重標度"
+      ],
+      "plainExplanation": "多數真實圓形砂礫堆並不會乖乖呈現純 BTW 冪律，因為真實沙粒具有滾動慣性且開始崩塌與停止崩塌的休止角存在滯後，容易變成準週期大滑坡；只有改用不易滾動的細長米粒實驗或極小阻尼系統，才觀察到清楚的 SOC 標度律，這提醒我們區分極簡玩具模型與真實顆粒力學。",
+      "anchorSentenceId": "sent-1bec0553"
+    }
+  ]
+}

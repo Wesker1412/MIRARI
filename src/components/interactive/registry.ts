@@ -57,6 +57,18 @@ import { BacterialChemotaxisSimulator } from '../article/BacterialChemotaxisSimu
 import { GenCastEnsembleSimulator } from '../article/GenCastEnsembleSimulator';
 import { QuasicrystalDiffractionSimulator } from '../article/QuasicrystalDiffractionSimulator';
 import { MarcusElectronTransferSimulator } from '../article/MarcusElectronTransferSimulator';
+import { SolarCoronaAlfvenSimulator } from '../article/SolarCoronaAlfvenSimulator';
+import { MagneticReconnectionSimulator } from '../article/MagneticReconnectionSimulator';
+import { ShannonChannelCapacitySimulator } from '../article/ShannonChannelCapacitySimulator';
+import { NeutralAtomLogicalSimulator } from '../article/NeutralAtomLogicalSimulator';
+import { CasimirForceSimulator } from '../article/CasimirForceSimulator';
+import { SandpileSocSimulator } from '../article/SandpileSocSimulator';
+import { GlymphaticWaveSimulator } from '../article/GlymphaticWaveSimulator';
+import { KpzSurfaceGrowthSimulator } from '../article/KpzSurfaceGrowthSimulator';
+import { ShearThickeningSimulator } from '../article/ShearThickeningSimulator';
+import { NickelateThinFilmSimulator } from '../article/NickelateThinFilmSimulator';
+import { BrachistochroneOpticsSimulator } from '../article/BrachistochroneOpticsSimulator';
+import { AndersonLocalizationSimulator } from '../article/AndersonLocalizationSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -942,6 +954,102 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['馬庫斯電子轉移理論', '法蘭克－康登原理', '重組能 λ', '馬庫斯倒置區 (Inverted Region)', '光合反應中心電荷分離'],
     component: MarcusElectronTransferSimulator,
+  },
+  SolarCoronaAlfvenSimulator: {
+    id: 'SolarCoronaAlfvenSimulator',
+    nameZh: '帕克太陽探測器 (PSP) 阿爾文臨界表面跨越與日冕磁化電漿模擬器',
+    descriptionZh: '呈現太陽日冕徑向分層、波紋狀阿爾文臨界邊界 M_A = 1、磁場折返 (Switchbacks) 特徵以及太陽風與阿爾文波速隨日心距交會曲線。',
+    parameters: [],
+    keyConcepts: ['阿爾文臨界表面', '太陽風加速', '磁壓主導亞阿爾文區', '磁場折返 (Switchbacks)', '帕克太陽探測器'],
+    component: SolarCoronaAlfvenSimulator,
+  },
+  MagneticReconnectionSimulator: {
+    id: 'MagneticReconnectionSimulator',
+    nameZh: '磁重聯 Sweet–Parker 電流片與霍爾／Petschek 快速 X 點噴流模擬器',
+    descriptionZh: '比較 Sweet–Parker 狹長電流片幾何瓶頸 (S^-1/2) 與 Petschek／霍爾無碰撞 X 點四極離面磁場快速重聯，即時呈現蘭德奎斯特數雙對數標度曲線。',
+    parameters: [],
+    keyConcepts: ['磁重聯 (Magnetic Reconnection)', 'Sweet–Parker 模型', 'Petschek X 點', '蘭德奎斯特數 S', '霍爾四極離面磁場'],
+    component: MagneticReconnectionSimulator,
+  },
+  ShannonChannelCapacitySimulator: {
+    id: 'ShannonChannelCapacitySimulator',
+    nameZh: '香農通道容量定理與高維雜訊球體裝填 (Sphere Packing) 模擬器',
+    descriptionZh: '可視化 N 維球殼隨區塊長度集中特性、香農極限曲線 C = B log₂(1+S/N) 與有限區塊色散下的即時封包解碼錯誤率變化。',
+    parameters: [],
+    keyConcepts: ['香農通道容量', '高維球體裝填', '高斯雜訊球殼集中', '隨機編碼定理', '信雜比 S/N'],
+    component: ShannonChannelCapacitySimulator,
+  },
+  NeutralAtomLogicalSimulator: {
+    id: 'NeutralAtomLogicalSimulator',
+    nameZh: '可重構中性原子光鑷陣列與橫向容錯邏輯閘模擬器',
+    descriptionZh: '展示儲存區、糾纏區與讀出區之間的光鑷物理穿梭搬運、橫向 CNOT 編織邏輯閘以及碼距 d = 3, 5, 7 的邏輯錯誤率縮放對照。',
+    parameters: [],
+    keyConcepts: ['可重構中性原子陣列', '光鑷穿梭 (Shuttling)', '橫向邏輯閘', '表面碼與色彩碼', '48 邏輯量子位元'],
+    component: NeutralAtomLogicalSimulator,
+  },
+  CasimirForceSimulator: {
+    id: 'CasimirForceSimulator',
+    nameZh: '卡西米爾效應 (Casimir Effect) 真空零點模態排斥與微米級吸引力模擬器',
+    descriptionZh: '對照金屬板間被切斷排除的離散駐波模態與板外連續真空模態之輻射壓失衡，即時計算 F/A ∝ -1/d⁴ 曲線並對照 Lamoreaux 扭秤實驗範圍。',
+    parameters: [],
+    keyConcepts: ['卡西米爾效應', '真空零點能', '模態密度正規化', 'd^-4 吸引力', '量子電動力學邊界條件'],
+    component: CasimirForceSimulator,
+  },
+  SandpileSocSimulator: {
+    id: 'SandpileSocSimulator',
+    nameZh: 'Abelian 沙堆模型與自組織臨界性 (SOC) 冪律雪崩模擬器',
+    descriptionZh: '即時演化二維 Abelian 沙堆細胞自動機（z_c = 4 崩塌傳遞與開放邊界吸收），同步統計雪崩大小並於雙對數座標繪製 P(s) ∝ s^-τ 冪律分佈。',
+    parameters: [],
+    keyConcepts: ['自組織臨界性 (SOC)', 'Abelian 沙堆模型', '無調參臨界態', '1/f 雜訊與冪律雪崩', 'BTW 模型'],
+    component: SandpileSocSimulator,
+  },
+  GlymphaticWaveSimulator: {
+    id: 'GlymphaticWaveSimulator',
+    nameZh: '大腦睡眠慢波同步神經元離子波幫浦與類淋巴清除模擬器',
+    descriptionZh: '對照清醒非同步高頻放電與深睡慢波同步擴張間隙（約 60% 孔隙增益）下之離子波對流場，追蹤類澱粉蛋白等代謝廢物濃度衰減 C(t)/C₀。',
+    parameters: [],
+    keyConcepts: ['類淋巴系統 (Glymphatic System)', '同步神經慢波', '間隙離子波對流', '組織間隙孔隙擴張', '代謝廢物清除'],
+    component: GlymphaticWaveSimulator,
+  },
+  KpzSurfaceGrowthSimulator: {
+    id: 'KpzSurfaceGrowthSimulator',
+    nameZh: 'KPZ 表面生長普適類與 t^(1/3) 動態粗糙化標度模擬器',
+    descriptionZh: '並行演化 10 樣本一維隨機生長介面系綜，對照線性 EW 模型 (β ≈ 0.25) 與非線性 KPZ 彈道生長 (β ≈ 0.333) 之介面寬度雙對數擬合斜率。',
+    parameters: [],
+    keyConcepts: ['KPZ 普適類', 'Edwards–Wilkinson 模型', '動態標度指數 β = 1/3', '隨機介面粗糙化', '非線性側向生長'],
+    component: KpzSurfaceGrowthSimulator,
+  },
+  ShearThickeningSimulator: {
+    id: 'ShearThickeningSimulator',
+    nameZh: 'Wyart–Cates 高濃度懸浮液不連續剪切增稠 (DST) 與摩擦阻塞模擬器',
+    descriptionZh: '呈現剪切應力壓破粒子排斥膜後由無摩擦 ϕ₀ 轉入摩擦接觸力鏈阻塞態 ϕ_m 的微觀轉變，並即時繪製流變曲線 η_r(γ̇) 之 S 形折返與黏度暴跳。',
+    parameters: [],
+    keyConcepts: ['不連續剪切增稠 (DST)', 'Wyart–Cates 模型', '摩擦接觸力鏈', '靜電排斥膜破裂', '雙阻塞體積分率'],
+    component: ShearThickeningSimulator,
+  },
+  NickelateThinFilmSimulator: {
+    id: 'NickelateThinFilmSimulator',
+    nameZh: '常壓外延應變雙層鎳酸鹽 (La₃Ni₂O₇) 薄膜 >40 K 超導相圖模擬器',
+    descriptionZh: '展示基板壓應變 ε_ab 如何拉直 Ni–O–Ni 頂點氧鍵角並壓制密度波競爭態，於常壓條件下開啟 d_z² 層間配對超導圓頂與電阻 R(T) 轉變曲線。',
+    parameters: [],
+    keyConcepts: ['雙層鎳酸鹽超導', '外延壓應變', '頂點氧鍵角', 'd_z² 層間配對', '常壓 >40 K 轉變'],
+    component: NickelateThinFilmSimulator,
+  },
+  BrachistochroneOpticsSimulator: {
+    id: 'BrachistochroneOpticsSimulator',
+    nameZh: '最速降線變分極值、光學連續折射類比與擺線等時性模擬器',
+    descriptionZh: '同場競速直線斜面、圓弧、可調冪次軌道與解析擺線，疊加等效光學折射率分層 n(y) ∝ 1/√(2gy) 與司乃耳不變量驗證擺線等時性。',
+    parameters: [],
+    keyConcepts: ['最速降線 (Brachistochrone)', '費馬最小時間原理', '歐拉－拉格朗日方程', '擺線 (Cycloid)', '等時性 (Tautochrone)'],
+    component: BrachistochroneOpticsSimulator,
+  },
+  AndersonLocalizationSimulator: {
+    id: 'AndersonLocalizationSimulator',
+    nameZh: '安德森局域化 (Anderson Localization) 無序晶格 Crank–Nicolson 波包演化模擬器',
+    descriptionZh: '以么正 Crank–Nicolson 求解一維 161 格點緊束縛晶格在無序位能強度 W/t 下的時間演化，驗證寬度標準差從彈道擴散 (∝t) 徹底釘死為指數局域態。',
+    parameters: [],
+    keyConcepts: ['安德森局域化', '緊束縛晶格漢米頓量', '相消干涉', '指數局域長度 ξ', '彈道擴散 vs 局域封鎖'],
+    component: AndersonLocalizationSimulator,
   },
 };
 

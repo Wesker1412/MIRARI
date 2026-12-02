@@ -1,0 +1,62 @@
+{
+  "articleId": "art-shannon-channel-capacity",
+  "slug": "shannon-channel-capacity-noisy-coding",
+  "title": "香農通道容量定理：為何雜訊中依然能達成趨近零錯誤率的極限通訊？",
+  "knowledgePoints": [
+    {
+      "id": "kp-shannon-coding-theorem",
+      "label": "香農通道容量上限 C = B log₂(1 + S/N) 與有噪編碼定理",
+      "suggestedQuestion": "為什麼不靠無限重複發送（把速度降為零），也能在充滿雜訊的通道裡達成趨近零錯誤率？",
+      "keywords": [
+        "香農定理",
+        "通道容量",
+        "訊雜比",
+        "AWGN",
+        "零錯誤通訊"
+      ],
+      "plainExplanation": "香農於 1948 年證明，每條雜訊通道都有一個嚴格大於零的通道容量 C = B log₂(1 + S/N)。只要將位元打包成長區塊編碼並保持傳輸碼率 R < C，就必然存在編碼使錯誤率隨區塊加長呈指數逼近零；反之若 R > C，任何演算法都註定失敗。",
+      "anchorSentenceId": "sent-8160389d"
+    },
+    {
+      "id": "kp-shannon-measure-concentration",
+      "label": "高維測度集中：無界高斯雜訊鎖死於極薄肥皂泡球殼",
+      "suggestedQuestion": "高斯雜訊的單次誤差明明沒有上限，為什麼把 N 個符號合起來看時，總雜訊長度卻幾乎不會跑偏？",
+      "keywords": [
+        "測度集中",
+        "大數法則",
+        "雜訊球殼",
+        "高維幾何",
+        "高斯白雜訊"
+      ],
+      "plainExplanation": "把持續時間 T 內的波形視為 N = 2BT 維空間裡的向量後，總雜訊能量是 N 個獨立誤差平方之和。由大數法則可知，高維雜訊向量長度相對於平均半徑 √(N P_N) 的相對寬度只有 1 / √(2N)；當 N 很大時，雜訊不再四處彌散，而是緊貼在一層薄如肥皂泡的空心球殼表面。",
+      "anchorSentenceId": "sent-beb1ecf6"
+    },
+    {
+      "id": "kp-shannon-sphere-packing",
+      "label": "高維球體裝填上限與隨機編碼論證",
+      "suggestedQuestion": "大接收球裡面最多能塞進幾顆互不重疊的小雜訊球？這跟 log₂(1 + S/N) 公式有什麼關係？",
+      "keywords": [
+        "球體裝填",
+        "隨機編碼",
+        "體積比",
+        "碼字碰撞"
+      ],
+      "plainExplanation": "所有接收訊號都落在半徑 √(N(P_S + P_N)) 的大球內，而每個碼字的雜訊落點集中於半徑 √(N P_N) 的小球殼。利用 N 維球體積正比於半徑 N 次方，大球最多可裝進 (1 + P_S / P_N)^(N/2) 顆不重疊小球；只要碼率 R < C，即使隨機選碼，小球彼此撞車的機率仍會隨 N 指數蒸發。",
+      "anchorSentenceId": "sent-7dac2240"
+    },
+    {
+      "id": "kp-shannon-finite-blocklength",
+      "label": "有限區塊色散代價與現代 LDPC / 極化碼實踐",
+      "suggestedQuestion": "既然香農極限理論上只要 R < C 就能零錯誤，為何 5G 與實際通訊工程師還要花七十年去設計複雜編碼？",
+      "keywords": [
+        "有限區塊長度",
+        "通道色散",
+        "LDPC",
+        "極化碼",
+        "解碼複雜度"
+      ],
+      "plainExplanation": "香農原初隨機編碼雖能逼近容量，但暴力比對 2^(N r) 個碼字的運算量遠超宇宙壽命，且低延遲短封包因維度 N 有限而保有雜訊球殼厚度（受通道色散懲罰）。從 Turbo 碼到 5G 標準的 LDPC 與極化碼，核心突破就是在多項式運算複雜度下同時逼近這條幾何裝填極限。",
+      "anchorSentenceId": "sent-714edab5"
+    }
+  ]
+}

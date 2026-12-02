@@ -1,0 +1,77 @@
+{
+  "articleId": "art-neutral-atom-logical-qubits",
+  "slug": "neutral-atom-48-logical-qubits",
+  "title": "會自己排隊的量子積木：可重構中性原子陣列與 48 個容錯邏輯量子位元處理器",
+  "knowledgePoints": [
+    {
+      "id": "kp-zoned-neutral-atom-arch",
+      "label": "三區分區中性原子架構",
+      "suggestedQuestion": "為什麼要把原子處理器刻意分成儲存區、糾纏區與讀出區三個不同區域？",
+      "keywords": [
+        "分區架構",
+        "儲存區",
+        "糾纏區",
+        "讀出區",
+        "雷德堡阻塞"
+      ],
+      "plainExplanation": "把原子分區就像晶圓廠把倉庫、雷射加工台與檢測室徹底隔開：靜待儲存區的原子遠離高能雷德堡雷射與螢光散射光子，能維持更長的量子相干時間；只有需要互動的邏輯區塊才被搬入糾纏區接受全域雷射脈衝，大幅降低環境串擾。",
+      "anchorSentenceId": "sent-fb45a6a6"
+    },
+    {
+      "id": "kp-aod-optical-tweezer-shuttle",
+      "label": "AOD 光鑷物理穿梭",
+      "suggestedQuestion": "沒有導線焊接，處理器究竟怎麼讓距離很遠的邏輯量子位元完成配對？",
+      "keywords": [
+        "聲光偏轉器",
+        "AOD",
+        "光鑷穿梭",
+        "無佈線拓撲",
+        "銣原子"
+      ],
+      "plainExplanation": "聲光偏轉器（AOD）利用高頻聲波即時調變雷射光束角度，像一隻高速機械光學手臂同時夾起一整塊物理原子陣列，沿著真空腔裡的動態路徑無碰撞穿梭移動，讓原本相距遙遠的邏輯量子位元直接並肩靠攏執行運算，免去平面晶片繁瑣的交換門接力。",
+      "anchorSentenceId": "sent-a5a91319"
+    },
+    {
+      "id": "kp-transversal-cnot-fault-tolerance",
+      "label": "橫向邏輯門與錯誤隔離",
+      "suggestedQuestion": "什麼是橫向（Transversal）CNOT？為什麼整個區塊同時對接就能壓低邏輯錯誤率？",
+      "keywords": [
+        "橫向邏輯門",
+        "Transversal CNOT",
+        "碼距縮放",
+        "容錯閾值",
+        "表面碼"
+      ],
+      "plainExplanation": "橫向邏輯門把控制區塊的第 i 顆物理原子直接配對目標區塊的第 i 顆物理原子，在單一全域雷德堡脈衝下完全平行完成所有雙位元運算，彼此不橫向串接。單點故障只會停留在單一位置上不會蔓延整塊邏輯位元，因此在物理誤差低於閾值時，加大碼距 d = 3, 5, 7 便能穩定壓低邏輯錯誤率。",
+      "anchorSentenceId": "sent-a0b8d1ce"
+    },
+    {
+      "id": "kp-48-logical-qubits-color-code",
+      "label": "280 原子與 48 邏輯位元編碼",
+      "suggestedQuestion": "處理器總共只有約 280 顆物理銣原子，為什麼能同時操作高達 48 個邏輯量子位元？",
+      "keywords": [
+        "48 個邏輯量子位元",
+        "280 物理原子",
+        "[[8,3,2]] 色碼",
+        "超立方體連線",
+        "高編碼率"
+      ],
+      "plainExplanation": "48 個邏輯量子位元並不是用龐大的 d = 7 表面碼硬塞出來的，而是採用高編碼率的三維 [[8,3,2]] 色碼區塊——每 8 顆物理原子就能共同編碼出 3 個邏輯量子位元。搭配光鑷超立方體連線拓撲，280 顆銣原子得以在單次實驗中同時運行 48 個邏輯位元與數百個邏輯門。",
+      "anchorSentenceId": "sent-893b4802"
+    },
+    {
+      "id": "kp-post-selection-stage-limit",
+      "label": "後選擇與初階前饋階段邊界",
+      "suggestedQuestion": "這項 48 個邏輯量子位元的突破，代表我們已經實現不間斷的連續即時量子糾錯了嗎？",
+      "keywords": [
+        "後選擇",
+        "初階前饋",
+        "即時主動糾錯",
+        "原子遺失",
+        "實驗邊界"
+      ],
+      "plainExplanation": "還沒有。受限於目前毫秒級的螢光讀出速度與中途補原子技術，Bluvstein 等人（2024）的展示屬於「編碼後執行橫向邏輯門、於電路末端測量並進行後選擇（丟棄測出錯誤的樣本），搭配局部區域讀出的初階前饋」，尚未達到在深層任意電路中不間斷循環執行的連續即時主動糾錯。",
+      "anchorSentenceId": "sent-751a83a4"
+    }
+  ]
+}

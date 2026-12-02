@@ -1,0 +1,73 @@
+{
+  "articleId": "art-casimir-vacuum-force",
+  "slug": "casimir-effect-vacuum-zero-point",
+  "title": "「空無一物」的推力：卡西米爾效應與兩片不帶電金屬板間的量子真空輻射壓",
+  "knowledgePoints": [
+    {
+      "id": "kp-quantum-vacuum-zero-point",
+      "label": "量子真空零點能量",
+      "suggestedQuestion": "如果把腔體抽到絕對真空、降到絕對零度且沒有光子，裡面真的什麼能量都沒有嗎？",
+      "keywords": [
+        "零點能量",
+        "量子真空漲落",
+        "海森堡不確定性原理",
+        "量子電動力學"
+      ],
+      "plainExplanation": "在量子電動力學中，真空並不是死寂的空白，而像無數根遍佈空間的隱形吉他弦。受海森堡不確定性原理限制，每個頻率 ω 的電磁場振動模式都無法同時讓場強與變化率精確歸零，因此必然保有最低限度的基態抖動與零點能量 (1/2)ℏω。",
+      "anchorSentenceId": "sent-6c50b287"
+    },
+    {
+      "id": "kp-cavity-mode-cutoff",
+      "label": "導板邊界條件與駐波裁切",
+      "suggestedQuestion": "兩片不帶電的金屬板放進真空裡，為什麼能改變板間的量子漲落模式？",
+      "keywords": [
+        "電磁邊界條件",
+        "離散駐波",
+        "截止波長",
+        "λn = 2d/n"
+      ],
+      "plainExplanation": "理想導電金屬板要求表面切向電場必須為零，宛如按住吉他弦兩端。這使得兩板夾層內只允許波長滿足 λ_n = 2d/n 的離散駐波存活，所有波長超過 2d 的長波真空漲落因無法在兩側表面同時歸零而被切斷排除在板外。",
+      "anchorSentenceId": "sent-afc285ba"
+    },
+    {
+      "id": "kp-vacuum-pressure-imbalance",
+      "label": "板內外輻射壓失衡",
+      "suggestedQuestion": "為什麼模態被切斷之後，兩片金屬板不是互相排斥而是被推向彼此？",
+      "keywords": [
+        "輻射壓失衡",
+        "連續真空模態",
+        "離散模態",
+        "吸引力"
+      ],
+      "plainExplanation": "兩片金屬板外側面向廣闊空間，仍容許所有連續波長的零點電磁漲落自由撞擊外表面；而板內夾層卻因為長波模式被篩除，駐波密度與能量低於自由空間。外側更強大的真空輻射壓壓過內側，於是把兩片不帶電的金屬板往內推向彼此。",
+      "anchorSentenceId": "sent-f5353854"
+    },
+    {
+      "id": "kp-casimir-d4-scaling",
+      "label": "重正化與 1/d⁴ 壓強定律",
+      "suggestedQuestion": "板內外零點能量加起來都是無窮大，物理學家怎麼算出確切的 d⁻⁴ 吸引力公式？",
+      "keywords": [
+        "重正化",
+        "歐拉-麥克勞林公式",
+        "d⁻⁴ 反比律",
+        "MEMS 沾黏"
+      ],
+      "plainExplanation": "卡西米爾引入高頻截止並用歐拉－麥克勞林公式計算「有板夾層」與「自由空間」零點能量的差值，兩個無窮大相減後精確收斂為有限負能。對間距微分後得到壓強 F/A = -π²ℏc / (240 d⁴)：間距每減半，單位面積吸力就暴增 16 倍。",
+      "anchorSentenceId": "sent-bf676308"
+    },
+    {
+      "id": "kp-lamoreaux-1997-torsion",
+      "label": "Lamoreaux 1997 扭秤驗證",
+      "suggestedQuestion": "微米尺度的真空吸力這麼微弱，實驗物理學家是用什麼巧妙裝置首次精確量到它的？",
+      "keywords": [
+        "Lamoreaux 1997",
+        "扭秤",
+        "球-板幾何",
+        "鄰近力近似",
+        "0.6–6 μm"
+      ],
+      "plainExplanation": "1997 年 Lamoreaux 改採大曲率鍍金球面透鏡對平面板幾何，徹底避開兩片大平面難以絕對平行的難題，並透過高靈敏扭秤與壓電回饋系統，在 0.6 至 6 微米距離內精確測得約 5% 誤差水準的卡西米爾引力，完成半世紀後的實驗驗證。",
+      "anchorSentenceId": "sent-528c3da0"
+    }
+  ]
+}

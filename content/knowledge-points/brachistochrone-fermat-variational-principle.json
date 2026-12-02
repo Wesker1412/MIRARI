@@ -1,0 +1,77 @@
+{
+  "articleId": "art-brachistochrone-variational",
+  "slug": "brachistochrone-fermat-variational-principle",
+  "title": "最速降線與費馬最小時間原理：為什麼直線竟然不是最快的滑道？",
+  "knowledgePoints": [
+    {
+      "id": "kp-brachistochrone-gravity-acceleration",
+      "label": "最短距離不等於最短滑降時間的力學根源",
+      "suggestedQuestion": "在平面上兩點之間直線距離最短，為什麼把滑道做成直線反而跑輸往下深凹甚至先低於終點的曲線？",
+      "keywords": [
+        "最速降線",
+        "約翰伯努利",
+        "重力勢能",
+        "起始加速度",
+        "伽利略"
+      ],
+      "plainExplanation": "無摩擦下滑的質點速度取決於下落高度 v(y) = √(2gy) 而非均速前進。直線斜坡在起點附近傾角過平，使鋼珠在低速區消耗過多時間；最速降線在起點瞬間垂直俯衝以快速累積動能，再憑高速度掠過較長弧長，總耗時反而顯著少於直線。",
+      "anchorSentenceId": "sent-5f40d4c5"
+    },
+    {
+      "id": "kp-bernoulli-fermat-snell-analogy",
+      "label": "伯努利連續分層折射率與司乃耳定律類比",
+      "suggestedQuestion": "約翰·伯努利在 1697 年是怎麼把「重力滑球」變成「光線折射」，連微積分都省下來就解出擺線的？",
+      "keywords": [
+        "費馬最小時間原理",
+        "司乃耳定律",
+        "連續折射介質",
+        "n(y) ∝ 1/√(2gy)",
+        "光學類比"
+      ],
+      "plainExplanation": "伯努利將重力場等效為無窮多層水平透明介質，其等效折射率 n(y) = c / v(y) ∝ 1/√(2gy) 隨深度遞減。依循費馬最小時間原理，穿過分層介質的光線處處服從司乃耳定律 n(y)sinθ = 常數，即 sinθ / √(2gy) = 常數，該微分幾何條件恰好唯一對應半徑 R 的擺線（Cycloid）。",
+      "anchorSentenceId": "sent-194f824f"
+    },
+    {
+      "id": "kp-euler-lagrange-beltrami",
+      "label": "變分法泛函極值與貝爾特拉米守恆等式",
+      "suggestedQuestion": "現代分析力學如何用歐拉－拉格朗日變分法系統性地導出最速降線，結果和光學類比一致嗎？",
+      "keywords": [
+        "變分法",
+        "泛函",
+        "歐拉拉格朗日方程",
+        "貝爾特拉米恆等式",
+        "最小作用量原理"
+      ],
+      "plainExplanation": "總滑降時間 T[y] 是隨整條路徑曲線 y(x) 變化的泛函。對時間積分套用歐拉－拉格朗日方程並利用被積函數不顯含水平座標 x 的平移對稱性（貝爾特拉米恆等式），可直接得出 1 / [√(2gy)√(1 + y'²)] = 常數，這與光學類比裡的 sinθ / √(2gy) = 常數完全等價。",
+      "anchorSentenceId": "sent-90b76e57"
+    },
+    {
+      "id": "kp-cycloid-dip-below-endpoint",
+      "label": "大跨距下擺線「先深潛再回彈」的幾何現象",
+      "suggestedQuestion": "為什麼當終點水平距離夠遠時，最速降線甚至會先掉到比終點更低的地方再往上爬升？",
+      "keywords": [
+        "擺線參數式",
+        "先潛後升",
+        "動能紅利",
+        "水平跨距比",
+        "幾何極值"
+      ],
+      "plainExplanation": "當終點水平跨距與垂直落差比值 X_B / Y_B 大於 π/2（約 1.571）時，擺線參數角 φ_B 超過 180°，軌道會先衝過最低點 y = 2R > Y_B 再利用充足的動能回爬至終點 B。這讓質點在整個長距離中段都維持更高的水平分速，再次擊敗所有單調下降軌道。",
+      "anchorSentenceId": "sent-71fe01d2"
+    },
+    {
+      "id": "kp-cycloid-tautochrone-isochronism",
+      "label": "擺線等時性（Tautochrone）與無近似簡諧運動",
+      "suggestedQuestion": "為什麼在倒擺線軌道上從任意不同高度同時釋放鋼珠，它們竟然會在完全同一時刻抵達谷底？",
+      "keywords": [
+        "等時曲線",
+        "Tautochrone",
+        "惠更斯擺鐘",
+        "簡諧振子",
+        "等時週期"
+      ],
+      "plainExplanation": "將擺線切線重力分力改寫為沿曲線弧長 s_bot 的函數時，回復力精準正比於距離谷底的弧長 m d²s_bot/dt² = -(mg/4R) s_bot，毫無傳統單擺的大角度非線性誤差。因此無論從擺線哪一處靜止放手，到達谷底的耗時永遠鎖定在 T = π√(R/g)。",
+      "anchorSentenceId": "sent-b812fe06"
+    }
+  ]
+}

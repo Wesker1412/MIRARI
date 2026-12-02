@@ -1,0 +1,123 @@
+{
+  "articleId": "art-shannon-channel-capacity",
+  "slug": "shannon-channel-capacity-noisy-coding",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-20T09:30:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-shannon-1948-bstj",
+        "citation": "Shannon, C. E. (1948). \"A Mathematical Theory of Communication.\" Bell System Technical Journal, 27(3), 379-423 & 27(4), 623-656.",
+        "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+        "peerReviewStatus": "經典同行評審論文 (Bell System Technical Journal 1948 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Claude E. Shannon (Bell Telephone Laboratories)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Bell Syst. Tech. J. 27(3), 379-423 與 27(4), 623-656 (1948) 兩部分完整原文：確立有噪通道編碼定理（Theorem 11 及連續通道第 IV 節 Theorem 17），證明對於加性高斯白雜訊通道存在嚴格正向通道容量上限 C = W log₂(1 + P/N)，碼率 R < C 時可達成任意低錯誤率。"
+        },
+        "verifiedClaims": [
+          "在平均功率受限且受限頻寬的可加性高斯白雜訊通道下，通道容量精確為 C = B log₂(1 + S/N)",
+          "只要碼率 R < C，即存在長區塊編碼使解碼錯誤率隨區塊長度趨近於零；反之 R > C 時錯誤率無法壓低"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "香農有噪通道編碼定理與高維幾何球體裝填體積比界線為現代訊息理論公理級基石"
+          ],
+          "empiricalFindings": [
+            "現代 Turbo、LDPC 與極化碼（Polar Codes）在長區塊條件下已實測逼近 AWGN 香農極限數 tenths of dB 以內"
+          ],
+          "hypothesesAndModels": [
+            "漸近容量極限 C 假設區塊長度 N → ∞ 且無解碼延遲與運算複雜度上限；短封包實務須納入有限區塊色散修正"
+          ]
+        }
+      },
+      {
+        "id": "ref-shannon-1949-pire",
+        "citation": "Shannon, C. E. (1949). \"Communication in the Presence of Noise.\" Proceedings of the IRE, 37(1), 10-21.",
+        "doi": "10.1109/JRPROC.1949.232969",
+        "peerReviewStatus": "經典同行評審論文 (Proceedings of the IRE 1949 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Claude E. Shannon (Bell Telephone Laboratories)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Proc. IRE 37(1), 10-21 (1949) 原文：以取樣定理將頻寬 B、時長 T 訊號對應至 2BT 維歐氏空間，透過 N 維球體體積比與大數法則雜訊薄球殼集中，幾何直觀推導出通道容量公式 C = W log₂((P + N)/N)。"
+        },
+        "verifiedClaims": [
+          "頻限訊號可等價表示為 N = 2BT 維歐氏空間向量，高斯白雜訊於大 N 下高度集中於半徑 √(N P_N) 的薄球殼",
+          "高維球體裝填比 (√(P_S + P_N) / √P_N)^N 直接導出 C = B log₂(1 + S/N)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "高維常態分佈徑向模長遵守 χ_N 分佈，相對標準差隨 1/√(2N) 收斂至零"
+          ],
+          "empiricalFindings": [
+            "數值模擬驗證當 N ≥ 100 且 R < C 時隨機碼球重疊機率急劇衰減"
+          ],
+          "hypothesesAndModels": [
+            "連續振幅輸入假設理想無限解析度類比調變，實際離散星座點調變（如 BPSK、QAM）具有額外的成形增益或容量上限"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "C = B \\log_2 \\left(1 + \\frac{S}{N}\\right)",
+        "unitConsistency": "頻寬 B 單位為 [Hz = s⁻¹]，對數項 log₂(1 + S/N) 內部訊雜比 S/N [W/W] 無因次且對數結果視為 [bits/s/Hz = bits/cycle]，乘積得出容量 C 單位為 [bits/s (bps)]，嚴格自洽",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{\\sigma_r}{\\mu_r} \\approx \\frac{1}{\\sqrt{2N}}",
+        "unitConsistency": "徑向標準差 σ_r 與平均半徑 μ_r 同為歐氏向量空間長度單位（或功率平方根），比值與右側 1/√(2N) 皆為無因次純數",
+        "verified": true
+      },
+      {
+        "formula": "M \\le \\frac{V_N(R_{\\text{total}})}{V_N(r_{\\text{noise}})} = \\left(1 + \\frac{P_S}{P_N}\\right)^{N/2}",
+        "unitConsistency": "分子與分母為同維度 N 維球體積，相除為無因次可區分碼字總數 M；右側 P_S/P_N 為功率比無因次",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "香農 AWGN 容量公式 C = B log₂(1 + S/N)、N 維 χ_N 正規化雜訊半徑密度 f_N(u) ∝ u^(N-1) exp(-N u² / 2)，以及有限區塊色散高斯近似 P_B ≈ Q(√N (c_dim − r_dim) / √V(SNR))。",
+      "numericalMethod": "以對數 Gamma 函數數值穩定計算 N ∈ [2, 256] 的 χ_N 球殼機率密度；採用高精度有理逼近計算標準常態互補分佈 Q(x) 並結合可重現偽隨機數產生 20 筆即時封包傳輸測試。",
+      "dynamicBehaviorVerified": "隨維度 N 從 2 增至 256，χ_N 密度峰由寬散收斂為緊貼 1.0 之窄峰，球殼相對寬度從 50% 降至 4.4%；當 R < C 時 P_B 隨 N 呈指數級墜落，而當 R > C 時拉高 N 反而使 P_B 逼近 100%。",
+      "modelAssumptionsAndLimits": "有限區塊錯誤率採二階色散高斯近似（未含三階偏度修正），二維圖形為高維球體裝填之概念投影；真實通訊尚受離散調變階數、非高斯干擾與解碼演算法複雜度限制。"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "重複編碼「零錯誤等於零速率」直覺陷阱 -> 香農 1948 反轉與 C = B log₂(1 + S/N) -> N = 2BT 維度映射與大數法則肥皂泡薄殼集中 -> 球體體積裝填比與隨機編碼指數收斂 -> ShannonChannelCapacitySimulator 雙面板實驗 -> 有限區塊色散與從 Turbo 到 5G LDPC/極化碼的七十年實踐",
+    "technicalTermsDemystified": [
+      {
+        "term": "通道容量 (Channel Capacity)",
+        "intuitiveExplanation": "雜訊通道在維持趨近零錯誤率的前提下，每秒鐘所能承受的最大資訊傳輸速率天花板"
+      },
+      {
+        "term": "測度集中現象 (Concentration of Measure)",
+        "intuitiveExplanation": "在高維空間裡幾乎所有體積都貼在最外層表面，使隨機雜訊乖乖收縮成一層極薄的空心肥皂泡球殼，不再四處亂飄"
+      },
+      {
+        "term": "球體裝填 (Sphere Packing)",
+        "intuitiveExplanation": "就像在大箱子裡塞進互不擠壓的小彈珠，只要大球體積能容納下所有碼字的雜訊小球而不重疊，解碼就不會混亂"
+      },
+      {
+        "term": "通道色散 (Channel Dispersion)",
+        "intuitiveExplanation": "當編碼封包長度有限時，雜訊球殼仍保有不可忽略的厚度，迫使實際可靠速率略微退縮到香農極限之下的有限長度懲罰項"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在每一瞬間都伴隨無界隨機誤差的通道上，我們能否在不把傳輸速率拖垮到零的前提下，同時把傳輸錯誤率逼近於零？",
+    "interactiveRole": "ShannonChannelCapacitySimulator 讓讀者把維度 N 從 2 拉到 256 親眼看見雜訊密度曲線縮成薄殼，同時切換碼率 R 跨過香農極限曲線 C，即時觀察錯誤率與模擬封包綠/紅燈號的劇烈相變。"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "在數學推導中明確區分高維歐氏空間維度 N 與雜訊功率 P_N（正文避免兩者皆寫為 N 造成符號混淆，同時在容量公式保留讀者熟悉的 S/N 標記）",
+    "在模擬器說明明確標註 Polyanskiy–Poor–Verdú 色散近似與二維投影邊界，避免讀者誤認畫面上顯示的 9 顆圓圈即為實際 2^(NR) 個碼字"
+  ],
+  "unconfirmedLimits": [
+    "短封包極低延遲情境（例如 N < 100 且 P_B < 10⁻⁶）下二階常態近似精度會下降，須依賴精確鞍點近似或有限長界線計算",
+    "真實無線通訊通道存在多重路徑衰落與脈衝非高斯雜訊，通道容量需改以遍歷容量或中斷容量評估"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "articleId": "art-ambient-nickelate-superconductivity",
+  "slug": "ambient-pressure-nickelate-superconductivity-films",
+  "title": "常壓薄膜雙層鎳酸鹽突破 40 K 超導轉變：邁向液氮之外的第三類高溫超導線索",
+  "knowledgePoints": [
+    {
+      "id": "kp-nickelate-high-pressure-bottleneck",
+      "label": "雙層鎳酸鹽塊材的高壓金剛石壓砧枷鎖",
+      "suggestedQuestion": "既然塊材雙層鎳酸鹽 La3Ni2O7 早在 2023 年就測到約 80 K 超導，為什麼科學界還是把常壓薄膜突破視為關鍵一步？",
+      "keywords": [
+        "La3Ni2O7",
+        "金剛石對頂壓砧",
+        "高壓物理",
+        "14 GPa",
+        "密度波競爭序"
+      ],
+      "plainExplanation": "塊材 La3Ni2O7 雖然能在超過 14 GPa（約十四萬倍大氣壓）下展現約 80 K 的超導轉變，但一旦卸除壓力回到 1 atm 常壓，NiO6 八面體便會傾斜並退回電荷／自旋密度波競爭態。此外，被夾在厚重金剛石壓砧裡的微米樣品極難進行光電子能譜或掃描穿隧顯微鏡量測，導致機制難以直接驗證。",
+      "anchorSentenceId": "sent-8c1fa3ce"
+    },
+    {
+      "id": "kp-nickelate-ambient-thin-film-breakthrough",
+      "label": "2025 年常壓外延薄膜突破 40 K 超導轉變",
+      "suggestedQuestion": "2025 年兩篇《Nature》論文分別在純 La3Ni2O7 與 Pr 摻雜雙層鎳酸鹽薄膜上量到了什麼常壓實驗證據？",
+      "keywords": [
+        "Ko 2025",
+        "Zhou 2025",
+        "SrLaAlO4",
+        "常壓超導",
+        "邁斯納抗磁"
+      ],
+      "plainExplanation": "史丹佛大學 Ko 等人（2025）在 SrLaAlO4 基板生長約 3 個單胞層厚的純 La3Ni2O7 薄膜，在 1 atm 常壓下測得超導起始電阻下降並於 2 K 達零電阻；隨後南方科技大學與清華大學團隊 Zhou 等人（2025）以臭氧輔助外延製備 (La,Pr)3Ni2O7 極薄膜，在常壓下不僅讓起始轉變溫度突破 40 K，還補齊了抗磁屏蔽（邁斯納效應）與零電阻的雙重超導證據。",
+      "anchorSentenceId": "sent-df849bbc"
+    },
+    {
+      "id": "kp-nickelate-mcmillan-limit",
+      "label": "40 K 門檻與麥克米蘭常規聲子極限",
+      "suggestedQuestion": "為什麼常壓起始轉變超過 40 K 會被物理學家當成非常規高溫超導的重要指標？",
+      "keywords": [
+        "麥克米蘭極限",
+        "BCS 理論",
+        "聲子耦合",
+        "40 K",
+        "第三類高溫超導"
+      ],
+      "plainExplanation": "在傳統靠晶格振動（聲子）撮合電子配對的 BCS 超導理論架構下，麥克米蘭極限估算常壓材料的臨界溫度上限大約落在 39–40 K（如二硼化鎂 MgB2 為 39 K）。常壓雙層鎳酸鹽薄膜起始轉變越過 40 K，為銅氧化物與鐵基超導體之外的第三類非常規配對機制提供了強有力線索。",
+      "anchorSentenceId": "sent-7592e040"
+    },
+    {
+      "id": "kp-nickelate-epitaxial-strain-apical-oxygen",
+      "label": "外延壓應變拉直層間頂點氧鍵角",
+      "suggestedQuestion": "沒有施加十萬大氣壓，為什麼只靠一塊略小的基板就能讓雙層鎳酸鹽晶格發生和超高壓類似的幾何改變？",
+      "keywords": [
+        "外延壓應變",
+        "頂點氧鍵角",
+        "Ni-O-Ni",
+        "晶格錯配",
+        "八面體傾角"
+      ],
+      "plainExplanation": "SrLaAlO4 基板的面內晶格常數（約 3.756 Å）比常壓塊材 La3Ni2O7（約 3.83 Å）更小，就像把寬鬆毛衣扣進小一號的相框，界面化學鍵會在薄膜底部施加約 -1.9% 的面內壓縮應變。這股應變把原本歪折成約 168° 的上下層間 Ni–O–Ni 頂點氧橋梁強行拉直趨近 180°，在常壓下重現高壓晶格對稱性。",
+      "anchorSentenceId": "sent-e4e109d1"
+    },
+    {
+      "id": "kp-nickelate-dz2-band-and-limits",
+      "label": "d_z² 能帶金屬化與極薄界面薄膜的現實邊界",
+      "suggestedQuestion": "這項突破是否代表人類已經做出常溫常壓或液氮溫區的鎳基超導電線了？目前還存在哪些物理與製程限制？",
+      "keywords": [
+        "d_z2 軌域",
+        "成鍵反鍵分裂",
+        "臨界厚度",
+        "液氮溫區",
+        "應變鬆弛"
+      ],
+      "plainExplanation": "鍵角拉直會大幅增強上下層鎳離子 d_z2 軌域交疊，使成鍵能帶上移跨越費米能階 E_F 並同時壓制密度波競爭序。不過必須誠實區分：目前常壓超導僅限於數奈米厚的極薄外延界面薄膜（膜厚超過臨界厚度會應變鬆弛而退化），零電阻溫度仍遠低於 77 K 液氮沸點，且製程高度仰賴精細氧退火控制，尚未能製成宏觀塊材或超導線材。",
+      "anchorSentenceId": "sent-3afb8bab"
+    }
+  ]
+}

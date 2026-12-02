@@ -1,0 +1,153 @@
+{
+  "articleId": "art-magnetic-reconnection",
+  "slug": "magnetic-reconnection-sweet-parker-petschek",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-20T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-parker-1957-jgr",
+        "citation": "Parker, E. N. (1957). \"Sweet's Mechanism for Merging Magnetic Fields in Conducting Fluids.\" Journal of Geophysical Research, 62(4), 509-520.",
+        "doi": "10.1029/JZ062i004p00509",
+        "peerReviewStatus": "經典同行評審論文 (Journal of Geophysical Research 1957 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Eugene N. Parker (Enrico Fermi Institute, University of Chicago)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 J. Geophys. Res. 62(4), 509-520 (1957) 原文：系統化 Sweet 提出的反平行磁場電阻性合併機制，結合不可壓縮質量守恆與歐姆擴散平衡推導出無因次入流速度與電流片長寬比標度律 v_in / v_A = δ / L ~ S^(-1/2)。"
+        },
+        "verifiedClaims": [
+          "穩態電阻性狹長電流片之出流速度達到阿爾文波速 v_A，入流重聯速率則嚴格受限於蘭德奎斯特數平方根倒數 S^(-1/2)",
+          "對於日冕極高 S 參數，純 Sweet–Parker 電阻重聯耗時遠長於真實太陽閃焰爆發時間尺度"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "Sweet–Parker 幾何質量守恆與磁擴散平衡得出經典 S^(-1/2) 標度律"
+          ],
+          "empiricalFindings": [
+            "低 S 實驗室電漿放電管於高碰撞區間的電流片厚度與重聯速率符合 Sweet–Parker 標度預測"
+          ],
+          "hypothesesAndModels": [
+            "假設二維定常層流、均勻純量電阻率 η 且未考慮撕裂不穩定性或雙流體效應"
+          ]
+        }
+      },
+      {
+        "id": "ref-sweet-1958-iau",
+        "citation": "Sweet, P. A. (1958). \"The Neutral Point Theory of Solar Flares.\" In B. Lehnert (Ed.), Electromagnetic Phenomena in Cosmical Physics, IAU Symposium, 6, 123-134.",
+        "peerReviewStatus": "經典學術會議論文集 (IAU Symposium No. 6, 1958 正式出版)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Peter A. Sweet (University of London Observatory)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 IAU Symposium 6, pp. 123-134 (1958) 原文：提出將相反極性磁場壓迫至中性點附近形成薄電流片，透過局部增強電場梯度觸發磁力線重聯與能量釋放。"
+        },
+        "verifiedClaims": [
+          "兩個雙極磁場區域受壓迫時會在磁中性點形成薄層電流片並發生拓樸重聯"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "磁零點附近電流密度集中使局部非理想電阻項得以打破磁凍結限制"
+          ],
+          "empiricalFindings": [
+            "太陽黑子複雜磁極區域周邊常觀測到電流集中與閃焰爆發的空間關聯"
+          ],
+          "hypothesesAndModels": [
+            "原初單純電阻性中性點理論在日冕條件下產出之速率不足以單獨解釋快速閃焰"
+          ]
+        }
+      },
+      {
+        "id": "ref-yamada-2010-rmp",
+        "citation": "Yamada, M., Kulsrud, R., & Ji, H. (2010). \"Magnetic reconnection.\" Reviews of Modern Physics, 82(1), 603-664.",
+        "doi": "10.1103/RevModPhys.82.603",
+        "peerReviewStatus": "權威同行評審綜述論文 (Reviews of Modern Physics 2010 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Masaaki Yamada (Princeton Plasma Physics Laboratory)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Rev. Mod. Phys. 82(1), 603-664 (2010) 綜述：完整涵蓋 Sweet–Parker、Petschek 慢震波模型、雙流體霍爾效應於 δ_SP < d_i 時誘導之四極離面磁場 B_z，以及 MRX 實驗室與磁層衛星（Cluster/Polar）對無碰撞快速重聯速率 ~0.1 v_A 的實證。"
+        },
+        "verifiedClaims": [
+          "當 Sweet–Parker 電流片厚度壓縮低於離子慣性尺度 d_i 時，離子與電子解耦並誘發四極離面霍爾磁場 B_z，使重聯速率躍升至無碰撞快速級別（~0.1 v_A）",
+          "極高蘭德奎斯特數（S ≳ 10^4）電流片易觸發電漿體團（Plasmoid）撕裂不穩定性，促成從宏觀單流體向微觀雙流體的跨尺度過渡"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "雙流體霍爾項與哨聲波色散能穩定支撐開放式 X 點噴流幾何"
+          ],
+          "empiricalFindings": [
+            "實驗室 MRX 裝置與地球磁尾衛星均直接量測到四極離面霍爾磁場 B_z 特徵信號"
+          ],
+          "hypothesesAndModels": [
+            "三維導引磁場（Guide Field）強度與反常電阻微觀湍流對重聯速率及粒子加速分額的精確貢獻仍在持續研究中"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{\\partial \\mathbf{B}}{\\partial t} = \\nabla \\times (\\mathbf{v} \\times \\mathbf{B}) + \\eta \\nabla^2 \\mathbf{B}",
+        "unitConsistency": "左側 ∂B/∂t 單位為 [T/s]；右側第一項 ∇×(v×B) 單位為 [m⁻¹·(m/s)·T = T/s]，第二項磁擴散係數 η [m²/s] 乘以 ∇²B [T/m²] 亦為 [T/s]，因次嚴格一致",
+        "verified": true
+      },
+      {
+        "formula": "S = \\frac{L v_A}{\\eta}",
+        "unitConsistency": "特徵尺度 L [m] 乘以阿爾文波速 v_A [m/s] 除以磁擴散係數 η [m²/s]，得出無因次蘭德奎斯特數 S",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{v_{\\text{in}}}{v_A} = \\frac{\\delta}{L} = S^{-1/2}",
+        "unitConsistency": "左側速度比 v_in/v_A 無因次，中間幾何比 δ/L 無因次，右側 S^(-1/2) 亦為無因次純數，三項嚴格自洽",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{v_{\\text{in}}}{v_A} \\approx \\frac{\\pi}{8 \\ln S}",
+        "unitConsistency": "左右兩側皆為無因次重聯馬赫數，僅於 S > 1 且幾何穩定條件下適用",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "Sweet–Parker 標度 v_in/v_A = S^(-1/2)、Petschek 近似速率 π/(8 ln S) 與基於 δ_SP < d_i 解耦判據之霍爾快速重聯躍升模型（~0.1 v_A）。",
+      "numericalMethod": "即時解析計算各模式下無因次速率、長寬比與特徵能量釋放時標，並以動態示蹤粒子運動場呈現垂直緩慢入流至水平阿爾文噴流的加速對比，右側同步繪製 log₁₀ S ∈ [2, 12] 雙對數標度曲線。",
+      "dynamicBehaviorVerified": "當 log₁₀ S 由 2 升至 12 時，Sweet–Parker 電流片顯著拉長變薄且速率跌至 10⁻⁶；切換至 Petschek 呈現四道慢震波楔形且速率穩定於 10⁻² 量級；切換至 Hall 且 δ_SP < d_i 時自動渲染四極 ±B_z 象限並躍升至 ~0.1。",
+      "modelAssumptionsAndLimits": "採用穩態二維不可壓縮單／雙流體標度律示意模型，未直接求解高解析度雙流體偏微分方程、Plasmoid 次級磁島動態生成或三維導引場結構。"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "磁場凍結「果凍裡的鋼絲」直覺與閃焰百萬倍時間悖論 -> Sweet–Parker 電流片「洪水擠細縫」質量守恆推導 S^(-1/2) -> Petschek 慢震波楔形與霍爾 d_i 離子解耦打破瓶頸 -> MagneticReconnectionSimulator 雙面板對比實驗 -> 高 S 電漿體團撕裂多尺度級聯",
+    "technicalTermsDemystified": [
+      {
+        "term": "磁場凍結定理 (Frozen-in Flux)",
+        "intuitiveExplanation": "高導電電漿裡的磁力線就像被死死縫進透明果凍裡的鋼絲，流體流到哪裡，磁力線只能跟著扭曲到哪裡"
+      },
+      {
+        "term": "蘭德奎斯特數 (Lundquist Number)",
+        "intuitiveExplanation": "衡量磁場跟著電漿對流綁定有多強、相對於電阻擴散滑移有多慢的無因次比值；日冕高達 10¹²"
+      },
+      {
+        "term": "Sweet–Parker 電流片",
+        "intuitiveExplanation": "把反平行磁場壓扁成極長極薄的夾縫，迫使整座水庫的電漿全部擠過頭髮絲般的細縫排出而卡死的幾何瓶頸"
+      },
+      {
+        "term": "霍爾無碰撞 X 點",
+        "intuitiveExplanation": "當電流片薄到微觀離子慣性尺度以下，笨重離子率先與磁場脫鉤，輕巧電子繼續前進並感應出四極離面磁場，撐開高速噴嘴"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在幾乎沒有碰撞電阻的日冕電漿裡，磁力線到底是如何打破凍結束縛、瞬間重新接線，並以遠超整體擴散的速度引爆閃焰的？",
+    "interactiveRole": "MagneticReconnectionSimulator 讓讀者在 S = 10² 到 10¹² 之間切換三種重聯模型，親眼看見 Sweet–Parker 電流片如何被壓成瓶頸、粒子入流如何停滯，而 Petschek 與霍爾模式如何在雙對數曲線上跨越六個數量級的鴻溝。"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "修正文章第五節原擬標題中的 $S$（ArticleRenderer 二級標題 h2 採純文字渲染），改為「高蘭德奎斯特數世界的另一條路徑」以確保標題潔淨渲染",
+    "將「聚變托卡馬克」校訂為台灣標準物理用語「核融合托卡馬克」",
+    "補充高 S 電流片會受電漿體團（Plasmoid）撕裂不穩定性切割並轉接微觀霍爾尺度的多尺度機制，避免將單純均勻電阻模型過度簡化"
+  ],
+  "unconfirmedLimits": [
+    "真實太陽閃焰中磁能轉化為高能非熱電子與熱能的精確分配比例，仍無法僅由二維定常流體標度理論單獨預測",
+    "三維磁力線辮纏與強導引場存在時，四極霍爾磁場會扭曲變形，其對噴流速率的定量修正仍在持續觀測與數值模擬中"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "articleId": "art-anderson-localization",
+  "slug": "anderson-localization-disorder-waves",
+  "title": "安德森局域化（Anderson Localization）：為何無序雜質會讓量子波函數與電子徹底停步？",
+  "knowledgePoints": [
+    {
+      "id": "kp-anderson-ballistic-vs-classical-vs-loc",
+      "label": "彈道擴散、古典醉漢擴散與量子停步的差異",
+      "suggestedQuestion": "在晶體裡加入隨機雜質後，為什麼古典物理預測電子會慢慢擴散出去，量子力學卻預測它可能完全停在原地？",
+      "keywords": [
+        "彈道傳輸",
+        "古典擴散",
+        "安德森局域化",
+        "相位干涉",
+        "均方根寬度"
+      ],
+      "plainExplanation": "完美週期晶體中布洛赫波包寬度呈線性彈道成長（σ ∝ t）；古典彈珠台模型下隨機碰撞使波包寬度依平方根擴張（σ ∝ √t），永不停止。但量子電子具有波動相位，安德森於 1958 年證明強烈隨機位勢引發的多重散射干涉會讓遠距離傳播振幅互相抵銷，使擴散係數歸零。",
+      "anchorSentenceId": "sent-631d42a7"
+    },
+    {
+      "id": "kp-anderson-tight-binding-hamiltonian",
+      "label": "一維緊束縛晶格漢米頓量與在位無序振幅",
+      "suggestedQuestion": "一維安德森模型的漢米頓算符 (Hψ)_n = -t(ψ_{n+1} + ψ_{n-1}) + V_n ψ_n 裡的 t 和 W 分別代表什麼物理意義？",
+      "keywords": [
+        "緊束縛模型",
+        "躍遷振幅",
+        "在位無序",
+        "隨機位能",
+        "漢米頓算符"
+      ],
+      "plainExplanation": "在緊束縛模型中，t 代表電子跳往相鄰晶格點的量子躍遷本領（決定能帶寬度與群速度），而隨機位能 V_n ∈ [-W/2, W/2] 則模擬各格點因雜質造成的高低落差。當無序強度 W 相較於躍遷振幅 t 增大時，相鄰格點能階錯開且散射相位劇烈隨機化。",
+      "anchorSentenceId": "sent-9059d83b"
+    },
+    {
+      "id": "kp-anderson-coherent-backscattering-exponential-tail",
+      "label": "相干背散射、相消干涉與指數衰減包絡",
+      "suggestedQuestion": "雜質又沒有蓋出無限高的位能牆，量子波函數究竟是怎麼被鎖死並長出 |ψ|² ∝ exp(-|x|/ξ) 指數尾的？",
+      "keywords": [
+        "相干背散射",
+        "相消干涉",
+        "局域長度",
+        "指數尾",
+        "金屬絕緣體轉變"
+      ],
+      "plainExplanation": "在雜質環境中，任何閉合散射迴圈與其時間反演逆向路徑的總相位差嚴格為零，因此原地折返永遠是建設性干涉（相干背散射）；相反地，通往遠方的無數散射路徑相位混亂、彼此相消抵銷，使機率分佈不是古典高斯鐘形，而是在距離出發點之外以特徵局域長度 ξ 指數衰減。",
+      "anchorSentenceId": "sent-2203db7d"
+    },
+    {
+      "id": "kp-anderson-dimension-and-mobility-edge",
+      "label": "空間維度效應與三維遷移率邊界",
+      "suggestedQuestion": "是不是在所有維度下只要加一點點雜質就會發生安德森局域化？一維和三維晶體有什麼不同？",
+      "keywords": [
+        "標度理論",
+        "一維局域化",
+        "三維系統",
+        "遷移率邊界",
+        "擴展態"
+      ],
+      "plainExplanation": "依單參數標度理論，在無自旋軌道耦合與交互作用的一維和二維系統中，只要存在任何非零無序（W > 0）且樣品尺度大於局域長度 ξ，所有本徵態最終皆會局域化；而在三維晶體中，波能繞過雜質的路徑更多，只有在無序夠強或特定能量區間才會局域，並在能譜上形成區分導電態與絕緣態的遷移率邊界。",
+      "anchorSentenceId": "sent-b987a235"
+    },
+    {
+      "id": "kp-anderson-billy-2008-cold-atoms",
+      "label": "2008 年超冷原子物質波在雷射散斑中的直接觀測",
+      "suggestedQuestion": "為什麼科學家等了五十年，才在 2008 年靠雷射光斑與超冷銣原子直接拍下安德森局域化的指數尾？",
+      "keywords": [
+        "Billy 2008",
+        "阿蘭阿斯佩",
+        "玻色愛因斯坦凝聚",
+        "雷射散斑",
+        "物質波局域化"
+      ],
+      "plainExplanation": "真實固體中的電子充滿庫倫交互作用且容易被熱聲子震動破壞相位相干性。2008 年 Billy 與 Aspect 等人改用無交互作用稀薄銣-87 玻色－愛因斯坦凝聚態物質波，放入由雷射穿透毛玻璃產生的可控光學散斑無序位勢裡，首次直接觀測到原子雲膨脹停滯並拍下精確的指數衰減密度輪廓。",
+      "anchorSentenceId": "sent-040d1a12"
+    }
+  ]
+}

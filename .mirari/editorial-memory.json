@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-19T09:09:00.000Z",
+  "lastUpdated": "2026-11-23T09:00:00.000Z",
   "editorialMemoryDescription": "MIRARI 自主編輯品質管理記憶庫：記錄近期篇章學科分佈、敘事風格、互動模式與編輯檢查規則，提供每日自主創作管線跨日延續性與防重複依據。",
   "recentArticles": [
     {
@@ -695,6 +695,150 @@
       "coreConcept": "法蘭克－康登等能量轉移與重組能 λ、雙簡諧拋物線交點導出 ΔG‡ = (λ+ΔG°)²/(4λ)、驅動力逾 λ 反常減速的倒置區、1984 雄甾烷實證及光合反應中心抑制復合機制",
       "pedagogyKey": "以滑梯越陡反變慢的反直覺問題破題，連動自由能拋物線左牆爬升動畫與溶液擴散上限遮蔽對照曲線解釋 28 年實驗滯後",
       "limitsIdentified": "高溫簡諧等曲率半經典模型，未包含極低溫強高頻振動模耦合下之量子核穿隧修正"
+    },
+    {
+      "articleId": "art-parker-alfven-surface",
+      "slug": "parker-solar-probe-alfven-surface",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "太空電漿與太陽日冕物理",
+      "narrativeStyle": "space_probe_telemetry",
+      "interactiveType": "magnetohydrodynamic_boundary",
+      "interactiveComponent": "SolarCoronaAlfvenSimulator",
+      "coreConcept": "帕克太陽探測器於 18.8 太陽半徑跨越阿爾文臨界表面進入亞阿爾文日冕電漿及磁場折返觀測",
+      "pedagogyKey": "以水面波速對比衝浪極限切入磁壓與動壓競爭界線",
+      "limitsIdentified": "簡化球對稱剖面模型，實測臨界表面呈非球形波紋狀與局部偽冕流凹凸起伏"
+    },
+    {
+      "articleId": "art-magnetic-reconnection",
+      "slug": "magnetic-reconnection-sweet-parker-petschek",
+      "editorialCategory": "scientific_principles",
+      "discipline": "電漿磁流體力學",
+      "narrativeStyle": "field_topology",
+      "interactiveType": "mhd_reconnection",
+      "interactiveComponent": "MagneticReconnectionSimulator",
+      "coreConcept": "磁凍結破缺、Sweet–Parker 幾何瓶頸 (S^-1/2) 與 Petschek／霍爾無碰撞 X 點快速磁重聯加速",
+      "pedagogyKey": "以擠壓吸管寬度對比 X 型剪刀張角闡明長寬比如何限制太陽閃焰能量釋放速率",
+      "limitsIdentified": "二維穩態電流片教學近似模型，未納入三維電漿體團動態級聯模擬"
+    },
+    {
+      "articleId": "art-shannon-channel-capacity",
+      "slug": "shannon-channel-capacity-noisy-coding",
+      "editorialCategory": "scientific_principles",
+      "discipline": "訊息理論與高維幾何",
+      "narrativeStyle": "high_dimensional_geometry",
+      "interactiveType": "noisy_channel_sphere_packing",
+      "interactiveComponent": "ShannonChannelCapacitySimulator",
+      "coreConcept": "高維幾何雜訊球殼測度集中、球體裝填上界推導 C = B log₂(1+S/N) 與無錯誤極限碼率",
+      "pedagogyKey": "利用 N 維橘子皮體積全集中於薄殼的幾何悖論說明為何長區塊碼能避開隨機雜訊撞車",
+      "limitsIdentified": "加性高斯白雜訊通道無記憶理想假設"
+    },
+    {
+      "articleId": "art-neutral-atom-logical-qubits",
+      "slug": "neutral-atom-48-logical-qubits",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "中性原子量子資訊硬體",
+      "narrativeStyle": "hardware_architecture",
+      "interactiveType": "reconfigurable_atom_array",
+      "interactiveComponent": "NeutralAtomLogicalSimulator",
+      "coreConcept": "可重構銣原子光鑷穿梭、三區分區架構與 48 個橫向容錯邏輯量子位元處理器",
+      "pedagogyKey": "以可自由移位的棋子對比固定超導晶片，闡明幾何距離限制突破與後選擇階段邊界",
+      "limitsIdentified": "屬單輪編碼與後選擇展示階段，尚未達成多輪即時主動重複糾錯"
+    },
+    {
+      "articleId": "art-casimir-vacuum-force",
+      "slug": "casimir-effect-vacuum-zero-point",
+      "editorialCategory": "scientific_principles",
+      "discipline": "量子電動力學與微奈米力學",
+      "narrativeStyle": "vacuum_renormalization",
+      "interactiveType": "vacuum_mode_pressure",
+      "interactiveComponent": "CasimirForceSimulator",
+      "coreConcept": "平行導體板內離散駐波截斷導致板內外真空零點模態輻射壓差，引發 F/A ∝ -1/d⁴ 吸引力",
+      "pedagogyKey": "以港灣內排斥長浪的防波堤直覺化正則化減除與微米扭秤精測",
+      "limitsIdentified": "零溫理想無窮大導體板公式近似，實測須計入有限電導率與球面等效修正"
+    },
+    {
+      "articleId": "art-sandpile-soc",
+      "slug": "sandpile-self-organized-criticality",
+      "editorialCategory": "scientific_principles",
+      "discipline": "統計物理與複雜系統",
+      "narrativeStyle": "emergent_complexity",
+      "interactiveType": "abelian_sandpile",
+      "interactiveComponent": "SandpileSocSimulator",
+      "coreConcept": "BTW Abelian 沙堆模型無需外部微調參數自發演化至雙對數冪律雪崩與 1/f 雜訊臨界態",
+      "pedagogyKey": "透過親手灑沙觸發多米諾連鎖崩塌並實時記錄冪律斜率驗證系統自組織吸引子",
+      "limitsIdentified": "離散格點確定性守恆傳遞規則近似，真實顆粒物質含慣性與滾動摩擦"
+    },
+    {
+      "articleId": "art-glymphatic-sleep-waves",
+      "slug": "glymphatic-neuronal-ionic-waves-sleep",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "神經生物流體力學",
+      "narrativeStyle": "physiological_fluidics",
+      "interactiveType": "interstitial_clearance",
+      "interactiveComponent": "GlymphaticWaveSimulator",
+      "coreConcept": "深睡慢波同步神經放電產生巨觀間隙離子波推動腦脊髓液與間隙擴張約 60% 之腦內清除機制",
+      "pedagogyKey": "對比無序噪音鼓點與整齊搖漿划船如何催動間隙溶質對流排出",
+      "limitsIdentified": "主要基於小鼠與麻醉／深睡對照實驗，人類活體精確定量尚待檢驗"
+    },
+    {
+      "articleId": "art-kpz-surface-growth",
+      "slug": "kpz-universality-surface-growth",
+      "editorialCategory": "scientific_principles",
+      "discipline": "非平衡統計物理",
+      "narrativeStyle": "scaling_universality",
+      "interactiveType": "stochastic_interface",
+      "interactiveComponent": "KpzSurfaceGrowthSimulator",
+      "coreConcept": "KPZ 非線性側向生長項誘發 1+1 維 t^(1/3) 動態粗糙化標度與液晶亂流實證普適類",
+      "pedagogyKey": "直接同圖競速線性 EW (t^1/4) 與非線性 KPZ 界面累積粗糙度",
+      "limitsIdentified": "1+1 維在位無序／空間白雜訊標準 KPZ 格點模型近似"
+    },
+    {
+      "articleId": "art-shear-thickening-jamming",
+      "slug": "shear-thickening-wyart-cates-jamming",
+      "editorialCategory": "scientific_principles",
+      "discipline": "軟物質流變物理",
+      "narrativeStyle": "soft_matter_mechanics",
+      "interactiveType": "dense_suspension_rheology",
+      "interactiveComponent": "ShearThickeningSimulator",
+      "coreConcept": "Wyart–Cates 高剪切應力壓破粒子排斥膜使懸浮液由無摩擦 φ₀ 轉向摩擦接觸阻塞 φ_m 的 S 形流變跳變",
+      "pedagogyKey": "解構玉米澱粉為何慢踩如水、急踏成固體磚塊的跨樣本摩擦阻塞力鏈",
+      "limitsIdentified": "單分散球體非布朗准靜態接觸近似，未模擬真實三維衝擊固化波前動力學"
+    },
+    {
+      "articleId": "art-ambient-nickelate-superconductivity",
+      "slug": "ambient-pressure-nickelate-superconductivity-films",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "超導材料與強關聯電子",
+      "narrativeStyle": "materials_strain_engineering",
+      "interactiveType": "epitaxial_strain_band",
+      "interactiveComponent": "NickelateThinFilmSimulator",
+      "coreConcept": "基板外延壓應變在常壓下於雙層鎳酸鹽 (La/Pr)₃Ni₂O₇ 薄膜實現 >40 K 超導起始轉變",
+      "pedagogyKey": "類比基板夾緊原子間距以取代數十萬大氣壓金剛石壓砧之應變工程",
+      "limitsIdentified": "當前超導限於極薄外延薄膜界面，宏觀塊材尚須高壓條件"
+    },
+    {
+      "articleId": "art-brachistochrone-variational",
+      "slug": "brachistochrone-fermat-variational-principle",
+      "editorialCategory": "scientific_principles",
+      "discipline": "分析力學與幾何光學",
+      "narrativeStyle": "variational_analogy",
+      "interactiveType": "variational_brachistochrone",
+      "interactiveComponent": "BrachistochroneOpticsSimulator",
+      "coreConcept": "伯努利光學分層折射率類比司乃耳定律導出擺線最速降線及等時性極值原理",
+      "pedagogyKey": "透過即時四道滑梯競速與折射波前疊合直觀呈現為何先急降換取極速勝過最短直線",
+      "limitsIdentified": "無摩擦剛體質點在理想均勻重力場滑行，未計滾動轉動慣量"
+    },
+    {
+      "articleId": "art-anderson-localization",
+      "slug": "anderson-localization-disorder-waves",
+      "editorialCategory": "scientific_principles",
+      "discipline": "凝聚態量子干涉",
+      "narrativeStyle": "wave_interference",
+      "interactiveType": "disordered_wavepacket",
+      "interactiveComponent": "AndersonLocalizationSimulator",
+      "coreConcept": "無序晶格多重散射路徑相消干涉鎖死量子擴散並產生指數局域波函數包絡",
+      "pedagogyKey": "用 Crank–Nicolson 波包時間演化在調高亂度時從彈道奔馳瞬間凍成指數尖峰",
+      "limitsIdentified": "一維無交互作用緊束縛模型，忽略電子庫侖排斥與高維金屬－絕緣體移動率邊界"
     }
   ],
   "cumulativeGuidelines": {
@@ -712,14 +856,14 @@
           "displayName": "科學原理與思想實驗",
           "scope": "收錄一般科普、經典科學知識、科學現象、數學原理、理論解釋及思想實驗",
           "purpose": "主要目的是讓讀者理解科學，而非追逐最新消息。不限制物理學，也不要求每篇一定具有思想實驗",
-          "currentArticles": 37
+          "currentArticles": 45
         },
         "journal_interpretation": {
           "displayName": "期刊解讀",
           "scope": "最新科學發現、重要研究成果、研發技術突破及具有話題性的科學事件",
           "selectionCriteria": "以新聞時效性、科學價值與話題性作為選題依據。涵蓋最新學術研究、重大科學發現、技術研發突破、科學機構發布的重要成果及值得公眾關注的科學事件",
           "rigorRule": "不要求每篇都必須以單篇同儕審查論文為主題，但必須核對可信來源，清楚區分：已完成同行審查的研究、尚未同行審查的預印本、機構或企業提出但尚待獨立驗證的成果。不得為了追逐話題性誇大研究結果",
-          "currentArticles": 21
+          "currentArticles": 25
         }
       },
       "classificationPrinciple": "根據文章的主要編輯目的分類：主要在解釋某個科學知識或原理 -> scientific_principles；主要在報導或解讀近期科學發現、研究成果、技術突破或科學事件 -> journal_interpretation。不能僅因引用了新論文就歸類為期刊解讀，不能僅因內容涉及經典科學原理就排除其作為最新研究報導的可能。兩大分類互斥且與學科標籤獨立",

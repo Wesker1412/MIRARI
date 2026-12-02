@@ -1,5 +1,5 @@
 {
-  "lastRunTimestamp": "2026-11-19T09:00:00.000Z",
+  "lastRunTimestamp": "2026-11-23T09:00:00.000Z",
   "scheduledCron": "0 9 * * *",
   "timezone": "Asia/Taipei (UTC+8)",
   "creationModel": "gemini-2.5-pro",
@@ -1051,6 +1051,181 @@
             "Marcus, R. A., & Sutin, N. (1985). \"Electron transfers in chemistry and biology.\" Biochimica et Biophysica Acta (BBA) — Reviews on Bioenergetics, 811(3), 265–322. doi:10.1016/0304-4173(85)90014-X"
           ],
           "editorialRecordPath": "content/editorial-records/marcus-electron-transfer-inverted-region.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261120-0900",
+      "timestamp": "2026-11-20T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-parker-alfven-surface",
+          "slug": "parker-solar-probe-alfven-surface",
+          "title": "觸碰太陽的無形海岸線：帕克太陽探測器如何跨入阿爾文臨界表面？",
+          "interactiveComponent": "SolarCoronaAlfvenSimulator",
+          "status": "published",
+          "sources": [
+            "Kasper, J. C., Klein, K. G., Lichko, E., et al. (2021). \"Parker Solar Probe Enters the Magnetically Dominated Solar Corona.\" Physical Review Letters, 127(25), 255101. doi:10.1103/PhysRevLett.127.255101"
+          ],
+          "editorialRecordPath": "content/editorial-records/parker-solar-probe-alfven-surface.json"
+        },
+        {
+          "id": "art-magnetic-reconnection",
+          "slug": "magnetic-reconnection-sweet-parker-petschek",
+          "title": "磁重聯（Magnetic Reconnection）：磁力線如何瞬間剪斷並引爆百萬度日冕閃焰？",
+          "interactiveComponent": "MagneticReconnectionSimulator",
+          "status": "published",
+          "sources": [
+            "Parker, E. N. (1957). \"Sweet's Mechanism for Merging Magnetic Fields in Conducting Fluids.\" JGR, 62(4), 509–520. doi:10.1029/JZ062i004p00509",
+            "Yamada, M., Kulsrud, R., & Ji, H. (2010). \"Magnetic reconnection.\" Reviews of Modern Physics, 82(1), 603–664. doi:10.1103/RevModPhys.82.603"
+          ],
+          "editorialRecordPath": "content/editorial-records/magnetic-reconnection-sweet-parker-petschek.json"
+        },
+        {
+          "id": "art-shannon-channel-capacity",
+          "slug": "shannon-channel-capacity-noisy-coding",
+          "title": "香農通道容量定理：為何雜訊中依然能達成趨近零錯誤率的極限通訊？",
+          "interactiveComponent": "ShannonChannelCapacitySimulator",
+          "status": "published",
+          "sources": [
+            "Shannon, C. E. (1948). \"A Mathematical Theory of Communication.\" Bell System Technical Journal, 27, 379–423 & 623–656. doi:10.1002/j.1538-7305.1948.tb01338.x"
+          ],
+          "editorialRecordPath": "content/editorial-records/shannon-channel-capacity-noisy-coding.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261121-0900",
+      "timestamp": "2026-11-21T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-neutral-atom-logical-qubits",
+          "slug": "neutral-atom-48-logical-qubits",
+          "title": "會自己排隊的量子積木：可重構中性原子陣列與 48 個容錯邏輯量子位元處理器",
+          "interactiveComponent": "NeutralAtomLogicalSimulator",
+          "status": "published",
+          "sources": [
+            "Bluvstein, D., et al. (2024). \"Logical quantum processor based on reconfigurable atom arrays.\" Nature, 626(7997), 58–65. doi:10.1038/s41586-023-06927-3"
+          ],
+          "editorialRecordPath": "content/editorial-records/neutral-atom-48-logical-qubits.json"
+        },
+        {
+          "id": "art-casimir-vacuum-force",
+          "slug": "casimir-effect-vacuum-zero-point",
+          "title": "「空無一物」的推力：卡西米爾效應與兩片不帶電金屬板間的量子真空輻射壓",
+          "interactiveComponent": "CasimirForceSimulator",
+          "status": "published",
+          "sources": [
+            "Casimir, H. B. G. (1948). \"On the attraction between two perfectly conducting plates.\" Proc. K. Ned. Akad. Wet., 51, 793–795.",
+            "Lamoreaux, S. K. (1997). \"Demonstration of the Casimir Force in the 0.6 to 6 µm Range.\" Physical Review Letters, 78(1), 5–8. doi:10.1103/PhysRevLett.78.5"
+          ],
+          "editorialRecordPath": "content/editorial-records/casimir-effect-vacuum-zero-point.json"
+        },
+        {
+          "id": "art-sandpile-soc",
+          "slug": "sandpile-self-organized-criticality",
+          "title": "最後一粒沙的連鎖命運：沙堆模型與自組織臨界性（SOC）如何無需調參便湧現 1/f 冪律雪崩？",
+          "interactiveComponent": "SandpileSocSimulator",
+          "status": "published",
+          "sources": [
+            "Bak, P., Tang, C., & Wiesenfeld, K. (1987). \"Self-organized criticality: An explanation of the 1/f noise.\" Physical Review Letters, 59(4), 381–384. doi:10.1103/PhysRevLett.59.381"
+          ],
+          "editorialRecordPath": "content/editorial-records/sandpile-self-organized-criticality.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261122-0900",
+      "timestamp": "2026-11-22T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-glymphatic-sleep-waves",
+          "slug": "glymphatic-neuronal-ionic-waves-sleep",
+          "title": "大腦的夜間潮汐：睡眠中同步發火的神經元如何化身離子波幫浦？",
+          "interactiveComponent": "GlymphaticWaveSimulator",
+          "status": "published",
+          "sources": [
+            "Xie, L., et al. (2013). \"Sleep Drives Metabolite Clearance from the Adult Brain.\" Science, 342(6156), 373–377. doi:10.1126/science.1241224",
+            "Jiang-Xie, L.-F., et al. (2024). \"Neuronal dynamics direct cerebrospinal fluid perfusion and brain clearance.\" Nature, 627(8002), 157–164. doi:10.1038/s41586-024-07108-6"
+          ],
+          "editorialRecordPath": "content/editorial-records/glymphatic-neuronal-ionic-waves-sleep.json"
+        },
+        {
+          "id": "art-kpz-surface-growth",
+          "slug": "kpz-universality-surface-growth",
+          "title": "KPZ 表面生長普適類：從焚燒紙緣、細菌菌落到液晶亂流中的 t^(1/3) 普適律",
+          "interactiveComponent": "KpzSurfaceGrowthSimulator",
+          "status": "published",
+          "sources": [
+            "Kardar, M., Parisi, G., & Zhang, Y.-C. (1986). \"Dynamic Scaling of Growing Interfaces.\" Physical Review Letters, 56(9), 889–892. doi:10.1103/PhysRevLett.56.889",
+            "Takeuchi, K. A., & Sano, M. (2010). \"Universal Fluctuations of Growing Interfaces: Evidence in Turbulent Liquid Crystals.\" Physical Review Letters, 104(23), 230601. doi:10.1103/PhysRevLett.104.230601"
+          ],
+          "editorialRecordPath": "content/editorial-records/kpz-universality-surface-growth.json"
+        },
+        {
+          "id": "art-shear-thickening-jamming",
+          "slug": "shear-thickening-wyart-cates-jamming",
+          "title": "為何玉米澱粉水能讓人「水上飄」？非牛頓流體的不連續剪切增稠",
+          "interactiveComponent": "ShearThickeningSimulator",
+          "status": "published",
+          "sources": [
+            "Wyart, M., & Cates, M. E. (2014). \"Discontinuous Shear Thickening without Inertia in Dense Non-Brownian Suspensions.\" Physical Review Letters, 112(9), 098302. doi:10.1103/PhysRevLett.112.098302"
+          ],
+          "editorialRecordPath": "content/editorial-records/shear-thickening-wyart-cates-jamming.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261123-0900",
+      "timestamp": "2026-11-23T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-ambient-nickelate-superconductivity",
+          "slug": "ambient-pressure-nickelate-superconductivity-films",
+          "title": "常壓薄膜雙層鎳酸鹽突破 40 K 超導轉變：邁向液氮之外的第三類高溫超導線索",
+          "interactiveComponent": "NickelateThinFilmSimulator",
+          "status": "published",
+          "sources": [
+            "Ko, E. K., et al. (2025). \"Signatures of ambient pressure superconductivity in thin film La₃Ni₂O₇.\" Nature, 638, 935–940. doi:10.1038/s41586-024-08525-3",
+            "Zhou, G., et al. (2025). \"Ambient-pressure superconductivity onset above 40 K in (La,Pr)₃Ni₂O₇ films.\" Nature, 640, 641–646. doi:10.1038/s41586-025-08755-z"
+          ],
+          "editorialRecordPath": "content/editorial-records/ambient-pressure-nickelate-superconductivity-films.json"
+        },
+        {
+          "id": "art-brachistochrone-variational",
+          "slug": "brachistochrone-fermat-variational-principle",
+          "title": "最速降線與費馬最小時間原理：為什麼直線竟然不是最快的滑道？",
+          "interactiveComponent": "BrachistochroneOpticsSimulator",
+          "status": "published",
+          "sources": [
+            "Bernoulli, J. (1697). \"Curvatura radii in diaphanis non uniformibus.\" Acta Eruditorum, Maii 1697, 206–211.",
+            "Landau, L. D., & Lifshitz, E. M. (1976). Mechanics (3rd ed.), Pergamon Press."
+          ],
+          "editorialRecordPath": "content/editorial-records/brachistochrone-fermat-variational-principle.json"
+        },
+        {
+          "id": "art-anderson-localization",
+          "slug": "anderson-localization-disorder-waves",
+          "title": "安德森局域化（Anderson Localization）：為何無序雜質會讓量子波函數與電子徹底停步？",
+          "interactiveComponent": "AndersonLocalizationSimulator",
+          "status": "published",
+          "sources": [
+            "Anderson, P. W. (1958). \"Absence of Diffusion in Certain Random Lattices.\" Physical Review, 109(5), 1492–1505. doi:10.1103/PhysRev.109.1492",
+            "Billy, J., et al. (2008). \"Direct observation of Anderson localization of matter waves in a controlled disorder.\" Nature, 453(7197), 891–894. doi:10.1038/nature07000"
+          ],
+          "editorialRecordPath": "content/editorial-records/anderson-localization-disorder-waves.json"
         }
       ]
     }

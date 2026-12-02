@@ -1,0 +1,89 @@
+{
+  "articleId": "art-neutral-atom-logical-qubits",
+  "slug": "neutral-atom-48-logical-qubits",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "mirari-editorial-quantum-hardware-author",
+  "editorialPassDate": "2026-11-21T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-bluvstein-2024",
+        "citation": "Bluvstein, D., Evered, S. J., Geim, A. A., Li, S. H., Zhou, H., Manovitz, T., Ebadi, S., Cain, M., Kalinowski, M., Hangleiter, D., Bonilla Ataides, J. P., Maskara, N., Cong, I., Gao, X., Sales Rodriguez, P., Karolyshyn, T., Semeghini, G., Gullans, M. J., Greiner, M., Vuletić, V., & Lukin, M. D. (2024). \"Logical quantum processor based on reconfigurable atom arrays.\" Nature, 626(7997), 58–65.",
+        "doi": "10.1038/s41586-023-06927-3",
+        "peerReviewStatus": "已完成同行評審 (Nature 2024 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Dolev Bluvstein",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature 626(7997), 58–65 (2024), DOI 10.1038/s41586-023-06927-3。系統以最多 280 顆中性銣原子（87Rb）組成可重構分區架構（儲存、糾纏、讀出區），透過 AOD 光鑷物理穿梭執行橫向邏輯門；於表面碼實現 d = 3, 5, 7 碼距縮放並改善邏輯門表現，同時利用三維 [[8,3,2]] 色碼區塊執行高達 48 個邏輯量子位元與 228 個邏輯雙位元閘／48 個邏輯 CCZ 閘之複雜電路。"
+        },
+        "verifiedClaims": [
+          "研究團隊在可重構中性銣原子陣列中整合最多 280 顆物理量子位元，劃分儲存、糾纏與讀出分區以抑制雷射與散射光子串擾",
+          "利用聲光偏轉器（AOD）光鑷物理搬運邏輯區塊至糾纏區，以全域雷德堡阻塞脈衝並行完成橫向（Transversal）雙位元邏輯門",
+          "在 d = 3, 5, 7 表面碼擴展測試中展示邏輯錯誤率隨碼距增加而下降，並以高編碼率 [[8,3,2]] 色碼實現高達 48 個邏輯量子位元的操作",
+          "現階段主要屬於編碼後橫向門操作、測量後選擇（Post-selection）與初階前饋（Feed-forward）糾纏隱形傳態，尚未達到多輪連續即時主動糾錯循環"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "橫向邏輯門因逐位元一對一交互作用而不傳播單點物理錯誤，為容錯量子計算的核心設計原則",
+            "當物理錯誤率低於編碼容錯閾值時，邏輯錯誤率隨碼距 d 增加呈指數趨勢壓制"
+          ],
+          "empiricalFindings": [
+            "實際在最多 280 顆銣原子硬體上測得表面碼 d = 3 至 d = 7 橫向雙位元門錯誤壓制、40 色碼邏輯位元及最高 48 個 [[8,3,2]] 邏輯量子位元的電路執行結果"
+          ],
+          "hypothesesAndModels": [
+            "預期未來結合無損快速局部讀出、古典即時解碼與原子儲槽補充後，分區中性原子架構可擴展至連續多輪深度容錯演算法"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\varepsilon_L(d) \\propto \\left(\\frac{p_{\\text{eff}}}{p_{\\text{th}}}\\right)^{(d+1)/2}",
+        "unitConsistency": "邏輯錯誤率 ε_L、等效物理錯誤率 p_eff 與容錯閾值 p_th 均為 [0, 1] 區間內之無因次機率純數，碼距 d 為奇正整數，兩側量綱一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "結合儲存區、糾纏區、讀出區三區動態位置映射與現象學碼距縮放律 ε_L(d) = 0.028 * ((p_CZ + p_shuttle) / p_th)^((d+1)/2)（閾值 p_th = 0.0095）即時繪製 d = 3, 5, 7 錯誤壓制與超閾值反轉行為",
+      "numericalMethod": "requestAnimationFrame 驅動 AOD 光鑷搬運與雷德堡糾纏脈衝四階段動畫，對數坐標繪製即時縮放曲線並同步輸出抑制因子 Λ 與物理基準對比",
+      "modelAssumptionsAndLimits": "明確標註為教育架構示意與現象學閾值縮放模型，非完整量子主方程或穩定子蒙地卡羅電路模擬；並嚴格區分 48 邏輯位元係採用 [[8,3,2]] 色碼而非 48 組 d = 7 表面碼"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "固定平面晶片佈線瓶頸 -> 儲存/糾纏/讀出三區分離設計 -> AOD 光鑷搬運與橫向 CNOT 容錯機制 -> 互動實驗操作碼距與誤差閾值 -> 表面碼縮放與 [[8,3,2]] 48 邏輯位元區分 -> 誠實界定後選擇與初階前饋階段",
+    "technicalTermsDemystified": [
+      {
+        "term": "物理量子位元與邏輯量子位元",
+        "intuitiveExplanation": "物理位元像容易受潮褪色的單張便利貼；邏輯位元則像把同一份機密拆成多份相互校驗的冗餘副本"
+      },
+      {
+        "term": "光鑷 (Optical Tweezers)",
+        "intuitiveExplanation": "利用高度聚焦的雷射光斑在真空裡捏出微米級光學小凹槽，把單顆原子穩穩夾住並移動"
+      },
+      {
+        "term": "雷德堡阻塞 (Rydberg Blockade)",
+        "intuitiveExplanation": "宛如相鄰座位只要一人撐開巨型雨傘，旁邊的人就物理上無法同時撐傘，藉此讓兩顆原子發生可控糾纏"
+      },
+      {
+        "term": "聲光偏轉器 (AOD)",
+        "intuitiveExplanation": "用高頻聲波在晶體裡製造光柵、極速偏折雷射夾取整排原子的無接觸光學機械手臂"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "當固定平面量子晶片受困於佈線擁擠與串擾時，用光鑷物理搬運 280 顆中性銣原子如何能無導線編織出 48 個邏輯量子位元並壓低邏輯錯誤率？",
+    "interactiveRole": "NeutralAtomLogicalSimulator 讓讀者切換儲存、光鑷穿梭、橫向 CNOT 與讀出四個步驟，並調整雷德堡 CZ 誤差與搬運損耗，親眼對比表面碼 d = 3, 5, 7 跨過容錯閾值前後的對數錯誤縮放曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格區分「48 個邏輯量子位元（以高編碼率 [[8,3,2]] 三維色碼達成）」與「表面碼 d = 3, 5, 7 碼距縮放實驗」，避免讓讀者誤以為 280 顆原子能同時容納 48 個 d = 7 表面碼區塊",
+    "明確界定實驗屬編碼後測量、後選擇與初階前饋階段，嚴禁誇大為已實現深層任意電路的連續多輪即時主動糾錯循環"
+  ],
+  "unconfirmedLimits": [
+    "毫秒級螢光讀出速度與光鑷數百微秒穿梭時間仍遠慢於超導量子門，如何達成低延遲即時解碼與中途原子遺失補充尚待工程驗證",
+    "多輪連續主動重複糾錯循環下的長期加熱與退相干累積效應，仍需新一代連續補充原子處理器驗證"
+  ]
+}

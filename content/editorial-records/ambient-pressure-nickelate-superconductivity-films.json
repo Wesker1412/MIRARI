@@ -1,0 +1,120 @@
+{
+  "articleId": "art-ambient-nickelate-superconductivity",
+  "slug": "ambient-pressure-nickelate-superconductivity-films",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-23T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-ko-2025-nature",
+        "citation": "Ko, E. K., Yu, Y., Liu, Y., Bhatt, L., Li, J., Thampy, V., Kuo, C.-T., Wang, B. Y., Lee, Y., Lee, K., Lee, J.-S., Goodge, B. H., Muller, D. A., & Hwang, H. Y. (2025). \"Signatures of ambient pressure superconductivity in thin film La3Ni2O7.\" Nature, 638, 935–940.",
+        "doi": "10.1038/s41586-024-08525-3",
+        "peerReviewStatus": "已完成同行評審 (Nature Vol. 638, 2025 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Eun Kyo Ko (Stanford University / SLAC)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature 638, 935–940 (2025), DOI: 10.1038/s41586-024-08525-3：作者將約 3 個單胞層厚之外延雙層 La3Ni2O7 薄膜生長於壓應變 SrLaAlO4 基板，於 1 atm 常壓下測得起始約 26–42 K 電阻陡降與低溫零電阻 (Tc,zero ≈ 2 K) 等常壓超導特徵。"
+        },
+        "verifiedClaims": [
+          "常壓塊材 La3Ni2O7 需逾 14 GPa 高壓方出現超導，而外延生長於 SrLaAlO4 基板之超薄膜可在 1 atm 常壓下出現超導電阻轉變",
+          "壓縮外延應變抑制斜方晶格八面體傾斜並減少頂點氧空缺、促使層間 Ni–O–Ni 鍵角趨近高壓四方相結構"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "外延薄膜晶格常數受單晶基板界面錯配應變鎖定，當膜厚超過臨界厚度後會透過差排鬆弛回塊材參數",
+            "傳統聲子媒介 BCS 超導之麥克米蘭常壓極限區間約為 39–40 K"
+          ],
+          "empiricalFindings": [
+            "純相 La3Ni2O7 / SrLaAlO4 薄膜在常壓測得超導起始跌落 (約 26–42 K 區間) 與約 2 K 零電阻態"
+          ],
+          "hypothesesAndModels": [
+            "d_z2 與 d_x2-y2 雙軌域雜化及層間反鐵磁超交換主導 s± 或 d 波配對對稱性之微觀理論機制"
+          ]
+        }
+      },
+      {
+        "id": "ref-zhou-2025-nature",
+        "citation": "Zhou, G., Lv, W., Wang, H., Nie, Z., Chen, Y., Li, Y., Huang, H., Chen, W., Sun, Y., Xue, Q.-K., & Chen, Z. (2025). \"Ambient-pressure superconductivity onset above 40 K in (La,Pr)3Ni2O7 films.\" Nature, 640, 641–646.",
+        "doi": "10.1038/s41586-025-08755-z",
+        "peerReviewStatus": "已完成同行評審 (Nature Vol. 640, 2025 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Guangdi Zhou (Southern University of Science and Technology / Tsinghua University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature 640, 641–646 (2025), DOI: 10.1038/s41586-025-08755-z：利用臭氧輔助分子束外延技術於 SrLaAlO4 基板製備 Pr 摻雜 (La,Pr)3Ni2O7 極薄薄膜，於常壓測得起始轉變溫度 Tc,onset 超過 40 K（達約 45 K 區間），並觀測到零電阻與抗磁邁斯納屏蔽響應。"
+        },
+        "verifiedClaims": [
+          "Pr 部分替代與強氧化臭氧退火顯著改善 (La,Pr)3Ni2O7 薄膜品質，於常壓下達成 Tc,onset > 40 K 並越過麥克米蘭極限區間",
+          "實驗同時測得零電阻與低溫抗磁屏蔽／邁斯納響應，證實該常壓轉變具備宏觀超導相干本質，但目前仍局限於極薄界面薄膜"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "完整超導體判定需兼備零電阻與抗磁屏蔽（邁斯納效應）兩項實驗指標"
+          ],
+          "empiricalFindings": [
+            "(La,Pr)3Ni2O7 / SrLaAlO4 薄膜在 1 atm 下展現 Tc,onset > 40 K 與低溫零電阻及抗磁響應"
+          ],
+          "hypothesesAndModels": [
+            "Pr 離子半徑收縮與化學計量優化對頂點氧佔位率及層間耦合強度之定量貢獻仍在持續釐清"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\epsilon_{ab} = \\frac{a_{\\text{film}} - a_{\\text{bulk}}}{a_{\\text{bulk}}} \\approx -1.9\\%",
+        "unitConsistency": "晶格常數 a_film 與 a_bulk 單位皆為埃 [Å]（或 [m]），差值比為無因次應變百分比",
+        "verified": true
+      },
+      {
+        "formula": "\\Delta_{\\text{ba}} \\approx 2 t_\\perp(\\theta_{\\text{Ni–O–Ni}})",
+        "unitConsistency": "層間成鍵－反鍵分裂能 Δ_ba 與層間躍遷積分 t_⊥ 單位皆為電子伏特 [eV]（或 [meV]），鍵角 θ 單位為度 [°]",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "現象學外延應變－厚度鬆弛模型：ε_eff = ε_ab · exp(-max(0, N_uc - 3)/3.8)；頂點氧鍵角 θ_Ni-O-Ni(ε_eff) 隨壓應變單調趨近 180°；層間躍遷強度 t_⊥ 抬升 d_z2 成鍵帶跨過費米能階 E_F，同步壓抑競爭密度波 T_DW 並構築常壓 Tc,onset 與 Tc,zero 圓頂曲線",
+      "numericalMethod": "即時解析參數化計算結合雙畫布同步繪製：左側呈現八面體傾角與 d_z2 軌域耦合及成鍵／反鍵能帶圖，右側繪製應變－溫度相圖（含 McMillan ~39 K 參考線）與歸一化電阻溫度曲線 R(T)/R(150 K)",
+      "dynamicBehaviorVerified": "當設定 ε_ab = 0% 時鍵角為 168°、d_z2 成鍵帶沉於 E_F 以下且低溫僅現密度波；當切換至 -1.9% 至 -2.0% 壓應變與薄層厚度時，鍵角趨近 178°–179°、Tc,onset 跨越 40 K；當膜厚增至 10 u.c. 以上時因鬆弛衰減而超導消失",
+      "modelAssumptionsAndLimits": "明確標註為依據 Ko et al. (2025) 與 Zhou et al. (2025) 實驗趨勢建立之現象學應變－能帶模型，非第一性原理 DFT/DMFT 從頭計算；且誠實標註目前常壓超導僅限極薄界面薄膜，尚未達 77 K 液氮溫區或宏觀塊材"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "塊材 La3Ni2O7 被鎖在 >14 GPa 金剛石壓砧之痛點 -> 2025 年兩篇《Nature》常壓外延薄膜突破與 40 K 麥克米蘭門檻意義 -> 針織毛衣塞入小相框比喻外延壓應變拉直頂點氧鍵角與 d_z2 垂直電梯雜化 -> NickelateThinFilmSimulator 三對照驗證 -> 誠實界定薄膜與液氮/宏觀塊材現實差距",
+    "technicalTermsDemystified": [
+      {
+        "term": "外延壓應變 (Epitaxial Compressive Strain)",
+        "intuitiveExplanation": "就像把一件略寬的毛衣硬扣進小一號的相框，晶格較小的 SrLaAlO4 基板透過界面化學鍵迫使上層薄膜面內收縮，在常壓下自行複製超高壓晶格變形"
+      },
+      {
+        "term": "頂點氧鍵角 (Apical Oxygen Bond Angle)",
+        "intuitiveExplanation": "連結上下兩層鎳原子的 Ni–O–Ni 垂直氧橋梁如同一根微微彎腰的吸管（168°），壓應變將其拉直趨近 180°，打通上下兩層的電子耦合通道"
+      },
+      {
+        "term": "電荷／自旋密度波 (CDW/SDW)",
+        "intuitiveExplanation": "電子在降溫時放棄流動而各自站隊排成靜止條紋的競爭狀態，會與超導庫珀對搶奪費米面電子資源"
+      },
+      {
+        "term": "麥克米蘭極限 (McMillan Limit)",
+        "intuitiveExplanation": "傳統靠晶格振動聲子撮合電子配對的超導理論所估算的常壓臨界溫度天花板，約落在 39–40 K"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "究竟為什麼把雙層鎳酸鹽削薄成幾個原子層厚、貼在晶格略小的氧化物基板上，不用任何十萬大氣壓壓砧，就能在一個大氣壓下讓超導起始衝破 40 K？",
+    "interactiveRole": "NickelateThinFilmSimulator 將難以肉眼觀察的晶格錯配壓縮、八面體頂點氧鍵角拉直、d_z2 成鍵帶上浮跨越費米面與 T–ε_ab 相圖圓頂連成單一即時因果儀表板，讓讀者透過調整應變與厚度直接看見常壓超導出現與臨界厚度鬆弛消失的物理邊界"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格區分起始轉變溫度 Tc,onset (>40 K) 與零電阻溫度 Tc,zero (2 K 至十餘開爾文) 之物理差異，避免媒體報導常見之「常壓室溫超導」或「液氮超導」誇大誤導",
+    "明確註記目前常壓超導現象高度仰賴僅數奈米厚之界面外延壓應變與臭氧氧化學計量控制，尚未實現宏觀塊材或超導線材",
+    "精確核對 Ko et al. (2025) Nature 638, 935–940 與 Zhou et al. (2025) Nature 640, 641–646 之材料成分（純 La3Ni2O7 vs Pr 摻雜）與抗磁性證據進展"
+  ],
+  "unconfirmedLimits": [
+    "雙層鎳酸鹽薄膜究竟以 s± 波抑或 d 波超導配對對稱性為主導，仍待常壓下 ARPES、STM 準粒子干涉與約瑟夫森結相位敏感實驗給出最終定論",
+    "如何在不依靠超薄基板外延壓應變鬆弛限制的前提下，透過化學取代或異質結構將 40 K+ 常壓超導延伸至更厚樣品與更高 Tc 溫區仍在研究中"
+  ]
+}

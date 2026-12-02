@@ -1,0 +1,75 @@
+{
+  "articleId": "art-parker-alfven-surface",
+  "slug": "parker-solar-probe-alfven-surface",
+  "title": "觸碰太陽的無形海岸線：帕克太陽探測器如何跨入阿爾文臨界表面？",
+  "knowledgePoints": [
+    {
+      "id": "kp-psp-alfven-wave-speed",
+      "label": "阿爾文波速與磁場對電漿的彈性鎖定",
+      "suggestedQuestion": "為什麼太陽日冕裡的磁場能像吉他弦一樣傳遞波動？阿爾文波速又取決於哪些物理量？",
+      "keywords": [
+        "阿爾文波",
+        "電漿",
+        "磁張力",
+        "磁壓",
+        "阿爾文波速"
+      ],
+      "plainExplanation": "在高導電性的太陽日冕電漿裡，磁力線與帶電粒子會互相鎖定，如同縫進同一塊彈性果凍裡的鋼絲。只要電漿發生橫向擾動，磁張力就會把擾動沿磁力線傳遞出去，稱為阿爾文波；其傳遞速度 v_A = B / √(μ₀ρ) 隨磁場 B 增強而變快、隨電漿密度 ρ 升高而變慢。",
+      "anchorSentenceId": "sent-ee9a8dac"
+    },
+    {
+      "id": "kp-psp-alfven-critical-surface",
+      "label": "阿爾文臨界表面與馬赫數 M_A = 1 的單向邊界",
+      "suggestedQuestion": "太陽沒有固體外殼，科學家憑什麼定義哪裡才算真正「飛進太陽大氣層」？",
+      "keywords": [
+        "阿爾文臨界表面",
+        "阿爾文馬赫數",
+        "亞阿爾文區",
+        "超阿爾文太陽風",
+        "因果邊界"
+      ],
+      "plainExplanation": "靠近太陽時磁壓主導空間，太陽風流速 v_sw 慢於阿爾文波速 v_A（即馬赫數 M_A = v_sw / v_A < 1），任何磁波都能逆流回傳給太陽；一旦太陽風向外加速到超越 v_A（M_A > 1），波浪就再也追不上流出的狂風。這道 M_A = 1 的無形分界線就是阿爾文臨界表面，也是日冕與行星際太陽風的物理分界。",
+      "anchorSentenceId": "sent-04d93c27"
+    },
+    {
+      "id": "kp-psp-encounter8-crossing",
+      "label": "2021 年 4 月 28 日第 8 次掠日：18.8 R☉ 實測跨越日冕",
+      "suggestedQuestion": "帕克太陽探測器在 2021 年 4 月 28 日觀測到哪些證據，證明自己真的進入了亞阿爾文日冕？",
+      "keywords": [
+        "帕克太陽探測器",
+        "第八次掠日",
+        "18.8 太陽半徑",
+        "Kasper 2021",
+        "現場遙測"
+      ],
+      "plainExplanation": "2021 年 4 月 28 日在距日心約 18.8 個太陽半徑處，帕克太陽探測器的 SWEAP 與 FIELDS 儀器在約五小時內同步測得太陽風速驟降、阿爾文波速反超使馬赫數 M_A 明確跌破 1（且動壓低於磁壓），證明探測器首次真正進入磁壓主導的亞阿爾文太陽日冕。",
+      "anchorSentenceId": "sent-0278e086"
+    },
+    {
+      "id": "kp-psp-switchbacks-corrugation",
+      "label": "磁力線折返（Switchbacks）在跨界前後的劇烈收斂",
+      "suggestedQuestion": "什麼是太陽風裡的「磁力線折返」？為什麼探測器飛進亞阿爾文日冕後它們會突然安靜下來？",
+      "keywords": [
+        "磁力線折返",
+        "Switchbacks",
+        "磁場極性反轉",
+        "亞阿爾文秩序"
+      ],
+      "plainExplanation": "在超阿爾文太陽風中，磁力線常出現像甩動長水管般的劇烈 S 型反轉，稱為折返（Switchbacks）。然而進入 M_A < 1 的亞阿爾文日冕後，這類超過 90 度的劇烈折返幾乎瞬間減弱，磁場方向恢復平直有序，為折返起源於日冕深處重聯或太陽風外推陡化提供了關鍵限制。",
+      "anchorSentenceId": "sent-4232b68e"
+    },
+    {
+      "id": "kp-psp-pseudostreamer-corrugation",
+      "label": "低密度磁通通道與凹凸波紋狀的日冕海岸線",
+      "suggestedQuestion": "為什麼阿爾文臨界表面不是一顆光滑的球面，而會在 18.8 個太陽半徑處被探測器碰上？",
+      "keywords": [
+        "波紋狀邊界",
+        "偽冕流帶",
+        "低密度區",
+        "日冕結構"
+      ],
+      "plainExplanation": "阿爾文波速反比於電漿密度的平方根（v_A = B / √(μ₀ρ)）。第 8 次掠日當天，探測器剛好穿過偽冕流帶上方一處電漿特別稀薄的低密度通道，當地局部阿爾文波速被大幅拉高，使 M_A = 1 臨界表面像海浪般向外凸起至 18.8 R☉，證實日冕邊界是隨磁通與密度起伏的波紋海岸。",
+      "anchorSentenceId": "sent-0dee6f58"
+    }
+  ]
+}

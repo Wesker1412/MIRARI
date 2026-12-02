@@ -1,0 +1,125 @@
+{
+  "articleId": "art-brachistochrone-variational",
+  "slug": "brachistochrone-fermat-variational-principle",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-11-23T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-bernoulli-1697-acta",
+        "citation": "Bernoulli, J. (1697). \"Curvatura radii in diaphanis non uniformibus, Solutioque Problematis a se in Actis 1696, p. 269, propositi, de invenienda Linea Brachystochrona.\" Acta Eruditorum, Maii 1697, 206–211.",
+        "doi": "10.3931/e-rara-7410",
+        "peerReviewStatus": "經典科學歷史原典 (Acta Eruditorum 1697 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Johann Bernoulli (University of Groningen)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Acta Eruditorum, Maii 1697, pp. 206–211：約翰·伯努利利用費馬最小時間原理與非均勻透明分層介質折射類比（司乃耳定律 sinθ / v = const，其中 v = √(2gy)），無須高階變分符號即嚴格導出擺線即為最速降線。"
+        },
+        "verifiedClaims": [
+          "將均勻重力場滑降問題映射為折射率 n(y) ∝ 1/√(2gy) 之分層光學介質，藉由司乃耳定律得出 sinθ / √(2gy) = 常數",
+          "滿足該微分關係之曲線即為以輪緣滾動生成之擺線（Cycloid），在起點處切線為垂直方向"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "無摩擦重力下滑質點之瞬時速率滿足機械能守恆 v(y) = √(2gy)",
+            "幾何光學中費馬最小時間原理導出分層介質內司乃耳不變量 n(y)sinθ(y) = const"
+          ],
+          "empiricalFindings": [
+            "對比直線斜面、圓弧與任意冪次滑道，擺線在所有無摩擦端點固定軌跡中具備嚴格最小滑降時間"
+          ],
+          "hypothesesAndModels": [
+            "真實實驗軌道受滾動摩擦、空氣阻力及實心球轉動慣量 (2/5)mR² 影響（無滑動純滾動會使時間等比例放大 √(7/5) 倍）"
+          ]
+        }
+      },
+      {
+        "id": "ref-landau-1976-mechanics",
+        "citation": "Landau, L. D., & Lifshitz, E. M. (1976). Mechanics (3rd ed.), Chapter I: The Equations of Motion. Pergamon Press.",
+        "doi": "10.1016/C2009-0-25569-3",
+        "peerReviewStatus": "經典分析力學教科書權威文獻 (Pergamon Press 第 3 版)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Lev Davidovich Landau",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Landau & Lifshitz《Mechanics》3rd ed., Chapter I：確立泛函極值變分法與歐拉－拉格朗日方程作為力學運動定律與最小作用量原理之數學基石，對不顯含自變數之拉格朗日函數透過貝爾特拉米恆等式降階求得第一積分。"
+        },
+        "verifiedClaims": [
+          "時間積分 T[y] 為曲線形狀之泛函，其一階變分 δT = 0 等價於歐拉－拉格朗日微分方程",
+          "當被積函數不顯含 x 時，貝爾特拉米恆等式直接給出一階不變量 1/[√(2gy)√(1+y'²)] = const，與伯努利司乃耳條件完全等價"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "歐拉－拉格朗日方程與貝爾特拉米恆等式為分析力學與現代變分法標準公理推導工具"
+          ],
+          "empiricalFindings": [
+            "擺線同時具備等時性（Tautochrone），其沿弧長動力學方程 m d²s_bot/dt² = -(mg/4R)s_bot 為無小角度誤差之精確簡諧振子"
+          ],
+          "hypothesesAndModels": [
+            "本討論限於保守均勻重力場、無阻尼且質點始終保持與光滑軌道單向接觸（高初速大跨距情形須確保法向正向力不為負）"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{\\sin\\theta(y)}{v(y)} = \\frac{\\sin\\theta(y)}{\\sqrt{2gy}} = \\frac{1}{\\sqrt{2gD}}",
+        "unitConsistency": "sinθ 為無因次量，速率 v(y) 與 √(2gy)、√(2gD) 因次皆為 [m/s]，兩側因次為 [s/m] 完全一致",
+        "verified": true
+      },
+      {
+        "formula": "T[y] = \\int_{0}^{x_B} \\frac{\\sqrt{1 + (y')^2}}{\\sqrt{2gy}}\\,dx",
+        "unitConsistency": "dx 因次為 [m]，y' = dy/dx 為無因次斜率，√(2gy) 為 [m/s]，積分結果 T[y] 因次為秒 [s]",
+        "verified": true
+      },
+      {
+        "formula": "m\\frac{d^2 s_{\\text{bot}}}{dt^2} = -\\frac{mg}{4R} s_{\\text{bot}}",
+        "unitConsistency": "左側質量乘弧長二階時間導數因次為 [kg·m/s² = N]；右側 mg 因次為 [N]，s_bot / 4R 為無因次比值，兩側因次一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "均勻重力場 g = 9.81 m/s² 無摩擦質點弧長運動學 dt = ds / √(2gy)；擺線由二分法精確反解參數 (R, φ_B) 使端點通過 (X_B, Y_B)，並滿足解析演化 φ(t) = t√(g/R) 與等時方程 cos(φ/2) = cos(φ₀/2)cos(t√(g/4R))",
+      "numericalMethod": "直線與擺線採用精確解析時間－位置閉式解；圓弧與可調冪次軌道 y = Y_B(x/X_B)^p 採用消除 x=0 速度奇異點之變數代換（s = (x/X_B)^(p/2) 或 w = (x/X_B)^(1-p/2)）搭配 1,200 階高密度複合中點數值積分",
+      "dynamicBehaviorVerified": "實測所有跨距 X_B/Y_B ∈ [1.15, 3.60] 與任意冪次 p ∈ [0.25, 1.75] 下，解析擺線耗時嚴格小於直線、圓弧及所有冪次曲線；當 X_B/Y_B > π/2 時擺線自動呈現先潛低於 Y_B 再回升之幾何軌跡；光學模式下 sinθ/v 恆定不變；等時模式下任意三組釋放角皆於 t = π√(R/g) 同步抵達谷底",
+      "modelAssumptionsAndLimits": "明確標註為理想無滑動摩擦質點模型（不含實心球滾動轉動慣量 (2/5)mR² 與空氣阻力），並於模擬器底部提示純滾動係數 √(7/5) 縮放關係"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "紙面最短距離與重力滑降最快路徑的反直覺衝突 -> 海邊救生員與連續水平折射層的費馬光學類比 -> 歐拉－拉格朗日變分法與貝爾特拉米守恆推導 -> BrachistochroneOpticsSimulator 四軌競速與先深潛後回升實測 -> 擺線等時性與惠更斯無誤差擺鐘連結",
+    "technicalTermsDemystified": [
+      {
+        "term": "最速降線 (Brachistochrone)",
+        "intuitiveExplanation": "重力場中讓無摩擦鋼珠耗時最短從高點滑到低點的軌道，在起點先垂直俯衝換取高速度，再用高速衝過後半段，因而徹底擊敗距離最短的直線"
+      },
+      {
+        "term": "費馬最小時間原理 (Fermat's Principle)",
+        "intuitiveExplanation": "光線在介質中總是挑總耗時最短的路線走，就像沙灘跑得快、水裡游得慢的救生員會先多跑一點沙灘才斜切下水"
+      },
+      {
+        "term": "泛函 (Functional)",
+        "intuitiveExplanation": "普通函數輸入一個數字輸出一個數字；泛函則像把整條滑道的形狀曲線當作輸入，再算出整趟旅程的總時間"
+      },
+      {
+        "term": "等時曲線 (Tautochrone)",
+        "intuitiveExplanation": "同一條倒擺線滑道上，無論從多高或多低的位置同時放手，所有鋼珠都會在完全相同的一瞬間抵達最低點"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在平面上連結兩點最短的路徑毫無疑問是一條直線，為什麼把重力滑道做成筆直斜坡卻幾乎總是輸給先垂直俯衝、甚至先潛到終點下方再爬升的弧線？",
+    "interactiveRole": "BrachistochroneOpticsSimulator 同時驅動直線、圓弧、可調次冪軌道與解析擺線四顆鋼珠，疊加連續折射率分層背景與即時 sinθ/v 讀數，並提供專屬擺線等時性切換實驗室，讓讀者親手拖拉跨距與冪次挑戰變分極值"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "修正冪次軌道 y(x) ∝ x^p 在 x=0 附近因 v = √(2gy) → 0 造成標準等距辛普森積分產生端點奇異發散的問題，改以無奇異點變數代換完成數值驗證",
+    "確保圓弧軌道圓心置於 x = X_B 並限制跨距比 X_B/Y_B ≥ 1.15 > 1.0，保證所有參數區間內圓弧皆平滑單調且垂直單值函數",
+    "於文章與模擬器中明確區分理想質點滑動與實心球純滾動之時間縮放因子 √(7/5)"
+  ],
+  "unconfirmedLimits": [
+    "若滑道導入與速度和位置耦合的非線性庫倫摩擦或黏性空氣阻力，最速降線將偏離純幾何擺線並隨摩擦係數改變最佳俯衝深度",
+    "當起點賦予非零初速或施加旋轉剛體約束時，最佳曲線參數需由對應含初動能修正項之變分積分重新決定"
+  ]
+}

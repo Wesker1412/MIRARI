@@ -1,0 +1,95 @@
+{
+  "articleId": "art-shear-thickening-jamming",
+  "slug": "shear-thickening-wyart-cates-jamming",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "mirari-editorial-subagent",
+  "editorialPassDate": "2026-11-22T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-wyart-cates-2014-prl",
+        "citation": "Wyart, M., & Cates, M. E. (2014). \"Discontinuous Shear Thickening without Inertia in Dense Non-Brownian Suspensions.\" Physical Review Letters, 112(9), 098302.",
+        "doi": "10.1103/PhysRevLett.112.098302",
+        "peerReviewStatus": "已完成同行評審 (Physical Review Letters 2014 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Matthieu Wyart (New York University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 PRL 112(9), 098302 (2014) 核心機制與數學模型：揭示單純液動力聚團 (Hydroclustering) 僅能帶來數倍連續增稠 (CST)，無法解釋數十至數百倍的黏度跳變；在無慣性 (Re ≪ 1) 高濃度非布朗懸浮液中，關鍵在於剪切應力跨越臨界應力 σ* 壓破顆粒表面短程排斥潤滑膜，誘發無摩擦阻塞極限 φ₀ 向有摩擦阻塞極限 φ_m (< φ₀) 之轉變，於 φ_m < φ < φ₀ 窗口產生 S 形流變曲線並觸發不連續剪切增稠 (DST) 與跨樣本摩擦接觸力鏈阻塞。"
+        },
+        "verifiedClaims": [
+          "即使在零慣性（Re ≪ 1）的非布朗硬球懸浮液中，不連續剪切增稠（DST）仍可透過應力誘發的摩擦接觸轉變產生",
+          "高剪切應力克服顆粒間短程排斥力（σ ≳ σ*），使系統的有效阻塞體積分率由無摩擦極限 φ₀ 下降至有摩擦極限 φ_m < φ₀",
+          "當濃度落在 φ_m < φ < φ₀ 區間時，流變曲線 γ̇(σ) 呈現非單調折返的 S 形，控制剪切率時將發生數十至數百倍黏度跳變或全面剪切阻塞"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "低體積分率或純水等牛頓流體表觀黏度與剪切速率無關；液動力聚團效應僅造成數倍有限增稠",
+            "硬球在無摩擦條件下的隨機密堆積阻塞體積分率約為 φ₀ ≈ 0.64，導入靜摩擦接觸後顯著降低"
+          ],
+          "empiricalFindings": [
+            "高濃度玉米澱粉與合成高分子／矽微球懸浮液在流變儀中表現出受臨界應力 σ* 控制的 DST 跳躍與跨樣本應力鏈阻塞"
+          ],
+          "hypothesesAndModels": [
+            "Wyart–Cates 模型屬於穩態空間均勻平均場本構模型，未直接納入實際高速衝擊「水上飄」過程中的瞬態凝固波前與幾何邊界效應"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\phi_J(\\sigma) = \\phi_0 \\left[ 1 - f(\\sigma) \\right] + \\phi_m f(\\sigma)",
+        "unitConsistency": "體積分率極限 φ_0、φ_m、有效阻塞門檻 φ_J(σ) 與摩擦接觸比例函數 f(σ) ∈ [0, 1] 皆為無因次純數，兩側完全一致",
+        "verified": true
+      },
+      {
+        "formula": "\\eta_r(\\phi, \\sigma) = \\frac{\\eta(\\phi, \\sigma)}{\\eta_0} = \\left( 1 - \\frac{\\phi}{\\phi_J(\\sigma)} \\right)^{-2}",
+        "unitConsistency": "相對黏度 η_r 為表觀黏度 η [Pa·s] 與純溶劑黏度 η₀ [Pa·s] 之比值，與右側無因次體積分率組合完全對應；結合應力 σ [Pa] 可得剪切速率 γ̇ = σ/η [s^-1]",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "Wyart–Cates (2014) 穩態本構模型：f(σ) = exp(−σ*/σ)、φ_J(σ) = φ₀(1 − f(σ)) + φ_m f(σ)、η_r(φ, σ) = (1 − φ/φ_J(σ))^(−2) 與 γ̇/γ̇₀ = (σ/σ*)/η_r",
+      "numericalMethod": "實時計算微觀顆粒剪切盒（60 顆懸浮粒子層流錯動與壓縮對角線摩擦接觸力鏈網絡）並同步對 σ/σ* ∈ [0.03, 12] 採樣 140 點繪製對數流變曲線 η_r(γ̇)，明確標示不穩定折返分支與 DST 垂直跳躍點",
+      "dynamicBehaviorVerified": "當 φ = 0.48 (< φ_m) 時流變曲線呈單調上升之連續增稠 CST；當 φ = 0.585 (φ_m < φ < φ₀) 時流變曲線出現明確 S 形折返與 DST 跳變箭頭，應力跨過 σ* 後紅色力鏈密集貫通、相對黏度暴升千倍；當 φ = 0.61 且高應力使 φ ≥ φ_J(σ) 時進入全面剪切阻塞態",
+      "modelAssumptionsAndLimits": "流變曲線嚴格依循 Wyart–Cates (2014) 均勻穩態平均場模型；左側剪切流場與紅色接觸力鏈為二維截面機制視覺化示意，未進行三維全尺度離散元素法 (DEM) 碰撞求解，亦未包含瞬態衝擊凝固波前之慣性耦合"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "玉米澱粉水反直覺現象 -> 液動力聚團理論為何無法解釋數百倍 DST -> Wyart–Cates 雙阻塞極限 (φ₀ vs φ_m) 與排斥膜壓潰 -> S 形流變曲線數學解析 -> ShearThickeningSimulator 微觀力鏈與流變相圖聯動 -> 實驗室穩態流變與戶外「水上飄」動態凝固波前之邊界補充",
+    "technicalTermsDemystified": [
+      {
+        "term": "液動力聚團 (Hydroclustering)",
+        "intuitiveExplanation": "顆粒在液體裡高速彼此靠近時，窄縫溶劑難以及時擠出而產生的短暫黏性吸盤效應，但這種阻力頂多讓黏度增加數倍"
+      },
+      {
+        "term": "無摩擦態 φ₀ 與摩擦阻塞態 φ_m",
+        "intuitiveExplanation": "表面塗滿潤滑油的彈珠能堆得很密才卡死（φ₀ ≈ 0.64）；換成粗糙砂紙球後一碰就咬死架橋，遠在塞滿前就提早塞車（φ_m < φ₀）"
+      },
+      {
+        "term": "摩擦接觸力鏈網絡 (Frictional Force Chains)",
+        "intuitiveExplanation": "當衝擊應力壓破顆粒間的防撞排斥膜後，大量顆粒沿受力對角線緊緊頂住彼此，在液體中瞬間搭起承載重量的微觀橋樑骨架"
+      },
+      {
+        "term": "不連續剪切增稠 (DST)",
+        "intuitiveExplanation": "當濃度落在 φ_m 與 φ₀ 之間時，流變曲線會向後折彎成 S 形，導致攪拌加速跨過門檻時黏度發生數十至數百倍的斷崖式跳躍"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "既然純粹液體擠壓阻力頂多只能讓黏度上升幾倍，究竟是什麼微觀機制讓玉米澱粉水在受撞擊的瞬間硬如水泥、能承受奔跑者的體重？",
+    "interactiveRole": "ShearThickeningSimulator 將左側微觀粒子從藍色潤滑錯動切換至紅色跨樣本摩擦接觸力鏈的過程，與右側 S 形 Wyart–Cates 流變曲線即時同步，讓讀者親眼見證 φ_J(σ) 下降如何引爆黏度跳變"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分傳統液動力聚團（Hydroclustering，僅解釋數倍 CST）與 Wyart–Cates 應力誘發摩擦阻塞轉變（DST 與剪切阻塞）的機制邊界",
+    "在文末嚴謹區分實驗室無慣性穩態流變（Wyart & Cates 2014）與戶外泳池高速奔跑時額外伴隨的瞬態動態凝固波前（Dynamic Jamming Front），避免將兩種尺度效應混為一談",
+    "修正 Markdown 表格儲存格內標點以避免語句切分器誤切表格列，確保所有段落結構與 KaTeX 公式 100% 完整呈現"
+  ],
+  "unconfirmedLimits": [
+    "Wyart–Cates 均勻穩態平均場模型假設空間應力均勻分佈，真實 S 形負斜率區間常伴隨剪切帶化（Shear Banding）與空間時序震盪",
+    "真實玉米澱粉顆粒形狀不規則、具多分散性與吸水膨潤性質，其有效體積分率 φ 與排斥臨界應力 σ* 受溫度、溶劑離子強度與顆粒老化顯著影響"
+  ]
+}

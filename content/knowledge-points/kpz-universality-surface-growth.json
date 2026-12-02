@@ -1,0 +1,74 @@
+{
+  "articleId": "art-kpz-surface-growth",
+  "slug": "kpz-universality-surface-growth",
+  "title": "KPZ 表面生長普適類：從焚燒紙緣、細菌菌落到液晶亂流中的 t^(1/3) 普適律",
+  "knowledgePoints": [
+    {
+      "id": "kp-kpz-universality-scaling",
+      "label": "非平衡動態標度律與普適類概念",
+      "suggestedQuestion": "為什麼燒紙邊緣、細菌菌落和液晶亂流的微觀材質完全不同，卻能歸類進同一個「普適類」？",
+      "keywords": [
+        "普適類",
+        "動態標度律",
+        "介面寬度",
+        "生長指數",
+        "非平衡統計物理"
+      ],
+      "plainExplanation": "在巨觀大尺度下，非平衡生長介面的統計起伏會遺忘分子、化學或生物細節，僅受空間維度、對稱性與關鍵交互作用支配。以均方根介面寬度 w(L, t) 衡量凹凸起伏，在早期演化階段（t ≪ L^z）遵循冪律 w ∝ t^β，飽和後則滿足 w_sat ∝ L^α，分享相同一組標度指數 (α, β, z) 的系統即構成同一個普適類。",
+      "anchorSentenceId": "sent-1af0f44e"
+    },
+    {
+      "id": "kp-kpz-ew-linear-class",
+      "label": "線性 Edwards–Wilkinson 模型為何給出 β = 1/4",
+      "suggestedQuestion": "如果生長介面只有表面張力撫平和隨機雜訊，沒有側向生長，它的粗糙度會怎麼成長？",
+      "keywords": [
+        "Edwards-Wilkinson 模型",
+        "線性隨機偏微分方程",
+        "表面弛豫",
+        "動態指數"
+      ],
+      "plainExplanation": "線性 Edwards–Wilkinson (EW) 方程 ∂_t h = ν∇²h + η 只包含使表面平滑的表面張力擴散項與隨機白雜訊，缺少斜率非線性項（λ = 0）。因為方程完全線性，在 1+1 維中可精確解出粗糙化指數 α = 1/2、動態指數 z = 2，以及較緩慢的生長指數 β = 1/4，對應粒子落下後只會往低處滑落填平凹谷的表面弛豫沉積。",
+      "anchorSentenceId": "sent-4f1157ec"
+    },
+    {
+      "id": "kp-kpz-nonlinear-galilean",
+      "label": "法線側向生長 (∇h)² 與伽利略不變性鎖定 β = 1/3",
+      "suggestedQuestion": "KPZ 方程裡多出來的 (∇h)² 項代表什麼物理意義？為什麼它會把指數從 1/4 變成 1/3？",
+      "keywords": [
+        "KPZ 方程",
+        "側向生長",
+        "彈道沉積",
+        "伽利略不變性",
+        "標度指數"
+      ],
+      "plainExplanation": "真實燃燒火線或彈道沉積會沿著局部表面的「法線方向」向外推進，在垂直高度投影上產生幾何展開項 (λ/2)(∇h)²——無論斜面左傾或右傾，斜率越大推進越快。1986 年 Kardar、Parisi 與 Zhang 證明此非線性方程滿足伽利略傾斜不變性（α + z = 2），結合一維漲落–耗散關係精確得出 α = 1/2、z = 3/2，並將生長指數推高至 β = 1/3。",
+      "anchorSentenceId": "sent-0c0a3e85"
+    },
+    {
+      "id": "kp-kpz-takeuchi-liquid-crystal",
+      "label": "Takeuchi–Sano 液晶亂流實驗與非高斯 Tracy–Widom 分布",
+      "suggestedQuestion": "實驗物理學家是用什麼方法，在實驗室裡毫無爭議地驗證 t^(1/3) 普適律的？",
+      "keywords": [
+        "液晶電對流亂流",
+        "Takeuchi 與 Sano",
+        "Tracy-Widom 分布",
+        "非高斯漲落"
+      ],
+      "plainExplanation": "2010 年 Takeuchi 與 Sano 利用向列型液晶薄膜的電對流亂流（DSM2 亂流液滴吞噬 DSM1 亂流區），在幾十分鐘內累積數千次乾淨、無記憶雜訊的擴張邊界影像。他們不僅精確測出 β = 1/3 與 α = 1/2，更驗證圓形擴張介面的無因次高度漲落完全吻合隨機矩陣理論預言的 GUE Tracy–Widom 非高斯分布。",
+      "anchorSentenceId": "sent-3b51fcd7"
+    },
+    {
+      "id": "kp-kpz-applicability-limits",
+      "label": "標準 KPZ 普適類的適用邊界：淬火雜訊與高維度",
+      "suggestedQuestion": "所有粗糙的生長邊界都一定遵循 t^(1/3) 嗎？什麼情況下 KPZ 理論會失效？",
+      "keywords": [
+        "淬火雜訊",
+        "退火雜訊",
+        "非局域輸運",
+        "高維 KPZ"
+      ],
+      "plainExplanation": "標準 1+1 維 KPZ 要求雜訊隨時間快速翻新（退火白雜訊）且交互作用為局域性。若介質中存在固定不動的障礙物（淬火雜訊，如厚纖維結或岩石孔隙），系統會落入淬火 KPZ 與釘扎相變；若受長程擴散場主導（如枝晶生長）或進入 2+1 維以上高維表面，則標度指數會改變且不再存在一維的精確解析解。",
+      "anchorSentenceId": "sent-c248f0b7"
+    }
+  ]
+}

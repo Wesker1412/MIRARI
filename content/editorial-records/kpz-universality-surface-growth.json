@@ -1,0 +1,121 @@
+{
+  "articleId": "art-kpz-surface-growth",
+  "slug": "kpz-universality-surface-growth",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "mirari-editorial-subagent",
+  "editorialPassDate": "2026-11-22T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kpz-1986-prl",
+        "citation": "Kardar, M., Parisi, G., & Zhang, Y.-C. (1986). \"Dynamic Scaling of Growing Interfaces.\" Physical Review Letters, 56(9), 889–892.",
+        "doi": "10.1103/PhysRevLett.56.889",
+        "peerReviewStatus": "已完成同行評審 (Physical Review Letters 1986 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Mehran Kardar (Massachusetts Institute of Technology)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 PRL 56(9), 889–892 (1986) 核心方程式 ∂_t h = ν∇²h + (λ/2)(∇h)² + η 與 1+1 維精確動態標度指數：透過重正化群與伽利略傾斜不變性導出 α + z = 2，配合穩態漲落–耗散關係確立 1+1 維 KPZ 普適類指數 α = 1/2、z = 3/2、β = α/z = 1/3，明確對比 λ = 0 線性 Edwards–Wilkinson 模型之 β = 1/4 與 z = 2。"
+        },
+        "verifiedClaims": [
+          "非線性隨機偏微分方程 ∂_t h = ν∇²h + (λ/2)(∇h)² + η 描述沿法線側向生長的隨機介面演化",
+          "在 1+1 維下，非線性項 (λ/2)(∇h)² 結合伽利略不變性給出精確標度指數 α = 1/2、β = 1/3、z = 3/2",
+          "相較之下，λ = 0 的線性 Edwards–Wilkinson 普適類雖同樣具有 α = 1/2，但動態演化較慢（z = 2, β = 1/4）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "Family–Vicsek 動態標度律 w(L, t) ~ t^β (t ≪ L^z) 與 w_sat ~ L^α (t ≫ L^z)",
+            "線性隨機擴散方程 (EW 模型) 在 1+1 維可解析得 α = 1/2, β = 1/4, z = 2"
+          ],
+          "empiricalFindings": [
+            "彈道沉積等離散晶格模擬驗證側向黏附確將生長指數推升至 β = 1/3"
+          ],
+          "hypothesesAndModels": [
+            "KPZ 方程假設局域交互作用、小斜率展開與時空無記憶退火高斯白雜訊，高維 (d ≥ 2) 缺乏精確解析閉式解"
+          ]
+        }
+      },
+      {
+        "id": "ref-takeuchi-sano-2010-prl",
+        "citation": "Takeuchi, K. A., & Sano, M. (2010). \"Universal Fluctuations of Growing Interfaces: Evidence in Turbulent Liquid Crystals.\" Physical Review Letters, 104(23), 230601.",
+        "doi": "10.1103/PhysRevLett.104.230601",
+        "peerReviewStatus": "已完成同行評審 (Physical Review Letters 2010 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Kazumasa A. Takeuchi (The University of Tokyo)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 PRL 104(23), 230601 (2010) 實驗驗證：於向列型液晶電對流亂流中追蹤雷射觸發的圓形擴張 DSM2 亂流相邊界（吞噬 DSM1），取得數千個樣本的高統計量測，精確驗證 1+1 維 KPZ 標度指數 β = 1/3 與 α = 1/2，並證實無因次高度漲落吻合隨機矩陣理論之 GUE Tracy–Widom 非高斯分布。"
+        },
+        "verifiedClaims": [
+          "向列型液晶電對流亂流 DSM2/DSM1 擴張邊界在高度統計精準度下符合 1+1 維 KPZ 標度指數 β = 1/3 與 α = 1/2",
+          "圓形擴張亂流介面的無因次高度漲落超越高斯分布，精確吻合 GUE Tracy–Widom 普適分布"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "隨機矩陣理論針對 1+1 維 KPZ 生長模型預言依介面曲率幾何區分 GUE（圓形）與 GOE（平直）Tracy–Widom 漲落分布"
+          ],
+          "empiricalFindings": [
+            "Takeuchi & Sano (2010) 利用向列型液晶電對流快速鬆弛特性，首度在真實物理實驗中高精度確立 β = 1/3 與 GUE Tracy–Widom 分布"
+          ],
+          "hypothesesAndModels": [
+            "實際實驗須嚴格控制樣品厚度與電場均勻性，以排除淬火缺陷對退火雜訊假設的污染"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{\\partial h}{\\partial t} = \\nu \\nabla^2 h + \\frac{\\lambda}{2} (\\nabla h)^2 + \\eta(x, t)",
+        "unitConsistency": "左側 ∂h/∂t 因次為 [m/s]；右側表面張力係數 ν [m^2/s] 乘以 ∇²h [m^-1] 得 [m/s]；非線性係數 λ [m/s] 乘以無因次斜率平方 (∇h)² 得 [m/s]；雜訊項 η 因次為 [m/s]，全式因次嚴格一致",
+        "verified": true
+      },
+      {
+        "formula": "w(L, t) = \\sqrt{ \\frac{1}{L} \\int_0^L \\left[ h(x, t) - \\bar{h}(t) \\right]^2 \\, dx }",
+        "unitConsistency": "高度差 (h - h̄) 具長度因次 [m]，對 x 積分後除以系統尺度 L [m] 取平方根，介面寬度 w(L, t) 因次為 [m]",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "1+1 維週期性邊界離散晶格隨機演化：Family 表面弛豫模型（對應線性 EW 普適類 λ = 0, β = 1/4）與彈道側向黏附沉積模型（對應非線性 KPZ 普適類 λ ≠ 0, β = 1/3）",
+      "numericalMethod": "每組模型同步演化 M = 10 個獨立隨機實現之 L ∈ [128, 512] 一維格點系綜，計算平均均方根寬度 w(t)，於雙對數座標系（t ≥ 6 sweeps）執行最小平方法線性迴歸即時擬合生長指數 β",
+      "dynamicBehaviorVerified": "EW 系綜實測斜率穩定收斂於 β_EW ≈ 0.25，KPZ 系綜實測斜率穩定收斂於 β_KPZ ≈ 0.33；調整混合測試線側向黏附權重 λ_eff ∈ [0, 1] 時斜率在 0.25 至 0.33 間平滑過渡，調小 L 時晚期進入 w_sat ~ L^(1/2) 飽和平台",
+      "modelAssumptionsAndLimits": "明確標示為一維週期邊界離散格點系綜模型（10 樣本平均），用以揭示漸近時間區間 t ≪ L^z 的動態標度指數差異；極早期存在離散晶格交叉效應，且不包含淬火雜訊或高維 (2+1D) 幾何"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "跨領域鋸齒前沿的共同疑問 -> 介面寬度與動態標度普適類 -> 線性 EW (t^1/4) 與非線性 KPZ (t^1/3) 之法線生長數學轉折 -> KpzSurfaceGrowthSimulator 雙對數即時擬合驗證 -> Takeuchi–Sano 液晶亂流實驗與 Tracy–Widom 分布 -> 淬火雜訊與高維適用邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "普適類 (Universality Class)",
+        "intuitiveExplanation": "就像不同材質蓋出的橋樑在相同幾何下遵循共同力學比例，微觀完全無關的非平衡系統在宏觀尺度下也會遺忘細節，共享同一組冪律標度指數"
+      },
+      {
+        "term": "彈道側向生長與 (∇h)² 項",
+        "intuitiveExplanation": "粒子或火舌不只垂直往上堆疊，而是沿著局部斜坡的法線方向向外側向黏附推進，使傾斜處長得比平地更快"
+      },
+      {
+        "term": "伽利略不變性 (Galilean Invariance)",
+        "intuitiveExplanation": "將整個生長介面稍微傾斜一個小角度並轉換移動參考系後，KPZ 演化方程的形式依然保持不變，此對稱性直接鎖死指數關係 α + z = 2"
+      },
+      {
+        "term": "崔西–維登分布 (Tracy–Widom Distribution)",
+        "intuitiveExplanation": "源自隨機矩陣理論的非對稱機率分布，取代了傳統鐘形高斯分布，精準描述 KPZ 介面高度漲落的偏態統計特徵"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "燃燒紙緣、細菌菌落擴張與液晶電對流亂流分屬截然不同的物理與生物系統，為何它們的生長邊界粗糙度寬度都遵循同一個 t^(1/3) 冪律？",
+    "interactiveRole": "KpzSurfaceGrowthSimulator 將抽象的 SPDE 標度指數量化為左右並列的即時剖面演化與雙對數斜率擬合圖，讓讀者直接觀測 λ = 0 與 λ ≠ 0 如何分裂出 1/4 與 1/3 兩條斜率分岔線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "清楚區分 Takeuchi & Sano (2010 PRL 104, 230601) 在圓形擴張 DSM2 液晶亂流液滴中測得 GUE Tracy–Widom 分布之實證，避免混淆後續平直介面幾何 (GOE)",
+    "明確辨析 KPZ 與 EW 在空間粗糙化指數 α = 1/2 上相同，但動態時間指數分別為 z = 3/2 與 z = 2、生長指數分別為 β = 1/3 與 β = 1/4",
+    "補充淬火雜訊 (qKPZ)、長程非局域輸運 (DLA) 與 2+1 維系統對標準 1+1 維 KPZ 標度的適用邊界"
+  ],
+  "unconfirmedLimits": [
+    "在實際生物菌落擴張與森林／紙張燃燒實驗中，細胞趨化性、養分耗竭或纖維淬火不均勻性常導致系統偏離純退火 KPZ 普適類",
+    "高維空間 (d ≥ 2+1 維) KPZ 方程至今缺乏如同 1+1 維一般的精確解析閉式解，多仰賴數值重正化群與格點模擬估算"
+  ]
+}
