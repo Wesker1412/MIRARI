@@ -1,0 +1,76 @@
+{
+  "articleId": "art-michaelis-menten-hill",
+  "slug": "michaelis-menten-allosteric-kinetics",
+  "title": "雙曲線與 S 型閥門：從米氏酶動力學到血紅蛋白的希爾協同效應",
+  "knowledgePoints": [
+    {
+      "id": "kp-mm-initial-velocity-1913",
+      "label": "1913 年初速度外推與 pH 控制突破",
+      "suggestedQuestion": "為什麼 1913 年 Michaelis 與 Menten 能在沒有現代儀器的年代精準測出酶飽和曲線？",
+      "keywords": [
+        "Michaelis-Menten",
+        "初速度",
+        "pH 緩衝",
+        "蔗糖轉化酶",
+        "Johnson Goody 2011"
+      ],
+      "plainExplanation": "在 1913 年研究酵母轉化酶水解蔗糖時，Michaelis 與 Menten 利用醋酸緩衝液固定酸鹼值，並藉由旋光計只擷取反應最早期、產物尚未累積抑制與酶尚未失活前的「初速度」，成功消除了前人數據混亂的系統誤差。",
+      "anchorSentenceId": "sent-42f691ec"
+    },
+    {
+      "id": "kp-mm-qssa-vs-equilibrium",
+      "label": "擬穩態常數 Km 與解離常數 Ks 的本質差異",
+      "suggestedQuestion": "米氏常數 Km 等於酶與受質的解離常數 Ks 嗎？什麼時候兩者才會相等？",
+      "keywords": [
+        "Briggs-Haldane",
+        "擬穩態近似",
+        "Km",
+        "Ks",
+        "kcat"
+      ],
+      "plainExplanation": "在 Briggs–Haldane 擬穩態近似下，米氏常數 Km 等於 (k₋₁ + k_cat) / k₁，比熱力學解離常數 Ks = k₋₁ / k₁ 多出了一個催化偏移項 k_cat / k₁。只有當催化分解遠慢於受質解離（k_cat ≪ k₋₁）時，Km 才近似等於 Ks；但無論何種情況，[S] = Km 永遠對應半最大反應速率。",
+      "anchorSentenceId": "sent-6b36bb49"
+    },
+    {
+      "id": "kp-hill-myoglobin-trap",
+      "label": "肌紅蛋白單體雙曲線的生理輸氧困境",
+      "suggestedQuestion": "既然肌紅蛋白親和力這麼強，為什麼血液不直接用肌紅蛋白來運送氧氣？",
+      "keywords": [
+        "肌紅蛋白",
+        "雙曲線結合",
+        "P50",
+        "肺泡氧分壓",
+        "運動肌肉"
+      ],
+      "plainExplanation": "肌紅蛋白（n_H = 1, P50 ≈ 2.8 mmHg）遵守雙曲線結合律，在肺泡 100 mmHg 雖可達 97.3% 飽和，但在 20 mmHg 的運動肌肉中仍緊抓高達 87.7% 的氧氣，淨釋氧量不到 10%。即使把單體的 P50 調弱到 26 mmHg，在肺泡也只能裝載 79.4%、肌肉殘留 43.5%，僅能運送約 35.9% 的氧氣。",
+      "anchorSentenceId": "sent-a35c29d9"
+    },
+    {
+      "id": "kp-hill-hemoglobin-valve",
+      "label": "血紅蛋白 S 型協同閥門的高效釋氧奇蹟",
+      "suggestedQuestion": "希爾協同係數 n_H ≈ 2.8 如何讓血紅蛋白的輸氧效率比單體載體翻倍？",
+      "keywords": [
+        "希爾方程式",
+        "協同效應",
+        "血紅蛋白",
+        "S型曲線",
+        "淨釋氧率"
+      ],
+      "plainExplanation": "血紅蛋白四聚體（n_H ≈ 2.8, P50 ≈ 26 mmHg）透過亞基間的正協同效應將結合曲線扭轉為陡峭的 S 型閥門：在 100 mmHg 肺泡處飽和度高達 97.7%，抵達 20 mmHg 運動肌肉時一口氣跌至 32.5%，單趟循環即可卸下約 65.3% 所攜帶的氧氣，幾乎是同 P50 非協同載體（約 35.9%）的兩倍。",
+      "anchorSentenceId": "sent-00c807fb"
+    },
+    {
+      "id": "kp-hill-coefficient-meaning",
+      "label": "希爾係數 nH 的真實物理意義",
+      "suggestedQuestion": "血紅蛋白有 4 個血紅素位點，為什麼測出來的希爾係數 nH 是 2.8 而不是 4？",
+      "keywords": [
+        "表觀協同指數",
+        "四聚體",
+        "異位調控",
+        "Hill 1910"
+      ],
+      "plainExplanation": "Hill 在 1910 年最初曾假設 n 個分子聚集同步結合，但現代晶體結構證實血紅蛋白的 4 個位點是逐一依序結合氧分子、存在多種部分飽和中間態，因此表觀希爾係數 n_H ≈ 2.8 小於總位點數 4，反映的是位點間異位耦合的強度，而非單純的亞基個數。",
+      "anchorSentenceId": "sent-042345e1"
+    }
+  ]
+}

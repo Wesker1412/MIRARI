@@ -1,0 +1,77 @@
+{
+  "articleId": "art-jwst-jades-gs-z14",
+  "slug": "jwst-jades-gs-z14-early-galaxy",
+  "title": "宇宙僅 2.9 億歲時的明亮星系：JWST 光譜確認 JADES-GS-z14-0 與 ALMA 的紅移校準",
+  "knowledgePoints": [
+    {
+      "id": "kp-jades-z14-spectroscopic-confirmation",
+      "label": "JADES-GS-z14-0 與 z14-1 的近紅外光譜確認",
+      "suggestedQuestion": "為什麼過去常有「極高紅移候選星系」事後被推翻，而 2024 年《Nature》這兩座 z≈14 星系能被正式確認？",
+      "keywords": [
+        "JWST",
+        "NIRSpec",
+        "JADES-GS-z14-0",
+        "JADES-GS-z14-1",
+        "光譜紅移"
+      ],
+      "plainExplanation": "早期許多候選星系僅靠少數濾光片的亮度差（測光紅移）推算，容易與低紅移富含塵埃或強發射線星系混淆。Carniani 等人（2024）改用 JWST NIRSpec 取得連續光譜，直接捕捉到銳利的萊曼斷裂特徵，確認 JADES-GS-z14-0（初測 z = 14.32）與 JADES-GS-z14-1（z = 13.90）確實發光於大霹靂後不到三億年。",
+      "anchorSentenceId": "sent-26aeb11f"
+    },
+    {
+      "id": "kp-jades-z14-extended-stellar-light",
+      "label": "260 秒差距延伸恆星盤面排除純黑洞點源",
+      "suggestedQuestion": "JADES-GS-z14-0 在宇宙只有兩億多歲時就這麼亮，會不會其實只是超大質量黑洞吸積發出的光？",
+      "keywords": [
+        "半光半徑",
+        "260 pc",
+        "M_UV = -20.81",
+        "恆星質量",
+        "AGN 排除"
+      ],
+      "plainExplanation": "若是中心超大質量黑洞（類星體／AGN）主導亮度，影像上應呈現無法分辨寬度的點狀光源。但 JWST 高解析影像顯示 JADES-GS-z14-0 的紫外半光半徑達約 260 秒差距（pc），是一個空間延伸的真實星系系統，其紫外絕對星等達 -20.81、恆星總質量約為 10^8 至 10^9 倍太陽質量。",
+      "anchorSentenceId": "sent-1bfd4317"
+    },
+    {
+      "id": "kp-cosmological-redshift-age-integral",
+      "label": "宇宙學紅移與平坦 ΛCDM 年齡積分",
+      "suggestedQuestion": "天文學家是如何從光譜測到的紅移數值 z ≈ 14.18，精確推算出當時宇宙只有約 2.9 億歲的？",
+      "keywords": [
+        "宇宙學紅移",
+        "ΛCDM 模型",
+        "弗里德曼積分",
+        "290 Myr",
+        "空間膨脹"
+      ],
+      "plainExplanation": "空間膨脹會把靜止波長按 (1+z) 倍拉長、頻率按 1/(1+z) 壓縮。測出 z 後，代入 Planck 測定的平坦 ΛCDM 基準參數（H0、Ωm、ΩΛ），對膨脹速率倒數從 z 積分到無窮大，即可求得光線出發時的宇宙年齡約 291 百萬年（僅佔現今宇宙年齡約 2%）。",
+      "anchorSentenceId": "sent-579ec55d"
+    },
+    {
+      "id": "kp-gunn-peterson-and-dla-wing",
+      "label": "Gunn–Peterson 槽與 DLA 阻尼翼造成 0.14 紅移偏移",
+      "suggestedQuestion": "同樣是觀測 JADES-GS-z14-0，為什麼 JWST NIRSpec 測得 z ≈ 14.32，而 ALMA 卻定在 z ≈ 14.18？",
+      "keywords": [
+        "Gunn-Peterson 槽",
+        "阻尼萊曼-α",
+        "DLA 阻尼翼",
+        "表觀紅移",
+        "中性氫柱密度"
+      ],
+      "plainExplanation": "中性星系際介質會在 121.57 nm×(1+z) 以下形成幾乎完全吸光的 Gunn–Peterson 斷崖；但若星系周圍同時存在極高柱密度的中性氫氣雲，阻尼萊曼-α（DLA）的洛倫茲線翼會向長波方向暈開，把原本垂直的斷裂邊緣軟化成向右的斜坡，使半高判讀點偏移至 z ≈ 14.32。",
+      "anchorSentenceId": "sent-4b857795"
+    },
+    {
+      "id": "kp-alma-oiii-88um-enrichment",
+      "label": "ALMA [O III] 88 μm 譜線定錨與早期氧元素富集",
+      "suggestedQuestion": "ALMA 偵測到遠紅外 [O III] 88 μm 發射線除了校準紅移，還揭示了早期星系化學演化的什麼秘密？",
+      "keywords": [
+        "ALMA",
+        "[O III] 88 μm",
+        "223.5 GHz",
+        "金屬豐度",
+        "化學演化"
+      ],
+      "plainExplanation": "Schouws 等人（2025）利用 ALMA 在約 223.5 GHz 處測得靜止頻率為 3393.0 GHz 的遠紅外 [O III] 88 μm 窄譜線，由於不受氫阻尼翼干擾而將系統紅移精準釘在 z ≈ 14.1793–14.1796；同時也證實大霹靂後不到 3 億年，該星系內部已累積超過太陽豐度十分之一（> 0.1 Z_⊙）的氧元素。",
+      "anchorSentenceId": "sent-fb40de1b"
+    }
+  ]
+}

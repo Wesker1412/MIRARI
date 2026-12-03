@@ -96,6 +96,9 @@ import { FputRecurrenceSimulator } from '../article/FputRecurrenceSimulator';
 import { InnerCoreRotationSimulator } from '../article/InnerCoreRotationSimulator';
 import { LagrangePointsOrbitSimulator } from '../article/LagrangePointsOrbitSimulator';
 import { LotkaVolterraPhaseSimulator } from '../article/LotkaVolterraPhaseSimulator';
+import { LymanBreakRedshiftSimulator } from '../article/LymanBreakRedshiftSimulator';
+import { IsingPhaseTransitionSimulator } from '../article/IsingPhaseTransitionSimulator';
+import { EnzymeHillKineticsSimulator } from '../article/EnzymeHillKineticsSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1293,6 +1296,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['洛特卡－沃爾泰拉方程式', '沃爾泰拉捕獲原理', '相平面零生長線', 'Rosenzweig–MacArthur 模型', '富集悖論與霍普夫分岔'],
     component: LotkaVolterraPhaseSimulator,
+  },
+  LymanBreakRedshiftSimulator: {
+    id: 'LymanBreakRedshiftSimulator',
+    nameZh: 'JWST JADES-GS-z14-0 萊曼斷裂與 ALMA 遠紅外線紅移校準模擬器',
+    descriptionZh: '重現中性氫 Gunn–Peterson 截斷與阻尼萊曼-α (DLA) 線翼對近紅外斷裂邊緣的軟化偏移，並結合 ALMA [O III] 88 μm 頻率反推系統真實紅移與平坦 ΛCDM 宇宙年齡。',
+    parameters: [],
+    keyConcepts: ['萊曼斷裂星系', '阻尼萊曼-α 線翼 (DLA)', 'ALMA [O III] 88 μm', '宇宙年齡積分 t(z)', 'JADES-GS-z14-0'],
+    component: LymanBreakRedshiftSimulator,
+  },
+  IsingPhaseTransitionSimulator: {
+    id: 'IsingPhaseTransitionSimulator',
+    nameZh: '二維伊辛模型紅黑棋盤 Metropolis 蒙地卡羅與昂薩格臨界相變模擬器',
+    descriptionZh: '即時演化 48×48 二維晶格與一維環對照組之自旋疇壁，繪製磁化強度與昂薩格精確臨界解 Tc ≈ 2.2692、對數比熱發散與無尺度分形叢集。',
+    parameters: [],
+    keyConcepts: ['伊辛模型 (1D vs 2D)', '昂薩格精確臨界溫度 Tc', 'Metropolis 蒙地卡羅', '關聯長度與分形領域', '對稱破缺與普適性'],
+    component: IsingPhaseTransitionSimulator,
+  },
+  EnzymeHillKineticsSimulator: {
+    id: 'EnzymeHillKineticsSimulator',
+    nameZh: '米氏酶反應質量作用 RK4 積分與血紅蛋白希爾協同運輸模擬器',
+    descriptionZh: '同步求解酶催化前穩態瞬態與 Briggs–Haldane 擬穩態速率曲線，並對比肌紅蛋白雙曲線儲氧與血紅蛋白希爾協同 S 型閥門在肺泡－肌肉氧分壓下的淨釋氧效率。',
+    parameters: [],
+    keyConcepts: ['米氏常數 Km', 'Briggs–Haldane 擬穩態近似', '希爾協同係數 nH', '雙曲線 vs S 型結合曲線', '生理氧氣卸載閥門'],
+    component: EnzymeHillKineticsSimulator,
   },
 };
 

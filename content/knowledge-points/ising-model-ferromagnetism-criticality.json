@@ -1,0 +1,72 @@
+{
+  "articleId": "art-ising-2d-criticality",
+  "slug": "ising-model-ferromagnetism-criticality",
+  "title": "伊辛模型與昂薩格臨界點：為何一維磁鐵註定崩潰，二維晶格卻在臨界溫度湧現分形奇蹟？",
+  "knowledgePoints": [
+    {
+      "id": "kp-ising-hamiltonian-microscopic-spin",
+      "label": "伊辛模型的極簡二元自旋哈密頓量",
+      "suggestedQuestion": "伊辛模型如何把複雜的鐵磁晶體簡化成只看最近鄰居的數學規則？",
+      "keywords": [
+        "伊辛模型",
+        "最近鄰耦合",
+        "哈密頓量",
+        "Wilhelm Lenz"
+      ],
+      "plainExplanation": "由威廉·楞次提出、恩斯特·伊辛著手求解的模型將晶格上的每個原子磁矩簡化為只能朝上 (+1) 或朝下 (-1) 的二元自旋，透過交換常數 J 偏好與緊鄰同向排列，並與溫度引發的熱翻轉及外磁場 h 展開競爭。",
+      "anchorSentenceId": "sent-5582671a"
+    },
+    {
+      "id": "kp-ising-1d-no-phase-transition",
+      "label": "一維伊辛鏈在有限溫度註定崩潰的疇壁自由能論證",
+      "suggestedQuestion": "為什麼一維自旋鏈在任何高於絕對零度的溫度下都無法保持永久磁性？",
+      "keywords": [
+        "一維伊辛鏈",
+        "疇壁",
+        "構型熵",
+        "Ernst Ising 1925"
+      ],
+      "plainExplanation": "在一維鏈上切出一道反轉磁疇邊界（疇壁）只需要付出固定的有限能量 ΔE = 2J，但這道疇壁卻有 N 個位置可安放，帶來隨系統尺寸發散的熵收益 k_B ln N；當鏈長趨於無窮大時，自由能 ΔF = 2J - k_B T ln N 對任何 T > 0 皆為負值，長程序必被熱漲落撕碎。",
+      "anchorSentenceId": "sent-e764a379"
+    },
+    {
+      "id": "kp-onsager-2d-exact-tc",
+      "label": "1944 年昂薩格二維精確解與臨界溫度 Tc",
+      "suggestedQuestion": "為什麼從一維跨入二維平面後就能出現真正的相變，且昂薩格算出來的精確臨界溫度是多少？",
+      "keywords": [
+        "Lars Onsager",
+        "昂薩格臨界溫度",
+        "對數發散比熱",
+        "二維方晶格"
+      ],
+      "plainExplanation": "在二維晶格中翻轉一塊磁疇島嶼必須圍出與周長 L 成正比的封閉邊界（ΔE = 2JL），與迴圈熵展開等量級競爭。Lars Onsager 於 1944 年精確解出零外場二維方晶格自由能，證明在 k_B Tc / J = 2 / ln(1 + √2) ≈ 2.2692 存在尖銳二階連續相變，且比熱呈對數發散。",
+      "anchorSentenceId": "sent-9d4439e0"
+    },
+    {
+      "id": "kp-onsager-fractal-correlation-divergence",
+      "label": "臨界指數 β = 1/8 與 Tc 處的無尺度分形領域",
+      "suggestedQuestion": "當系統剛好處於昂薩格臨界溫度 Tc 時，晶格上的自旋排列會呈現什麼樣的特殊幾何結構？",
+      "keywords": [
+        "臨界指數 β=1/8",
+        "關聯長度發散",
+        "分形領域",
+        "自發磁化"
+      ],
+      "plainExplanation": "低於 Tc 時二維精確自發磁化強度遵守 M(T) = [1 - sinh^(-4)(2J / k_B T)]^(1/8)，以非平均場的臨界指數 β = 1/8 歸零；當 T 逼近 Tc 時自旋關聯長度 ξ 發散至無窮大，使晶格同時湧現橫跨單格點到全尺寸的無尺度分形磁疇叢集。",
+      "anchorSentenceId": "sent-4fa41191"
+    },
+    {
+      "id": "kp-ising-universality-renormalization",
+      "label": "臨界現象的普適性：只由維度與對稱性決定",
+      "suggestedQuestion": "為什麼一個極簡磁鐵格子模型的臨界指數，竟然跟高壓氣液臨界點等毫不相干的系統完全一致？",
+      "keywords": [
+        "普適性",
+        "重整化群",
+        "序參量對稱性",
+        "空間維度"
+      ],
+      "plainExplanation": "臨界點處關聯長度 ξ 遠大於微觀粒子間距，系統會「忘記」原子種類與鍵結細節；決定臨界指數的只剩下空間維度與序參量對稱性，這使二維伊辛模型與眾多看似無關的物理化學系統共享同一套普適標度律。",
+      "anchorSentenceId": "sent-c464b663"
+    }
+  ]
+}

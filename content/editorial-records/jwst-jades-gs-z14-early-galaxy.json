@@ -1,0 +1,127 @@
+{
+  "articleId": "art-jwst-jades-gs-z14",
+  "slug": "jwst-jades-gs-z14-early-galaxy",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "mirari-editorial-author",
+  "editorialPassDate": "2026-12-03T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-carniani-2024-nature",
+        "citation": "Carniani, S., Hainline, K., D'Eugenio, F., Eisenstein, D. J., et al. (2024). \"Spectroscopic confirmation of two luminous galaxies at a redshift of 14.\" Nature, 633, 318–322.",
+        "doi": "10.1038/s41586-024-07860-9",
+        "peerReviewStatus": "已完成同行評審 (Nature Vol. 633, 2024 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Carniani, S.",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature 633, 318–322 (2024), DOI: 10.1038/s41586-024-07860-9：JWST NIRSpec 光譜確認 JADES 巡天中之 JADES-GS-z14-0（表觀萊曼斷裂紅移 z = 14.32 +0.08/-0.20）與 JADES-GS-z14-1（z = 13.90 ± 0.17），對應大霹靂後不到 3 億年（約 290 Myr）；JADES-GS-z14-0 之靜止系紫外絕對星等為 M_UV = -20.81、空間解析半光半徑約 260 pc、恆星質量為 10^8–10^9 M_⊙（log(M_*/M_⊙) ≈ 8.7–8.8）。"
+        },
+        "verifiedClaims": [
+          "JADES-GS-z14-0 與 JADES-GS-z14-1 經 JWST NIRSpec 連續光譜確認處於紅移 z ≈ 14（宇宙年齡 < 300 Myr，約為現今宇宙年齡 2%）",
+          "JADES-GS-z14-0 具有約 260 pc 之空間解析半光半徑與 M_UV = -20.81，排除純點源 AGN 主導，確認為延伸恆星系統且恆星質量約 10^8–10^9 M_⊙"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "宇宙學紅移將靜止系波長按 (1+z) 拉伸並將頻率按 1/(1+z) 壓縮；平坦 ΛCDM 模型下宇宙年齡可由弗里德曼方程式從無窮遠紅移積分至發光紅移 z 求得",
+            "高紅移中性星系際介質於靜止波長 λ_Lyα = 121.57 nm 短波側產生 Gunn–Peterson 消光槽"
+          ],
+          "empiricalFindings": [
+            "JWST NIRSpec 確認 JADES-GS-z14-0 萊曼斷裂初測紅移為 z = 14.32 (+0.08 / -0.20)，JADES-GS-z14-1 為 z = 13.90 ± 0.17",
+            "JADES-GS-z14-0 具備 M_UV = -20.81、~260 pc 半光半徑與 log(M_*/M_⊙) ≈ 8.7–8.8"
+          ],
+          "hypothesesAndModels": [
+            "解釋 z ≈ 14 明亮大質量星系高數密度之物理機制（如爆發性恆星形成、高初始質量函數偏向大質量端或低塵埃消光）仍在積極驗證中"
+          ]
+        }
+      },
+      {
+        "id": "ref-schouws-2025-apj",
+        "citation": "Schouws, S., Bouwens, R. J., Ormerod, K., Smit, R., et al. (2025). \"Detection of [O III] 88 μm in JADES-GS-z14-0 at z = 14.1793.\" The Astrophysical Journal.",
+        "doi": "10.3847/1538-4357/adbf1b",
+        "peerReviewStatus": "已完成同行評審 (The Astrophysical Journal, 2025 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Schouws, S.",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 ApJ (2025), DOI: 10.3847/1538-4357/adbf1b：ALMA 探測到 JADES-GS-z14-0 之遠紅外 [O III] 88 μm 譜線（靜止波長 88.36 μm、靜止頻率約 3393.0 GHz，觀測頻率約 223.5 GHz），將真實系統紅移精準鎖定至 z ≈ 14.1793–14.1796，證明大霹靂後約 290 Myr 已具備 > 0.1 Z_⊙ 的顯著氧元素富集，並說明阻尼萊曼-α（DLA）中性氫阻尼翼導致 NIRSpec 萊曼斷裂表觀邊緣紅移至 z ≈ 14.32。"
+        },
+        "verifiedClaims": [
+          "ALMA [O III] 88 μm（ν_rest ≈ 3393.0 GHz）探測將 JADES-GS-z14-0 之系統紅移定錨於 z ≈ 14.1793–14.1796",
+          "該星系在宇宙年齡 ~290 Myr 時已呈現超過 0.1 倍太陽金屬豐度的氧元素化學富集",
+          "高柱密度中性氫形成之 DLA 阻尼翼使 NIRSpec 萊曼斷裂邊緣軟化並產生表觀紅移偏移（z_sys ≈ 14.18 → z_app ≈ 14.32）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "[O III] 88.36 μm 精細結構遠紅外發射線不受中性氫阻尼翼與強塵埃消光影響，能直接給出星系電離氣體系統紅移"
+          ],
+          "empiricalFindings": [
+            "ALMA 於 ~223.5 GHz 偵測到 [O III] 88 μm 發射線，精確修訂系統紅移至 z ≈ 14.1793–14.1796 並揭示 > 0.1 Z_⊙ 氧金屬豐度"
+          ],
+          "hypothesesAndModels": [
+            "將單一均勻柱密度 N_HI 之洛倫茲 DLA 線翼模型套用於全星系積分紫外連續譜，屬空間平均近似"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\lambda_{\\text{obs}} = (1 + z)\\,\\lambda_{\\text{rest}}, \\qquad \\nu_{\\text{obs}} = \\frac{\\nu_{\\text{rest}}}{1 + z}",
+        "unitConsistency": "波長 λ 單位皆為 μm（或 nm），頻率 ν 單位皆為 GHz（或 Hz），紅移因子 (1+z) 為無因次量",
+        "verified": true
+      },
+      {
+        "formula": "t(z) = \\frac{1}{H_0} \\int_z^{\\infty} \\frac{dz'}{(1 + z')\\sqrt{\\Omega_m (1 + z')^3 + \\Omega_\\Lambda}}",
+        "unitConsistency": "1/H_0 換算為百萬年 [Myr]（約 14507.35 Myr），積分項與密度參數 Ω_m、Ω_Λ 皆為無因次量，輸出時間 t(z) 單位為 Myr",
+        "verified": true
+      },
+      {
+        "formula": "\\tau_{\\text{tot}}(\\lambda_{\\text{obs}}) = \\tau_{\\text{IGM}}(\\lambda_{\\text{obs}}) + N_{\\text{HI}}\\,\\sigma_\\alpha\\!\\left(\\frac{\\lambda_{\\text{obs}}}{1+z}\\right)",
+        "unitConsistency": "中性氫柱密度 N_HI 單位為 cm⁻²，萊曼-α 吸收截面 σ_α 單位為 cm²，乘積為無因次光學深度 τ_tot",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "結合平坦 ΛCDM 宇宙年齡積分（H_0 = 67.4 km/s/Mpc, Ω_m = 0.315, Ω_Λ = 0.685）、冪律靜止系紫外連續譜 F_λ ∝ λ_rest^β_UV、中性 IGM Gunn–Peterson 消光槽、洛倫茲 DLA 阻尼翼截面 σ_α(Δν) 與遠紅外 [O III] 88 μm 紅移頻率 ν_obs = 3393.0/(1+z) GHz",
+      "numericalMethod": "以變數變換 u = 1/√(1+z') 之 400 步 Simpson 數值積分求解精確 ΛCDM 宇宙年齡，並以二分法追蹤透射率 exp(-τ_tot) = 0.5 決定 DLA 偏移後之表觀斷裂紅移 z_app，同步於三面板 Canvas 繪製全波段光譜、邊緣放大圖與 ALMA 頻譜",
+      "dynamicBehaviorVerified": "在 JADES-GS-z14-0 預設（z_sys=14.18, log N_HI=21.32）下輸出 t(z)≈291.3 Myr、λ_break≈1.846 μm、ν_OIII≈223.52 GHz 與 z_app≈14.32；切換至純 IGM 無 DLA 對照（log N_HI=18.5）時邊緣恢復垂直且 z_app=14.18；拖動 z_sys 與 log N_HI 滑桿立即重繪畫布並更新四張讀數卡片",
+      "modelAssumptionsAndLimits": "明確聲明採用均勻平坦 ΛCDM 參數與單一冪律連續譜疊加洛倫茲 DLA 阻尼翼近似，未納入 NIRSpec PRISM 波長相依儀器譜線擴展函數（LSF）、雙光子連續譜與其他星雲發射線疊加"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "哈伯時代測光紅移限制 -> 2024 JWST NIRSpec 確認 z=14 兩座星系與 260 pc 延伸結構 -> 彈力帶類比宇宙膨脹紅移與 ΛCDM 年齡積分 -> Gunn–Peterson 槽與 DLA 阻尼翼為何讓 z=14.18 看起來像 14.32 -> 2025 ALMA [O III] 88 μm 定錨與互動光譜模擬驗證 -> 區分已確立觀測與理論模型開放謎題",
+    "technicalTermsDemystified": [
+      {
+        "term": "萊曼斷裂 (Lyman-break)",
+        "intuitiveExplanation": "早期宇宙充斥中性氫，會把比 121.57 奈米更短的紫外光子整片吃光，使星系光譜在 (1+z)×121.57 奈米處像斷崖般垂直歸零"
+      },
+      {
+        "term": "阻尼萊曼-α 翼 (DLA Damping Wing)",
+        "intuitiveExplanation": "當星系周圍包覆極高密度的中性氫氣雲時，原子共振吸收不再只卡在單一波長，而是向長波側暈開一條緩坡，使斷崖看起來被往右推高約 0.14 個紅移"
+      },
+      {
+        "term": "[O III] 88 μm 遠紅外發射線",
+        "intuitiveExplanation": "雙電離氧離子發出的遠紅外窄譜線，不被氫原子阻尼翼或塵埃遮蔽，從 3393 GHz 被紅移到 223.5 GHz 後成為定錨系統紅移的鐵證"
+      },
+      {
+        "term": "半光半徑 (Half-light Radius)",
+        "intuitiveExplanation": "包住星系總亮度一半的圓盤半徑；測得約 260 秒差距證明光線來自整片恆星盤面，而非單一超大質量黑洞點源"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼 JWST 在宇宙不到三億歲時測得 z=14.32 的星系萊曼斷裂，ALMA 卻用遠紅外氧譜線將真實系統紅移修正為 14.1793？",
+    "interactiveRole": "LymanBreakRedshiftSimulator 將近紅外 NIRSpec 連續譜截斷、DLA 阻尼翼放大斜坡、ALMA [O III] 88 μm 毫米波譜線與 ΛCDM 宇宙年齡積分整合為單一即時光譜儀表板，讓讀者親手重現 z=14.18 到表觀 14.32 的輻射轉移機制"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "嚴格依據 Carniani et al. (2024) Nature 633, 318–322 與 Schouws et al. (2025) ApJ 原始論文數值，清楚區分 NIRSpec 初測紅移 (z=14.32 +0.08/-0.20) 與 ALMA [O III] 精準系統紅移 (z≈14.1793–14.1796)",
+    "明確說明 JADES-GS-z14-0 擁有 ~260 pc 空間解析半光半徑與 M_UV = -20.81，避免讀者誤以為是未解析類星體（AGN）點源",
+    "修正文中繁體中文用字細節（干擾）並以數值驗證所有 KaTeX 公式與 ΛCDM 年齡積分（291.3 Myr 對應約 2% 現今宇宙年齡）"
+  ],
+  "unconfirmedLimits": [
+    "為何宇宙大霹靂後不到三億年即能形成大量 M_UV ≈ -21 等級明亮且金屬豐度 > 0.1 Z_⊙ 的星系，其背後究竟由爆發性恆星形成、偏向大質量之初始質量函數抑或低塵埃消光主導，仍待更多高紅移統計樣本定論",
+    "本互動模擬器之光譜傳輸採單一冪律連續譜與空間均勻 DLA 柱密度近似，未包含真實非均勻氣體覆蓋率及 NIRSpec PRISM 波長相依解析度卷積"
+  ]
+}

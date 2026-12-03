@@ -1,0 +1,130 @@
+{
+  "articleId": "art-ising-2d-criticality",
+  "slug": "ising-model-ferromagnetism-criticality",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "claude-sonnet-mirari-author",
+  "editorialPassDate": "2026-12-03T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-onsager-1944-pr",
+        "citation": "Onsager, L. (1944). \"Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition.\" Physical Review, 65(3–4), 117–149.",
+        "doi": "10.1103/PhysRev.65.117",
+        "peerReviewStatus": "已完成同行評審之歷史經典原著論文 (Physical Review, Vol. 65, Issues 3–4, pp. 117–149, 1944)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Lars Onsager (Sterling Chemistry Laboratory, Yale University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Physical Review 65(3–4), 117–149 (1944), DOI: 10.1103/PhysRev.65.117：Onsager 以轉移矩陣代數方法求解零外場二維正方伊辛晶格之精確自由能，確立臨界溫度 k_B Tc / J = 2 / ln(1 + √2) ≈ 2.2691853 與比熱對數發散 C_V ~ -ln|T - Tc|。"
+        },
+        "verifiedClaims": [
+          "零外場二維方晶格伊辛模型在 k_B Tc / J = 2 / ln(1 + √2) ≈ 2.2691853 處存在真實二階連續相變",
+          "比熱於臨界點處呈現對數發散 C_V ~ -ln|T - Tc|，偏離平均場近似所預測之有限跳躍",
+          "低於 Tc 之自發磁化強度滿足 M(T) = [1 - sinh^(-4)(2J / k_B T)]^(1/8)（Onsager 於後續會議評論給出公式，並由 C. N. Yang 於 1952 年發表嚴格證明）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "二維零外場方晶格伊辛模型屬於少數具備完全精確解析解的交互作用多體統計力學系統",
+            "於 Tc 處關聯長度 ξ 發散至無窮大，形成具冪次律標度與普適性之無尺度分形磁疇結構（臨界指數 β = 1/8）"
+          ],
+          "empiricalFindings": [
+            "在 48×48 週期晶格 Metropolis 蒙地卡羅模擬中，T = 1.40 測得 |⟨M⟩| ≈ 0.99 貼合 Onsager 曲線，T = 2.27 出現跨尺度分形疇與磁化率 χ 峰值，T = 3.60 則退化為 |⟨M⟩| 趨近零之順磁失序態"
+          ],
+          "hypothesesAndModels": [
+            "伊辛哈密頓量將真實金屬電子軌域與自旋軌道耦合簡化為離散二元格點變數 σ_i ∈ {-1, +1} 與最近鄰純量耦合 J，屬於描述二階臨界普適類之有效格點統計模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-ising-1925-zp",
+        "citation": "Ising, E. (1925). \"Beitrag zur Theorie des Ferromagnetismus.\" Zeitschrift für Physik, 31, 253–258.",
+        "peerReviewStatus": "已完成同行評審之歷史經典原著論文 (Zeitschrift für Physik, Vol. 31, pp. 253–258, 1925)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Ernst Ising (Universität Hamburg，受導師 Wilhelm Lenz 啟發提出模型)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Zeitschrift für Physik 31, 253–258 (1925)：Ernst Ising 解析求解 Wilhelm Lenz 提出之一維最近鄰自旋鏈模型，證明於任何有限溫度 T > 0 下零外場自發磁化強度皆為零，不存在有限溫度相變。"
+        },
+        "verifiedClaims": [
+          "一維最近鄰伊辛自旋鏈在零外場且 T > 0 時不存在自發磁化長程序",
+          "單一疇壁僅耗費有限能量 ΔE = 2J，而疇壁可置於 N 個鍵結上帶來 ΔS = k_B ln N 之發散構型熵，使自由能變化 ΔF = 2J - k_B T ln N 在 N → ∞ 時對任意 T > 0 皆為負值"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "短程交互作用之一維古典自旋鏈因維度下界效應無法在非零溫度維持自發對稱性破缺"
+          ],
+          "empiricalFindings": [
+            "模擬器中 48 條獨立 1D 週期自旋環於 T = 1.40 下迅速分裂為短程交替磁疇，總磁化強度崩落至接近零線，與同溫度下穩固有序的 2D 晶格形成鮮明對照"
+          ],
+          "hypothesesAndModels": [
+            "Ising 於 1925 年原文曾推論更高維度亦無相變，此推論後來被 Peierls 論證（1936）與 Onsager 二維精確解（1944）正式推翻"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "H = -J \\sum_{\\langle i,j \\rangle} \\sigma_i \\sigma_j - h \\sum_{i} \\sigma_i, \\qquad \\sigma_i \\in \\{-1, +1\\}",
+        "unitConsistency": "σ_i 為無因次自旋量子數標籤；J 與外場能量項 h 皆具能量因次（或無因次化為 k_B T / J 與 h / J），使 H 具備一致之能量因次",
+        "verified": true
+      },
+      {
+        "formula": "\\Delta F = 2J - k_B T \\ln N",
+        "unitConsistency": "能量項 2J 與熱能尺度 k_B T（乘以無因次對數 ln N）皆具能量因次，直接決定熱力學極限 N → ∞ 時之自由能符號",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{k_B T_c}{J} = \\frac{2}{\\ln(1 + \\sqrt{2})} \\approx 2.2691853",
+        "unitConsistency": "熱能量 k_B T_c 與交換耦合 J 之比值為純無因次常數，與模擬器滑桿參數 k_B T / J 完全對應",
+        "verified": true
+      },
+      {
+        "formula": "M(T) = \\left[ 1 - \\sinh^{-4}\\left( \\frac{2J}{k_B T} \\right) \\right]^{1/8}",
+        "unitConsistency": "雙曲正弦引數 2J / (k_B T) 為無因次量，輸出之每格點平均磁化強度 M(T) 為介於 0 與 1 間之無因次序參量",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "48×48 週期性邊界方晶格（2D 模式，z=4）與 48 條獨立 48 格點週期環（1D 對照模式，z=2），哈密頓量採 J = 1 無因次單位，控制參數為 T* = k_B T / J ∈ [0.50, 4.50] 與 h* = h / J ∈ [-0.50, +0.50]",
+      "numericalMethod": "紅黑棋盤格（Red-Black Checkerboard）Metropolis 單自旋翻轉蒙地卡羅動力學，嚴格滿足細緻平衡條件；掛載與切換預設時先執行 140–240 次預熱掃描（Pre-warm Sweeps），並以最近 64 筆採樣窗依漲落耗散定理 χ = (N / T*)(⟨m²⟩ - ⟨|m|⟩²) 即時估算磁化率",
+      "dynamicBehaviorVerified": "預熱後於 T = 1.40 (2D) 穩定維持 |⟨M⟩| ≈ 0.99 並貼合 Onsager 曲線；於 T = 2.27 呈現跨尺度分形疇與高磁化率漲落；於 T = 3.60 迅速進入順磁雜訊態；切換至 1D 對照 (T = 1.40) 時磁化強度崩潰趨零，即時對照 1D 與 2D 之維度差異",
+      "modelAssumptionsAndLimits": "明確註記 L = 48 有限尺寸晶格會截斷無窮大關聯長度並使臨界點曲線呈現有限尺寸圓角化，且單自旋翻轉 Metropolis 在 T ≈ Tc 附近存在臨界慢化（Critical Slowing Down）動力學特性"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "鐵磁體居里點集體失憶的宏觀謎題 -> Lenz–Ising 極簡二元自旋哈密頓量 -> 1925 年一維自旋鏈疇壁能量－熵計算與崩潰証明 -> 二維封閉島嶼周長競爭與 1944 年 Onsager 精確 Tc 及 β = 1/8 解 -> 48×48 Metropolis 模擬器實測 2D 分形臨界點與 1D 零相變對照 -> 普適性與重整化群視野",
+    "technicalTermsDemystified": [
+      {
+        "term": "疇壁 (Domain Wall)",
+        "intuitiveExplanation": "把一排原本整齊朝上的自旋從中折半翻轉時，交界處那道唯一「左右鄰居方向相反」的接縫；在一維鏈上切一道縫只需固定能量 2J，卻能換取隨鏈長發散的放置位置自由度"
+      },
+      {
+        "term": "昂薩格臨界溫度 (Onsager Critical Temperature)",
+        "intuitiveExplanation": "二維方晶格自旋在熱混亂與鄰居對齊偏好之間達成精準拔河平衡的轉折溫度 k_B Tc / J ≈ 2.2692，跨過此線磁性即連續歸零"
+      },
+      {
+        "term": "無尺度分形領域 (Scale-Free Fractal Domains)",
+        "intuitiveExplanation": "剛好站在臨界溫度 Tc 時，晶格上不會出現純色或均勻雜點，而是同時出現大到橫跨螢幕、小到單顆格點的套疊磁性島嶼，放大縮小都呈現相似曲折輪廓"
+      },
+      {
+        "term": "普適性 (Universality)",
+        "intuitiveExplanation": "臨界點附近的冪次律指數（如 β = 1/8）只看空間維度與對稱性，不管微觀物質究竟是鐵原子磁矩還是氣液分子，都會展現完全相同的數學規律"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "每個自旋都只看得見身旁的最近鄰居、沒有任何總指揮，為什麼一維磁鐵鏈在任何非零溫度都會被熱漲落撕碎，二維晶格卻能在精確的昂薩格溫度 Tc 同步湧現跨越全晶格的分形相變？",
+    "interactiveRole": "IsingPhaseTransitionSimulator 透過即時 48×48 Metropolis 晶格熱圖與 Onsager 精確相圖雙面板，讓讀者親手見證 T ≈ 2.269 的無尺度分形磁疇，並在完全相同的低溫 T = 1.40 下直接切換 2D 與 1D 環鏈對照組，視覺化驗證維度如何決定相變存亡。"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分 1944 年 Onsager 論文中已證明之自由能、Tc 與對數比熱發散，以及 Onsager 於 1948–1949 會議提出、並由 C. N. Yang 於 1952 年完成嚴格證明之自發磁化指數 β = 1/8 公式，避免時序混淆",
+    "確保低溫有序態 (T = 1.40) 由飽和初態預熱，避免 Metropolis 單翻轉從隨機初態出發時受困於亞穩態條紋疇壁；臨界態 (T = 2.27) 則預熱 240 MCS 以確保即使在 reducedMotion 模式下仍呈現完整分形領域",
+    "嚴格對齊 1D 對照組之每自旋能量定義（z = 2，基態極限 -1.000 J）與 2D 晶格（z = 4，基態極限 -2.000 J），防止鍵結數混淆"
+  ],
+  "unconfirmedLimits": [
+    "模擬器受限於 48×48 有限尺寸晶格，無法直接重現熱力學極限 N → ∞ 下於 Tc 處真正的無窮大尖銳奇異點與 ξ → ∞ 發散",
+    "Metropolis 單自旋翻轉演算法在 T ≈ Tc 處有臨界慢化現象（動態臨界指數 z ≈ 2.17），若需更快跨越臨界關聯時間則需改採 Wolff 或 Swendsen–Wang 叢集演算法"
+  ]
+}

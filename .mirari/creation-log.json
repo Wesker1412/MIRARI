@@ -1,5 +1,5 @@
 {
-  "lastRunTimestamp": "2026-12-02T09:00:00.000Z",
+  "lastRunTimestamp": "2026-12-03T09:00:00.000Z",
   "scheduledCron": "0 9 * * *",
   "timezone": "Asia/Taipei (UTC+8)",
   "creationModel": "gemini-2.5-pro",
@@ -1618,6 +1618,52 @@
             "Rosenzweig, M. L. (1971). \"Paradox of Enrichment: Destabilization of Exploitation Ecosystems in Ecological Time.\" Science, 171(3969), 385–387. doi:10.1126/science.171.3969.385"
           ],
           "editorialRecordPath": "content/editorial-records/lotka-volterra-predator-prey-cycles.json"
+        }
+      ]
+    },
+    {
+      "runId": "mirari-auto-run-20261203-0900",
+      "timestamp": "2026-12-03T09:00:00.000Z",
+      "targetCount": 3,
+      "succeededCount": 3,
+      "failedCount": 0,
+      "articles": [
+        {
+          "id": "art-jwst-jades-gs-z14",
+          "slug": "jwst-jades-gs-z14-early-galaxy",
+          "title": "宇宙僅 2.9 億歲時的明亮星系：JWST 光譜確認 JADES-GS-z14-0 與 ALMA 的紅移校準",
+          "interactiveComponent": "LymanBreakRedshiftSimulator",
+          "status": "published",
+          "sources": [
+            "Carniani, S., Hainline, K., D'Eugenio, F., Eisenstein, D. J., et al. (2024). \"Spectroscopic confirmation of two luminous galaxies at a redshift of 14.\" Nature, 633, 318–322. doi:10.1038/s41586-024-07860-9",
+            "Schouws, S., Bouwens, R. J., Ormerod, K., Smit, R., et al. (2025). \"Detection of [O III] 88 μm in JADES-GS-z14-0 at z = 14.1793.\" The Astrophysical Journal. doi:10.3847/1538-4357/adbf1b"
+          ],
+          "editorialRecordPath": "content/editorial-records/jwst-jades-gs-z14-early-galaxy.json"
+        },
+        {
+          "id": "art-ising-2d-criticality",
+          "slug": "ising-model-ferromagnetism-criticality",
+          "title": "伊辛模型與昂薩格臨界點：為何一維磁鐵註定崩潰，二維晶格卻在臨界溫度湧現分形奇蹟？",
+          "interactiveComponent": "IsingPhaseTransitionSimulator",
+          "status": "published",
+          "sources": [
+            "Onsager, L. (1944). \"Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition.\" Physical Review, 65(3–4), 117–149. doi:10.1103/PhysRev.65.117",
+            "Ising, E. (1925). \"Beitrag zur Theorie des Ferromagnetismus.\" Zeitschrift für Physik, 31, 253–258."
+          ],
+          "editorialRecordPath": "content/editorial-records/ising-model-ferromagnetism-criticality.json"
+        },
+        {
+          "id": "art-michaelis-menten-hill",
+          "slug": "michaelis-menten-allosteric-kinetics",
+          "title": "雙曲線與 S 型閥門：從米氏酶動力學到血紅蛋白的希爾協同效應",
+          "interactiveComponent": "EnzymeHillKineticsSimulator",
+          "status": "published",
+          "sources": [
+            "Michaelis, L., & Menten, M. L. (1913). \"Die Kinetik der Invertinwirkung.\" Biochemische Zeitschrift, 49, 333–369.",
+            "Johnson, K. A., & Goody, R. S. (2011). \"The Original Michaelis Constant: Translation of the 1913 Michaelis–Menten Paper.\" Biochemistry, 50(39), 8264–8269. doi:10.1021/bi201284u",
+            "Hill, A. V. (1910). \"The possible effects of the aggregation of the molecules of hæmoglobin on its dissociation curves.\" Journal of Physiology, 40, i–vii."
+          ],
+          "editorialRecordPath": "content/editorial-records/michaelis-menten-allosteric-kinetics.json"
         }
       ]
     }

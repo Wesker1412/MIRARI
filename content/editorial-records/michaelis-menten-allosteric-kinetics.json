@@ -1,0 +1,165 @@
+{
+  "articleId": "art-michaelis-menten-hill",
+  "slug": "michaelis-menten-allosteric-kinetics",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-3-pro-mirari-author",
+  "editorialPassDate": "2026-12-03T09:08:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-michaelis-menten-1913",
+        "citation": "Michaelis, L., & Menten, M. L. (1913). \"Die Kinetik der Invertinwirkung.\" Biochemische Zeitschrift, 49, 333–369.",
+        "peerReviewStatus": "經典同行評審生物化學原典 (Biochemische Zeitschrift, Vol. 49, 1913)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Leonor Michaelis (with Maud Leonora Menten)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 1913 年原典《Die Kinetik der Invertinwirkung》(Biochem. Z. 49, 333–369) 關於酵母轉化酶水解蔗糖之酸鹼緩衝控制、旋光計初速度外推法與半最大飽和常數推導。"
+        },
+        "verifiedClaims": [
+          "嚴格利用醋酸緩衝液控制 pH 並量測反應初始線性速率 v₀，避開產物抑制與酶失活干擾",
+          "在快速平衡近似 k_cat ≪ k₋₁ 下，初速度與受質濃度呈雙曲線飽和關係，半最大速率發生於 [S] = K_s = k₋₁/k₁"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "酶透過形成可逆中間複合物 ES 進行飽和催化，飽和極限速率為 V_max = k_cat [E]_T"
+          ],
+          "empiricalFindings": [
+            "不同蔗糖濃度下測得之 v₀ 對 log[S] 呈對稱反曲飽和曲線，反曲點對應半最大速率濃度"
+          ],
+          "hypothesesAndModels": [
+            "1913 年原論文採快速平衡假設（ES 解離遠快於催化分解），此為後續 Briggs–Haldane 擬穩態模型之低催化特例"
+          ]
+        }
+      },
+      {
+        "id": "ref-johnson-goody-2011",
+        "citation": "Johnson, K. A., & Goody, R. S. (2011). \"The Original Michaelis Constant: Translation of the 1913 Michaelis–Menten Paper.\" Biochemistry, 50(39), 8264–8269.",
+        "doi": "10.1021/bi201284u",
+        "peerReviewStatus": "已完成同行評審 (Biochemistry, Vol. 50, Issue 39, 2011)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Kenneth A. Johnson (with Roger S. Goody)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Biochemistry 50(39), 8264–8269 (2011), DOI: 10.1021/bi201284u：提供 1913 年德文論文之完整英譯，並以現代全球數值模擬重新擬合當年原始實驗數據，確認其初速度量測與 Km 解釋之極高精度。"
+        },
+        "verifiedClaims": [
+          "揭示 Michaelis 與 Menten 在 1913 年已透過 pH 控制與初速度外推建立現代酵素動力學標準實驗規範",
+          "現代數值模擬重算證實 1913 年原始蔗糖水解實驗數據與米氏常數 K_m 理論高度吻合"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "pH 緩衝與初速度量測是取得無偏差酶動力學常數之必要前提"
+          ],
+          "empiricalFindings": [
+            "利用現代動力學軟體驗證 1913 年數據幾乎不存在系統誤差，並闡明原始符號與現代 K_m 之對應"
+          ],
+          "hypothesesAndModels": [
+            "數值微分方程全域擬合可克服傳統雙倒數作圖法對誤差的放大效應"
+          ]
+        }
+      },
+      {
+        "id": "ref-hill-1910",
+        "citation": "Hill, A. V. (1910). \"The possible effects of the aggregation of the molecules of hæmoglobin on its dissociation curves.\" Journal of Physiology, 40, i–vii.",
+        "peerReviewStatus": "已完成同行評審之生理學會簡報原典 (Journal of Physiology, Vol. 40, 1910)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Archibald Vivian Hill",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 A. V. Hill (1910) J. Physiol. 40, i–vii：首次提出冪次飽和方程式描述血紅蛋白氧解離曲線之 S 型特徵，並比較不同聚集度指數對擬合血紅蛋白與肌紅蛋白結合曲線之影響。"
+        },
+        "verifiedClaims": [
+          "以 θ = p^{n_H} / (P_{50}^{n_H} + p^{n_H}) 唯象形式成功重現血紅蛋白 S 型氧解離曲線",
+          "當 n_H > 1（血紅蛋白實測約 2.8）時，載體可在肺泡高分壓 (100 mmHg) 接近飽和並在肌肉低分壓 (20 mmHg) 高效釋放約 65% 氧氣"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "肌紅蛋白單體呈雙曲線結合 (n_H = 1, P50 ≈ 2.8 mmHg)，而血紅蛋白四聚體呈強烈正協同 S 型曲線 (n_H ≈ 2.8, P50 ≈ 26 mmHg)"
+          ],
+          "empiricalFindings": [
+            "在肺泡 100 mmHg 至運動肌肉 20 mmHg 壓差帶內，血紅蛋白可卸下約 65.3% 攜帶氧氣，顯著高於同 P50 之非協同對照 (約 35.9%) 與肌紅蛋白 (約 9.6%)"
+          ],
+          "hypothesesAndModels": [
+            "Hill 1910 年原始『多分子聚集同步結合』物理假設已被現代結構生物學修正為 α₂β₂ 四聚體各亞基間的異位構象耦合（如 MWC 與 KNF 模型），希爾公式則保留為表觀協同指數之標準唯象參數化"
+          ]
+        }
+      },
+      {
+        "id": "ref-briggs-haldane-1925",
+        "citation": "Briggs, G. E., & Haldane, J. B. S. (1925). \"A Note on the Kinetics of Enzyme Action.\" Biochemical Journal, 19(2), 338–339.",
+        "doi": "10.1042/bj0190338",
+        "peerReviewStatus": "已完成同行評審 (Biochemical Journal, Vol. 19, Issue 2, 1925)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "George Edward Briggs (with J. B. S. Haldane)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Biochemical Journal 19(2), 338–339 (1925), DOI: 10.1042/bj0190338：建立擬穩態近似 d[ES]/dt ≈ 0，將米氏常數推廣為 K_m = (k₋₁ + k_cat) / k₁。"
+        },
+        "verifiedClaims": [
+          "以 d[ES]/dt ≈ 0 擬穩態假設取代嚴苛的快速平衡假設，推得更具普適性的米氏方程",
+          "證明 K_m = (k₋₁ + k_cat)/k₁ 一般大於熱力學解離常數 K_s = k₋₁/k₁"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "當 [S]₀ ≫ [E]_T 時，經過短暫前穩態瞬態後 ES 濃度進入準穩態平台"
+          ],
+          "empiricalFindings": [
+            "高催化效率酵素之 K_m 實測值顯著受 k_cat 貢獻影響，而非純粹反映親和力倒數"
+          ],
+          "hypothesesAndModels": [
+            "單一不可逆催化步驟與無產物再結合之標準雙線性近似框架"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "v_0 = \\frac{V_{\\max}[S]}{K_m + [S]}, \\qquad K_m = \\frac{k_{-1} + k_{\\text{cat}}}{k_1}",
+        "unitConsistency": "二階結合常數 k₁ 單位 [μM⁻¹s⁻¹]，一階常數 k₋₁ 與 k_cat 單位 [s⁻¹]，故 K_m 單位為 [(s⁻¹)/(μM⁻¹s⁻¹) = μM]，與受質濃度 [S] [μM] 一致；V_max = k_cat [E]_T 單位 [μM·s⁻¹] 與初速度 v₀ 一致",
+        "verified": true
+      },
+      {
+        "formula": "\\theta(p) = \\frac{p^{n_H}}{P_{50}^{n_H} + p^{n_H}}",
+        "unitConsistency": "氧分壓 p 與半飽和分壓 P₅₀ 皆以 [mmHg] 計量，經無因次協同指數 n_H 冪次後分子分母量綱完全抵銷，飽和度 θ(p) ∈ [0, 1] 為嚴格無因次分數",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "Panel A 求解完整 E + S ⇌ ES → E + P 質量作用常微分方程組（d[S]/dt = -k₁([E]_T - [ES])[S] + k₋₁[ES]，d[ES]/dt = k₁([E]_T - [ES])[S] - (k₋₁ + k_cat)[ES]，d[P]/dt = k_cat[ES]）；Panel B 計算朗繆爾基準與希爾協同函數 θ(p) 於肺泡 100 mmHg 及肌肉 20 mmHg 區間差值",
+      "numericalMethod": "四階 Runge–Kutta（RK4）時間步進積分（全歷程步長 dt = 0.002 s；前穩態毫秒放大窗 dt = 0.0005 s），搭配不同 [S]/K_m 比例之瞬時斜率 d[P]/dt 實測驗證",
+      "dynamicBehaviorVerified": "當 k_cat = 0.5 s⁻¹ 遠小於 k₋₁ = 26 s⁻¹ 時，K_m = 26.5 μM 與 K_s = 26.0 μM 誤差低於 2%，A2 曲線幾近重合；提高 k_cat 至 30 s⁻¹ 時 K_m 右移至 56.0 μM（K_m/K_s = 2.15×）且 RK4 實測點精準落於 QSSA 曲線上；Panel B 在血紅蛋白預設 (n_H = 2.8, P₅₀ = 26 mmHg) 輸出 θ(100) = 97.7%、θ(20) = 32.5%、Δθ = 65.3%，對照非協同載體 Δθ = 35.9% 與肌紅蛋白 Δθ = 9.6%",
+      "modelAssumptionsAndLimits": "Panel A 固定總酶 [E]_T = 2.0 μM、初始受質 [S]₀ = 50.0 μM 且忽略產物抑制與逆催化步驟；Panel B 採用靜態單參數希爾方程，未直接求解含波爾效應 (pH/CO₂) 與 2,3-BPG 調控之多狀態 MWC 熱力學配分函數"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "1913 柏林旋光儀初速度實驗突破 -> 擬平衡 Ks 與 Briggs–Haldane 擬穩態 Km 分離 -> 肌紅蛋白與單體雙曲線在 100–20 mmHg 壓差的輸氧陷阱 -> Hill 1910 S 型閥門翻倍效率與雙面板 RK4 實測 -> 釐清 n_H 物理本質與細胞異位決策開關",
+    "technicalTermsDemystified": [
+      {
+        "term": "擬穩態近似 (QSSA)",
+        "intuitiveExplanation": "受質剛進反應瓶時 ES 複合物會在幾十毫秒內迅速填滿到動態平衡水平，之後進入「進貨跟出貨打平」的穩定平台，直到受質快耗盡才緩慢下降"
+      },
+      {
+        "term": "米氏常數 (Km)",
+        "intuitiveExplanation": "讓酵素跑出最大極速一半時所需的受質濃度；它不只是結合緊不緊的指標，還包含了酵素催化轉手到底有多快"
+      },
+      {
+        "term": "希爾協同係數 (n_H)",
+        "intuitiveExplanation": "衡量四個結合位點彼此『通風報信』的強弱程度：n_H = 1 代表各自為政的平緩雙曲線，n_H > 1 則產生在關鍵濃度一口氣開關的 S 型閥門"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼描述單一分子結合的雙曲線在酵素催化裡行雲流水，放進人體血液循環卻無法勝任輸氧任務，必須靠四聚體協同效應扭轉成 S 型分子閥門？",
+    "interactiveRole": "EnzymeHillKineticsSimulator 以雙面板同步呈現在試管內以 RK4 積分演化的酶-受質前穩態瞬態與 Km 偏移，以及在肺泡 100 mmHg 與運動肌肉 20 mmHg 生理壓差下由雙曲線躍遷至 S 型曲線的輸氧翻倍效應"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分 1913 年 Michaelis–Menten 快速平衡解離常數 K_s = k₋₁/k₁ 與 1925 年 Briggs–Haldane 擬穩態常數 K_m = (k₋₁ + k_cat)/k₁，避免將 K_m 過度簡化為純粹親和力倒數",
+    "釐清 A. V. Hill (1910) 原始聚集假設與現代結構生物學的邊界，說明血紅蛋白實測 n_H ≈ 2.8 並非結合位點個數（4 個），而是有限中間態下異位耦合強度的表觀指數",
+    "於 Panel A 同時繪製 0–140 ms 前穩態放大窗與全歷程曲線，使讀者能直觀看見 [ES] 從 0 迅速爬升貼合 QSSA 虛線的邊界層行為"
+  ],
+  "unconfirmedLimits": [
+    "雙面板模擬器將酵素活性與氧合輸運分開展示，未同時耦合紅血球內碳酸酐酶催化 CO₂ 水合所引發的動態波爾效應 (Bohr Shift)",
+    "當真實細胞環境中總酶濃度接近或超過受質濃度（[E]_T ≳ [S]₀）時，標準 QSSA 失效，需改用總擬穩態近似 (tQSSA) 或直接依賴完整質量作用 ODE 數值解"
+  ]
+}

@@ -3135,6 +3135,78 @@
     ]
   },
   {
+    "articleId": "art-ising-2d-criticality",
+    "slug": "ising-model-ferromagnetism-criticality",
+    "title": "伊辛模型與昂薩格臨界點：為何一維磁鐵註定崩潰，二維晶格卻在臨界溫度湧現分形奇蹟？",
+    "knowledgePoints": [
+      {
+        "id": "kp-ising-hamiltonian-microscopic-spin",
+        "label": "伊辛模型的極簡二元自旋哈密頓量",
+        "suggestedQuestion": "伊辛模型如何把複雜的鐵磁晶體簡化成只看最近鄰居的數學規則？",
+        "keywords": [
+          "伊辛模型",
+          "最近鄰耦合",
+          "哈密頓量",
+          "Wilhelm Lenz"
+        ],
+        "plainExplanation": "由威廉·楞次提出、恩斯特·伊辛著手求解的模型將晶格上的每個原子磁矩簡化為只能朝上 (+1) 或朝下 (-1) 的二元自旋，透過交換常數 J 偏好與緊鄰同向排列，並與溫度引發的熱翻轉及外磁場 h 展開競爭。",
+        "anchorSentenceId": "sent-5582671a"
+      },
+      {
+        "id": "kp-ising-1d-no-phase-transition",
+        "label": "一維伊辛鏈在有限溫度註定崩潰的疇壁自由能論證",
+        "suggestedQuestion": "為什麼一維自旋鏈在任何高於絕對零度的溫度下都無法保持永久磁性？",
+        "keywords": [
+          "一維伊辛鏈",
+          "疇壁",
+          "構型熵",
+          "Ernst Ising 1925"
+        ],
+        "plainExplanation": "在一維鏈上切出一道反轉磁疇邊界（疇壁）只需要付出固定的有限能量 ΔE = 2J，但這道疇壁卻有 N 個位置可安放，帶來隨系統尺寸發散的熵收益 k_B ln N；當鏈長趨於無窮大時，自由能 ΔF = 2J - k_B T ln N 對任何 T > 0 皆為負值，長程序必被熱漲落撕碎。",
+        "anchorSentenceId": "sent-e764a379"
+      },
+      {
+        "id": "kp-onsager-2d-exact-tc",
+        "label": "1944 年昂薩格二維精確解與臨界溫度 Tc",
+        "suggestedQuestion": "為什麼從一維跨入二維平面後就能出現真正的相變，且昂薩格算出來的精確臨界溫度是多少？",
+        "keywords": [
+          "Lars Onsager",
+          "昂薩格臨界溫度",
+          "對數發散比熱",
+          "二維方晶格"
+        ],
+        "plainExplanation": "在二維晶格中翻轉一塊磁疇島嶼必須圍出與周長 L 成正比的封閉邊界（ΔE = 2JL），與迴圈熵展開等量級競爭。Lars Onsager 於 1944 年精確解出零外場二維方晶格自由能，證明在 k_B Tc / J = 2 / ln(1 + √2) ≈ 2.2692 存在尖銳二階連續相變，且比熱呈對數發散。",
+        "anchorSentenceId": "sent-9d4439e0"
+      },
+      {
+        "id": "kp-onsager-fractal-correlation-divergence",
+        "label": "臨界指數 β = 1/8 與 Tc 處的無尺度分形領域",
+        "suggestedQuestion": "當系統剛好處於昂薩格臨界溫度 Tc 時，晶格上的自旋排列會呈現什麼樣的特殊幾何結構？",
+        "keywords": [
+          "臨界指數 β=1/8",
+          "關聯長度發散",
+          "分形領域",
+          "自發磁化"
+        ],
+        "plainExplanation": "低於 Tc 時二維精確自發磁化強度遵守 M(T) = [1 - sinh^(-4)(2J / k_B T)]^(1/8)，以非平均場的臨界指數 β = 1/8 歸零；當 T 逼近 Tc 時自旋關聯長度 ξ 發散至無窮大，使晶格同時湧現橫跨單格點到全尺寸的無尺度分形磁疇叢集。",
+        "anchorSentenceId": "sent-4fa41191"
+      },
+      {
+        "id": "kp-ising-universality-renormalization",
+        "label": "臨界現象的普適性：只由維度與對稱性決定",
+        "suggestedQuestion": "為什麼一個極簡磁鐵格子模型的臨界指數，竟然跟高壓氣液臨界點等毫不相干的系統完全一致？",
+        "keywords": [
+          "普適性",
+          "重整化群",
+          "序參量對稱性",
+          "空間維度"
+        ],
+        "plainExplanation": "臨界點處關聯長度 ξ 遠大於微觀粒子間距，系統會「忘記」原子種類與鍵結細節；決定臨界指數的只剩下空間維度與序參量對稱性，這使二維伊辛模型與眾多看似無關的物理化學系統共享同一套普適標度律。",
+        "anchorSentenceId": "sent-c464b663"
+      }
+    ]
+  },
+  {
     "articleId": "art-jwst-cosmos-web-lensing",
     "slug": "jwst-cosmos-web-dark-matter-lensing",
     "title": "宇宙的無形骨骼：韋伯望遠鏡如何以微弱重力透鏡繪製暗物質極限地圖？",
@@ -3183,6 +3255,83 @@
         ],
         "plainExplanation": "凱瑟與斯奎爾斯（Kaiser-Squires）提出了一套優雅的傅立葉轉換演算法，在頻譜空間直接建立了星系剪切形變與前景二維表面質量密度之間的微分幾何關聯。它能直接將星空表面量測到的微弱變形統計場，數學反演重構為一張清晰的二維暗物質宇宙網地圖。",
         "anchorSentenceId": "sent-8bd7915b"
+      }
+    ]
+  },
+  {
+    "articleId": "art-jwst-jades-gs-z14",
+    "slug": "jwst-jades-gs-z14-early-galaxy",
+    "title": "宇宙僅 2.9 億歲時的明亮星系：JWST 光譜確認 JADES-GS-z14-0 與 ALMA 的紅移校準",
+    "knowledgePoints": [
+      {
+        "id": "kp-jades-z14-spectroscopic-confirmation",
+        "label": "JADES-GS-z14-0 與 z14-1 的近紅外光譜確認",
+        "suggestedQuestion": "為什麼過去常有「極高紅移候選星系」事後被推翻，而 2024 年《Nature》這兩座 z≈14 星系能被正式確認？",
+        "keywords": [
+          "JWST",
+          "NIRSpec",
+          "JADES-GS-z14-0",
+          "JADES-GS-z14-1",
+          "光譜紅移"
+        ],
+        "plainExplanation": "早期許多候選星系僅靠少數濾光片的亮度差（測光紅移）推算，容易與低紅移富含塵埃或強發射線星系混淆。Carniani 等人（2024）改用 JWST NIRSpec 取得連續光譜，直接捕捉到銳利的萊曼斷裂特徵，確認 JADES-GS-z14-0（初測 z = 14.32）與 JADES-GS-z14-1（z = 13.90）確實發光於大霹靂後不到三億年。",
+        "anchorSentenceId": "sent-26aeb11f"
+      },
+      {
+        "id": "kp-jades-z14-extended-stellar-light",
+        "label": "260 秒差距延伸恆星盤面排除純黑洞點源",
+        "suggestedQuestion": "JADES-GS-z14-0 在宇宙只有兩億多歲時就這麼亮，會不會其實只是超大質量黑洞吸積發出的光？",
+        "keywords": [
+          "半光半徑",
+          "260 pc",
+          "M_UV = -20.81",
+          "恆星質量",
+          "AGN 排除"
+        ],
+        "plainExplanation": "若是中心超大質量黑洞（類星體／AGN）主導亮度，影像上應呈現無法分辨寬度的點狀光源。但 JWST 高解析影像顯示 JADES-GS-z14-0 的紫外半光半徑達約 260 秒差距（pc），是一個空間延伸的真實星系系統，其紫外絕對星等達 -20.81、恆星總質量約為 10^8 至 10^9 倍太陽質量。",
+        "anchorSentenceId": "sent-1bfd4317"
+      },
+      {
+        "id": "kp-cosmological-redshift-age-integral",
+        "label": "宇宙學紅移與平坦 ΛCDM 年齡積分",
+        "suggestedQuestion": "天文學家是如何從光譜測到的紅移數值 z ≈ 14.18，精確推算出當時宇宙只有約 2.9 億歲的？",
+        "keywords": [
+          "宇宙學紅移",
+          "ΛCDM 模型",
+          "弗里德曼積分",
+          "290 Myr",
+          "空間膨脹"
+        ],
+        "plainExplanation": "空間膨脹會把靜止波長按 (1+z) 倍拉長、頻率按 1/(1+z) 壓縮。測出 z 後，代入 Planck 測定的平坦 ΛCDM 基準參數（H0、Ωm、ΩΛ），對膨脹速率倒數從 z 積分到無窮大，即可求得光線出發時的宇宙年齡約 291 百萬年（僅佔現今宇宙年齡約 2%）。",
+        "anchorSentenceId": "sent-579ec55d"
+      },
+      {
+        "id": "kp-gunn-peterson-and-dla-wing",
+        "label": "Gunn–Peterson 槽與 DLA 阻尼翼造成 0.14 紅移偏移",
+        "suggestedQuestion": "同樣是觀測 JADES-GS-z14-0，為什麼 JWST NIRSpec 測得 z ≈ 14.32，而 ALMA 卻定在 z ≈ 14.18？",
+        "keywords": [
+          "Gunn-Peterson 槽",
+          "阻尼萊曼-α",
+          "DLA 阻尼翼",
+          "表觀紅移",
+          "中性氫柱密度"
+        ],
+        "plainExplanation": "中性星系際介質會在 121.57 nm×(1+z) 以下形成幾乎完全吸光的 Gunn–Peterson 斷崖；但若星系周圍同時存在極高柱密度的中性氫氣雲，阻尼萊曼-α（DLA）的洛倫茲線翼會向長波方向暈開，把原本垂直的斷裂邊緣軟化成向右的斜坡，使半高判讀點偏移至 z ≈ 14.32。",
+        "anchorSentenceId": "sent-4b857795"
+      },
+      {
+        "id": "kp-alma-oiii-88um-enrichment",
+        "label": "ALMA [O III] 88 μm 譜線定錨與早期氧元素富集",
+        "suggestedQuestion": "ALMA 偵測到遠紅外 [O III] 88 μm 發射線除了校準紅移，還揭示了早期星系化學演化的什麼秘密？",
+        "keywords": [
+          "ALMA",
+          "[O III] 88 μm",
+          "223.5 GHz",
+          "金屬豐度",
+          "化學演化"
+        ],
+        "plainExplanation": "Schouws 等人（2025）利用 ALMA 在約 223.5 GHz 處測得靜止頻率為 3393.0 GHz 的遠紅外 [O III] 88 μm 窄譜線，由於不受氫阻尼翼干擾而將系統紅移精準釘在 z ≈ 14.1793–14.1796；同時也證實大霹靂後不到 3 億年，該星系內部已累積超過太陽豐度十分之一（> 0.1 Z_⊙）的氧元素。",
+        "anchorSentenceId": "sent-fb40de1b"
       }
     ]
   },
@@ -4378,6 +4527,82 @@
         ],
         "plainExplanation": "實驗室百次戶外循環證明了克級粉末樣品的化學耐用性，但真正放大到百萬噸級氣候工程時，還必須克服將粉末成型為低阻力整塊體以降低鼓風機電耗、壓低芳香單體的精細化工合成成本，以及因應含硫氮氧化物等工業污染空氣的長期耐受挑戰。",
         "anchorSentenceId": "sent-00beca8d"
+      }
+    ]
+  },
+  {
+    "articleId": "art-michaelis-menten-hill",
+    "slug": "michaelis-menten-allosteric-kinetics",
+    "title": "雙曲線與 S 型閥門：從米氏酶動力學到血紅蛋白的希爾協同效應",
+    "knowledgePoints": [
+      {
+        "id": "kp-mm-initial-velocity-1913",
+        "label": "1913 年初速度外推與 pH 控制突破",
+        "suggestedQuestion": "為什麼 1913 年 Michaelis 與 Menten 能在沒有現代儀器的年代精準測出酶飽和曲線？",
+        "keywords": [
+          "Michaelis-Menten",
+          "初速度",
+          "pH 緩衝",
+          "蔗糖轉化酶",
+          "Johnson Goody 2011"
+        ],
+        "plainExplanation": "在 1913 年研究酵母轉化酶水解蔗糖時，Michaelis 與 Menten 利用醋酸緩衝液固定酸鹼值，並藉由旋光計只擷取反應最早期、產物尚未累積抑制與酶尚未失活前的「初速度」，成功消除了前人數據混亂的系統誤差。",
+        "anchorSentenceId": "sent-42f691ec"
+      },
+      {
+        "id": "kp-mm-qssa-vs-equilibrium",
+        "label": "擬穩態常數 Km 與解離常數 Ks 的本質差異",
+        "suggestedQuestion": "米氏常數 Km 等於酶與受質的解離常數 Ks 嗎？什麼時候兩者才會相等？",
+        "keywords": [
+          "Briggs-Haldane",
+          "擬穩態近似",
+          "Km",
+          "Ks",
+          "kcat"
+        ],
+        "plainExplanation": "在 Briggs–Haldane 擬穩態近似下，米氏常數 Km 等於 (k₋₁ + k_cat) / k₁，比熱力學解離常數 Ks = k₋₁ / k₁ 多出了一個催化偏移項 k_cat / k₁。只有當催化分解遠慢於受質解離（k_cat ≪ k₋₁）時，Km 才近似等於 Ks；但無論何種情況，[S] = Km 永遠對應半最大反應速率。",
+        "anchorSentenceId": "sent-6b36bb49"
+      },
+      {
+        "id": "kp-hill-myoglobin-trap",
+        "label": "肌紅蛋白單體雙曲線的生理輸氧困境",
+        "suggestedQuestion": "既然肌紅蛋白親和力這麼強，為什麼血液不直接用肌紅蛋白來運送氧氣？",
+        "keywords": [
+          "肌紅蛋白",
+          "雙曲線結合",
+          "P50",
+          "肺泡氧分壓",
+          "運動肌肉"
+        ],
+        "plainExplanation": "肌紅蛋白（n_H = 1, P50 ≈ 2.8 mmHg）遵守雙曲線結合律，在肺泡 100 mmHg 雖可達 97.3% 飽和，但在 20 mmHg 的運動肌肉中仍緊抓高達 87.7% 的氧氣，淨釋氧量不到 10%。即使把單體的 P50 調弱到 26 mmHg，在肺泡也只能裝載 79.4%、肌肉殘留 43.5%，僅能運送約 35.9% 的氧氣。",
+        "anchorSentenceId": "sent-a35c29d9"
+      },
+      {
+        "id": "kp-hill-hemoglobin-valve",
+        "label": "血紅蛋白 S 型協同閥門的高效釋氧奇蹟",
+        "suggestedQuestion": "希爾協同係數 n_H ≈ 2.8 如何讓血紅蛋白的輸氧效率比單體載體翻倍？",
+        "keywords": [
+          "希爾方程式",
+          "協同效應",
+          "血紅蛋白",
+          "S型曲線",
+          "淨釋氧率"
+        ],
+        "plainExplanation": "血紅蛋白四聚體（n_H ≈ 2.8, P50 ≈ 26 mmHg）透過亞基間的正協同效應將結合曲線扭轉為陡峭的 S 型閥門：在 100 mmHg 肺泡處飽和度高達 97.7%，抵達 20 mmHg 運動肌肉時一口氣跌至 32.5%，單趟循環即可卸下約 65.3% 所攜帶的氧氣，幾乎是同 P50 非協同載體（約 35.9%）的兩倍。",
+        "anchorSentenceId": "sent-00c807fb"
+      },
+      {
+        "id": "kp-hill-coefficient-meaning",
+        "label": "希爾係數 nH 的真實物理意義",
+        "suggestedQuestion": "血紅蛋白有 4 個血紅素位點，為什麼測出來的希爾係數 nH 是 2.8 而不是 4？",
+        "keywords": [
+          "表觀協同指數",
+          "四聚體",
+          "異位調控",
+          "Hill 1910"
+        ],
+        "plainExplanation": "Hill 在 1910 年最初曾假設 n 個分子聚集同步結合，但現代晶體結構證實血紅蛋白的 4 個位點是逐一依序結合氧分子、存在多種部分飽和中間態，因此表觀希爾係數 n_H ≈ 2.8 小於總位點數 4，反映的是位點間異位耦合的強度，而非單純的亞基個數。",
+        "anchorSentenceId": "sent-042345e1"
       }
     ]
   },
