@@ -99,6 +99,9 @@ import { LotkaVolterraPhaseSimulator } from '../article/LotkaVolterraPhaseSimula
 import { LymanBreakRedshiftSimulator } from '../article/LymanBreakRedshiftSimulator';
 import { IsingPhaseTransitionSimulator } from '../article/IsingPhaseTransitionSimulator';
 import { EnzymeHillKineticsSimulator } from '../article/EnzymeHillKineticsSimulator';
+import { AmocThermohalineSimulator } from '../article/AmocThermohalineSimulator';
+import { BlackbodyPlanckSimulator } from '../article/BlackbodyPlanckSimulator';
+import { LowReynoldsSwimmerSimulator } from '../article/LowReynoldsSwimmerSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1320,6 +1323,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['米氏常數 Km', 'Briggs–Haldane 擬穩態近似', '希爾協同係數 nH', '雙曲線 vs S 型結合曲線', '生理氧氣卸載閥門'],
     component: EnzymeHillKineticsSimulator,
+  },
+  AmocThermohalineSimulator: {
+    id: 'AmocThermohalineSimulator',
+    nameZh: '大西洋經向翻轉環流 (AMOC) Stommel 雙穩態分岔與 F_ovS 預警模擬器',
+    descriptionZh: '以 RK4 積分快熱慢鹽兩箱熱鹽模型，呈現鞍結分岔 S 型遲滯環與南大西洋 34°S 淡水輸運指標 F_ovS 在環流崩塌前觸底的物理預警特徵。',
+    parameters: [],
+    keyConcepts: ['AMOC 熱鹽環流', '鹽度平流正反饋', '鞍結分岔與遲滯效應', 'F_ovS 淡水輸運指標', 'Stommel 兩箱模型'],
+    component: AmocThermohalineSimulator,
+  },
+  BlackbodyPlanckSimulator: {
+    id: 'BlackbodyPlanckSimulator',
+    nameZh: '普朗克黑體輻射光譜與紫外線災難模態能量凍結模擬器',
+    descriptionZh: '橫跨 100–3000 nm 即時對比普朗克量子曲線、瑞利－金斯紫外線發散與維恩短波近似，並計算對應 CIE 黑體色光與單模平均能量指數壓低效應。',
+    parameters: [],
+    keyConcepts: ['紫外線災難', '普朗克能量量子 hν', '瑞利－金斯公式', '維恩位移定律', '史蒂芬－波茲曼定律'],
+    component: BlackbodyPlanckSimulator,
+  },
+  LowReynoldsSwimmerSimulator: {
+    id: 'LowReynoldsSwimmerSimulator',
+    nameZh: 'Purcell 扇貝定理與低雷諾數史托克斯流形狀空間面積推進模擬器',
+    descriptionZh: '於極低雷諾數水箱對照單鉸鏈互逆扇貝零淨位移、Purcell 三連桿兩自由度非互逆幾何推進、螺旋鞭毛各向異性阻力推力與高 Re 慣性游動。',
+    parameters: [],
+    keyConcepts: ['Purcell 扇貝定理', '低雷諾數史托克斯流', '時間反演對稱破缺', '形狀空間有向面積', '各向異性阻力理論'],
+    component: LowReynoldsSwimmerSimulator,
   },
 };
 

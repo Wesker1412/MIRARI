@@ -1,0 +1,77 @@
+{
+  "articleId": "art-amoc-tipping-fovs",
+  "slug": "amoc-thermohaline-tipping-bifurcation",
+  "title": "南緯三十四度的崩塌預警：大西洋經向翻轉環流（AMOC）的雙穩態分岔與 F_ovS 臨界訊號",
+  "knowledgePoints": [
+    {
+      "id": "kp-fast-thermal-slow-salinity",
+      "label": "快熱弛豫與慢鹽度強迫",
+      "suggestedQuestion": "為什麼海洋對溫度和鹽度的調整速度差那麼多？這跟 AMOC 突然切換開關有什麼關係？",
+      "keywords": [
+        "熱弛豫",
+        "鹽度強迫",
+        "時間尺度不對稱",
+        "狀態方程",
+        "Stommel 模型"
+      ],
+      "plainExplanation": "大氣與海面之間的熱交換很快，能迅速把異常海溫拉回平衡；但淡水蒸發、降水與融水造成的鹽度變化沒有直接的大氣還原力，只能靠海洋環流自己慢速輸送消化。這種時間尺度不對稱，使高緯淡水累積能透過 q ∝ αΔT − βΔS 與熱力驅動正面對決。",
+      "anchorSentenceId": "sent-fa158a3d"
+    },
+    {
+      "id": "kp-salt-advection-feedback",
+      "label": "鹽度平流正反饋螺旋",
+      "suggestedQuestion": "什麼是鹽度平流反饋？為什麼高緯只要多出一點淡水，就可能讓整條大西洋輸送帶加速減弱？",
+      "keywords": [
+        "鹽度平流反饋",
+        "正反饋",
+        "高緯淡水",
+        "深對流",
+        "密度驅動"
+      ],
+      "plainExplanation": "正常的 AMOC 會把低緯高鹽海水一路北送到北大西洋，幫高緯度補充鹽分與密度以維持下沉；一旦高緯淡水增多稍微削弱流速，北送的鹽分便跟著減少，使極區海水變得更淡、更輕，進而把翻轉流壓得更弱，形成自我強化的崩塌螺旋。",
+      "anchorSentenceId": "sent-2f9dcfdd"
+    },
+    {
+      "id": "kp-saddle-node-hysteresis",
+      "label": "鞍結分岔與不可逆遲滯陷阱",
+      "suggestedQuestion": "如果 AMOC 真的跨過臨界點崩塌了，只要停止融冰把淡水退回原狀，海流就會自動恢復嗎？",
+      "keywords": [
+        "鞍結分岔",
+        "遲滯效應",
+        "雙穩態",
+        "恢復閾值",
+        "Hysteresis"
+      ],
+      "plainExplanation": "不會立刻恢復。因為系統具有 S 形雙穩態遲滯迴線，當淡水通量跨過崩塌臨界點 F_tip 墜入關閉態後，即使事後把淡水通量降回原本的水準，AMOC 仍會被淡水蓋層鎖在崩塌支上，必須把淡水強迫壓低到遠小於初始崩塌值的恢復閾值 F_rec 以下才有機會重啟。",
+      "anchorSentenceId": "sent-c7728aca"
+    },
+    {
+      "id": "kp-cesm-fovs-early-warning",
+      "label": "南緯 34°S 的 F_ovS 預警極小值",
+      "suggestedQuestion": "van Westen 等人（2024）提出的 F_ovS 指標到底在測量什麼？為什麼它出現極小值代表逼近懸崖？",
+      "keywords": [
+        "F_ovS",
+        "34°S",
+        "CESM",
+        "雙穩態判據",
+        "臨界前極小值"
+      ],
+      "plainExplanation": "F_ovS 測量大西洋翻轉環流在南緯 34 度邊界帶走的淨淡水輸運量。當 F_ovS < 0 代表 AMOC 正在幫大西洋淨輸入鹽分、鹽度平流正反饋已啟動（進入雙穩態）；在 CESM 2,200 年準平衡注水實驗中，F_ovS 會在模式第 1758 年發生崩塌之前率先觸及一個特徵極小值。",
+      "anchorSentenceId": "sent-866480ca"
+    },
+    {
+      "id": "kp-model-year-vs-reality",
+      "label": "模式年 1758 與真實觀測邊界",
+      "suggestedQuestion": "CESM 論文寫在第 1758 年崩塌，這代表什麼時間？現實觀測真的已經能算出崩塌倒數嗎？",
+      "keywords": [
+        "模式年",
+        "準平衡強迫",
+        "再分析資料",
+        "模式偏差",
+        "觀測限制"
+      ],
+      "plainExplanation": "第 1758 年是理想化準平衡淡水注水模擬裡的「模式強迫時間座標」，用來驗證三維地球系統模式中的分岔機制，絕非現實日曆年份預言。真實海洋再分析雖顯示 34°S 的 F_ovS 為負且在下滑，但因實測序列仍短加上氣候模式鹽度偏差，確切崩塌時程尚無法定錨。",
+      "anchorSentenceId": "sent-9b0b6aac"
+    }
+  ]
+}

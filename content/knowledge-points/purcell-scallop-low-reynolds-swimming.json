@@ -1,0 +1,66 @@
+{
+  "articleId": "art-purcell-scallop-stokes",
+  "slug": "purcell-scallop-low-reynolds-swimming",
+  "title": "為何快收慢張也游不動？Purcell 扇貝定理與低雷諾數游泳的幾何破缺",
+  "knowledgePoints": [
+    {
+      "id": "kp-low-reynolds-stokes-inertia",
+      "label": "低雷諾數世界與零時間導數史托克斯方程",
+      "suggestedQuestion": "為什麼細菌一停止擺動鞭毛就瞬間停在原地，甚至滑行距離不到 0.1 埃？",
+      "keywords": [
+        "雷諾數",
+        "史托克斯方程",
+        "慣性滑行距離",
+        "大腸桿菌",
+        "黏滯主導",
+        "時間導數消失"
+      ],
+      "plainExplanation": "雷諾數 Re = ρUL/μ 量測流體中慣性與黏滯力的比值。對僅 2 微米長的大腸桿菌而言，水中的 Re 低至約 6 × 10⁻⁵，一旦關閉馬達，慣性滑行距離 d_stop ≈ (L/18)·Re 還不到 0.1 埃（比氫原子還小）。此時納維－史托克斯方程中的時間導數 ∂u/∂t 與對流項幾乎完全歸零，流體只受線性且無記憶的史托克斯方程 ∇p = μ∇²u 支配。",
+      "anchorSentenceId": "sent-7e2dcc44"
+    },
+    {
+      "id": "kp-purcell-scallop-theorem",
+      "label": "Purcell 扇貝定理與互逆運動速率無關性",
+      "suggestedQuestion": "只要扇貝用五倍速度猛力夾緊、再慢慢張開，難道不能靠反衝往前游嗎？",
+      "keywords": [
+        "Purcell扇貝定理",
+        "互逆運動",
+        "速率無關性",
+        "時間反演對稱",
+        "單一自由度"
+      ],
+      "plainExplanation": "在零慣性的史托克斯流裡，游泳速度與變形角速度成正比：U_x(t) = g(θ)·dθ/dt。將其對整個閉合週期積分並消去時間變數後，淨位移 Δx = ∮ g(θ) dθ 完全與速度無關。無論扇貝閉殼速度加快 5 倍或 1000 倍，動作變快的同時作用時間也等比例縮短，兩者乘積嚴格抵銷，回程沿相同幾何姿勢序列逆行必然導致淨位移等於零。",
+      "anchorSentenceId": "sent-f517e4d7"
+    },
+    {
+      "id": "kp-purcell-three-link-geometric-phase",
+      "label": "雙自由度三連桿與形狀空間有向面積",
+      "suggestedQuestion": "低雷諾數游泳者至少需要幾個自由度才能打破扇貝定理，又為何反轉循環順序就會倒車？",
+      "keywords": [
+        "三連桿游泳者",
+        "形狀空間",
+        "有向面積",
+        "幾何相",
+        "非互逆步態",
+        "手性反轉"
+      ],
+      "plainExplanation": "Purcell 設計的三連桿游泳者透過兩個獨立鉸鏈 (θ₁, θ₂) 依序完成四步循環，在二維形狀空間裡繞出一個不會塌縮成線段的方形閉迴路，從而包圍非零的有向面積 ∮ θ₁ dθ₂。這條迴路在時間倒帶時會以相反手性繞行，真正打破了時間反演對稱，讓單週期淨位移脫離零點；若反轉迴路繞行順序，前進方向亦隨之倒轉。",
+      "anchorSentenceId": "sent-8af0b8ac"
+    },
+    {
+      "id": "kp-anisotropic-drag-flagella",
+      "label": "行波鞭毛與各向異性阻力推進機制",
+      "suggestedQuestion": "細菌的螺旋鞭毛與精子的鞭毛行波究竟靠什麼流體物理力學產生向前的推力？",
+      "keywords": [
+        "各向異性阻力",
+        "阻力理論",
+        "螺旋鞭毛",
+        "行進波",
+        "Gray-Hancock",
+        "法向與切向阻力"
+      ],
+      "plainExplanation": "精子沿鞭毛傳遞單向行進正弦波（兩正交駐波模態呈 90° 相位差），而細菌靠質子馬達旋轉剛性螺旋鞭毛，兩者皆打破時間反演對稱。其推進引擎根植於細長桿的各向異性阻力：垂直桿身撥水的法向阻力係數 ζ_⊥ 約為沿桿身抽動切向阻力 ζ_∥ 的兩倍（ζ_⊥ / ζ_∥ ≈ 2），使橫向擺動或旋轉穩定耦合出軸向淨推力。",
+      "anchorSentenceId": "sent-172a1582"
+    }
+  ]
+}

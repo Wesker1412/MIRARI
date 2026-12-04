@@ -1,0 +1,126 @@
+{
+  "articleId": "art-amoc-tipping-fovs",
+  "slug": "amoc-thermohaline-tipping-bifurcation",
+  "editorialCategory": "journal_interpretation",
+  "version": 1,
+  "creationModel": "mirari-editorial-oceanography-author",
+  "editorialPassDate": "2026-12-04T06:54:17+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-van-westen-2024",
+        "citation": "van Westen, R. M., Kliphuis, M., & Dijkstra, H. A. (2024). \"Physics-based early warning signal shows that AMOC is on tipping course.\" Science Advances, 10(6), eadk1189.",
+        "doi": "10.1126/sciadv.adk1189",
+        "peerReviewStatus": "已完成同行評審 (Science Advances 2024 正式刊登)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "René M. van Westen",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實論文出處為 Science Advances, 10(6), eadk1189 (2024), DOI 10.1126/sciadv.adk1189。團隊以 CESM 地球系統模式執行約 2,200 模式年準平衡淡水注水實驗，在模式第 1758 年觀測到 AMOC 突發性崩塌，並提出南緯 34°S 翻轉淡水輸運指標 F_ovS 作為植基於鹽度平流反饋物理機制的臨界預警訊號：F_ovS < 0 代表 AMOC 處於雙穩態，且會在跨過鞍結臨界點前觸及特徵極小值。"
+        },
+        "verifiedClaims": [
+          "研究團隊使用 Community Earth System Model (CESM) 進行約 2,200 個模式年的準平衡淡水注水（quasi-equilibrium freshwater hosing）實驗，觀測到 AMOC 在模式第 1758 年發生突發性崩塌",
+          "提出南大西洋邊界 34°S 處的翻轉淡水輸運量 F_ovS 作為物理預警指標：當 F_ovS < 0 時，鹽度平流正反饋主導使 AMOC 進入雙穩態體制",
+          "在 CESM 準平衡逼近鞍結分岔臨界點的過程中，F_ovS 會在崩塌發生前率先到達一個特徵極小值（minimum）並轉向回升",
+          "模式第 1758 年為理想化準平衡淡水強迫實驗中的模式年座標，並非真實日曆年份預測；真實觀測與再分析資料顯示 34°S 的 F_ovS 為負且呈下降趨勢，但精確臨界時間點仍受限於短觀測紀錄與模式鹽度偏差"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "大西洋經向翻轉環流受高緯深水下沉與南北密度梯度驅動，鹽度與溫度對密度的貢獻分別受控於大氣快弛豫與緩慢淡水強迫",
+            "當南大西洋 34°S 翻轉環流向大西洋盆地淨輸入鹽分（對應 F_ovS < 0）時，會建立正反饋迴路，使系統在特定強迫區間呈現雙穩態"
+          ],
+          "empiricalFindings": [
+            "CESM 2,200 模式年準平衡注水模擬於模式年 1758 出現急劇 AMOC 崩塌，且 F_ovS 於臨界點前呈現明確極小值",
+            "現有海洋再分析與觀測斷面顯示現實大西洋 34°S 的 F_ovS 呈負值並具下降傾向"
+          ],
+          "hypothesesAndModels": [
+            "利用準平衡淡水強迫下的 F_ovS 極小值行為推斷真實 AMOC 處於朝向臨界點推進的雙穩態路徑，其確切真實世界崩塌時程仍屬模型與觀測推估範疇"
+          ]
+        }
+      },
+      {
+        "id": "ref-stommel-1961",
+        "citation": "Stommel, H. (1961). \"Thermohaline Convection with Two Stable Regimes of Flow.\" Tellus, 13(2), 224–230.",
+        "doi": "10.3402/tellusa.v13i2.9491",
+        "peerReviewStatus": "已完成同行評審 (Tellus 1961 經典論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Henry Stommel",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實論文出處為 Tellus, 13(2), 224–230 (1961), DOI 10.3402/tellusa.v13i2.9491。建立兩箱熱鹽對流模型，揭示快速熱弛豫與緩慢淡水／鹽度強迫如何透過翻轉流關係 q ∝ αΔT − βΔS 產生兩個穩定流態與 S 形遲滯迴線。"
+        },
+        "verifiedClaims": [
+          "Stommel (1961) 以高緯與低緯兩箱模型證明熱弛豫時間尺度遠短於鹽度弛豫時間尺度",
+          "線性狀態方程結合流率依賴的混合強度 |q|，推導出同時存在熱驅動強環流態（ON）與鹽度主導崩塌／反轉態（OFF）之雙穩態與 S 形遲滯迴線"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "海水密度近似隨溫度升高而降低、隨鹽度升高而增加（q ∝ αΔT − βΔS），海氣熱交換弛豫遠快於淡水強迫調整"
+          ],
+          "empiricalFindings": [
+            "Stommel 1961 為純理論與解析／簡化模型論文，非觀測實測報告"
+          ],
+          "hypothesesAndModels": [
+            "兩箱均勻混合假設將連續三維海洋簡化為二階常微分方程組，用以捕捉鹽度平流反饋導致之鞍結分岔拓撲結構"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "q \\propto \\alpha \\Delta T - \\beta \\Delta S",
+        "unitConsistency": "熱膨脹係數 α [K⁻¹] 乘以溫差 ΔT [K] 為無因次密度比；鹽收縮係數 β [psu⁻¹] 乘以鹽差 ΔS [psu] 同為無因次密度比，兩者相減決定經向密度梯度驅動之無因次／特徵翻轉強度 q",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{dy_T}{dt} = \\delta (1 - y_T) - (\\epsilon + |q|) y_T, \\quad \\frac{dy_S}{dt} = F_W - (\\epsilon + |q|) y_S",
+        "unitConsistency": "經鹽度平流時間尺度歸一化後，時間 t、溫度差 y_T、鹽度差 y_S、熱弛豫速率比 δ、擴散 ε 與淡水通量 F_W 均為無因次量，左右兩側量綱嚴格一致 [1]",
+        "verified": true
+      },
+      {
+        "formula": "F_{\\text{ovS}} = -\\frac{1}{S_0} \\int_{-H}^{0} \\overline{v}^*(z) \\left( \\langle S \\rangle(z) - S_0 \\right) dz",
+        "unitConsistency": "經向翻轉速度積分跨過緯向斷面寬度後之體積輸運單位為 [m³·s⁻¹]（或 Sv = 10⁶ m³·s⁻¹），乘以相對鹽度異常比 (⟨S⟩ − S₀)/S₀ [無因次] 後，F_ovS 具備淡水體積輸運量綱 [m³·s⁻¹]（通常以 Sv 計量）",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 Stommel (1961) 非線性兩箱 ODE（密度比 R=2.2、擴散 ε=0.30、可調熱弛豫 δ 與淡水通量 F_W）配合解析 steady-state 分岔曲線與基於翻轉鹽輸運轉折之 F_ovS 雙箱代理指標（於雙穩態入口 F_rec 轉負並於 F_tip 前觸及特徵極小值）",
+      "numericalMethod": "四階龍格－庫塔（RK4）時間積分（步長 Δt = 0.02），結合解析掃描繪製上支 ON 穩態、不穩定鞍點支與下支 OFF 穩態，並驗證 F_W = 0.85 穩態、臨界前極小值、跨過 F_tip 崩塌與 F_W = 0.75 退水遲滯陷阱",
+      "modelAssumptionsAndLimits": "明確聲明兩箱 ODE 與 F_ovS 代理指標為低維概念動力學模型，僅重現鞍結分岔、遲滯陷阱與臨界前極小值之結構機制，不能替代三維耦合環流模式（如 CESM）對地理海盆幾何、中尺度渦旋或實際年代際時程之模擬"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "古氣候跳躍崩塌悖論 -> 快熱慢鹽時間尺度不對稱與 q ∝ αΔT − βΔS -> Stommel 兩箱 ODE、鹽度平流正反饋與 S 形遲滯陷阱 -> van Westen et al. (2024) CESM 2,200 年準平衡實驗與 34°S F_ovS 極小值物理預警 -> AmocThermohalineSimulator 互動驗證 -> 嚴格區分模式年 1758 與真實觀測限制",
+    "technicalTermsDemystified": [
+      {
+        "term": "熱弛豫快變數 vs 鹽度強迫慢變數",
+        "intuitiveExplanation": "大氣就像冷暖氣溫控器，很快就能把表層海水異常溫度拉回平衡；但海洋鹽度沒有大氣還原力，淡水稀釋後只能靠緩慢海流自己消化，讓鹽度異常在深海留下長久記憶"
+      },
+      {
+        "term": "鹽度平流正反饋 (Salt-Advection Feedback)",
+        "intuitiveExplanation": "AMOC 正常運轉時會順便把低緯高鹽海水北送來維持高緯密度；一旦環流變弱，北送的鹽分變少、極區變得更淡更輕，反而讓環流更難下沉，形成自我強化的惡性循環"
+      },
+      {
+        "term": "鞍結分岔與遲滯陷阱 (Saddle-Node & Hysteresis)",
+        "intuitiveExplanation": "系統在同一個淡水強迫下同時擁有『開啟』與『關閉』兩個穩態；一旦淡水推過懸崖門檻掉進關閉態，就算事後把淡水減回原本水位，環流也會卡在關機狀態爬不回來"
+      },
+      {
+        "term": "南大西洋邊界淡水輸運 F_ovS",
+        "intuitiveExplanation": "在南緯 34 度大西洋入口處結算這台海洋輸送帶究竟是在幫大西洋進口鹽分（F_ovS < 0，具正反饋雙穩態）還是稀釋鹽分，且它會在臨界崩塌前先踩進一道深谷極小值"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何格陵蘭淡水緩慢增加時，大西洋經向翻轉環流不會平滑減弱，反而可能在某個臨界門檻突然切斷電源？又為何南緯 34 度的 F_ovS 能比環流本身更早揭示懸崖就在眼前？",
+    "interactiveRole": "AmocThermohalineSimulator 將 Stommel 兩箱解析 S 形分岔曲線、F_ovS 預警極小值曲線、即時南北大西洋熱鹽剖面箭頭與 q(t)/y_S(t) 時間演化並置於雙聯畫布中，讓讀者親自操作『準平衡漸進注水掃描』與『退水遲滯測試』，眼見為憑地驗證為何退回較低淡水通量依然卡在崩塌態"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確釐清 CESM 論文中的『模式第 1758 年』是理想化準平衡淡水強迫實驗內的數值模式時間，而非真實地球的日曆年份預言，避免讀者誤讀為西元年份倒數",
+    "確認 Markdown 正文內所有粗體標記 **...** 不包夾行內 KaTeX 公式 $...$，確保編譯後所有數學符號皆以標準 KaTeX 渲染且零殘留語法標記"
+  ],
+  "unconfirmedLimits": [
+    "真實大西洋南緯 34°S 的連續觀測紀錄時間長度有限，雖再分析資料支持 F_ovS < 0 與下滑趨勢，仍無法精確鎖定真實世界距離鞍結臨界點的剩餘年數",
+    "現今高階耦合氣候模式普遍存在高緯鹽度與 34°S 淡水輸運偏差（model biases），可能高估或扭曲模式中 AMOC 的抗擾動穩定性"
+  ]
+}

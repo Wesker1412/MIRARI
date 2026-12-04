@@ -1,0 +1,126 @@
+{
+  "articleId": "art-blackbody-planck-quantum",
+  "slug": "blackbody-radiation-planck-catastrophe",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "mirari-science-author",
+  "editorialPassDate": "2026-12-04T07:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-planck-1901",
+        "citation": "Planck, M. (1901). \"Über das Gesetz der Energieverteilung im Normalspektrum.\" Annalen der Physik, 309(3), 553–563.",
+        "doi": "10.1002/andp.19013090310",
+        "peerReviewStatus": "已完成同行審查與歷史典藏核實 (Annalen der Physik, Band 309, Heft 3, 1901 經典奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Max Planck",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Annalen der Physik 309(3), 553–563 (1901), DOI: 10.1002/andp.19013090310：普朗克從波茲曼組合熵出發，將頻率 ν 的腔壁振盪子能量離散化為 ε = hν 的整數倍，導出正常光譜能量分佈定律並直接計算出普朗克常數 h 與波茲曼常數 k_B（論文中記為 k）。"
+        },
+        "verifiedClaims": [
+          "將腔壁電磁振盪子能量限定為 E_n = n hν (n = 0, 1, 2, ...) 之離散階梯，得出單模態平均能量 ⟨E⟩ = hν / (exp(hν/(k_B T)) - 1)",
+          "普朗克輻射公式 B_λ(λ, T) = (2hc²/λ⁵) / (exp(hc/(λ k_B T)) - 1) 同時在短波極限還原維恩近似、在長波極限還原瑞利－金斯定律，並一致導出維恩位移定律與史蒂芬－波茲曼定律",
+          "普朗克在 1901 年論文中將離散能量元素 hν 視為腔壁物質振盪子交換與計數的屬性，而非直接宣告自由空間輻射場本身已量子化（該關鍵跨步由愛因斯坦於 1905 年完成）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "三維恆溫空腔內單位體積電磁駐波模態密度為 g(ν) = 8πν²/c³（計入兩個獨立橫向偏振方向）",
+            "總輻射出射度 M(T) = σ T⁴，其中史蒂芬－波茲曼常數 σ = 2π⁵ k_B⁴ / (15 c² h³) ≈ 5.6704 × 10⁻⁸ W·m⁻²·K⁻⁴"
+          ],
+          "empiricalFindings": [
+            "1900 年柏林帝國物理技術研究所（PTR）之遠紅外與短波黑體光譜實驗全面偏離純維恩近似與古典瑞利發散曲線，並完全吻合普朗克分佈曲線"
+          ],
+          "hypothesesAndModels": [
+            "理想黑體模型假設空腔內壁吸收率 α(λ) = 1 且輻射場與物質達到完全局域熱力學平衡，不包含非平衡光譜線與材料發射率色散"
+          ]
+        }
+      },
+      {
+        "id": "ref-rayleigh-1900",
+        "citation": "Rayleigh, Lord (Strutt, J. W.) (1900). \"Remarks upon the Law of Complete Radiation.\" Philosophical Magazine, Series 5, 49(301), 539–540.",
+        "doi": "10.1080/14786440009463878",
+        "peerReviewStatus": "歷史經典物理期刊論文 (Philosophical Magazine Series 5, Vol. 49, 1900)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Lord Rayleigh (John William Strutt)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Philosophical Magazine Series 5, 49(301), 539–540 (1900), DOI: 10.1080/14786440009463878：瑞利主張將麥克斯威爾－波茲曼能量均分定理應用於空腔電磁駐波模態，得出頻譜能量隨 ν² T 或 λ⁻⁴ T 變化之經典架構；文末雖曾附加經驗指數阻尼項以壓抑短波發散，但移除該特設因子後的純古典極限 ∫ u_RJ dν → ∞ 即引發後來 1911 年埃倫費斯特所稱之「紫外線災難」。"
+        },
+        "verifiedClaims": [
+          "三維腔體電磁振動模式密度正比於頻率平方 ν²，依古典均分定理每模態分配平均能量 k_B T",
+          "古典瑞利－金斯公式 u_RJ(ν, T) = (8πν²/c³) k_B T 準確描述低頻長波區間，卻因模態數量無上限而在全頻域積分發散至無窮大"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "在古典統計力學中，每個二次型自由度於溫度 T 下的平衡平均能量為 k_B T（諧振子動能 ½k_B T 與位能 ½k_B T 之和）"
+          ],
+          "empiricalFindings": [
+            "長波長遠紅外黑體實驗數據與瑞利－金斯線性溫度依賴性（∝ T / λ⁴）漸近一致"
+          ],
+          "hypothesesAndModels": [
+            "古典電磁場能量連續可分假設在 hν ≳ k_B T 區間失效，無法重現高頻指數截斷"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "g(\\nu) = \\frac{8\\pi\\nu^2}{c^3}, \\qquad u_{\\text{RJ}}(\\nu, T) = \\frac{8\\pi\\nu^2}{c^3} k_B T",
+        "unitConsistency": "頻率 ν 為 [s⁻¹]，光速 c 為 [m·s⁻¹]，故模態密度 g(ν) 因次為 [m⁻³·s]；乘以熱能 k_B T [J] 後，頻譜能量密度 u(ν, T) 因次為 [J·m⁻³·Hz⁻¹]，因次完全自洽",
+        "verified": true
+      },
+      {
+        "formula": "\\langle E \\rangle_{\\text{Planck}} = \\frac{h\\nu}{e^{h\\nu / (k_B T)} - 1}, \\qquad B_\\lambda(\\lambda, T) = \\frac{2hc^2}{\\lambda^5} \\frac{1}{e^{hc / (\\lambda k_B T)} - 1}",
+        "unitConsistency": "指數變數 hν/(k_B T) = hc/(λ k_B T) 為嚴格無因次量；2hc²/λ⁵ 具有 [W·m⁻²·sr⁻¹·m⁻¹] 之光譜輻射亮度因次",
+        "verified": true
+      },
+      {
+        "formula": "\\lambda_{\\max} T \\approx 2.8978 \\times 10^{-3}\\,\\text{m}\\cdot\\text{K}, \\qquad M(T) = \\sigma T^4 = \\frac{2\\pi^5 k_B^4}{15 c^2 h^3} T^4",
+        "unitConsistency": "維恩常數因次為 [m·K]；史蒂芬－波茲曼常數 σ 因次為 [W·m⁻²·K⁻⁴]，乘以 T⁴ [K⁴] 後總輻射出射度 M(T) 單位為 [W·m⁻²]",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "普朗克波長光譜輻射亮度 B_λ(λ, T)、瑞利－金斯經典公式 B_λ,RJ(λ, T)、維恩短波近似 B_λ,Wien(λ, T)、單模態平均能量函數 ⟨E⟩/(k_B T) = x/(e^x - 1)，以及 Wyman–Sloan–Shirley CIE 1931 色彩匹配積分",
+      "numericalMethod": "使用 CODATA 精確 SI 物理常數在 100–3000 nm 取 240 等距網格繪製光譜曲線，並於 10–100,000 nm 區間採複合梯形積分精確計算 UV / 可見光 / IR 能量佔比（與 σT⁴ 總積分歸一化）",
+      "dynamicBehaviorVerified": "在 5,778 K 下 λ_max = 501.5 nm 且總輻射通量為 63.22 MW/m²，可見光佔比約 42.6%；瑞利－金斯曲線於短波段呈 λ⁻⁴ 陡峭發散突破視窗上界；調低至 1,200 K 時色塊呈現暗紅灼光、高頻模態在 Panel B 迅速呈指數凍結",
+      "modelAssumptionsAndLimits": "採理想完美黑體（ε=1）連續三維腔體近似，未考慮真實發射體表面發射率色散與離散氣體吸收譜線"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "高爐與燈絲溫度的日常輝光直覺 -> 柏林 PTR 精密測量對古典公式的雙重夾擊 -> 空腔駐波計數 (∝ ν²) 與能量均分 (k_B T) 引爆紫外線災難 -> 互動雙面板模擬器驗證曲率與單模態能量跌落 -> 普朗克離散階梯 E_n = n hν 的熱力學指數凍結 -> 統一維恩與史蒂芬－波茲曼定律及 1905 年愛因斯坦光量子轉折",
+    "technicalTermsDemystified": [
+      {
+        "term": "紫外線災難 (Ultraviolet Catastrophe)",
+        "intuitiveExplanation": "古典物理假設空間裡每一種電磁波振動頻道（不論頻率多高）都能平等分得 k_B T 熱能；由於高頻短波頻道多到無窮無盡，導致計算出的短波輻射總能量發散到無限大"
+      },
+      {
+        "term": "模態密度 (Mode Density)",
+        "intuitiveExplanation": "固定大小的空腔裡能同時容納多少個不同波長的電磁駐波花樣，就像教室座位隨著波長越短而按頻率平方快速暴增"
+      },
+      {
+        "term": "高頻模態指數凍結 (Exponential Freeze-out)",
+        "intuitiveExplanation": "當單顆紫外光子的最低入場門檻 hν 遠高於環境平均熱鬧程度 k_B T 時，熱漲落幾乎湊不出足夠能量把該模式推上第一階激發態，使高頻頻道被迫安靜休眠"
+      },
+      {
+        "term": "維恩位移定律 (Wien's Displacement Law)",
+        "intuitiveExplanation": "黑體越熱，光譜最亮的峰值波長就越往藍紫端短波移動，峰值波長與絕對溫度的乘積永遠是一個固定常數"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "如果空間中每個電磁波振動模式依照古典統計理應分得相同的平均熱能 k_B T，為什麼打開一扇熱烤箱的門卻不會瞬間放出無限大的致命紫外線？",
+    "interactiveRole": "BlackbodyPlanckSimulator 透過左側實時對照普朗克、瑞利－金斯與維恩光譜曲線及 CIE 黑體輝光色塊，右側同步呈現單模態平均能量 ⟨E⟩/(k_B T) 隨 hν/(k_B T) 的指數凍結階梯，讓讀者一眼看穿紫外線災難消失的統計根源"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "釐清 1900 年瑞利短文實質貢獻與 1905 年金斯補齊 8π 係數並移除經驗截止項之歷史脈絡，同時標註「紫外線災難」一詞係由埃倫費斯特於 1911 年提出，避免時代錯置",
+    "明確區分普朗克 1901 年原論文對腔壁物質振盪子量子化的保守詮釋，與愛因斯坦 1905 年將量子化推廣至自由電磁輻射場（光量子）之關鍵概念飛躍",
+    "統一模擬器與正文的 CIE 1931 色彩匹配與波段積分標準（UV < 380 nm、可見光 380–750 nm、IR > 750 nm），確保數值讀數與物理定義精準一致"
+  ],
+  "unconfirmedLimits": [
+    "當空腔幾何尺度縮減至與熱波長相當的奈米微腔或近場距離時，連續模態密度公式 g(ν) = 8πν²/c³ 不再適用，須計入離散幾何邊界與近場倏逝波貢獻（超出古典黑體極限）",
+    "在極端高能天體物理溫度（T ≳ 10⁹ K）下，熱輻射會與真空發生電子－正子對產生平衡，超越單純自由光子氣體的黑體模型"
+  ]
+}

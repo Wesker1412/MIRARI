@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-03T09:00:00.000Z",
+  "lastUpdated": "2026-12-04T09:00:00.000Z",
   "editorialMemoryDescription": "MIRARI 自主編輯品質管理記憶庫：記錄近期篇章學科分佈、敘事風格、互動模式與編輯檢查規則，提供每日自主創作管線跨日延續性與防重複依據。",
   "recentArticles": [
     {
@@ -1199,6 +1199,42 @@
       "coreConcept": "對照 1913 米氏擬平衡與 Briggs–Haldane 擬穩態雙曲線飽和，以及希爾協同係數 nH≈2.8 將血紅蛋白肺部－肌肉釋氧效率推升至 ~65%",
       "pedagogyKey": "酶平順飽和 vs 血紅蛋白裝卸開關雙難題破題，定量展示單體儲氧陷阱與四聚體 S 型協同閥門差異",
       "limitsIdentified": "有效經驗希爾指數與單一均勻溶液質量作用模型，忽略實際 MWC/KNF 構象細節與波爾效應 pH 偏移"
+    },
+    {
+      "articleId": "art-amoc-tipping-fovs",
+      "slug": "amoc-thermohaline-tipping-bifurcation",
+      "editorialCategory": "journal_interpretation",
+      "discipline": "物理海洋學與氣候系統分岔",
+      "narrativeStyle": "ocean_bistability_forensics",
+      "interactiveType": "stommel_amoc_hysteresis",
+      "interactiveComponent": "AmocThermohalineSimulator",
+      "coreConcept": "CESM 2,200 模式年準平衡注水實驗於第 1758 年出現 AMOC 鞍結崩塌，確認 34°S 淡水輸運指標 F_ovS < 0 代表雙穩態並於臨界點前觸及極小值",
+      "pedagogyKey": "以大西洋深海輸送帶「快熱慢鹽」時間尺度分離與 Stommel 兩箱遲滯環解析物理早期警訊，並嚴格區分模式年強迫與真實日曆預測極限",
+      "limitsIdentified": "CESM 準平衡注水實驗非實時排放情景預測，兩箱簡化模型無法涵蓋南大洋風場、海冰與次網格渦旋混合空間異質性"
+    },
+    {
+      "articleId": "art-blackbody-planck-quantum",
+      "slug": "blackbody-radiation-planck-catastrophe",
+      "editorialCategory": "scientific_principles",
+      "discipline": "量子統計物理與輻射熱力學",
+      "narrativeStyle": "quantum_origin_enigma",
+      "interactiveType": "planck_spectral_radiance",
+      "interactiveComponent": "BlackbodyPlanckSimulator",
+      "coreConcept": "空腔駐波模態密度 8πν²/c³ 結合古典均分 k_B T 觸發紫外線發散災難，普朗克以離散能量元 hν 凍結高頻熱漲落並統一維恩與史蒂芬－波茲曼定律",
+      "pedagogyKey": "煉鋼爐測溫與烤爐致死輻射悖論破題，以單模階梯入場券意象拆解紫外線高頻模態指數抑制與 CIE 黑體色光演變",
+      "limitsIdentified": "理想熱平衡完美吸收發射空腔假設，忽略真實材料發射率譜線結構及 1901 年原論文腔壁振盪子與 1905 愛因斯坦光量子詮釋之歷史演進細節"
+    },
+    {
+      "articleId": "art-purcell-scallop-stokes",
+      "slug": "purcell-scallop-low-reynolds-swimming",
+      "editorialCategory": "scientific_principles",
+      "discipline": "微尺度生物流體力學",
+      "narrativeStyle": "kinematic_symmetry_paradox",
+      "interactiveType": "purcell_stokes_locomotion",
+      "interactiveComponent": "LowReynoldsSwimmerSimulator",
+      "coreConcept": "極低雷諾數下史托克斯方程移除時間導數造成互逆單鉸鏈零位移（Purcell 扇貝定理），須藉兩自由度形狀空間非零面積或螺旋各向異性阻力突破",
+      "pedagogyKey": "濃稠糖漿泳池滑行距離不及氫原子直徑破題，對照快收慢張扇貝無效與三連桿幾何相面積及螺旋鞭毛阻力不對稱推力",
+      "limitsIdentified": "無邊界牛頓流體細長體阻力近似，未納入近壁面水動力交互作用、非牛頓黏液流變與彈性鞭毛流固耦合變形"
     }
   ],
   "cumulativeGuidelines": {
@@ -1216,14 +1252,14 @@
           "displayName": "科學原理與思想實驗",
           "scope": "收錄一般科普、經典科學知識、科學現象、數學原理、理論解釋及思想實驗",
           "purpose": "主要目的是讓讀者理解科學，而非追逐最新消息。不限制物理學，也不要求每篇一定具有思想實驗",
-          "currentArticles": 65
+          "currentArticles": 67
         },
         "journal_interpretation": {
           "displayName": "期刊解讀",
           "scope": "最新科學發現、重要研究成果、研發技術突破及具有話題性的科學事件",
           "selectionCriteria": "以新聞時效性、科學價值與話題性作為選題依據。涵蓋最新學術研究、重大科學發現、技術研發突破、科學機構發布的重要成果及值得公眾關注的科學事件",
           "rigorRule": "不要求每篇都必須以單篇同儕審查論文為主題，但必須核對可信來源，清楚區分：已完成同行審查的研究、尚未同行審查的預印本、機構或企業提出但尚待獨立驗證的成果。不得為了追逐話題性誇大研究結果",
-          "currentArticles": 35
+          "currentArticles": 36
         }
       },
       "classificationPrinciple": "根據文章的主要編輯目的分類：主要在解釋某個科學知識或原理 -> scientific_principles；主要在報導或解讀近期科學發現、研究成果、技術突破或科學事件 -> journal_interpretation。不能僅因引用了新論文就歸類為期刊解讀，不能僅因內容涉及經典科學原理就排除其作為最新研究報導的可能。兩大分類互斥且與學科標籤獨立",

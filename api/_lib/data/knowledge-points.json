@@ -356,6 +356,83 @@
     ]
   },
   {
+    "articleId": "art-amoc-tipping-fovs",
+    "slug": "amoc-thermohaline-tipping-bifurcation",
+    "title": "南緯三十四度的崩塌預警：大西洋經向翻轉環流（AMOC）的雙穩態分岔與 F_ovS 臨界訊號",
+    "knowledgePoints": [
+      {
+        "id": "kp-fast-thermal-slow-salinity",
+        "label": "快熱弛豫與慢鹽度強迫",
+        "suggestedQuestion": "為什麼海洋對溫度和鹽度的調整速度差那麼多？這跟 AMOC 突然切換開關有什麼關係？",
+        "keywords": [
+          "熱弛豫",
+          "鹽度強迫",
+          "時間尺度不對稱",
+          "狀態方程",
+          "Stommel 模型"
+        ],
+        "plainExplanation": "大氣與海面之間的熱交換很快，能迅速把異常海溫拉回平衡；但淡水蒸發、降水與融水造成的鹽度變化沒有直接的大氣還原力，只能靠海洋環流自己慢速輸送消化。這種時間尺度不對稱，使高緯淡水累積能透過 q ∝ αΔT − βΔS 與熱力驅動正面對決。",
+        "anchorSentenceId": "sent-fa158a3d"
+      },
+      {
+        "id": "kp-salt-advection-feedback",
+        "label": "鹽度平流正反饋螺旋",
+        "suggestedQuestion": "什麼是鹽度平流反饋？為什麼高緯只要多出一點淡水，就可能讓整條大西洋輸送帶加速減弱？",
+        "keywords": [
+          "鹽度平流反饋",
+          "正反饋",
+          "高緯淡水",
+          "深對流",
+          "密度驅動"
+        ],
+        "plainExplanation": "正常的 AMOC 會把低緯高鹽海水一路北送到北大西洋，幫高緯度補充鹽分與密度以維持下沉；一旦高緯淡水增多稍微削弱流速，北送的鹽分便跟著減少，使極區海水變得更淡、更輕，進而把翻轉流壓得更弱，形成自我強化的崩塌螺旋。",
+        "anchorSentenceId": "sent-2f9dcfdd"
+      },
+      {
+        "id": "kp-saddle-node-hysteresis",
+        "label": "鞍結分岔與不可逆遲滯陷阱",
+        "suggestedQuestion": "如果 AMOC 真的跨過臨界點崩塌了，只要停止融冰把淡水退回原狀，海流就會自動恢復嗎？",
+        "keywords": [
+          "鞍結分岔",
+          "遲滯效應",
+          "雙穩態",
+          "恢復閾值",
+          "Hysteresis"
+        ],
+        "plainExplanation": "不會立刻恢復。因為系統具有 S 形雙穩態遲滯迴線，當淡水通量跨過崩塌臨界點 F_tip 墜入關閉態後，即使事後把淡水通量降回原本的水準，AMOC 仍會被淡水蓋層鎖在崩塌支上，必須把淡水強迫壓低到遠小於初始崩塌值的恢復閾值 F_rec 以下才有機會重啟。",
+        "anchorSentenceId": "sent-c7728aca"
+      },
+      {
+        "id": "kp-cesm-fovs-early-warning",
+        "label": "南緯 34°S 的 F_ovS 預警極小值",
+        "suggestedQuestion": "van Westen 等人（2024）提出的 F_ovS 指標到底在測量什麼？為什麼它出現極小值代表逼近懸崖？",
+        "keywords": [
+          "F_ovS",
+          "34°S",
+          "CESM",
+          "雙穩態判據",
+          "臨界前極小值"
+        ],
+        "plainExplanation": "F_ovS 測量大西洋翻轉環流在南緯 34 度邊界帶走的淨淡水輸運量。當 F_ovS < 0 代表 AMOC 正在幫大西洋淨輸入鹽分、鹽度平流正反饋已啟動（進入雙穩態）；在 CESM 2,200 年準平衡注水實驗中，F_ovS 會在模式第 1758 年發生崩塌之前率先觸及一個特徵極小值。",
+        "anchorSentenceId": "sent-866480ca"
+      },
+      {
+        "id": "kp-model-year-vs-reality",
+        "label": "模式年 1758 與真實觀測邊界",
+        "suggestedQuestion": "CESM 論文寫在第 1758 年崩塌，這代表什麼時間？現實觀測真的已經能算出崩塌倒數嗎？",
+        "keywords": [
+          "模式年",
+          "準平衡強迫",
+          "再分析資料",
+          "模式偏差",
+          "觀測限制"
+        ],
+        "plainExplanation": "第 1758 年是理想化準平衡淡水注水模擬裡的「模式強迫時間座標」，用來驗證三維地球系統模式中的分岔機制，絕非現實日曆年份預言。真實海洋再分析雖顯示 34°S 的 F_ovS 為負且在下滑，但因實測序列仍短加上氣候模式鹽度偏差，確切崩塌時程尚無法定錨。",
+        "anchorSentenceId": "sent-9b0b6aac"
+      }
+    ]
+  },
+  {
     "articleId": "art-amygdala-memory-encoding",
     "slug": "amygdala-memory-encoding-success",
     "title": "情緒的刻痕：杏仁核特定神經元活動如何預測長久記憶的誕生？",
@@ -1026,6 +1103,69 @@
         ],
         "plainExplanation": "擬直接能隙賦予了硫化鉍高達 10⁵ cm⁻¹ 的強吸光係數，使 100 奈米超薄層即具備優異的光吸收潛力，同時延緩電荷復合，為超薄無毒光伏電池提供了極具前景的新物理機制。",
         "anchorSentenceId": "sent-481d11c5"
+      }
+    ]
+  },
+  {
+    "articleId": "art-blackbody-planck-quantum",
+    "slug": "blackbody-radiation-planck-catastrophe",
+    "title": "紫外線災難與量子黎明：普朗克如何用離散能量計數拯救古典熱力學？",
+    "knowledgePoints": [
+      {
+        "id": "kp-blackbody-uv-catastrophe",
+        "label": "瑞利－金斯發散與紫外線災難",
+        "suggestedQuestion": "為什麼古典能量均分定理結合電磁駐波會導致紫外線能量發散至無限大？",
+        "keywords": [
+          "紫外線災難",
+          "瑞利－金斯定律",
+          "能量均分定理",
+          "模態密度",
+          "k_B T"
+        ],
+        "plainExplanation": "在恆溫空腔中，單位體積能容納的電磁駐波模態數隨頻率平方 (8πν²/c³) 急速成長；若依照古典統計力學讓每個模態都平等分得一份熱能 k_B T，短波高頻區域的總輻射能量積分將會發散到無窮大，完全違背現實物理觀測。",
+        "anchorSentenceId": "sent-431a93a7"
+      },
+      {
+        "id": "kp-blackbody-planck-freezeout",
+        "label": "能量量子化與高頻指數凍結",
+        "suggestedQuestion": "普朗克的離散能量假設 E_n = n hν 是如何凍結高頻紫外線模態的？",
+        "keywords": [
+          "普朗克常數",
+          "離散能階",
+          "指數凍結",
+          "配分函數",
+          "hν"
+        ],
+        "plainExplanation": "普朗克限制振盪子只能以最小能量單元 hν 的整數倍吸收或釋放能量。當頻率進入紫外線區、單份門檻 hν 遠大於熱能 k_B T 時，熱漲落幾乎無法激發哪怕第一階能量 (n=1)，使高頻模態的熱平衡平均能量呈指數級歸零，徹底消除無限大發散。",
+        "anchorSentenceId": "sent-921ac1de"
+      },
+      {
+        "id": "kp-blackbody-unified-laws",
+        "label": "普朗克定律統一維恩與史蒂芬－波茲曼公式",
+        "suggestedQuestion": "普朗克公式如何同時導出維恩位移定律與溫度四次方的總輻射通量？",
+        "keywords": [
+          "普朗克定律",
+          "維恩位移定律",
+          "史蒂芬－波茲曼",
+          "T^4",
+          "峰值波長"
+        ],
+        "plainExplanation": "普朗克光譜公式在低頻自動還原瑞利－金斯定律、高頻還原維恩指數衰減；對波長求極值即可得到峰值波長與溫度成反比的維恩位移定律，而對全波段積分則精確證明總輻射通量正比於絕對溫度的四次方 (σT⁴)。",
+        "anchorSentenceId": "sent-8b989c63"
+      },
+      {
+        "id": "kp-blackbody-planck-vs-einstein",
+        "label": "腔壁振盪子計數與光量子概念的區別",
+        "suggestedQuestion": "普朗克在 1901 年已經認為光本身是一顆顆光子嗎？",
+        "keywords": [
+          "腔壁振盪子",
+          "愛因斯坦",
+          "光量子",
+          "1905",
+          "光子"
+        ],
+        "plainExplanation": "普朗克在 1901 年論文中其實只把能量量子化當作腔壁物質振盪子交換熱能的離散計數規則，仍深信空間中的光波是連續的；直到 1905 年愛因斯坦研究光電效應時，才正式提出電磁輻射場本身就由離散光量子構成的革命性觀點。",
+        "anchorSentenceId": "sent-40b3a44b"
       }
     ]
   },
@@ -5192,6 +5332,72 @@
         ],
         "plainExplanation": "還須保持科學謹慎。NANOGrav 分析 67 顆脈衝星後，對「共同低頻紅噪訊」測得極高貝氏因子（> 10¹⁴），對 Hellings–Downs 四極關聯則測得貝氏因子約 200 至 1000、相當於約 3–4σ 的統計「證據」，尚未達到粒子與重力波界 5σ 的「發現」門檻。此外，在固定斜率 γ = 13/3 下測得的應變振幅 A_GWB = 2.4⁺⁰·⁷₋₀·₆ × 10⁻¹⁵ 雖與超大質量黑洞雙星相符，但目前頻譜仍不足以排除宇宙弦、早期宇宙相變或純量誘導重力波等宇宙學起源。",
         "anchorSentenceId": "sent-12e5f856"
+      }
+    ]
+  },
+  {
+    "articleId": "art-purcell-scallop-stokes",
+    "slug": "purcell-scallop-low-reynolds-swimming",
+    "title": "為何快收慢張也游不動？Purcell 扇貝定理與低雷諾數游泳的幾何破缺",
+    "knowledgePoints": [
+      {
+        "id": "kp-low-reynolds-stokes-inertia",
+        "label": "低雷諾數世界與零時間導數史托克斯方程",
+        "suggestedQuestion": "為什麼細菌一停止擺動鞭毛就瞬間停在原地，甚至滑行距離不到 0.1 埃？",
+        "keywords": [
+          "雷諾數",
+          "史托克斯方程",
+          "慣性滑行距離",
+          "大腸桿菌",
+          "黏滯主導",
+          "時間導數消失"
+        ],
+        "plainExplanation": "雷諾數 Re = ρUL/μ 量測流體中慣性與黏滯力的比值。對僅 2 微米長的大腸桿菌而言，水中的 Re 低至約 6 × 10⁻⁵，一旦關閉馬達，慣性滑行距離 d_stop ≈ (L/18)·Re 還不到 0.1 埃（比氫原子還小）。此時納維－史托克斯方程中的時間導數 ∂u/∂t 與對流項幾乎完全歸零，流體只受線性且無記憶的史托克斯方程 ∇p = μ∇²u 支配。",
+        "anchorSentenceId": "sent-7e2dcc44"
+      },
+      {
+        "id": "kp-purcell-scallop-theorem",
+        "label": "Purcell 扇貝定理與互逆運動速率無關性",
+        "suggestedQuestion": "只要扇貝用五倍速度猛力夾緊、再慢慢張開，難道不能靠反衝往前游嗎？",
+        "keywords": [
+          "Purcell扇貝定理",
+          "互逆運動",
+          "速率無關性",
+          "時間反演對稱",
+          "單一自由度"
+        ],
+        "plainExplanation": "在零慣性的史托克斯流裡，游泳速度與變形角速度成正比：U_x(t) = g(θ)·dθ/dt。將其對整個閉合週期積分並消去時間變數後，淨位移 Δx = ∮ g(θ) dθ 完全與速度無關。無論扇貝閉殼速度加快 5 倍或 1000 倍，動作變快的同時作用時間也等比例縮短，兩者乘積嚴格抵銷，回程沿相同幾何姿勢序列逆行必然導致淨位移等於零。",
+        "anchorSentenceId": "sent-f517e4d7"
+      },
+      {
+        "id": "kp-purcell-three-link-geometric-phase",
+        "label": "雙自由度三連桿與形狀空間有向面積",
+        "suggestedQuestion": "低雷諾數游泳者至少需要幾個自由度才能打破扇貝定理，又為何反轉循環順序就會倒車？",
+        "keywords": [
+          "三連桿游泳者",
+          "形狀空間",
+          "有向面積",
+          "幾何相",
+          "非互逆步態",
+          "手性反轉"
+        ],
+        "plainExplanation": "Purcell 設計的三連桿游泳者透過兩個獨立鉸鏈 (θ₁, θ₂) 依序完成四步循環，在二維形狀空間裡繞出一個不會塌縮成線段的方形閉迴路，從而包圍非零的有向面積 ∮ θ₁ dθ₂。這條迴路在時間倒帶時會以相反手性繞行，真正打破了時間反演對稱，讓單週期淨位移脫離零點；若反轉迴路繞行順序，前進方向亦隨之倒轉。",
+        "anchorSentenceId": "sent-8af0b8ac"
+      },
+      {
+        "id": "kp-anisotropic-drag-flagella",
+        "label": "行波鞭毛與各向異性阻力推進機制",
+        "suggestedQuestion": "細菌的螺旋鞭毛與精子的鞭毛行波究竟靠什麼流體物理力學產生向前的推力？",
+        "keywords": [
+          "各向異性阻力",
+          "阻力理論",
+          "螺旋鞭毛",
+          "行進波",
+          "Gray-Hancock",
+          "法向與切向阻力"
+        ],
+        "plainExplanation": "精子沿鞭毛傳遞單向行進正弦波（兩正交駐波模態呈 90° 相位差），而細菌靠質子馬達旋轉剛性螺旋鞭毛，兩者皆打破時間反演對稱。其推進引擎根植於細長桿的各向異性阻力：垂直桿身撥水的法向阻力係數 ζ_⊥ 約為沿桿身抽動切向阻力 ζ_∥ 的兩倍（ζ_⊥ / ζ_∥ ≈ 2），使橫向擺動或旋轉穩定耦合出軸向淨推力。",
+        "anchorSentenceId": "sent-172a1582"
       }
     ]
   },

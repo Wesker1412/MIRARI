@@ -1,0 +1,39 @@
+{
+  "articleId": "art-blackbody-planck-quantum",
+  "slug": "blackbody-radiation-planck-catastrophe",
+  "title": "紫外線災難與量子黎明：普朗克如何用離散能量計數拯救古典熱力學？",
+  "knowledgePoints": [
+    {
+      "id": "kp-blackbody-uv-catastrophe",
+      "label": "瑞利－金斯發散與紫外線災難",
+      "suggestedQuestion": "為什麼古典能量均分定理結合電磁駐波會導致紫外線能量發散至無限大？",
+      "keywords": ["紫外線災難", "瑞利－金斯定律", "能量均分定理", "模態密度", "k_B T"],
+      "plainExplanation": "在恆溫空腔中，單位體積能容納的電磁駐波模態數隨頻率平方 (8πν²/c³) 急速成長；若依照古典統計力學讓每個模態都平等分得一份熱能 k_B T，短波高頻區域的總輻射能量積分將會發散到無窮大，完全違背現實物理觀測。",
+      "anchorSentenceId": "sent-431a93a7"
+    },
+    {
+      "id": "kp-blackbody-planck-freezeout",
+      "label": "能量量子化與高頻指數凍結",
+      "suggestedQuestion": "普朗克的離散能量假設 E_n = n hν 是如何凍結高頻紫外線模態的？",
+      "keywords": ["普朗克常數", "離散能階", "指數凍結", "配分函數", "hν"],
+      "plainExplanation": "普朗克限制振盪子只能以最小能量單元 hν 的整數倍吸收或釋放能量。當頻率進入紫外線區、單份門檻 hν 遠大於熱能 k_B T 時，熱漲落幾乎無法激發哪怕第一階能量 (n=1)，使高頻模態的熱平衡平均能量呈指數級歸零，徹底消除無限大發散。",
+      "anchorSentenceId": "sent-921ac1de"
+    },
+    {
+      "id": "kp-blackbody-unified-laws",
+      "label": "普朗克定律統一維恩與史蒂芬－波茲曼公式",
+      "suggestedQuestion": "普朗克公式如何同時導出維恩位移定律與溫度四次方的總輻射通量？",
+      "keywords": ["普朗克定律", "維恩位移定律", "史蒂芬－波茲曼", "T^4", "峰值波長"],
+      "plainExplanation": "普朗克光譜公式在低頻自動還原瑞利－金斯定律、高頻還原維恩指數衰減；對波長求極值即可得到峰值波長與溫度成反比的維恩位移定律，而對全波段積分則精確證明總輻射通量正比於絕對溫度的四次方 (σT⁴)。",
+      "anchorSentenceId": "sent-8b989c63"
+    },
+    {
+      "id": "kp-blackbody-planck-vs-einstein",
+      "label": "腔壁振盪子計數與光量子概念的區別",
+      "suggestedQuestion": "普朗克在 1901 年已經認為光本身是一顆顆光子嗎？",
+      "keywords": ["腔壁振盪子", "愛因斯坦", "光量子", "1905", "光子"],
+      "plainExplanation": "普朗克在 1901 年論文中其實只把能量量子化當作腔壁物質振盪子交換熱能的離散計數規則，仍深信空間中的光波是連續的；直到 1905 年愛因斯坦研究光電效應時，才正式提出電磁輻射場本身就由離散光量子構成的革命性觀點。",
+      "anchorSentenceId": "sent-40b3a44b"
+    }
+  ]
+}
