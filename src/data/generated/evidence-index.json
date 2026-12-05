@@ -11177,15 +11177,15 @@
       "contextNote": "三、動手驗證：光程差、晶面間距與多層干涉銳化 · 第 2 段"
     },
     {
-      "sentenceId": "sent-056c6607",
+      "sentenceId": "sent-b496f19b",
       "articleId": "art-bragg-diffraction-xray",
       "sectionId": "sec-3-d692e4",
       "sectionTitle": "三、動手驗證：光程差、晶面間距與多層干涉銳化",
       "paragraphIndex": 1,
-      "exactQuote": "3. **驗證波長上限**：將 X 光波長 $\\lambda$ 拉大超過 $2d$，確認整個 $0^\\circ\\text{–}90^\\circ$ 掃描區間內所有布拉格峰全數消失。",
+      "exactQuote": "3. **驗證波長上限**：將 X 光波長 $\\lambda$ 拉大超過 $2d$，確認光譜掃描區間（$1^\\circ\\text{–}89^\\circ$，滑桿 $2^\\circ\\text{–}88^\\circ$）內所有布拉格峰全數消失。",
       "charStart": 3842,
-      "charEnd": 3931,
-      "contentHash": "056c6607065e24b9b9e9a17501da0f03903ea2a2b1137ad4479c62fbc20366e9",
+      "charEnd": 3960,
+      "contentHash": "b496f19b1b81a9dcbfb7e7662fab975fafbc8bfb58ae678fdf94912ad93b289f",
       "contextNote": "三、動手驗證：光程差、晶面間距與多層干涉銳化 · 第 2 段"
     },
     {
@@ -11195,8 +11195,8 @@
       "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
       "paragraphIndex": 0,
       "exactQuote": "布拉格父子利用這台 X 光光譜儀，在 1913 至 1914 年間率先解出了食鹽（$\\text{NaCl}$）、金剛石與閃鋅礦的原子座標，並因此共享 1915 年諾貝爾物理學獎。",
-      "charStart": 4283,
-      "charEnd": 4372,
+      "charStart": 4341,
+      "charEnd": 4430,
       "contentHash": "717257eff485803deea178db32f23dcdee763723a90050a11c8b0570721a56af",
       "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 1 段"
     },
@@ -11207,8 +11207,8 @@
       "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
       "paragraphIndex": 0,
       "exactQuote": "更深遠的是，這套方法在四十年後徹底改寫了生命科學。",
-      "charStart": 4373,
-      "charEnd": 4398,
+      "charStart": 4431,
+      "charEnd": 4456,
       "contentHash": "7953f1a587a4b11bd3be5db269f82188bb65ff232e93044b2ba6b7272648a5cf",
       "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 1 段"
     },
@@ -11219,8 +11219,8 @@
       "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
       "paragraphIndex": 1,
       "exactQuote": "1953 年 4 月 25 日，羅莎琳·富蘭克林（Rosalind E. Franklin）與雷蒙德·高斯林（Raymond G. Gosling）在《Nature》發表〈Molecular Configuration in Sodium Thymonucleate〉，公布了高濕度 B 型 DNA 纖維的 X 光繞射影像（著名的「第 51 號照片」）。",
-      "charStart": 4515,
-      "charEnd": 4692,
+      "charStart": 4573,
+      "charEnd": 4750,
       "contentHash": "fc08572a63c411dd34d9d3f87b0cc79c47f90685bc31503bc375887e2070f30b",
       "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 2 段"
     },
@@ -11231,8 +11231,8 @@
       "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
       "paragraphIndex": 1,
       "exactQuote": "雖然 DNA 纖維並非三維完美單晶，但螺旋週期結構同樣遵循布拉格繞射與傅立葉變換幾何：\n- 影像中央清晰的 **X 字形交叉層線** 直接宣告了分子的螺旋構型；\n- 最外緣強烈的子午線繞射弧對應 $d = 3.4\\,\\text{Å}$（$0.34\\,\\text{nm}$），正是相鄰鹼基對之間的堆疊間距；\n- 層線間距則鎖定了每圈螺旋的螺距為 $34\\,\\text{Å}$（約 $10$ 個鹼基對一圈）。",
-      "charStart": 4693,
-      "charEnd": 4895,
+      "charStart": 4751,
+      "charEnd": 4953,
       "contentHash": "bd94ec2bb2ff89a58dc5632c79930b4af878e11931b7d9dc2e34d56c501e101d",
       "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 2 段"
     },
@@ -11243,8 +11243,8 @@
       "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
       "paragraphIndex": 2,
       "exactQuote": "需要注意的是，X 光繞射並非毫無限制：由於偵測器只能量測散射波的強度 $I \\propto |F(\\mathbf{G})|^2$ 而丟失了相位資訊，解析複雜蛋白質大分子時必須克服著名的**相位問題（Phase Problem）**（例如透過重原子同晶置換或異常色散法）；此外，真實晶體中原子熱振動會以德拜－瓦勒因子（Debye–Waller Factor）衰減高角度繞射峰強度，且晶胞內不同原子的幾何排布會透過**結構因子 $F_{hkl}$** 造成特定階數的系統性消光（例如體心立方晶格在 $h+k+l$ 為奇數時繞射強度為零）。",
-      "charStart": 5277,
-      "charEnd": 5544,
+      "charStart": 5335,
+      "charEnd": 5602,
       "contentHash": "86177f60793fd45447fa9b75458eb78f5dd6463f398e071d4b69cf42cfc8cbe7",
       "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 3 段"
     },
@@ -11255,8 +11255,8 @@
       "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
       "paragraphIndex": 2,
       "exactQuote": "即便如此，布拉格那條簡潔的 $2d\\sin\\theta = n\\lambda$，依然是人類凝視原子世界最銳利的一把尺。",
-      "charStart": 5545,
-      "charEnd": 5604,
+      "charStart": 5603,
+      "charEnd": 5662,
       "contentHash": "5b7e283e6aa4ba55b69868e4c20cd117431de6c75ea58ee4edcf13e86c3dc501",
       "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 3 段"
     }

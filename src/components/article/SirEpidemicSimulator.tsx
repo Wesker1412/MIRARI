@@ -226,7 +226,10 @@ export const SirEpidemicSimulator: React.FC = () => {
         </div>
 
         <div className="rounded-xl border border-slate-800 bg-slate-900/80 p-3">
-          <div className="mb-1 text-xs text-slate-400">S–I 相平面軌跡</div>
+          <div className="mb-1 flex justify-between text-xs text-slate-400">
+            <span>S–I 相平面軌跡</span>
+            <span className="text-sky-400">● 第 160 天</span>
+          </div>
           <svg viewBox={`0 0 ${pw} ${ph}`} className="h-auto w-full">
             <rect x={32} y={16} width={pPlotW} height={pPlotH} fill="none" stroke="#1e293b" />
             {r0 > 1 && (
@@ -241,7 +244,13 @@ export const SirEpidemicSimulator: React.FC = () => {
               />
             )}
             <path d={phasePath} fill="none" stroke="#fb7185" strokeWidth="2.2" />
-            <circle cx={pToX(sim.sFinal)} cy={pToY(0)} r="3.5" fill="#38bdf8" />
+            <circle
+              data-testid="sir-phase-endpoint"
+              cx={pToX(sim.sFinal)}
+              cy={pToY(sim.iEnd)}
+              r="3.5"
+              fill="#38bdf8"
+            />
             <text x={32 + pPlotW / 2} y={ph - 6} textAnchor="middle" fill="#94a3b8" fontSize="10">
               易感比例 S/N →
             </text>
