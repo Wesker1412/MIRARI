@@ -40633,15 +40633,15 @@
       "contextNote": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據 · 第 5 段"
     },
     {
-      "sentenceId": "sent-7e7c0f7d",
+      "sentenceId": "sent-b5edd7a1",
       "articleId": "art-milankovitch-ice-age-pacemaker",
       "sectionId": "sec-3-6e4eac",
       "sectionTitle": "三、動手驗證：拆解三大軌道週期與冰量非線性響應",
       "paragraphIndex": 0,
-      "exactQuote": "下方模擬器同時呈現 **地球公轉軌道與自轉軸幾何視圖**，以及過去 **40 萬年** 的 **北緯 65° 夏至日射量 $Q_{65^\\circ\\text{N}}$ 與簡化冰量響應曲線**：",
+      "exactQuote": "下方模擬器為**教學機制示意模型**（以主導正弦週期合成偏心率、傾角與歲差，並採簡化一維冰量規則，**並非**過去 40 萬年的實際天文曆表或深海岩芯古氣候重建），同步呈現 **地球公轉軌道與自轉軸幾何示意**，以及 400 kyr 示意視窗內的 **北緯 65° 夏至日射量 $Q_{65^\\circ\\text{N}}$ 與簡化冰量響應曲線**：",
       "charStart": 3983,
-      "charEnd": 4079,
-      "contentHash": "7e7c0f7dc27619cf95e3806382eb30cbdff74ebee171afa00bfb789892b3c061",
+      "charEnd": 4157,
+      "contentHash": "b5edd7a161fc2a5a149530bb587084496a5541ce8e59a9fc4f10fa25734f6c5e",
       "contextNote": "三、動手驗證：拆解三大軌道週期與冰量非線性響應 · 第 1 段"
     },
     {
@@ -40651,21 +40651,33 @@
       "sectionTitle": "三、動手驗證：拆解三大軌道週期與冰量非線性響應",
       "paragraphIndex": 1,
       "exactQuote": "1. **單獨開關三大週期**：勾選或關閉「偏心率（100 kyr）」、「傾角（41 kyr）」與「歲差（23 kyr）」，觀察傾角與歲差如何各自直接大幅改寫 $65^\\circ\\text{N}$ 夏至日射，而偏心率則像包絡線一樣調變歲差波動的強弱。",
-      "charStart": 4178,
-      "charEnd": 4303,
+      "charStart": 4334,
+      "charEnd": 4459,
       "contentHash": "001136b5c829c8e7d1a2831aba404c2cfedce3bf70d05506c4d3868f7ac9d9fb",
       "contextNote": "三、動手驗證：拆解三大軌道週期與冰量非線性響應 · 第 2 段"
     },
     {
-      "sentenceId": "sent-717aecf9",
+      "sentenceId": "sent-392b4790",
       "articleId": "art-milankovitch-ice-age-pacemaker",
       "sectionId": "sec-3-6e4eac",
       "sectionTitle": "三、動手驗證：拆解三大軌道週期與冰量非線性響應",
       "paragraphIndex": 1,
-      "exactQuote": "2. **定位冰期與間冰期**：拖動時間軸滑桿（$-400\\,\\text{kyr}$ 至今日），觀察當北半球夏至落在遠日點且傾角偏小時，日射量跌入谷底、冰量曲線緩慢累積；而當日射量大幅回升時，冰蓋出現快速崩解（鋸齒狀「慢冷快暖」不對稱特徵）。",
-      "charStart": 4304,
-      "charEnd": 4425,
-      "contentHash": "717aecf9da55a3b2d374f5cb38213a8d4bf3bf75079aa1d026cd4510a89f7345",
+      "exactQuote": "2. **觀察機制不對稱性（非實際年份定位）**：拖動「示意時間軸（0–400 kyr）」滑桿，觀察當合成日射跌入谷底時，簡化冰量曲線如何緩慢累積；當日射大幅回升時，冰蓋出現快速崩解（鋸齒狀「慢冷快暖」機制特徵）。",
+      "charStart": 4460,
+      "charEnd": 4567,
+      "contentHash": "392b479064c57ece5e513b26ee0ec1b98891cffdc5f2abec3b163dab5c7aafd9",
+      "contextNote": "三、動手驗證：拆解三大軌道週期與冰量非線性響應 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-2a33ae8c",
+      "articleId": "art-milankovitch-ice-age-pacemaker",
+      "sectionId": "sec-3-6e4eac",
+      "sectionTitle": "三、動手驗證：拆解三大軌道週期與冰量非線性響應",
+      "paragraphIndex": 1,
+      "exactQuote": "請注意此軸僅作週期疊加示範，不可用於定位歷史上特定冰期的實際年代。",
+      "charStart": 4568,
+      "charEnd": 4601,
+      "contentHash": "2a33ae8c366c36e620c1e447ff53b7fc40ebfdc8b84bf6c88d3ccc76102a3f54",
       "contextNote": "三、動手驗證：拆解三大軌道週期與冰量非線性響應 · 第 2 段"
     },
     {
@@ -40675,8 +40687,8 @@
       "sectionTitle": "三、動手驗證：拆解三大軌道週期與冰量非線性響應",
       "paragraphIndex": 1,
       "exactQuote": "3. **測試冰雪反照率反饋強度**：調整「反照率與冰蓋非線性門檻」參數，體會為何微弱的 10 萬年偏心率調變必須靠地球內部非線性反饋，才能主導更新世晚期的十萬年冰期節奏。",
-      "charStart": 4426,
-      "charEnd": 4512,
+      "charStart": 4602,
+      "charEnd": 4688,
       "contentHash": "a89cd911cb23f0228ee10b5550600d00868a5b414a4921b7dff54c9adb88bb12",
       "contextNote": "三、動手驗證：拆解三大軌道週期與冰量非線性響應 · 第 2 段"
     },
@@ -40687,8 +40699,8 @@
       "sectionTitle": "四、十萬年難題與現代暖化的時間尺度區分",
       "paragraphIndex": 0,
       "exactQuote": "Hays 等人（1976）在論文中便誠實指出一個至今仍是古氣候學前沿焦點的謎題——**十萬年問題（100-kyr Problem）**：偏心率本身對年均日射的直接改變不到 $0.2\\%$，為何過去約 80 萬年間，全球冰量卻呈現最強烈的 10 萬年鋸齒狀大循環（每 10 萬年緩慢結冰、隨後快速融冰）？",
-      "charStart": 4849,
-      "charEnd": 5000,
+      "charStart": 5044,
+      "charEnd": 5195,
       "contentHash": "9807ec08046217caf12e2b67e9139de48eee7a92994b7749cfe028cf57bbc919",
       "contextNote": "四、十萬年難題與現代暖化的時間尺度區分 · 第 1 段"
     },
@@ -40699,8 +40711,8 @@
       "sectionTitle": "四、十萬年難題與現代暖化的時間尺度區分",
       "paragraphIndex": 0,
       "exactQuote": "現代研究指向多重地球內部非線性機制的協同放大：包括大型冰蓋下壓地殼的冰川均衡調整（Glacial Isostatic Adjustment）、冰雪反照率正反饋，以及南大洋深海釋放／吸收大氣 $\\text{CO}_2$ 的碳循環放大效應（冰期大氣 $\\text{CO}_2$ 約 $180\\text{–}190\\,\\text{ppm}$，間冰期約 $280\\,\\text{ppm}$）。",
-      "charStart": 5001,
-      "charEnd": 5193,
+      "charStart": 5196,
+      "charEnd": 5388,
       "contentHash": "21a8e528aa52bd092c6d17af9b71a7cb9cc408af6916273e010c05567a50b119",
       "contextNote": "四、十萬年難題與現代暖化的時間尺度區分 · 第 1 段"
     },
@@ -40711,8 +40723,8 @@
       "sectionTitle": "四、十萬年難題與現代暖化的時間尺度區分",
       "paragraphIndex": 1,
       "exactQuote": "最後必須釐清一個常見的時間尺度誤解：Hays 等人（1976）曾指出，**若排除人為溫室氣體排放**，依純粹軌道趨勢地球長期正緩慢朝向下一輪高緯度降溫演進——但這個自然軌道節拍是以**數萬年**為單位運作的。",
-      "charStart": 5539,
-      "charEnd": 5643,
+      "charStart": 5734,
+      "charEnd": 5838,
       "contentHash": "975dc78da091332d6caff28fb7d7bf6c718ce5b59d3033cf142cefdf35a1310b",
       "contextNote": "四、十萬年難題與現代暖化的時間尺度區分 · 第 2 段"
     },
@@ -40723,8 +40735,8 @@
       "sectionTitle": "四、十萬年難題與現代暖化的時間尺度區分",
       "paragraphIndex": 1,
       "exactQuote": "相較之下，工業革命以來短短不到兩百年內大氣 $\\text{CO}_2$ 已攀升至超過 $420\\,\\text{ppm}$，其輻射強迫速率比自然軌道變化快上數十倍，已遠遠壓過自然軌道降溫趨勢。",
-      "charStart": 5644,
-      "charEnd": 5739,
+      "charStart": 5839,
+      "charEnd": 5934,
       "contentHash": "c319117af290b749db652e1519173c9c522947df199b183b85efa76c26e99833",
       "contextNote": "四、十萬年難題與現代暖化的時間尺度區分 · 第 2 段"
     },
@@ -40735,8 +40747,8 @@
       "sectionTitle": "四、十萬年難題與現代暖化的時間尺度區分",
       "paragraphIndex": 1,
       "exactQuote": "理解米蘭科維奇循環，正好讓我們看清行星軌道如何以萬年尺度替地球定調，也看清氣候系統對能量微擾何等敏感。",
-      "charStart": 5740,
-      "charEnd": 5791,
+      "charStart": 5935,
+      "charEnd": 5986,
       "contentHash": "f03e28f04da013a301446f8ac66ca050a562cde01f9515b7e34e95f91e7b832c",
       "contextNote": "四、十萬年難題與現代暖化的時間尺度區分 · 第 2 段"
     }
@@ -53829,27 +53841,27 @@
       "contextNote": "三、動手驗證：SIR 曲線、相平面與疫苗干預 · 第 2 段"
     },
     {
-      "sentenceId": "sent-e766c3c8",
+      "sentenceId": "sent-7e4d6db3",
       "articleId": "art-sir-epidemic-herd-immunity",
       "sectionId": "sec-4-0d8587",
       "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
       "paragraphIndex": 0,
-      "exactQuote": "從相平面守恆式還能看出一個違反直覺的公衛紅利：**「壓平曲線（Flattening the Curve）」不只是為了避免醫院超載，它本身就能減少最終總感染人數。**",
+      "exactQuote": "從相平面守恆式還能看出一個違反直覺的公衛洞見：若比較兩個**全程維持固定參數**（且初始幾乎全易感）的理想情境，把 $R_0$ 從全程 $3.0$ 降為全程 $1.8$，理論最終累計感染比例會從 $94.0\\%$ 降至 $73.2\\%$——因為較低的峰值 $I_{\\max}$ 讓列車踩煞車時的「衝量」大幅減小，進而削減了流行過衝。",
       "charStart": 5852,
-      "charEnd": 5934,
-      "contentHash": "e766c3c886df44077a424e14a1027acfd751145bf59e5824cf2aa6d1e0c383a6",
+      "charEnd": 6018,
+      "contentHash": "7e4d6db390f853d9c05a8f9a695235d1b263258d272e050f35e9a9d8ac8b12bc",
       "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 1 段"
     },
     {
-      "sentenceId": "sent-24b2a401",
+      "sentenceId": "sent-33bc688f",
       "articleId": "art-sir-epidemic-herd-immunity",
       "sectionId": "sec-4-0d8587",
       "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
       "paragraphIndex": 0,
-      "exactQuote": "透過戴口罩、減少群聚等非藥物介入（NPI）把 $R_0$ 從 $3.0$ 暫時壓低到 $1.8$，最終累計感染比例會從 $94.0\\%$ 驟降至 $73.2\\%$——因為較低的峰值 $I_{\\max}$ 讓列車踩煞車時的「衝量」大幅減小，進而削減了流行過衝。",
-      "charStart": 5935,
-      "charEnd": 6064,
-      "contentHash": "24b2a401d572e46dfbb06a48ca52b4b9fead7899cbcf674494d395a225740a28",
+      "exactQuote": "不過必須嚴格區分**全程固定參數**與**暫時性非藥物介入（NPI）**：在真實疫情中，戴口罩或減少群聚往往只在特定期間實施；若介入過早解除、且當時剩餘易感比例仍高於解除後的門檻，疫情可能再度反彈，最終累計感染規模將高度取決於介入強度與解除時點，並非短暫壓低 $R_0$ 就能自動保證停在 $73.2\\%$。",
+      "charStart": 6019,
+      "charEnd": 6173,
+      "contentHash": "33bc688f472dee248375bc753c495fe0f3390c5e1d0f208058e1405ef156671a",
       "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 1 段"
     },
     {
@@ -53859,8 +53871,8 @@
       "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
       "paragraphIndex": 1,
       "exactQuote": "當然，正如 Fine 等人（2011）提醒的，經典 SIR 模型建立在多項理想化假設之上：\n- **均勻混合假設**：真實社會存在年齡層、職業與超級傳播者組成的異質接觸網路，高連結節點先被感染會改變有效門檻。",
-      "charStart": 6279,
-      "charEnd": 6383,
+      "charStart": 6496,
+      "charEnd": 6600,
       "contentHash": "863dfdba971089e5e2677c0a47dcd3903bfe5c74892b59dfa7c5b1abd44f8af1",
       "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 2 段"
     },
@@ -53871,8 +53883,8 @@
       "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
       "paragraphIndex": 1,
       "exactQuote": "- **持久免疫與固定人口**：若抗體隨時間衰退（轉為 SIRS 模型）或病原體持續免疫逃脫，疫情不會單波結束，而是轉入週期性地方流行（Endemic）振盪。",
-      "charStart": 6384,
-      "charEnd": 6463,
+      "charStart": 6601,
+      "charEnd": 6680,
       "contentHash": "d2ad8b0c9749442030239e2df3bec93b10426fdc6e402267e2fbf8054bae559f",
       "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 2 段"
     },
@@ -53883,8 +53895,8 @@
       "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
       "paragraphIndex": 1,
       "exactQuote": "- **疫苗保護力非 100%**：若疫苗阻斷傳播的有效率為 $E$（$0 < E \\le 1$），則實際需達成的接種覆蓋率須修正為 $v_c = p_c / E = (1 - 1/R_0)/E$；當 $E < p_c$ 時，單靠該疫苗無法獨力達成群體免疫。",
-      "charStart": 6464,
-      "charEnd": 6593,
+      "charStart": 6681,
+      "charEnd": 6810,
       "contentHash": "43cb501b1fcd98195471445b0244f5b9750f7fcd9995f46a124a41a99b02f52a",
       "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 2 段"
     },
@@ -53895,8 +53907,8 @@
       "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
       "paragraphIndex": 2,
       "exactQuote": "即便如此，Kermack 與 McKendrick 在近一世紀前寫下的這組三元方程，至今仍是理解所有傳染病門檻、疫苗覆蓋率目標與流行過衝現象最清澈的數學骨架。",
-      "charStart": 6910,
-      "charEnd": 6989,
+      "charStart": 7127,
+      "charEnd": 7206,
       "contentHash": "f39ac4982a370adcbbdae31e6941e7b7141f42334a8df6f2f3ab6ce9132df241",
       "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 3 段"
     }

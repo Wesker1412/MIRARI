@@ -79,10 +79,10 @@ export const MilankovitchOrbitSimulator: React.FC = () => {
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
         <div>
           <h4 className="text-base font-semibold text-white">
-            米蘭科維奇軌道日射與 40 萬年冰量響應模擬器
+            米蘭科維奇軌道日射與冰量機制模擬器（教學示意）
           </h4>
           <p className="text-xs text-slate-400">
-            獨立切換偏心率、傾角與歲差，觀察北緯 65° 夏至日射與非線性冰蓋演化
+            合成正弦週期與簡化冰量規則示意 · 非實際天文曆表或過去 40 萬年古氣候重建
           </p>
         </div>
         <div className="flex flex-wrap gap-2 text-xs">
@@ -155,8 +155,8 @@ export const MilankovitchOrbitSimulator: React.FC = () => {
 
         <div className="rounded-xl border border-slate-800 bg-slate-900/80 p-3 lg:col-span-2">
           <div className="mb-1 flex justify-between text-xs text-slate-400">
-            <span>上：65°N 夏至日射 (W/m²) · 下：全球冰量指標 V(t)</span>
-            <span>時間：{current.kyr} kyr</span>
+            <span>上：示意 65°N 夏至日射 (W/m²) · 下：簡化冰量指標 V(t)</span>
+            <span>示意進度：{current.kyr + 400} kyr</span>
           </div>
           <svg viewBox="0 0 430 210" className="h-auto w-full">
             <line x1={36} y1={102} x2={416} y2={102} stroke="#1e293b" />
@@ -171,13 +171,13 @@ export const MilankovitchOrbitSimulator: React.FC = () => {
               strokeDasharray="3 3"
             />
             <text x={36} y={206} fill="#64748b" fontSize="9">
-              -400 kyr
+              0 kyr (示意起點)
             </text>
             <text x={226} y={206} textAnchor="middle" fill="#64748b" fontSize="9">
-              -200 kyr
+              200 kyr (示意)
             </text>
             <text x={416} y={206} textAnchor="end" fill="#64748b" fontSize="9">
-              今日 (0 kyr)
+              400 kyr (非實際年代)
             </text>
           </svg>
         </div>
@@ -186,8 +186,8 @@ export const MilankovitchOrbitSimulator: React.FC = () => {
       <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
         <label className="rounded-xl border border-slate-800 bg-slate-900/60 p-3 text-xs">
           <div className="mb-1 flex justify-between">
-            <span className="text-slate-300">時間軸（千年前 kyr）</span>
-            <span className="font-mono text-rose-400">{selectedKyr} kyr</span>
+            <span className="text-slate-300">示意時間軸（0–400 kyr 週期示範，非實際年代）</span>
+            <span className="font-mono text-rose-400">{selectedKyr + 400} kyr</span>
           </div>
           <input
             type="range"
@@ -231,7 +231,7 @@ export const MilankovitchOrbitSimulator: React.FC = () => {
           </div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
-          <div className="text-[11px] text-slate-400">氣候態判讀</div>
+          <div className="text-[11px] text-slate-400">示意氣候態（教學模型）</div>
           <div className="font-mono text-sm font-semibold text-emerald-300">
             {current.iceVol > 0.65 ? '冰期（高冰量）' : current.iceVol < 0.3 ? '間冰期（溫暖）' : '過渡期'}
           </div>
