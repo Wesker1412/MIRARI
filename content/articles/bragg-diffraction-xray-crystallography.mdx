@@ -41,7 +41,7 @@ references:
 
 ## 一、為何需要 X 光？尺度匹配的繞射鐵律
 
-波動光學有一條無法繞過的物理限制：**探測波的波長 $\lambda$ 必須小於或約等於待測結構的特徵間距 $d$，才能產生可分辨的繞射圖樣。** 固體晶體中相鄰原子晶面的間距通常落在 $d \approx 0.1\text{–}0.5\,\text{nm}$（即 $1\text{–}5\,\text{Å}$），而銅靶 $K\alpha$ 特徵 X 光的波長恰好是 $\lambda \approx 0.154\,\text{nm}$（$1.54\,\text{Å}$），與化學鍵長度完美匹配。
+波動光學有一條無法繞過的幾何限制：由布拉格繞射條件 $n\lambda = 2d\sin\theta$ 與 $|\sin\theta| \le 1$ 可知，欲觀測到第 $n$ 階繞射峰的必要條件是 **$n\lambda \le 2d$**，一階繞射的嚴格上限為 **$\lambda \le 2d$**（波長不得超過晶面間距的兩倍；實務上常選用與 $d$ 同數量級或更短的 X 光以涵蓋多階繞射峰）。固體晶體中相鄰原子晶面的間距通常落在 $d \approx 0.1\text{–}0.5\,\text{nm}$（即 $1\text{–}5\,\text{Å}$），而銅靶 $K\alpha$ 特徵 X 光的波長恰好是 $\lambda \approx 0.154\,\text{nm}$（$1.54\,\text{Å}$），能同時滿足多階繞射條件。
 
 1912 年，馬克斯·馮·勞厄（Max von Laue）與同事首度讓 X 光穿過硫酸銅晶體，在底片上拍到對稱排列的繞射亮點，一舉證明了兩件事：X 光是電磁波，且晶體內部確實由週期性排列的原子構成。緊接著在 1913 年，威廉·亨利·布拉格（William Henry Bragg）與他年僅 22 歲的兒子威廉·勞倫斯·布拉格（William Lawrence Bragg）在《Proceedings of the Royal Society of London. Series A》發表經典論文〈The Reflection of X-rays by Crystals〉，不僅設計出首台 X 光光譜儀，更提出了一個流傳百年的幾何洞見：把晶體中無數原子點想像成一疊彼此平行、間距為 $d$ 的半透明「原子鏡面」。
 
@@ -57,7 +57,7 @@ $$\Delta L = 2d\sin\theta$$
 
 $$2d\sin\theta = n\lambda \qquad (n = 1, 2, 3, \dots)$$
 
-其中正整數 $n$ 稱為**繞射階數（Diffraction Order）**。由公式立刻能讀出一個關鍵物理上限：因為 $|\sin\theta| \le 1$，若波長過長以致 $\lambda > 2d$，就連最低階 $n = 1$ 也無解，晶體對該波長而言完全無法產生布拉格繞射峰。
+其中正整數 $n$ 稱為**繞射階數（Diffraction Order）**。由公式立刻能讀出各階繞射的嚴格幾何條件：因為 $|\sin\theta| \le 1$，正整數階 $n$ 必須滿足 **$n\lambda \le 2d$**；對最低階 $n = 1$ 而言，條件為 **$\lambda \le 2d$**。一旦波長超過 $2d$，就連一階繞射也無實數解，晶體對該波長而言完全無法產生布拉格繞射峰。
 
 為什麼實際 X 光繞射儀量測到的不是寬平起伏的波紋，而是一根根像針一樣尖銳的強度峰值？關鍵在於晶體裡不是只有兩層原子，而是有成千上萬層（$N \gg 1$）整齊堆疊的晶面。設相鄰兩層之間的相位差為 $\phi = \frac{2\pi}{\lambda}(2d\sin\theta) = \frac{4\pi d \sin\theta}{\lambda}$，將 $N$ 層等振幅散射波疊加後，歸一化繞射強度服從多光束干涉函數：
 

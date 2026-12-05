@@ -12,6 +12,8 @@ function solveSirRk4(r0: number, infectiousDays: number, vaxFraction: number): {
   peakI: number;
   peakDay: number;
   sFinal: number;
+  iEnd: number;
+  converged: boolean;
   totalInfected: number;
   herdThreshold: number;
   overshoot: number;
@@ -72,11 +74,13 @@ function solveSirRk4(r0: number, infectiousDays: number, vaxFraction: number): {
 
   const herdThreshold = r0 > 1 ? 1 - 1 / r0 : 0;
   const sFinal = s;
+  const iEnd = i;
+  const converged = iEnd < 0.001 && r0 * sFinal < 1;
   const totalInfected = Math.max(0, s0 + i0 - sFinal);
   const sThreshold = r0 > 1 ? 1 / r0 : 1;
-  const overshoot = r0 > 1 && s0 > sThreshold ? Math.max(0, sThreshold - sFinal) : 0;
+  const overshoot = converged && r0 > 1 && s0 > sThreshold ? Math.max(0, sThreshold - sFinal) : 0;
 
-  return { series, peakI, peakDay, sFinal, totalInfected, herdThreshold, overshoot };
+  return { series, peakI, peakDay, sFinal, iEnd, converged, totalInfected, herdThreshold, overshoot };
 }
 
 export const SirEpidemicSimulator: React.FC = () => {
@@ -134,7 +138,7 @@ export const SirEpidemicSimulator: React.FC = () => {
             Kermack–McKendrick SIR 傳染病動力學與流行過衝模擬器
           </h4>
           <p className="text-xs text-slate-400">
-            RK4 數值積分 · 同步觀察時間序列 S(t), I(t), R(t) 與 S–I 相平面軌跡
+            RK4 數值積分（模擬窗 0–160 天）· 同步觀察時間序列 S(t), I(t), R(t) 與 S–I 相平面軌跡
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -323,15 +327,18 @@ export const SirEpidemicSimulator: React.FC = () => {
           </div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
-          <div className="text-[11px] text-slate-400">最終累計感染</div>
+          <div className="text-[11px] text-slate-400">截至第 160 天累計感染</div>
           <div className="font-mono text-sm font-semibold text-emerald-300">
             {(sim.totalInfected * 100).toFixed(1)}%
+            {!sim.converged && <span className="ml-1 text-[10px] text-amber-300">(未收斂)</span>}
           </div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
-          <div className="text-[11px] text-slate-400">流行過衝量</div>
+          <div className="text-[11px] text-slate-400">
+            {sim.converged ? '流行過衝量' : '過衝量（D160 未收斂）'}
+          </div>
           <div className="font-mono text-sm font-semibold text-sky-300">
-            +{(sim.overshoot * 100).toFixed(1)}%
+            {sim.converged ? `+${(sim.overshoot * 100).toFixed(1)}%` : '尚未收斂'}
           </div>
         </div>
       </div>
