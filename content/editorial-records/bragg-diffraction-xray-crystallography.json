@@ -1,0 +1,114 @@
+{
+  "articleId": "art-bragg-diffraction-xray",
+  "slug": "bragg-diffraction-xray-crystallography",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-05T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-bragg-bragg-1913",
+        "citation": "Bragg, W. H., & Bragg, W. L. (1913). \"The Reflection of X-rays by Crystals.\" Proceedings of the Royal Society of London. Series A, 88(605), 428–438.",
+        "doi": "10.1098/rspa.1913.0040",
+        "peerReviewStatus": "已完成同行評審 (Proceedings of the Royal Society of London. Series A 1913 年 X 光晶體學奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "William Henry Bragg (University of Leeds)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Proceedings of the Royal Society of London. Series A Vol. 88, No. 605, pp. 428–438 (1913), DOI: 10.1098/rspa.1913.0040：確認 X 光光譜儀實驗設計、晶體原子面反射幾何與布拉格繞射條件 2d sin θ = nλ 之實驗驗證。"
+        },
+        "verifiedClaims": [
+          "X 光在週期性晶體原子面間之建設性干涉滿足布拉格定律 2d sin θ = nλ，其中 θ 為掠射角、d 為晶面間距",
+          "當波長 λ > 2d 時不存在任何實數解 θ，無法產生布拉格繞射峰",
+          "N 層平行晶面之多光束干涉強度隨 N 增加而急劇銳化，半高全寬反比於參與干涉之晶面層數 N"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "布拉格幾何光程差 ΔL = 2d sin θ 與多層等振幅干涉函數 I(θ) = I₀ [sin(Nφ/2) / (N sin(φ/2))]²",
+            "波長尺度匹配條件 λ ≤ 2d 與謝樂峰寬反比晶粒尺寸關係"
+          ],
+          "empiricalFindings": [
+            "1913 年布拉格父子以 X 光光譜儀量測食鹽等晶體之銳利繞射峰並反推原子間距"
+          ],
+          "hypothesesAndModels": [
+            "運動學繞射近似假設單次弱散射、忽略多重散射（動力學繞射效應）與熱振動德拜－瓦勒衰減"
+          ]
+        }
+      },
+      {
+        "id": "ref-franklin-gosling-1953",
+        "citation": "Franklin, R. E., & Gosling, R. G. (1953). \"Molecular Configuration in Sodium Thymonucleate.\" Nature, 171(4356), 740–741.",
+        "doi": "10.1038/171740a0",
+        "peerReviewStatus": "已完成同行評審 (Nature 1953 年 DNA X 光繞射經典論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Rosalind E. Franklin (King's College London)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature Vol. 171, Issue 4356, pp. 740–741 (1953), DOI: 10.1038/171740a0：確認鈉鹽 DNA 纖維在高濕度下呈現 B 型繞射圖樣（Photo 51），其 X 形交叉層線揭示螺旋構型，子午線強反射對應 3.4 Å 鹼基對間距與 34 Å 螺距，磷酸骨架位於外側。"
+        },
+        "verifiedClaims": [
+          "高濕度 B 型 DNA 纖維之 X 光繞射圖樣呈現 X 形螺旋特徵，子午線強繞射對應 3.4 Å 鹼基堆疊間距與 34 Å 螺距"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "螺旋週期結構之傅立葉變換與布拉格層線間距反演關係"
+          ],
+          "empiricalFindings": [
+            "Franklin & Gosling (1953) 實驗測得 DNA A/B 兩型隨濕度轉換及 B 型 3.4 Å / 34 Å 結構參數"
+          ],
+          "hypothesesAndModels": [
+            "纖維繞射與單晶三維繞射在方位角平均上存在差異，須結合模型建構解析原子座標"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "2d\\sin\\theta = n\\lambda",
+        "unitConsistency": "晶面間距 d [nm 或 Å] 與波長 λ [nm 或 Å] 皆具長度因次 [L]，sin θ 與階數 n 為無因次量，左右因次完全一致",
+        "verified": true
+      },
+      {
+        "formula": "I(\\theta) = I_0 \\left[ \\frac{\\sin(N\\phi/2)}{N\\sin(\\phi/2)} \\right]^2, \\qquad \\phi = \\frac{4\\pi d\\sin\\theta}{\\lambda}",
+        "unitConsistency": "相位差 φ 為無因次弧度 [rad]，干涉括號項為無因次歸一化因子，強度 I(θ) 與 I₀ 具相同輻射強度因次",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以幾何光程差 ΔL = 2d sin θ、相位差 φ = 4πd sin θ / λ 與 N 層多光束運動學干涉函數 I(θ) = [sin(Nφ/2)/(N sin(φ/2))]² 計算 0°–90° 繞射光譜並同步繪製二維原子晶格波前",
+      "numericalMethod": "於 θ ∈ [1°, 89°] 採 0.25° 步長掃描計算精確解析干涉強度，當 sin(φ/2) → 0 時以洛必達極限處理歸一化強度為 1.0，避免除以零數值奇異點",
+      "modelAssumptionsAndLimits": "採用單色平面波與單次散射運動學近似，未納入原子形狀因子 f(θ)、晶胞結構因子系統消光 F_hkl 與高角度德拜－瓦勒熱振動衰減"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "可見光顯微鏡看不到食鹽原子的尺度謎題 -> X 光波長匹配與布拉格原子鏡面意象 -> 推導 2d sin θ = nλ 與 λ ≤ 2d 上限 -> 多層 N 晶面干涉銳化 -> 互動模擬器對準布拉格峰與測試層數效應 -> 從 NaCl 到 DNA Photo 51 應用與相位問題邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "掠射角（Glancing Angle, θ）",
+        "intuitiveExplanation": "X 光入射方向與原子晶面本身之間的夾角，類似打水漂時石子貼近水面的角度，而非一般光學以法線量測的入射角"
+      },
+      {
+        "term": "光程差（Optical Path Difference, 2d sin θ）",
+        "intuitiveExplanation": "打進第二層原子的光線比第一層多走的一去一回額外路程；只有當這段多出來的路剛好是完整波長倍數時，兩道波才會步調一致地疊加放大"
+      },
+      {
+        "term": "相位問題（Phase Problem）",
+        "intuitiveExplanation": "X 光底片與偵測器只能記錄亮點有多亮（波的振幅平方），卻會丟失光波抵達時的波峰時間點（相位），使複雜大分子反演需要額外實驗技巧"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在沒有任何玻璃透鏡能聚焦 X 光的前提下，物理學家如何僅憑 2d sin θ = nλ 與底片上的繞射亮點，精準反推出食鹽與 DNA 內部的原子排布？",
+    "interactiveRole": "BraggDiffractionSimulator 同步呈現二維晶格中相鄰晶面的額外光程 2d sin θ 與 0°–90° 多層干涉光譜，讓讀者直觀感受層數 N 如何把寬波紋壓成針狀布拉格峰，以及 λ > 2d 時繞射峰徹底消失的物理上限"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分布拉格掠射角 θ（相對晶面）與幾何光學入射角（相對法線），避免公式 2d sin θ 與 2d cos θ 混淆",
+    "於干涉函數分母 sin(φ/2) = 0 處實作精確極限處理，確保在嚴格布拉格角時輸出歸一化強度 1.000 而無 NaN"
+  ],
+  "unconfirmedLimits": [
+    "模擬器未納入三維倒晶格 Ewald 球完整幾何、多原子晶胞結構因子系統消光與多重散射動力學繞射修正",
+    "實際單晶結構解析仍須透過異常色散或分子置換法解決相位問題"
+  ]
+}

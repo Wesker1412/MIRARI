@@ -47,7 +47,7 @@
         "citation": "Bard, A. J., & Faulkner, L. R. (2001). Electrochemical Methods: Fundamentals and Applications (2nd ed.). John Wiley & Sons."
       }
     ],
-    "contentHash": "9a3d2ea60c155f4b3e980e90590d87410e9b7be03f08d4b40b78ccce3cb7cdd2",
+    "contentHash": "31a2d324486f407797869e1692610d8ab83f2edda6fd87a7832a71580b1df6a0",
     "sections": [
       {
         "id": "sec-1-19734f",
@@ -658,7 +658,7 @@
       }
     ],
     "totalWordCount": 4967,
-    "lastIndexedAt": "2026-12-04T07:00:44.236Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.451Z"
   },
   {
     "id": "art-neuron-action-potential",
@@ -722,7 +722,7 @@
     "creationModel": "gemini-2.5-pro",
     "feedbackId": "fb-art-neuron-action-potential",
     "createdAt": "2026-11-01T19:00:00Z",
-    "contentHash": "7e749757d81cb277a5296fcbdb33956d339dd33da21fecca882fb4020544da73",
+    "contentHash": "9bb44ee2d790be219601facb01814acebd0a7607d36c8ec04dd6ab1f3979835e",
     "sections": [
       {
         "id": "sec-1-6b1dc2",
@@ -1100,7 +1100,7 @@
       }
     ],
     "totalWordCount": 1930,
-    "lastIndexedAt": "2026-12-04T07:00:44.240Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.464Z"
   },
   {
     "id": "art-active-matter-vicsek",
@@ -1161,7 +1161,7 @@
         "doi": "10.1073/pnas.1005766107"
       }
     ],
-    "contentHash": "393cc5e50ed5332fac273b4fad6681eed576222d5d37422d8d75d64759bd0ed7",
+    "contentHash": "f5b0058e618cbdf395e17078922d6a6aa520c00184ca171c4bec391320554b42",
     "sections": [
       {
         "id": "sec-1-15fce3",
@@ -1976,7 +1976,7 @@
       }
     ],
     "totalWordCount": 6268,
-    "lastIndexedAt": "2026-12-04T07:00:44.242Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.497Z"
   },
   {
     "id": "art-altermagnetism-spin-splitting",
@@ -2032,7 +2032,7 @@
         "doi": "10.1038/s41586-023-06907-7"
       }
     ],
-    "contentHash": "7a26d7e6d7128fb9e0252813c4f9a61d7d695f80c0f8d95e32c073dcb6fd78c2",
+    "contentHash": "f39a2cfa484bebffc24bb7f367b68e84a1c6a9dac762fad58c2e369a07b4b758",
     "sections": [
       {
         "id": "sec-1-3f5c35",
@@ -2730,7 +2730,7 @@
       }
     ],
     "totalWordCount": 5790,
-    "lastIndexedAt": "2026-12-04T07:00:44.248Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.536Z"
   },
   {
     "id": "art-ambient-nickelate-superconductivity",
@@ -2781,7 +2781,7 @@
         "doi": "10.1038/s41586-025-08755-z"
       }
     ],
-    "contentHash": "8152d550d8bd9d725dd5dfd58c81db4634deeaa8f8f6a6a854e955fe9854924e",
+    "contentHash": "1467b584205ed91430f2d8791265d819c2f10786890d6bde0cbb17a2460cbaba",
     "sections": [
       {
         "id": "sec-1-811245",
@@ -3393,7 +3393,7 @@
       }
     ],
     "totalWordCount": 5606,
-    "lastIndexedAt": "2026-12-04T07:00:44.252Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.557Z"
   },
   {
     "id": "art-amoc-tipping-fovs",
@@ -3444,7 +3444,7 @@
         "doi": "10.3402/tellusa.v13i2.9491"
       }
     ],
-    "contentHash": "9c1943ab0babdb57db9d5d3eab8e0397e1d8991d08b20581a078ff31c722dcdb",
+    "contentHash": "e4d6ccd0902ab7973fb6b74ed353354872bcd5b499de1599f49851cec709edbb",
     "sections": [
       {
         "id": "sec-1-b9dc01",
@@ -4136,7 +4136,7 @@
       }
     ],
     "totalWordCount": 4961,
-    "lastIndexedAt": "2026-12-04T07:00:44.255Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.569Z"
   },
   {
     "id": "art-amygdala-memory-encoding",
@@ -4194,7 +4194,7 @@
       }
     ],
     "interactiveComponent": "AmygdalaMemorySimulator",
-    "contentHash": "9c32772055e5e1f19feb26ed59718a88467de5a620a9c1153e33d27335e900b1",
+    "contentHash": "c6b19693c8ec657ac23751a28249c8f9c73bd9ee8fab5bf8283a4ec0d2f74ce1",
     "sections": [
       {
         "id": "sec-1-c3d6d2",
@@ -4672,7 +4672,7 @@
       }
     ],
     "totalWordCount": 2692,
-    "lastIndexedAt": "2026-12-04T07:00:44.259Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.587Z"
   },
   {
     "id": "art-anderson-localization",
@@ -4723,7 +4723,7 @@
         "doi": "10.1038/nature07000"
       }
     ],
-    "contentHash": "faf991da51dbdd4ae0c9f59a5ecdf200b084607c32cfeb7d2211d75eb3f231bb",
+    "contentHash": "b56afd9c5c80bfad1cacfd66367e8f04d1242eb2af20e3adfb6cdd6cc89fdcf8",
     "sections": [
       {
         "id": "sec-1-f17278",
@@ -5328,7 +5328,7 @@
       }
     ],
     "totalWordCount": 4276,
-    "lastIndexedAt": "2026-12-04T07:00:44.260Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.621Z"
   },
   {
     "id": "art-atp-synthase-rotary",
@@ -5383,7 +5383,7 @@
       }
     ],
     "interactiveComponent": "AtpSynthaseSimulator",
-    "contentHash": "3314ea4e00bbbecc2592ea17b40f022942c3791742dfe9e3b200058fca2e961e",
+    "contentHash": "69edc4484567d3e486ce04041e4fbbaf3ab0710654891fe0a3b8d4dcc88cd180",
     "sections": [
       {
         "id": "sec-1-f696c9",
@@ -6010,7 +6010,7 @@
       }
     ],
     "totalWordCount": 3670,
-    "lastIndexedAt": "2026-12-04T07:00:44.264Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.626Z"
   },
   {
     "id": "art-attosecond-hhg",
@@ -6061,7 +6061,7 @@
         "doi": "10.1126/science.1059413"
       }
     ],
-    "contentHash": "a6e7e78fd3a5b0040bb56262d64a006cb190913dde21db26cb08125bdf413f68",
+    "contentHash": "9b6bf412775b67d09169bb7b4e2a46dfc494a9b6f67846f365723613d750df99",
     "sections": [
       {
         "id": "sec-1-83a0fd",
@@ -6634,7 +6634,7 @@
       }
     ],
     "totalWordCount": 4727,
-    "lastIndexedAt": "2026-12-04T07:00:44.266Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.637Z"
   },
   {
     "id": "art-bacterial-chemotaxis",
@@ -6695,7 +6695,7 @@
         "doi": "10.1038/43199"
       }
     ],
-    "contentHash": "da657cd5edc1a6f08ec245e97719e00e44c6199c92cfa120fca50acd306d7fb2",
+    "contentHash": "ecce1cbf4dab4a0b13b1c67f772648cc9b07ddb463237cb81f7b927c29d3f947",
     "sections": [
       {
         "id": "sec-1-9464f5",
@@ -7672,7 +7672,7 @@
       }
     ],
     "totalWordCount": 7882,
-    "lastIndexedAt": "2026-12-04T07:00:44.269Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.652Z"
   },
   {
     "id": "art-bcs-superconductivity",
@@ -7731,7 +7731,7 @@
       }
     ],
     "interactiveComponent": "SuperconductivityBcsSimulator",
-    "contentHash": "b1fd3b1aa0cf68ad4dd9365b011a3eb69ba10c7a5f9eca26a57702198760273e",
+    "contentHash": "d0b6fcbbc39d19b167f8a5bc32e091166b167483fcae0e17b1ab91b428bc8585",
     "sections": [
       {
         "id": "sec-1-430201",
@@ -8460,7 +8460,7 @@
       }
     ],
     "totalWordCount": 4019,
-    "lastIndexedAt": "2026-12-04T07:00:44.273Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.665Z"
   },
   {
     "id": "art-bell-inequality-entanglement",
@@ -8515,7 +8515,7 @@
       }
     ],
     "interactiveComponent": "BellInequalitySimulator",
-    "contentHash": "6ed5afe5b3ae9557f3b1d036917c8c83b664b411320ddbbcff2680f8761157b0",
+    "contentHash": "f61333ce2c36d4a3a926f9c8e789c7622425077eb71cc4a3f54dd75ba7620673",
     "sections": [
       {
         "id": "sec-1-e4d31b",
@@ -9200,7 +9200,7 @@
       }
     ],
     "totalWordCount": 4130,
-    "lastIndexedAt": "2026-12-04T07:00:44.275Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.684Z"
   },
   {
     "id": "art-bz-chemical-oscillator",
@@ -9254,7 +9254,7 @@
         "doi": "10.1063/1.1668896"
       }
     ],
-    "contentHash": "f9184a862d6804b12491a261a427d244f89c8ffc0d0eb1d7ec327837d2604a17",
+    "contentHash": "09c084b96e6961a2c668fe2d36f6d078ee771d61845854e3ed5cda35f687945c",
     "sections": [
       {
         "id": "sec-1-10910b",
@@ -9721,7 +9721,7 @@
       }
     ],
     "totalWordCount": 3103,
-    "lastIndexedAt": "2026-12-04T07:00:44.276Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.704Z"
   },
   {
     "id": "art-biomolecular-condensates",
@@ -9778,7 +9778,7 @@
         "doi": "10.1038/nrm.2017.7"
       }
     ],
-    "contentHash": "931ad21f443fb902e0a1fefe2bd6d62f19385191ef78a289bb25e9abdfb7c49a",
+    "contentHash": "02384efc5ac14d929e9d7cc7aefc8de582224a5f876a86de199e5b2157eaa788",
     "sections": [
       {
         "id": "sec-1-5a4851",
@@ -10523,7 +10523,7 @@
       }
     ],
     "totalWordCount": 5300,
-    "lastIndexedAt": "2026-12-04T07:00:44.277Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.708Z"
   },
   {
     "id": "art-biomolecular-diffusion-af3",
@@ -10577,7 +10577,7 @@
         "doi": "10.48550/arXiv.2011.13456"
       }
     ],
-    "contentHash": "f87e443cd010b6026639d972735a6068a9ce6326578669c53461fe950e775556",
+    "contentHash": "afe7f9a50d309624d0d48118059a410dfe4ede1f579f8f8e831ade8282202553",
     "sections": [
       {
         "id": "sec-1-3f8d90",
@@ -10996,7 +10996,7 @@
       }
     ],
     "totalWordCount": 3276,
-    "lastIndexedAt": "2026-12-04T07:00:44.281Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.724Z"
   },
   {
     "id": "art-bismuth-sulfide-photovoltaics",
@@ -11054,7 +11054,7 @@
       }
     ],
     "interactiveComponent": "PhotovoltaicRecombinationSimulator",
-    "contentHash": "5506e7792850eff188d3739f040082277e334f6ca06ba334b82503bce2569e4b",
+    "contentHash": "c2d4214c1d6b8e036253345b75766b0d724a72edca63d03aa4261996e472d7f2",
     "sections": [
       {
         "id": "sec-1-ab0c56",
@@ -11628,7 +11628,7 @@
       }
     ],
     "totalWordCount": 2919,
-    "lastIndexedAt": "2026-12-04T07:00:44.283Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.736Z"
   },
   {
     "id": "art-blackbody-planck-quantum",
@@ -11679,7 +11679,7 @@
         "doi": "10.1080/14786440009463878"
       }
     ],
-    "contentHash": "8ad95f8cdeab9d2da0d74a63e53bdad7b4b406cf6ead56c45f4728c4ae4a7199",
+    "contentHash": "6157ce21a434f7ca87562cf9579165eec6cd7ff613035b0daff3112a11ccd7fc",
     "sections": [
       {
         "id": "sec-1-2382b3",
@@ -12349,7 +12349,7 @@
       }
     ],
     "totalWordCount": 5352,
-    "lastIndexedAt": "2026-12-04T07:00:44.287Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.741Z"
   },
   {
     "id": "art-boson-sampling-quantum",
@@ -12418,7 +12418,7 @@
     "narrativeStyle": "first_principles",
     "interactiveType": "photonic_interferometer",
     "creationModel": "gemini-2.5-pro",
-    "contentHash": "84f95e8230324b63fddaa90ece9f1bc5ab610ed7935da4a8f04bbf0860aafdb0",
+    "contentHash": "773a997bb4e0fb7842d6f8c7c599e7e11ce6412089eb3cda008c2b25c456c767",
     "sections": [
       {
         "id": "sec-1-b749dd",
@@ -13065,7 +13065,7 @@
       }
     ],
     "totalWordCount": 3703,
-    "lastIndexedAt": "2026-12-04T07:00:44.289Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.753Z"
   },
   {
     "id": "art-brachistochrone-variational",
@@ -13116,7 +13116,7 @@
         "doi": "10.1016/C2009-0-25569-3"
       }
     ],
-    "contentHash": "8e4138e5b8ba744d3c6293d4dda841c5b38ad1dc49b36f493ea22227abf9ef0a",
+    "contentHash": "24fa7ccd3863b907234ba83e9249fb748a2bbec8fba50793a9ab881512f0a9a1",
     "sections": [
       {
         "id": "sec-1-c6b8bd",
@@ -13816,7 +13816,439 @@
       }
     ],
     "totalWordCount": 4608,
-    "lastIndexedAt": "2026-12-04T07:00:44.291Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.758Z"
+  },
+  {
+    "id": "art-bragg-diffraction-xray",
+    "slug": "bragg-diffraction-xray-crystallography",
+    "version": 1,
+    "publishedDate": "2026-12-05",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "wave_interference_geometry",
+    "format": "depth",
+    "formatBadgeText": "晶體光學與繞射",
+    "title": "如何用 X 光「看見」原子排隊？布拉格繞射定律與晶體結構解析",
+    "subtitle": "從 1913 年父子聯手發現的 2d sin θ = nλ 出發，理解為何數以億計的原子散射波只在特定掠射角同相疊加，並揭開從食鹽到 DNA 雙螺旋的微觀幾何",
+    "summary": "可見光的波長介於 400 至 700 奈米，比晶體裡相鄰原子的間距（約 0.1 至 0.5 奈米）大了上千倍，因此再精密的光學顯微鏡也無法直接分辨單顆原子。1913 年，William Henry Bragg 與 William Lawrence Bragg 父子在《Proceedings of the Royal Society A》發表論文，將 X 光在三維晶體中的複雜散射化約為一組直觀的幾何條件——布拉格定律 2d sin θ = nλ。本文從光程差與多層晶面干涉函數出發，推導繞射峰為何隨晶面層數 N 增加而變得極度銳利，並結合 Rosalind Franklin 與 Raymond Gosling（1953）的 DNA X 光繞射研究，說明實驗物理學家如何從倒空間亮點反推真實物質的原子座標。",
+    "topicIds": [
+      "topic-quantum-matter",
+      "topic-optics-photonics"
+    ],
+    "tags": [
+      "布拉格定律",
+      "X光繞射",
+      "晶體結構",
+      "建設性干涉",
+      "倒晶格",
+      "Photo51"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "BraggDiffractionSimulator",
+    "interactiveType": "wave_diffraction_lattice",
+    "estimatedReadTimeMinutes": 13,
+    "leadParagraph": "如果你把一粒食鹽放進地表最昂貴的光學顯微鏡下，無論怎麼放大，你永遠看不到鈉離子與氯離子整齊排成的立方陣列。原因不是鏡片磨得不夠平，而是可見光的波長高達數百奈米，對相距僅約 0.28 奈米的原子而言，光波就像一艘巨型貨輪駛過小石子，根本感受不到它們的精細輪廓。想要替原子拍照，我們必須換用波長與原子間距相當的 X 光——但沒有任何玻璃透鏡能聚焦 X 光。物理學家究竟是如何靠一束穿透晶體的 X 光與滿紙斑點，反推出物質內部的三維原子藍圖？",
+    "quoteLead": "晶體就像一座由無數層半透明鏡面堆疊而成的干涉儀：只要光程差 2d sin θ 稍微偏離波長的整數倍，來自成千上萬層原子的散射波便會彼此徹底抵銷。",
+    "authors": [
+      {
+        "name": "MIRARI 凝聚態與光學物理組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-bragg-bragg-1913",
+        "citation": "Bragg, W. H., & Bragg, W. L. (1913). \"The Reflection of X-rays by Crystals.\" Proceedings of the Royal Society of London. Series A, 88(605), 428–438.",
+        "doi": "10.1098/rspa.1913.0040"
+      },
+      {
+        "id": "ref-franklin-gosling-1953",
+        "citation": "Franklin, R. E., & Gosling, R. G. (1953). \"Molecular Configuration in Sodium Thymonucleate.\" Nature, 171(4356), 740–741.",
+        "doi": "10.1038/171740a0"
+      }
+    ],
+    "contentHash": "94aa5414c5ef5c36350a24115b080a3b92c7446bb3e76bbf29319c8c6e027ced",
+    "sections": [
+      {
+        "id": "sec-1-43542c",
+        "title": "一、為何需要 X 光？尺度匹配的繞射鐵律",
+        "level": 2,
+        "paragraphs": [
+          "波動光學有一條無法繞過的物理限制：**探測波的波長 $\\lambda$ 必須小於或約等於待測結構的特徵間距 $d$，才能產生可分辨的繞射圖樣。** 固體晶體中相鄰原子晶面的間距通常落在 $d \\approx 0.1\\text{–}0.5\\,\\text{nm}$（即 $1\\text{–}5\\,\\text{Å}$），而銅靶 $K\\alpha$ 特徵 X 光的波長恰好是 $\\lambda \\approx 0.154\\,\\text{nm}$（$1.54\\,\\text{Å}$），與化學鍵長度完美匹配。",
+          "1912 年，馬克斯·馮·勞厄（Max von Laue）與同事首度讓 X 光穿過硫酸銅晶體，在底片上拍到對稱排列的繞射亮點，一舉證明了兩件事：X 光是電磁波，且晶體內部確實由週期性排列的原子構成。緊接著在 1913 年，威廉·亨利·布拉格（William Henry Bragg）與他年僅 22 歲的兒子威廉·勞倫斯·布拉格（William Lawrence Bragg）在《Proceedings of the Royal Society of London. Series A》發表經典論文〈The Reflection of X-rays by Crystals〉，不僅設計出首台 X 光光譜儀，更提出了一個流傳百年的幾何洞見：把晶體中無數原子點想像成一疊彼此平行、間距為 $d$ 的半透明「原子鏡面」。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-f43ff284",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-1-43542c",
+            "sectionTitle": "一、為何需要 X 光？尺度匹配的繞射鐵律",
+            "paragraphIndex": 0,
+            "exactQuote": "波動光學有一條無法繞過的物理限制：**探測波的波長 $\\lambda$ 必須小於或約等於待測結構的特徵間距 $d$，才能產生可分辨的繞射圖樣。**",
+            "charStart": 0,
+            "charEnd": 73,
+            "contentHash": "f43ff284e92d9744c8764a71347c1853d5ff5f4c0cb5271da6aa87b0fd94e80e",
+            "contextNote": "一、為何需要 X 光？尺度匹配的繞射鐵律 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-c2013bce",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-1-43542c",
+            "sectionTitle": "一、為何需要 X 光？尺度匹配的繞射鐵律",
+            "paragraphIndex": 0,
+            "exactQuote": "固體晶體中相鄰原子晶面的間距通常落在 $d \\approx 0.1\\text{–}0.5\\,\\text{nm}$（即 $1\\text{–}5\\,\\text{Å}$），而銅靶 $K\\alpha$ 特徵 X 光的波長恰好是 $\\lambda \\approx 0.154\\,\\text{nm}$（$1.54\\,\\text{Å}$），與化學鍵長度完美匹配。",
+            "charStart": 74,
+            "charEnd": 248,
+            "contentHash": "c2013bced1b7dd1c47aae5e6508264f74bcbc09bd17dc1b4995da9813950f50d",
+            "contextNote": "一、為何需要 X 光？尺度匹配的繞射鐵律 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-4b636c19",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-1-43542c",
+            "sectionTitle": "一、為何需要 X 光？尺度匹配的繞射鐵律",
+            "paragraphIndex": 1,
+            "exactQuote": "1912 年，馬克斯·馮·勞厄（Max von Laue）與同事首度讓 X 光穿過硫酸銅晶體，在底片上拍到對稱排列的繞射亮點，一舉證明了兩件事：X 光是電磁波，且晶體內部確實由週期性排列的原子構成。",
+            "charStart": 499,
+            "charEnd": 598,
+            "contentHash": "4b636c19c77106fbbf3c11d6212cbb91bddc0bf2d17a3484f7f2f1d4b7398056",
+            "contextNote": "一、為何需要 X 光？尺度匹配的繞射鐵律 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-6036437b",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-1-43542c",
+            "sectionTitle": "一、為何需要 X 光？尺度匹配的繞射鐵律",
+            "paragraphIndex": 1,
+            "exactQuote": "緊接著在 1913 年，威廉·亨利·布拉格（William Henry Bragg）與他年僅 22 歲的兒子威廉·勞倫斯·布拉格（William Lawrence Bragg）在《Proceedings of the Royal Society of London. Series A》發表經典論文〈The Reflection of X-rays by Crystals〉，不僅設計出首台 X 光光譜儀，更提出了一個流傳百年的幾何洞見：把晶體中無數原子點想像成一疊彼此平行、間距為 $d$ 的半透明「原子鏡面」。",
+            "charStart": 599,
+            "charEnd": 856,
+            "contentHash": "6036437b3064d0847a96acb0bd76699aedd444ed3fc951c5fe44d2833a667484",
+            "contextNote": "一、為何需要 X 光？尺度匹配的繞射鐵律 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-bed32d",
+        "title": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+        "level": 2,
+        "paragraphs": [
+          "當一束單色平面 X 光以**掠射角 $\\theta$**（入射光線與原子晶面之間的夾角，而非光學常用的法線入射角）斜射入晶體時，第一層晶面會散射出一小部分 X 光，其餘則穿透到第二層、第三層……繼續被下層原子散射。",
+          "比較相鄰兩層晶面（間距 $d$）的反射路徑：打在第二層原子上的光線，在抵達反射點之前多走了一段 $d\\sin\\theta$，反射離開之後又多走了一段 $d\\sin\\theta$。因此，相鄰兩層散射波之間的**總光程差（Optical Path Difference）**為：",
+          "$$\\Delta L = 2d\\sin\\theta$$",
+          "要讓這兩道波的波峰與波峰精準疊加（建設性干涉），總光程差必須正好等於波長 $\\lambda$ 的正整數倍，這就是**布拉格定律（Bragg's Law）**：",
+          "$$2d\\sin\\theta = n\\lambda \\qquad (n = 1, 2, 3, \\dots)$$",
+          "其中正整數 $n$ 稱為**繞射階數（Diffraction Order）**。由公式立刻能讀出一個關鍵物理上限：因為 $|\\sin\\theta| \\le 1$，若波長過長以致 $\\lambda > 2d$，就連最低階 $n = 1$ 也無解，晶體對該波長而言完全無法產生布拉格繞射峰。",
+          "為什麼實際 X 光繞射儀量測到的不是寬平起伏的波紋，而是一根根像針一樣尖銳的強度峰值？關鍵在於晶體裡不是只有兩層原子，而是有成千上萬層（$N \\gg 1$）整齊堆疊的晶面。設相鄰兩層之間的相位差為 $\\phi = \\frac{2\\pi}{\\lambda}(2d\\sin\\theta) = \\frac{4\\pi d \\sin\\theta}{\\lambda}$，將 $N$ 層等振幅散射波疊加後，歸一化繞射強度服從多光束干涉函數：",
+          "$$I(\\theta) = I_0 \\left[ \\frac{\\sin\\left(\\frac{N\\phi}{2}\\right)}{N \\sin\\left(\\frac{\\phi}{2}\\right)} \\right]^2$$",
+          "當 $\\theta$ 嚴格滿足布拉格條件（$\\phi = 2n\\pi$）時，所有 $N$ 層散射波完全同相，強度達到極大值 $I_0$；但只要角度稍微偏離一點點，第 1 層與第 $N/2$ 層就會累積出 $\\pi$ 的反相相位差而彼此抵銷。晶面層數 $N$ 越大，主峰半高全寬 $\\Delta\\theta \\propto \\lambda / (N d \\cos\\theta)$ 就越窄——這也是材料科學中利用繞射峰寬度反推奈米晶粒尺寸（謝樂公式，Scherrer Equation）的物理根源。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-791d1265",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-2-bed32d",
+            "sectionTitle": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+            "paragraphIndex": 0,
+            "exactQuote": "當一束單色平面 X 光以**掠射角 $\\theta$**（入射光線與原子晶面之間的夾角，而非光學常用的法線入射角）斜射入晶體時，第一層晶面會散射出一小部分 X 光，其餘則穿透到第二層、第三層……繼續被下層原子散射。",
+            "charStart": 1215,
+            "charEnd": 1322,
+            "contentHash": "791d1265451fe06ae1a288e9e2dc27377424f0cd3766412fa56d6dff71c7b6a9",
+            "contextNote": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-71c32359",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-2-bed32d",
+            "sectionTitle": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+            "paragraphIndex": 1,
+            "exactQuote": "比較相鄰兩層晶面（間距 $d$）的反射路徑：打在第二層原子上的光線，在抵達反射點之前多走了一段 $d\\sin\\theta$，反射離開之後又多走了一段 $d\\sin\\theta$。",
+            "charStart": 1432,
+            "charEnd": 1521,
+            "contentHash": "71c3235957eaefc7cabd3329ceb4e74215beb4afdf920433c8d25cda4661ea48",
+            "contextNote": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-71f33a8d",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-2-bed32d",
+            "sectionTitle": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+            "paragraphIndex": 1,
+            "exactQuote": "因此，相鄰兩層散射波之間的**總光程差（Optical Path Difference）**為：",
+            "charStart": 1522,
+            "charEnd": 1570,
+            "contentHash": "71f33a8dd090f1232e60cc8d221a9403865a6f6a31a1dfd4304cc62b52707035",
+            "contextNote": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-450b85e9",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-2-bed32d",
+            "sectionTitle": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+            "paragraphIndex": 3,
+            "exactQuote": "要讓這兩道波的波峰與波峰精準疊加（建設性干涉），總光程差必須正好等於波長 $\\lambda$ 的正整數倍，這就是**布拉格定律（Bragg's Law）**：",
+            "charStart": 1710,
+            "charEnd": 1789,
+            "contentHash": "450b85e900f195f32a0c62fd148e702cd5896f50b37052e4fc28d3b536e8373e",
+            "contextNote": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-437fa321",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-2-bed32d",
+            "sectionTitle": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+            "paragraphIndex": 5,
+            "exactQuote": "其中正整數 $n$ 稱為**繞射階數（Diffraction Order）**。",
+            "charStart": 1871,
+            "charEnd": 1911,
+            "contentHash": "437fa32123ff773f1fbbd7b55bc34113619f55ea694936bda942c1db07545769",
+            "contextNote": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰 · 第 6 段"
+          },
+          {
+            "sentenceId": "sent-dd473ebd",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-2-bed32d",
+            "sectionTitle": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+            "paragraphIndex": 5,
+            "exactQuote": "由公式立刻能讀出一個關鍵物理上限：因為 $|\\sin\\theta| \\le 1$，若波長過長以致 $\\lambda > 2d$，就連最低階 $n = 1$ 也無解，晶體對該波長而言完全無法產生布拉格繞射峰。",
+            "charStart": 1912,
+            "charEnd": 2015,
+            "contentHash": "dd473ebda39c74b8953546e64933122351cb99eeff4168b5e9d9ab83b00eb748",
+            "contextNote": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰 · 第 6 段"
+          },
+          {
+            "sentenceId": "sent-fca0c284",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-2-bed32d",
+            "sectionTitle": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+            "paragraphIndex": 6,
+            "exactQuote": "為什麼實際 X 光繞射儀量測到的不是寬平起伏的波紋，而是一根根像針一樣尖銳的強度峰值？",
+            "charStart": 2161,
+            "charEnd": 2204,
+            "contentHash": "fca0c2844ed93f472883904c53db9a61d139d58c74dbce97b143039bc26ad206",
+            "contextNote": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰 · 第 7 段"
+          },
+          {
+            "sentenceId": "sent-3dd28cc1",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-2-bed32d",
+            "sectionTitle": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+            "paragraphIndex": 6,
+            "exactQuote": "關鍵在於晶體裡不是只有兩層原子，而是有成千上萬層（$N \\gg 1$）整齊堆疊的晶面。",
+            "charStart": 2205,
+            "charEnd": 2248,
+            "contentHash": "3dd28cc1a03cc1791b3812f6a3fae0aa5034df65c7162595e138b1a075f1e615",
+            "contextNote": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰 · 第 7 段"
+          },
+          {
+            "sentenceId": "sent-4f712a4f",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-2-bed32d",
+            "sectionTitle": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+            "paragraphIndex": 6,
+            "exactQuote": "設相鄰兩層之間的相位差為 $\\phi = \\frac{2\\pi}{\\lambda}(2d\\sin\\theta) = \\frac{4\\pi d \\sin\\theta}{\\lambda}$，將 $N$ 層等振幅散射波疊加後，歸一化繞射強度服從多光束干涉函數：",
+            "charStart": 2249,
+            "charEnd": 2376,
+            "contentHash": "4f712a4fc215eb3ed9479c09e92c306716ece2d639b622f7f05bcbd9b76f6520",
+            "contextNote": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰 · 第 7 段"
+          },
+          {
+            "sentenceId": "sent-54556219",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-2-bed32d",
+            "sectionTitle": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+            "paragraphIndex": 8,
+            "exactQuote": "當 $\\theta$ 嚴格滿足布拉格條件（$\\phi = 2n\\pi$）時，所有 $N$ 層散射波完全同相，強度達到極大值 $I_0$；但只要角度稍微偏離一點點，第 1 層與第 $N/2$ 層就會累積出 $\\pi$ 的反相相位差而彼此抵銷。",
+            "charStart": 2592,
+            "charEnd": 2712,
+            "contentHash": "54556219ed7819b6a5f244b3a4ae6118db3f69299d4ea6aad30de9562a984e9a",
+            "contextNote": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰 · 第 9 段"
+          },
+          {
+            "sentenceId": "sent-e8bd759a",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-2-bed32d",
+            "sectionTitle": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰",
+            "paragraphIndex": 8,
+            "exactQuote": "晶面層數 $N$ 越大，主峰半高全寬 $\\Delta\\theta \\propto \\lambda / (N d \\cos\\theta)$ 就越窄——這也是材料科學中利用繞射峰寬度反推奈米晶粒尺寸（謝樂公式，Scherrer Equation）的物理根源。",
+            "charStart": 2713,
+            "charEnd": 2840,
+            "contentHash": "e8bd759a90adf0cd9f816ffcf81d11a1033477433a6c2c7155a43466fc0ff170",
+            "contextNote": "二、布拉格定律 $2d\\sin\\theta = n\\lambda$ 與多層銳利峰 · 第 9 段"
+          }
+        ],
+        "formulas": [
+          "$$\\Delta L = 2d\\sin\\theta$$",
+          "$$2d\\sin\\theta = n\\lambda \\qquad (n = 1, 2, 3, \\dots)$$",
+          "$$I(\\theta) = I_0 \\left[ \\frac{\\sin\\left(\\frac{N\\phi}{2}\\right)}{N \\sin\\left(\\frac{\\phi}{2}\\right)} \\right]^2$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-d692e4",
+        "title": "三、動手驗證：光程差、晶面間距與多層干涉銳化",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器即時呈現二維原子晶格的 X 光入射／散射波前，並同步計算多層干涉光譜 $I(\\theta)$：",
+          "1. **對準布拉格峰**：拖動「掠射角 $\\theta$」滑桿，觀察相鄰兩層光線多出的路徑 $2d\\sin\\theta$（圖中亮色標記段）與 $\\lambda$ 的比值。當 $2d\\sin\\theta / \\lambda$ 精準落於 $1.00$ 或 $2.00$ 時，出射波前完全對齊，右側光譜儀指針恰好站在尖銳主峰頂端。\n2. **體驗多層銳化效應**：把「參與干涉晶面層數 $N$」從 $2$ 層逐步拉高到 $16$ 層，觀察原本寬胖的餘弦波紋如何迅速收縮成極窄的布拉格針峰，非布拉格角的背景強度幾乎徹底歸零。\n3. **驗證波長上限**：將 X 光波長 $\\lambda$ 拉大超過 $2d$，確認整個 $0^\\circ\\text{–}90^\\circ$ 掃描區間內所有布拉格峰全數消失。",
+          "<InteractiveExperiment id=\"BraggDiffractionSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-71cf1797",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-3-d692e4",
+            "sectionTitle": "三、動手驗證：光程差、晶面間距與多層干涉銳化",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器即時呈現二維原子晶格的 X 光入射／散射波前，並同步計算多層干涉光譜 $I(\\theta)$：",
+            "charStart": 3090,
+            "charEnd": 3142,
+            "contentHash": "71cf1797ae7eae2ead33538b4b72ad5dd3ffcf7cf04112ae87a9a4365f4f80ef",
+            "contextNote": "三、動手驗證：光程差、晶面間距與多層干涉銳化 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-1a64c1e8",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-3-d692e4",
+            "sectionTitle": "三、動手驗證：光程差、晶面間距與多層干涉銳化",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **對準布拉格峰**：拖動「掠射角 $\\theta$」滑桿，觀察相鄰兩層光線多出的路徑 $2d\\sin\\theta$（圖中亮色標記段）與 $\\lambda$ 的比值。",
+            "charStart": 3197,
+            "charEnd": 3283,
+            "contentHash": "1a64c1e8daf60e53825bed3cbe18b5ca5fc9c7ba2c110c2ab8c3c8f7d4102a85",
+            "contextNote": "三、動手驗證：光程差、晶面間距與多層干涉銳化 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-c4fc8b69",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-3-d692e4",
+            "sectionTitle": "三、動手驗證：光程差、晶面間距與多層干涉銳化",
+            "paragraphIndex": 1,
+            "exactQuote": "當 $2d\\sin\\theta / \\lambda$ 精準落於 $1.00$ 或 $2.00$ 時，出射波前完全對齊，右側光譜儀指針恰好站在尖銳主峰頂端。",
+            "charStart": 3284,
+            "charEnd": 3361,
+            "contentHash": "c4fc8b6937781c405b714dece17ceaf8cdefda12c12c6a2d652269fbb878a54d",
+            "contextNote": "三、動手驗證：光程差、晶面間距與多層干涉銳化 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-2ff6335b",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-3-d692e4",
+            "sectionTitle": "三、動手驗證：光程差、晶面間距與多層干涉銳化",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **體驗多層銳化效應**：把「參與干涉晶面層數 $N$」從 $2$ 層逐步拉高到 $16$ 層，觀察原本寬胖的餘弦波紋如何迅速收縮成極窄的布拉格針峰，非布拉格角的背景強度幾乎徹底歸零。",
+            "charStart": 3362,
+            "charEnd": 3457,
+            "contentHash": "2ff6335b6e36050a582b108becacbfa1fd4a91a4726a95461ea8599b92cf0324",
+            "contextNote": "三、動手驗證：光程差、晶面間距與多層干涉銳化 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-056c6607",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-3-d692e4",
+            "sectionTitle": "三、動手驗證：光程差、晶面間距與多層干涉銳化",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **驗證波長上限**：將 X 光波長 $\\lambda$ 拉大超過 $2d$，確認整個 $0^\\circ\\text{–}90^\\circ$ 掃描區間內所有布拉格峰全數消失。",
+            "charStart": 3458,
+            "charEnd": 3547,
+            "contentHash": "056c6607065e24b9b9e9a17501da0f03903ea2a2b1137ad4479c62fbc20366e9",
+            "contextNote": "三、動手驗證：光程差、晶面間距與多層干涉銳化 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "BraggDiffractionSimulator"
+      },
+      {
+        "id": "sec-4-a10f8b",
+        "title": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
+        "level": 2,
+        "paragraphs": [
+          "布拉格父子利用這台 X 光光譜儀，在 1913 至 1914 年間率先解出了食鹽（$\\text{NaCl}$）、金剛石與閃鋅礦的原子座標，並因此共享 1915 年諾貝爾物理學獎。更深遠的是，這套方法在四十年後徹底改寫了生命科學。",
+          "1953 年 4 月 25 日，羅莎琳·富蘭克林（Rosalind E. Franklin）與雷蒙德·高斯林（Raymond G. Gosling）在《Nature》發表〈Molecular Configuration in Sodium Thymonucleate〉，公布了高濕度 B 型 DNA 纖維的 X 光繞射影像（著名的「第 51 號照片」）。雖然 DNA 纖維並非三維完美單晶，但螺旋週期結構同樣遵循布拉格繞射與傅立葉變換幾何：\n- 影像中央清晰的 **X 字形交叉層線** 直接宣告了分子的螺旋構型；\n- 最外緣強烈的子午線繞射弧對應 $d = 3.4\\,\\text{Å}$（$0.34\\,\\text{nm}$），正是相鄰鹼基對之間的堆疊間距；\n- 層線間距則鎖定了每圈螺旋的螺距為 $34\\,\\text{Å}$（約 $10$ 個鹼基對一圈）。",
+          "需要注意的是，X 光繞射並非毫無限制：由於偵測器只能量測散射波的強度 $I \\propto |F(\\mathbf{G})|^2$ 而丟失了相位資訊，解析複雜蛋白質大分子時必須克服著名的**相位問題（Phase Problem）**（例如透過重原子同晶置換或異常色散法）；此外，真實晶體中原子熱振動會以德拜－瓦勒因子（Debye–Waller Factor）衰減高角度繞射峰強度，且晶胞內不同原子的幾何排布會透過**結構因子 $F_{hkl}$** 造成特定階數的系統性消光（例如體心立方晶格在 $h+k+l$ 為奇數時繞射強度為零）。即便如此，布拉格那條簡潔的 $2d\\sin\\theta = n\\lambda$，依然是人類凝視原子世界最銳利的一把尺。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-717257ef",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-4-a10f8b",
+            "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
+            "paragraphIndex": 0,
+            "exactQuote": "布拉格父子利用這台 X 光光譜儀，在 1913 至 1914 年間率先解出了食鹽（$\\text{NaCl}$）、金剛石與閃鋅礦的原子座標，並因此共享 1915 年諾貝爾物理學獎。",
+            "charStart": 3899,
+            "charEnd": 3988,
+            "contentHash": "717257eff485803deea178db32f23dcdee763723a90050a11c8b0570721a56af",
+            "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-7953f1a5",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-4-a10f8b",
+            "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
+            "paragraphIndex": 0,
+            "exactQuote": "更深遠的是，這套方法在四十年後徹底改寫了生命科學。",
+            "charStart": 3989,
+            "charEnd": 4014,
+            "contentHash": "7953f1a587a4b11bd3be5db269f82188bb65ff232e93044b2ba6b7272648a5cf",
+            "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-fc08572a",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-4-a10f8b",
+            "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
+            "paragraphIndex": 1,
+            "exactQuote": "1953 年 4 月 25 日，羅莎琳·富蘭克林（Rosalind E. Franklin）與雷蒙德·高斯林（Raymond G. Gosling）在《Nature》發表〈Molecular Configuration in Sodium Thymonucleate〉，公布了高濕度 B 型 DNA 纖維的 X 光繞射影像（著名的「第 51 號照片」）。",
+            "charStart": 4131,
+            "charEnd": 4308,
+            "contentHash": "fc08572a63c411dd34d9d3f87b0cc79c47f90685bc31503bc375887e2070f30b",
+            "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-bd94ec2b",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-4-a10f8b",
+            "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
+            "paragraphIndex": 1,
+            "exactQuote": "雖然 DNA 纖維並非三維完美單晶，但螺旋週期結構同樣遵循布拉格繞射與傅立葉變換幾何：\n- 影像中央清晰的 **X 字形交叉層線** 直接宣告了分子的螺旋構型；\n- 最外緣強烈的子午線繞射弧對應 $d = 3.4\\,\\text{Å}$（$0.34\\,\\text{nm}$），正是相鄰鹼基對之間的堆疊間距；\n- 層線間距則鎖定了每圈螺旋的螺距為 $34\\,\\text{Å}$（約 $10$ 個鹼基對一圈）。",
+            "charStart": 4309,
+            "charEnd": 4511,
+            "contentHash": "bd94ec2bb2ff89a58dc5632c79930b4af878e11931b7d9dc2e34d56c501e101d",
+            "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-86177f60",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-4-a10f8b",
+            "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
+            "paragraphIndex": 2,
+            "exactQuote": "需要注意的是，X 光繞射並非毫無限制：由於偵測器只能量測散射波的強度 $I \\propto |F(\\mathbf{G})|^2$ 而丟失了相位資訊，解析複雜蛋白質大分子時必須克服著名的**相位問題（Phase Problem）**（例如透過重原子同晶置換或異常色散法）；此外，真實晶體中原子熱振動會以德拜－瓦勒因子（Debye–Waller Factor）衰減高角度繞射峰強度，且晶胞內不同原子的幾何排布會透過**結構因子 $F_{hkl}$** 造成特定階數的系統性消光（例如體心立方晶格在 $h+k+l$ 為奇數時繞射強度為零）。",
+            "charStart": 4893,
+            "charEnd": 5160,
+            "contentHash": "86177f60793fd45447fa9b75458eb78f5dd6463f398e071d4b69cf42cfc8cbe7",
+            "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-5b7e283e",
+            "articleId": "art-bragg-diffraction-xray",
+            "sectionId": "sec-4-a10f8b",
+            "sectionTitle": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命",
+            "paragraphIndex": 2,
+            "exactQuote": "即便如此，布拉格那條簡潔的 $2d\\sin\\theta = n\\lambda$，依然是人類凝視原子世界最銳利的一把尺。",
+            "charStart": 5161,
+            "charEnd": 5220,
+            "contentHash": "5b7e283e6aa4ba55b69868e4c20cd117431de6c75ea58ee4edcf13e86c3dc501",
+            "contextNote": "四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命 · 第 3 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 2886,
+    "lastIndexedAt": "2026-12-05T01:07:50.771Z"
   },
   {
     "id": "art-bridge-rna-is110",
@@ -13868,7 +14300,7 @@
         "doi": "10.1038/s41586-024-07570-2"
       }
     ],
-    "contentHash": "1ae0966dffde558491f8ba3e6e9467ab7b641f749d0bfb5e8c9f2e133fd5ed89",
+    "contentHash": "30f62f8cda44cc047550af9ae6660562cf7e181783ed3e6cd186b14f69ff83c1",
     "sections": [
       {
         "id": "sec-1-bf3d6d",
@@ -14678,7 +15110,7 @@
       }
     ],
     "totalWordCount": 6060,
-    "lastIndexedAt": "2026-12-04T07:00:44.293Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.791Z"
   },
   {
     "id": "art-brownian-ratchet-motors",
@@ -14733,7 +15165,7 @@
       }
     ],
     "interactiveComponent": "BrownianRatchetSimulator",
-    "contentHash": "caef9b08f3287db30d5260236bc7b630202328acb2cfecf40812e853c798d4bb",
+    "contentHash": "7e3c44020c9399a43e5e74ccdbeb214458f6982629e58da6fa685eece24f25e7",
     "sections": [
       {
         "id": "sec-1-6e286f",
@@ -15383,7 +15815,7 @@
       }
     ],
     "totalWordCount": 3332,
-    "lastIndexedAt": "2026-12-04T07:00:44.295Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.833Z"
   },
   {
     "id": "art-car-t-immunology",
@@ -15434,7 +15866,7 @@
       }
     ],
     "interactiveComponent": "CarTCellKineticsSimulator",
-    "contentHash": "ff5e5baf6c51b9958231dce2959d748e91f7cc0510d9c04f5aa4b8f6010cbc82",
+    "contentHash": "e41b892d28557a9e69e697e22ce2041d7eaae7ff4ed7c54f576bc0b5b955cb74",
     "sections": [
       {
         "id": "sec-1-05891e",
@@ -15959,7 +16391,7 @@
       }
     ],
     "totalWordCount": 3087,
-    "lastIndexedAt": "2026-12-04T07:00:44.298Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.838Z"
   },
   {
     "id": "art-casimir-vacuum-force",
@@ -16009,7 +16441,7 @@
         "doi": "10.1103/PhysRevLett.78.5"
       }
     ],
-    "contentHash": "8387b40a213d75556728ba5a1a4b9e680a00a6b0742fedb41e017d612472ea32",
+    "contentHash": "8be51451de17d9fafa4cf063f2a0b52b7a4bec22ff5d08a5e5440cbce4439899",
     "sections": [
       {
         "id": "sec-1-a4035a",
@@ -16532,7 +16964,7 @@
       }
     ],
     "totalWordCount": 3944,
-    "lastIndexedAt": "2026-12-04T07:00:44.299Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.856Z"
   },
   {
     "id": "art-cellular-automata-universality",
@@ -16583,7 +17015,7 @@
         "doi": "10.25088/ComplexSystems.15.1.1"
       }
     ],
-    "contentHash": "1b797556a3d4338d6b36da423713a6a6277f015a407599ff1284d93806caef40",
+    "contentHash": "5e1b6763290a43655594f2adc9306c4fc530abb984014ad8d7b442d625a42789",
     "sections": [
       {
         "id": "sec-1-978314",
@@ -17172,7 +17604,7 @@
       }
     ],
     "totalWordCount": 4616,
-    "lastIndexedAt": "2026-12-04T07:00:44.303Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.873Z"
   },
   {
     "id": "art-chandrasekhar-limit",
@@ -17240,7 +17672,7 @@
     "narrativeStyle": "first_principles",
     "interactiveType": "stellar_structure_solver",
     "creationModel": "gemini-2.5-pro",
-    "contentHash": "d15f87fbbc4d7ebcc7257df3602a78b8d8a0d9997608b3760bc551861becdbec",
+    "contentHash": "c4de0f09f87b5374ba739be2168785d343461ba428c7ea5c033b4d6fac4e3db3",
     "sections": [
       {
         "id": "sec-1-1f79b0",
@@ -17892,7 +18324,7 @@
       }
     ],
     "totalWordCount": 3556,
-    "lastIndexedAt": "2026-12-04T07:00:44.305Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.893Z"
   },
   {
     "id": "art-chaos-double-pendulum",
@@ -18415,7 +18847,7 @@
       }
     ],
     "totalWordCount": 2065,
-    "lastIndexedAt": "2026-12-04T07:00:44.306Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.900Z"
   },
   {
     "id": "art-cherenkov-radiation",
@@ -18464,7 +18896,7 @@
         "citation": "Cherenkov, P. A. (1934). \"Visible luminescence of pure liquids under the influence of γ-radiation.\" Doklady Akademii Nauk SSSR, 2, 451–454."
       }
     ],
-    "contentHash": "9729890f267957c74bfc61f26a8b3b94d1ff4750d2ac4c7a15166915a1715449",
+    "contentHash": "2bbdd177ba9ab327941357424c959e62f9d11738f1d6c36de377ccc6e7ed7943",
     "sections": [
       {
         "id": "sec-1-88691d",
@@ -19096,7 +19528,7 @@
       }
     ],
     "totalWordCount": 4353,
-    "lastIndexedAt": "2026-12-04T07:00:44.307Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.910Z"
   },
   {
     "id": "art-circadian-feedback-oscillator",
@@ -19150,7 +19582,7 @@
         "doi": "10.1016/S0092-8674(00)80566-8"
       }
     ],
-    "contentHash": "07da110d9285d94e5e70bbe36aa85fe16afaea45f047338931ea2c760be25f45",
+    "contentHash": "06906cbac79d731d5d928e09f55585f923a1530604d9e473e06dd212b9142b0a",
     "sections": [
       {
         "id": "sec-1-64c79c",
@@ -19631,7 +20063,7 @@
       }
     ],
     "totalWordCount": 3671,
-    "lastIndexedAt": "2026-12-04T07:00:44.310Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.920Z"
   },
   {
     "id": "art-compressed-sensing-l1",
@@ -19689,7 +20121,7 @@
         "doi": "10.1002/mrm.21391"
       }
     ],
-    "contentHash": "81c583394f05fa23f85f61da63098b3e4aef52661395026dd1f3ab331e967c4f",
+    "contentHash": "e9152d506da244b5c60627af3b94757de4f6ae7025ecd31aac6b012832536728",
     "sections": [
       {
         "id": "sec-1-0dcfa3",
@@ -20558,7 +20990,7 @@
       }
     ],
     "totalWordCount": 6694,
-    "lastIndexedAt": "2026-12-04T07:00:44.312Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.924Z"
   },
   {
     "id": "art-coriolis-geostrophic",
@@ -20609,7 +21041,7 @@
       }
     ],
     "interactiveComponent": "CoriolisAtmosphereSimulator",
-    "contentHash": "909c7f8c5eb341297021bd456ad6a8819de2d5a3fa61657092309b6dcfa297fd",
+    "contentHash": "77c90826027f79fb9d50d727c2da29b8e3ec3e0aa075b3e5042f87a37fa51dee",
     "sections": [
       {
         "id": "sec-1-abcb6c",
@@ -21231,7 +21663,7 @@
       }
     ],
     "totalWordCount": 3371,
-    "lastIndexedAt": "2026-12-04T07:00:44.315Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.932Z"
   },
   {
     "id": "art-crispr-prime-editing",
@@ -21311,7 +21743,7 @@
         "doi": "10.1038/s41587-021-01039-7"
       }
     ],
-    "contentHash": "ab1762264dbc4c30bbaf969977f0c8667fc60a0925e174a2e4579930d4dbc157",
+    "contentHash": "78459a00145f7a911fd9ef052cf8a44dd817ba8d37fcea15e52db9b921d9bc35",
     "sections": [
       {
         "id": "sec-1-0c184f",
@@ -22341,7 +22773,7 @@
       }
     ],
     "totalWordCount": 5882,
-    "lastIndexedAt": "2026-12-04T07:00:44.320Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.954Z"
   },
   {
     "id": "art-desi-bao-dark-energy",
@@ -22397,7 +22829,7 @@
         "doi": "10.1103/PhysRevLett.90.091301"
       }
     ],
-    "contentHash": "e78f0beeae3e6d8ddca0402d24cce9e9b77f629380fc3467887d81321bbf7583",
+    "contentHash": "f56b3758eab7d0df8537ea67a68ab3ebe296adc1eff69e262ee344aec9d87f29",
     "sections": [
       {
         "id": "sec-1-79d1f0",
@@ -22963,7 +23395,7 @@
       }
     ],
     "totalWordCount": 4769,
-    "lastIndexedAt": "2026-12-04T07:00:44.322Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.967Z"
   },
   {
     "id": "art-donnan-osmosis",
@@ -23014,7 +23446,7 @@
         "doi": "10.1085/jgp.44.1.169"
       }
     ],
-    "contentHash": "bd4bfe170e107394698fe0b149935918d2f3be00d80bd0df5c858f1814d82fb3",
+    "contentHash": "b27c4958a951a6e3e882898734b84f808f7315fc7585926f62300f81a351e536",
     "sections": [
       {
         "id": "sec-1-431f30",
@@ -23619,7 +24051,7 @@
       }
     ],
     "totalWordCount": 4846,
-    "lastIndexedAt": "2026-12-04T07:00:44.324Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.971Z"
   },
   {
     "id": "art-drosophila-connectome-flywire",
@@ -23681,7 +24113,7 @@
         "doi": "10.1016/j.neuron.2012.09.010"
       }
     ],
-    "contentHash": "d2e9dce42cd7c19027303b1c9ac0b68499bc3a5f279790297a022d7fa8f8c8b5",
+    "contentHash": "fc1277490c53a4a6419a8e71fb094dd70f1d85d11c65847197e06d9c49181797",
     "sections": [
       {
         "id": "sec-1-c31183",
@@ -24263,7 +24695,7 @@
       }
     ],
     "totalWordCount": 4740,
-    "lastIndexedAt": "2026-12-04T07:00:44.326Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.985Z"
   },
   {
     "id": "art-earth-inner-core-backtracking",
@@ -24319,7 +24751,7 @@
         "doi": "10.1038/s41561-022-01112-z"
       }
     ],
-    "contentHash": "712c417cde2ae992a94c43c7c8e9031cbcc5b76bcb6d3fad39da7b40d6ea65bb",
+    "contentHash": "0c5e3434069dc09690065a0beeb53d5939e59fad0b8c60afc22ebd0823dc5e3e",
     "sections": [
       {
         "id": "sec-1-909d91",
@@ -25135,7 +25567,7 @@
       }
     ],
     "totalWordCount": 6116,
-    "lastIndexedAt": "2026-12-04T07:00:44.329Z"
+    "lastIndexedAt": "2026-12-05T01:07:50.992Z"
   },
   {
     "id": "art-entorhinal-grid-cells",
@@ -25189,7 +25621,7 @@
         "doi": "10.1371/journal.pcbi.1000291"
       }
     ],
-    "contentHash": "503f42b1a9e117dc5ab045b0d4727b0b219240f3186faa6c35c0f6cdf4968669",
+    "contentHash": "7928817aed38374663961e735660e4e9ac56c2bee7ecd009aeb75554238dfc97",
     "sections": [
       {
         "id": "sec-1-a48d10",
@@ -25643,7 +26075,7 @@
       }
     ],
     "totalWordCount": 2970,
-    "lastIndexedAt": "2026-12-04T07:00:44.331Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.004Z"
   },
   {
     "id": "art-eht-polarization-magnetic-fields",
@@ -25733,7 +26165,7 @@
         "doi": "10.1093/mnras/179.3.433"
       }
     ],
-    "contentHash": "8254ffe7df87d1e7dac050cbea17073ae3bc3a3d14568ad2d1f42ddf4b047c6b",
+    "contentHash": "84b6860432fd6ae8ba9afc403dbea94ea4fb2677423eea0da58b3ee43035fb83",
     "sections": [
       {
         "id": "sec-1-bf9b9f",
@@ -26442,7 +26874,7 @@
       }
     ],
     "totalWordCount": 4301,
-    "lastIndexedAt": "2026-12-04T07:00:44.333Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.032Z"
   },
   {
     "id": "art-faraday-parametric-waves",
@@ -26501,7 +26933,7 @@
         "doi": "10.1017/S0022112094003642"
       }
     ],
-    "contentHash": "112ad71044ed3d31f9daed09f9d8268fbc4e4ad3c2f759bfacf5e73640026940",
+    "contentHash": "6ed564ed21720778baa5e7264be5001571be62ee37e8acdf1d511a49330ba7d1",
     "sections": [
       {
         "id": "sec-1-b4b047",
@@ -27132,7 +27564,7 @@
       }
     ],
     "totalWordCount": 4638,
-    "lastIndexedAt": "2026-12-04T07:00:44.335Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.036Z"
   },
   {
     "id": "art-feynman-path-integral",
@@ -27182,7 +27614,7 @@
         "citation": "Feynman, R. P., & Hibbs, A. R. (1965). Quantum Mechanics and Path Integrals. McGraw-Hill."
       }
     ],
-    "contentHash": "0f64c3e5fd9cfb6e205d92334549261d414ec4e4602e2bca60296c130780efdb",
+    "contentHash": "dbf5ee62c0ab0c56fec9a253b481ca2e16d4e5723835668bf838d345eb6d0d49",
     "sections": [
       {
         "id": "sec-1-17fd87",
@@ -27730,7 +28162,7 @@
       }
     ],
     "totalWordCount": 4351,
-    "lastIndexedAt": "2026-12-04T07:00:44.338Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.041Z"
   },
   {
     "id": "art-fput-recurrence",
@@ -27780,7 +28212,7 @@
         "doi": "10.1063/1.2835154"
       }
     ],
-    "contentHash": "a456e052373c824a8580e0a4f2ae897f74dd44ae9eb0fc12e9e2f5080aa2609b",
+    "contentHash": "1f7b767bd0b81223f5b283a7be57b665ce5e8e8b15f4898e3f29cb891d13273a",
     "sections": [
       {
         "id": "sec-1-945fb7",
@@ -28331,7 +28763,7 @@
       }
     ],
     "totalWordCount": 4128,
-    "lastIndexedAt": "2026-12-04T07:00:44.339Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.052Z"
   },
   {
     "id": "art-gencast-diffusion-weather",
@@ -28383,7 +28815,7 @@
         "doi": "10.1175/1520-0469(1963)020<0130:DNF>2.0.CO;2"
       }
     ],
-    "contentHash": "ddb9748e6a3229c0f7425f63ff1fd10d62a013bfc1d624d43e2f38cdd3f51209",
+    "contentHash": "a2b363d5a751003a1d1bacfb1e9ca19a8f266610a26d70355ebcca1a20a669e4",
     "sections": [
       {
         "id": "sec-1-fd8bbc",
@@ -28991,7 +29423,7 @@
       }
     ],
     "totalWordCount": 5405,
-    "lastIndexedAt": "2026-12-04T07:00:44.341Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.055Z"
   },
   {
     "id": "art-gibbs-fourier-overshoot",
@@ -29037,7 +29469,7 @@
         "doi": "10.1007/BF00330404"
       }
     ],
-    "contentHash": "9749d2aae1209e925d2249d2c999a52c1da7b71caf10860dee6d1ce5436bbb71",
+    "contentHash": "e0b57189e9b3d3311d9277f12122f86c2828c01c1c76de036f61a32d755c2808",
     "sections": [
       {
         "id": "sec-1-1f189c",
@@ -29666,7 +30098,7 @@
       }
     ],
     "totalWordCount": 4390,
-    "lastIndexedAt": "2026-12-04T07:00:44.343Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.065Z"
   },
   {
     "id": "art-glymphatic-sleep-waves",
@@ -29717,7 +30149,7 @@
         "doi": "10.1038/s41586-024-07108-6"
       }
     ],
-    "contentHash": "97a4b97c44c5c85009d441a786f1d4ffa84888a421bb03042ebbd3a4ab506ed9",
+    "contentHash": "5ff8fd656f39bbfeac2a7e7043875f7044b214a8cdf813c3ecb3680391a1cc96",
     "sections": [
       {
         "id": "sec-1-ee2adb",
@@ -30297,7 +30729,7 @@
       }
     ],
     "totalWordCount": 4765,
-    "lastIndexedAt": "2026-12-04T07:00:44.347Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.068Z"
   },
   {
     "id": "art-gravitational-waves-kerr",
@@ -30352,7 +30784,7 @@
       }
     ],
     "interactiveComponent": "BlackHoleRingdownSimulator",
-    "contentHash": "6497a9af1b6580aa5fbc34a8b26e9680d6caeae6833ad1d7ffe52ea7ce371741",
+    "contentHash": "064a4f67ca71d502fad2fe09edd3fcdf253079eb9e594f60c0597188c8c99f6d",
     "sections": [
       {
         "id": "sec-1-17860f",
@@ -30910,7 +31342,7 @@
       }
     ],
     "totalWordCount": 3547,
-    "lastIndexedAt": "2026-12-04T07:00:44.351Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.072Z"
   },
   {
     "id": "art-gw230529-mass-gap",
@@ -30975,7 +31407,7 @@
         "doi": "10.3847/2041-8213/ab960f"
       }
     ],
-    "contentHash": "a3b12e9673b79e981ce43615deb02a26bcd58f3c7f71e9b6b834453d5f97bf13",
+    "contentHash": "e22991f26bdb3cef9b57f6135524b30d665bde914748444850771f18058423dc",
     "sections": [
       {
         "id": "sec-1-f84420",
@@ -31622,7 +32054,7 @@
       }
     ],
     "totalWordCount": 5188,
-    "lastIndexedAt": "2026-12-04T07:00:44.353Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.087Z"
   },
   {
     "id": "art-hawk-dove-ess",
@@ -31672,7 +32104,7 @@
       }
     ],
     "interactiveComponent": "HawkDoveReplicatorSimulator",
-    "contentHash": "4dcdc092f2519bfdb7ef80d70e5fc4819c67618944ee99c48866dd184c420258",
+    "contentHash": "864db9ecf2012c202325092db842889d4e9e43f0c4b4cf1cf3647963e2313f0a",
     "sections": [
       {
         "id": "sec-1-310410",
@@ -32623,7 +33055,7 @@
       }
     ],
     "totalWordCount": 2689,
-    "lastIndexedAt": "2026-12-04T07:00:44.355Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.101Z"
   },
   {
     "id": "art-hofstadter-butterfly",
@@ -32674,7 +33106,7 @@
         "doi": "10.1038/nature12186"
       }
     ],
-    "contentHash": "78b9cdd7cf26e00cc92ddb6d1994f2b25f720df5464e4cdda5712142e20ef6a4",
+    "contentHash": "10729a3487165c39cf3cb40871ad61863e36f9c7b7a4d62a45cc64770d741727",
     "sections": [
       {
         "id": "sec-1-8607da",
@@ -33298,7 +33730,7 @@
       }
     ],
     "totalWordCount": 4279,
-    "lastIndexedAt": "2026-12-04T07:00:44.356Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.105Z"
   },
   {
     "id": "art-insect-flight-lev",
@@ -33369,7 +33801,7 @@
         "doi": "10.1242/jeb.00663"
       }
     ],
-    "contentHash": "dd9da6f5659e7224d469bd38104988cbc4aea37b2fa05b02ad30076ec8e2e666",
+    "contentHash": "a3f0930fd043451d1b292a669579ba1d28917802ae3ad9ca071a3185330f0a65",
     "sections": [
       {
         "id": "sec-1-4b30a9",
@@ -34398,7 +34830,7 @@
       }
     ],
     "totalWordCount": 6968,
-    "lastIndexedAt": "2026-12-04T07:00:44.358Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.140Z"
   },
   {
     "id": "art-ising-2d-criticality",
@@ -34448,7 +34880,7 @@
         "citation": "Ising, E. (1925). \"Beitrag zur Theorie des Ferromagnetismus.\" Zeitschrift für Physik, 31, 253–258."
       }
     ],
-    "contentHash": "d2ede567b9af963594ebb2daac7e1cf8e718979b48af88affaa9af1dcfbc56d7",
+    "contentHash": "552681cb938ef7655b801e48d9442e29e38b2df51f2cc6514b2184ecf7c46872",
     "sections": [
       {
         "id": "sec-1-e5d20a",
@@ -35082,7 +35514,7 @@
       }
     ],
     "totalWordCount": 4728,
-    "lastIndexedAt": "2026-12-04T07:00:44.360Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.150Z"
   },
   {
     "id": "art-jwst-cosmos-web-lensing",
@@ -35140,7 +35572,7 @@
       }
     ],
     "interactiveComponent": "WeakLensingShearSimulator",
-    "contentHash": "3236f580197a93264dda87b0f132683ff807010e478c7ffc6d10acb8415ad283",
+    "contentHash": "cd712f789348184af6fa4f7d6307e4d45f48d654d6120482519c740b1e329c21",
     "sections": [
       {
         "id": "sec-1-786351",
@@ -35734,7 +36166,7 @@
       }
     ],
     "totalWordCount": 3591,
-    "lastIndexedAt": "2026-12-04T07:00:44.363Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.153Z"
   },
   {
     "id": "art-jwst-jades-gs-z14",
@@ -35785,7 +36217,7 @@
         "doi": "10.3847/1538-4357/adbf1b"
       }
     ],
-    "contentHash": "c28afd82ee3e04280effbdfe4b630f43890749b1069ba9667d48b018c1d53502",
+    "contentHash": "d4812277a42d658b739923ac3f6bccc4f2185f7d6eb1f1dc5942d2d2eb3147b0",
     "sections": [
       {
         "id": "sec-1-387c62",
@@ -36403,7 +36835,7 @@
       }
     ],
     "totalWordCount": 5781,
-    "lastIndexedAt": "2026-12-04T07:00:44.366Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.156Z"
   },
   {
     "id": "art-karman-vortex-street",
@@ -36449,7 +36881,7 @@
         "doi": "10.1146/annurev.fl.28.010196.002401"
       }
     ],
-    "contentHash": "105e6ff1d1470aa1b83b2f17f092cedf6921ee39c673d0b583eb6261039ec101",
+    "contentHash": "b41a891042959e444782e295b9463c3e6f6c4e5fd33ae5c6909befa054b5b5e1",
     "sections": [
       {
         "id": "sec-1-a36955",
@@ -37032,7 +37464,7 @@
       }
     ],
     "totalWordCount": 4293,
-    "lastIndexedAt": "2026-12-04T07:00:44.368Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.162Z"
   },
   {
     "id": "art-katrin-neutrino-mass",
@@ -37083,7 +37515,7 @@
         "doi": "10.1088/1475-7516/2025/02/021"
       }
     ],
-    "contentHash": "007cd3a0de528770d2e67609aa3106e56ed22c1ec193056ff7db5f7f0f73feaa",
+    "contentHash": "7095b6f2973080f8a71e590329de0bd0a3b881730c0cad56e6d74910581e1ce7",
     "sections": [
       {
         "id": "sec-1-6e9cf3",
@@ -37701,7 +38133,7 @@
       }
     ],
     "totalWordCount": 4910,
-    "lastIndexedAt": "2026-12-04T07:00:44.370Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.172Z"
   },
   {
     "id": "art-kdv-soliton",
@@ -37752,7 +38184,7 @@
         "doi": "10.1080/14786449508620739"
       }
     ],
-    "contentHash": "f06c39bb2f672cc8412f23088676066151140dd33207681900899b40890352a9",
+    "contentHash": "ff4168b0868f7a0f181aca9b19d7e2144e000f09e8e2ef511ef48cd085301ea0",
     "sections": [
       {
         "id": "sec-1-102ea8",
@@ -38358,7 +38790,7 @@
       }
     ],
     "totalWordCount": 4300,
-    "lastIndexedAt": "2026-12-04T07:00:44.372Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.184Z"
   },
   {
     "id": "art-kimura-neutral-evolution",
@@ -38413,7 +38845,7 @@
       }
     ],
     "interactiveComponent": "NeutralDriftSimulator",
-    "contentHash": "0d64c677ae36954ae379bcb01ce4385f0a64ddde7a106d4e96d7b034e44a6021",
+    "contentHash": "e4ec3f491b1767a79f93011db588a85f8bf3e25ed265485fcbaab48c9edbef89",
     "sections": [
       {
         "id": "sec-1-ca1e96",
@@ -39224,7 +39656,7 @@
       }
     ],
     "totalWordCount": 4314,
-    "lastIndexedAt": "2026-12-04T07:00:44.374Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.192Z"
   },
   {
     "id": "art-kpz-surface-growth",
@@ -39275,7 +39707,7 @@
         "doi": "10.1103/PhysRevLett.104.230601"
       }
     ],
-    "contentHash": "dee67fa36339774ab2ce6d35e51be725b5c9bedc00a92d00d770765a05bbd4f2",
+    "contentHash": "b40ff3f52dba47b312ed58a89093c52705f451b781cd9c36833042b7fb47bbe6",
     "sections": [
       {
         "id": "sec-1-93fc0d",
@@ -39996,7 +40428,7 @@
       }
     ],
     "totalWordCount": 5510,
-    "lastIndexedAt": "2026-12-04T07:00:44.380Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.202Z"
   },
   {
     "id": "art-kuramoto-synchronization",
@@ -40050,7 +40482,7 @@
         "doi": "10.1007/BFb0013365"
       }
     ],
-    "contentHash": "1d419988fb480c9fb05bb350f271e1473991895dfb82495c1e95f65a8ae0f7e6",
+    "contentHash": "baa12c7ed7ae16d08c0988ed0b2ee7b5786504c6b90cc98ce45e62fb9f35b651",
     "sections": [
       {
         "id": "sec-1-a1f86f",
@@ -40719,7 +41151,7 @@
       }
     ],
     "totalWordCount": 4597,
-    "lastIndexedAt": "2026-12-04T07:00:44.382Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.220Z"
   },
   {
     "id": "art-lagrange-points-cr3bp",
@@ -40770,7 +41202,7 @@
         "citation": "Szebehely, V. (1967). \"Theory of Orbits: The Restricted Problem of Three Bodies.\" Academic Press, New York."
       }
     ],
-    "contentHash": "2b27f7ad8b8df4231a25a1b44aa5cb8684dee26357de32fbea3e65ff7d4e1978",
+    "contentHash": "af0e99e74531fb5a2263daf6808af0ad7f776e2a79b6cdf8b00e230bfc176734",
     "sections": [
       {
         "id": "sec-1-db9ada",
@@ -41681,7 +42113,7 @@
       }
     ],
     "totalWordCount": 6839,
-    "lastIndexedAt": "2026-12-04T07:00:44.385Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.232Z"
   },
   {
     "id": "art-laser-doppler-cooling",
@@ -41732,7 +42164,7 @@
         "doi": "10.1103/PhysRevLett.55.48"
       }
     ],
-    "contentHash": "7ab3bfad1c2ef84957555da099e938d6f5fa4ec0a425bff0775832ca566a12d4",
+    "contentHash": "1cab25f84bab481bd5a9331511244d6893d98c67f4c79a02bf2385bfbf2891c4",
     "sections": [
       {
         "id": "sec-1-468d06",
@@ -42336,7 +42768,7 @@
       }
     ],
     "totalWordCount": 4289,
-    "lastIndexedAt": "2026-12-04T07:00:44.387Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.319Z"
   },
   {
     "id": "art-levinthal-paradox-funnel",
@@ -42416,7 +42848,7 @@
         "doi": "10.1002/prot.340210302"
       }
     ],
-    "contentHash": "8e49479467e1506ab3b4f387a77150dee477481d5bbe7b0040ab5f5ae4835037",
+    "contentHash": "5f9953862ed3ff993b7439d51fc356a3a60504ebcca4f8da328a55b8fb18c44f",
     "sections": [
       {
         "id": "sec-1-6c3af3",
@@ -43147,7 +43579,7 @@
       }
     ],
     "totalWordCount": 3540,
-    "lastIndexedAt": "2026-12-04T07:00:44.388Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.325Z"
   },
   {
     "id": "art-lotka-volterra-cycles",
@@ -43202,7 +43634,7 @@
         "doi": "10.1126/science.171.3969.385"
       }
     ],
-    "contentHash": "69b61740b24408e07a6cf8e07ce48b11504b834ced6d65071848f7125e45e269",
+    "contentHash": "6056f5851447e749737b0809b720b63db4cd59aac1dfb5d49df3d6256ea06a31",
     "sections": [
       {
         "id": "sec-1-597791",
@@ -44258,7 +44690,7 @@
       }
     ],
     "totalWordCount": 7093,
-    "lastIndexedAt": "2026-12-04T07:00:44.390Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.354Z"
   },
   {
     "id": "art-magic-angle-graphene",
@@ -44338,7 +44770,7 @@
         "doi": "10.1038/s41567-020-0906-5"
       }
     ],
-    "contentHash": "302409915565e1a041a7b413a7847a6659b70fe1641cbd8370ca9fc906fc480f",
+    "contentHash": "f990814f83a94d1f53db6d50e3a68d1889613f68eca9d21e3f8dce089f84c5de",
     "sections": [
       {
         "id": "sec-1-26f225",
@@ -45114,7 +45546,7 @@
       }
     ],
     "totalWordCount": 4149,
-    "lastIndexedAt": "2026-12-04T07:00:44.393Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.405Z"
   },
   {
     "id": "art-magnetic-reconnection",
@@ -45170,7 +45602,7 @@
         "doi": "10.1103/RevModPhys.82.603"
       }
     ],
-    "contentHash": "994245578eece07a8ea76441286e6f7e8d069cbee532049fd65fa07836e8e114",
+    "contentHash": "05c8737f79948b15edcf9631dc2464ba580b2c6f07ec8a8ef118cc7bca7a3528",
     "sections": [
       {
         "id": "sec-1-be1324",
@@ -45733,7 +46165,7 @@
       }
     ],
     "totalWordCount": 4044,
-    "lastIndexedAt": "2026-12-04T07:00:44.394Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.421Z"
   },
   {
     "id": "art-marangoni-tears-of-wine",
@@ -45783,7 +46215,7 @@
         "doi": "10.1038/srep16162"
       }
     ],
-    "contentHash": "bf9b57a475f663b028471703436a7b3693129df9567abfc1030b51d5784da8d5",
+    "contentHash": "d6e869b0b72cbff3f05beb4795fafba1d4c223752ea405206068ed661a883c04",
     "sections": [
       {
         "id": "sec-1-20406f",
@@ -46273,7 +46705,7 @@
       }
     ],
     "totalWordCount": 4374,
-    "lastIndexedAt": "2026-12-04T07:00:44.397Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.432Z"
   },
   {
     "id": "art-marcus-inverted-region",
@@ -46329,7 +46761,7 @@
         "doi": "10.1016/0304-4173(85)90014-X"
       }
     ],
-    "contentHash": "b8bcd448feea516756bf65483d7fa198a71578a732f1c0cd78a88f1d35bba3e6",
+    "contentHash": "43fb704b3a0b245f30bd5767251790bb34f7030c6f5e64a9259e66d14282065e",
     "sections": [
       {
         "id": "sec-1-2499f9",
@@ -47554,7 +47986,7 @@
       }
     ],
     "totalWordCount": 10066,
-    "lastIndexedAt": "2026-12-04T07:00:44.399Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.460Z"
   },
   {
     "id": "art-maxwells-demon-entropy",
@@ -48190,7 +48622,7 @@
       }
     ],
     "totalWordCount": 2262,
-    "lastIndexedAt": "2026-12-04T07:00:44.401Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.474Z"
   },
   {
     "id": "art-mcmc-metropolis-hastings",
@@ -48249,7 +48681,7 @@
         "doi": "10.1214/aoap/1034625254"
       }
     ],
-    "contentHash": "ca7e5ca20a113365cdd1fae688cb1165578cfb22fd2856861215aa66b2868aea",
+    "contentHash": "f07486c5840c9ed085b4840997bc2cf43846b1cd0bacd976f27e021154e91e33",
     "sections": [
       {
         "id": "sec-1-b54bd0",
@@ -48842,7 +49274,7 @@
       }
     ],
     "totalWordCount": 4778,
-    "lastIndexedAt": "2026-12-04T07:00:44.403Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.506Z"
   },
   {
     "id": "art-cof-carbon-capture",
@@ -48903,7 +49335,7 @@
         "doi": "10.1021/acs.chemrev.6b00173"
       }
     ],
-    "contentHash": "a5a36a4e9cb51a73c71d851addfb51d60e4ef3d2ab5753c4862571e631bc3822",
+    "contentHash": "56ced2d28112e7af446651c0aca10f081ad728af794d08c45b40b5877a8d71e9",
     "sections": [
       {
         "id": "sec-1-eb74de",
@@ -49506,7 +49938,7 @@
       }
     ],
     "totalWordCount": 4885,
-    "lastIndexedAt": "2026-12-04T07:00:44.408Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.569Z"
   },
   {
     "id": "art-michaelis-menten-hill",
@@ -49565,7 +49997,7 @@
         "doi": "10.1042/bj0190338"
       }
     ],
-    "contentHash": "ce2d816acde571a26aaaafdd8c0dff94fa674c05e31a51046bf28f1aebcc2a4a",
+    "contentHash": "27bb281a01fdc3e37995465b643aa3ce9f3b94e636456dee3ab1e367e1a25d78",
     "sections": [
       {
         "id": "sec-1-c1e2da",
@@ -50202,7 +50634,7 @@
       }
     ],
     "totalWordCount": 5522,
-    "lastIndexedAt": "2026-12-04T07:00:44.422Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.589Z"
   },
   {
     "id": "art-microrna-threshold-dynamics",
@@ -50253,7 +50685,7 @@
         "doi": "10.1016/0092-8674(93)90530-4"
       }
     ],
-    "contentHash": "80064db15907e45389923cea3b17d3ef7c7f52892fd461f22825b8f5b1852418",
+    "contentHash": "11bc00b025c5703184ef2669a2a6cde563507ad0cfd6d63683b5163aaac367a5",
     "sections": [
       {
         "id": "sec-1-8e6d85",
@@ -50820,7 +51252,420 @@
       }
     ],
     "totalWordCount": 4553,
-    "lastIndexedAt": "2026-12-04T07:00:44.424Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.628Z"
+  },
+  {
+    "id": "art-milankovitch-ice-age-pacemaker",
+    "slug": "milankovitch-cycles-ice-age-pacemaker",
+    "version": 1,
+    "publishedDate": "2026-12-05",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "orbital_pacemaker_forensics",
+    "format": "depth",
+    "formatBadgeText": "古氣候與軌道力學",
+    "title": "地球軌道的微弱擺動，如何成為冰河期的節拍器？米蘭科維奇循環與 65°N 夏季日射",
+    "subtitle": "從 1976 年深海岩芯頻譜驗證 10 萬年、4.1 萬年與 2.3 萬年三大軌道週期，拆解為何不是「更冷的冬天」、而是「不夠熱的夏天」才讓冰蓋不斷累積",
+    "summary": "過去兩百多萬年間，地球反覆在冰期與間冰期之間擺盪，北美與北歐數度被數公里厚的冰蓋覆蓋。塞爾維亞地球物理學家 Milutin Milankovitch 主張，木星與土星等行星的重力攝動使地球軌道偏心率（約 10 萬年）、自轉軸傾角（約 4.1 萬年）與歲差（約 2.3 萬與 1.9 萬年）呈現週期性變化，調控北緯 65° 的夏季太陽日射量。1976 年，James D. Hays、John Imbrie 與 Nicholas J. Shackleton 在《Science》分析橫跨 45 萬年的深海沉積岩芯，首度在古氣候頻譜中精準鎖定這三組天文頻率。本文結合 André Berger（1978）的日射軌道公式，解析為何冰期啟動的關鍵在於涼爽夏天而非嚴寒冬天，並討論氣候系統如何透過冰雪反照率與碳循環非線性放大微弱的 10 萬年偏心率訊號。",
+    "topicIds": [
+      "topic-climate-earth",
+      "topic-astrophysics-gravity"
+    ],
+    "tags": [
+      "米蘭科維奇循環",
+      "冰河期",
+      "軌道偏心率",
+      "自轉軸傾角",
+      "歲差",
+      "古氣候學"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "MilankovitchOrbitSimulator",
+    "interactiveType": "orbital_insolation_climate",
+    "estimatedReadTimeMinutes": 14,
+    "leadParagraph": "兩萬年前的末次盛冰期，現今的紐約與芝加哥上空曾壓著超過一公里厚的冰層，全球海平面比今日低了約 120 公尺。令人困惑的是，這場席捲半個地球的冰封並非由太陽突然熄火或小行星撞擊引起——在整個更新世期間，地球每年接收到的太陽總能量幾乎沒有變過。既然太陽總亮度幾乎恆定，究竟是什麼力量像節拍器一樣，每隔數萬年就精準切換一次全球冰期與間冰期？",
+    "quoteLead": "啟動冰河期的關鍵從來不是更冷的冬天，而是北半球高緯度不夠炎熱的夏天——只要冬雪在夏天來不及融盡，冰雪反照率正反饋就會接手把行星推入冰封。",
+    "authors": [
+      {
+        "name": "MIRARI 地球系統與天文物理組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-hays-imbrie-shackleton-1976",
+        "citation": "Hays, J. D., Imbrie, J., & Shackleton, N. J. (1976). \"Variations in the Earth's Orbit: Pacemaker of the Ice Ages.\" Science, 194(4270), 1121–1132.",
+        "doi": "10.1126/science.194.4270.1121"
+      },
+      {
+        "id": "ref-berger-1978",
+        "citation": "Berger, A. (1978). \"Long-Term Variations of Daily Insolation and Quaternary Climatic Changes.\" Journal of the Atmospheric Sciences, 35(12), 2362–2367.",
+        "doi": "10.1175/1520-0469(1978)035<2362:LTVODI>2.0.CO;2"
+      }
+    ],
+    "contentHash": "d9028c678c04a0769ad57581f8519bb54244604f8c6b3e0df42a41017d756aaf",
+    "sections": [
+      {
+        "id": "sec-1-d06ede",
+        "title": "一、三大軌道參數：太陽系重力譜寫的三重奏",
+        "level": 2,
+        "paragraphs": [
+          "在純粹的太陽－地球二體系統裡，地球繞日橢圓軌道會永恆不變；但真實太陽系裡還有質量龐大的木星、土星與鄰近行星不斷施加微弱的重力攝動。塞爾維亞土木工程師兼地球物理學家米盧廷·米蘭科維奇（Milutin Milankovitch）在二十世紀上半葉耗費數十年手算，指出有三個緩慢變化的天文軌道參數共同支配地球表面接收到的季節日射分佈：",
+          "1. **軌道偏心率（Eccentricity, $e$）**：地球公轉軌道在接近正圓（$e \\approx 0.005$）與略扁橢圓（$e \\approx 0.058$）之間擺盪，主導週期約為 **10 萬年**（$100\\,\\text{kyr}$）與 **40.5 萬年**（目前約 $e \\approx 0.0167$）。根據克卜勒面積定律與平方反比定律，地球全年接收的平均太陽輻射通量與 $(1 - e^2)^{-1/2}$ 成正比：\n   $$\\overline{S}_{\\text{annual}} = \\frac{S_0}{4\\sqrt{1 - e^2}}$$\n   即使 $e$ 從 $0$ 變到 $0.06$，全年總日射量變化也僅約 **$0.18\\%$**——極其微弱，但其真正威力在於調控「歲差」的振幅。\n2. **自轉軸傾角（Obliquity, $\\varepsilon$）**：地球自轉軸相對於公轉軌道面法線的夾角，在 **$22.1^\\circ$ 與 $24.5^\\circ$** 之間往復擺動，週期約為 **4.1 萬年**（目前約 $23.44^\\circ$ 並正在緩慢減小）。傾角越大，高緯度夏季越熱、冬季越冷（季節對比增強）；傾角越小時，高緯度夏季較涼爽，有利於殘雪越夏。\n3. **氣候歲差（Climatic Precession, $e\\sin\\varpi$）**：地球自轉軸像旋轉陀螺一樣緩慢畫圓（分點歲差），加上橢圓軌道本身的緩慢進動，使北半球夏至落在近日點或遠日點的相對位置以約 **2.3 萬年與 1.9 萬年** 的主週期輪替。當北半球夏至恰好落在**遠日點**（太陽距離最遠）且偏心率 $e$ 較大時，北半球夏季日射量會顯著下降。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-be488e62",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-1-d06ede",
+            "sectionTitle": "一、三大軌道參數：太陽系重力譜寫的三重奏",
+            "paragraphIndex": 0,
+            "exactQuote": "在純粹的太陽－地球二體系統裡，地球繞日橢圓軌道會永恆不變；但真實太陽系裡還有質量龐大的木星、土星與鄰近行星不斷施加微弱的重力攝動。",
+            "charStart": 0,
+            "charEnd": 65,
+            "contentHash": "be488e62a8d659b5f4827deb72d2fae5fcdffda95de759019e5dfa21116be317",
+            "contextNote": "一、三大軌道參數：太陽系重力譜寫的三重奏 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-1fc422c1",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-1-d06ede",
+            "sectionTitle": "一、三大軌道參數：太陽系重力譜寫的三重奏",
+            "paragraphIndex": 0,
+            "exactQuote": "塞爾維亞土木工程師兼地球物理學家米盧廷·米蘭科維奇（Milutin Milankovitch）在二十世紀上半葉耗費數十年手算，指出有三個緩慢變化的天文軌道參數共同支配地球表面接收到的季節日射分佈：",
+            "charStart": 66,
+            "charEnd": 164,
+            "contentHash": "1fc422c1235ed29af2b53a98ceddd0b68338e7eb4ae542b698ba04f1a7173011",
+            "contextNote": "一、三大軌道參數：太陽系重力譜寫的三重奏 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-5c1fab7f",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-1-d06ede",
+            "sectionTitle": "一、三大軌道參數：太陽系重力譜寫的三重奏",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **軌道偏心率（Eccentricity, $e$）**：地球公轉軌道在接近正圓（$e \\approx 0.005$）與略扁橢圓（$e \\approx 0.058$）之間擺盪，主導週期約為 **10 萬年**（$100\\,\\text{kyr}$）與 **40.5 萬年**（目前約 $e \\approx 0.0167$）。",
+            "charStart": 330,
+            "charEnd": 494,
+            "contentHash": "5c1fab7fc8feed1bafd59d75ac16b4fbd6e32ddc624af9a4c2210c1427adbd84",
+            "contextNote": "一、三大軌道參數：太陽系重力譜寫的三重奏 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-d6fb81d2",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-1-d06ede",
+            "sectionTitle": "一、三大軌道參數：太陽系重力譜寫的三重奏",
+            "paragraphIndex": 1,
+            "exactQuote": "根據克卜勒面積定律與平方反比定律，地球全年接收的平均太陽輻射通量與 $(1 - e^2)^{-1/2}$ 成正比：\n   $$\\overline{S}_{\\text{annual}} = \\frac{S_0}{4\\sqrt{1 - e^2}}$$\n   即使 $e$ 從 $0$ 變到 $0.06$，全年總日射量變化也僅約 **$0.18\\%$**——極其微弱，但其真正威力在於調控「歲差」的振幅。",
+            "charStart": 495,
+            "charEnd": 694,
+            "contentHash": "d6fb81d21e4d0286ab4a97f859813487986af899f508cee7eb9f77ccfe83c027",
+            "contextNote": "一、三大軌道參數：太陽系重力譜寫的三重奏 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-c1d8df01",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-1-d06ede",
+            "sectionTitle": "一、三大軌道參數：太陽系重力譜寫的三重奏",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **自轉軸傾角（Obliquity, $\\varepsilon$）**：地球自轉軸相對於公轉軌道面法線的夾角，在 **$22.1^\\circ$ 與 $24.5^\\circ$** 之間往復擺動，週期約為 **4.1 萬年**（目前約 $23.44^\\circ$ 並正在緩慢減小）。",
+            "charStart": 695,
+            "charEnd": 837,
+            "contentHash": "c1d8df01b9ce196820612859622ae3e24fad2156e5fd3a7c2b5d1fa7dee99674",
+            "contextNote": "一、三大軌道參數：太陽系重力譜寫的三重奏 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-71b182a0",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-1-d06ede",
+            "sectionTitle": "一、三大軌道參數：太陽系重力譜寫的三重奏",
+            "paragraphIndex": 1,
+            "exactQuote": "傾角越大，高緯度夏季越熱、冬季越冷（季節對比增強）；傾角越小時，高緯度夏季較涼爽，有利於殘雪越夏。",
+            "charStart": 838,
+            "charEnd": 887,
+            "contentHash": "71b182a035712513c0afb8a3aee17acf0e63e8f76ad057095c96e5836f20f0be",
+            "contextNote": "一、三大軌道參數：太陽系重力譜寫的三重奏 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-dec616fa",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-1-d06ede",
+            "sectionTitle": "一、三大軌道參數：太陽系重力譜寫的三重奏",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **氣候歲差（Climatic Precession, $e\\sin\\varpi$）**：地球自轉軸像旋轉陀螺一樣緩慢畫圓（分點歲差），加上橢圓軌道本身的緩慢進動，使北半球夏至落在近日點或遠日點的相對位置以約 **2.3 萬年與 1.9 萬年** 的主週期輪替。",
+            "charStart": 888,
+            "charEnd": 1022,
+            "contentHash": "dec616fab6ca3abcd1b9bbdcf35b1aa940dfc8e3177d7c381a91caa7fee7c9b7",
+            "contextNote": "一、三大軌道參數：太陽系重力譜寫的三重奏 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-22a0106f",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-1-d06ede",
+            "sectionTitle": "一、三大軌道參數：太陽系重力譜寫的三重奏",
+            "paragraphIndex": 1,
+            "exactQuote": "當北半球夏至恰好落在**遠日點**（太陽距離最遠）且偏心率 $e$ 較大時，北半球夏季日射量會顯著下降。",
+            "charStart": 1023,
+            "charEnd": 1075,
+            "contentHash": "22a0106f7ff05ad4266751b4819db76ba49573000de13194dc94cac33786811d",
+            "contextNote": "一、三大軌道參數：太陽系重力譜寫的三重奏 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-e5b88d",
+        "title": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據",
+        "level": 2,
+        "paragraphs": [
+          "米蘭科維奇提出了一個違反直覺的核心假說：**決定北半球大陸冰蓋生長或消退的，不是冬天有多冷，而是北緯 $65^\\circ$（北美與歐亞大陸高緯度核心帶）的夏季日射量 $Q_{65^\\circ\\text{N}}$ 有多弱。** 高緯度冬天本就遠低於冰點，再降幾度只會減少空氣水氣而無助於大量降雪；真正左右冰川命運的，是冬天積下的雪能不能熬過夏天。一旦北半球夏季日射跌破臨界值，殘雪逐年堆疊，潔白冰雪將原本被深色陸地吸收的陽光大量反射回太空（**冰雪反照率正反饋，Ice–Albedo Feedback**），進一步壓低氣溫，啟動自我強化的冰蓋擴張。",
+          "這個天文假說曾沉寂數十年，直到 1976 年 12 月，詹姆斯·海斯（James D. Hays）、約翰·因布里（John Imbrie）與尼可拉斯·沙克爾頓（Nicholas J. Shackleton）在《Science》發表里程碑論文〈Variations in the Earth's Orbit: Pacemaker of the Ice Ages〉。他們分析南印度洋兩支橫跨過去 **45 萬年** 的深海沉積岩芯，透過有孔蟲殼體的氧同位素比值 $\\delta^{18}\\text{O}$（記錄全球冰量變化）與放射蟲群落（記錄表層海溫）進行頻譜分析，結果在古氣候訊號中清楚抓到了三組與天文軌道精準吻合的能量峰值：\n- **~23,000 年與 ~19,000 年**（歲差週期）；\n- **~42,000 年**（自轉軸傾角週期，與傾角保持穩定相位關係）；\n- **~100,000 年**（佔據過去數十萬年冰期變異量主導地位的偏心率週期）。",
+          "隨後在 1978 年，比利時氣候學家安德烈·貝爾熱（André Berger）在《Journal of the Atmospheric Sciences》給出精確的三角級數軌道展開式，讓學者能直接計算過去百萬年任意緯度與季節的每日日射量：",
+          "$$Q(\\phi, \\lambda_s) = \\frac{S_0}{\\pi} \\left(\\frac{a}{r}\\right)^2 \\big(H_0 \\sin\\phi\\sin\\delta + \\cos\\phi\\cos\\delta\\sin H_0\\big)$$",
+          "其中 $S_0 \\approx 1361\\,\\text{W/m}^2$ 為太陽常數、$r/a = (1 - e^2)/(1 + e\\cos\\nu)$ 為日地距離比、$\\phi$ 為緯度、$\\delta$ 為太陽赤緯（由傾角 $\\varepsilon$ 與太陽黃經 $\\lambda_s$ 決定）、$H_0$ 為日照半時角。在北緯 $65^\\circ$ 夏至，上述三項軌道變化疊加起來，可讓當地夏季日射量在約 **$430\\text{–}540\\,\\text{W/m}^2$** 之間劇烈起伏超過 $20\\%$！"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-68f20d1b",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-2-e5b88d",
+            "sectionTitle": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據",
+            "paragraphIndex": 0,
+            "exactQuote": "米蘭科維奇提出了一個違反直覺的核心假說：**決定北半球大陸冰蓋生長或消退的，不是冬天有多冷，而是北緯 $65^\\circ$（北美與歐亞大陸高緯度核心帶）的夏季日射量 $Q_{65^\\circ\\text{N}}$ 有多弱。**",
+            "charStart": 1820,
+            "charEnd": 1932,
+            "contentHash": "68f20d1bde5d5a81d98da904c91088987e8dde136b6278c22eff171b9664e163",
+            "contextNote": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-bb61ceeb",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-2-e5b88d",
+            "sectionTitle": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據",
+            "paragraphIndex": 0,
+            "exactQuote": "高緯度冬天本就遠低於冰點，再降幾度只會減少空氣水氣而無助於大量降雪；真正左右冰川命運的，是冬天積下的雪能不能熬過夏天。",
+            "charStart": 1933,
+            "charEnd": 1992,
+            "contentHash": "bb61ceebd4dfded19f9310d0b8c4b5acf8d6633d24746ed1e28e65a4aadc51f4",
+            "contextNote": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-7d741e95",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-2-e5b88d",
+            "sectionTitle": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據",
+            "paragraphIndex": 0,
+            "exactQuote": "一旦北半球夏季日射跌破臨界值，殘雪逐年堆疊，潔白冰雪將原本被深色陸地吸收的陽光大量反射回太空（**冰雪反照率正反饋，Ice–Albedo Feedback**），進一步壓低氣溫，啟動自我強化的冰蓋擴張。",
+            "charStart": 1993,
+            "charEnd": 2094,
+            "contentHash": "7d741e95f762b41f3bdaae4aba2e7962329418ea60c517a7e1cb2e6b0a017e68",
+            "contextNote": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-e4d5b5cd",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-2-e5b88d",
+            "sectionTitle": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據",
+            "paragraphIndex": 1,
+            "exactQuote": "這個天文假說曾沉寂數十年，直到 1976 年 12 月，詹姆斯·海斯（James D. Hays）、約翰·因布里（John Imbrie）與尼可拉斯·沙克爾頓（Nicholas J. Shackleton）在《Science》發表里程碑論文〈Variations in the Earth's Orbit: Pacemaker of the Ice Ages〉。",
+            "charStart": 2370,
+            "charEnd": 2551,
+            "contentHash": "e4d5b5cd123384e5b0cdd30d444ce4d3e49c8869a8c9c1ab2b47876b10cb47d5",
+            "contextNote": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-02c6a8f8",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-2-e5b88d",
+            "sectionTitle": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據",
+            "paragraphIndex": 1,
+            "exactQuote": "他們分析南印度洋兩支橫跨過去 **45 萬年** 的深海沉積岩芯，透過有孔蟲殼體的氧同位素比值 $\\delta^{18}\\text{O}$（記錄全球冰量變化）與放射蟲群落（記錄表層海溫）進行頻譜分析，結果在古氣候訊號中清楚抓到了三組與天文軌道精準吻合的能量峰值：\n- **~23,000 年與 ~19,000 年**（歲差週期）；\n- **~42,000 年**（自轉軸傾角週期，與傾角保持穩定相位關係）；\n- **~100,000 年**（佔據過去數十萬年冰期變異量主導地位的偏心率週期）。",
+            "charStart": 2552,
+            "charEnd": 2798,
+            "contentHash": "02c6a8f8f732417cb7864d06d328960ab35554abab1973ad5826bdb6037a0b8b",
+            "contextNote": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-ec990613",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-2-e5b88d",
+            "sectionTitle": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據",
+            "paragraphIndex": 2,
+            "exactQuote": "隨後在 1978 年，比利時氣候學家安德烈·貝爾熱（André Berger）在《Journal of the Atmospheric Sciences》給出精確的三角級數軌道展開式，讓學者能直接計算過去百萬年任意緯度與季節的每日日射量：",
+            "charStart": 3228,
+            "charEnd": 3347,
+            "contentHash": "ec9906136a72da2a7838087cffd1ce3b1f55b6b244eb5134522a1cb73b34412e",
+            "contextNote": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-ed1c3a52",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-2-e5b88d",
+            "sectionTitle": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據",
+            "paragraphIndex": 4,
+            "exactQuote": "其中 $S_0 \\approx 1361\\,\\text{W/m}^2$ 為太陽常數、$r/a = (1 - e^2)/(1 + e\\cos\\nu)$ 為日地距離比、$\\phi$ 為緯度、$\\delta$ 為太陽赤緯（由傾角 $\\varepsilon$ 與太陽黃經 $\\lambda_s$ 決定）、$H_0$ 為日照半時角。",
+            "charStart": 3469,
+            "charEnd": 3630,
+            "contentHash": "ed1c3a52e05155ad6c6be00420579d7a046290c56773d6073cd419f92c4f736e",
+            "contextNote": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據 · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-d3ee9c8a",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-2-e5b88d",
+            "sectionTitle": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據",
+            "paragraphIndex": 4,
+            "exactQuote": "在北緯 $65^\\circ$ 夏至，上述三項軌道變化疊加起來，可讓當地夏季日射量在約 **$430\\text{–}540\\,\\text{W/m}^2$** 之間劇烈起伏超過 $20\\%$！",
+            "charStart": 3631,
+            "charEnd": 3725,
+            "contentHash": "d3ee9c8acff6b31e331cb5143e4f2d2e4772f98c001382434c63630275ed2b2c",
+            "contextNote": "二、為何是北緯 65° 的夏天？1976 年深海岩芯的決定性證據 · 第 5 段"
+          }
+        ],
+        "formulas": [
+          "$$Q(\\phi, \\lambda_s) = \\frac{S_0}{\\pi} \\left(\\frac{a}{r}\\right)^2 \\big(H_0 \\sin\\phi\\sin\\delta + \\cos\\phi\\cos\\delta\\sin H_0\\big)$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-6e4eac",
+        "title": "三、動手驗證：拆解三大軌道週期與冰量非線性響應",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器同時呈現 **地球公轉軌道與自轉軸幾何視圖**，以及過去 **40 萬年** 的 **北緯 65° 夏至日射量 $Q_{65^\\circ\\text{N}}$ 與簡化冰量響應曲線**：",
+          "1. **單獨開關三大週期**：勾選或關閉「偏心率（100 kyr）」、「傾角（41 kyr）」與「歲差（23 kyr）」，觀察傾角與歲差如何各自直接大幅改寫 $65^\\circ\\text{N}$ 夏至日射，而偏心率則像包絡線一樣調變歲差波動的強弱。\n2. **定位冰期與間冰期**：拖動時間軸滑桿（$-400\\,\\text{kyr}$ 至今日），觀察當北半球夏至落在遠日點且傾角偏小時，日射量跌入谷底、冰量曲線緩慢累積；而當日射量大幅回升時，冰蓋出現快速崩解（鋸齒狀「慢冷快暖」不對稱特徵）。\n3. **測試冰雪反照率反饋強度**：調整「反照率與冰蓋非線性門檻」參數，體會為何微弱的 10 萬年偏心率調變必須靠地球內部非線性反饋，才能主導更新世晚期的十萬年冰期節奏。",
+          "<InteractiveExperiment id=\"MilankovitchOrbitSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-7e7c0f7d",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-3-6e4eac",
+            "sectionTitle": "三、動手驗證：拆解三大軌道週期與冰量非線性響應",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器同時呈現 **地球公轉軌道與自轉軸幾何視圖**，以及過去 **40 萬年** 的 **北緯 65° 夏至日射量 $Q_{65^\\circ\\text{N}}$ 與簡化冰量響應曲線**：",
+            "charStart": 3983,
+            "charEnd": 4079,
+            "contentHash": "7e7c0f7dc27619cf95e3806382eb30cbdff74ebee171afa00bfb789892b3c061",
+            "contextNote": "三、動手驗證：拆解三大軌道週期與冰量非線性響應 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-001136b5",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-3-6e4eac",
+            "sectionTitle": "三、動手驗證：拆解三大軌道週期與冰量非線性響應",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **單獨開關三大週期**：勾選或關閉「偏心率（100 kyr）」、「傾角（41 kyr）」與「歲差（23 kyr）」，觀察傾角與歲差如何各自直接大幅改寫 $65^\\circ\\text{N}$ 夏至日射，而偏心率則像包絡線一樣調變歲差波動的強弱。",
+            "charStart": 4178,
+            "charEnd": 4303,
+            "contentHash": "001136b5c829c8e7d1a2831aba404c2cfedce3bf70d05506c4d3868f7ac9d9fb",
+            "contextNote": "三、動手驗證：拆解三大軌道週期與冰量非線性響應 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-717aecf9",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-3-6e4eac",
+            "sectionTitle": "三、動手驗證：拆解三大軌道週期與冰量非線性響應",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **定位冰期與間冰期**：拖動時間軸滑桿（$-400\\,\\text{kyr}$ 至今日），觀察當北半球夏至落在遠日點且傾角偏小時，日射量跌入谷底、冰量曲線緩慢累積；而當日射量大幅回升時，冰蓋出現快速崩解（鋸齒狀「慢冷快暖」不對稱特徵）。",
+            "charStart": 4304,
+            "charEnd": 4425,
+            "contentHash": "717aecf9da55a3b2d374f5cb38213a8d4bf3bf75079aa1d026cd4510a89f7345",
+            "contextNote": "三、動手驗證：拆解三大軌道週期與冰量非線性響應 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-a89cd911",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-3-6e4eac",
+            "sectionTitle": "三、動手驗證：拆解三大軌道週期與冰量非線性響應",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **測試冰雪反照率反饋強度**：調整「反照率與冰蓋非線性門檻」參數，體會為何微弱的 10 萬年偏心率調變必須靠地球內部非線性反饋，才能主導更新世晚期的十萬年冰期節奏。",
+            "charStart": 4426,
+            "charEnd": 4512,
+            "contentHash": "a89cd911cb23f0228ee10b5550600d00868a5b414a4921b7dff54c9adb88bb12",
+            "contextNote": "三、動手驗證：拆解三大軌道週期與冰量非線性響應 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "MilankovitchOrbitSimulator"
+      },
+      {
+        "id": "sec-4-bb1eac",
+        "title": "四、十萬年難題與現代暖化的時間尺度區分",
+        "level": 2,
+        "paragraphs": [
+          "Hays 等人（1976）在論文中便誠實指出一個至今仍是古氣候學前沿焦點的謎題——**十萬年問題（100-kyr Problem）**：偏心率本身對年均日射的直接改變不到 $0.2\\%$，為何過去約 80 萬年間，全球冰量卻呈現最強烈的 10 萬年鋸齒狀大循環（每 10 萬年緩慢結冰、隨後快速融冰）？現代研究指向多重地球內部非線性機制的協同放大：包括大型冰蓋下壓地殼的冰川均衡調整（Glacial Isostatic Adjustment）、冰雪反照率正反饋，以及南大洋深海釋放／吸收大氣 $\\text{CO}_2$ 的碳循環放大效應（冰期大氣 $\\text{CO}_2$ 約 $180\\text{–}190\\,\\text{ppm}$，間冰期約 $280\\,\\text{ppm}$）。",
+          "最後必須釐清一個常見的時間尺度誤解：Hays 等人（1976）曾指出，**若排除人為溫室氣體排放**，依純粹軌道趨勢地球長期正緩慢朝向下一輪高緯度降溫演進——但這個自然軌道節拍是以**數萬年**為單位運作的。相較之下，工業革命以來短短不到兩百年內大氣 $\\text{CO}_2$ 已攀升至超過 $420\\,\\text{ppm}$，其輻射強迫速率比自然軌道變化快上數十倍，已遠遠壓過自然軌道降溫趨勢。理解米蘭科維奇循環，正好讓我們看清行星軌道如何以萬年尺度替地球定調，也看清氣候系統對能量微擾何等敏感。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-9807ec08",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-4-bb1eac",
+            "sectionTitle": "四、十萬年難題與現代暖化的時間尺度區分",
+            "paragraphIndex": 0,
+            "exactQuote": "Hays 等人（1976）在論文中便誠實指出一個至今仍是古氣候學前沿焦點的謎題——**十萬年問題（100-kyr Problem）**：偏心率本身對年均日射的直接改變不到 $0.2\\%$，為何過去約 80 萬年間，全球冰量卻呈現最強烈的 10 萬年鋸齒狀大循環（每 10 萬年緩慢結冰、隨後快速融冰）？",
+            "charStart": 4849,
+            "charEnd": 5000,
+            "contentHash": "9807ec08046217caf12e2b67e9139de48eee7a92994b7749cfe028cf57bbc919",
+            "contextNote": "四、十萬年難題與現代暖化的時間尺度區分 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-21a8e528",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-4-bb1eac",
+            "sectionTitle": "四、十萬年難題與現代暖化的時間尺度區分",
+            "paragraphIndex": 0,
+            "exactQuote": "現代研究指向多重地球內部非線性機制的協同放大：包括大型冰蓋下壓地殼的冰川均衡調整（Glacial Isostatic Adjustment）、冰雪反照率正反饋，以及南大洋深海釋放／吸收大氣 $\\text{CO}_2$ 的碳循環放大效應（冰期大氣 $\\text{CO}_2$ 約 $180\\text{–}190\\,\\text{ppm}$，間冰期約 $280\\,\\text{ppm}$）。",
+            "charStart": 5001,
+            "charEnd": 5193,
+            "contentHash": "21a8e528aa52bd092c6d17af9b71a7cb9cc408af6916273e010c05567a50b119",
+            "contextNote": "四、十萬年難題與現代暖化的時間尺度區分 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-975dc78d",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-4-bb1eac",
+            "sectionTitle": "四、十萬年難題與現代暖化的時間尺度區分",
+            "paragraphIndex": 1,
+            "exactQuote": "最後必須釐清一個常見的時間尺度誤解：Hays 等人（1976）曾指出，**若排除人為溫室氣體排放**，依純粹軌道趨勢地球長期正緩慢朝向下一輪高緯度降溫演進——但這個自然軌道節拍是以**數萬年**為單位運作的。",
+            "charStart": 5539,
+            "charEnd": 5643,
+            "contentHash": "975dc78da091332d6caff28fb7d7bf6c718ce5b59d3033cf142cefdf35a1310b",
+            "contextNote": "四、十萬年難題與現代暖化的時間尺度區分 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-c319117a",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-4-bb1eac",
+            "sectionTitle": "四、十萬年難題與現代暖化的時間尺度區分",
+            "paragraphIndex": 1,
+            "exactQuote": "相較之下，工業革命以來短短不到兩百年內大氣 $\\text{CO}_2$ 已攀升至超過 $420\\,\\text{ppm}$，其輻射強迫速率比自然軌道變化快上數十倍，已遠遠壓過自然軌道降溫趨勢。",
+            "charStart": 5644,
+            "charEnd": 5739,
+            "contentHash": "c319117af290b749db652e1519173c9c522947df199b183b85efa76c26e99833",
+            "contextNote": "四、十萬年難題與現代暖化的時間尺度區分 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-f03e28f0",
+            "articleId": "art-milankovitch-ice-age-pacemaker",
+            "sectionId": "sec-4-bb1eac",
+            "sectionTitle": "四、十萬年難題與現代暖化的時間尺度區分",
+            "paragraphIndex": 1,
+            "exactQuote": "理解米蘭科維奇循環，正好讓我們看清行星軌道如何以萬年尺度替地球定調，也看清氣候系統對能量微擾何等敏感。",
+            "charStart": 5740,
+            "charEnd": 5791,
+            "contentHash": "f03e28f04da013a301446f8ac66ca050a562cde01f9515b7e34e95f91e7b832c",
+            "contextNote": "四、十萬年難題與現代暖化的時間尺度區分 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 3107,
+    "lastIndexedAt": "2026-12-05T01:07:51.652Z"
   },
   {
     "id": "art-muon-g-2-discrepancy",
@@ -50895,7 +51740,7 @@
         "doi": "10.1088/0034-4885/70/5/R03"
       }
     ],
-    "contentHash": "e2f9fa596365d7405dfb63cd387c00a5394054782022ed8b01c11091a4191f5f",
+    "contentHash": "68200c07adb80876737e5a5a56d2feb2141ca456272a7ab6b9987e0419f291d4",
     "sections": [
       {
         "id": "sec-1-3a7d16",
@@ -52049,7 +52894,7 @@
       }
     ],
     "totalWordCount": 8188,
-    "lastIndexedAt": "2026-12-04T07:00:44.426Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.702Z"
   },
   {
     "id": "art-neutral-atom-logical-qubits",
@@ -52095,7 +52940,7 @@
         "doi": "10.1038/s41586-023-06927-3"
       }
     ],
-    "contentHash": "1d99d3b0ccda706bd1944441e4b9935cee3888f587c4574136242d4cc90257b7",
+    "contentHash": "660cd95ee1858e475b994ba8246b038a0481057fecb205c3592bdcb4ffb6a55c",
     "sections": [
       {
         "id": "sec-1-9bff48",
@@ -52619,7 +53464,7 @@
       }
     ],
     "totalWordCount": 3921,
-    "lastIndexedAt": "2026-12-04T07:00:44.429Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.732Z"
   },
   {
     "id": "art-nif-inertial-ignition",
@@ -52684,7 +53529,7 @@
         "doi": "10.1103/RevModPhys.95.025005"
       }
     ],
-    "contentHash": "4196b7b1bb67a0821434a40102bf12b42f9cddf043782cfa81953a0ffcb2e222",
+    "contentHash": "a69d6cb94c06d603d201084806dd1af5599e11ac556e63234fa91290fee1415a",
     "sections": [
       {
         "id": "sec-1-f49ecb",
@@ -53337,7 +54182,7 @@
       }
     ],
     "totalWordCount": 5091,
-    "lastIndexedAt": "2026-12-04T07:00:44.431Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.756Z"
   },
   {
     "id": "art-optical-tweezers-dna",
@@ -53391,7 +54236,7 @@
         "doi": "10.1126/science.271.5250.795"
       }
     ],
-    "contentHash": "a9b13b31218902790952da0ee727adb46bf52bb4c47a6714962771a25b8e04db",
+    "contentHash": "ae4b4576d88587b61d2414eab86040bbf8aecd2b1713bf5f983fe39f418d87b8",
     "sections": [
       {
         "id": "sec-1-34dd4b",
@@ -53873,7 +54718,7 @@
       }
     ],
     "totalWordCount": 3839,
-    "lastIndexedAt": "2026-12-04T07:00:44.433Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.759Z"
   },
   {
     "id": "art-orbital-resonance-tidal-heating",
@@ -53927,7 +54772,7 @@
         "doi": "10.1038/nature08108"
       }
     ],
-    "contentHash": "9a19c9c07605ed408abfeeea64477432e688b62889ad2cf40d4ce032baec1817",
+    "contentHash": "7dd5313aedb764a2006d0699c8d14db1d4e1edff045653048ca4bccf607c3194",
     "sections": [
       {
         "id": "sec-1-82cecc",
@@ -54524,7 +55369,7 @@
       }
     ],
     "totalWordCount": 4020,
-    "lastIndexedAt": "2026-12-04T07:00:44.434Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.772Z"
   },
   {
     "id": "art-parker-alfven-surface",
@@ -54580,7 +55425,7 @@
         "doi": "10.1038/150405d0"
       }
     ],
-    "contentHash": "a20547460bd062ba51885e4ca1e33cbed71f85d68349aff2a00905ce9a877372",
+    "contentHash": "96bd8f16926fd466cec95a6231ab64a443f69231fd7d6bd9b16b0bb7ec1bf9ff",
     "sections": [
       {
         "id": "sec-1-f38cee",
@@ -55135,7 +55980,7 @@
       }
     ],
     "totalWordCount": 4070,
-    "lastIndexedAt": "2026-12-04T07:00:44.435Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.788Z"
   },
   {
     "id": "art-percolation-phase-transition",
@@ -55213,7 +56058,7 @@
         "doi": "10.1103/PhysRevB.14.3438"
       }
     ],
-    "contentHash": "168bc9a246739f79344842e53e9a06fcfc9630df9677929a4b11ddb043d2bd03",
+    "contentHash": "c82ddfcb75005e9cdd3e23349882b4f8a568bb2f40862bd6942ec61d2ac4398d",
     "sections": [
       {
         "id": "sec-1-6baf1c",
@@ -56276,7 +57121,7 @@
       }
     ],
     "totalWordCount": 5617,
-    "lastIndexedAt": "2026-12-04T07:00:44.438Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.819Z"
   },
   {
     "id": "art-pta-gravitational-waves",
@@ -56332,7 +57177,7 @@
         "doi": "10.1086/175813"
       }
     ],
-    "contentHash": "f99e66b0208db7ccb49731063f613f1e0ebd1dfe16690cd55b6c7687a18cb4a4",
+    "contentHash": "19dbf71ad99c90bc42b1a5f56d64b3de1bfa7041101cb50877e54e744a3565c8",
     "sections": [
       {
         "id": "sec-1-73a325",
@@ -57029,7 +57874,7 @@
       }
     ],
     "totalWordCount": 5713,
-    "lastIndexedAt": "2026-12-04T07:00:44.440Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.935Z"
   },
   {
     "id": "art-purcell-scallop-stokes",
@@ -57080,7 +57925,7 @@
         "doi": "10.1088/0034-4885/72/9/096601"
       }
     ],
-    "contentHash": "de0a342a57107a7486d86965f685b103d0a3aa55d977cd725ed5ca023f6ab34b",
+    "contentHash": "028853c73a96532a7f8108f6267295248adac1ce0f5af118826144376ca15818",
     "sections": [
       {
         "id": "sec-1-ab076b",
@@ -57858,7 +58703,7 @@
       }
     ],
     "totalWordCount": 5748,
-    "lastIndexedAt": "2026-12-04T07:00:44.441Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.958Z"
   },
   {
     "id": "art-quantum-surface-code",
@@ -57912,7 +58757,7 @@
         "doi": "10.1016/S0003-4916(02)00018-0"
       }
     ],
-    "contentHash": "5be00c53343afe9eba4d7404675530d731fbed4837a74d4a9226ef788ae12732",
+    "contentHash": "4aa2aa59faca291532cfd24d9aabe27a8d711150ee282a161071d37fe1db4a05",
     "sections": [
       {
         "id": "sec-1-40bbc7",
@@ -58500,7 +59345,7 @@
       }
     ],
     "totalWordCount": 3633,
-    "lastIndexedAt": "2026-12-04T07:00:44.444Z"
+    "lastIndexedAt": "2026-12-05T01:07:51.974Z"
   },
   {
     "id": "art-quantum-hall-anyons",
@@ -58555,7 +59400,7 @@
       }
     ],
     "interactiveComponent": "AnyonBraidingSimulator",
-    "contentHash": "74c042a02b02ce411ba2cf25009914bbfb6b4b22a00ebd045470d1d07d0c3000",
+    "contentHash": "6652f6ea9ae0397eaae2c7ca61577fb04d631bd2635662fe14f37a9dbf8e9a8d",
     "sections": [
       {
         "id": "sec-1-045b5a",
@@ -59373,7 +60218,7 @@
       }
     ],
     "totalWordCount": 4789,
-    "lastIndexedAt": "2026-12-04T07:00:44.446Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.003Z"
   },
   {
     "id": "art-quantum-mpemba-effect",
@@ -59419,7 +60264,7 @@
         "doi": "10.1103/PhysRevLett.133.010402"
       }
     ],
-    "contentHash": "3d576036b9fd73820af0ca35ce05dc745481fe7a2b58707bd77362ec71c76a22",
+    "contentHash": "bcbc24ecf9cdc3bf09168c53eac4561115d61ff8a5cbc11729bcbb9d341d2c16",
     "sections": [
       {
         "id": "sec-1-00f561",
@@ -60114,7 +60959,7 @@
       }
     ],
     "totalWordCount": 5733,
-    "lastIndexedAt": "2026-12-04T07:00:44.448Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.025Z"
   },
   {
     "id": "art-quantum-tunneling-stm",
@@ -60168,7 +61013,7 @@
         "doi": "10.1103/PhysRevB.31.805"
       }
     ],
-    "contentHash": "acbee01e6461d4908e9bd5c56ef5118dfa92d26f64bee2deb5f896b6a6eb731a",
+    "contentHash": "60ced0158c7a22f1e41871f22c69007b250bd67b8dee34e55674d5ef36ce745a",
     "sections": [
       {
         "id": "sec-1-f2abac",
@@ -60942,7 +61787,7 @@
       }
     ],
     "totalWordCount": 4935,
-    "lastIndexedAt": "2026-12-04T07:00:44.450Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.068Z"
   },
   {
     "id": "art-quasicrystals-aperiodic",
@@ -60998,7 +61843,7 @@
         "doi": "10.5070/C64163843"
       }
     ],
-    "contentHash": "7916b38297be52ef9837163c5121adf6f0021582079913cce143719ffe526351",
+    "contentHash": "e09ca77581abbff4efe6951a37e06b198306a0de1ca40c95c745eeb13eb2d91c",
     "sections": [
       {
         "id": "sec-1-2b26a1",
@@ -61997,7 +62842,7 @@
       }
     ],
     "totalWordCount": 7567,
-    "lastIndexedAt": "2026-12-04T07:00:44.452Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.086Z"
   },
   {
     "id": "art-rfdiffusion-protein-design",
@@ -62043,7 +62888,7 @@
         "doi": "10.1038/s41586-023-06415-8"
       }
     ],
-    "contentHash": "1f09f2e7e20d6692f3565feb57f49b4578faabd38b1e0042ae704ba743b4341e",
+    "contentHash": "3c9cca3ae38ade45365a0c29e5057dac322207626b4a45546d6bf5aed99b77e9",
     "sections": [
       {
         "id": "sec-1-edb2f8",
@@ -62732,7 +63577,7 @@
       }
     ],
     "totalWordCount": 5187,
-    "lastIndexedAt": "2026-12-04T07:00:44.454Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.092Z"
   },
   {
     "id": "art-rna-world-ribozyme",
@@ -62813,7 +63658,7 @@
     "narrativeStyle": "first_principles",
     "interactiveType": "biochemical_reaction_network",
     "creationModel": "gemini-2.5-pro",
-    "contentHash": "a6c8eabdbd86513e67d13295a6f8cb32ae7c82bb45384964b3bb444f1baa285b",
+    "contentHash": "069d7273524fc535413d1259dd0369189d72b40f9996f2fbad083361c869168d",
     "sections": [
       {
         "id": "sec-1-c52443",
@@ -63381,7 +64226,7 @@
       }
     ],
     "totalWordCount": 3321,
-    "lastIndexedAt": "2026-12-04T07:00:44.456Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.107Z"
   },
   {
     "id": "art-rutherford-scattering",
@@ -63427,7 +64272,7 @@
         "doi": "10.1080/14786440508637080"
       }
     ],
-    "contentHash": "f504781affa916a577369e0366c4669778ad2cba96db4d4b76dd418dfd7c53af",
+    "contentHash": "116c691b8475fa0bf8dd3839f3c1ed76661cadf17c4eb8558b5d1e8ea5785f22",
     "sections": [
       {
         "id": "sec-1-077431",
@@ -64057,7 +64902,7 @@
       }
     ],
     "totalWordCount": 5207,
-    "lastIndexedAt": "2026-12-04T07:00:44.458Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.119Z"
   },
   {
     "id": "art-sandpile-soc",
@@ -64103,7 +64948,7 @@
         "doi": "10.1103/PhysRevLett.59.381"
       }
     ],
-    "contentHash": "448aaadd54297b859f7f7d2c849a990584ae7b18b30e461fcc63f1924ddcd375",
+    "contentHash": "dc47e6a27ef94f06b93016c9873d2379ffd619dd17fe243b0d02fb8669e9212f",
     "sections": [
       {
         "id": "sec-1-57870c",
@@ -64548,7 +65393,7 @@
       }
     ],
     "totalWordCount": 3590,
-    "lastIndexedAt": "2026-12-04T07:00:44.460Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.125Z"
   },
   {
     "id": "art-shannon-channel-capacity",
@@ -64600,7 +65445,7 @@
         "doi": "10.1109/JRPROC.1949.232969"
       }
     ],
-    "contentHash": "3f8aa9a37e7e53aded17cb0f3fad220808f662b5262253238d084ba8e7a9533a",
+    "contentHash": "516054cda8385cd5d4f1cfff19f8887492b8c414822c02db8bf4c06c66b441ae",
     "sections": [
       {
         "id": "sec-1-f5989f",
@@ -65199,7 +66044,7 @@
       }
     ],
     "totalWordCount": 4470,
-    "lastIndexedAt": "2026-12-04T07:00:44.462Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.137Z"
   },
   {
     "id": "art-shear-thickening-jamming",
@@ -65245,7 +66090,7 @@
         "doi": "10.1103/PhysRevLett.112.098302"
       }
     ],
-    "contentHash": "2f295325b39845c0cf4484d13421d1a55db7631492496a085a415aadaaac3163",
+    "contentHash": "8cfc7fcdb71ce71dcf2875827f34b9201e17867ac5c80cdeb7df7b9cefbb209a",
     "sections": [
       {
         "id": "sec-1-6bf98e",
@@ -65789,7 +66634,7 @@
       }
     ],
     "totalWordCount": 4621,
-    "lastIndexedAt": "2026-12-04T07:00:44.464Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.167Z"
   },
   {
     "id": "art-sonoluminescence-sbsl",
@@ -65841,7 +66686,7 @@
         "doi": "10.1103/RevModPhys.74.425"
       }
     ],
-    "contentHash": "83bbf9b22476b8088626b0dce5fb24eff6b5b308e43355054a085d37eb64dacf",
+    "contentHash": "34ba7b0a61c28c55886b0be094b4a5803a1f1058a82ca9a6c471041b8e292c6a",
     "sections": [
       {
         "id": "sec-1-5bbdf3",
@@ -66811,7 +67656,546 @@
       }
     ],
     "totalWordCount": 7202,
-    "lastIndexedAt": "2026-12-04T07:00:44.467Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.173Z"
+  },
+  {
+    "id": "art-sir-epidemic-herd-immunity",
+    "slug": "sir-epidemic-herd-immunity",
+    "version": 1,
+    "publishedDate": "2026-12-05",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "threshold_dynamics_paradox",
+    "format": "depth",
+    "formatBadgeText": "數理流行病學",
+    "title": "為何疫情從不在「人人染疫」時才結束？Kermack–McKendrick SIR 模型與群體免疫門檻",
+    "subtitle": "從 1927 年三元微分方程推導基本再生數 R₀、群體免疫門檻 1 − 1/R₀，以及疫情跨過高峰後為何仍會出現「超越門檻」的慣性過衝",
+    "summary": "直覺常讓人誤以為一場傳染病會持續延燒，直到幾乎所有人都感染過才停下；但 1927 年 William O. Kermack 與 Anderson G. McKendrick 在《Proceedings of the Royal Society A》提出的經典 SIR 艙室模型證明，疫情是否爆發與何時反轉，取決於易感者比例 S/N 是否高於臨界值 1/R₀。本文從傳播率 β、康復率 γ 與基本再生數 R₀ = β/γ 的因次與微分方程出發，推導 S–I 相平面守恆不變量、群體免疫門檻 p_c = 1 − 1/R₀，並結合 Paul Fine 等人（2011）的群體免疫綜述，拆解為何自然疫情在跨過群體免疫線後仍會因龐大的現役感染者基數產生「流行過衝（Epidemic Overshoot）」，以及疫苗覆蓋率與非藥物介入如何壓低最終感染規模。",
+    "topicIds": [
+      "topic-nonlinear-chaos",
+      "topic-biophysics"
+    ],
+    "tags": [
+      "SIR模型",
+      "基本再生數R0",
+      "群體免疫",
+      "Kermack-McKendrick",
+      "流行過衝",
+      "微分方程"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "SirEpidemicSimulator",
+    "interactiveType": "epidemic_compartment_dynamics",
+    "estimatedReadTimeMinutes": 13,
+    "leadParagraph": "一場新興傳染病席捲一座百萬人口的城市時，如果沒有疫苗也無人刻意封鎖，疫情會在什麼時候自動停下來？直覺往往指向一個悲觀答案：直到幾乎每個人都得過一次病、再也沒有新對象可傳染為止。然而歷史疫情與數學方程共同給出了截然不同的結論——即使完全不靠外力干預，疫情也總會在還剩下相當比例的「從未染疫者」時自行熄滅。這道看不見的煞車線究竟畫在哪裡？為什麼疫情在踩下煞車之後，還會往前滑行一大段距離？",
+    "quoteLead": "流行病之所以停止，從來不是因為耗盡了所有易感者，而是因為易感者密度跌破了 1/R₀ 的臨界門檻，讓每一代新感染人數開始小於上一代。",
+    "authors": [
+      {
+        "name": "MIRARI 數理生物與複雜系統組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-kermack-mckendrick-1927",
+        "citation": "Kermack, W. O., & McKendrick, A. G. (1927). \"A Contribution to the Mathematical Theory of Epidemics.\" Proceedings of the Royal Society of London. Series A, 115(772), 700–721.",
+        "doi": "10.1098/rspa.1927.0118"
+      },
+      {
+        "id": "ref-fine-eames-heymann-2011",
+        "citation": "Fine, P., Eames, K., & Heymann, D. L. (2011). \"'Herd Immunity': A Rough Guide.\" Clinical Infectious Diseases, 52(7), 911–916.",
+        "doi": "10.1093/cid/cir007"
+      }
+    ],
+    "contentHash": "4505cd2946ef2515ff939c46a9b7f7bc4590ffca0c6e701ce7487c161dccb16b",
+    "sections": [
+      {
+        "id": "sec-1-81ac78",
+        "title": "一、三個艙室與一場臨界門檻的發現",
+        "level": 2,
+        "paragraphs": [
+          "1927 年，蘇格蘭生物化學家威廉·克馬克（William O. Kermack）與軍醫兼數學家安德森·麥肯德里克（Anderson G. McKendrick）在《Proceedings of the Royal Society of London. Series A》發表了現代數理流行病學的奠基論文〈A Contribution to the Mathematical Theory of Epidemics〉。他們提出一個看似極簡、卻深刻揭示傳染病動態的**艙室模型（Compartmental Model）**——把總人口 $N$ 固定不變的封閉族群，依感染狀態分成三個彼此流轉的「水箱」：",
+          "- **$S(t)$（易感者，Susceptible）**：尚未染疫、也沒有免疫力的人數。\n- **$I(t)$（感染者，Infectious）**：正在帶原並具傳染力的人數。\n- **$R(t)$（移除者，Recovered / Removed）**：康復後獲得持久免疫力（或因病退出傳播鏈）的人數，滿足 $S(t) + I(t) + R(t) = N$。",
+          "如果族群充分均勻混合（就像化學反應槽裡均勻攪拌的分子），單位時間內「易感者撞見感染者並被傳染」的速率，正比於兩者人數的乘積；而感染者以固定平均康復速率 $\\gamma$ 移入 $R$ 艙室。於是整個疫情的演化由三條耦合常微分方程鎖定：",
+          "$$\\frac{\\mathrm{d}S}{\\mathrm{d}t} = -\\frac{\\beta}{N} S I, \\qquad \\frac{\\mathrm{d}I}{\\mathrm{d}t} = \\frac{\\beta}{N} S I - \\gamma I, \\qquad \\frac{\\mathrm{d}R}{\\mathrm{d}t} = \\gamma I$$",
+          "這裡的兩個核心參數都有清晰的物理因次：\n- **傳播率 $\\beta$**（單位：$\\text{day}^{-1}$）：代表一名感染者在完全易感人群中，平均每天造成的有效傳染次數。\n- **康復率 $\\gamma$**（單位：$\\text{day}^{-1}$）：其倒數 $D = 1/\\gamma$（單位：$\\text{day}$）正是平均具傳染力的天數（例如 $\\gamma = 0.2\\,\\text{day}^{-1}$ 對應平均傳染期 $5$ 天）。",
+          "將 $\\mathrm{d}I/\\mathrm{d}t$ 的右側提出公因式 $\\gamma I$，一個決定整場疫情命運的無因次數字立刻浮現：",
+          "$$\\frac{\\mathrm{d}I}{\\mathrm{d}t} = \\gamma I \\left( \\frac{\\beta}{\\gamma} \\frac{S}{N} - 1 \\right) = \\gamma I \\left( R_0 \\frac{S}{N} - 1 \\right)$$",
+          "其中 **$R_0 = \\beta / \\gamma$** 就是流行病學最著名的**基本再生數（Basic Reproduction Number）**：在所有人都沒有免疫力的「空白族群」裡，一名感染者在整個傳染期內平均會傳染給多少個新人。",
+          "從這條式子可以直接讀出 Kermack 與 McKendrick 證明的**門檻定理（Threshold Theorem）**：只有當初始易感比例滿足 $R_0 \\cdot (S_0 / N) > 1$ 時，$\\mathrm{d}I/\\mathrm{d}t$ 才為正，疫情才會指數級起飛；反之，只要易感者比例被壓低到 $S / N < 1/R_0$，每名感染者平均傳出的新病例就會少於 $1$ 人（有效再生數 $R_{\\text{eff}} = R_0 S / N < 1$），感染人數便開始不可逆地萎縮。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-a010c263",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 0,
+            "exactQuote": "1927 年，蘇格蘭生物化學家威廉·克馬克（William O. Kermack）與軍醫兼數學家安德森·麥肯德里克（Anderson G. McKendrick）在《Proceedings of the Royal Society of London. Series A》發表了現代數理流行病學的奠基論文〈A Contribution to the Mathematical Theory of Epidemics〉。",
+            "charStart": 0,
+            "charEnd": 209,
+            "contentHash": "a010c2635c3b1d895606a8a3e3b52561461001e7910a6559c2965c5064929458",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-9a276535",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 0,
+            "exactQuote": "他們提出一個看似極簡、卻深刻揭示傳染病動態的**艙室模型（Compartmental Model）**——把總人口 $N$ 固定不變的封閉族群，依感染狀態分成三個彼此流轉的「水箱」：",
+            "charStart": 210,
+            "charEnd": 301,
+            "contentHash": "9a276535a7b6bb1078fb4440c879d2c5a0239ee234cbc66577c9dfe38bcbf1df",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-17bd31a9",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 1,
+            "exactQuote": "- **$S(t)$（易感者，Susceptible）**：尚未染疫、也沒有免疫力的人數。",
+            "charStart": 604,
+            "charEnd": 649,
+            "contentHash": "17bd31a99f06a68073bb44ed54a3f2e67613217842f22f4c9e7c5bca3c6c52a5",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-f90b8b2c",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 1,
+            "exactQuote": "- **$I(t)$（感染者，Infectious）**：正在帶原並具傳染力的人數。",
+            "charStart": 650,
+            "charEnd": 692,
+            "contentHash": "f90b8b2c1baecfc266bf86e2a0e349d9c8712bbe29012687adb7a61edac2f63d",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-559864b1",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 1,
+            "exactQuote": "- **$R(t)$（移除者，Recovered / Removed）**：康復後獲得持久免疫力（或因病退出傳播鏈）的人數，滿足 $S(t) + I(t) + R(t) = N$。",
+            "charStart": 693,
+            "charEnd": 783,
+            "contentHash": "559864b16fe210ff61f12819985ad4f067e5b847f6de0f4260beeaa2def2dc1c",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-5d971d43",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 2,
+            "exactQuote": "如果族群充分均勻混合（就像化學反應槽裡均勻攪拌的分子），單位時間內「易感者撞見感染者並被傳染」的速率，正比於兩者人數的乘積；而感染者以固定平均康復速率 $\\gamma$ 移入 $R$ 艙室。",
+            "charStart": 965,
+            "charEnd": 1060,
+            "contentHash": "5d971d4357386d568654655d658ef626ed62d08f3c5b6f867dd2fed694a27b43",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-811cb97d",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 2,
+            "exactQuote": "於是整個疫情的演化由三條耦合常微分方程鎖定：",
+            "charStart": 1061,
+            "charEnd": 1083,
+            "contentHash": "811cb97d9564b9f37d5d966ee184c799c9870b18e87c11a31f08b582eb72128b",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-4409899a",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 4,
+            "exactQuote": "這裡的兩個核心參數都有清晰的物理因次：\n- **傳播率 $\\beta$**（單位：$\\text{day}^{-1}$）：代表一名感染者在完全易感人群中，平均每天造成的有效傳染次數。",
+            "charStart": 1203,
+            "charEnd": 1293,
+            "contentHash": "4409899ad8a86bc33fe842dd53165e81cacfd853a332e174e979facf9eeb2f05",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-c7844e17",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 4,
+            "exactQuote": "- **康復率 $\\gamma$**（單位：$\\text{day}^{-1}$）：其倒數 $D = 1/\\gamma$（單位：$\\text{day}$）正是平均具傳染力的天數（例如 $\\gamma = 0.2\\,\\text{day}^{-1}$ 對應平均傳染期 $5$ 天）。",
+            "charStart": 1294,
+            "charEnd": 1432,
+            "contentHash": "c7844e17bdafdb9380047a38463dff86d34459160c26c416550f92295192dacd",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-8bf7df47",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 5,
+            "exactQuote": "將 $\\mathrm{d}I/\\mathrm{d}t$ 的右側提出公因式 $\\gamma I$，一個決定整場疫情命運的無因次數字立刻浮現：",
+            "charStart": 1664,
+            "charEnd": 1733,
+            "contentHash": "8bf7df47617489be6b6dc24206af73ee20b03516ee19250150607fc8c6a17608",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 6 段"
+          },
+          {
+            "sentenceId": "sent-323e552f",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 7,
+            "exactQuote": "其中 **$R_0 = \\beta / \\gamma$** 就是流行病學最著名的**基本再生數（Basic Reproduction Number）**：在所有人都沒有免疫力的「空白族群」裡，一名感染者在整個傳染期內平均會傳染給多少個新人。",
+            "charStart": 1805,
+            "charEnd": 1925,
+            "contentHash": "323e552f38a2366d87083e5a88bd152e627244bc198b1a79ac849765973da4a5",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 8 段"
+          },
+          {
+            "sentenceId": "sent-3000fc4b",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-1-81ac78",
+            "sectionTitle": "一、三個艙室與一場臨界門檻的發現",
+            "paragraphIndex": 8,
+            "exactQuote": "從這條式子可以直接讀出 Kermack 與 McKendrick 證明的**門檻定理（Threshold Theorem）**：只有當初始易感比例滿足 $R_0 \\cdot (S_0 / N) > 1$ 時，$\\mathrm{d}I/\\mathrm{d}t$ 才為正，疫情才會指數級起飛；反之，只要易感者比例被壓低到 $S / N < 1/R_0$，每名感染者平均傳出的新病例就會少於 $1$ 人（有效再生數 $R_{\\text{eff}} = R_0 S / N < 1$），感染人數便開始不可逆地萎縮。",
+            "charStart": 2048,
+            "charEnd": 2301,
+            "contentHash": "3000fc4b9025f21384bc52d79bdca5cb979b25e371771c32fd84e07984325237",
+            "contextNote": "一、三個艙室與一場臨界門檻的發現 · 第 9 段"
+          }
+        ],
+        "formulas": [
+          "$$\\frac{\\mathrm{d}S}{\\mathrm{d}t} = -\\frac{\\beta}{N} S I, \\qquad \\frac{\\mathrm{d}I}{\\mathrm{d}t} = \\frac{\\beta}{N} S I - \\gamma I, \\qquad \\frac{\\mathrm{d}R}{\\mathrm{d}t} = \\gamma I$$",
+          "$$\\frac{\\mathrm{d}I}{\\mathrm{d}t} = \\gamma I \\left( \\frac{\\beta}{\\gamma} \\frac{S}{N} - 1 \\right) = \\gamma I \\left( R_0 \\frac{S}{N} - 1 \\right)$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-8ceab9",
+        "title": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+        "level": 2,
+        "paragraphs": [
+          "既然讓疫情無法擴散的條件是易感者比例低於 $1/R_0$，那麼需要有多少比例的人口具備免疫力，才能替剩下尚未免疫的人撐起保護傘？這個臨界比例稱為**群體免疫門檻（Herd Immunity Threshold, $p_c$）**：",
+          "$$p_c = 1 - \\frac{1}{R_0}$$",
+          "舉例來說，若某病原體的 $R_0 = 3.0$，則 $p_c = 1 - 1/3 \\approx 66.7\\%$；若像麻疹一樣 $R_0 \\approx 12\\text{–}18$，則 $p_c$ 高達 $92\\%\\text{–}94\\%$。正如 Paul Fine、Ken Eames 與 David L. Heymann（2011）在《Clinical Infectious Diseases》綜述所強調的，群體免疫並非保護免疫者本身，而是透過截斷傳播鏈提供給未免疫者的**間接保護（Indirect Protection）**。",
+          "然而，許多人常把「群體免疫門檻 $p_c$」與「自然疫情結束時的最終累計感染比例 $R_\\infty / N$」混為一談——這是 SIR 動力學裡最容易踩中的直覺陷阱。",
+          "在自然爆發、無人預先接種疫苗的情境下，當易感比例 $S(t)/N$ 剛好下降到 $1/R_0$ 的那一刻，確實滿足 $\\mathrm{d}I/\\mathrm{d}t = 0$。但請留意：**這一天是感染人數 $I(t)$ 達到最高峰的日子，而不是 $I(t)$ 歸零的日子！** 此時街上仍有數以萬計的現役感染者，他們在康復前還會繼續把病毒傳給剩餘的易感者，就像一輛高速行駛的列車在通過減速標誌時才踩煞車，慣性仍會讓它衝過停止線一大段距離。這段多出來的累計感染比例，稱為**流行過衝（Epidemic Overshoot）**。",
+          "我們甚至不必解出時間函數 $S(t)$，只要把 $\\mathrm{d}I/\\mathrm{d}t$ 除以 $\\mathrm{d}S/\\mathrm{d}t$ 消去時間 $t$，就能求得 $S$–$I$ 相平面上的精確守恆量：",
+          "$$\\frac{\\mathrm{d}I}{\\mathrm{d}S} = -1 + \\frac{N}{R_0 S} \\quad \\Longrightarrow \\quad I(t) + S(t) - \\frac{N}{R_0}\\ln S(t) = \\text{常數}$$",
+          "令 $t \\to \\infty$（此時 $I_\\infty = 0$），且初始感染人數極小（$S_0 \\approx N$），便可得到決定最終未染疫比例 $s_\\infty = S_\\infty / N$ 的**最終規模超越方程（Final Size Relation）**：",
+          "$$s_\\infty = \\exp\\big(-R_0 (1 - s_\\infty)\\big)$$",
+          "代入 $R_0 = 3.0$ 計算：群體免疫門檻是 $p_c = 66.7\\%$，但自然疫情最終累計感染比例 $1 - s_\\infty$ 卻高達 **$94.0\\%$**，過衝幅度多達 $27.3$ 個百分點！"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-6f871e3b",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 0,
+            "exactQuote": "既然讓疫情無法擴散的條件是易感者比例低於 $1/R_0$，那麼需要有多少比例的人口具備免疫力，才能替剩下尚未免疫的人撐起保護傘？",
+            "charStart": 2557,
+            "charEnd": 2621,
+            "contentHash": "6f871e3b294e8d8060164322e5e58598448a26d07defb4782457909d642cf487",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-0eb44e3e",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 0,
+            "exactQuote": "這個臨界比例稱為**群體免疫門檻（Herd Immunity Threshold, $p_c$）**：",
+            "charStart": 2622,
+            "charEnd": 2673,
+            "contentHash": "0eb44e3e368652a0712e1f3811fda04bfba81c5d5a1d955e27b8d4f5c66814f6",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-d3081d04",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 2,
+            "exactQuote": "舉例來說，若某病原體的 $R_0 = 3.0$，則 $p_c = 1 - 1/3 \\approx 66.7\\%$；若像麻疹一樣 $R_0 \\approx 12\\text{–}18$，則 $p_c$ 高達 $92\\%\\text{–}94\\%$。",
+            "charStart": 2791,
+            "charEnd": 2912,
+            "contentHash": "d3081d0483c22948caaaf62e9392afb83533ccfeab98282fe985b59ded329245",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-b0623079",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 2,
+            "exactQuote": "正如 Paul Fine、Ken Eames 與 David L. Heymann（2011）在《Clinical Infectious Diseases》綜述所強調的，群體免疫並非保護免疫者本身，而是透過截斷傳播鏈提供給未免疫者的**間接保護（Indirect Protection）**。",
+            "charStart": 2913,
+            "charEnd": 3059,
+            "contentHash": "b062307922c379db12915c97a880a47e120fb61fdc71531298456e29faa34d7f",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-b0dd1961",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 3,
+            "exactQuote": "然而，許多人常把「群體免疫門檻 $p_c$」與「自然疫情結束時的最終累計感染比例 $R_\\infty / N$」混為一談——這是 SIR 動力學裡最容易踩中的直覺陷阱。",
+            "charStart": 3329,
+            "charEnd": 3413,
+            "contentHash": "b0dd1961f510bedffa47d93d7fb94704eb16b11f8b155f40a3dc5f413f2a4b33",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-0884609d",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 4,
+            "exactQuote": "在自然爆發、無人預先接種疫苗的情境下，當易感比例 $S(t)/N$ 剛好下降到 $1/R_0$ 的那一刻，確實滿足 $\\mathrm{d}I/\\mathrm{d}t = 0$。",
+            "charStart": 3500,
+            "charEnd": 3588,
+            "contentHash": "0884609db62a84aa062c30afa3c1f6f3036fd2eae58c3e15a4f0d61371eed599",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-579ec313",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 4,
+            "exactQuote": "但請留意：**這一天是感染人數 $I(t)$ 達到最高峰的日子，而不是 $I(t)$ 歸零的日子！**",
+            "charStart": 3589,
+            "charEnd": 3640,
+            "contentHash": "579ec313946920558ac579d55c8af05c1e1d474e5ea387a7398ad08740adfd7e",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-6f0449c4",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 4,
+            "exactQuote": "此時街上仍有數以萬計的現役感染者，他們在康復前還會繼續把病毒傳給剩餘的易感者，就像一輛高速行駛的列車在通過減速標誌時才踩煞車，慣性仍會讓它衝過停止線一大段距離。",
+            "charStart": 3641,
+            "charEnd": 3721,
+            "contentHash": "6f0449c4c9b0e5ae27703f9f4ce73a29dea1b156e29d4966a51f480c729ed358",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-b05170bd",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 4,
+            "exactQuote": "這段多出來的累計感染比例，稱為**流行過衝（Epidemic Overshoot）**。",
+            "charStart": 3722,
+            "charEnd": 3766,
+            "contentHash": "b05170bd5666601ffb10cd4de4cb1bb1342a273899ef414f6fab46a58aca2a6f",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-46c58d29",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 5,
+            "exactQuote": "我們甚至不必解出時間函數 $S(t)$，只要把 $\\mathrm{d}I/\\mathrm{d}t$ 除以 $\\mathrm{d}S/\\mathrm{d}t$ 消去時間 $t$，就能求得 $S$–$I$ 相平面上的精確守恆量：",
+            "charStart": 4033,
+            "charEnd": 4145,
+            "contentHash": "46c58d291b3fe2ec679af253d292b8af4f3e3b2c5d53214d8a9886b342c967d8",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 6 段"
+          },
+          {
+            "sentenceId": "sent-cef23344",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 7,
+            "exactQuote": "令 $t \\to \\infty$（此時 $I_\\infty = 0$），且初始感染人數極小（$S_0 \\approx N$），便可得到決定最終未染疫比例 $s_\\infty = S_\\infty / N$ 的**最終規模超越方程（Final Size Relation）**：",
+            "charStart": 4260,
+            "charEnd": 4398,
+            "contentHash": "cef23344713574ccf13d251372d7e1100e9a30df973543b8e3c0782fca3a673b",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 8 段"
+          },
+          {
+            "sentenceId": "sent-ce535570",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-2-8ceab9",
+            "sectionTitle": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱",
+            "paragraphIndex": 9,
+            "exactQuote": "代入 $R_0 = 3.0$ 計算：群體免疫門檻是 $p_c = 66.7\\%$，但自然疫情最終累計感染比例 $1 - s_\\infty$ 卻高達 **$94.0\\%$**，過衝幅度多達 $27.3$ 個百分點！",
+            "charStart": 4539,
+            "charEnd": 4645,
+            "contentHash": "ce535570266d82f37c84bea8b53721adf2459c634e3686aad734f7542ba2295a",
+            "contextNote": "二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱 · 第 10 段"
+          }
+        ],
+        "formulas": [
+          "$$p_c = 1 - \\frac{1}{R_0}$$",
+          "$$\\frac{\\mathrm{d}I}{\\mathrm{d}S} = -1 + \\frac{N}{R_0 S} \\quad \\Longrightarrow \\quad I(t) + S(t) - \\frac{N}{R_0}\\ln S(t) = \\text{常數}$$",
+          "$$s_\\infty = \\exp\\big(-R_0 (1 - s_\\infty)\\big)$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-5dab71",
+        "title": "三、動手驗證：SIR 曲線、相平面與疫苗干預",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器以四階龍格－庫塔法（RK4）即時積分 Kermack–McKendrick SIR 微分方程，同步繪製 **時間序列 $S(t), I(t), R(t)$** 與 **$S$–$I$ 相平面軌跡**：",
+          "1. **驗證流行過衝**：在預設的 $R_0 = 3.0$、初始疫苗覆蓋率 $0\\%$ 情境下，對照圖中標記的「群體免疫線 $S/N = 1/R_0 = 33.3\\%$」與最終剩餘易感比例 $S_\\infty / N \\approx 6.0\\%$，親眼觀察感染曲線在最高峰之後如何繼續侵蝕剩餘易感族群。\n2. **調整 $R_0$ 跨越臨界門檻**：將 $R_0$ 滑桿向左拖至小於 $1.0$，觀察有效再生數 $R_{\\text{eff}} < 1$ 時疫情如何直接指數衰減、完全無法形成流行波峰。\n3. **測試事前疫苗接種**：將「初始疫苗免疫覆蓋率 $v$」逐步拉高至接近 $p_c = 1 - 1/R_0$，觀察不僅感染峰值大幅壓平，連同流行過衝也同步縮小；一旦 $v \\ge p_c$，即使導入零號病人也無法引爆疫情。",
+          "<InteractiveExperiment id=\"SirEpidemicSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-9b65c5dd",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-3-5dab71",
+            "sectionTitle": "三、動手驗證：SIR 曲線、相平面與疫苗干預",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器以四階龍格－庫塔法（RK4）即時積分 Kermack–McKendrick SIR 微分方程，同步繪製 **時間序列 $S(t), I(t), R(t)$** 與 **$S$–$I$ 相平面軌跡**：",
+            "charStart": 4754,
+            "charEnd": 4859,
+            "contentHash": "9b65c5dd85313f28305f516f7515a2aede3425d20800d2b05b430694bb4e44c9",
+            "contextNote": "三、動手驗證：SIR 曲線、相平面與疫苗干預 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-ca1d5a2b",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-3-5dab71",
+            "sectionTitle": "三、動手驗證：SIR 曲線、相平面與疫苗干預",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **驗證流行過衝**：在預設的 $R_0 = 3.0$、初始疫苗覆蓋率 $0\\%$ 情境下，對照圖中標記的「群體免疫線 $S/N = 1/R_0 = 33.3\\%$」與最終剩餘易感比例 $S_\\infty / N \\approx 6.0\\%$，親眼觀察感染曲線在最高峰之後如何繼續侵蝕剩餘易感族群。",
+            "charStart": 4967,
+            "charEnd": 5119,
+            "contentHash": "ca1d5a2b1a8347c14c5bc3c74a54c361016b3ea63d2a19a5888fc3302a5e7631",
+            "contextNote": "三、動手驗證：SIR 曲線、相平面與疫苗干預 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-8a830a58",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-3-5dab71",
+            "sectionTitle": "三、動手驗證：SIR 曲線、相平面與疫苗干預",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **調整 $R_0$ 跨越臨界門檻**：將 $R_0$ 滑桿向左拖至小於 $1.0$，觀察有效再生數 $R_{\\text{eff}} < 1$ 時疫情如何直接指數衰減、完全無法形成流行波峰。",
+            "charStart": 5120,
+            "charEnd": 5218,
+            "contentHash": "8a830a58ac97f093fdc415db8983b4887889d2ce46462a225fe24a407e0229c8",
+            "contextNote": "三、動手驗證：SIR 曲線、相平面與疫苗干預 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-8c59c10c",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-3-5dab71",
+            "sectionTitle": "三、動手驗證：SIR 曲線、相平面與疫苗干預",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **測試事前疫苗接種**：將「初始疫苗免疫覆蓋率 $v$」逐步拉高至接近 $p_c = 1 - 1/R_0$，觀察不僅感染峰值大幅壓平，連同流行過衝也同步縮小；一旦 $v \\ge p_c$，即使導入零號病人也無法引爆疫情。",
+            "charStart": 5219,
+            "charEnd": 5333,
+            "contentHash": "8c59c10c29b443e976000e5f259dcdedead66f41c6855c9d77f622fd4150a9a0",
+            "contextNote": "三、動手驗證：SIR 曲線、相平面與疫苗干預 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "SirEpidemicSimulator"
+      },
+      {
+        "id": "sec-4-0d8587",
+        "title": "四、壓平曲線的雙重紅利與真實世界的邊界",
+        "level": 2,
+        "paragraphs": [
+          "從相平面守恆式還能看出一個違反直覺的公衛紅利：**「壓平曲線（Flattening the Curve）」不只是為了避免醫院超載，它本身就能減少最終總感染人數。** 透過戴口罩、減少群聚等非藥物介入（NPI）把 $R_0$ 從 $3.0$ 暫時壓低到 $1.8$，最終累計感染比例會從 $94.0\\%$ 驟降至 $73.2\\%$——因為較低的峰值 $I_{\\max}$ 讓列車踩煞車時的「衝量」大幅減小，進而削減了流行過衝。",
+          "當然，正如 Fine 等人（2011）提醒的，經典 SIR 模型建立在多項理想化假設之上：\n- **均勻混合假設**：真實社會存在年齡層、職業與超級傳播者組成的異質接觸網路，高連結節點先被感染會改變有效門檻。\n- **持久免疫與固定人口**：若抗體隨時間衰退（轉為 SIRS 模型）或病原體持續免疫逃脫，疫情不會單波結束，而是轉入週期性地方流行（Endemic）振盪。\n- **疫苗保護力非 100%**：若疫苗阻斷傳播的有效率為 $E$（$0 < E \\le 1$），則實際需達成的接種覆蓋率須修正為 $v_c = p_c / E = (1 - 1/R_0)/E$；當 $E < p_c$ 時，單靠該疫苗無法獨力達成群體免疫。",
+          "即便如此，Kermack 與 McKendrick 在近一世紀前寫下的這組三元方程，至今仍是理解所有傳染病門檻、疫苗覆蓋率目標與流行過衝現象最清澈的數學骨架。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-e766c3c8",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-4-0d8587",
+            "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "從相平面守恆式還能看出一個違反直覺的公衛紅利：**「壓平曲線（Flattening the Curve）」不只是為了避免醫院超載，它本身就能減少最終總感染人數。**",
+            "charStart": 5702,
+            "charEnd": 5784,
+            "contentHash": "e766c3c886df44077a424e14a1027acfd751145bf59e5824cf2aa6d1e0c383a6",
+            "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-24b2a401",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-4-0d8587",
+            "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "透過戴口罩、減少群聚等非藥物介入（NPI）把 $R_0$ 從 $3.0$ 暫時壓低到 $1.8$，最終累計感染比例會從 $94.0\\%$ 驟降至 $73.2\\%$——因為較低的峰值 $I_{\\max}$ 讓列車踩煞車時的「衝量」大幅減小，進而削減了流行過衝。",
+            "charStart": 5785,
+            "charEnd": 5914,
+            "contentHash": "24b2a401d572e46dfbb06a48ca52b4b9fead7899cbcf674494d395a225740a28",
+            "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-863dfdba",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-4-0d8587",
+            "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
+            "paragraphIndex": 1,
+            "exactQuote": "當然，正如 Fine 等人（2011）提醒的，經典 SIR 模型建立在多項理想化假設之上：\n- **均勻混合假設**：真實社會存在年齡層、職業與超級傳播者組成的異質接觸網路，高連結節點先被感染會改變有效門檻。",
+            "charStart": 6129,
+            "charEnd": 6233,
+            "contentHash": "863dfdba971089e5e2677c0a47dcd3903bfe5c74892b59dfa7c5b1abd44f8af1",
+            "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-d2ad8b0c",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-4-0d8587",
+            "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
+            "paragraphIndex": 1,
+            "exactQuote": "- **持久免疫與固定人口**：若抗體隨時間衰退（轉為 SIRS 模型）或病原體持續免疫逃脫，疫情不會單波結束，而是轉入週期性地方流行（Endemic）振盪。",
+            "charStart": 6234,
+            "charEnd": 6313,
+            "contentHash": "d2ad8b0c9749442030239e2df3bec93b10426fdc6e402267e2fbf8054bae559f",
+            "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-43cb501b",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-4-0d8587",
+            "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
+            "paragraphIndex": 1,
+            "exactQuote": "- **疫苗保護力非 100%**：若疫苗阻斷傳播的有效率為 $E$（$0 < E \\le 1$），則實際需達成的接種覆蓋率須修正為 $v_c = p_c / E = (1 - 1/R_0)/E$；當 $E < p_c$ 時，單靠該疫苗無法獨力達成群體免疫。",
+            "charStart": 6314,
+            "charEnd": 6443,
+            "contentHash": "43cb501b1fcd98195471445b0244f5b9750f7fcd9995f46a124a41a99b02f52a",
+            "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-f39ac498",
+            "articleId": "art-sir-epidemic-herd-immunity",
+            "sectionId": "sec-4-0d8587",
+            "sectionTitle": "四、壓平曲線的雙重紅利與真實世界的邊界",
+            "paragraphIndex": 2,
+            "exactQuote": "即便如此，Kermack 與 McKendrick 在近一世紀前寫下的這組三元方程，至今仍是理解所有傳染病門檻、疫苗覆蓋率目標與流行過衝現象最清澈的數學骨架。",
+            "charStart": 6760,
+            "charEnd": 6839,
+            "contentHash": "f39ac4982a370adcbbdae31e6941e7b7141f42334a8df6f2f3ab6ce9132df241",
+            "contextNote": "四、壓平曲線的雙重紅利與真實世界的邊界 · 第 3 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 3763,
+    "lastIndexedAt": "2026-12-05T01:07:52.193Z"
   },
   {
     "id": "art-snn-neuromorphic-compute",
@@ -66862,7 +68246,7 @@
       }
     ],
     "interactiveComponent": "SpikingNeuronSimulator",
-    "contentHash": "317ef3ee12df892eb1eadf31bdf311bcf20527b42edf1916f9b64a773bfd782e",
+    "contentHash": "6774c3b409ce70074dde118e6554207dcede9aa2283633ff6a4d44fa295eaaaf",
     "sections": [
       {
         "id": "sec-1-35da0a",
@@ -67431,7 +68815,7 @@
       }
     ],
     "totalWordCount": 3713,
-    "lastIndexedAt": "2026-12-04T07:00:44.469Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.202Z"
   },
   {
     "id": "art-stochastic-resonance-kramers",
@@ -67487,7 +68871,7 @@
         "doi": "10.1103/RevModPhys.70.223"
       }
     ],
-    "contentHash": "e11e4d6a51e5834f0e133938ab45e4477bf2e38b23f3f52f52d7d61cfdee7d59",
+    "contentHash": "b616e961f964e7e9653bc66b8178981140d2a395c53edcbec6443a95635fc393",
     "sections": [
       {
         "id": "sec-1-93b696",
@@ -68391,7 +69775,7 @@
       }
     ],
     "totalWordCount": 6903,
-    "lastIndexedAt": "2026-12-04T07:00:44.472Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.219Z"
   },
   {
     "id": "art-supershear-earthquake-rupture",
@@ -68450,7 +69834,7 @@
         "doi": "10.1038/s41561-025-01707-2"
       }
     ],
-    "contentHash": "63714ac069209f4e469e2fd63b4cace970d1dbc420752288cf04f0d5f1ed66fd",
+    "contentHash": "62e70a77d186d77acc9e34c68a8ad920158a0799b44ed93c5260af0cb462d968",
     "sections": [
       {
         "id": "sec-1-b49b08",
@@ -68945,7 +70329,7 @@
       }
     ],
     "totalWordCount": 3511,
-    "lastIndexedAt": "2026-12-04T07:00:44.474Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.237Z"
   },
   {
     "id": "art-thermoelectric-zt",
@@ -68991,7 +70375,7 @@
         "doi": "10.1038/nmat2090"
       }
     ],
-    "contentHash": "70fe01ae31c9535d741182dc4e2a0086b2c08971339d3a9205f8b2beb82c0fe2",
+    "contentHash": "cba0a84aeea3a35977bd27a93af3954b52e0bde8c4566dc010dd5e94187604e9",
     "sections": [
       {
         "id": "sec-1-0c9d5f",
@@ -69780,7 +71164,7 @@
       }
     ],
     "totalWordCount": 6005,
-    "lastIndexedAt": "2026-12-04T07:00:44.476Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.255Z"
   },
   {
     "id": "art-thorium-nuclear-clock",
@@ -69838,7 +71222,7 @@
       }
     ],
     "interactiveComponent": "NuclearClockSimulator",
-    "contentHash": "2fb805ff64d559d1b9b272558c740ffe5079c53129206e04544c6996b8fe769c",
+    "contentHash": "bdeea1042c33d40a0707cc5b712d47d9bfe6e3a05ab86c7622f0a50c354d4635",
     "sections": [
       {
         "id": "sec-1-829903",
@@ -70363,7 +71747,7 @@
       }
     ],
     "totalWordCount": 3193,
-    "lastIndexedAt": "2026-12-04T07:00:44.478Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.268Z"
   },
   {
     "id": "art-tokamak-elm-instability",
@@ -70418,7 +71802,7 @@
       }
     ],
     "interactiveComponent": "ElmPedestalSimulator",
-    "contentHash": "2dd66228c132583bcefa3103d5379dee34f509d93ae63d67c068fa84057d3c9e",
+    "contentHash": "62404b58756e0164fae64c8c6c6ad8c65dc3dc2987fe09b84fa90ad31a96d84b",
     "sections": [
       {
         "id": "sec-1-78b2c7",
@@ -71200,7 +72584,7 @@
       }
     ],
     "totalWordCount": 2669,
-    "lastIndexedAt": "2026-12-04T07:00:44.480Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.301Z"
   },
   {
     "id": "art-topological-insulators-edge",
@@ -71254,7 +72638,7 @@
         "doi": "10.1038/nature08293"
       }
     ],
-    "contentHash": "5bdead94fa6ec5c610de79b0149c18f1928b1aab17ebb86ef73e755be840bf24",
+    "contentHash": "2c1e602e8cd6d40d67ff3da288d32913bc5ac9fe340bb1d8d82ae3b8056f7677",
     "sections": [
       {
         "id": "sec-1-c59623",
@@ -71907,7 +73291,7 @@
       }
     ],
     "totalWordCount": 4049,
-    "lastIndexedAt": "2026-12-04T07:00:44.486Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.387Z"
   },
   {
     "id": "art-turbulence-kolmogorov-cascade",
@@ -71966,7 +73350,7 @@
       }
     ],
     "interactiveComponent": "TurbulenceCascadeSimulator",
-    "contentHash": "5a035956e3dcfe7fb81799810fb174955ee55cf371ca8a9a2f88de54a0ad7aef",
+    "contentHash": "397b8d68894f73e6f7e4b96dd9e2a5e34ff1c0d6db5d917a04cbadd1ab5b23e4",
     "sections": [
       {
         "id": "sec-1-b192d0",
@@ -72741,7 +74125,7 @@
       }
     ],
     "totalWordCount": 4164,
-    "lastIndexedAt": "2026-12-04T07:00:44.487Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.455Z"
   },
   {
     "id": "art-turing-reaction-diffusion",
@@ -72799,7 +74183,7 @@
       }
     ],
     "interactiveComponent": "TuringPatternSimulator",
-    "contentHash": "c88d34f1a307ff06224f0036deef2c9ac656997ad2310a885128d4b23796e31c",
+    "contentHash": "7e67d6ef4c208ad159fc6a1c971a7d5a6c4b693a12e86ade967c0e3d2eedf9e2",
     "sections": [
       {
         "id": "sec-1-ee0738",
@@ -73648,7 +75032,7 @@
       }
     ],
     "totalWordCount": 3346,
-    "lastIndexedAt": "2026-12-04T07:00:44.489Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.462Z"
   },
   {
     "id": "art-exoplanet-transit",
@@ -73709,7 +75093,7 @@
       }
     ],
     "interactiveComponent": "TransitSimulator",
-    "contentHash": "fbaa232184209db82852c836eb53543fae14d4241dee7776774ec11b6494e6f8",
+    "contentHash": "7d361ec605bf9c9e15be7f279d9ce84aa1bddb871b986c16f49c525612a4e83f",
     "sections": [
       {
         "id": "sec-1-5725ec",
@@ -74177,7 +75561,7 @@
       }
     ],
     "totalWordCount": 1679,
-    "lastIndexedAt": "2026-12-04T07:00:44.490Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.472Z"
   },
   {
     "id": "art-mammoth-chromoglass",
@@ -74229,7 +75613,7 @@
         "doi": "10.1126/science.1181369"
       }
     ],
-    "contentHash": "35da6440d20ba7f0e82d44983a9b1688824c7db8fc98afd49142ca38c3ae8dd2",
+    "contentHash": "f07be98e21fc91542d0cbcb0a5545f53e3f88440060a1abb4ca30e653005b80a",
     "sections": [
       {
         "id": "sec-1-47a385",
@@ -74979,6 +76363,6 @@
       }
     ],
     "totalWordCount": 5153,
-    "lastIndexedAt": "2026-12-04T07:00:44.492Z"
+    "lastIndexedAt": "2026-12-05T01:07:52.486Z"
   }
 ]

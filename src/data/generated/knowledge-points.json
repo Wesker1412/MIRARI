@@ -1299,6 +1299,54 @@
     ]
   },
   {
+    "articleId": "art-bragg-diffraction-xray",
+    "slug": "bragg-diffraction-xray-crystallography",
+    "title": "如何用 X 光「看見」原子排隊？布拉格繞射定律與晶體結構解析",
+    "knowledgePoints": [
+      {
+        "id": "kp-bragg-law-path-difference",
+        "label": "布拉格定律 2d sin θ = nλ 與波長上限",
+        "suggestedQuestion": "為什麼可見光顯微鏡看不到原子排隊，而 X 光在特定掠射角卻能產生強烈繞射峰？",
+        "keywords": [
+          "布拉格定律",
+          "光程差",
+          "掠射角",
+          "波長匹配",
+          "建設性干涉"
+        ],
+        "plainExplanation": "相鄰兩層原子晶面（間距 d）反射的 X 光之間存在 2d sin θ 的光程差。只有當這段額外路程恰好等於波長 λ 的整數倍（2d sin θ = nλ）時，散射波才會同相疊加產生建設性干涉；若波長大於 2d，則無任何實數解，完全無法形成布拉格繞射峰。",
+        "anchorSentenceId": "sent-791d1265"
+      },
+      {
+        "id": "kp-bragg-multilayer-sharpening",
+        "label": "多層晶面干涉與布拉格針峰銳化",
+        "suggestedQuestion": "為什麼 X 光繞射儀測到的不是寬胖波紋，而是一根根極度尖銳的強度峰值？",
+        "keywords": [
+          "多光束干涉",
+          "晶面層數",
+          "謝樂公式",
+          "半高全寬"
+        ],
+        "plainExplanation": "晶體內包含成千上萬層整齊堆疊的原子面（N ≫ 1）。只要入射角稍微偏離布拉格角一點點，第 1 層與第 N/2 層的散射波就會累積出反相相位差而彼此徹底抵銷，使非布拉格角強度迅速歸零，主峰半高全寬反比於參與干涉的晶面層數 N。",
+        "anchorSentenceId": "sent-437fa321"
+      },
+      {
+        "id": "kp-bragg-dna-phase-problem",
+        "label": "從 Photo 51 到相位問題邊界",
+        "suggestedQuestion": "X 光繞射如何量出 DNA 鹼基間距 3.4 Å，又為何解析蛋白質時會遇到「相位問題」？",
+        "keywords": [
+          "Photo 51",
+          "DNA雙螺旋",
+          "相位問題",
+          "結構因子",
+          "系統消光"
+        ],
+        "plainExplanation": "Franklin 與 Gosling（1953）的 B 型 DNA 纖維繞射圖呈現 X 形螺旋層線，子午線強弧直接對應 3.4 Å 鹼基堆疊間距與 34 Å 螺距。不過偵測器只能記錄強度 |F|² 而遺失相位資訊，這就是解析複雜大分子結構必須克服的「相位問題」。",
+        "anchorSentenceId": "sent-54556219"
+      }
+    ]
+  },
+  {
     "articleId": "art-bridge-rna-is110",
     "slug": "bridge-rna-is110-programmable-recombination",
     "title": "IS110 橋接核糖核酸（Bridge RNA）：單一步驟可編程基因組重排的分子架構",
@@ -4822,6 +4870,54 @@
     ]
   },
   {
+    "articleId": "art-milankovitch-ice-age-pacemaker",
+    "slug": "milankovitch-cycles-ice-age-pacemaker",
+    "title": "地球軌道的微弱擺動，如何成為冰河期的節拍器？米蘭科維奇循環與 65°N 夏季日射",
+    "knowledgePoints": [
+      {
+        "id": "kp-milankovitch-three-cycles",
+        "label": "偏心率、傾角與歲差三大軌道週期",
+        "suggestedQuestion": "地球的軌道偏心率、自轉軸傾角與歲差各自以多少年為週期變化，又分別影響什麼？",
+        "keywords": [
+          "米蘭科維奇循環",
+          "軌道偏心率",
+          "自轉軸傾角",
+          "氣候歲差",
+          "行星攝動"
+        ],
+        "plainExplanation": "受木星與土星等行星重力攝動影響，地球軌道偏心率以約 10 萬年週期擺盪、自轉軸傾角在 22.1° 至 24.5° 間以約 4.1 萬年週期點頭、氣候歲差則以約 2.3 萬與 1.9 萬年週期輪替夏至落在近日點或遠日點，三者共同改寫季節日射分佈。",
+        "anchorSentenceId": "sent-c1d8df01"
+      },
+      {
+        "id": "kp-milankovitch-65n-summer",
+        "label": "北緯 65° 涼爽夏天與冰雪反照率正反饋",
+        "suggestedQuestion": "為什麼啟動冰河期的關鍵是「不夠熱的夏天」，而不是「更冷的冬天」？",
+        "keywords": [
+          "北緯65度",
+          "夏季日射",
+          "冰雪反照率",
+          "正反饋",
+          "深海岩芯"
+        ],
+        "plainExplanation": "高緯度冬天本就遠低於冰點，真正決定冰蓋能否擴張的是冬雪能否熬過夏天。當北緯 65° 夏季日射跌破臨界值，殘雪逐年累積並將陽光反射回太空（冰雪反照率正反饋），自我強化推動冰蓋生長；Hays 等人（1976）在 45 萬年深海岩芯頻譜中精準驗證了這三組軌道週期。",
+        "anchorSentenceId": "sent-68f20d1b"
+      },
+      {
+        "id": "kp-milankovitch-100kyr-timescale",
+        "label": "十萬年問題與現代暖化的時間尺度區分",
+        "suggestedQuestion": "既然軌道偏心率只改變不到 0.2% 的年均日射，為何過去 80 萬年冰期卻以 10 萬年為主導？",
+        "keywords": [
+          "十萬年問題",
+          "非線性放大",
+          "時間尺度",
+          "人為溫室氣體"
+        ],
+        "plainExplanation": "偏心率雖幾乎不改變年均總日射，卻能調控歲差振幅，並透過冰蓋動力學、反照率與深海碳循環的非線性正反饋放大成 10 萬年鋸齒狀大循環。此外，自然軌道變化以數萬年為單位運作，而現代人為溫室氣體在兩百年內將 CO₂ 推升逾 420 ppm，其強迫速率遠超自然軌道降溫。",
+        "anchorSentenceId": "sent-ec990613"
+      }
+    ]
+  },
+  {
     "articleId": "art-muon-g-2-discrepancy",
     "slug": "muon-g-2-standard-model-discrepancy",
     "title": "穿透量子真空的微秒反常：渺子 g-2 實驗與標準模型的新物理博弈",
@@ -6245,6 +6341,54 @@
         ],
         "plainExplanation": "單氣泡聲致發光僅存活於極窄的聲壓振幅 Pa 與平衡半徑 R0 穩定島內：下方受限於整流擴散溶解極限，聲壓過低時氣泡會逐步溶入水中或只做微弱振盪；上方則遭遇參數共振與瑞利－泰勒形狀不穩定性，過強驅動或過大半徑會使重水殼在急剎反彈時撕裂球面氣泡，導致碎裂熄滅。",
         "anchorSentenceId": "sent-43cbdcfc"
+      }
+    ]
+  },
+  {
+    "articleId": "art-sir-epidemic-herd-immunity",
+    "slug": "sir-epidemic-herd-immunity",
+    "title": "為何疫情從不在「人人染疫」時才結束？Kermack–McKendrick SIR 模型與群體免疫門檻",
+    "knowledgePoints": [
+      {
+        "id": "kp-sir-threshold-r0",
+        "label": "基本再生數 R₀ 與門檻定理",
+        "suggestedQuestion": "為什麼只要易感者比例低於 1/R₀，疫情就會開始自動萎縮？",
+        "keywords": [
+          "SIR模型",
+          "基本再生數",
+          "門檻定理",
+          "有效再生數",
+          "Kermack-McKendrick"
+        ],
+        "plainExplanation": "在 SIR 模型中，基本再生數 R₀ = β/γ 代表一名感染者在完全沒有免疫力的族群裡平均傳染的新人數。當易感者比例 S/N 跌破 1/R₀ 時，有效再生數 R_eff = R₀(S/N) 小於 1，每代新感染人數少於上一代，dI/dt 轉負，疫情便開始不可逆地衰退。",
+        "anchorSentenceId": "sent-559864b1"
+      },
+      {
+        "id": "kp-sir-herd-immunity-overshoot",
+        "label": "群體免疫門檻與流行過衝（Epidemic Overshoot）",
+        "suggestedQuestion": "既然跨過群體免疫門檻 1 - 1/R₀ 疫情就開始下降，為什麼最終累計感染比例仍遠高於這個數字？",
+        "keywords": [
+          "群體免疫門檻",
+          "流行過衝",
+          "最終規模方程",
+          "相平面守恆",
+          "間接保護"
+        ],
+        "plainExplanation": "易感比例降到 1/R₀ 的當天，是感染人數 I(t) 達到最高峰的日子，而不是歸零的日子。大量現役感染者在康復前還會繼續傳染剩餘易感者，就像高速列車踩煞車後仍會滑行一段距離。以 R₀ = 3.0 為例，群體免疫門檻為 66.7%，但自然疫情最終累計感染比例高達 94.0%。",
+        "anchorSentenceId": "sent-c7844e17"
+      },
+      {
+        "id": "kp-sir-flatten-curve-vaccine",
+        "label": "壓平曲線與疫苗覆蓋率修正",
+        "suggestedQuestion": "戴口罩壓平曲線除了減少醫療超載外，還能降低最終總感染人數嗎？",
+        "keywords": [
+          "壓平曲線",
+          "非藥物介入",
+          "疫苗有效率",
+          "接種覆蓋率"
+        ],
+        "plainExplanation": "壓平曲線能降低高峰時的現役感染者基數 I_max，直接削減跨越門檻後的流行過衝，從而大幅減少最終累計感染總人數。此外，若疫苗阻斷傳播的有效率為 E（小於 100%），達成群體免疫所需的實際接種覆蓋率必須提高為 v_c = (1 - 1/R₀)/E。",
+        "anchorSentenceId": "sent-0eb44e3e"
       }
     ]
   },

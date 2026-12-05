@@ -1,0 +1,48 @@
+{
+  "articleId": "art-sir-epidemic-herd-immunity",
+  "slug": "sir-epidemic-herd-immunity",
+  "title": "為何疫情從不在「人人染疫」時才結束？Kermack–McKendrick SIR 模型與群體免疫門檻",
+  "knowledgePoints": [
+    {
+      "id": "kp-sir-threshold-r0",
+      "label": "基本再生數 R₀ 與門檻定理",
+      "suggestedQuestion": "為什麼只要易感者比例低於 1/R₀，疫情就會開始自動萎縮？",
+      "keywords": [
+        "SIR模型",
+        "基本再生數",
+        "門檻定理",
+        "有效再生數",
+        "Kermack-McKendrick"
+      ],
+      "plainExplanation": "在 SIR 模型中，基本再生數 R₀ = β/γ 代表一名感染者在完全沒有免疫力的族群裡平均傳染的新人數。當易感者比例 S/N 跌破 1/R₀ 時，有效再生數 R_eff = R₀(S/N) 小於 1，每代新感染人數少於上一代，dI/dt 轉負，疫情便開始不可逆地衰退。",
+      "anchorSentenceId": "sent-559864b1"
+    },
+    {
+      "id": "kp-sir-herd-immunity-overshoot",
+      "label": "群體免疫門檻與流行過衝（Epidemic Overshoot）",
+      "suggestedQuestion": "既然跨過群體免疫門檻 1 - 1/R₀ 疫情就開始下降，為什麼最終累計感染比例仍遠高於這個數字？",
+      "keywords": [
+        "群體免疫門檻",
+        "流行過衝",
+        "最終規模方程",
+        "相平面守恆",
+        "間接保護"
+      ],
+      "plainExplanation": "易感比例降到 1/R₀ 的當天，是感染人數 I(t) 達到最高峰的日子，而不是歸零的日子。大量現役感染者在康復前還會繼續傳染剩餘易感者，就像高速列車踩煞車後仍會滑行一段距離。以 R₀ = 3.0 為例，群體免疫門檻為 66.7%，但自然疫情最終累計感染比例高達 94.0%。",
+      "anchorSentenceId": "sent-c7844e17"
+    },
+    {
+      "id": "kp-sir-flatten-curve-vaccine",
+      "label": "壓平曲線與疫苗覆蓋率修正",
+      "suggestedQuestion": "戴口罩壓平曲線除了減少醫療超載外，還能降低最終總感染人數嗎？",
+      "keywords": [
+        "壓平曲線",
+        "非藥物介入",
+        "疫苗有效率",
+        "接種覆蓋率"
+      ],
+      "plainExplanation": "壓平曲線能降低高峰時的現役感染者基數 I_max，直接削減跨越門檻後的流行過衝，從而大幅減少最終累計感染總人數。此外，若疫苗阻斷傳播的有效率為 E（小於 100%），達成群體免疫所需的實際接種覆蓋率必須提高為 v_c = (1 - 1/R₀)/E。",
+      "anchorSentenceId": "sent-0eb44e3e"
+    }
+  ]
+}

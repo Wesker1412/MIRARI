@@ -1,0 +1,120 @@
+{
+  "articleId": "art-sir-epidemic-herd-immunity",
+  "slug": "sir-epidemic-herd-immunity",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-05T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kermack-mckendrick-1927",
+        "citation": "Kermack, W. O., & McKendrick, A. G. (1927). \"A Contribution to the Mathematical Theory of Epidemics.\" Proceedings of the Royal Society of London. Series A, 115(772), 700–721.",
+        "doi": "10.1098/rspa.1927.0118",
+        "peerReviewStatus": "已完成同行評審 (Proceedings of the Royal Society of London. Series A 1927 年數理流行病學奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "William Ogilvy Kermack (Royal College of Physicians Laboratory, Edinburgh)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Proceedings of the Royal Society of London. Series A Vol. 115, No. 772, pp. 700–721 (1927), DOI: 10.1098/rspa.1927.0118：確認確定性 SIR 艙室微分方程組、易感者臨界密度門檻定理（Threshold Theorem），以及疫情在耗盡全體易感人口前即達峰並自然熄滅之數學證明。"
+        },
+        "verifiedClaims": [
+          "在封閉均勻混合族群中，SIR 系統由 dS/dt = -βSI/N、dI/dt = βSI/N - γI 與 dR/dt = γI 支配，總人口 S+I+R = N 守恆",
+          "門檻定理指出僅當初始易感比例滿足 R₀(S₀/N) > 1 時疫情才會爆發，且疫情在耗盡全體易感者前即會因 S/N 跌破 1/R₀ 而反轉衰減",
+          "由相平面守恆不變量導出最終規模超越方程 s_∞ = exp(-R₀(1 - s_∞))，對 R₀ = 3.0 給出 1 - s_∞ ≈ 94.0%，顯著高於群體免疫門檻 p_c = 66.7%"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "SIR 艙室微分方程之解析門檻定理與 S-I 相平面守恆量 I + S - (N/R₀) ln S = const",
+            "基本再生數 R₀ = β/γ 為無因次量，群體免疫門檻 p_c = 1 - 1/R₀"
+          ],
+          "empiricalFindings": [
+            "歷史與現代傳染病（如麻疹 R₀ ≈ 12–18）之流行曲線呈現達峰後仍持續累積之流行過衝現象"
+          ],
+          "hypothesesAndModels": [
+            "經典 SIR 假設封閉人口、均勻混合、指數分佈康復時間與永久免疫，真實社會接觸網路異質性與免疫衰退須以擴充模型修正"
+          ]
+        }
+      },
+      {
+        "id": "ref-fine-eames-heymann-2011",
+        "citation": "Fine, P., Eames, K., & Heymann, D. L. (2011). \"'Herd Immunity': A Rough Guide.\" Clinical Infectious Diseases, 52(7), 911–916.",
+        "doi": "10.1093/cid/cir007",
+        "peerReviewStatus": "已完成同行評審 (Clinical Infectious Diseases 2011 年群體免疫權威綜述論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Paul Fine (London School of Hygiene & Tropical Medicine)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Clinical Infectious Diseases Vol. 52, Issue 7, pp. 911–916 (2011), DOI: 10.1093/cid/cir007：確認群體免疫之「間接保護（Indirect Protection）」定義、基本群體免疫門檻 p_c = 1 - 1/R₀、非完美疫苗有效率 E 下之修正接種覆蓋率 v_c = p_c / E，以及異質接觸網路對真實門檻的影響。"
+        },
+        "verifiedClaims": [
+          "群體免疫透過降低族群傳播潛力，對未免疫個體提供間接保護（Herd Effect）",
+          "當疫苗阻斷傳播之有效率為 E < 1 時，達成群體免疫所需之實際覆蓋率為 v_c = (1 - 1/R₀)/E"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "群體免疫門檻與疫苗有效率之修正關係 v_c = p_c / E"
+          ],
+          "empiricalFindings": [
+            "多項疫苗接種計畫在未達 100% 覆蓋率下即顯著降低未接種族群之發病率"
+          ],
+          "hypothesesAndModels": [
+            "同質混合假設在高度分群或超級傳播主導之網路中僅為一階近似"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{\\mathrm{d}S}{\\mathrm{d}t} = -\\frac{\\beta}{N} S I, \\quad \\frac{\\mathrm{d}I}{\\mathrm{d}t} = \\frac{\\beta}{N} S I - \\gamma I, \\quad \\frac{\\mathrm{d}R}{\\mathrm{d}t} = \\gamma I",
+        "unitConsistency": "S, I, R, N 均具人口數因次 [persons]，β 與 γ 具 [day⁻¹]，左側 dS/dt 與右側 (β/N)SI、γI 皆具 [persons/day]，因次完全一致",
+        "verified": true
+      },
+      {
+        "formula": "R_0 = \\frac{\\beta}{\\gamma}, \\qquad p_c = 1 - \\frac{1}{R_0}",
+        "unitConsistency": "β [day⁻¹] 與 γ [day⁻¹] 比值為無因次基本再生數 R₀；群體免疫門檻 p_c 為無因次比例（0 ≤ p_c < 1）",
+        "verified": true
+      },
+      {
+        "formula": "s_\\infty = \\exp\\big(-R_0 (1 - s_\\infty)\\big)",
+        "unitConsistency": "s_∞ = S_∞/N 與 R₀ 皆為無因次量，指數引數無因次，對 R₀ = 3.0 數值解為 s_∞ ≈ 0.0595（累計感染 94.0%）",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以封閉族群歸一化 SIR 微分方程 ds/dt = -βsi, di/dt = βsi - γi, dr/dt = γi 進行數值積分，同步計算有效再生數 R_eff(t) = R₀·s(t)、群體免疫門檻 p_c = 1 - 1/R₀ 與最終流行過衝量 (1 - s_∞ - v) - p_c",
+      "numericalMethod": "採用固定步長 Δt = 0.25 day 之四階龍格－庫塔法（RK4）積分 160 天，確保總和 s(t) + i(t) + r(t) = 1.000000 數值守恆，並即時繪製時間序列與 S-I 相平面軌跡",
+      "modelAssumptionsAndLimits": "假設均勻混合、固定總人口、無潛伏期（SEIR）與無免疫衰退（SIRS）；未納入隨機滅絕效應與年齡分層接觸矩陣"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "疫情為何不在人人染疫時才停下的直覺謎題 -> SIR 三水箱與 β, γ, R₀ 物理因次 -> 門檻定理與 1/R₀ 煞車線 -> 區分群體免疫門檻與流行過衝（列車煞車慣性） -> RK4 互動模擬器驗證時間序列與相平面 -> 壓平曲線雙重紅利與真實世界邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "基本再生數（R₀）",
+        "intuitiveExplanation": "在完全沒有免疫力的空白人群中，一名感染者在整個傳染期內平均會把病毒傳給多少個新人"
+      },
+      {
+        "term": "群體免疫門檻（p_c = 1 - 1/R₀）",
+        "intuitiveExplanation": "讓病毒每傳一代人數就開始縮水的最低免疫人口比例，形同替未免疫者撐起的間接保護傘"
+      },
+      {
+        "term": "流行過衝（Epidemic Overshoot）",
+        "intuitiveExplanation": "疫情跨越最高峰（群體免疫線）後，因街上仍有大量現役感染者而像高速列車踩煞車般繼續滑行累積出的額外感染比例"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在沒有疫苗與封鎖的情況下，為何傳染病總會在耗盡所有易感者之前自行熄滅，卻又總在跨過群體免疫門檻後繼續衝出大幅度的流行過衝？",
+    "interactiveRole": "SirEpidemicSimulator 讓讀者同步觀察 S(t)/I(t)/R(t) 時間曲線與 S-I 相平面，親手調整 R₀、傳染期 1/γ 與初始疫苗覆蓋率 v，直觀對照群體免疫線 1/R₀ 與最終剩餘易感比例 s_∞ 的過衝差距"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分群體免疫門檻 p_c = 1 - 1/R₀ 與自然疫情最終累計感染比例 1 - s_∞，以 R₀ = 3.0 精確數值（66.7% vs 94.0%）破除常見混淆",
+    "核實 Kermack & McKendrick (1927) 與 Fine et al. (2011) 原始文獻 DOI、卷期與頁碼，並標註非完美疫苗覆蓋率修正 v_c = p_c/E"
+  ],
+  "unconfirmedLimits": [
+    "本模型未納入空間結構、超級傳播異質接觸網路、潛伏期延遲（SEIR）及抗體衰退導致的地方流行（SIRS）",
+    "真實公衛政策評估須結合年齡分層接觸矩陣與隨機個體模擬，不可直接以均勻混合 SIR 數值作為單一決策依據"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-04T09:00:00.000Z",
+  "lastUpdated": "2026-12-05T09:00:00.000Z",
   "editorialMemoryDescription": "MIRARI 自主編輯品質管理記憶庫：記錄近期篇章學科分佈、敘事風格、互動模式與編輯檢查規則，提供每日自主創作管線跨日延續性與防重複依據。",
   "recentArticles": [
     {
@@ -1235,6 +1235,42 @@
       "coreConcept": "極低雷諾數下史托克斯方程移除時間導數造成互逆單鉸鏈零位移（Purcell 扇貝定理），須藉兩自由度形狀空間非零面積或螺旋各向異性阻力突破",
       "pedagogyKey": "濃稠糖漿泳池滑行距離不及氫原子直徑破題，對照快收慢張扇貝無效與三連桿幾何相面積及螺旋鞭毛阻力不對稱推力",
       "limitsIdentified": "無邊界牛頓流體細長體阻力近似，未納入近壁面水動力交互作用、非牛頓黏液流變與彈性鞭毛流固耦合變形"
+    },
+    {
+      "articleId": "art-sir-epidemic-herd-immunity",
+      "slug": "sir-epidemic-herd-immunity",
+      "editorialCategory": "scientific_principles",
+      "discipline": "數理流行病學與動力系統",
+      "narrativeStyle": "threshold_dynamics_paradox",
+      "interactiveType": "epidemic_compartment_dynamics",
+      "interactiveComponent": "SirEpidemicSimulator",
+      "coreConcept": "Kermack–McKendrick SIR 門檻定理、群體免疫門檻 1 - 1/R₀ 與自然爆發跨越最高峰後之流行過衝",
+      "pedagogyKey": "疫情為何不在人人染疫時才停下破題，以高速列車踩煞車意象區分群體免疫門檻與最終累計感染過衝",
+      "limitsIdentified": "均勻混合、封閉固定人口與永久免疫假設，未納入異質接觸網路、潛伏期與抗體衰退"
+    },
+    {
+      "articleId": "art-bragg-diffraction-xray",
+      "slug": "bragg-diffraction-xray-crystallography",
+      "editorialCategory": "scientific_principles",
+      "discipline": "晶體物理與波動光學",
+      "narrativeStyle": "wave_interference_geometry",
+      "interactiveType": "wave_diffraction_lattice",
+      "interactiveComponent": "BraggDiffractionSimulator",
+      "coreConcept": "布拉格定律 2d sin θ = nλ、多層晶面干涉針峰銳化與從食鹽到 DNA Photo 51 之結構解析",
+      "pedagogyKey": "可見光顯微鏡看不到食鹽原子破題，以半透明原子鏡面光程差與 N 層干涉相消推導針狀繞射峰",
+      "limitsIdentified": "運動學單次散射近似，未納入結構因子系統消光、德拜－瓦勒熱振動衰減與相位問題反演細節"
+    },
+    {
+      "articleId": "art-milankovitch-ice-age-pacemaker",
+      "slug": "milankovitch-cycles-ice-age-pacemaker",
+      "editorialCategory": "scientific_principles",
+      "discipline": "古氣候學與行星軌道力學",
+      "narrativeStyle": "orbital_pacemaker_forensics",
+      "interactiveType": "orbital_insolation_climate",
+      "interactiveComponent": "MilankovitchOrbitSimulator",
+      "coreConcept": "偏心率 100 kyr、傾角 41 kyr 與歲差 23 kyr 三大軌道週期調控 65°N 夏季日射與冰雪反照率非線性冰期放大",
+      "pedagogyKey": "太陽總亮度恆定卻反覆冰封破題，強調涼爽夏天而非嚴寒冬天啟動冰蓋累積並釐清萬年軌道與百年人為暖化尺度",
+      "limitsIdentified": "主導諧波軌道近似與概念性一維冰量演化方程，非完整多體數值曆表或三維大氣海洋碳循環耦合模式"
     }
   ],
   "cumulativeGuidelines": {
@@ -1252,7 +1288,7 @@
           "displayName": "科學原理與思想實驗",
           "scope": "收錄一般科普、經典科學知識、科學現象、數學原理、理論解釋及思想實驗",
           "purpose": "主要目的是讓讀者理解科學，而非追逐最新消息。不限制物理學，也不要求每篇一定具有思想實驗",
-          "currentArticles": 67
+          "currentArticles": 70
         },
         "journal_interpretation": {
           "displayName": "期刊解讀",

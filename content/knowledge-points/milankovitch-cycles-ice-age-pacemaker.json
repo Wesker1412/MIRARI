@@ -1,0 +1,48 @@
+{
+  "articleId": "art-milankovitch-ice-age-pacemaker",
+  "slug": "milankovitch-cycles-ice-age-pacemaker",
+  "title": "地球軌道的微弱擺動，如何成為冰河期的節拍器？米蘭科維奇循環與 65°N 夏季日射",
+  "knowledgePoints": [
+    {
+      "id": "kp-milankovitch-three-cycles",
+      "label": "偏心率、傾角與歲差三大軌道週期",
+      "suggestedQuestion": "地球的軌道偏心率、自轉軸傾角與歲差各自以多少年為週期變化，又分別影響什麼？",
+      "keywords": [
+        "米蘭科維奇循環",
+        "軌道偏心率",
+        "自轉軸傾角",
+        "氣候歲差",
+        "行星攝動"
+      ],
+      "plainExplanation": "受木星與土星等行星重力攝動影響，地球軌道偏心率以約 10 萬年週期擺盪、自轉軸傾角在 22.1° 至 24.5° 間以約 4.1 萬年週期點頭、氣候歲差則以約 2.3 萬與 1.9 萬年週期輪替夏至落在近日點或遠日點，三者共同改寫季節日射分佈。",
+      "anchorSentenceId": "sent-c1d8df01"
+    },
+    {
+      "id": "kp-milankovitch-65n-summer",
+      "label": "北緯 65° 涼爽夏天與冰雪反照率正反饋",
+      "suggestedQuestion": "為什麼啟動冰河期的關鍵是「不夠熱的夏天」，而不是「更冷的冬天」？",
+      "keywords": [
+        "北緯65度",
+        "夏季日射",
+        "冰雪反照率",
+        "正反饋",
+        "深海岩芯"
+      ],
+      "plainExplanation": "高緯度冬天本就遠低於冰點，真正決定冰蓋能否擴張的是冬雪能否熬過夏天。當北緯 65° 夏季日射跌破臨界值，殘雪逐年累積並將陽光反射回太空（冰雪反照率正反饋），自我強化推動冰蓋生長；Hays 等人（1976）在 45 萬年深海岩芯頻譜中精準驗證了這三組軌道週期。",
+      "anchorSentenceId": "sent-68f20d1b"
+    },
+    {
+      "id": "kp-milankovitch-100kyr-timescale",
+      "label": "十萬年問題與現代暖化的時間尺度區分",
+      "suggestedQuestion": "既然軌道偏心率只改變不到 0.2% 的年均日射，為何過去 80 萬年冰期卻以 10 萬年為主導？",
+      "keywords": [
+        "十萬年問題",
+        "非線性放大",
+        "時間尺度",
+        "人為溫室氣體"
+      ],
+      "plainExplanation": "偏心率雖幾乎不改變年均總日射，卻能調控歲差振幅，並透過冰蓋動力學、反照率與深海碳循環的非線性正反饋放大成 10 萬年鋸齒狀大循環。此外，自然軌道變化以數萬年為單位運作，而現代人為溫室氣體在兩百年內將 CO₂ 推升逾 420 ppm，其強迫速率遠超自然軌道降溫。",
+      "anchorSentenceId": "sent-ec990613"
+    }
+  ]
+}
