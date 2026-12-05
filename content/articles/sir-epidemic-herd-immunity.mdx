@@ -1,0 +1,107 @@
+---
+id: "art-sir-epidemic-herd-immunity"
+slug: "sir-epidemic-herd-immunity"
+version: 1
+publishedDate: "2026-12-05"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "threshold_dynamics_paradox"
+format: "depth"
+formatBadgeText: "數理流行病學"
+title: "為何疫情從不在「人人染疫」時才結束？Kermack–McKendrick SIR 模型與群體免疫門檻"
+subtitle: "從 1927 年三元微分方程推導基本再生數 R₀、群體免疫門檻 1 − 1/R₀，以及疫情跨過高峰後為何仍會出現「超越門檻」的慣性過衝"
+summary: "直覺常讓人誤以為一場傳染病會持續延燒，直到幾乎所有人都感染過才停下；但 1927 年 William O. Kermack 與 Anderson G. McKendrick 在《Proceedings of the Royal Society A》提出的經典 SIR 艙室模型證明，疫情是否爆發與何時反轉，取決於易感者比例 S/N 是否高於臨界值 1/R₀。本文從傳播率 β、康復率 γ 與基本再生數 R₀ = β/γ 的因次與微分方程出發，推導 S–I 相平面守恆不變量、群體免疫門檻 p_c = 1 − 1/R₀，並結合 Paul Fine 等人（2011）的群體免疫綜述，拆解為何自然疫情在跨過群體免疫線後仍會因龐大的現役感染者基數產生「流行過衝（Epidemic Overshoot）」，以及疫苗覆蓋率與非藥物介入如何壓低最終感染規模。"
+topicIds:
+  - "topic-nonlinear-chaos"
+  - "topic-biophysics"
+tags:
+  - "SIR模型"
+  - "基本再生數R0"
+  - "群體免疫"
+  - "Kermack-McKendrick"
+  - "流行過衝"
+  - "微分方程"
+difficultyLevel: "intermediate"
+interactiveComponent: "SirEpidemicSimulator"
+interactiveType: "epidemic_compartment_dynamics"
+estimatedReadTimeMinutes: 13
+leadParagraph: "一場新興傳染病席捲一座百萬人口的城市時，如果沒有疫苗也無人刻意封鎖，疫情會在什麼時候自動停下來？直覺往往指向一個悲觀答案：直到幾乎每個人都得過一次病、再也沒有新對象可傳染為止。然而歷史疫情與數學方程共同給出了截然不同的結論——即使完全不靠外力干預，疫情也總會在還剩下相當比例的「從未染疫者」時自行熄滅。這道看不見的煞車線究竟畫在哪裡？為什麼疫情在踩下煞車之後，還會往前滑行一大段距離？"
+quoteLead: "流行病之所以停止，從來不是因為耗盡了所有易感者，而是因為易感者密度跌破了 1/R₀ 的臨界門檻，讓每一代新感染人數開始小於上一代。"
+authors:
+  - name: "MIRARI 數理生物與複雜系統組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kermack-mckendrick-1927"
+    citation: "Kermack, W. O., & McKendrick, A. G. (1927). \"A Contribution to the Mathematical Theory of Epidemics.\" Proceedings of the Royal Society of London. Series A, 115(772), 700–721."
+    doi: "10.1098/rspa.1927.0118"
+  - id: "ref-fine-eames-heymann-2011"
+    citation: "Fine, P., Eames, K., & Heymann, D. L. (2011). \"'Herd Immunity': A Rough Guide.\" Clinical Infectious Diseases, 52(7), 911–916."
+    doi: "10.1093/cid/cir007"
+---
+
+## 一、三個艙室與一場臨界門檻的發現
+
+1927 年，蘇格蘭生物化學家威廉·克馬克（William O. Kermack）與軍醫兼數學家安德森·麥肯德里克（Anderson G. McKendrick）在《Proceedings of the Royal Society of London. Series A》發表了現代數理流行病學的奠基論文〈A Contribution to the Mathematical Theory of Epidemics〉。他們提出一個看似極簡、卻深刻揭示傳染病動態的**艙室模型（Compartmental Model）**——把總人口 $N$ 固定不變的封閉族群，依感染狀態分成三個彼此流轉的「水箱」：
+
+- **$S(t)$（易感者，Susceptible）**：尚未染疫、也沒有免疫力的人數。
+- **$I(t)$（感染者，Infectious）**：正在帶原並具傳染力的人數。
+- **$R(t)$（移除者，Recovered / Removed）**：康復後獲得持久免疫力（或因病退出傳播鏈）的人數，滿足 $S(t) + I(t) + R(t) = N$。
+
+如果族群充分均勻混合（就像化學反應槽裡均勻攪拌的分子），單位時間內「易感者撞見感染者並被傳染」的速率，正比於兩者人數的乘積；而感染者以固定平均康復速率 $\gamma$ 移入 $R$ 艙室。於是整個疫情的演化由三條耦合常微分方程鎖定：
+
+$$\frac{\mathrm{d}S}{\mathrm{d}t} = -\frac{\beta}{N} S I, \qquad \frac{\mathrm{d}I}{\mathrm{d}t} = \frac{\beta}{N} S I - \gamma I, \qquad \frac{\mathrm{d}R}{\mathrm{d}t} = \gamma I$$
+
+這裡的兩個核心參數都有清晰的物理因次：
+- **傳播率 $\beta$**（單位：$\text{day}^{-1}$）：代表一名感染者在完全易感人群中，平均每天造成的有效傳染次數。
+- **康復率 $\gamma$**（單位：$\text{day}^{-1}$）：其倒數 $D = 1/\gamma$（單位：$\text{day}$）正是平均具傳染力的天數（例如 $\gamma = 0.2\,\text{day}^{-1}$ 對應平均傳染期 $5$ 天）。
+
+將 $\mathrm{d}I/\mathrm{d}t$ 的右側提出公因式 $\gamma I$，一個決定整場疫情命運的無因次數字立刻浮現：
+
+$$\frac{\mathrm{d}I}{\mathrm{d}t} = \gamma I \left( \frac{\beta}{\gamma} \frac{S}{N} - 1 \right) = \gamma I \left( R_0 \frac{S}{N} - 1 \right)$$
+
+其中 **$R_0 = \beta / \gamma$** 就是流行病學最著名的**基本再生數（Basic Reproduction Number）**：在所有人都沒有免疫力的「空白族群」裡，一名感染者在整個傳染期內平均會傳染給多少個新人。
+
+從這條式子可以直接讀出 Kermack 與 McKendrick 證明的**門檻定理（Threshold Theorem）**：只有當初始易感比例滿足 $R_0 \cdot (S_0 / N) > 1$ 時，$\mathrm{d}I/\mathrm{d}t$ 才為正，疫情才會指數級起飛；反之，只要易感者比例被壓低到 $S / N < 1/R_0$，每名感染者平均傳出的新病例就會少於 $1$ 人（有效再生數 $R_{\text{eff}} = R_0 S / N < 1$），感染人數便開始不可逆地萎縮。
+
+## 二、群體免疫門檻 $1 - 1/R_0$ 與「流行過衝」陷阱
+
+既然讓疫情無法擴散的條件是易感者比例低於 $1/R_0$，那麼需要有多少比例的人口具備免疫力，才能替剩下尚未免疫的人撐起保護傘？這個臨界比例稱為**群體免疫門檻（Herd Immunity Threshold, $p_c$）**：
+
+$$p_c = 1 - \frac{1}{R_0}$$
+
+舉例來說，若某病原體的 $R_0 = 3.0$，則 $p_c = 1 - 1/3 \approx 66.7\%$；若像麻疹一樣 $R_0 \approx 12\text{–}18$，則 $p_c$ 高達 $92\%\text{–}94\%$。正如 Paul Fine、Ken Eames 與 David L. Heymann（2011）在《Clinical Infectious Diseases》綜述所強調的，群體免疫並非保護免疫者本身，而是透過截斷傳播鏈提供給未免疫者的**間接保護（Indirect Protection）**。
+
+然而，許多人常把「群體免疫門檻 $p_c$」與「自然疫情結束時的最終累計感染比例 $R_\infty / N$」混為一談——這是 SIR 動力學裡最容易踩中的直覺陷阱。
+
+在自然爆發、無人預先接種疫苗的情境下，當易感比例 $S(t)/N$ 剛好下降到 $1/R_0$ 的那一刻，確實滿足 $\mathrm{d}I/\mathrm{d}t = 0$。但請留意：**這一天是感染人數 $I(t)$ 達到最高峰的日子，而不是 $I(t)$ 歸零的日子！** 此時街上仍有數以萬計的現役感染者，他們在康復前還會繼續把病毒傳給剩餘的易感者，就像一輛高速行駛的列車在通過減速標誌時才踩煞車，慣性仍會讓它衝過停止線一大段距離。這段多出來的累計感染比例，稱為**流行過衝（Epidemic Overshoot）**。
+
+我們甚至不必解出時間函數 $S(t)$，只要把 $\mathrm{d}I/\mathrm{d}t$ 除以 $\mathrm{d}S/\mathrm{d}t$ 消去時間 $t$，就能求得 $S$–$I$ 相平面上的精確守恆量：
+
+$$\frac{\mathrm{d}I}{\mathrm{d}S} = -1 + \frac{N}{R_0 S} \quad \Longrightarrow \quad I(t) + S(t) - \frac{N}{R_0}\ln S(t) = \text{常數}$$
+
+令 $t \to \infty$（此時 $I_\infty = 0$），且初始感染人數極小（$S_0 \approx N$），便可得到決定最終未染疫比例 $s_\infty = S_\infty / N$ 的**最終規模超越方程（Final Size Relation）**：
+
+$$s_\infty = \exp\big(-R_0 (1 - s_\infty)\big)$$
+
+代入 $R_0 = 3.0$ 計算：群體免疫門檻是 $p_c = 66.7\%$，但自然疫情最終累計感染比例 $1 - s_\infty$ 卻高達 **$94.0\%$**，過衝幅度多達 $27.3$ 個百分點！
+
+## 三、動手驗證：SIR 曲線、相平面與疫苗干預
+
+下方模擬器以四階龍格－庫塔法（RK4）在 **0–160 天** 模擬視窗內即時積分 Kermack–McKendrick SIR 微分方程，同步繪製 **時間序列 $S(t), I(t), R(t)$** 與 **$S$–$I$ 相平面軌跡**（若特定低 $R_0$ 或長傳染期參數在第 160 天仍未完全收斂，讀數欄會標記「未收斂」以與疫情最終規模區分）：
+
+1. **驗證流行過衝**：在預設的 $R_0 = 3.0$、初始疫苗覆蓋率 $0\%$ 情境下，對照圖中標記的「群體免疫線 $S/N = 1/R_0 = 33.3\%$」與最終剩餘易感比例 $S_\infty / N \approx 6.0\%$，親眼觀察感染曲線在最高峰之後如何繼續侵蝕剩餘易感族群。
+2. **調整 $R_0$ 跨越臨界門檻**：將 $R_0$ 滑桿向左拖至小於 $1.0$，觀察有效再生數 $R_{\text{eff}} < 1$ 時疫情如何直接指數衰減、完全無法形成流行波峰。
+3. **測試事前疫苗接種**：將「初始疫苗免疫覆蓋率 $v$」逐步拉高至接近 $p_c = 1 - 1/R_0$，觀察不僅感染峰值大幅壓平，連同流行過衝也同步縮小；一旦 $v \ge p_c$，即使導入零號病人也無法引爆疫情。
+
+<InteractiveExperiment id="SirEpidemicSimulator" />
+
+## 四、壓平曲線的雙重紅利與真實世界的邊界
+
+從相平面守恆式還能看出一個違反直覺的公衛洞見：若比較兩個**全程維持固定參數**（且初始幾乎全易感）的理想情境，把 $R_0$ 從全程 $3.0$ 降為全程 $1.8$，理論最終累計感染比例會從 $94.0\%$ 降至 $73.2\%$——因為較低的峰值 $I_{\max}$ 讓列車踩煞車時的「衝量」大幅減小，進而削減了流行過衝。不過必須嚴格區分**全程固定參數**與**暫時性非藥物介入（NPI）**：在真實疫情中，戴口罩或減少群聚往往只在特定期間實施；若介入過早解除、且當時剩餘易感比例仍高於解除後的門檻，疫情可能再度反彈，最終累計感染規模將高度取決於介入強度與解除時點，並非短暫壓低 $R_0$ 就能自動保證停在 $73.2\%$。
+
+當然，正如 Fine 等人（2011）提醒的，經典 SIR 模型建立在多項理想化假設之上：
+- **均勻混合假設**：真實社會存在年齡層、職業與超級傳播者組成的異質接觸網路，高連結節點先被感染會改變有效門檻。
+- **持久免疫與固定人口**：若抗體隨時間衰退（轉為 SIRS 模型）或病原體持續免疫逃脫，疫情不會單波結束，而是轉入週期性地方流行（Endemic）振盪。
+- **疫苗保護力非 100%**：若疫苗阻斷傳播的有效率為 $E$（$0 < E \le 1$），則實際需達成的接種覆蓋率須修正為 $v_c = p_c / E = (1 - 1/R_0)/E$；當 $E < p_c$ 時，單靠該疫苗無法獨力達成群體免疫。
+
+即便如此，Kermack 與 McKendrick 在近一世紀前寫下的這組三元方程，至今仍是理解所有傳染病門檻、疫苗覆蓋率目標與流行過衝現象最清澈的數學骨架。

@@ -1,0 +1,87 @@
+---
+id: "art-bragg-diffraction-xray"
+slug: "bragg-diffraction-xray-crystallography"
+version: 1
+publishedDate: "2026-12-05"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "wave_interference_geometry"
+format: "depth"
+formatBadgeText: "晶體光學與繞射"
+title: "如何用 X 光「看見」原子排隊？布拉格繞射定律與晶體結構解析"
+subtitle: "從 1913 年父子聯手發現的 2d sin θ = nλ 出發，理解為何數以億計的原子散射波只在特定掠射角同相疊加，並揭開從食鹽到 DNA 雙螺旋的微觀幾何"
+summary: "可見光的波長介於 400 至 700 奈米，比晶體裡相鄰原子的間距（約 0.1 至 0.5 奈米）大了上千倍，因此再精密的光學顯微鏡也無法直接分辨單顆原子。1913 年，William Henry Bragg 與 William Lawrence Bragg 父子在《Proceedings of the Royal Society A》發表論文，將 X 光在三維晶體中的複雜散射化約為一組直觀的幾何條件——布拉格定律 2d sin θ = nλ。本文從光程差與多層晶面干涉函數出發，推導繞射峰為何隨晶面層數 N 增加而變得極度銳利，並結合 Rosalind Franklin 與 Raymond Gosling（1953）的 DNA X 光繞射研究，說明實驗物理學家如何從倒空間亮點反推真實物質的原子座標。"
+topicIds:
+  - "topic-quantum-matter"
+  - "topic-optics-photonics"
+tags:
+  - "布拉格定律"
+  - "X光繞射"
+  - "晶體結構"
+  - "建設性干涉"
+  - "倒晶格"
+  - "Photo51"
+difficultyLevel: "intermediate"
+interactiveComponent: "BraggDiffractionSimulator"
+interactiveType: "wave_diffraction_lattice"
+estimatedReadTimeMinutes: 13
+leadParagraph: "如果你把一粒食鹽放進地表最昂貴的光學顯微鏡下，無論怎麼放大，你永遠看不到鈉離子與氯離子整齊排成的立方陣列。原因不是鏡片磨得不夠平，而是可見光的波長高達數百奈米，對相距僅約 0.28 奈米的原子而言，光波就像一艘巨型貨輪駛過小石子，根本感受不到它們的精細輪廓。想要替原子拍照，我們必須換用波長與原子間距相當的 X 光——但沒有任何玻璃透鏡能聚焦 X 光。物理學家究竟是如何靠一束穿透晶體的 X 光與滿紙斑點，反推出物質內部的三維原子藍圖？"
+quoteLead: "晶體就像一座由無數層半透明鏡面堆疊而成的干涉儀：只要光程差 2d sin θ 稍微偏離波長的整數倍，來自成千上萬層原子的散射波便會彼此徹底抵銷。"
+authors:
+  - name: "MIRARI 凝聚態與光學物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-bragg-bragg-1913"
+    citation: "Bragg, W. H., & Bragg, W. L. (1913). \"The Reflection of X-rays by Crystals.\" Proceedings of the Royal Society of London. Series A, 88(605), 428–438."
+    doi: "10.1098/rspa.1913.0040"
+  - id: "ref-franklin-gosling-1953"
+    citation: "Franklin, R. E., & Gosling, R. G. (1953). \"Molecular Configuration in Sodium Thymonucleate.\" Nature, 171(4356), 740–741."
+    doi: "10.1038/171740a0"
+---
+
+## 一、為何需要 X 光？尺度匹配的繞射鐵律
+
+波動光學有一條無法繞過的幾何限制：由布拉格繞射條件 $n\lambda = 2d\sin\theta$ 與 $|\sin\theta| \le 1$ 可知，欲觀測到第 $n$ 階繞射峰的必要條件是 **$n\lambda \le 2d$**，一階繞射的嚴格上限為 **$\lambda \le 2d$**（波長不得超過晶面間距的兩倍；實務上常選用與 $d$ 同數量級或更短的 X 光以涵蓋多階繞射峰）。固體晶體中相鄰原子晶面的間距通常落在 $d \approx 0.1\text{–}0.5\,\text{nm}$（即 $1\text{–}5\,\text{Å}$），而銅靶 $K\alpha$ 特徵 X 光的波長恰好是 $\lambda \approx 0.154\,\text{nm}$（$1.54\,\text{Å}$），能同時滿足多階繞射條件。
+
+1912 年，馬克斯·馮·勞厄（Max von Laue）與同事首度讓 X 光穿過硫酸銅晶體，在底片上拍到對稱排列的繞射亮點，一舉證明了兩件事：X 光是電磁波，且晶體內部確實由週期性排列的原子構成。緊接著在 1913 年，威廉·亨利·布拉格（William Henry Bragg）與他年僅 22 歲的兒子威廉·勞倫斯·布拉格（William Lawrence Bragg）在《Proceedings of the Royal Society of London. Series A》發表經典論文〈The Reflection of X-rays by Crystals〉，不僅設計出首台 X 光光譜儀，更提出了一個流傳百年的幾何洞見：把晶體中無數原子點想像成一疊彼此平行、間距為 $d$ 的半透明「原子鏡面」。
+
+## 二、布拉格定律 $2d\sin\theta = n\lambda$ 與多層銳利峰
+
+當一束單色平面 X 光以**掠射角 $\theta$**（入射光線與原子晶面之間的夾角，而非光學常用的法線入射角）斜射入晶體時，第一層晶面會散射出一小部分 X 光，其餘則穿透到第二層、第三層……繼續被下層原子散射。
+
+比較相鄰兩層晶面（間距 $d$）的反射路徑：打在第二層原子上的光線，在抵達反射點之前多走了一段 $d\sin\theta$，反射離開之後又多走了一段 $d\sin\theta$。因此，相鄰兩層散射波之間的**總光程差（Optical Path Difference）**為：
+
+$$\Delta L = 2d\sin\theta$$
+
+要讓這兩道波的波峰與波峰精準疊加（建設性干涉），總光程差必須正好等於波長 $\lambda$ 的正整數倍，這就是**布拉格定律（Bragg's Law）**：
+
+$$2d\sin\theta = n\lambda \qquad (n = 1, 2, 3, \dots)$$
+
+其中正整數 $n$ 稱為**繞射階數（Diffraction Order）**。由公式立刻能讀出各階繞射的嚴格幾何條件：因為 $|\sin\theta| \le 1$，正整數階 $n$ 必須滿足 **$n\lambda \le 2d$**；對最低階 $n = 1$ 而言，條件為 **$\lambda \le 2d$**。一旦波長超過 $2d$，就連一階繞射也無實數解，晶體對該波長而言完全無法產生布拉格繞射峰。
+
+為什麼實際 X 光繞射儀量測到的不是寬平起伏的波紋，而是一根根像針一樣尖銳的強度峰值？關鍵在於晶體裡不是只有兩層原子，而是有成千上萬層（$N \gg 1$）整齊堆疊的晶面。設相鄰兩層之間的相位差為 $\phi = \frac{2\pi}{\lambda}(2d\sin\theta) = \frac{4\pi d \sin\theta}{\lambda}$，將 $N$ 層等振幅散射波疊加後，歸一化繞射強度服從多光束干涉函數：
+
+$$I(\theta) = I_0 \left[ \frac{\sin\left(\frac{N\phi}{2}\right)}{N \sin\left(\frac{\phi}{2}\right)} \right]^2$$
+
+當 $\theta$ 嚴格滿足布拉格條件（$\phi = 2n\pi$）時，所有 $N$ 層散射波完全同相，強度達到極大值 $I_0$；但只要角度稍微偏離一點點，第 1 層與第 $N/2$ 層就會累積出 $\pi$ 的反相相位差而彼此抵銷。晶面層數 $N$ 越大，主峰半高全寬 $\Delta\theta \propto \lambda / (N d \cos\theta)$ 就越窄——這也是材料科學中利用繞射峰寬度反推奈米晶粒尺寸（謝樂公式，Scherrer Equation）的物理根源。
+
+## 三、動手驗證：光程差、晶面間距與多層干涉銳化
+
+下方模擬器即時呈現二維原子晶格的 X 光入射／散射波前，並同步計算多層干涉光譜 $I(\theta)$：
+
+1. **對準布拉格峰**：拖動「掠射角 $\theta$」滑桿，觀察相鄰兩層光線多出的路徑 $2d\sin\theta$（圖中亮色標記段）與 $\lambda$ 的比值。當 $2d\sin\theta / \lambda$ 精準落於 $1.00$ 或 $2.00$ 時，出射波前完全對齊，右側光譜儀指針恰好站在尖銳主峰頂端。
+2. **體驗多層銳化效應**：把「參與干涉晶面層數 $N$」從 $2$ 層逐步拉高到 $16$ 層，觀察原本寬胖的餘弦波紋如何迅速收縮成極窄的布拉格針峰，非布拉格角的背景強度幾乎徹底歸零。
+3. **驗證波長上限**：將 X 光波長 $\lambda$ 拉大超過 $2d$，確認光譜掃描區間（$1^\circ\text{–}89^\circ$，滑桿 $2^\circ\text{–}88^\circ$）內所有布拉格峰全數消失。
+
+<InteractiveExperiment id="BraggDiffractionSimulator" />
+
+## 四、從食鹽立方體到 DNA 雙螺旋：倒空間的視覺革命
+
+布拉格父子利用這台 X 光光譜儀，在 1913 至 1914 年間率先解出了食鹽（$\text{NaCl}$）、金剛石與閃鋅礦的原子座標，並因此共享 1915 年諾貝爾物理學獎。更深遠的是，這套方法在四十年後徹底改寫了生命科學。
+
+1953 年 4 月 25 日，羅莎琳·富蘭克林（Rosalind E. Franklin）與雷蒙德·高斯林（Raymond G. Gosling）在《Nature》發表〈Molecular Configuration in Sodium Thymonucleate〉，公布了高濕度 B 型 DNA 纖維的 X 光繞射影像（著名的「第 51 號照片」）。雖然 DNA 纖維並非三維完美單晶，但螺旋週期結構同樣遵循布拉格繞射與傅立葉變換幾何：
+- 影像中央清晰的 **X 字形交叉層線** 直接宣告了分子的螺旋構型；
+- 最外緣強烈的子午線繞射弧對應 $d = 3.4\,\text{Å}$（$0.34\,\text{nm}$），正是相鄰鹼基對之間的堆疊間距；
+- 層線間距則鎖定了每圈螺旋的螺距為 $34\,\text{Å}$（約 $10$ 個鹼基對一圈）。
+
+需要注意的是，X 光繞射並非毫無限制：由於偵測器只能量測散射波的強度 $I \propto |F(\mathbf{G})|^2$ 而丟失了相位資訊，解析複雜蛋白質大分子時必須克服著名的**相位問題（Phase Problem）**（例如透過重原子同晶置換或異常色散法）；此外，真實晶體中原子熱振動會以德拜－瓦勒因子（Debye–Waller Factor）衰減高角度繞射峰強度，且晶胞內不同原子的幾何排布會透過**結構因子 $F_{hkl}$** 造成特定階數的系統性消光（例如體心立方晶格在 $h+k+l$ 為奇數時繞射強度為零）。即便如此，布拉格那條簡潔的 $2d\sin\theta = n\lambda$，依然是人類凝視原子世界最銳利的一把尺。

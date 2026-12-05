@@ -102,6 +102,9 @@ import { EnzymeHillKineticsSimulator } from '../article/EnzymeHillKineticsSimula
 import { AmocThermohalineSimulator } from '../article/AmocThermohalineSimulator';
 import { BlackbodyPlanckSimulator } from '../article/BlackbodyPlanckSimulator';
 import { LowReynoldsSwimmerSimulator } from '../article/LowReynoldsSwimmerSimulator';
+import { SirEpidemicSimulator } from '../article/SirEpidemicSimulator';
+import { BraggDiffractionSimulator } from '../article/BraggDiffractionSimulator';
+import { MilankovitchOrbitSimulator } from '../article/MilankovitchOrbitSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1347,6 +1350,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['Purcell 扇貝定理', '低雷諾數史托克斯流', '時間反演對稱破缺', '形狀空間有向面積', '各向異性阻力理論'],
     component: LowReynoldsSwimmerSimulator,
+  },
+  SirEpidemicSimulator: {
+    id: 'SirEpidemicSimulator',
+    nameZh: 'Kermack–McKendrick SIR 傳染病動力學與流行過衝模擬器',
+    descriptionZh: '以 RK4 積分三元 SIR 方程，同步呈現時間序列、S-I 相平面軌跡、群體免疫門檻 1 - 1/R₀ 與自然爆發流行過衝效應。',
+    parameters: [],
+    keyConcepts: ['SIR 艙室模型', '基本再生數 R₀', '群體免疫門檻', '流行過衝', 'S-I 相平面守恆量'],
+    component: SirEpidemicSimulator,
+  },
+  BraggDiffractionSimulator: {
+    id: 'BraggDiffractionSimulator',
+    nameZh: '布拉格 X 光繞射與多層晶面干涉模擬器',
+    descriptionZh: '即時對照二維原子晶面間額外光程 2d sin θ 與 0°–90° 多層干涉強度光譜，呈現層數 N 銳化與 λ > 2d 無峰極限。',
+    parameters: [],
+    keyConcepts: ['布拉格定律', '光程差 2d sin θ', '多層晶面干涉', '謝樂峰寬銳化', 'X 光晶體學'],
+    component: BraggDiffractionSimulator,
+  },
+  MilankovitchOrbitSimulator: {
+    id: 'MilankovitchOrbitSimulator',
+    nameZh: '米蘭科維奇軌道日射與 40 萬年冰量響應模擬器',
+    descriptionZh: '獨立切換偏心率（100 kyr）、傾角（41 kyr）與歲差（23 kyr），同步觀測地球軌道幾何、北緯 65° 夏至日射與非線性冰蓋反饋演化。',
+    parameters: [],
+    keyConcepts: ['米蘭科維奇循環', '65°N 夏季日射', '冰雪反照率正反饋', '深海岩芯頻譜', '十萬年問題'],
+    component: MilankovitchOrbitSimulator,
   },
 };
 

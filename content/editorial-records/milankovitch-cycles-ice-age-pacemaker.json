@@ -1,0 +1,115 @@
+{
+  "articleId": "art-milankovitch-ice-age-pacemaker",
+  "slug": "milankovitch-cycles-ice-age-pacemaker",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-05T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-hays-imbrie-shackleton-1976",
+        "citation": "Hays, J. D., Imbrie, J., & Shackleton, N. J. (1976). \"Variations in the Earth's Orbit: Pacemaker of the Ice Ages.\" Science, 194(4270), 1121–1132.",
+        "doi": "10.1126/science.194.4270.1121",
+        "peerReviewStatus": "已完成同行評審 (Science 1976 年古氣候軌道強迫里程碑論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "James D. Hays (Lamont-Doherty Geological Observatory, Columbia University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Science Vol. 194, No. 4270, pp. 1121–1132 (1976), DOI: 10.1126/science.194.4270.1121：確認橫跨 45 萬年深海沉積岩芯之氧同位素與放射蟲頻譜分析，檢出 ~100 kyr（偏心率）、~42 kyr（傾角）與 ~23/19 kyr（歲差）三大天文週期，並指出 100 kyr 主導冰期須仰賴地球氣候系統非線性響應。"
+        },
+        "verifiedClaims": [
+          "45 萬年深海沉積岩芯頻譜在 ~100 kyr、~42 kyr 與 ~23/19 kyr 呈現與地球軌道週期吻合之顯著峰值",
+          "偏心率本身對年均總日射的直接改變極小（< 0.2%），過去數十萬年主導的 100 kyr 冰期循環需要氣候系統內部非線性反饋放大"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "行星重力攝動導致地球軌道偏心率（~100 kyr）、傾角（~41 kyr）與歲差（~23/19 kyr）之週期性演變",
+            "年均日射通量與 (1 - e²)^(-1/2) 成正比"
+          ],
+          "empiricalFindings": [
+            "Hays et al. (1976) 自南印度洋深海岩芯 δ¹⁸O 紀錄實證檢出三大軌道頻譜峰"
+          ],
+          "hypothesesAndModels": [
+            "更新世晚期 10 萬年鋸齒狀冰期主導機制（十萬年問題）涉及冰蓋動力學、反照率與深海碳循環之非線性耦合，仍為古氣候模擬持續精進領域"
+          ]
+        }
+      },
+      {
+        "id": "ref-berger-1978",
+        "citation": "Berger, A. (1978). \"Long-Term Variations of Daily Insolation and Quaternary Climatic Changes.\" Journal of the Atmospheric Sciences, 35(12), 2362–2367.",
+        "doi": "10.1175/1520-0469(1978)035<2362:LTVODI>2.0.CO;2",
+        "peerReviewStatus": "已完成同行評審 (Journal of the Atmospheric Sciences 1978 年軌道日射計算標準論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "André L. Berger (Université Catholique de Louvain)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Journal of the Atmospheric Sciences Vol. 35, Issue 12, pp. 2362–2367 (1978)：確認以三角級數展開偏心率 e、傾角 ε 與歲差參數 e sin ϖ 並計算過去百萬年任意緯度每日日射量 Q(φ, λ_s) 之解析公式。"
+        },
+        "verifiedClaims": [
+          "每日日射量由太陽常數 S₀、日地距離比 (a/r)²、緯度 φ、太陽赤緯 δ 與日照半時角 H₀ 精確決定",
+          "北緯 65° 夏至日射量在三大軌道參數疊加下可於約 430–540 W/m² 區間大幅波動超過 20%"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "球面天文每日日射積分公式 Q(φ, λ_s) = (S₀/π)(a/r)² (H₀ sin φ sin δ + cos φ cos δ sin H₀)"
+          ],
+          "empiricalFindings": [
+            "Berger (1978) 軌道解與百萬年尺度古氣候紀錄高度對齊"
+          ],
+          "hypothesesAndModels": [
+            "本文章互動模擬器以主導諧波合成 400 kyr 軌道參數與簡化非線性冰量 ODE，用於直觀呈現機制而非取代完整 Laskar/Berger 高階天文曆表"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\overline{S}_{\\text{annual}} = \\frac{S_0}{4\\sqrt{1 - e^2}}",
+        "unitConsistency": "太陽常數 S₀ [W/m²]，偏心率 e 無因次，年均日射通量具 [W/m²] 輻射通量密度因次",
+        "verified": true
+      },
+      {
+        "formula": "Q(\\phi, \\lambda_s) = \\frac{S_0}{\\pi} \\left(\\frac{a}{r}\\right)^2 \\big(H_0 \\sin\\phi\\sin\\delta + \\cos\\phi\\cos\\delta\\sin H_0\\big)",
+        "unitConsistency": "a/r、H₀ [rad] 與三角函數皆無因次，S₀ [W/m²] 使每日平均日射量 Q 具 [W/m²] 因次，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以主導天文週期（偏心率 100 kyr/405 kyr、傾角 41 kyr、歲差 23 kyr/19 kyr）結合球面天文夏至日射公式計算 65°N 夏至日射 Q_65N(t)，並以非對稱非線性冰量演化方程 dV/dt = (Q_th - Q_65N)/τ_grow（結冰慢）與加速融冰項（反照率反饋）積分 400 kyr 冰量曲線",
+      "numericalMethod": "在 t ∈ [-400, 0] kyr 區間以 Δt = 1 kyr 步進計算每日夏至日射 Q_65N 與非對稱冰量演化 V(t)，確保各軌道開關可獨立驗證偏心率包絡、傾角與歲差貢獻",
+      "modelAssumptionsAndLimits": "採用主導諧波近似與概念性一維冰量反饋方程，未納入完整行星多體數值曆表（如 La2004）、大氣環流三維模式與耦合深海碳循環細節"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "兩萬年前北美冰封與太陽總亮度幾乎恆定的悖論 -> 偏心率、傾角與歲差三大軌道週期 -> 為何涼爽夏天比嚴寒冬天更能養出冰蓋 -> 1976 深海岩芯頻譜驗證與 Berger 日射公式 -> 互動模擬器單獨開關三大週期與冰量響應 -> 十萬年問題與現代人為暖化時間尺度區分",
+    "technicalTermsDemystified": [
+      {
+        "term": "氣候歲差（Climatic Precession, e sin ϖ）",
+        "intuitiveExplanation": "地球自轉軸像陀螺般緩慢畫圈，讓北半球夏天每約 2.3 萬年在「離太陽最近」與「離太陽最遠」之間輪替一次"
+      },
+      {
+        "term": "冰雪反照率正反饋（Ice–Albedo Feedback）",
+        "intuitiveExplanation": "潔白冰雪像巨型反光鏡把陽光反射回太空，讓地表更冷、雪更難融，形成越冷越結冰的自我放大循環"
+      },
+      {
+        "term": "十萬年問題（100-kyr Problem）",
+        "intuitiveExplanation": "軌道偏心率每 10 萬年只讓年均陽光改變不到 0.2%，卻成為過去 80 萬年最強冰期節拍的古氣候學核心難題"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在地球每年接收的太陽總能量幾乎恆定的情況下，微弱的行星軌道擺動如何透過北緯 65° 夏季日射與冰雪反饋，像節拍器一樣週期性觸發全球冰河期？",
+    "interactiveRole": "MilankovitchOrbitSimulator 讓讀者自由開關偏心率、傾角與歲差三項軌道週期，同步觀察地球軌道幾何與過去 40 萬年 65°N 夏至日射與非對稱冰量演化，親身驗證偏心率調變歲差振幅與非線性冰蓋反饋的作用"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分自然軌道降溫（萬年尺度）與工業革命以來人為溫室氣體暖化（百年尺度、CO₂ 突破 420 ppm），避免誤讀 Hays et al. (1976) 關於自然軌道趨勢之結論",
+    "在模擬器標題、時間軸（改為 0–400 kyr 示意進度）、讀數與正文明確標註本圖為合成正弦週期與簡化冰量規則之教學示意，非實際天文曆表或歷史古氣候重建，避免誤用於定位實際冰期年代",
+    "核實 Hays et al. (1976) 與 Berger (1978) 原始文獻 DOI、卷期頁碼及 65°N 夏至日射波動幅度（約 430–540 W/m²）"
+  ],
+  "unconfirmedLimits": [
+    "模擬器採用主導諧波合成軌道參數與概念性冰量模型，數值曲線為物理機制演示，非完整天文數值曆表之逐年重建",
+    "中更新世轉型（Mid-Pleistocene Transition，從 4.1 萬年轉為 10 萬年主導）之完整耦合機制仍屬古氣候學前沿研究課題"
+  ]
+}

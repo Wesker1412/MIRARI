@@ -1,0 +1,48 @@
+{
+  "articleId": "art-bragg-diffraction-xray",
+  "slug": "bragg-diffraction-xray-crystallography",
+  "title": "如何用 X 光「看見」原子排隊？布拉格繞射定律與晶體結構解析",
+  "knowledgePoints": [
+    {
+      "id": "kp-bragg-law-path-difference",
+      "label": "布拉格定律 2d sin θ = nλ 與波長上限",
+      "suggestedQuestion": "為什麼可見光顯微鏡看不到原子排隊，而 X 光在特定掠射角卻能產生強烈繞射峰？",
+      "keywords": [
+        "布拉格定律",
+        "光程差",
+        "掠射角",
+        "波長匹配",
+        "建設性干涉"
+      ],
+      "plainExplanation": "相鄰兩層原子晶面（間距 d）反射的 X 光之間存在 2d sin θ 的光程差。只有當這段額外路程恰好等於波長 λ 的整數倍（2d sin θ = nλ）時，散射波才會同相疊加產生建設性干涉；若波長大於 2d，則無任何實數解，完全無法形成布拉格繞射峰。",
+      "anchorSentenceId": "sent-791d1265"
+    },
+    {
+      "id": "kp-bragg-multilayer-sharpening",
+      "label": "多層晶面干涉與布拉格針峰銳化",
+      "suggestedQuestion": "為什麼 X 光繞射儀測到的不是寬胖波紋，而是一根根極度尖銳的強度峰值？",
+      "keywords": [
+        "多光束干涉",
+        "晶面層數",
+        "謝樂公式",
+        "半高全寬"
+      ],
+      "plainExplanation": "晶體內包含成千上萬層整齊堆疊的原子面（N ≫ 1）。只要入射角稍微偏離布拉格角一點點，第 1 層與第 N/2 層的散射波就會累積出反相相位差而彼此徹底抵銷，使非布拉格角強度迅速歸零，主峰半高全寬反比於參與干涉的晶面層數 N。",
+      "anchorSentenceId": "sent-437fa321"
+    },
+    {
+      "id": "kp-bragg-dna-phase-problem",
+      "label": "從 Photo 51 到相位問題邊界",
+      "suggestedQuestion": "X 光繞射如何量出 DNA 鹼基間距 3.4 Å，又為何解析蛋白質時會遇到「相位問題」？",
+      "keywords": [
+        "Photo 51",
+        "DNA雙螺旋",
+        "相位問題",
+        "結構因子",
+        "系統消光"
+      ],
+      "plainExplanation": "Franklin 與 Gosling（1953）的 B 型 DNA 纖維繞射圖呈現 X 形螺旋層線，子午線強弧直接對應 3.4 Å 鹼基堆疊間距與 34 Å 螺距。不過偵測器只能記錄強度 |F|² 而遺失相位資訊，這就是解析複雜大分子結構必須克服的「相位問題」。",
+      "anchorSentenceId": "sent-54556219"
+    }
+  ]
+}
