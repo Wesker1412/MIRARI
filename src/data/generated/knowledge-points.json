@@ -782,6 +782,53 @@
     ]
   },
   {
+    "articleId": "art-bb84-quantum-key-distribution",
+    "slug": "bb84-quantum-key-distribution-no-cloning",
+    "title": "為何竊聽者不可能「偷看卻不留痕跡」？BB84 量子密鑰分發與不可複製定理",
+    "knowledgePoints": [
+      {
+        "id": "kp-bb84-no-cloning",
+        "label": "Wootters–Zurek 不可複製定理",
+        "suggestedQuestion": "為什麼物理定律禁止製造出一台能完美複製未知量子態的「量子影印機」？",
+        "keywords": [
+          "不可複製定理",
+          "線性疊加",
+          "么正演化",
+          "未知量子態"
+        ],
+        "plainExplanation": "量子演化算符必須是線性的：對疊加態 α|0⟩ + β|1⟩ 進行複製運算時，線性演化會輸出 α|00⟩ + β|11⟩，而不是兩份獨立疊加態的張量積 (α|0⟩ + β|1⟩)⊗(α|0⟩ + β|1⟩)。兩者缺少交叉項而必然不等，這條兩行線性代數直接鎖死了竊聽者無痕複製單光子的可能。",
+        "anchorSentenceId": "sent-cd2cddbc"
+      },
+      {
+        "id": "kp-bb84-qber-25pct",
+        "label": "共軛基底篩選與 25% 竊聽誤碼率（QBER）",
+        "suggestedQuestion": "在 BB84 協議中，為什麼伊芙攔截重發 100% 光子會讓篩選密鑰產生 25% 誤碼率？",
+        "keywords": [
+          "BB84協議",
+          "共軛基底",
+          "篩選密鑰",
+          "QBER",
+          "攔截重發攻擊"
+        ],
+        "plainExplanation": "在愛麗絲與鮑伯基底相同的篩選輪次中，伊芙有一半機率猜錯基底並把光子坍縮到另一組共軛基底；該光子抵達鮑伯時又有一半機率量出錯誤位元。兩者相乘使每顆被攔截光子注入 1/2 × 1/2 = 25% 錯誤率，抽樣 k 個位元的漏網機率僅剩 (3/4)^k。",
+        "anchorSentenceId": "sent-6ec76003"
+      },
+      {
+        "id": "kp-bb84-decoy-privacy",
+        "label": "誘騙態協議與 11% QBER 安全門檻",
+        "suggestedQuestion": "真實光纖 QKD 系統存在雜訊與多光子脈衝，如何確保依然安全？",
+        "keywords": [
+          "誘騙態協議",
+          "光子數分裂攻擊",
+          "隱私放大",
+          "古典通道認證"
+        ],
+        "plainExplanation": "實際衰減雷射偶爾發出多光子脈衝，須搭配誘騙態協議防範光子數分裂攻擊；公開比對基底的古典通道也必須認證。只要背景雜訊造成的實測 QBER 低於單向後處理安全上限（約 11%），雙方可透過錯誤更正與隱私放大把竊聽者掌握的資訊壓縮至趨近零。",
+        "anchorSentenceId": "sent-c3a61b51"
+      }
+    ]
+  },
+  {
     "articleId": "art-bcs-superconductivity",
     "slug": "bcs-superconductivity-cooper-pairs",
     "title": "零電阻與完美抗磁：BCS 理論與庫柏對的玻色凝聚",
@@ -1861,6 +1908,52 @@
     ]
   },
   {
+    "articleId": "art-chladni-vibrating-plate-modes",
+    "slug": "chladni-figures-vibrating-plate-modes",
+    "title": "細沙為何會自動排成對稱幾何圖騰？克拉德尼圖形與二維彈性板駐波",
+    "knowledgePoints": [
+      {
+        "id": "kp-chladni-biharmonic-dispersion",
+        "label": "四階雙調和方程與彎曲波二次色散",
+        "suggestedQuestion": "為什麼彈性金屬板的波動方程是四階的，而且共振頻率隨波數平方上升？",
+        "keywords": [
+          "雙調和方程",
+          "抗彎剛度",
+          "二次色散",
+          "克拉德尼定律"
+        ],
+        "plainExplanation": "自由金屬板靠抗彎剛度 D = Eh³/[12(1-ν²)] 而非外加張力恢復形變，使橫向位移服從四階雙調和方程 ρh ∂²u/∂t² + D∇⁴u = 0。這導出二次色散關係 ω = √(D/ρh) k²，因此高階模態頻率近似隨節線數平方增長（克拉德尼定律）。",
+        "anchorSentenceId": "sent-58313757"
+      },
+      {
+        "id": "kp-chladni-degenerate-superposition",
+        "label": "簡併模態疊加與節線拓撲重連",
+        "suggestedQuestion": "為什麼正方形板的節線會從橫豎棋盤格瞬間變成對稱星芒與花瓣？",
+        "keywords": [
+          "簡併模態",
+          "節線",
+          "Ritz變分法",
+          "對稱疊加"
+        ],
+        "plainExplanation": "正方形具備 90° 旋轉對稱，使 (m, n) 與 (n, m) 兩個模態擁有相同共振頻率。當兩者以對稱（α = 45°）或反對稱（α = -45°）權重疊加時，原本正交的直線節線會在交點處斷開重連，誕生出封閉花瓣與星形零振幅線，讓細沙停駐成幾何圖騰。",
+        "anchorSentenceId": "sent-77c167c7"
+      },
+      {
+        "id": "kp-chladni-sand-streaming",
+        "label": "波腹加速度彈跳與法拉第聲流邊界",
+        "suggestedQuestion": "細沙真的是被「吸」到節線上的嗎？有沒有例外會聚在波腹？",
+        "keywords": [
+          "波腹加速度",
+          "節線",
+          "聲流效應",
+          "法拉第"
+        ],
+        "plainExplanation": "細沙並不是被吸向節線，而是在波腹承受遠大於重力的垂直加速度 ω²|u| 不斷被彈開，最後被迫停在振幅為零的節線避風港。但若在空氣中高頻驅動極輕微粒（如石松孢子），空氣邊界層的聲流效應反而會把超輕微粒推向波腹。",
+        "anchorSentenceId": "sent-df17f215"
+      }
+    ]
+  },
+  {
     "articleId": "art-circadian-feedback-oscillator",
     "slug": "circadian-rhythm-feedback-oscillator",
     "title": "細胞裡的分子擺輪：從轉錄負回饋到 KaiABC 離體晝夜振盪",
@@ -1920,6 +2013,52 @@
         ],
         "plainExplanation": "生理時鐘並不是靠某個不受溫度影響的魔法酵素，而是演化出彼此拮抗的反應分支：當溫度升高時，推動前進的磷酸化或合成速率與踩煞車的去磷酸化或抑制速率同步提升，兩者效應相互抵銷，使總週期維持 Q10 ≈ 1.0 的恆定。",
         "anchorSentenceId": "sent-fc1406ef"
+      }
+    ]
+  },
+  {
+    "articleId": "art-clausius-clapeyron-phase-boiling",
+    "slug": "clausius-clapeyron-phase-boundary-boiling",
+    "title": "為何在玉山主峰煮不熟泡麵？克勞修斯－克拉佩龍方程與相邊界的指數定律",
+    "knowledgePoints": [
+      {
+        "id": "kp-clapeyron-chemical-potential",
+        "label": "化學勢平衡、克拉佩龍方程與冰水負斜率",
+        "suggestedQuestion": "如何從熱力學第一原理推導相邊界斜率，又為何冰的熔化線是罕見的負斜率？",
+        "keywords": [
+          "克拉佩龍方程",
+          "化學勢平衡",
+          "相邊界",
+          "冰水負斜率"
+        ],
+        "plainExplanation": "沿兩相共存線維持 μ_L(T, P) = μ_V(T, P) 可精確導出 dP/dT = ΔH_m / (T ΔV_m)。多數物質熔化時體積膨脹（ΔV_m > 0），但冰熔化成水因氫鍵晶格坍塌而體積收縮（ΔV_m < 0），導致冰－水熔化線呈現罕見負斜率，加壓反而微幅降低冰的熔點。",
+        "anchorSentenceId": "sent-46f5c64e"
+      },
+      {
+        "id": "kp-clausius-clapeyron-altitude",
+        "label": "克勞修斯－克拉佩龍指數律與高山／快鍋沸點",
+        "suggestedQuestion": "為什麼玉山主峰的水約 87°C 就沸騰，而家用壓力鍋卻能把沸點推上 117°C？",
+        "keywords": [
+          "克勞修斯-克拉佩龍方程",
+          "飽和蒸氣壓",
+          "海拔沸點",
+          "壓力鍋"
+        ],
+        "plainExplanation": "沸騰發生在液體飽和蒸氣壓追平外界氣壓之處。在理想氣體與定值汽化焓近似下，P_sat(T) 隨溫度呈指數上升。海拔 3,952 m 的玉山主峰大氣壓降至約 62 kPa，水沸點隨之降到約 86.8°C；而壓力鍋額外加壓 +80 kPa 使總壓達 181.3 kPa，沸點便攀升至約 117.6°C。",
+        "anchorSentenceId": "sent-c2a1f199"
+      },
+      {
+        "id": "kp-clausius-clapeyron-iapws-warming",
+        "label": "定值汽化焓邊界、IAPWS-95 與暖化水氣增長",
+        "suggestedQuestion": "克勞修斯－克拉佩龍近似在什麼條件下會失效，它又如何連結到全球暖化強降雨？",
+        "keywords": [
+          "IAPWS-95",
+          "臨界點",
+          "汽化焓隨溫變化",
+          "全球暖化水氣"
+        ],
+        "plainExplanation": "水的汽化焓隨溫度升高而遞減並在臨界點（647.096 K, 22.064 MPa）歸零，高壓精密計算須改用 IAPWS-95 狀態方程。在大氣尺度下，克勞修斯－克拉佩龍定律指出氣溫每升高 1 K，飽和水氣壓約增加 6.5%–7%，直接推動暖化背景下的極端降雨增強。",
+        "anchorSentenceId": "sent-dab43ec9"
       }
     ]
   },

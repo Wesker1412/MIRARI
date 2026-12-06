@@ -1,0 +1,47 @@
+{
+  "articleId": "art-bb84-quantum-key-distribution",
+  "slug": "bb84-quantum-key-distribution-no-cloning",
+  "title": "為何竊聽者不可能「偷看卻不留痕跡」？BB84 量子密鑰分發與不可複製定理",
+  "knowledgePoints": [
+    {
+      "id": "kp-bb84-no-cloning",
+      "label": "Wootters–Zurek 不可複製定理",
+      "suggestedQuestion": "為什麼物理定律禁止製造出一台能完美複製未知量子態的「量子影印機」？",
+      "keywords": [
+        "不可複製定理",
+        "線性疊加",
+        "么正演化",
+        "未知量子態"
+      ],
+      "plainExplanation": "量子演化算符必須是線性的：對疊加態 α|0⟩ + β|1⟩ 進行複製運算時，線性演化會輸出 α|00⟩ + β|11⟩，而不是兩份獨立疊加態的張量積 (α|0⟩ + β|1⟩)⊗(α|0⟩ + β|1⟩)。兩者缺少交叉項而必然不等，這條兩行線性代數直接鎖死了竊聽者無痕複製單光子的可能。",
+      "anchorSentenceId": "sent-cd2cddbc"
+    },
+    {
+      "id": "kp-bb84-qber-25pct",
+      "label": "共軛基底篩選與 25% 竊聽誤碼率（QBER）",
+      "suggestedQuestion": "在 BB84 協議中，為什麼伊芙攔截重發 100% 光子會讓篩選密鑰產生 25% 誤碼率？",
+      "keywords": [
+        "BB84協議",
+        "共軛基底",
+        "篩選密鑰",
+        "QBER",
+        "攔截重發攻擊"
+      ],
+      "plainExplanation": "在愛麗絲與鮑伯基底相同的篩選輪次中，伊芙有一半機率猜錯基底並把光子坍縮到另一組共軛基底；該光子抵達鮑伯時又有一半機率量出錯誤位元。兩者相乘使每顆被攔截光子注入 1/2 × 1/2 = 25% 錯誤率，抽樣 k 個位元的漏網機率僅剩 (3/4)^k。",
+      "anchorSentenceId": "sent-6ec76003"
+    },
+    {
+      "id": "kp-bb84-decoy-privacy",
+      "label": "誘騙態協議與 11% QBER 安全門檻",
+      "suggestedQuestion": "真實光纖 QKD 系統存在雜訊與多光子脈衝，如何確保依然安全？",
+      "keywords": [
+        "誘騙態協議",
+        "光子數分裂攻擊",
+        "隱私放大",
+        "古典通道認證"
+      ],
+      "plainExplanation": "實際衰減雷射偶爾發出多光子脈衝，須搭配誘騙態協議防範光子數分裂攻擊；公開比對基底的古典通道也必須認證。只要背景雜訊造成的實測 QBER 低於單向後處理安全上限（約 11%），雙方可透過錯誤更正與隱私放大把竊聽者掌握的資訊壓縮至趨近零。",
+      "anchorSentenceId": "sent-c3a61b51"
+    }
+  ]
+}

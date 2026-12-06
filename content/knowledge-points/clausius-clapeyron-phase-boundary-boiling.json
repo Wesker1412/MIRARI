@@ -1,0 +1,46 @@
+{
+  "articleId": "art-clausius-clapeyron-phase-boiling",
+  "slug": "clausius-clapeyron-phase-boundary-boiling",
+  "title": "為何在玉山主峰煮不熟泡麵？克勞修斯－克拉佩龍方程與相邊界的指數定律",
+  "knowledgePoints": [
+    {
+      "id": "kp-clapeyron-chemical-potential",
+      "label": "化學勢平衡、克拉佩龍方程與冰水負斜率",
+      "suggestedQuestion": "如何從熱力學第一原理推導相邊界斜率，又為何冰的熔化線是罕見的負斜率？",
+      "keywords": [
+        "克拉佩龍方程",
+        "化學勢平衡",
+        "相邊界",
+        "冰水負斜率"
+      ],
+      "plainExplanation": "沿兩相共存線維持 μ_L(T, P) = μ_V(T, P) 可精確導出 dP/dT = ΔH_m / (T ΔV_m)。多數物質熔化時體積膨脹（ΔV_m > 0），但冰熔化成水因氫鍵晶格坍塌而體積收縮（ΔV_m < 0），導致冰－水熔化線呈現罕見負斜率，加壓反而微幅降低冰的熔點。",
+      "anchorSentenceId": "sent-46f5c64e"
+    },
+    {
+      "id": "kp-clausius-clapeyron-altitude",
+      "label": "克勞修斯－克拉佩龍指數律與高山／快鍋沸點",
+      "suggestedQuestion": "為什麼玉山主峰的水約 87°C 就沸騰，而家用壓力鍋卻能把沸點推上 117°C？",
+      "keywords": [
+        "克勞修斯-克拉佩龍方程",
+        "飽和蒸氣壓",
+        "海拔沸點",
+        "壓力鍋"
+      ],
+      "plainExplanation": "沸騰發生在液體飽和蒸氣壓追平外界氣壓之處。在理想氣體與定值汽化焓近似下，P_sat(T) 隨溫度呈指數上升。海拔 3,952 m 的玉山主峰大氣壓降至約 62 kPa，水沸點隨之降到約 86.8°C；而壓力鍋額外加壓 +80 kPa 使總壓達 181.3 kPa，沸點便攀升至約 117.6°C。",
+      "anchorSentenceId": "sent-c2a1f199"
+    },
+    {
+      "id": "kp-clausius-clapeyron-iapws-warming",
+      "label": "定值汽化焓邊界、IAPWS-95 與暖化水氣增長",
+      "suggestedQuestion": "克勞修斯－克拉佩龍近似在什麼條件下會失效，它又如何連結到全球暖化強降雨？",
+      "keywords": [
+        "IAPWS-95",
+        "臨界點",
+        "汽化焓隨溫變化",
+        "全球暖化水氣"
+      ],
+      "plainExplanation": "水的汽化焓隨溫度升高而遞減並在臨界點（647.096 K, 22.064 MPa）歸零，高壓精密計算須改用 IAPWS-95 狀態方程。在大氣尺度下，克勞修斯－克拉佩龍定律指出氣溫每升高 1 K，飽和水氣壓約增加 6.5%–7%，直接推動暖化背景下的極端降雨增強。",
+      "anchorSentenceId": "sent-dab43ec9"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+---
+id: "art-bb84-quantum-key-distribution"
+slug: "bb84-quantum-key-distribution-no-cloning"
+version: 1
+publishedDate: "2026-12-06"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "cryptographic_eavesdrop_paradox"
+format: "depth"
+formatBadgeText: "量子資訊與密碼學"
+title: "為何竊聽者不可能「偷看卻不留痕跡」？BB84 量子密鑰分發與不可複製定理"
+subtitle: "從 Wootters–Zurek 不可複製定理出發，推導單光子在正交與對角基底間的量測擾動，並定量計算竊聽如何把量子位元錯誤率推上 25%"
+summary: "在古典通訊裡，竊聽者只要在光纖中途分接一小束光訊號，就能在不驚動收發雙方的情況下完整複製所有位元；但量子力學卻給了密碼學一道物理鐵律。1982 年，William K. Wootters 與 Wojciech H. Zurek 在《Nature》證明了「不可複製定理（No-Cloning Theorem）」：量子演化的線性本質禁止任何裝置完美複製未知的任意量子態。兩年後，Charles H. Bennett 與 Gilles Brassard（1984）將這項限制化為武器，提出史上第一個量子密鑰分發協議 BB84。本文從線性代數推導不可複製定理，拆解愛麗絲與鮑伯如何利用直線基底（+）與對角基底（×）篩選共享密鑰，並定量說明竊聽者伊芙採取攔截重發攻擊時，為何必然在篩選密鑰中留下 25% 理論誤碼率（QBER）。"
+topicIds:
+  - "topic-quantum-matter"
+  - "topic-information-compute"
+tags:
+  - "BB84協議"
+  - "量子密鑰分發"
+  - "不可複製定理"
+  - "光子偏振"
+  - "QBER誤碼率"
+  - "量子密碼學"
+difficultyLevel: "intermediate"
+interactiveComponent: "Bb84QkdSimulator"
+interactiveType: "quantum_key_protocol"
+estimatedReadTimeMinutes: 13
+leadParagraph: "傳統網路加密（如 RSA）的安全性仰賴「大數質因數分解在古典電腦上很難算」的計算複雜度假設——一旦未來出現更強的演算法或大型容錯量子電腦，今天截獲的密文就可能被事後破解。更棘手的是，古典訊號可以被無限次完美複製，竊聽者躲在光纖旁靜靜抄寫流量，收發雙方幾乎毫無察覺。如果我們改用單顆光子來傳遞密鑰，物理定律本身能不能直接替我們當「防竊聽警報器」，讓任何試圖偷看的人都無法全身而退？"
+quoteLead: "BB84 並沒有用物理定律阻擋竊聽者去量測光子，而是讓「偷看未知量子態」這件事必然改寫光子狀態，在收發雙方比對抽樣位元時留下無法抹除的統計指紋。"
+authors:
+  - name: "MIRARI 量子資訊與密碼學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-wootters-zurek-1982"
+    citation: "Wootters, W. K., & Zurek, W. H. (1982). \"A single quantum cannot be cloned.\" Nature, 299(5886), 802–803."
+    doi: "10.1038/299802a0"
+  - id: "ref-bennett-brassard-1984"
+    citation: "Bennett, C. H., & Brassard, G. (2014). \"Quantum cryptography: Public key distribution and coin tossing.\" Theoretical Computer Science, 560, 7–11 (reprint of IEEE Bangalore 1984 proceedings, pp. 175–179)."
+    doi: "10.1016/j.tcs.2014.05.025"
+---
+
+## 一、兩行線性代數鎖死的物理鐵律：不可複製定理
+
+如果竊聽者伊芙（Eve）擁有一台「完美量子影印機」，她就能把愛麗絲（Alice）寄給鮑伯（Bob）的每一顆單光子複製一份留給自己慢慢量測，再把原版毫髮無傷地放行，整個竊聽過程將天衣無縫。
+
+然而 1982 年，威廉·伍特斯（William K. Wootters）與沃伊切赫·祖瑞克（Wojciech H. Zurek）在《Nature》發表了僅兩頁卻震撼量子資訊史的論文〈A single quantum cannot be cloned〉，證明這台影印機在物理上**絕對不可能存在**。證明只需要量子力學最基本的**線性疊加原理**：
+
+假設存在一個么正複製算符 $U$，能把任意未知態 $|\psi\rangle$ 與空白輔助態 $|0\rangle$ 完美複製成兩份 $|\psi\rangle|\psi\rangle$。那麼它對兩個正交基底態 $|0\rangle$ 與 $|1\rangle$ 必滿足：
+
+$$U(|0\rangle|0\rangle) = |0\rangle|0\rangle, \qquad U(|1\rangle|0\rangle) = |1\rangle|1\rangle$$
+
+現在把一個疊加態 $|\psi\rangle = \alpha|0\rangle + \beta|1\rangle$（其中 $\alpha, \beta \neq 0$ 且 $|\alpha|^2 + |\beta|^2 = 1$）送進同一台機器。由於量子演化算符 $U$ 必須是線性的，實際輸出必為：
+
+$$U(|\psi\rangle|0\rangle) = \alpha U(|0\rangle|0\rangle) + \beta U(|1\rangle|0\rangle) = \alpha|0\rangle|0\rangle + \beta|1\rangle|1\rangle$$
+
+但真正的「完美複製輸出」卻應該是兩份獨立疊加態的張量積：
+
+$$|\psi\rangle|\psi\rangle = (\alpha|0\rangle + \beta|1\rangle)(\alpha|0\rangle + \beta|1\rangle) = \alpha^2|0\rangle|0\rangle + \alpha\beta|0\rangle|1\rangle + \beta\alpha|1\rangle|0\rangle + \beta^2|1\rangle|1\rangle$$
+
+兩式明顯不相等（多了交叉項 $\alpha\beta(|01\rangle + |10\rangle)$），唯有在 $\alpha\beta = 0$（即非疊加的已知正交基底態）時才重合。**量子態的線性演化，直接宣判了「未知量子態不可複製」的死刑。**
+
+## 二、BB84 協議：兩組互不相容的偏振基底
+
+1984 年，查爾斯·班奈特（Charles H. Bennett）與吉爾·布拉薩德（Gilles Brassard）巧妙利用這條鐵律，設計出 **BB84 量子密鑰分發（Quantum Key Distribution, QKD）** 協議。愛麗絲與鮑伯使用單光子的偏振方向編碼位元，但刻意準備了兩組彼此成 $45^\circ$ 夾角的**共軛基底（Conjugate Bases）**：
+
+- **直線基底（Rectilinear, $+$）**：水平偏振 $|H\rangle$（$0^\circ$）代表 `0`，垂直偏振 $|V\rangle$（$90^\circ$）代表 `1`。
+- **對角基底（Diagonal, $\times$）**：$|+\rangle = \frac{1}{\sqrt{2}}(|H\rangle + |V\rangle)$（$45^\circ$）代表 `0`，$|-\rangle = \frac{1}{\sqrt{2}}(|H\rangle - |V\rangle)$（$135^\circ$）代表 `1`。
+
+關鍵量子力學性質在於：如果你用**錯誤的基底**去量測一顆光子（例如用對角基底 $\times$ 去量測水平偏振 $|H\rangle$），由於 $|H\rangle = \frac{1}{\sqrt{2}}(|+\rangle + |-\rangle)$，量測結果會以 **$50\%$ 機率**隨機坍縮成 `0` 或 `1`，而且原本的 $|H\rangle$ 偏振資訊會當場被永久破壞！
+
+BB84 的四步流程如下：
+1. **隨機製備與傳送**：愛麗絲對每一個隨機位元，獨立隨機挑選 $+$ 或 $\times$ 基底製備單光子，透過量子通道傳給鮑伯。
+2. **隨機基底量測**：鮑伯事先不知道愛麗絲選了哪個基底，只能對每顆收到的光子各自獨立隨機選 $+$ 或 $\times$ 進行量測。
+3. **公開比對基底（篩選密鑰，Sifting）**：傳送完畢後，雙方透過**公開但已認證的古典通道**只公布各自使用的「基底序列」（絕不公布位元值），丟棄基底不同的輪次，只保留基底相同的那大約 **$50\%$** 位元作為**篩選密鑰（Sifted Key）**。
+4. **抽樣檢驗誤碼率（QBER）**：雙方從篩選密鑰中隨機抽出一部份公開比對位元值。在理想無雜訊且無人竊聽的通道中，基底相同時雙方位元應 $100\%$ 吻合，量子位元錯誤率（Quantum Bit Error Rate, QBER）為 $0\%$。
+
+現在讓竊聽者伊芙登場，採取經典的**攔截重發攻擊（Intercept-Resend Attack）**：伊芙攔下比率 $p_{\text{Eve}}$ 的光子，隨機選 $+$ 或 $\times$ 量測後，再依量測結果重新製備一顆光子送給鮑伯。
+
+在愛麗絲與鮑伯基底相同的那些篩選輪次中：
+- 若伊芙剛好猜對基底（機率 $1/2$），她不破壞光子，鮑伯拿到正確位元（錯誤率 $0$）。
+- 若伊芙猜錯基底（機率 $1/2$），光子坍縮到另一組基底；當它抵達鮑伯的正確基底量測器時，有 $1/2$ 機率給出錯誤位元！
+
+因此，伊芙每攔截一顆光子，就會在篩選密鑰中注入 $\frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$ 的錯誤機率。若伊芙的攔截比例為 $p_{\text{Eve}}$，則理論預期誤碼率為：
+
+$$\text{QBER}_{\text{theory}} = \frac{1}{4}\,p_{\text{Eve}}$$
+
+只要伊芙攔截 $100\%$ 的光子（$p_{\text{Eve}} = 1$），篩選密鑰的誤碼率就會飆升至 **$25\%$**！在抽樣比對 $k$ 個位元後，伊芙完全不被發現的機率僅剩 $(3/4)^k$——只要抽樣 $k = 40$ 個位元，漏網機率就暴跌至 $(3/4)^{40} \approx 1.0 \times 10^{-5}$（十萬分之一）。
+
+## 三、動手驗證：模擬單光子篩選與伊芙竊聽指紋
+
+下方模擬器在理想無雜訊單光子通道下即時模擬 BB84 協議，讓你可以自由調整發送光子總數 $N$（$24\text{–}256$ 顆）與伊芙的攔截比例 $p_{\text{Eve}}$（$0\%\text{–}100\%$）：
+
+1. **無竊聽基準**：在 $p_{\text{Eve}} = 0\%$ 時，觀察約一半光子因基底一致進入篩選密鑰，且實測 QBER 嚴格等於 `0.0%`。
+2. **啟動伊芙攔截重發**：將 $p_{\text{Eve}}$ 拉高至 $50\%$ 與 $100\%$，點擊「重新發送光子批次」，觀察實測 QBER 如何分別逼近理論值 $12.5\%$ 與 $25.0\%$，以及在下方光子序列明細中清楚標記出被伊芙破壞而翻轉的紅字誤碼位元。
+3. **觀察大數收斂**：將光子數從 $24$ 調高至 $256$，驗證樣本數越大，實測 QBER 與理論值 $p_{\text{Eve}}/4$ 的隨機統計漲落越小。
+
+<InteractiveExperiment id="Bb84QkdSimulator" />
+
+## 四、從理想單光子到真實光纖的工程邊界
+
+BB84 在資訊理論上具備無條件安全性，但真實世界的實驗裝置必須嚴密防範「硬體偏離理想模型」帶來的側通道風險：
+- **弱相干脈衝與光子數分裂攻擊（PNS）**：實際雷射衰減光源偶爾會在單一脈衝內發出兩顆以上同偏振光子，使竊聽者有機會偷走其中一顆而不擾動另一顆；現代系統透過**誘騙態協議（Decoy-State Protocol）**徹底封堵此漏洞。
+- **古典通道認證**：公開比對基底的古典通道必須具備預先共享短密鑰的訊息認證，否則竊聽者可發動中間人攻擊同時冒充雙方。
+- **雜訊門檻與隱私放大**：真實光纖與偵測器暗計數本身就會造成數個百分點的背景 QBER；當實測 QBER 低於安全上限（經典單向後處理門檻約 $11\%$）時，收發雙方可透過錯誤更正與**隱私放大（Privacy Amplification）**把伊芙可能掌握的微量資訊壓縮至趨近於零；一旦超過上限，則立即中止本次密鑰協商。

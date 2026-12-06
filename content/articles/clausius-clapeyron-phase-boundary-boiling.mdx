@@ -1,0 +1,89 @@
+---
+id: "art-clausius-clapeyron-phase-boiling"
+slug: "clausius-clapeyron-phase-boundary-boiling"
+version: 1
+publishedDate: "2026-12-06"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "thermodynamic_phase_boundary"
+format: "depth"
+formatBadgeText: "物理化學與熱力學"
+title: "為何在玉山主峰煮不熟泡麵？克勞修斯－克拉佩龍方程與相邊界的指數定律"
+subtitle: "從化學勢平衡推導 dP/dT = ΔH / (TΔV)，定量計算海拔氣壓如何壓低水的沸點、快鍋如何反向推升沸點，並對照冰水異常負斜率熔化線"
+summary: "我們從小背誦「水在 100°C 沸騰」，但這句話只在海平面標準大氣壓（101.325 kPa）下成立。在海拔 3,952 公尺的玉山主峰，水大約 87°C 就劇烈沸騰；而在 8,849 公尺的聖母峰頂，滾水的溫度更跌破 70°C，連雞蛋蛋白都難以完全凝固。支配液相與氣相平衡邊界斜率的熱力學核心，正是十九世紀由 Émile Clapeyron（1834）與 Rudolf Clausius（1850）建立的克勞修斯－克拉佩龍方程。本文從兩相化學勢相等 μ_L(T, P) = μ_V(T, P) 出發，推導精確的克拉佩龍方程與氣液近似的指數蒸氣壓公式，並對照 Wagner & Pruß（2002）的 IAPWS-95 國際水蒸氣標準，解析為何高山降壓、快鍋增壓與滑冰熔點異常都收斂在同一條相邊界微積分裡。"
+topicIds:
+  - "topic-thermodynamics-statmech"
+  - "topic-climate-earth"
+tags:
+  - "克勞修斯-克拉佩龍方程"
+  - "相圖"
+  - "飽和蒸氣壓"
+  - "沸點與海拔"
+  - "汽化潛熱"
+  - "IAPWS-95"
+difficultyLevel: "intermediate"
+interactiveComponent: "ClausiusClapeyronSimulator"
+interactiveType: "phase_boundary_boiling"
+estimatedReadTimeMinutes: 13
+leadParagraph: "如果你背著爐具登上台灣最高的玉山主峰（海拔 3,952 公尺），燒開一壺水準備泡麵，水明明已經翻滾冒泡，吃進嘴裡的麵條卻總帶著一絲生硬；若再往上爬到聖母峰頂，沸騰的開水甚至只有約 69°C，泡出來的茶都稱不上滾燙。為什麼火開得再大，沸水的溫度就是上不去？反過來說，家裡廚房的壓力鍋只是把鍋蓋扣緊，就能讓水溫輕鬆突破 120°C 把牛筋燉爛。這背後沒有魔法，只有一條決定所有純物質「液氣分界線」斜率的熱力學方程。"
+quoteLead: "沸騰不是液體達到某個固定溫度的儀式，而是液體內部的飽和蒸氣壓終於追平外界大氣壓、讓氣泡得以在液體深處穩定長大的壓力平衡點。"
+authors:
+  - name: "MIRARI 物理化學與熱力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-clausius-1850"
+    citation: "Clausius, R. (1850). \"Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen.\" Annalen der Physik, 155(3), 368–397."
+    doi: "10.1002/andp.18501550306"
+  - id: "ref-wagner-pruss-2002"
+    citation: "Wagner, W., & Pruß, A. (2002). \"The IAPWS Formulation 1995 for the Thermodynamic Properties of Ordinary Water Substance for General and Scientific Use.\" Journal of Physical and Chemical Reference Data, 31(2), 387–535."
+    doi: "10.1063/1.1461829"
+---
+
+## 一、兩相共存的微積分：從化學勢平衡到克拉佩龍方程
+
+在溫度 $T$ 與壓力 $P$ 構成的相圖平面上，液態與氣態之間畫著一條清晰的分界線——**飽和蒸氣壓曲線（Vapor Pressure Curve）**。液體之所以在某個溫度沸騰，是因為在該溫度下，液體分子逃逸成氣體所建立的**飽和蒸氣壓 $P_{\text{sat}}(T)$** 恰好等於外界施加在液面上的環境壓力 $P_{\text{ext}}$。
+
+沿著這條兩相共存線，液相（$L$）與氣相（$V$）處於熱力學平衡，代表兩相的莫耳吉布斯自由能（即**化學勢 $\mu$**）必須嚴格相等：$\mu_L(T, P) = \mu_V(T, P)$。當我們沿著共存線微小移動 $(\mathrm{d}T, \mathrm{d}P)$ 時，兩相化學勢的變化量也必須維持相等（$\mathrm{d}\mu_L = \mathrm{d}\mu_V$）。代入熱力學基本關係 $\mathrm{d}\mu = -S_m\,\mathrm{d}T + V_m\,\mathrm{d}P$（其中 $S_m$ 與 $V_m$ 為莫耳熵與莫耳體積），整理後立刻得到精確無任何近似的**克拉佩龍方程（Clapeyron Equation）**：
+
+$$\frac{\mathrm{d}P}{\mathrm{d}T} = \frac{\Delta S_m}{\Delta V_m} = \frac{\Delta H_m}{T\,\Delta V_m}$$
+
+請檢驗兩側因次：莫耳相變焓 $\Delta H_m$ 單位為 $\text{J/mol}$，溫度 $T$ 為 $\text{K}$，莫耳體積變化 $\Delta V_m$ 為 $\text{m}^3/\text{mol}$，因此右側單位為 $\frac{\text{J}}{\text{K}\cdot\text{m}^3} = \frac{\text{N}\cdot\text{m}}{\text{K}\cdot\text{m}^3} = \text{Pa/K}$，與左側 $\mathrm{d}P/\mathrm{d}T$ 因次分毫不差！
+
+這條方程立刻揭示了水的一項著名奇異性質：對大多數物質而言，固體熔化成液體時體積膨脹（$\Delta V_m > 0$），因此熔化線斜率 $\mathrm{d}P/\mathrm{d}T > 0$；但**冰熔化成水時體積反而收縮**（$\Delta V_m < 0$，因為冰的氫鍵六角晶格較疏鬆），導致冰－水熔化線具有罕見的**負斜率 $\mathrm{d}P/\mathrm{d}T < 0$**，增加壓力反而會微幅壓低冰的熔點！
+
+## 二、氣液近似與指數定律：克勞修斯－克拉佩龍方程
+
+對於液態轉變為氣態的沸騰過程，只要遠離臨界點（水的臨界點為 $T_c = 647.096\,\text{K}$、$P_c = 22.064\,\text{MPa}$，取自 Wagner & Pruß, 2002 之 IAPWS-95 國際標準），氣相的莫耳體積遠大於液相（$V_{m,V} \gg V_{m,L}$，常壓下水蒸氣體積約為液態水的 $1{,}600$ 倍），因此可近似 $\Delta V_m \approx V_{m,V} \approx \frac{RT}{P}$（理想氣體狀態方程）。代入克拉佩龍方程即得著名的**克勞修斯－克拉佩龍方程（Clausius–Clapeyron Equation）**：
+
+$$\frac{\mathrm{d}\ln P}{\mathrm{d}T} = \frac{\Delta H_{\text{vap}}}{R T^2}$$
+
+若在感興趣的溫度區間內進一步把莫耳汽化焓 $\Delta H_{\text{vap}}$ 視為常數（對水於 $100^\circ\text{C}$ 附近約 $\Delta H_{\text{vap}} \approx 40.65\,\text{kJ/mol}$，理想氣體常數 $R = 8.3145\,\text{J/(mol}\cdot\text{K)}$），對兩側直接積分便得到封閉解析式：
+
+$$P_{\text{sat}}(T) = P_{\text{ref}} \exp\!\left[ -\frac{\Delta H_{\text{vap}}}{R} \left(\frac{1}{T} - \frac{1}{T_{\text{ref}}}\right) \right]$$
+
+把上式對溫度 $T$ 反解，就能直接算出任意外壓 $P$ 下的沸點溫度 $T_b(P)$：
+
+$$T_b(P) = \left[ \frac{1}{T_{\text{ref}}} - \frac{R}{\Delta H_{\text{vap}}} \ln\!\left(\frac{P}{P_{\text{ref}}}\right) \right]^{-1}$$
+
+這條指數公式的數字威力令人驚嘆：
+- 在**玉山主峰**（海拔 $3{,}952\,\text{m}$，標準大氣壓約 $62.0\,\text{kPa}$），代入上式得水沸點約 **$86.8^\circ\text{C}$**（與 IAPWS-95 精確值約 $86.7^\circ\text{C}$ 高度吻合）。
+- 在**聖母峰頂**（海拔 $8{,}849\,\text{m}$，標準大氣壓約 $31.4\,\text{kPa}$），水沸點驟降至約 **$70.2^\circ\text{C}$**。
+- 在**家用壓力鍋**（表壓 $+80\,\text{kPa}$，總壓約 $181.3\,\text{kPa}$），水沸點躍升至約 **$117.6^\circ\text{C}$**——根據阿瑞尼斯化學反應速率定律，溫度每升高 $10^\circ\text{C}$ 蛋白質與膠原水解速率約增快 $2$ 倍，這就是快鍋能大幅縮短燉煮時間的熱力學秘密。
+
+## 三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線
+
+下方模擬器以定值 $\Delta H_{\text{vap}}$ 克勞修斯－克拉佩龍解析式繪製水、乙醇與液態氮的飽和蒸氣壓曲線 $P_{\text{sat}}(T)$（並以國際標準大氣 ISA 對流層氣壓公式換算海拔 $0\text{–}9{,}000\,\text{m}$ 對應大氣壓）：
+
+1. **從海平面登上聖母峰**：在「水（$\text{H}_2\text{O}$）」模式下，向右拖動「海拔高度」滑桿或點擊「玉山主峰」「聖母峰頂」預設按鈕，觀察環境壓力水平線下移如何讓交點向左滑動、直接壓低沸點溫度。
+2. **切換壓力鍋加壓**：調整「額外加壓（快鍋表壓）」滑桿至 $+80\,\text{kPa}$，觀察交點沿指數曲線向右上方攀升，突破 $115^\circ\text{C}$。
+3. **比較不同物質的汽化焓**：切換至「乙醇（$\Delta H_{\text{vap}} \approx 38.56\,\text{kJ/mol}$）」或「液態氮（$\Delta H_{\text{vap}} \approx 5.57\,\text{kJ/mol}$）」，對照汽化焓越小的物質其 $P$–$T$ 曲線對溫度越敏感的物理直覺。
+
+<InteractiveExperiment id="ClausiusClapeyronSimulator" />
+
+## 四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準
+
+克勞修斯－克拉佩龍積分式簡潔優雅，但工程與地球科學應用必須清楚它的兩項核心簡化邊界：
+1. **$\Delta H_{\text{vap}}(T)$ 其實隨溫度下降**：水在 $0^\circ\text{C}$ 時莫耳汽化焓約 $45.05\,\text{kJ/mol}$，在 $100^\circ\text{C}$ 降至 $40.65\,\text{kJ/mol}$，到了臨界點 $373.95^\circ\text{C}$ 更會徹底歸零（液氣兩相變得無法區分）。因此在遠離參考沸點 $T_{\text{ref}}$ 的大溫差區間，定值 $\Delta H_{\text{vap}}$ 近似會逐漸累積誤差。
+2. **高壓非理想氣體效應**：當壓力升高至數十個大氣壓以上，水蒸氣分子間交互作用顯著、壓縮因子 $Z \neq 1$，且液相體積 $V_{m,L}$ 不再可忽略。此時發電廠渦輪機與行星大氣模擬必須改用基於亥姆霍茲自由能的多參數狀態方程——例如 Wolfgang Wagner 與 Andreas Pruß（2002）發表的 **IAPWS-95 國際標準**，在整個液－氣共存區提供極高精度的熱力學基準值。
+
+在大氣科學中，克勞修斯－克拉佩龍方程更支配著全球暖化的核心水循環法則：地表氣溫每上升 $1\,\text{K}$，大氣飽和水氣壓約增加 **$6.5\%\text{–}7\%$**，這正是極端強降雨隨暖化顯著加劇的底層熱力學引擎。
