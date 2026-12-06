@@ -1,7 +1,7 @@
 {
   "articleId": "art-bb84-quantum-key-distribution",
   "slug": "bb84-quantum-key-distribution-no-cloning",
-  "title": "為何竊聽者不可能「偷看卻不留痕跡」？BB84 量子密鑰分發與不可複製定理",
+  "title": "竊聽為何會留下統計指紋？BB84 量子密鑰分發與不可複製定理",
   "knowledgePoints": [
     {
       "id": "kp-bb84-no-cloning",

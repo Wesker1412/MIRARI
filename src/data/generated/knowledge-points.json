@@ -784,7 +784,7 @@
   {
     "articleId": "art-bb84-quantum-key-distribution",
     "slug": "bb84-quantum-key-distribution-no-cloning",
-    "title": "為何竊聽者不可能「偷看卻不留痕跡」？BB84 量子密鑰分發與不可複製定理",
+    "title": "竊聽為何會留下統計指紋？BB84 量子密鑰分發與不可複製定理",
     "knowledgePoints": [
       {
         "id": "kp-bb84-no-cloning",
@@ -2044,7 +2044,7 @@
           "海拔沸點",
           "壓力鍋"
         ],
-        "plainExplanation": "沸騰發生在液體飽和蒸氣壓追平外界氣壓之處。在理想氣體與定值汽化焓近似下，P_sat(T) 隨溫度呈指數上升。海拔 3,952 m 的玉山主峰大氣壓降至約 62 kPa，水沸點隨之降到約 86.8°C；而壓力鍋額外加壓 +80 kPa 使總壓達 181.3 kPa，沸點便攀升至約 117.6°C。",
+        "plainExplanation": "沸騰發生在液體飽和蒸氣壓追平外界氣壓之處。在理想氣體與定值汽化焓近似下，P_sat(T) 隨溫度呈指數上升。搭配 ISA 標準大氣壓，海拔 3,952 m 的玉山主峰約 62.0 kPa、水沸點約 86.5°C；海拔 8,849 m 的聖母峰約 69.4°C；而海平面壓力鍋額外加壓 +80 kPa 使總壓達 181.3 kPa，沸點便攀升至約 117.3°C。",
         "anchorSentenceId": "sent-c2a1f199"
       },
       {

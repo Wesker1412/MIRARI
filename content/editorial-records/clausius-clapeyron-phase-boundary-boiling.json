@@ -102,8 +102,8 @@
     "interactiveRole": "ClausiusClapeyronSimulator 讓讀者直接拖動海拔（0–9000 m）與快鍋表壓（0–100 kPa），並切換水、乙醇與液態氮，在 P-T 相圖上親眼看見環境壓力水平線與指數飽和蒸氣壓曲線的交點如何決定沸點"
   },
   "issuesIdentifiedAndCorrected": [
-    "精確核對玉山主峰（3,952 m，ISA 氣壓 ~62.0 kPa，定值 ΔH_vap 沸點 ~86.8°C）與聖母峰（8,849 m，~31.4 kPa，~70.2°C）數值，並與 IAPWS-95 基準對照",
-    "明確標註模擬器採用定值 ΔH_vap 近似與 ISA 標準大氣模型，不混同於 IAPWS-95 完整狀態方程"
+    "精確核對並統一模擬器與正文之定值 ΔH_vap + ISA 模型數值：玉山主峰（3,952 m, ~62.0 kPa）約 86.5°C、聖母峰頂（8,849 m, ~31.4 kPa）約 69.4°C、海平面壓力鍋（+80 kPa, ~181.3 kPa）約 117.3°C",
+    "移除「每升 10°C 反應速率一律增快 2 倍」之過度簡化說法，並將 IAPWS 飽和線（https://iapws.org/technical-guidance/release/Supp-sat）明確標示為不同模型基準"
   ],
   "unconfirmedLimits": [
     "定值 ΔH_vap 近似在極低溫或逼近臨界點的高壓區會有系統性偏差",

@@ -658,7 +658,7 @@
       }
     ],
     "totalWordCount": 4967,
-    "lastIndexedAt": "2026-12-06T01:05:33.047Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.225Z"
   },
   {
     "id": "art-neuron-action-potential",
@@ -1100,7 +1100,7 @@
       }
     ],
     "totalWordCount": 1930,
-    "lastIndexedAt": "2026-12-06T01:05:33.054Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.231Z"
   },
   {
     "id": "art-active-matter-vicsek",
@@ -1976,7 +1976,7 @@
       }
     ],
     "totalWordCount": 6268,
-    "lastIndexedAt": "2026-12-06T01:05:33.057Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.233Z"
   },
   {
     "id": "art-altermagnetism-spin-splitting",
@@ -2730,7 +2730,7 @@
       }
     ],
     "totalWordCount": 5790,
-    "lastIndexedAt": "2026-12-06T01:05:33.061Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.240Z"
   },
   {
     "id": "art-ambient-nickelate-superconductivity",
@@ -3393,7 +3393,7 @@
       }
     ],
     "totalWordCount": 5606,
-    "lastIndexedAt": "2026-12-06T01:05:33.064Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.245Z"
   },
   {
     "id": "art-amoc-tipping-fovs",
@@ -4136,7 +4136,7 @@
       }
     ],
     "totalWordCount": 4961,
-    "lastIndexedAt": "2026-12-06T01:05:33.069Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.248Z"
   },
   {
     "id": "art-amygdala-memory-encoding",
@@ -4672,7 +4672,7 @@
       }
     ],
     "totalWordCount": 2692,
-    "lastIndexedAt": "2026-12-06T01:05:33.071Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.250Z"
   },
   {
     "id": "art-anderson-localization",
@@ -5328,7 +5328,7 @@
       }
     ],
     "totalWordCount": 4276,
-    "lastIndexedAt": "2026-12-06T01:05:33.074Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.253Z"
   },
   {
     "id": "art-atp-synthase-rotary",
@@ -6010,7 +6010,7 @@
       }
     ],
     "totalWordCount": 3670,
-    "lastIndexedAt": "2026-12-06T01:05:33.077Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.256Z"
   },
   {
     "id": "art-attosecond-hhg",
@@ -6634,7 +6634,7 @@
       }
     ],
     "totalWordCount": 4727,
-    "lastIndexedAt": "2026-12-06T01:05:33.079Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.258Z"
   },
   {
     "id": "art-bacterial-chemotaxis",
@@ -7672,7 +7672,7 @@
       }
     ],
     "totalWordCount": 7882,
-    "lastIndexedAt": "2026-12-06T01:05:33.084Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.261Z"
   },
   {
     "id": "art-bb84-quantum-key-distribution",
@@ -7684,9 +7684,9 @@
     "narrativeStyle": "cryptographic_eavesdrop_paradox",
     "format": "depth",
     "formatBadgeText": "量子資訊與密碼學",
-    "title": "為何竊聽者不可能「偷看卻不留痕跡」？BB84 量子密鑰分發與不可複製定理",
-    "subtitle": "從 Wootters–Zurek 不可複製定理出發，推導單光子在正交與對角基底間的量測擾動，並定量計算竊聽如何把量子位元錯誤率推上 25%",
-    "summary": "在古典通訊裡，竊聽者只要在光纖中途分接一小束光訊號，就能在不驚動收發雙方的情況下完整複製所有位元；但量子力學卻給了密碼學一道物理鐵律。1982 年，William K. Wootters 與 Wojciech H. Zurek 在《Nature》證明了「不可複製定理（No-Cloning Theorem）」：量子演化的線性本質禁止任何裝置完美複製未知的任意量子態。兩年後，Charles H. Bennett 與 Gilles Brassard（1984）將這項限制化為武器，提出史上第一個量子密鑰分發協議 BB84。本文從線性代數推導不可複製定理，拆解愛麗絲與鮑伯如何利用直線基底（+）與對角基底（×）篩選共享密鑰，並定量說明竊聽者伊芙採取攔截重發攻擊時，為何必然在篩選密鑰中留下 25% 理論誤碼率（QBER）。",
+    "title": "竊聽為何會留下統計指紋？BB84 量子密鑰分發與不可複製定理",
+    "subtitle": "從 Wootters–Zurek 不可複製定理出發，推導理想單光子通道在正交與對角基底間的量測擾動，以及全攔截重發下 25% 誤碼率期望值",
+    "summary": "在古典通訊裡，竊聽者只要在光纖中途分接一小束光訊號，就能在不驚動收發雙方的情況下完整複製所有位元；但量子力學卻給了密碼學一道物理限制。1982 年，William K. Wootters 與 Wojciech H. Zurek 在《Nature》證明了「不可複製定理（No-Cloning Theorem）」：量子演化的線性本質禁止任何裝置完美複製未知的任意量子態。兩年後，Charles H. Bennett 與 Gilles Brassard（1984）將這項性質化為協議，提出史上第一個量子密鑰分發方案 BB84。本文從線性代數推導不可複製定理，拆解愛麗絲與鮑伯如何利用直線基底（+）與對角基底（×）篩選共享密鑰，說明在理想無雜訊單光子通道與全攔截重發模型下，篩選密鑰誤碼率（QBER）的理論期望值為何達到 25%，同時釐清為何不可複製定理單獨並不足以保證真實硬體裝置的完整安全。",
     "topicIds": [
       "topic-quantum-matter",
       "topic-information-compute"
@@ -7723,7 +7723,7 @@
         "doi": "10.1016/j.tcs.2014.05.025"
       }
     ],
-    "contentHash": "eaddbd9382a5ea7ae5cf984a861c21b8128d647e929e24988993d2f79b73d528",
+    "contentHash": "d7c0929dceae504d5167041514ae93cddf7f83694675bed92bc0bb7836dcda23",
     "sections": [
       {
         "id": "sec-1-5950e3",
@@ -7880,9 +7880,9 @@
           "BB84 的四步流程如下：\n1. **隨機製備與傳送**：愛麗絲對每一個隨機位元，獨立隨機挑選 $+$ 或 $\\times$ 基底製備單光子，透過量子通道傳給鮑伯。\n2. **隨機基底量測**：鮑伯事先不知道愛麗絲選了哪個基底，只能對每顆收到的光子各自獨立隨機選 $+$ 或 $\\times$ 進行量測。\n3. **公開比對基底（篩選密鑰，Sifting）**：傳送完畢後，雙方透過**公開但已認證的古典通道**只公布各自使用的「基底序列」（絕不公布位元值），丟棄基底不同的輪次，只保留基底相同的那大約 **$50\\%$** 位元作為**篩選密鑰（Sifted Key）**。\n4. **抽樣檢驗誤碼率（QBER）**：雙方從篩選密鑰中隨機抽出一部份公開比對位元值。在理想無雜訊且無人竊聽的通道中，基底相同時雙方位元應 $100\\%$ 吻合，量子位元錯誤率（Quantum Bit Error Rate, QBER）為 $0\\%$。",
           "現在讓竊聽者伊芙登場，採取經典的**攔截重發攻擊（Intercept-Resend Attack）**：伊芙攔下比率 $p_{\\text{Eve}}$ 的光子，隨機選 $+$ 或 $\\times$ 量測後，再依量測結果重新製備一顆光子送給鮑伯。",
           "在愛麗絲與鮑伯基底相同的那些篩選輪次中：\n- 若伊芙剛好猜對基底（機率 $1/2$），她不破壞光子，鮑伯拿到正確位元（錯誤率 $0$）。\n- 若伊芙猜錯基底（機率 $1/2$），光子坍縮到另一組基底；當它抵達鮑伯的正確基底量測器時，有 $1/2$ 機率給出錯誤位元！",
-          "因此，伊芙每攔截一顆光子，就會在篩選密鑰中注入 $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$ 的錯誤機率。若伊芙的攔截比例為 $p_{\\text{Eve}}$，則理論預期誤碼率為：",
-          "$$\\text{QBER}_{\\text{theory}} = \\frac{1}{4}\\,p_{\\text{Eve}}$$",
-          "只要伊芙攔截 $100\\%$ 的光子（$p_{\\text{Eve}} = 1$），篩選密鑰的誤碼率就會飆升至 **$25\\%$**！在抽樣比對 $k$ 個位元後，伊芙完全不被發現的機率僅剩 $(3/4)^k$——只要抽樣 $k = 40$ 個位元，漏網機率就暴跌至 $(3/4)^{40} \\approx 1.0 \\times 10^{-5}$（十萬分之一）。"
+          "因此，在理想無雜訊單光子通道與攔截重發模型下，伊芙每攔截一顆光子，就會在篩選密鑰中注入 $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$ 的錯誤機率。若伊芙的攔截比例為 $p_{\\text{Eve}}$，則篩選誤碼率的**理論期望值**為：",
+          "$$\\mathbb{E}[\\text{QBER}] = \\frac{1}{4}\\,p_{\\text{Eve}}$$",
+          "當伊芙攔截 $100\\%$ 的光子（$p_{\\text{Eve}} = 1$）時，篩選密鑰誤碼率的**期望值**為 **$25\\%$**（有限批次實測值會圍繞 $25\\%$ 呈現二項分佈統計漲落，並非每批都恰好等於 $25\\%$）。在抽樣比對 $k$ 個位元後，伊芙完全不被發現的機率僅剩 $(3/4)^k$——抽樣 $k = 40$ 個位元時，漏網機率降至 $(3/4)^{40} \\approx 1.0 \\times 10^{-5}$。"
         ],
         "sentences": [
           {
@@ -8042,56 +8042,56 @@
             "contextNote": "二、BB84 協議：兩組互不相容的偏振基底 · 第 6 段"
           },
           {
-            "sentenceId": "sent-9639900d",
+            "sentenceId": "sent-a1482f7f",
             "articleId": "art-bb84-quantum-key-distribution",
             "sectionId": "sec-2-4bb67d",
             "sectionTitle": "二、BB84 協議：兩組互不相容的偏振基底",
             "paragraphIndex": 6,
-            "exactQuote": "因此，伊芙每攔截一顆光子，就會在篩選密鑰中注入 $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$ 的錯誤機率。",
+            "exactQuote": "因此，在理想無雜訊單光子通道與攔截重發模型下，伊芙每攔截一顆光子，就會在篩選密鑰中注入 $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$ 的錯誤機率。",
             "charStart": 4142,
-            "charEnd": 4219,
-            "contentHash": "9639900d48c5fd325d3081169c3f6a6263d65a89ed9f188aeb2b82a00a93654e",
+            "charEnd": 4239,
+            "contentHash": "a1482f7fe14ea018e10f946d7bc1b56c29aaa0687310d14db54aa3db9d401d3d",
             "contextNote": "二、BB84 協議：兩組互不相容的偏振基底 · 第 7 段"
           },
           {
-            "sentenceId": "sent-7fa17d66",
+            "sentenceId": "sent-75f59322",
             "articleId": "art-bb84-quantum-key-distribution",
             "sectionId": "sec-2-4bb67d",
             "sectionTitle": "二、BB84 協議：兩組互不相容的偏振基底",
             "paragraphIndex": 6,
-            "exactQuote": "若伊芙的攔截比例為 $p_{\\text{Eve}}$，則理論預期誤碼率為：",
-            "charStart": 4220,
-            "charEnd": 4257,
-            "contentHash": "7fa17d6619320f43498b5f8aaaadc0a1e6551553aa711e3fbbe3b6b9dcc19fbb",
+            "exactQuote": "若伊芙的攔截比例為 $p_{\\text{Eve}}$，則篩選誤碼率的**理論期望值**為：",
+            "charStart": 4240,
+            "charEnd": 4285,
+            "contentHash": "75f5932282fe1ae01b5c5c7599eac256dbb0cec132d9e1e27f537cfb437817aa",
             "contextNote": "二、BB84 協議：兩組互不相容的偏振基底 · 第 7 段"
           },
           {
-            "sentenceId": "sent-2fa3e429",
+            "sentenceId": "sent-66302382",
             "articleId": "art-bb84-quantum-key-distribution",
             "sectionId": "sec-2-4bb67d",
             "sectionTitle": "二、BB84 協議：兩組互不相容的偏振基底",
             "paragraphIndex": 8,
-            "exactQuote": "只要伊芙攔截 $100\\%$ 的光子（$p_{\\text{Eve}} = 1$），篩選密鑰的誤碼率就會飆升至 **$25\\%$**！",
-            "charStart": 4374,
-            "charEnd": 4440,
-            "contentHash": "2fa3e429d9f076dcd9599dedb90f842a7266a50996e4d7deb5c2d33d8fb22714",
+            "exactQuote": "當伊芙攔截 $100\\%$ 的光子（$p_{\\text{Eve}} = 1$）時，篩選密鑰誤碼率的**期望值**為 **$25\\%$**（有限批次實測值會圍繞 $25\\%$ 呈現二項分佈統計漲落，並非每批都恰好等於 $25\\%$）。",
+            "charStart": 4430,
+            "charEnd": 4546,
+            "contentHash": "663023820af42b8a617b61c1a3cfed285ad97fbc4e5c5a7b15612b04a8a54af8",
             "contextNote": "二、BB84 協議：兩組互不相容的偏振基底 · 第 9 段"
           },
           {
-            "sentenceId": "sent-b2b0afb8",
+            "sentenceId": "sent-6850970b",
             "articleId": "art-bb84-quantum-key-distribution",
             "sectionId": "sec-2-4bb67d",
             "sectionTitle": "二、BB84 協議：兩組互不相容的偏振基底",
             "paragraphIndex": 8,
-            "exactQuote": "在抽樣比對 $k$ 個位元後，伊芙完全不被發現的機率僅剩 $(3/4)^k$——只要抽樣 $k = 40$ 個位元，漏網機率就暴跌至 $(3/4)^{40} \\approx 1.0 \\times 10^{-5}$（十萬分之一）。",
-            "charStart": 4441,
-            "charEnd": 4555,
-            "contentHash": "b2b0afb8962273b060ada1d3c4ed74b2f3995189b54fd3650716f97d023a2f0d",
+            "exactQuote": "在抽樣比對 $k$ 個位元後，伊芙完全不被發現的機率僅剩 $(3/4)^k$——抽樣 $k = 40$ 個位元時，漏網機率降至 $(3/4)^{40} \\approx 1.0 \\times 10^{-5}$。",
+            "charStart": 4547,
+            "charEnd": 4651,
+            "contentHash": "6850970befa2ef315b02c5918b99e1e0908c1bb144ec2e9671050ad8f0d3eb57",
             "contextNote": "二、BB84 協議：兩組互不相容的偏振基底 · 第 9 段"
           }
         ],
         "formulas": [
-          "$$\\text{QBER}_{\\text{theory}} = \\frac{1}{4}\\,p_{\\text{Eve}}$$"
+          "$$\\mathbb{E}[\\text{QBER}] = \\frac{1}{4}\\,p_{\\text{Eve}}$$"
         ],
         "interactiveComponentId": null
       },
@@ -8112,8 +8112,8 @@
             "sectionTitle": "三、動手驗證：模擬單光子篩選與伊芙竊聽指紋",
             "paragraphIndex": 0,
             "exactQuote": "下方模擬器在理想無雜訊單光子通道下即時模擬 BB84 協議，讓你可以自由調整發送光子總數 $N$（$24\\text{–}256$ 顆）與伊芙的攔截比例 $p_{\\text{Eve}}$（$0\\%\\text{–}100\\%$）：",
-            "charStart": 4738,
-            "charEnd": 4851,
+            "charStart": 4874,
+            "charEnd": 4987,
             "contentHash": "5282a18a457e6d4b0183f554fbe1b0e165c104e764986038e0ba34fa17a7f6ca",
             "contextNote": "三、動手驗證：模擬單光子篩選與伊芙竊聽指紋 · 第 1 段"
           },
@@ -8124,8 +8124,8 @@
             "sectionTitle": "三、動手驗證：模擬單光子篩選與伊芙竊聽指紋",
             "paragraphIndex": 1,
             "exactQuote": "1. **無竊聽基準**：在 $p_{\\text{Eve}} = 0\\%$ 時，觀察約一半光子因基底一致進入篩選密鑰，且實測 QBER 嚴格等於 `0.0%`。",
-            "charStart": 4967,
-            "charEnd": 5047,
+            "charStart": 5103,
+            "charEnd": 5183,
             "contentHash": "29cb96887f544a485368e1b7166179c3844d23982f7e373ce0fac5c873430834",
             "contextNote": "三、動手驗證：模擬單光子篩選與伊芙竊聽指紋 · 第 2 段"
           },
@@ -8136,8 +8136,8 @@
             "sectionTitle": "三、動手驗證：模擬單光子篩選與伊芙竊聽指紋",
             "paragraphIndex": 1,
             "exactQuote": "2. **啟動伊芙攔截重發**：將 $p_{\\text{Eve}}$ 拉高至 $50\\%$ 與 $100\\%$，點擊「重新發送光子批次」，觀察實測 QBER 如何分別逼近理論值 $12.5\\%$ 與 $25.0\\%$，以及在下方光子序列明細中清楚標記出被伊芙破壞而翻轉的紅字誤碼位元。",
-            "charStart": 5048,
-            "charEnd": 5190,
+            "charStart": 5184,
+            "charEnd": 5326,
             "contentHash": "bb14613f1554838358c86977f64e513c69f377abc036d40f45252a6332b249d3",
             "contextNote": "三、動手驗證：模擬單光子篩選與伊芙竊聽指紋 · 第 2 段"
           },
@@ -8148,8 +8148,8 @@
             "sectionTitle": "三、動手驗證：模擬單光子篩選與伊芙竊聽指紋",
             "paragraphIndex": 1,
             "exactQuote": "3. **觀察大數收斂**：將光子數從 $24$ 調高至 $256$，驗證樣本數越大，實測 QBER 與理論值 $p_{\\text{Eve}}/4$ 的隨機統計漲落越小。",
-            "charStart": 5191,
-            "charEnd": 5276,
+            "charStart": 5327,
+            "charEnd": 5412,
             "contentHash": "d5e4fcfb51a3d6f4c70296e0474fa40f2cdc1e128452cdb886be8eb48c729d4f",
             "contextNote": "三、動手驗證：模擬單光子篩選與伊芙竊聽指紋 · 第 2 段"
           }
@@ -8162,19 +8162,31 @@
         "title": "四、從理想單光子到真實光纖的工程邊界",
         "level": 2,
         "paragraphs": [
-          "BB84 在資訊理論上具備無條件安全性，但真實世界的實驗裝置必須嚴密防範「硬體偏離理想模型」帶來的側通道風險：\n- **弱相干脈衝與光子數分裂攻擊（PNS）**：實際雷射衰減光源偶爾會在單一脈衝內發出兩顆以上同偏振光子，使竊聽者有機會偷走其中一顆而不擾動另一顆；現代系統透過**誘騙態協議（Decoy-State Protocol）**徹底封堵此漏洞。\n- **古典通道認證**：公開比對基底的古典通道必須具備預先共享短密鑰的訊息認證，否則竊聽者可發動中間人攻擊同時冒充雙方。\n- **雜訊門檻與隱私放大**：真實光纖與偵測器暗計數本身就會造成數個百分點的背景 QBER；當實測 QBER 低於安全上限（經典單向後處理門檻約 $11\\%$）時，收發雙方可透過錯誤更正與**隱私放大（Privacy Amplification）**把伊芙可能掌握的微量資訊壓縮至趨近於零；一旦超過上限，則立即中止本次密鑰協商。"
+          "BB84 在理想模型下具備資訊理論安全性，但必須強調：**不可複製定理單獨並不能保證真實硬體裝置的安全**。真實世界的實驗系統必須嚴密防範「硬體偏離理想模型」帶來的實作側通道風險：\n- **弱相干脈衝與光子數分裂攻擊（PNS）**：實際雷射衰減光源偶爾會在單一脈衝內發出兩顆以上同偏振光子，使竊聽者有機會偷走其中一顆而不擾動另一顆；現代系統透過**誘騙態協議（Decoy-State Protocol）**徹底封堵此漏洞。\n- **古典通道認證**：公開比對基底的古典通道必須具備預先共享短密鑰的訊息認證，否則竊聽者可發動中間人攻擊同時冒充雙方。\n- **雜訊門檻與隱私放大**：真實光纖與偵測器暗計數本身就會造成數個百分點的背景 QBER；當實測 QBER 低於安全上限（經典單向後處理門檻約 $11\\%$）時，收發雙方可透過錯誤更正與**隱私放大（Privacy Amplification）**把伊芙可能掌握的微量資訊壓縮至趨近於零；一旦超過上限，則立即中止本次密鑰協商。"
         ],
         "sentences": [
           {
-            "sentenceId": "sent-c1cd54e5",
+            "sentenceId": "sent-d53c6364",
             "articleId": "art-bb84-quantum-key-distribution",
             "sectionId": "sec-4-a30782",
             "sectionTitle": "四、從理想單光子到真實光纖的工程邊界",
             "paragraphIndex": 0,
-            "exactQuote": "BB84 在資訊理論上具備無條件安全性，但真實世界的實驗裝置必須嚴密防範「硬體偏離理想模型」帶來的側通道風險：\n- **弱相干脈衝與光子數分裂攻擊（PNS）**：實際雷射衰減光源偶爾會在單一脈衝內發出兩顆以上同偏振光子，使竊聽者有機會偷走其中一顆而不擾動另一顆；現代系統透過**誘騙態協議（Decoy-State Protocol）**徹底封堵此漏洞。",
-            "charStart": 5588,
-            "charEnd": 5764,
-            "contentHash": "c1cd54e5c715b43239e0a73d8b38f062fc091848294e8a2dfae1875c5b7e3e71",
+            "exactQuote": "BB84 在理想模型下具備資訊理論安全性，但必須強調：**不可複製定理單獨並不能保證真實硬體裝置的安全**。",
+            "charStart": 5724,
+            "charEnd": 5778,
+            "contentHash": "d53c63649a7261ad5311775fe0d19d2dd32e9deec4b266ccdad58a5273ba9d93",
+            "contextNote": "四、從理想單光子到真實光纖的工程邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-abed2e05",
+            "articleId": "art-bb84-quantum-key-distribution",
+            "sectionId": "sec-4-a30782",
+            "sectionTitle": "四、從理想單光子到真實光纖的工程邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "真實世界的實驗系統必須嚴密防範「硬體偏離理想模型」帶來的實作側通道風險：\n- **弱相干脈衝與光子數分裂攻擊（PNS）**：實際雷射衰減光源偶爾會在單一脈衝內發出兩顆以上同偏振光子，使竊聽者有機會偷走其中一顆而不擾動另一顆；現代系統透過**誘騙態協議（Decoy-State Protocol）**徹底封堵此漏洞。",
+            "charStart": 5779,
+            "charEnd": 5936,
+            "contentHash": "abed2e054e29dd5f3af68e5c44732938a4b91315fe7e4a66782395e992ebe135",
             "contextNote": "四、從理想單光子到真實光纖的工程邊界 · 第 1 段"
           },
           {
@@ -8184,8 +8196,8 @@
             "sectionTitle": "四、從理想單光子到真實光纖的工程邊界",
             "paragraphIndex": 0,
             "exactQuote": "- **古典通道認證**：公開比對基底的古典通道必須具備預先共享短密鑰的訊息認證，否則竊聽者可發動中間人攻擊同時冒充雙方。",
-            "charStart": 5765,
-            "charEnd": 5826,
+            "charStart": 5937,
+            "charEnd": 5998,
             "contentHash": "7104eb792eb4c830d29da3da296e3db80d24b5d9ed2442e1c19723723087aaaf",
             "contextNote": "四、從理想單光子到真實光纖的工程邊界 · 第 1 段"
           },
@@ -8196,8 +8208,8 @@
             "sectionTitle": "四、從理想單光子到真實光纖的工程邊界",
             "paragraphIndex": 0,
             "exactQuote": "- **雜訊門檻與隱私放大**：真實光纖與偵測器暗計數本身就會造成數個百分點的背景 QBER；當實測 QBER 低於安全上限（經典單向後處理門檻約 $11\\%$）時，收發雙方可透過錯誤更正與**隱私放大（Privacy Amplification）**把伊芙可能掌握的微量資訊壓縮至趨近於零；一旦超過上限，則立即中止本次密鑰協商。",
-            "charStart": 5827,
-            "charEnd": 5992,
+            "charStart": 5999,
+            "charEnd": 6164,
             "contentHash": "4b7c4f71f5a0d0763332d4de1d11899a7c304d232bafaabc05de3571bb8b9151",
             "contextNote": "四、從理想單光子到真實光纖的工程邊界 · 第 1 段"
           }
@@ -8206,8 +8218,8 @@
         "interactiveComponentId": null
       }
     ],
-    "totalWordCount": 3587,
-    "lastIndexedAt": "2026-12-06T01:05:33.088Z"
+    "totalWordCount": 3683,
+    "lastIndexedAt": "2026-12-06T03:45:38.266Z"
   },
   {
     "id": "art-bcs-superconductivity",
@@ -8995,7 +9007,7 @@
       }
     ],
     "totalWordCount": 4019,
-    "lastIndexedAt": "2026-12-06T01:05:33.090Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.269Z"
   },
   {
     "id": "art-bell-inequality-entanglement",
@@ -9735,7 +9747,7 @@
       }
     ],
     "totalWordCount": 4130,
-    "lastIndexedAt": "2026-12-06T01:05:33.093Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.272Z"
   },
   {
     "id": "art-bz-chemical-oscillator",
@@ -10256,7 +10268,7 @@
       }
     ],
     "totalWordCount": 3103,
-    "lastIndexedAt": "2026-12-06T01:05:33.095Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.274Z"
   },
   {
     "id": "art-biomolecular-condensates",
@@ -11058,7 +11070,7 @@
       }
     ],
     "totalWordCount": 5300,
-    "lastIndexedAt": "2026-12-06T01:05:33.097Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.276Z"
   },
   {
     "id": "art-biomolecular-diffusion-af3",
@@ -11531,7 +11543,7 @@
       }
     ],
     "totalWordCount": 3276,
-    "lastIndexedAt": "2026-12-06T01:05:33.101Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.279Z"
   },
   {
     "id": "art-bismuth-sulfide-photovoltaics",
@@ -12163,7 +12175,7 @@
       }
     ],
     "totalWordCount": 2919,
-    "lastIndexedAt": "2026-12-06T01:05:33.102Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.283Z"
   },
   {
     "id": "art-blackbody-planck-quantum",
@@ -12884,7 +12896,7 @@
       }
     ],
     "totalWordCount": 5352,
-    "lastIndexedAt": "2026-12-06T01:05:33.104Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.285Z"
   },
   {
     "id": "art-boson-sampling-quantum",
@@ -13600,7 +13612,7 @@
       }
     ],
     "totalWordCount": 3703,
-    "lastIndexedAt": "2026-12-06T01:05:33.107Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.288Z"
   },
   {
     "id": "art-brachistochrone-variational",
@@ -14351,7 +14363,7 @@
       }
     ],
     "totalWordCount": 4608,
-    "lastIndexedAt": "2026-12-06T01:05:33.109Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.289Z"
   },
   {
     "id": "art-bragg-diffraction-xray",
@@ -14795,7 +14807,7 @@
       }
     ],
     "totalWordCount": 3085,
-    "lastIndexedAt": "2026-12-06T01:05:33.112Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.291Z"
   },
   {
     "id": "art-bridge-rna-is110",
@@ -15657,7 +15669,7 @@
       }
     ],
     "totalWordCount": 6060,
-    "lastIndexedAt": "2026-12-06T01:05:33.117Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.293Z"
   },
   {
     "id": "art-brownian-ratchet-motors",
@@ -16362,7 +16374,7 @@
       }
     ],
     "totalWordCount": 3332,
-    "lastIndexedAt": "2026-12-06T01:05:33.119Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.296Z"
   },
   {
     "id": "art-car-t-immunology",
@@ -16938,7 +16950,7 @@
       }
     ],
     "totalWordCount": 3087,
-    "lastIndexedAt": "2026-12-06T01:05:33.122Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.300Z"
   },
   {
     "id": "art-casimir-vacuum-force",
@@ -17511,7 +17523,7 @@
       }
     ],
     "totalWordCount": 3944,
-    "lastIndexedAt": "2026-12-06T01:05:33.124Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.302Z"
   },
   {
     "id": "art-cellular-automata-universality",
@@ -18151,7 +18163,7 @@
       }
     ],
     "totalWordCount": 4616,
-    "lastIndexedAt": "2026-12-06T01:05:33.127Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.304Z"
   },
   {
     "id": "art-chandrasekhar-limit",
@@ -18871,7 +18883,7 @@
       }
     ],
     "totalWordCount": 3556,
-    "lastIndexedAt": "2026-12-06T01:05:33.131Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.306Z"
   },
   {
     "id": "art-chaos-double-pendulum",
@@ -19394,7 +19406,7 @@
       }
     ],
     "totalWordCount": 2065,
-    "lastIndexedAt": "2026-12-06T01:05:33.135Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.308Z"
   },
   {
     "id": "art-cherenkov-radiation",
@@ -20075,7 +20087,7 @@
       }
     ],
     "totalWordCount": 4353,
-    "lastIndexedAt": "2026-12-06T01:05:33.136Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.309Z"
   },
   {
     "id": "art-chladni-vibrating-plate-modes",
@@ -20126,7 +20138,7 @@
         "doi": "10.1119/1.12866"
       }
     ],
-    "contentHash": "3e1697e018810cd8983ae85cd84dce3bc04062b341b91d7e3cd3ae4afbc9feb2",
+    "contentHash": "ce3c87f2fba8ed0e84fdf15c47f20e138c770df2a8550e897a92ef1f91e1bb3b",
     "sections": [
       {
         "id": "sec-1-966e80",
@@ -20251,7 +20263,7 @@
         "level": 2,
         "paragraphs": [
           "對邊長為 $L$ 的正方形板而言，若四邊完全自由，由於邊界彎矩與剪力耦合，四階方程不存在單一初等三角函數的精確解析解——這道難題曾困擾數學界長達一世紀，直到 1909 年瑞士物理學家瓦爾特·里茲（Walter Ritz）在《Annalen der Physik》發表〈Theorie der Transversalschwingungen einer quadratischen Platte mit freien Rändern〉，首度運用**變分極小化法（即著名的 Rayleigh–Ritz 法）**，以正交梁函數級數精準算出了自由方板的共振頻率與克拉德尼節線！",
-          "為了直觀理解節線圖騰為何能從簡單網格變成複雜星芒，我們可以先看一個經典的**教學近似駐波基底**（嚴格對應無泊松耦合的理想簡化方板，亦能高度重現自由方板的主要對稱拓撲）：",
+          "為了直觀理解節線圖騰為何能從簡單網格變成複雜星芒，我們先採用一組經典的**教學近似駐波基底**（注意：這是簡化的理想餘弦近似，**並非**自由邊界薄板的精確特徵解；真實自由方板受泊松比與自由邊界彎矩耦合，須以 Ritz 變分級數或有限元素法求解，且實際幾何／材料微擾亦會打破簡併，不可將此理想簡併與節線重連直接泛化為所有真實自由方板）：",
           "$$u_{m,n}(x, y; \\alpha) = \\cos\\alpha \\cdot \\cos\\!\\left(\\frac{m\\pi x}{L}\\right)\\cos\\!\\left(\\frac{n\\pi y}{L}\\right) + \\sin\\alpha \\cdot \\cos\\!\\left(\\frac{n\\pi x}{L}\\right)\\cos\\!\\left(\\frac{m\\pi y}{L}\\right)$$",
           "其中非負整數 $(m, n)$ 決定沿 $x$、$y$ 方向的空間波數。因為正方形具備 $90^\\circ$ 旋轉對稱性，當 $m \\neq n$ 時，$(m, n)$ 與 $(n, m)$ 兩個模態擁有完全相同的特徵頻率（$f_{m,n} \\propto m^2 + n^2$），稱為**簡併模態（Degenerate Modes）**！",
           "只要兩者以不同的權重角 $\\alpha$ 疊加：\n- 當 $\\alpha = 0^\\circ$ 或 $90^\\circ$ 時，節線只是橫平豎直的棋盤格線；\n- 當 $\\alpha = 45^\\circ$（對稱疊加 $\\cos(m\\pi x/L)\\cos(n\\pi y/L) + \\cos(n\\pi x/L)\\cos(m\\pi y/L) = 0$）或 $\\alpha = -45^\\circ$（反對稱疊加）時，原本正交的直線節線會在交點處「避開重連」，瞬間誕生出優雅的封閉花瓣、星形與雙曲線圖騰！",
@@ -20271,15 +20283,15 @@
             "contextNote": "二、簡併模態疊加與 Ritz 變分法的歷史突破 · 第 1 段"
           },
           {
-            "sentenceId": "sent-bd11b4c1",
+            "sentenceId": "sent-e390c7fd",
             "articleId": "art-chladni-vibrating-plate-modes",
             "sectionId": "sec-2-bd1800",
             "sectionTitle": "二、簡併模態疊加與 Ritz 變分法的歷史突破",
             "paragraphIndex": 1,
-            "exactQuote": "為了直觀理解節線圖騰為何能從簡單網格變成複雜星芒，我們可以先看一個經典的**教學近似駐波基底**（嚴格對應無泊松耦合的理想簡化方板，亦能高度重現自由方板的主要對稱拓撲）：",
+            "exactQuote": "為了直觀理解節線圖騰為何能從簡單網格變成複雜星芒，我們先採用一組經典的**教學近似駐波基底**（注意：這是簡化的理想餘弦近似，**並非**自由邊界薄板的精確特徵解；真實自由方板受泊松比與自由邊界彎矩耦合，須以 Ritz 變分級數或有限元素法求解，且實際幾何／材料微擾亦會打破簡併，不可將此理想簡併與節線重連直接泛化為所有真實自由方板）：",
             "charStart": 2789,
-            "charEnd": 2874,
-            "contentHash": "bd11b4c113867e2e4be072029668e50896df31e7f8dcf6903068f072d3363e44",
+            "charEnd": 2957,
+            "contentHash": "e390c7fdda2f43769334eec45a7f0dd509cc27124a6e2ca1f83117088309b6a2",
             "contextNote": "二、簡併模態疊加與 Ritz 變分法的歷史突破 · 第 2 段"
           },
           {
@@ -20289,8 +20301,8 @@
             "sectionTitle": "二、簡併模態疊加與 Ritz 變分法的歷史突破",
             "paragraphIndex": 3,
             "exactQuote": "其中非負整數 $(m, n)$ 決定沿 $x$、$y$ 方向的空間波數。",
-            "charStart": 2962,
-            "charEnd": 2998,
+            "charStart": 3128,
+            "charEnd": 3164,
             "contentHash": "7a60d48de67732a126d3e12055ae4997128507b537c7e3079f80f864ccdd26a4",
             "contextNote": "二、簡併模態疊加與 Ritz 變分法的歷史突破 · 第 4 段"
           },
@@ -20301,8 +20313,8 @@
             "sectionTitle": "二、簡併模態疊加與 Ritz 變分法的歷史突破",
             "paragraphIndex": 3,
             "exactQuote": "因為正方形具備 $90^\\circ$ 旋轉對稱性，當 $m \\neq n$ 時，$(m, n)$ 與 $(n, m)$ 兩個模態擁有完全相同的特徵頻率（$f_{m,n} \\propto m^2 + n^2$），稱為**簡併模態（Degenerate Modes）**！",
-            "charStart": 2999,
-            "charEnd": 3133,
+            "charStart": 3165,
+            "charEnd": 3299,
             "contentHash": "77c167c775dd9e6fd4f234f341b2441ffb9eeab5f08cc117b36b2b7affd0c780",
             "contextNote": "二、簡併模態疊加與 Ritz 變分法的歷史突破 · 第 4 段"
           },
@@ -20313,8 +20325,8 @@
             "sectionTitle": "二、簡併模態疊加與 Ritz 變分法的歷史突破",
             "paragraphIndex": 4,
             "exactQuote": "只要兩者以不同的權重角 $\\alpha$ 疊加：\n- 當 $\\alpha = 0^\\circ$ 或 $90^\\circ$ 時，節線只是橫平豎直的棋盤格線；\n- 當 $\\alpha = 45^\\circ$（對稱疊加 $\\cos(m\\pi x/L)\\cos(n\\pi y/L) + \\cos(n\\pi x/L)\\cos(m\\pi y/L) = 0$）或 $\\alpha = -45^\\circ$（反對稱疊加）時，原本正交的直線節線會在交點處「避開重連」，瞬間誕生出優雅的封閉花瓣、星形與雙曲線圖騰！",
-            "charStart": 3306,
-            "charEnd": 3553,
+            "charStart": 3472,
+            "charEnd": 3719,
             "contentHash": "fecd51936492d5ef09eb650a056fd21829f0aa1727cc8f3f1cd4470e0c4b8869",
             "contextNote": "二、簡併模態疊加與 Ritz 變分法的歷史突破 · 第 5 段"
           },
@@ -20325,8 +20337,8 @@
             "sectionTitle": "二、簡併模態疊加與 Ritz 變分法的歷史突破",
             "paragraphIndex": 5,
             "exactQuote": "沙粒聚集的力學機制同樣清澈：在振幅較大的波腹，板面最大垂直加速度 $a_{\\max} = \\omega^2 |u(x,y)|$ 遠超重力加速度 $g$，細沙被反覆向上拋飛並隨機水平彈跳；一旦落到 $|u(x,y)| \\approx 0$ 的**節線**上，垂直加速度歸零，沙粒便停止跳動並迅速堆積成清晰的白色幾何線條。",
-            "charStart": 3803,
-            "charEnd": 3962,
+            "charStart": 3969,
+            "charEnd": 4128,
             "contentHash": "f0c961ec0aaa7003b81148b125adf4a20315f1afe0a11c2477311fc87ae1b648",
             "contextNote": "二、簡併模態疊加與 Ritz 變分法的歷史突破 · 第 6 段"
           }
@@ -20342,7 +20354,7 @@
         "level": 2,
         "paragraphs": [
           "下方模擬器以二維理想化方板駐波基底 $u_{m,n}(x, y; \\alpha)$ 即時計算整張板面的位移場與節線分佈（為便於直觀展示對稱破缺與節線重連，採理想餘弦基底示意，非完整自由邊界 Ritz 級數精確解）：",
-          "1. **從棋盤到星芒**：在預設 $(m, n) = (3, 5)$ 下，把「簡併疊加角 $\\alpha$」從 $0^\\circ$ 拖動到 $45^\\circ$（對稱）與 $-45^\\circ$（反對稱），親眼見證純粹的橫豎網格如何在交點處斷開重連，蛻變為對稱花瓣與星形節線。\n2. **切換高階模態**：調高 $m$ 或 $n$，觀察相對頻率指標 $m^2 + n^2$ 隨波數平方急劇攀升，同時節線密度大幅增加。\n3. **調整節線顯示寬度**：滑動「沙粒停駐閾值」參數，模擬驅動振幅強弱如何改變白色沙帶的粗細（驅動越強、只有更嚴格貼近 $u = 0$ 的極細窄帶能留住沙粒）。",
+          "1. **從預設對稱星芒回看純棋盤格**：模擬器預設為 $(m, n) = (3, 5)$、**$\\alpha = 45^\\circ$**（對稱星芒）。若要從純橫豎網格開始對照，請先點擊「純棋盤格 ($\\alpha = 0^\\circ$)」或將滑桿拉至 $0^\\circ$，再逐步拖動「簡併疊加角 $\\alpha$」至 $45^\\circ$（對稱）與 $-45^\\circ$（反對稱），觀察正交網格如何在交點處斷開重連，蛻變為星形與花瓣節線。\n2. **切換高階模態**：調高 $m$ 或 $n$，觀察相對頻率指標 $m^2 + n^2$ 隨波數平方急劇攀升，同時節線密度大幅增加。\n3. **調整節線顯示寬度**：滑動「沙粒停駐閾值」參數，模擬驅動振幅強弱如何改變白色沙帶的粗細（驅動越強、只有更嚴格貼近 $u = 0$ 的極細窄帶能留住沙粒）。",
           "<InteractiveExperiment id=\"ChladniPlateSimulator\" />"
         ],
         "sentences": [
@@ -20353,21 +20365,33 @@
             "sectionTitle": "三、動手驗證：切換 $(m, n)$ 模態與簡併疊加角 $\\alpha$",
             "paragraphIndex": 0,
             "exactQuote": "下方模擬器以二維理想化方板駐波基底 $u_{m,n}(x, y; \\alpha)$ 即時計算整張板面的位移場與節線分佈（為便於直觀展示對稱破缺與節線重連，採理想餘弦基底示意，非完整自由邊界 Ritz 級數精確解）：",
-            "charStart": 4124,
-            "charEnd": 4231,
+            "charStart": 4290,
+            "charEnd": 4397,
             "contentHash": "e3a9dfd0679da969f959dd4b04ec56c153a28fe538f5129044bdcaa1303f0c0f",
             "contextNote": "三、動手驗證：切換 $(m, n)$ 模態與簡併疊加角 $\\alpha$ · 第 1 段"
           },
           {
-            "sentenceId": "sent-76e7b63c",
+            "sentenceId": "sent-2cd32de5",
             "articleId": "art-chladni-vibrating-plate-modes",
             "sectionId": "sec-3-55f647",
             "sectionTitle": "三、動手驗證：切換 $(m, n)$ 模態與簡併疊加角 $\\alpha$",
             "paragraphIndex": 1,
-            "exactQuote": "1. **從棋盤到星芒**：在預設 $(m, n) = (3, 5)$ 下，把「簡併疊加角 $\\alpha$」從 $0^\\circ$ 拖動到 $45^\\circ$（對稱）與 $-45^\\circ$（反對稱），親眼見證純粹的橫豎網格如何在交點處斷開重連，蛻變為對稱花瓣與星形節線。",
-            "charStart": 4341,
-            "charEnd": 4480,
-            "contentHash": "76e7b63cdbc7f6f411519fee2b693f16265880984ad74e1171d3e14bf0d06ea6",
+            "exactQuote": "1. **從預設對稱星芒回看純棋盤格**：模擬器預設為 $(m, n) = (3, 5)$、**$\\alpha = 45^\\circ$**（對稱星芒）。",
+            "charStart": 4507,
+            "charEnd": 4583,
+            "contentHash": "2cd32de5451afbf4aab83dab69523a30fae72bf20fd01a4be047dd6cb3e9d148",
+            "contextNote": "三、動手驗證：切換 $(m, n)$ 模態與簡併疊加角 $\\alpha$ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-6399493c",
+            "articleId": "art-chladni-vibrating-plate-modes",
+            "sectionId": "sec-3-55f647",
+            "sectionTitle": "三、動手驗證：切換 $(m, n)$ 模態與簡併疊加角 $\\alpha$",
+            "paragraphIndex": 1,
+            "exactQuote": "若要從純橫豎網格開始對照，請先點擊「純棋盤格 ($\\alpha = 0^\\circ$)」或將滑桿拉至 $0^\\circ$，再逐步拖動「簡併疊加角 $\\alpha$」至 $45^\\circ$（對稱）與 $-45^\\circ$（反對稱），觀察正交網格如何在交點處斷開重連，蛻變為星形與花瓣節線。",
+            "charStart": 4584,
+            "charEnd": 4729,
+            "contentHash": "6399493c23f42cc06a1a4583a499fd93fa3014e5f50b44c227caba5febd95d91",
             "contextNote": "三、動手驗證：切換 $(m, n)$ 模態與簡併疊加角 $\\alpha$ · 第 2 段"
           },
           {
@@ -20377,8 +20401,8 @@
             "sectionTitle": "三、動手驗證：切換 $(m, n)$ 模態與簡併疊加角 $\\alpha$",
             "paragraphIndex": 1,
             "exactQuote": "2. **切換高階模態**：調高 $m$ 或 $n$，觀察相對頻率指標 $m^2 + n^2$ 隨波數平方急劇攀升，同時節線密度大幅增加。",
-            "charStart": 4481,
-            "charEnd": 4550,
+            "charStart": 4730,
+            "charEnd": 4799,
             "contentHash": "df17f215e74d0daf34ef6600ec2f1415b20e7d3c5f37eaf33d7d1fed58e8c140",
             "contextNote": "三、動手驗證：切換 $(m, n)$ 模態與簡併疊加角 $\\alpha$ · 第 2 段"
           },
@@ -20389,8 +20413,8 @@
             "sectionTitle": "三、動手驗證：切換 $(m, n)$ 模態與簡併疊加角 $\\alpha$",
             "paragraphIndex": 1,
             "exactQuote": "3. **調整節線顯示寬度**：滑動「沙粒停駐閾值」參數，模擬驅動振幅強弱如何改變白色沙帶的粗細（驅動越強、只有更嚴格貼近 $u = 0$ 的極細窄帶能留住沙粒）。",
-            "charStart": 4551,
-            "charEnd": 4633,
+            "charStart": 4800,
+            "charEnd": 4882,
             "contentHash": "fe9113962abc5981c2f0cd4a29e6213f669df8ce8cd4cf61e6b2ee7540fc54e2",
             "contextNote": "三、動手驗證：切換 $(m, n)$ 模態與簡併疊加角 $\\alpha$ · 第 2 段"
           }
@@ -20414,8 +20438,8 @@
             "sectionTitle": "四、從樂器共鳴板到微機電諧振器",
             "paragraphIndex": 0,
             "exactQuote": "克拉德尼圖形絕不只是物理課堂上的視覺魔術。",
-            "charStart": 4928,
-            "charEnd": 4949,
+            "charStart": 5259,
+            "charEnd": 5280,
             "contentHash": "3db9442ddc6cbaf4eb6fa22a90b7f1b3f47823ca4d3286bae093125bae6fbd3d",
             "contextNote": "四、從樂器共鳴板到微機電諧振器 · 第 1 段"
           },
@@ -20426,8 +20450,8 @@
             "sectionTitle": "四、從樂器共鳴板到微機電諧振器",
             "paragraphIndex": 0,
             "exactQuote": "小提琴與吉他製琴師至今仍利用克拉德尼模態測試（Tap Tuning 與 Chladni Patterns）微調雲杉面板的局部厚度，讓關鍵低階彎曲模態避開不良狼音並均勻輻射聲能。",
-            "charStart": 4950,
-            "charEnd": 5038,
+            "charStart": 5281,
+            "charEnd": 5369,
             "contentHash": "10925d5933b989ae31572e194be4475c715eb0d85530b0671173453aa4018f15",
             "contextNote": "四、從樂器共鳴板到微機電諧振器 · 第 1 段"
           },
@@ -20438,8 +20462,8 @@
             "sectionTitle": "四、從樂器共鳴板到微機電諧振器",
             "paragraphIndex": 0,
             "exactQuote": "在現代工程中，Ritz 當年為了算清楚一塊正方形銅板而發明的變分法，更演化成整個計算力學的基石——**有限元素法（Finite Element Method, FEM）**，廣泛用於設計飛機機翼抗顫振結構與手機內部的微機電（MEMS）頻率濾波器。",
-            "charStart": 5039,
-            "charEnd": 5162,
+            "charStart": 5370,
+            "charEnd": 5493,
             "contentHash": "0193cced1b72ac289b7032ccee4ee7d8d26c5b854ba56acd36df40dc260d29a4",
             "contextNote": "四、從樂器共鳴板到微機電諧振器 · 第 1 段"
           },
@@ -20450,8 +20474,8 @@
             "sectionTitle": "四、從樂器共鳴板到微機電諧振器",
             "paragraphIndex": 1,
             "exactQuote": "需要注意的是，若在空氣中以極高頻率驅動極輕微粒（如石松孢子），空氣邊界層產生的**聲流（Acoustic Streaming）**反而會把超輕微粒推向波腹而非節線——這也是法拉第在 1831 年透過抽真空實驗才揭開的經典流體力學細節。",
-            "charStart": 5397,
-            "charEnd": 5514,
+            "charStart": 5728,
+            "charEnd": 5845,
             "contentHash": "42a7e4a31a997a99efeb7881649ee12187629efa00db4b70609ea438cf5d124b",
             "contextNote": "四、從樂器共鳴板到微機電諧振器 · 第 2 段"
           }
@@ -20460,8 +20484,8 @@
         "interactiveComponentId": null
       }
     ],
-    "totalWordCount": 3092,
-    "lastIndexedAt": "2026-12-06T01:05:33.138Z"
+    "totalWordCount": 3252,
+    "lastIndexedAt": "2026-12-06T03:45:38.311Z"
   },
   {
     "id": "art-circadian-feedback-oscillator",
@@ -20996,7 +21020,7 @@
       }
     ],
     "totalWordCount": 3671,
-    "lastIndexedAt": "2026-12-06T01:05:33.139Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.314Z"
   },
   {
     "id": "art-clausius-clapeyron-phase-boiling",
@@ -21010,7 +21034,7 @@
     "formatBadgeText": "物理化學與熱力學",
     "title": "為何在玉山主峰煮不熟泡麵？克勞修斯－克拉佩龍方程與相邊界的指數定律",
     "subtitle": "從化學勢平衡推導 dP/dT = ΔH / (TΔV)，定量計算海拔氣壓如何壓低水的沸點、快鍋如何反向推升沸點，並對照冰水異常負斜率熔化線",
-    "summary": "我們從小背誦「水在 100°C 沸騰」，但這句話只在海平面標準大氣壓（101.325 kPa）下成立。在海拔 3,952 公尺的玉山主峰，水大約 87°C 就劇烈沸騰；而在 8,849 公尺的聖母峰頂，滾水的溫度更跌破 70°C，連雞蛋蛋白都難以完全凝固。支配液相與氣相平衡邊界斜率的熱力學核心，正是十九世紀由 Émile Clapeyron（1834）與 Rudolf Clausius（1850）建立的克勞修斯－克拉佩龍方程。本文從兩相化學勢相等 μ_L(T, P) = μ_V(T, P) 出發，推導精確的克拉佩龍方程與氣液近似的指數蒸氣壓公式，並對照 Wagner & Pruß（2002）的 IAPWS-95 國際水蒸氣標準，解析為何高山降壓、快鍋增壓與滑冰熔點異常都收斂在同一條相邊界微積分裡。",
+    "summary": "我們從小背誦「水在 100°C 沸騰」，但這句話只在海平面標準大氣壓（101.325 kPa）下成立。以定值汽化焓克勞修斯－克拉佩龍公式搭配國際標準大氣（ISA）氣壓估算，在海拔 3,952 公尺的玉山主峰，水約在 86.5°C 沸騰；在 8,849 公尺的聖母峰頂更降至約 69.4°C，而在海平面加表壓 80 kPa 的壓力鍋內則可升至約 117.3°C。支配液相與氣相平衡邊界斜率的熱力學核心，正是十九世紀由 Émile Clapeyron（1834）與 Rudolf Clausius（1850）建立的克勞修斯－克拉佩龍方程。本文從兩相化學勢相等 μ_L(T, P) = μ_V(T, P) 出發，推導精確的克拉佩龍方程與氣液近似的指數蒸氣壓公式，並對照 Wagner & Pruß（2002）的 IAPWS-95 國際水蒸氣標準，解析高山降壓、快鍋增壓與冰水負斜率熔化線的相邊界物理。",
     "topicIds": [
       "topic-thermodynamics-statmech",
       "topic-climate-earth"
@@ -21027,7 +21051,7 @@
     "interactiveComponent": "ClausiusClapeyronSimulator",
     "interactiveType": "phase_boundary_boiling",
     "estimatedReadTimeMinutes": 13,
-    "leadParagraph": "如果你背著爐具登上台灣最高的玉山主峰（海拔 3,952 公尺），燒開一壺水準備泡麵，水明明已經翻滾冒泡，吃進嘴裡的麵條卻總帶著一絲生硬；若再往上爬到聖母峰頂，沸騰的開水甚至只有約 69°C，泡出來的茶都稱不上滾燙。為什麼火開得再大，沸水的溫度就是上不去？反過來說，家裡廚房的壓力鍋只是把鍋蓋扣緊，就能讓水溫輕鬆突破 120°C 把牛筋燉爛。這背後沒有魔法，只有一條決定所有純物質「液氣分界線」斜率的熱力學方程。",
+    "leadParagraph": "如果你背著爐具登上台灣最高的玉山主峰（海拔 3,952 公尺），燒開一壺水準備泡麵，水明明已經翻滾冒泡（依定值汽化焓近似約 86.5°C），吃進嘴裡的麵條卻總帶著一絲生硬；若再往上爬到聖母峰頂，沸騰的開水更只剩約 69.4°C，泡出來的茶都稱不上滾燙。為什麼火開得再大，沸水的溫度就是上不去？反過來說，家裡廚房的壓力鍋只是把鍋蓋扣緊、多加 80 kPa 表壓，就能讓水溫攀升至約 117.3°C 把牛筋燉爛。這背後沒有魔法，只有一條決定所有純物質「液氣分界線」斜率的熱力學方程。",
     "quoteLead": "沸騰不是液體達到某個固定溫度的儀式，而是液體內部的飽和蒸氣壓終於追平外界大氣壓、讓氣泡得以在液體深處穩定長大的壓力平衡點。",
     "authors": [
       {
@@ -21047,7 +21071,7 @@
         "doi": "10.1063/1.1461829"
       }
     ],
-    "contentHash": "5124dfa406787f3ccd053dbba02ec2eff530466da44345d919b5125e4280ba15",
+    "contentHash": "72d500f403e0e12e7b7e9d01b8901e95cc2665fd9490a48afba5efc7dcda597f",
     "sections": [
       {
         "id": "sec-1-ac1273",
@@ -21162,7 +21186,8 @@
           "$$P_{\\text{sat}}(T) = P_{\\text{ref}} \\exp\\!\\left[ -\\frac{\\Delta H_{\\text{vap}}}{R} \\left(\\frac{1}{T} - \\frac{1}{T_{\\text{ref}}}\\right) \\right]$$",
           "把上式對溫度 $T$ 反解，就能直接算出任意外壓 $P$ 下的沸點溫度 $T_b(P)$：",
           "$$T_b(P) = \\left[ \\frac{1}{T_{\\text{ref}}} - \\frac{R}{\\Delta H_{\\text{vap}}} \\ln\\!\\left(\\frac{P}{P_{\\text{ref}}}\\right) \\right]^{-1}$$",
-          "這條指數公式的數字威力令人驚嘆：\n- 在**玉山主峰**（海拔 $3{,}952\\,\\text{m}$，標準大氣壓約 $62.0\\,\\text{kPa}$），代入上式得水沸點約 **$86.8^\\circ\\text{C}$**（與 IAPWS-95 精確值約 $86.7^\\circ\\text{C}$ 高度吻合）。\n- 在**聖母峰頂**（海拔 $8{,}849\\,\\text{m}$，標準大氣壓約 $31.4\\,\\text{kPa}$），水沸點驟降至約 **$70.2^\\circ\\text{C}$**。\n- 在**家用壓力鍋**（表壓 $+80\\,\\text{kPa}$，總壓約 $181.3\\,\\text{kPa}$），水沸點躍升至約 **$117.6^\\circ\\text{C}$**——根據阿瑞尼斯化學反應速率定律，溫度每升高 $10^\\circ\\text{C}$ 蛋白質與膠原水解速率約增快 $2$ 倍，這就是快鍋能大幅縮短燉煮時間的熱力學秘密。"
+          "這條定值 $\\Delta H_{\\text{vap}}$ 指數公式搭配國際標準大氣（ISA）對流層氣壓模型，與下方模擬器給出完全一致的估算：\n- 在**玉山主峰**（海拔 $3{,}952\\,\\text{m}$，ISA 氣壓約 $62.0\\,\\text{kPa}$），水沸點約 **$86.5^\\circ\\text{C}$**。\n- 在**聖母峰頂**（海拔 $8{,}849\\,\\text{m}$，ISA 氣壓約 $31.4\\,\\text{kPa}$），水沸點驟降至約 **$69.4^\\circ\\text{C}$**。\n- 在**海平面家用壓力鍋**（表壓 $+80\\,\\text{kPa}$，總壓約 $181.3\\,\\text{kPa}$），水沸點躍升至約 **$117.3^\\circ\\text{C}$**——依阿瑞尼斯化學動力學，較高溫度會依各反應之活化能顯著加速蛋白質變性與膠原水解（不同反應的加速倍率各異，並非固定常數），這就是快鍋能縮短燉煮時間的熱力學關鍵。",
+          "若改採精確多參數狀態方程（IAPWS-95 飽和線補遺，[IAPWS Supp-sat](https://iapws.org/technical-guidance/release/Supp-sat)）計算，由於真實 $\\Delta H_{\\text{vap}}(T)$ 隨溫度變化，在低壓高海拔處會與定值 $\\Delta H_{\\text{vap}}$ 近似出現約 $0.5\\text{–}1^\\circ\\text{C}$ 的模型差異。"
         ],
         "sentences": [
           {
@@ -21214,40 +21239,52 @@
             "contextNote": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程 · 第 5 段"
           },
           {
-            "sentenceId": "sent-1cf89f4b",
+            "sentenceId": "sent-25bd0f6b",
             "articleId": "art-clausius-clapeyron-phase-boiling",
             "sectionId": "sec-2-c24893",
             "sectionTitle": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程",
             "paragraphIndex": 6,
-            "exactQuote": "這條指數公式的數字威力令人驚嘆：\n- 在**玉山主峰**（海拔 $3{,}952\\,\\text{m}$，標準大氣壓約 $62.0\\,\\text{kPa}$），代入上式得水沸點約 **$86.8^\\circ\\text{C}$**（與 IAPWS-95 精確值約 $86.7^\\circ\\text{C}$ 高度吻合）。",
+            "exactQuote": "這條定值 $\\Delta H_{\\text{vap}}$ 指數公式搭配國際標準大氣（ISA）對流層氣壓模型，與下方模擬器給出完全一致的估算：\n- 在**玉山主峰**（海拔 $3{,}952\\,\\text{m}$，ISA 氣壓約 $62.0\\,\\text{kPa}$），水沸點約 **$86.5^\\circ\\text{C}$**。",
             "charStart": 3123,
-            "charEnd": 3280,
-            "contentHash": "1cf89f4b0bc1473c70e0ebb366d4c25e0dd7e35e6874e9678ed8413512f29420",
+            "charEnd": 3287,
+            "contentHash": "25bd0f6bba3f59f4d0ffe659922615f32208e6c497412e58aaba683edd7ad8c3",
             "contextNote": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程 · 第 7 段"
           },
           {
-            "sentenceId": "sent-80b6b429",
+            "sentenceId": "sent-0e92e0ce",
             "articleId": "art-clausius-clapeyron-phase-boiling",
             "sectionId": "sec-2-c24893",
             "sectionTitle": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程",
             "paragraphIndex": 6,
-            "exactQuote": "- 在**聖母峰頂**（海拔 $8{,}849\\,\\text{m}$，標準大氣壓約 $31.4\\,\\text{kPa}$），水沸點驟降至約 **$70.2^\\circ\\text{C}$**。",
-            "charStart": 3281,
-            "charEnd": 3376,
-            "contentHash": "80b6b4295a8352989547cc80da48c13179459dd224aa2ad07e4304c3ebb7d994",
+            "exactQuote": "- 在**聖母峰頂**（海拔 $8{,}849\\,\\text{m}$，ISA 氣壓約 $31.4\\,\\text{kPa}$），水沸點驟降至約 **$69.4^\\circ\\text{C}$**。",
+            "charStart": 3288,
+            "charEnd": 3384,
+            "contentHash": "0e92e0ce2db168c199420553d2c798f62366f0c8099e1c07149b501fbcfad71d",
             "contextNote": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程 · 第 7 段"
           },
           {
-            "sentenceId": "sent-039ba8cf",
+            "sentenceId": "sent-46c48b94",
             "articleId": "art-clausius-clapeyron-phase-boiling",
             "sectionId": "sec-2-c24893",
             "sectionTitle": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程",
             "paragraphIndex": 6,
-            "exactQuote": "- 在**家用壓力鍋**（表壓 $+80\\,\\text{kPa}$，總壓約 $181.3\\,\\text{kPa}$），水沸點躍升至約 **$117.6^\\circ\\text{C}$**——根據阿瑞尼斯化學反應速率定律，溫度每升高 $10^\\circ\\text{C}$ 蛋白質與膠原水解速率約增快 $2$ 倍，這就是快鍋能大幅縮短燉煮時間的熱力學秘密。",
-            "charStart": 3377,
-            "charEnd": 3552,
-            "contentHash": "039ba8cf2b3a4fac2444f8abb0b22be39dc9d89e6707bc185ef0e66cfda8f4d0",
+            "exactQuote": "- 在**海平面家用壓力鍋**（表壓 $+80\\,\\text{kPa}$，總壓約 $181.3\\,\\text{kPa}$），水沸點躍升至約 **$117.3^\\circ\\text{C}$**——依阿瑞尼斯化學動力學，較高溫度會依各反應之活化能顯著加速蛋白質變性與膠原水解（不同反應的加速倍率各異，並非固定常數），這就是快鍋能縮短燉煮時間的熱力學關鍵。",
+            "charStart": 3385,
+            "charEnd": 3560,
+            "contentHash": "46c48b946569aa5b4161844d680e78a318bbcba1bb01de7b79888f88df224fbd",
             "contextNote": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程 · 第 7 段"
+          },
+          {
+            "sentenceId": "sent-aabd6629",
+            "articleId": "art-clausius-clapeyron-phase-boiling",
+            "sectionId": "sec-2-c24893",
+            "sectionTitle": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程",
+            "paragraphIndex": 7,
+            "exactQuote": "若改採精確多參數狀態方程（IAPWS-95 飽和線補遺，[IAPWS Supp-sat](https://iapws.org/technical-guidance/release/Supp-sat)）計算，由於真實 $\\Delta H_{\\text{vap}}(T)$ 隨溫度變化，在低壓高海拔處會與定值 $\\Delta H_{\\text{vap}}$ 近似出現約 $0.5\\text{–}1^\\circ\\text{C}$ 的模型差異。",
+            "charStart": 4000,
+            "charEnd": 4218,
+            "contentHash": "aabd6629a1a26737aac099338c94084b0a3f00b545f13204a8fb9b0edd6553c5",
+            "contextNote": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程 · 第 8 段"
           }
         ],
         "formulas": [
@@ -21274,8 +21311,8 @@
             "sectionTitle": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線",
             "paragraphIndex": 0,
             "exactQuote": "下方模擬器以定值 $\\Delta H_{\\text{vap}}$ 克勞修斯－克拉佩龍解析式繪製水、乙醇與液態氮的飽和蒸氣壓曲線 $P_{\\text{sat}}(T)$（並以國際標準大氣 ISA 對流層氣壓公式換算海拔 $0\\text{–}9{,}000\\,\\text{m}$ 對應大氣壓）：",
-            "charStart": 3984,
-            "charEnd": 4129,
+            "charStart": 4439,
+            "charEnd": 4584,
             "contentHash": "7fb8b55faa4eb2be52b8c72032371e6924ceb89de9210db4b9e8d248b4535891",
             "contextNote": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線 · 第 1 段"
           },
@@ -21286,8 +21323,8 @@
             "sectionTitle": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線",
             "paragraphIndex": 1,
             "exactQuote": "1. **從海平面登上聖母峰**：在「水（$\\text{H}_2\\text{O}$）」模式下，向右拖動「海拔高度」滑桿或點擊「玉山主峰」「聖母峰頂」預設按鈕，觀察環境壓力水平線下移如何讓交點向左滑動、直接壓低沸點溫度。",
-            "charStart": 4277,
-            "charEnd": 4386,
+            "charStart": 4732,
+            "charEnd": 4841,
             "contentHash": "dab43ec95075999e0dc348334b7d39e60d3214855415938de5a212b2b4dbb187",
             "contextNote": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線 · 第 2 段"
           },
@@ -21298,8 +21335,8 @@
             "sectionTitle": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線",
             "paragraphIndex": 1,
             "exactQuote": "2. **切換壓力鍋加壓**：調整「額外加壓（快鍋表壓）」滑桿至 $+80\\,\\text{kPa}$，觀察交點沿指數曲線向右上方攀升，突破 $115^\\circ\\text{C}$。",
-            "charStart": 4387,
-            "charEnd": 4477,
+            "charStart": 4842,
+            "charEnd": 4932,
             "contentHash": "6dfb28d7522e50b7abad7951973221a368ed0e47d0f4ddfbebcdcaa4a93f91b0",
             "contextNote": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線 · 第 2 段"
           },
@@ -21310,8 +21347,8 @@
             "sectionTitle": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線",
             "paragraphIndex": 1,
             "exactQuote": "3. **比較不同物質的汽化焓**：切換至「乙醇（$\\Delta H_{\\text{vap}} \\approx 38.56\\,\\text{kJ/mol}$）」或「液態氮（$\\Delta H_{\\text{vap}} \\approx 5.57\\,\\text{kJ/mol}$）」，對照汽化焓越小的物質其 $P$–$T$ 曲線對溫度越敏感的物理直覺。",
-            "charStart": 4478,
-            "charEnd": 4651,
+            "charStart": 4933,
+            "charEnd": 5106,
             "contentHash": "ef4065cccdee8feccaf60841941bfda9844feb86b96b9c2201ba0c8ab5516078",
             "contextNote": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線 · 第 2 段"
           }
@@ -21335,8 +21372,8 @@
             "sectionTitle": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準",
             "paragraphIndex": 0,
             "exactQuote": "克勞修斯－克拉佩龍積分式簡潔優雅，但工程與地球科學應用必須清楚它的兩項核心簡化邊界：\n1. **$\\Delta H_{\\text{vap}}(T)$ 其實隨溫度下降**：水在 $0^\\circ\\text{C}$ 時莫耳汽化焓約 $45.05\\,\\text{kJ/mol}$，在 $100^\\circ\\text{C}$ 降至 $40.65\\,\\text{kJ/mol}$，到了臨界點 $373.95^\\circ\\text{C}$ 更會徹底歸零（液氣兩相變得無法區分）。",
-            "charStart": 5028,
-            "charEnd": 5261,
+            "charStart": 5483,
+            "charEnd": 5716,
             "contentHash": "73499e0961fecbd0c4394bf2bef8be887f69eb5713fddeb4239ef46595e80373",
             "contextNote": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準 · 第 1 段"
           },
@@ -21347,8 +21384,8 @@
             "sectionTitle": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準",
             "paragraphIndex": 0,
             "exactQuote": "因此在遠離參考沸點 $T_{\\text{ref}}$ 的大溫差區間，定值 $\\Delta H_{\\text{vap}}$ 近似會逐漸累積誤差。",
-            "charStart": 5262,
-            "charEnd": 5333,
+            "charStart": 5717,
+            "charEnd": 5788,
             "contentHash": "fb4887318b5b8129f5daf023b35fee6b5edd1d8d985c8cdfd701f76f7b729092",
             "contextNote": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準 · 第 1 段"
           },
@@ -21359,8 +21396,8 @@
             "sectionTitle": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準",
             "paragraphIndex": 0,
             "exactQuote": "2. **高壓非理想氣體效應**：當壓力升高至數十個大氣壓以上，水蒸氣分子間交互作用顯著、壓縮因子 $Z \\neq 1$，且液相體積 $V_{m,L}$ 不再可忽略。",
-            "charStart": 5334,
-            "charEnd": 5417,
+            "charStart": 5789,
+            "charEnd": 5872,
             "contentHash": "1706d118272ebdd64f8f4b1c13c7d8bb1a55b9f25ae0d53da088d6525e751f91",
             "contextNote": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準 · 第 1 段"
           },
@@ -21371,8 +21408,8 @@
             "sectionTitle": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準",
             "paragraphIndex": 0,
             "exactQuote": "此時發電廠渦輪機與行星大氣模擬必須改用基於亥姆霍茲自由能的多參數狀態方程——例如 Wolfgang Wagner 與 Andreas Pruß（2002）發表的 **IAPWS-95 國際標準**，在整個液－氣共存區提供極高精度的熱力學基準值。",
-            "charStart": 5418,
-            "charEnd": 5540,
+            "charStart": 5873,
+            "charEnd": 5995,
             "contentHash": "1d66dd45c698a2d185f1db6aba4d7e51b81399d601b22ad84bc80ccfb41266f2",
             "contextNote": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準 · 第 1 段"
           },
@@ -21383,8 +21420,8 @@
             "sectionTitle": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準",
             "paragraphIndex": 1,
             "exactQuote": "在大氣科學中，克勞修斯－克拉佩龍方程更支配著全球暖化的核心水循環法則：地表氣溫每上升 $1\\,\\text{K}$，大氣飽和水氣壓約增加 **$6.5\\%\\text{–}7\\%$**，這正是極端強降雨隨暖化顯著加劇的底層熱力學引擎。",
-            "charStart": 6053,
-            "charEnd": 6168,
+            "charStart": 6508,
+            "charEnd": 6623,
             "contentHash": "85c82a01087a7658d461b8aea90a1ae861793e7771f4dd7c51c3dab8c992ad93",
             "contextNote": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準 · 第 2 段"
           }
@@ -21393,8 +21430,8 @@
         "interactiveComponentId": null
       }
     ],
-    "totalWordCount": 3534,
-    "lastIndexedAt": "2026-12-06T01:05:33.140Z"
+    "totalWordCount": 3753,
+    "lastIndexedAt": "2026-12-06T03:45:38.316Z"
   },
   {
     "id": "art-compressed-sensing-l1",
@@ -22321,7 +22358,7 @@
       }
     ],
     "totalWordCount": 6694,
-    "lastIndexedAt": "2026-12-06T01:05:33.142Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.318Z"
   },
   {
     "id": "art-coriolis-geostrophic",
@@ -22994,7 +23031,7 @@
       }
     ],
     "totalWordCount": 3371,
-    "lastIndexedAt": "2026-12-06T01:05:33.147Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.321Z"
   },
   {
     "id": "art-crispr-prime-editing",
@@ -24104,7 +24141,7 @@
       }
     ],
     "totalWordCount": 5882,
-    "lastIndexedAt": "2026-12-06T01:05:33.151Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.322Z"
   },
   {
     "id": "art-desi-bao-dark-energy",
@@ -24726,7 +24763,7 @@
       }
     ],
     "totalWordCount": 4769,
-    "lastIndexedAt": "2026-12-06T01:05:33.155Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.324Z"
   },
   {
     "id": "art-donnan-osmosis",
@@ -25382,7 +25419,7 @@
       }
     ],
     "totalWordCount": 4846,
-    "lastIndexedAt": "2026-12-06T01:05:33.157Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.326Z"
   },
   {
     "id": "art-drosophila-connectome-flywire",
@@ -26026,7 +26063,7 @@
       }
     ],
     "totalWordCount": 4740,
-    "lastIndexedAt": "2026-12-06T01:05:33.160Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.328Z"
   },
   {
     "id": "art-earth-inner-core-backtracking",
@@ -26898,7 +26935,7 @@
       }
     ],
     "totalWordCount": 6116,
-    "lastIndexedAt": "2026-12-06T01:05:33.163Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.331Z"
   },
   {
     "id": "art-entorhinal-grid-cells",
@@ -27406,7 +27443,7 @@
       }
     ],
     "totalWordCount": 2970,
-    "lastIndexedAt": "2026-12-06T01:05:33.167Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.334Z"
   },
   {
     "id": "art-eht-polarization-magnetic-fields",
@@ -28205,7 +28242,7 @@
       }
     ],
     "totalWordCount": 4301,
-    "lastIndexedAt": "2026-12-06T01:05:33.169Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.338Z"
   },
   {
     "id": "art-faraday-parametric-waves",
@@ -28895,7 +28932,7 @@
       }
     ],
     "totalWordCount": 4638,
-    "lastIndexedAt": "2026-12-06T01:05:33.171Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.340Z"
   },
   {
     "id": "art-feynman-path-integral",
@@ -29493,7 +29530,7 @@
       }
     ],
     "totalWordCount": 4351,
-    "lastIndexedAt": "2026-12-06T01:05:33.174Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.343Z"
   },
   {
     "id": "art-fput-recurrence",
@@ -30094,7 +30131,7 @@
       }
     ],
     "totalWordCount": 4128,
-    "lastIndexedAt": "2026-12-06T01:05:33.177Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.344Z"
   },
   {
     "id": "art-gencast-diffusion-weather",
@@ -30754,7 +30791,7 @@
       }
     ],
     "totalWordCount": 5405,
-    "lastIndexedAt": "2026-12-06T01:05:33.180Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.349Z"
   },
   {
     "id": "art-gibbs-fourier-overshoot",
@@ -31429,7 +31466,7 @@
       }
     ],
     "totalWordCount": 4390,
-    "lastIndexedAt": "2026-12-06T01:05:33.186Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.351Z"
   },
   {
     "id": "art-glymphatic-sleep-waves",
@@ -32060,7 +32097,7 @@
       }
     ],
     "totalWordCount": 4765,
-    "lastIndexedAt": "2026-12-06T01:05:33.190Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.353Z"
   },
   {
     "id": "art-gravitational-waves-kerr",
@@ -32673,7 +32710,7 @@
       }
     ],
     "totalWordCount": 3547,
-    "lastIndexedAt": "2026-12-06T01:05:33.193Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.355Z"
   },
   {
     "id": "art-gw230529-mass-gap",
@@ -33385,7 +33422,7 @@
       }
     ],
     "totalWordCount": 5188,
-    "lastIndexedAt": "2026-12-06T01:05:33.197Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.357Z"
   },
   {
     "id": "art-hawk-dove-ess",
@@ -34386,7 +34423,7 @@
       }
     ],
     "totalWordCount": 2689,
-    "lastIndexedAt": "2026-12-06T01:05:33.201Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.359Z"
   },
   {
     "id": "art-hofstadter-butterfly",
@@ -35061,7 +35098,7 @@
       }
     ],
     "totalWordCount": 4279,
-    "lastIndexedAt": "2026-12-06T01:05:33.202Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.361Z"
   },
   {
     "id": "art-insect-flight-lev",
@@ -36161,7 +36198,7 @@
       }
     ],
     "totalWordCount": 6968,
-    "lastIndexedAt": "2026-12-06T01:05:33.205Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.363Z"
   },
   {
     "id": "art-ising-2d-criticality",
@@ -36845,7 +36882,7 @@
       }
     ],
     "totalWordCount": 4728,
-    "lastIndexedAt": "2026-12-06T01:05:33.215Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.366Z"
   },
   {
     "id": "art-jwst-cosmos-web-lensing",
@@ -37497,7 +37534,7 @@
       }
     ],
     "totalWordCount": 3591,
-    "lastIndexedAt": "2026-12-06T01:05:33.220Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.369Z"
   },
   {
     "id": "art-jwst-jades-gs-z14",
@@ -38166,7 +38203,7 @@
       }
     ],
     "totalWordCount": 5781,
-    "lastIndexedAt": "2026-12-06T01:05:33.221Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.372Z"
   },
   {
     "id": "art-karman-vortex-street",
@@ -38795,7 +38832,7 @@
       }
     ],
     "totalWordCount": 4293,
-    "lastIndexedAt": "2026-12-06T01:05:33.223Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.377Z"
   },
   {
     "id": "art-katrin-neutrino-mass",
@@ -39464,7 +39501,7 @@
       }
     ],
     "totalWordCount": 4910,
-    "lastIndexedAt": "2026-12-06T01:05:33.226Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.379Z"
   },
   {
     "id": "art-kdv-soliton",
@@ -40121,7 +40158,7 @@
       }
     ],
     "totalWordCount": 4300,
-    "lastIndexedAt": "2026-12-06T01:05:33.229Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.381Z"
   },
   {
     "id": "art-kimura-neutral-evolution",
@@ -40987,7 +41024,7 @@
       }
     ],
     "totalWordCount": 4314,
-    "lastIndexedAt": "2026-12-06T01:05:33.231Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.383Z"
   },
   {
     "id": "art-kpz-surface-growth",
@@ -41759,7 +41796,7 @@
       }
     ],
     "totalWordCount": 5510,
-    "lastIndexedAt": "2026-12-06T01:05:33.236Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.385Z"
   },
   {
     "id": "art-kuramoto-synchronization",
@@ -42482,7 +42519,7 @@
       }
     ],
     "totalWordCount": 4597,
-    "lastIndexedAt": "2026-12-06T01:05:33.238Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.387Z"
   },
   {
     "id": "art-lagrange-points-cr3bp",
@@ -43444,7 +43481,7 @@
       }
     ],
     "totalWordCount": 6839,
-    "lastIndexedAt": "2026-12-06T01:05:33.241Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.389Z"
   },
   {
     "id": "art-laser-doppler-cooling",
@@ -44099,7 +44136,7 @@
       }
     ],
     "totalWordCount": 4289,
-    "lastIndexedAt": "2026-12-06T01:05:33.244Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.391Z"
   },
   {
     "id": "art-levinthal-paradox-funnel",
@@ -44910,7 +44947,7 @@
       }
     ],
     "totalWordCount": 3540,
-    "lastIndexedAt": "2026-12-06T01:05:33.250Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.393Z"
   },
   {
     "id": "art-lotka-volterra-cycles",
@@ -46021,7 +46058,7 @@
       }
     ],
     "totalWordCount": 7093,
-    "lastIndexedAt": "2026-12-06T01:05:33.253Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.395Z"
   },
   {
     "id": "art-magic-angle-graphene",
@@ -46877,7 +46914,7 @@
       }
     ],
     "totalWordCount": 4149,
-    "lastIndexedAt": "2026-12-06T01:05:33.257Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.397Z"
   },
   {
     "id": "art-magnetic-reconnection",
@@ -47496,7 +47533,7 @@
       }
     ],
     "totalWordCount": 4044,
-    "lastIndexedAt": "2026-12-06T01:05:33.260Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.398Z"
   },
   {
     "id": "art-marangoni-tears-of-wine",
@@ -48036,7 +48073,7 @@
       }
     ],
     "totalWordCount": 4374,
-    "lastIndexedAt": "2026-12-06T01:05:33.262Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.405Z"
   },
   {
     "id": "art-marcus-inverted-region",
@@ -49317,7 +49354,7 @@
       }
     ],
     "totalWordCount": 10066,
-    "lastIndexedAt": "2026-12-06T01:05:33.265Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.407Z"
   },
   {
     "id": "art-maxwells-demon-entropy",
@@ -49953,7 +49990,7 @@
       }
     ],
     "totalWordCount": 2262,
-    "lastIndexedAt": "2026-12-06T01:05:33.269Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.410Z"
   },
   {
     "id": "art-mcmc-metropolis-hastings",
@@ -50605,7 +50642,7 @@
       }
     ],
     "totalWordCount": 4778,
-    "lastIndexedAt": "2026-12-06T01:05:33.271Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.412Z"
   },
   {
     "id": "art-cof-carbon-capture",
@@ -51269,7 +51306,7 @@
       }
     ],
     "totalWordCount": 4885,
-    "lastIndexedAt": "2026-12-06T01:05:33.274Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.414Z"
   },
   {
     "id": "art-michaelis-menten-hill",
@@ -51965,7 +52002,7 @@
       }
     ],
     "totalWordCount": 5522,
-    "lastIndexedAt": "2026-12-06T01:05:33.279Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.415Z"
   },
   {
     "id": "art-microrna-threshold-dynamics",
@@ -52583,7 +52620,7 @@
       }
     ],
     "totalWordCount": 4553,
-    "lastIndexedAt": "2026-12-06T01:05:33.282Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.418Z"
   },
   {
     "id": "art-milankovitch-ice-age-pacemaker",
@@ -53008,7 +53045,7 @@
       }
     ],
     "totalWordCount": 3202,
-    "lastIndexedAt": "2026-12-06T01:05:33.285Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.420Z"
   },
   {
     "id": "art-muon-g-2-discrepancy",
@@ -54237,7 +54274,7 @@
       }
     ],
     "totalWordCount": 8188,
-    "lastIndexedAt": "2026-12-06T01:05:33.287Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.422Z"
   },
   {
     "id": "art-neutral-atom-logical-qubits",
@@ -54807,7 +54844,7 @@
       }
     ],
     "totalWordCount": 3921,
-    "lastIndexedAt": "2026-12-06T01:05:33.293Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.425Z"
   },
   {
     "id": "art-nif-inertial-ignition",
@@ -55525,7 +55562,7 @@
       }
     ],
     "totalWordCount": 5091,
-    "lastIndexedAt": "2026-12-06T01:05:33.295Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.428Z"
   },
   {
     "id": "art-optical-tweezers-dna",
@@ -56061,7 +56098,7 @@
       }
     ],
     "totalWordCount": 3839,
-    "lastIndexedAt": "2026-12-06T01:05:33.297Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.434Z"
   },
   {
     "id": "art-orbital-resonance-tidal-heating",
@@ -56712,7 +56749,7 @@
       }
     ],
     "totalWordCount": 4020,
-    "lastIndexedAt": "2026-12-06T01:05:33.298Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.451Z"
   },
   {
     "id": "art-parker-alfven-surface",
@@ -57323,7 +57360,7 @@
       }
     ],
     "totalWordCount": 4070,
-    "lastIndexedAt": "2026-12-06T01:05:33.302Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.454Z"
   },
   {
     "id": "art-percolation-phase-transition",
@@ -58464,7 +58501,7 @@
       }
     ],
     "totalWordCount": 5617,
-    "lastIndexedAt": "2026-12-06T01:05:33.304Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.456Z"
   },
   {
     "id": "art-pta-gravitational-waves",
@@ -59217,7 +59254,7 @@
       }
     ],
     "totalWordCount": 5713,
-    "lastIndexedAt": "2026-12-06T01:05:33.310Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.459Z"
   },
   {
     "id": "art-purcell-scallop-stokes",
@@ -60046,7 +60083,7 @@
       }
     ],
     "totalWordCount": 5748,
-    "lastIndexedAt": "2026-12-06T01:05:33.313Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.461Z"
   },
   {
     "id": "art-quantum-surface-code",
@@ -60688,7 +60725,7 @@
       }
     ],
     "totalWordCount": 3633,
-    "lastIndexedAt": "2026-12-06T01:05:33.315Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.464Z"
   },
   {
     "id": "art-quantum-hall-anyons",
@@ -61561,7 +61598,7 @@
       }
     ],
     "totalWordCount": 4789,
-    "lastIndexedAt": "2026-12-06T01:05:33.318Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.467Z"
   },
   {
     "id": "art-quantum-mpemba-effect",
@@ -62302,7 +62339,7 @@
       }
     ],
     "totalWordCount": 5733,
-    "lastIndexedAt": "2026-12-06T01:05:33.321Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.471Z"
   },
   {
     "id": "art-quantum-tunneling-stm",
@@ -63130,7 +63167,7 @@
       }
     ],
     "totalWordCount": 4935,
-    "lastIndexedAt": "2026-12-06T01:05:33.323Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.475Z"
   },
   {
     "id": "art-quasicrystals-aperiodic",
@@ -64185,7 +64222,7 @@
       }
     ],
     "totalWordCount": 7567,
-    "lastIndexedAt": "2026-12-06T01:05:33.326Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.478Z"
   },
   {
     "id": "art-rfdiffusion-protein-design",
@@ -64920,7 +64957,7 @@
       }
     ],
     "totalWordCount": 5187,
-    "lastIndexedAt": "2026-12-06T01:05:33.329Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.480Z"
   },
   {
     "id": "art-rna-world-ribozyme",
@@ -65569,7 +65606,7 @@
       }
     ],
     "totalWordCount": 3321,
-    "lastIndexedAt": "2026-12-06T01:05:33.331Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.482Z"
   },
   {
     "id": "art-rutherford-scattering",
@@ -66245,7 +66282,7 @@
       }
     ],
     "totalWordCount": 5207,
-    "lastIndexedAt": "2026-12-06T01:05:33.335Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.483Z"
   },
   {
     "id": "art-sandpile-soc",
@@ -66736,7 +66773,7 @@
       }
     ],
     "totalWordCount": 3590,
-    "lastIndexedAt": "2026-12-06T01:05:33.338Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.486Z"
   },
   {
     "id": "art-shannon-channel-capacity",
@@ -67387,7 +67424,7 @@
       }
     ],
     "totalWordCount": 4470,
-    "lastIndexedAt": "2026-12-06T01:05:33.340Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.488Z"
   },
   {
     "id": "art-shear-thickening-jamming",
@@ -67977,7 +68014,7 @@
       }
     ],
     "totalWordCount": 4621,
-    "lastIndexedAt": "2026-12-06T01:05:33.345Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.491Z"
   },
   {
     "id": "art-sonoluminescence-sbsl",
@@ -68999,7 +69036,7 @@
       }
     ],
     "totalWordCount": 7202,
-    "lastIndexedAt": "2026-12-06T01:05:33.348Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.494Z"
   },
   {
     "id": "art-sir-epidemic-herd-immunity",
@@ -69538,7 +69575,7 @@
       }
     ],
     "totalWordCount": 3939,
-    "lastIndexedAt": "2026-12-06T01:05:33.354Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.497Z"
   },
   {
     "id": "art-snn-neuromorphic-compute",
@@ -70158,7 +70195,7 @@
       }
     ],
     "totalWordCount": 3713,
-    "lastIndexedAt": "2026-12-06T01:05:33.357Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.499Z"
   },
   {
     "id": "art-stochastic-resonance-kramers",
@@ -71118,7 +71155,7 @@
       }
     ],
     "totalWordCount": 6903,
-    "lastIndexedAt": "2026-12-06T01:05:33.361Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.502Z"
   },
   {
     "id": "art-supershear-earthquake-rupture",
@@ -71672,7 +71709,7 @@
       }
     ],
     "totalWordCount": 3511,
-    "lastIndexedAt": "2026-12-06T01:05:33.364Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.508Z"
   },
   {
     "id": "art-thermoelectric-zt",
@@ -72507,7 +72544,7 @@
       }
     ],
     "totalWordCount": 6005,
-    "lastIndexedAt": "2026-12-06T01:05:33.368Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.511Z"
   },
   {
     "id": "art-thorium-nuclear-clock",
@@ -73090,7 +73127,7 @@
       }
     ],
     "totalWordCount": 3193,
-    "lastIndexedAt": "2026-12-06T01:05:33.372Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.513Z"
   },
   {
     "id": "art-tokamak-elm-instability",
@@ -73927,7 +73964,7 @@
       }
     ],
     "totalWordCount": 2669,
-    "lastIndexedAt": "2026-12-06T01:05:33.374Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.515Z"
   },
   {
     "id": "art-topological-insulators-edge",
@@ -74634,7 +74671,7 @@
       }
     ],
     "totalWordCount": 4049,
-    "lastIndexedAt": "2026-12-06T01:05:33.377Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.517Z"
   },
   {
     "id": "art-turbulence-kolmogorov-cascade",
@@ -75468,7 +75505,7 @@
       }
     ],
     "totalWordCount": 4164,
-    "lastIndexedAt": "2026-12-06T01:05:33.384Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.521Z"
   },
   {
     "id": "art-turing-reaction-diffusion",
@@ -76375,7 +76412,7 @@
       }
     ],
     "totalWordCount": 3346,
-    "lastIndexedAt": "2026-12-06T01:05:33.387Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.523Z"
   },
   {
     "id": "art-exoplanet-transit",
@@ -76904,7 +76941,7 @@
       }
     ],
     "totalWordCount": 1679,
-    "lastIndexedAt": "2026-12-06T01:05:33.389Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.526Z"
   },
   {
     "id": "art-mammoth-chromoglass",
@@ -77706,6 +77743,6 @@
       }
     ],
     "totalWordCount": 5153,
-    "lastIndexedAt": "2026-12-06T01:05:33.390Z"
+    "lastIndexedAt": "2026-12-06T03:45:38.528Z"
   }
 ]

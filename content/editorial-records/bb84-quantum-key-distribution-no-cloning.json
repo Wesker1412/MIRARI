@@ -103,7 +103,7 @@
     "interactiveRole": "Bb84QkdSimulator 讓讀者即時模擬 24–256 顆單光子在愛麗絲、伊芙與鮑伯之間的基底選擇與坍縮，親眼對照實測 QBER 隨伊芙攔截率 p_Eve 逼近理論線 p_Eve/4，並於光子表格中直觀看到被破壞的紅字誤碼"
   },
   "issuesIdentifiedAndCorrected": [
-    "明確區分 BB84 理想單光子無雜訊理論模型與真實弱相干雷射系統，並補註誘騙態協議、古典通道認證與 ~11% 單向後處理 QBER 安全門檻",
+    "明確區分 BB84 理想無雜訊單光子模型（全攔截重發下 QBER 期望值為 25%，有限批次具隨機漲落）與真實硬體安全邊界，強調不可複製定理單獨不保證真實裝置安全，須搭配誘騙態、古典通道認證與防側通道實作",
     "核實 Wootters & Zurek (1982) 與 Bennett & Brassard (1984 / 2014 TCS reprint) 原始 DOI 與頁碼"
   ],
   "unconfirmedLimits": [
