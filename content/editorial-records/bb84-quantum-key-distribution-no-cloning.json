@@ -1,0 +1,113 @@
+{
+  "articleId": "art-bb84-quantum-key-distribution",
+  "slug": "bb84-quantum-key-distribution-no-cloning",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-06T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-wootters-zurek-1982",
+        "citation": "Wootters, W. K., & Zurek, W. H. (1982). \"A single quantum cannot be cloned.\" Nature, 299(5886), 802–803.",
+        "doi": "10.1038/299802a0",
+        "peerReviewStatus": "已完成同行評審 (Nature 1982 年不可複製定理奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "William K. Wootters (Williams College)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature Vol. 299, No. 5886, pp. 802–803 (1982), DOI: 10.1038/299802a0：確認由量子演化線性疊加原理導出任意未知量子態不可完美複製之證明。"
+        },
+        "verifiedClaims": [
+          "量子演化之線性本質禁止任何么正算符對任意未知疊加態 |ψ⟩ = α|0⟩ + β|1⟩ 達成完美複製 U(|ψ⟩|0⟩) = |ψ⟩|ψ⟩",
+          "僅對已知互相正交之基底態可進行經典複製，對非正交共軛基底態則必然失敗"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "量子力學線性演化與不可複製定理（No-Cloning Theorem）之解析證明"
+          ],
+          "empiricalFindings": [
+            "單光子偏振量測在錯誤共軛基底下以 50% 機率隨機坍縮並不可逆地擾動原態"
+          ],
+          "hypothesesAndModels": [
+            "理想單光子源與無雜訊通道模型為理論基準，實際光纖系統須結合誘騙態協議與隱私放大"
+          ]
+        }
+      },
+      {
+        "id": "ref-bennett-brassard-1984",
+        "citation": "Bennett, C. H., & Brassard, G. (2014). \"Quantum cryptography: Public key distribution and coin tossing.\" Theoretical Computer Science, 560, 7–11 (reprint of IEEE Bangalore 1984 proceedings, pp. 175–179).",
+        "doi": "10.1016/j.tcs.2014.05.025",
+        "peerReviewStatus": "已完成同行評審 (Theoretical Computer Science 2014 重刊 1984 IEEE BB84 奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Charles H. Bennett (IBM Thomas J. Watson Research Center)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Theoretical Computer Science Vol. 560, pp. 7–11 (2014), DOI: 10.1016/j.tcs.2014.05.025：確認 BB84 協議直線（+）與對角（×）雙共軛基底、公開比對篩選約 50% 密鑰、以及攔截重發攻擊產生 QBER = p_Eve / 4（全攔截為 25%）之統計指紋。"
+        },
+        "verifiedClaims": [
+          "愛麗絲與鮑伯獨立隨機選擇 + 與 × 基底，公開比對後約保留 50% 作為篩選密鑰",
+          "伊芙以比例 p_Eve 執行攔截重發攻擊時，篩選密鑰理論誤碼率為 QBER = p_Eve / 4（全攔截時為 25%），抽樣 k 位元漏網機率為 (3/4)^k"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "BB84 四態兩基底協議流程與攔截重發 QBER = p_Eve / 4 機率推導"
+          ],
+          "empiricalFindings": [
+            "多項光纖與衛星（如墨子號）QKD 實驗已驗證 BB84 結合誘騙態之安全密鑰分發"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採理想無雜訊單光子通道與獨立攔截重發模型，未納入更進階之集體／相干攻擊與偵測器側通道"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "U(|\\psi\\rangle|0\\rangle) = \\alpha|0\\rangle|0\\rangle + \\beta|1\\rangle|1\\rangle \\neq |\\psi\\rangle|\\psi\\rangle",
+        "unitConsistency": "量子態向量與機率振幅 α, β 均為無因次歸一化複數，滿足 |α|² + |β|² = 1",
+        "verified": true
+      },
+      {
+        "formula": "\\text{QBER}_{\\text{theory}} = \\frac{1}{4}\\,p_{\\text{Eve}}",
+        "unitConsistency": "攔截比例 p_Eve ∈ [0, 1] 與量子位元錯誤率 QBER ∈ [0, 1] 均為無因次機率比值",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以獨立均勻隨機數模擬 N 顆單光子（N ∈ [24, 256]）之愛麗絲位元／基底、伊芙以機率 p_Eve 攔截重發之隨機基底量測坍縮、以及鮑伯隨機基底量測，統計篩選密鑰長度、實測 QBER 與理論值 p_Eve / 4",
+      "numericalMethod": "精確離散機率模擬每顆光子之偏振態演化（基底一致時無擾動、基底不同時以 0.5 機率坍縮），支援重新抽樣批次觀察有限樣本統計漲落與大數收斂",
+      "modelAssumptionsAndLimits": "假設理想單光子源、無光纖衰減與暗計數、且古典認證通道已存在；未納入弱相干脈衝之光子數分裂（PNS）攻擊與隱私放大後處理"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "古典光纖可無痕複製的資安痛點 -> 兩行線性代數證明不可複製定理 -> BB84 雙共軛偏振基底與錯誤基底 50% 坍縮 -> 推導攔截重發 QBER = p_Eve / 4 與 (3/4)^k 漏網機率 -> 互動單光子模擬器實測竊聽指紋 -> 真實光纖誘騙態與 11% 安全門檻邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "不可複製定理（No-Cloning Theorem）",
+        "intuitiveExplanation": "物理定律禁止製造出能把任意未知量子態完美影印成兩份的機器，就像無法在不拆封的情況下偷印一封量子信件"
+      },
+      {
+        "term": "共軛基底（Conjugate Bases, + 與 ×）",
+        "intuitiveExplanation": "兩組彼此旋轉 45° 的偏振濾片；用錯濾片量測光子不只拿不到原本資訊，還會當場把光子隨機洗牌成新狀態"
+      },
+      {
+        "term": "量子位元錯誤率（QBER）",
+        "intuitiveExplanation": "愛麗絲與鮑伯在基底相同的篩選密鑰中抽樣比對時，發現彼此位元對不上的比例；無人竊聽的理想通道應為 0%，全攔截竊聽會飆升至 25%"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在古典訊號可被無限次無痕複製的網路世界裡，為何 BB84 單光子協議能憑藉不可複製定理，讓竊聽者只要偷看就必然留下高達 25% 誤碼率的物理指紋？",
+    "interactiveRole": "Bb84QkdSimulator 讓讀者即時模擬 24–256 顆單光子在愛麗絲、伊芙與鮑伯之間的基底選擇與坍縮，親眼對照實測 QBER 隨伊芙攔截率 p_Eve 逼近理論線 p_Eve/4，並於光子表格中直觀看到被破壞的紅字誤碼"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分 BB84 理想無雜訊單光子模型（全攔截重發下 QBER 期望值為 25%，有限批次具隨機漲落）與真實硬體安全邊界，強調不可複製定理單獨不保證真實裝置安全，須搭配誘騙態、古典通道認證與防側通道實作",
+    "核實 Wootters & Zurek (1982) 與 Bennett & Brassard (1984 / 2014 TCS reprint) 原始 DOI 與頁碼"
+  ],
+  "unconfirmedLimits": [
+    "模擬器僅涵蓋獨立攔截重發攻擊，未實作進階集體攻擊（Collective Attack）與錯誤更正／隱私放大演算法",
+    "實際部署 QKD 之安全性仍依賴光學硬體防範偵測器致盲等實作層側通道攻擊"
+  ]
+}

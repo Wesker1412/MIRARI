@@ -105,6 +105,9 @@ import { LowReynoldsSwimmerSimulator } from '../article/LowReynoldsSwimmerSimula
 import { SirEpidemicSimulator } from '../article/SirEpidemicSimulator';
 import { BraggDiffractionSimulator } from '../article/BraggDiffractionSimulator';
 import { MilankovitchOrbitSimulator } from '../article/MilankovitchOrbitSimulator';
+import { Bb84QkdSimulator } from '../article/Bb84QkdSimulator';
+import { ChladniPlateSimulator } from '../article/ChladniPlateSimulator';
+import { ClausiusClapeyronSimulator } from '../article/ClausiusClapeyronSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1374,6 +1377,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['米蘭科維奇循環', '65°N 夏季日射', '冰雪反照率正反饋', '深海岩芯頻譜', '十萬年問題'],
     component: MilankovitchOrbitSimulator,
+  },
+  Bb84QkdSimulator: {
+    id: 'Bb84QkdSimulator',
+    nameZh: 'BB84 單光子偏振密鑰分發與伊芙竊聽模擬器',
+    descriptionZh: '於理想無雜訊單光子通道模擬直線（+）與對角（×）共軛基底篩選，即時呈現伊芙攔截重發攻擊所造成的 QBER（理論值 p_Eve/4）。',
+    parameters: [],
+    keyConcepts: ['BB84 協議', '不可複製定理', '共軛偏振基底', '篩選密鑰', 'QBER 誤碼率'],
+    component: Bb84QkdSimulator,
+  },
+  ChladniPlateSimulator: {
+    id: 'ChladniPlateSimulator',
+    nameZh: '克拉德尼二維方板駐波與節線模擬器（理想餘弦基底示意）',
+    descriptionZh: '即時繪製二維方板簡併模態 (m, n) 與 (n, m) 在不同疊加角 α 下之振幅場與零振幅節線重連，呈現相對頻率指標 m² + n² 標度。',
+    parameters: [],
+    keyConcepts: ['克拉德尼圖形', '四階雙調和方程', '簡併模態疊加', '零振幅節線', 'Ritz 變分法'],
+    component: ChladniPlateSimulator,
+  },
+  ClausiusClapeyronSimulator: {
+    id: 'ClausiusClapeyronSimulator',
+    nameZh: '克勞修斯－克拉佩龍飽和蒸氣壓與沸點模擬器',
+    descriptionZh: '以定值汽化焓近似與 ISA 標準大氣氣壓模型繪製水、乙醇與液態氮之 P–T 飽和蒸氣壓曲線，直觀呈現海拔降壓與壓力鍋增壓對沸點的影響。',
+    parameters: [],
+    keyConcepts: ['克勞修斯－克拉佩龍方程', '飽和蒸氣壓', '海拔與沸點', '壓力鍋熱力學', 'IAPWS-95'],
+    component: ClausiusClapeyronSimulator,
   },
 };
 

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-05T09:00:00.000Z",
+  "lastUpdated": "2026-12-06T09:00:00.000Z",
   "editorialMemoryDescription": "MIRARI 自主編輯品質管理記憶庫：記錄近期篇章學科分佈、敘事風格、互動模式與編輯檢查規則，提供每日自主創作管線跨日延續性與防重複依據。",
   "recentArticles": [
     {
@@ -1271,6 +1271,42 @@
       "coreConcept": "偏心率 100 kyr、傾角 41 kyr 與歲差 23 kyr 三大軌道週期調控 65°N 夏季日射與冰雪反照率非線性冰期放大",
       "pedagogyKey": "太陽總亮度恆定卻反覆冰封破題，強調涼爽夏天而非嚴寒冬天啟動冰蓋累積並釐清萬年軌道與百年人為暖化尺度",
       "limitsIdentified": "主導諧波軌道近似與概念性一維冰量演化方程，非完整多體數值曆表或三維大氣海洋碳循環耦合模式"
+    },
+    {
+      "articleId": "art-bb84-quantum-key-distribution",
+      "slug": "bb84-quantum-key-distribution-no-cloning",
+      "editorialCategory": "scientific_principles",
+      "discipline": "量子資訊與密碼學",
+      "narrativeStyle": "cryptographic_eavesdrop_paradox",
+      "interactiveType": "quantum_key_protocol",
+      "interactiveComponent": "Bb84QkdSimulator",
+      "coreConcept": "Wootters–Zurek 不可複製定理、BB84 共軛偏振基底篩選與攔截重發 25% 誤碼率指紋",
+      "pedagogyKey": "古典光纖無痕複製破題，兩行線性代數鎖死量子影印機，定量推導 QBER = p_Eve/4",
+      "limitsIdentified": "理想單光子無雜訊模型，未納入弱相干脈衝 PNS 攻擊、集體攻擊與硬體側通道"
+    },
+    {
+      "articleId": "art-chladni-vibrating-plate-modes",
+      "slug": "chladni-figures-vibrating-plate-modes",
+      "editorialCategory": "scientific_principles",
+      "discipline": "聲學與彈性力學",
+      "narrativeStyle": "acoustic_nodal_geometry",
+      "interactiveType": "standing_wave_nodal_lines",
+      "interactiveComponent": "ChladniPlateSimulator",
+      "coreConcept": "四階雙調和薄板方程、彎曲波二次色散、簡併模態 (m,n)/(n,m) 疊加節線重連與 Ritz 變分法",
+      "pedagogyKey": "細沙自發排成對稱圖騰破題，以波腹加速度彈跳與靜止避風港詮釋節線，明確標註理想餘弦基底示意",
+      "limitsIdentified": "理想餘弦基底教學近似，未納入自由邊界泊松比耦合 Ritz 級數精確解與空氣聲流效應"
+    },
+    {
+      "articleId": "art-clausius-clapeyron-phase-boiling",
+      "slug": "clausius-clapeyron-phase-boundary-boiling",
+      "editorialCategory": "scientific_principles",
+      "discipline": "物理化學與熱力學",
+      "narrativeStyle": "thermodynamic_phase_boundary",
+      "interactiveType": "phase_boundary_boiling",
+      "interactiveComponent": "ClausiusClapeyronSimulator",
+      "coreConcept": "化學勢平衡導出克拉佩龍方程、克勞修斯－克拉佩龍指數蒸氣壓公式與高山／快鍋沸點物理",
+      "pedagogyKey": "玉山主峰煮不熟泡麵與快鍋燉牛筋破題，對照冰水負斜率熔化線與 IAPWS-95 精密基準",
+      "limitsIdentified": "定值汽化焓與理想氣體近似，遠離參考沸點或逼近臨界點須採 IAPWS-95 多參數狀態方程"
     }
   ],
   "cumulativeGuidelines": {
@@ -1288,7 +1324,7 @@
           "displayName": "科學原理與思想實驗",
           "scope": "收錄一般科普、經典科學知識、科學現象、數學原理、理論解釋及思想實驗",
           "purpose": "主要目的是讓讀者理解科學，而非追逐最新消息。不限制物理學，也不要求每篇一定具有思想實驗",
-          "currentArticles": 70
+          "currentArticles": 73
         },
         "journal_interpretation": {
           "displayName": "期刊解讀",

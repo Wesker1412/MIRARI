@@ -1,0 +1,46 @@
+{
+  "articleId": "art-chladni-vibrating-plate-modes",
+  "slug": "chladni-figures-vibrating-plate-modes",
+  "title": "細沙為何會自動排成對稱幾何圖騰？克拉德尼圖形與二維彈性板駐波",
+  "knowledgePoints": [
+    {
+      "id": "kp-chladni-biharmonic-dispersion",
+      "label": "四階雙調和方程與彎曲波二次色散",
+      "suggestedQuestion": "為什麼彈性金屬板的波動方程是四階的，而且共振頻率隨波數平方上升？",
+      "keywords": [
+        "雙調和方程",
+        "抗彎剛度",
+        "二次色散",
+        "克拉德尼定律"
+      ],
+      "plainExplanation": "自由金屬板靠抗彎剛度 D = Eh³/[12(1-ν²)] 而非外加張力恢復形變，使橫向位移服從四階雙調和方程 ρh ∂²u/∂t² + D∇⁴u = 0。這導出二次色散關係 ω = √(D/ρh) k²，因此高階模態頻率近似隨節線數平方增長（克拉德尼定律）。",
+      "anchorSentenceId": "sent-58313757"
+    },
+    {
+      "id": "kp-chladni-degenerate-superposition",
+      "label": "簡併模態疊加與節線拓撲重連",
+      "suggestedQuestion": "為什麼正方形板的節線會從橫豎棋盤格瞬間變成對稱星芒與花瓣？",
+      "keywords": [
+        "簡併模態",
+        "節線",
+        "Ritz變分法",
+        "對稱疊加"
+      ],
+      "plainExplanation": "正方形具備 90° 旋轉對稱，使 (m, n) 與 (n, m) 兩個模態擁有相同共振頻率。當兩者以對稱（α = 45°）或反對稱（α = -45°）權重疊加時，原本正交的直線節線會在交點處斷開重連，誕生出封閉花瓣與星形零振幅線，讓細沙停駐成幾何圖騰。",
+      "anchorSentenceId": "sent-77c167c7"
+    },
+    {
+      "id": "kp-chladni-sand-streaming",
+      "label": "波腹加速度彈跳與法拉第聲流邊界",
+      "suggestedQuestion": "細沙真的是被「吸」到節線上的嗎？有沒有例外會聚在波腹？",
+      "keywords": [
+        "波腹加速度",
+        "節線",
+        "聲流效應",
+        "法拉第"
+      ],
+      "plainExplanation": "細沙並不是被吸向節線，而是在波腹承受遠大於重力的垂直加速度 ω²|u| 不斷被彈開，最後被迫停在振幅為零的節線避風港。但若在空氣中高頻驅動極輕微粒（如石松孢子），空氣邊界層的聲流效應反而會把超輕微粒推向波腹。",
+      "anchorSentenceId": "sent-df17f215"
+    }
+  ]
+}

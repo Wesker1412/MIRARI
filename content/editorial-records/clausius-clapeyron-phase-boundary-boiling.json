@@ -1,0 +1,112 @@
+{
+  "articleId": "art-clausius-clapeyron-phase-boiling",
+  "slug": "clausius-clapeyron-phase-boundary-boiling",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-06T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-clausius-1850",
+        "citation": "Clausius, R. (1850). \"Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen.\" Annalen der Physik, 155(3), 368–397.",
+        "doi": "10.1002/andp.18501550306",
+        "peerReviewStatus": "已完成同行評審 (Annalen der Physik 1850 年經典熱力學奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Rudolf Clausius (Berlin)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Annalen der Physik Vol. 155, No. 3, pp. 368–397 (1850), DOI: 10.1002/andp.18501550306：確認熱力學第一與第二定律奠基框架及氣液相變斜率與汽化潛熱之熱力學關係。"
+        },
+        "verifiedClaims": [
+          "兩相共存邊界斜率由精確克拉佩龍方程 dP/dT = ΔH_m / (T ΔV_m) 決定，對冰－水熔化因 ΔV_m < 0 呈負斜率",
+          "在遠離臨界點且氣相近似理想氣體時，飽和蒸氣壓滿足克勞修斯－克拉佩龍方程 d ln P / dT = ΔH_vap / (R T²)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "化學勢平衡 μ_L = μ_V 導出之精確克拉佩龍方程與氣液近似克勞修斯－克拉佩龍指數積分式"
+          ],
+          "empiricalFindings": [
+            "高海拔降壓降低沸點（玉山主峰 ~87°C、聖母峰 ~70°C）與壓力鍋增壓提高沸點（+80 kPa 約 117.6°C）"
+          ],
+          "hypothesesAndModels": [
+            "定值 ΔH_vap 與理想氣體近似在遠離參考沸點或逼近臨界點時會累積誤差，高壓精密計算須採 IAPWS-95 多參數狀態方程"
+          ]
+        }
+      },
+      {
+        "id": "ref-wagner-pruss-2002",
+        "citation": "Wagner, W., & Pruß, A. (2002). \"The IAPWS Formulation 1995 for the Thermodynamic Properties of Ordinary Water Substance for General and Scientific Use.\" Journal of Physical and Chemical Reference Data, 31(2), 387–535.",
+        "doi": "10.1063/1.1461829",
+        "peerReviewStatus": "已完成同行評審 (Journal of Physical and Chemical Reference Data 2002 年 IAPWS-95 國際水蒸氣標準)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Wolfgang Wagner (Ruhr-Universität Bochum)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Journal of Physical and Chemical Reference Data Vol. 31, No. 2, pp. 387–535 (2002), DOI: 10.1063/1.1461829：確認水之臨界點 T_c = 647.096 K、P_c = 22.064 MPa 及標準大氣壓沸點與汽化焓參考基準。"
+        },
+        "verifiedClaims": [
+          "IAPWS-95 以亥姆霍茲自由能顯式多參數狀態方程作為普通水之國際熱力學基準，臨界點為 T_c = 647.096 K、P_c = 22.064 MPa"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "IAPWS-95 國際水與水蒸氣熱力學基準參數"
+          ],
+          "empiricalFindings": [
+            "水之莫耳汽化焓隨溫度由 0°C 的 ~45.05 kJ/mol 降至 100°C 的 ~40.65 kJ/mol 並於臨界點歸零"
+          ],
+          "hypothesesAndModels": [
+            "互動模擬器採用定值 ΔH_vap 近似與國際標準大氣對流層氣壓公式，並於介面標註適用邊界"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{\\mathrm{d}P}{\\mathrm{d}T} = \\frac{\\Delta H_m}{T\\,\\Delta V_m}",
+        "unitConsistency": "ΔH_m [J/mol]、T [K]、ΔV_m [m³/mol]，右側單位為 J/(K·m³) = Pa/K，與左側 dP/dT [Pa/K] 完全一致",
+        "verified": true
+      },
+      {
+        "formula": "P_{\\text{sat}}(T) = P_{\\text{ref}} \\exp\\!\\left[ -\\frac{\\Delta H_{\\text{vap}}}{R} \\left(\\frac{1}{T} - \\frac{1}{T_{\\text{ref}}}\\right) \\right]",
+        "unitConsistency": "ΔH_vap / R 具 [K] 因次，與 (1/T - 1/T_ref) [K⁻¹] 相乘為無因次指數引數，P_sat 與 P_ref 同具 [Pa] 因次",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以定值 ΔH_vap 克勞修斯－克拉佩龍公式計算水、乙醇與液態氮之飽和蒸氣壓曲線 P_sat(T) 及對應沸點 T_b(P)，並以國際標準大氣（ISA）對流層公式 P_atm(h) = 101.325·(1 - 2.25577×10⁻⁵ h)^5.25588 kPa 換算海拔 0–9000 m 氣壓",
+      "numericalMethod": "於物質專屬溫度掃描區間計算解析指數曲線與精確反解沸點 T_b(P)，即時繪製 P-T 相邊界曲線、環境壓力水平線與沸點交點",
+      "modelAssumptionsAndLimits": "採用定值 ΔH_vap 與理想氣體近似（未納入臨界點附近非理想壓縮因子與 ΔH_vap(T) 隨溫變化）；海拔氣壓採標準大氣模型，未計入即時天氣氣壓波動"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "玉山煮不熟泡麵與快鍋燉爛牛筋的日常對照 -> 化學勢平衡導出精確克拉佩龍方程與冰水負斜率 -> 氣液理想近似得克勞修斯－克拉佩龍指數律 -> 定量驗算玉山、聖母峰與快鍋沸點 -> 互動相圖模擬器比較三種純物質 -> 定值汽化焓近似邊界、IAPWS-95 與全球暖化每度 +7% 水氣",
+    "technicalTermsDemystified": [
+      {
+        "term": "飽和蒸氣壓（Vapor Pressure）",
+        "intuitiveExplanation": "液體分子在特定溫度下想逃逸成氣體所推擠出的壓力；當這股內部推力追平外界大氣壓時，氣泡就能在液體深處穩定長大而沸騰"
+      },
+      {
+        "term": "莫耳汽化焓（ΔH_vap）",
+        "intuitiveExplanation": "把一莫耳液體分子徹底掙脫彼此吸引力、變成氣體所需吸收的熱能；數值越大，代表分子黏得越緊、蒸氣壓隨溫度上升得越陡峭"
+      },
+      {
+        "term": "臨界點（Critical Point）",
+        "intuitiveExplanation": "高溫高壓下液態與氣態密度完全重合、分界線徹底消失的終點（水為 647.096 K、22.064 MPa）"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何火開得再大，玉山主峰的沸水也只停在約 87°C，而家裡快鍋只是把蓋子扣緊就能突破 115°C？",
+    "interactiveRole": "ClausiusClapeyronSimulator 讓讀者直接拖動海拔（0–9000 m）與快鍋表壓（0–100 kPa），並切換水、乙醇與液態氮，在 P-T 相圖上親眼看見環境壓力水平線與指數飽和蒸氣壓曲線的交點如何決定沸點"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "精確核對並統一模擬器與正文之定值 ΔH_vap + ISA 模型數值：玉山主峰（3,952 m, ~62.0 kPa）約 86.5°C、聖母峰頂（8,849 m, ~31.4 kPa）約 69.4°C、海平面壓力鍋（+80 kPa, ~181.3 kPa）約 117.3°C",
+    "移除「每升 10°C 反應速率一律增快 2 倍」之過度簡化說法，並將 IAPWS 飽和線（https://iapws.org/technical-guidance/release/Supp-sat）明確標示為不同模型基準"
+  ],
+  "unconfirmedLimits": [
+    "定值 ΔH_vap 近似在極低溫或逼近臨界點的高壓區會有系統性偏差",
+    "高山實際氣壓隨季節與天氣系統浮動，真實沸點會較 ISA 標準值有數度以內差異"
+  ]
+}

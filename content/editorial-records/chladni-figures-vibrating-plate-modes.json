@@ -1,0 +1,113 @@
+{
+  "articleId": "art-chladni-vibrating-plate-modes",
+  "slug": "chladni-figures-vibrating-plate-modes",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-06T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-ritz-1909",
+        "citation": "Ritz, W. (1909). \"Theorie der Transversalschwingungen einer quadratischen Platte mit freien Rändern.\" Annalen der Physik, 333(4), 737–786.",
+        "doi": "10.1002/andp.19093330403",
+        "peerReviewStatus": "已完成同行評審 (Annalen der Physik 1909 年自由方板振動與 Ritz 變分法奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Walter Ritz (Göttingen)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Annalen der Physik Vol. 333, No. 4, pp. 737–786 (1909), DOI: 10.1002/andp.19093330403：確認自由邊界正方形薄板四階雙調和振動問題、簡併模態對稱／反對稱疊加，以及 Ritz 變分法求解節線與頻率。"
+        },
+        "verifiedClaims": [
+          "均勻彈性薄板橫向彎曲振動受四階雙調和波動方程 ρh ∂²u/∂t² + D∇⁴u = 0 支配，其中抗彎剛度 D = Eh³/[12(1 - ν²)]",
+          "自由邊界方板之簡併模態 (m, n) 與 (n, m) 線性疊加可改變節線拓撲，使正交網格重連為對稱星芒與花瓣圖騰"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "基爾霍夫－勒夫薄板四階雙調和方程與二次色散關係 ω = √(D/ρh) k²",
+            "簡併模態線性疊加形成多樣化零振幅節線集合 u(x, y) = 0"
+          ],
+          "empiricalFindings": [
+            "金屬薄板灑沙共振實驗中沙粒受波腹垂直加速度彈開並聚攏於節線，而極輕微粒於高頻空氣中受聲流效應反聚波腹"
+          ],
+          "hypothesesAndModels": [
+            "互動模擬器採用教學近似餘弦基底 cos(mπx/L)cos(nπy/L) 與 (n, m) 疊加展示節線重連，非完整自由邊界泊松耦合 Ritz 級數精確解"
+          ]
+        }
+      },
+      {
+        "id": "ref-rossing-1982",
+        "citation": "Rossing, T. D. (1982). \"Chladni's law for vibrating plates.\" American Journal of Physics, 50(3), 271–274.",
+        "doi": "10.1119/1.12866",
+        "peerReviewStatus": "已完成同行評審 (American Journal of Physics 1982 年克拉德尼定律經典綜述)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Thomas D. Rossing (Northern Illinois University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 American Journal of Physics Vol. 50, No. 3, pp. 271–274 (1982), DOI: 10.1119/1.12866：確認薄板共振頻率隨節線數呈現廣義克拉德尼定律 f ≈ C(m + bn)^p（理想薄板 p ≈ 2）之標度行為。"
+        },
+        "verifiedClaims": [
+          "薄板共振模態頻率近似服從克拉德尼定律 f ≈ C(m + bn)^p，理想薄板指數 p ≈ 2 反映彎曲波二次色散特性"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "薄板彎曲波頻率與波數平方成正比之標度律"
+          ],
+          "empiricalFindings": [
+            "圓板、方板與樂器面板（小提琴、鈸）之實測模態頻率標度指數驗證"
+          ],
+          "hypothesesAndModels": [
+            "非均勻各向異性木質樂器面板需以有限元素法修正均質薄板近似"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\rho h \\frac{\\partial^2 u}{\\partial t^2} + D \\nabla^4 u = 0, \\qquad D = \\frac{E h^3}{12(1 - \\nu^2)}",
+        "unitConsistency": "D 單位為 Pa·m³ = N·m，D∇⁴u 為 (N·m)·m⁻³ = N/m²；ρh ∂²u/∂t² 為 (kg/m³)·m·(m/s²) = N/m²，因次完全一致",
+        "verified": true
+      },
+      {
+        "formula": "\\omega = \\sqrt{\\frac{D}{\\rho h}}\\, k^2",
+        "unitConsistency": "D/(ρh) 單位為 (N·m)/(kg/m²) = m⁴/s²，開根號得 m²/s，乘以 k² [m⁻²] 得角頻率 ω [s⁻¹]",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以理想化方板教學餘弦駐波基底 u(x,y; α) = cos(α)cos(mπx)cos(nπy) + sin(α)cos(nπx)cos(mπy) 於 [0,1]² 網格計算歸一化振幅場與零振幅節線 |u| < ε",
+      "numericalMethod": "於 160×160 均勻像素網格即時求值 u(x,y)，以偽彩呈現正負相位波腹並高亮標示 |u| < threshold 節線區域（模擬細沙聚攏帶），同步計算相對頻率指標 m² + n²",
+      "modelAssumptionsAndLimits": "明確標註為理想餘弦基底教學示意，未納入真實自由邊界泊松比 ν 耦合之 Ritz 梁函數展開、阻尼損耗與空氣聲流效應"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "金屬板細沙自發排成幾何圖騰 -> 為何薄板受四階雙調和方程與抗彎剛度支配 -> 二次色散與克拉德尼頻率定律 -> 簡併模態 (m,n) 與 (n,m) 疊加使網格重連成星芒 -> 互動模擬器親手調 α 與 (m,n) -> 樂器製琴、FEM 與法拉第聲流邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "抗彎剛度（Flexural Rigidity, D）",
+        "intuitiveExplanation": "衡量薄板抵抗彎折變形的「硬挺程度」，與板厚的三次方 h³ 成正比——板子加厚一倍，抗彎能力直接暴增八倍"
+      },
+      {
+        "term": "節線（Nodal Lines）",
+        "intuitiveExplanation": "駐波振動時整張板面上振幅永遠等於零的靜止線條，宛如波腹狂風暴雨中讓細沙安靜停駐的避風港"
+      },
+      {
+        "term": "簡併模態（Degenerate Modes）",
+        "intuitiveExplanation": "因正方形旋轉 90° 對稱而擁有完全相同共振頻率的兩種不同振動花紋 (m,n) 與 (n,m)，兩者任意比例疊加會畫出截然不同的節線幾何"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "沒有感官的細沙為何能在拉動金屬板時自動排成對稱星芒與花瓣，而改變疊加比例又能瞬間重連整張板的幾何拓撲？",
+    "interactiveRole": "ChladniPlateSimulator 讓讀者即時拖動簡併疊加角 α、模態整數 (m, n) 與沙粒停駐閾值，親眼見證正交棋盤格在 α = ±45° 斷開重連成星形花瓣，並對照相對頻率指標 m² + n² 的平方標度"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "在正文與模擬器介面皆明確標註餘弦基底為教學近似示意、非自由邊界方板精確解，不將理想簡併與節線重連泛化為所有真實自由方板，並將操作步驟對齊實際預設 (m=3, n=5, α=45°)",
+    "補註法拉第聲流效應（極輕微粒高頻反聚波腹），避免將「所有微粒都必聚節線」過度簡化"
+  ],
+  "unconfirmedLimits": [
+    "模擬器未實作真實自由邊界條件之 Ritz 變分矩陣特徵值求解與中心夾持點邊界修正",
+    "真實金屬板之局部厚度不均與材料各向異性會打破完美簡併，使對稱與反對稱模態出現微小頻率劈裂"
+  ]
+}
