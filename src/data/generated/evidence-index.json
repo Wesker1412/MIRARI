@@ -6467,15 +6467,15 @@
       "contextNote": "四、從理想單光子到真實光纖的工程邊界 · 第 1 段"
     },
     {
-      "sentenceId": "sent-abed2e05",
+      "sentenceId": "sent-2dd9f8bf",
       "articleId": "art-bb84-quantum-key-distribution",
       "sectionId": "sec-4-a30782",
       "sectionTitle": "四、從理想單光子到真實光纖的工程邊界",
       "paragraphIndex": 0,
-      "exactQuote": "真實世界的實驗系統必須嚴密防範「硬體偏離理想模型」帶來的實作側通道風險：\n- **弱相干脈衝與光子數分裂攻擊（PNS）**：實際雷射衰減光源偶爾會在單一脈衝內發出兩顆以上同偏振光子，使竊聽者有機會偷走其中一顆而不擾動另一顆；現代系統透過**誘騙態協議（Decoy-State Protocol）**徹底封堵此漏洞。",
+      "exactQuote": "真實世界的實驗系統必須嚴密防範「硬體偏離理想模型」帶來的實作側通道風險：\n- **弱相干脈衝與光子數分裂攻擊（PNS）**：實際雷射衰減光源偶爾會在單一脈衝內發出兩顆以上同偏振光子，使竊聽者有機會偷走其中一顆而不擾動另一顆；現代系統常透過**誘騙態協議（Decoy-State Protocol）**在對應光源與通道模型假設下有效緩解並界定多光子洩漏風險。",
       "charStart": 5779,
-      "charEnd": 5936,
-      "contentHash": "abed2e054e29dd5f3af68e5c44732938a4b91315fe7e4a66782395e992ebe135",
+      "charEnd": 5957,
+      "contentHash": "2dd9f8bf82af37df07de0f6d8a7ed4d6e329c0b5f93c642e529a3f7799207429",
       "contextNote": "四、從理想單光子到真實光纖的工程邊界 · 第 1 段"
     },
     {
@@ -6485,8 +6485,8 @@
       "sectionTitle": "四、從理想單光子到真實光纖的工程邊界",
       "paragraphIndex": 0,
       "exactQuote": "- **古典通道認證**：公開比對基底的古典通道必須具備預先共享短密鑰的訊息認證，否則竊聽者可發動中間人攻擊同時冒充雙方。",
-      "charStart": 5937,
-      "charEnd": 5998,
+      "charStart": 5958,
+      "charEnd": 6019,
       "contentHash": "7104eb792eb4c830d29da3da296e3db80d24b5d9ed2442e1c19723723087aaaf",
       "contextNote": "四、從理想單光子到真實光纖的工程邊界 · 第 1 段"
     },
@@ -6497,8 +6497,8 @@
       "sectionTitle": "四、從理想單光子到真實光纖的工程邊界",
       "paragraphIndex": 0,
       "exactQuote": "- **雜訊門檻與隱私放大**：真實光纖與偵測器暗計數本身就會造成數個百分點的背景 QBER；當實測 QBER 低於安全上限（經典單向後處理門檻約 $11\\%$）時，收發雙方可透過錯誤更正與**隱私放大（Privacy Amplification）**把伊芙可能掌握的微量資訊壓縮至趨近於零；一旦超過上限，則立即中止本次密鑰協商。",
-      "charStart": 5999,
-      "charEnd": 6164,
+      "charStart": 6020,
+      "charEnd": 6185,
       "contentHash": "4b7c4f71f5a0d0763332d4de1d11899a7c304d232bafaabc05de3571bb8b9151",
       "contextNote": "四、從理想單光子到真實光纖的工程邊界 · 第 1 段"
     }
@@ -16649,15 +16649,15 @@
       "contextNote": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程 · 第 7 段"
     },
     {
-      "sentenceId": "sent-aabd6629",
+      "sentenceId": "sent-5c6ebffc",
       "articleId": "art-clausius-clapeyron-phase-boiling",
       "sectionId": "sec-2-c24893",
       "sectionTitle": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程",
       "paragraphIndex": 7,
-      "exactQuote": "若改採精確多參數狀態方程（IAPWS-95 飽和線補遺，[IAPWS Supp-sat](https://iapws.org/technical-guidance/release/Supp-sat)）計算，由於真實 $\\Delta H_{\\text{vap}}(T)$ 隨溫度變化，在低壓高海拔處會與定值 $\\Delta H_{\\text{vap}}$ 近似出現約 $0.5\\text{–}1^\\circ\\text{C}$ 的模型差異。",
+      "exactQuote": "若改採精確多參數狀態方程（IAPWS-95 飽和線補遺，[IAPWS Supp-sat](https://iapws.org/technical-guidance/release/Supp-sat)，以下為不同模型基準、非模擬器讀數），在相同 ISA 氣壓下，因真實 $\\Delta H_{\\text{vap}}(T)$ 隨溫度變化，IAPWS 飽和曲線對應玉山主峰約 $86.8^\\circ\\text{C}$（與定值 $\\Delta H_{\\text{vap}}$ 近似差約 $0.3^\\circ\\text{C}$）、聖母峰頂約 $70.2^\\circ\\text{C}$（差約 $0.8^\\circ\\text{C}$）。",
       "charStart": 4000,
-      "charEnd": 4218,
-      "contentHash": "aabd6629a1a26737aac099338c94084b0a3f00b545f13204a8fb9b0edd6553c5",
+      "charEnd": 4311,
+      "contentHash": "5c6ebffccf075c96868474dcd70d3190c1fa5ad8e6f8c5aa9cdcc20fb2e280e9",
       "contextNote": "二、氣液近似與指數定律：克勞修斯－克拉佩龍方程 · 第 8 段"
     },
     {
@@ -16667,8 +16667,8 @@
       "sectionTitle": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線",
       "paragraphIndex": 0,
       "exactQuote": "下方模擬器以定值 $\\Delta H_{\\text{vap}}$ 克勞修斯－克拉佩龍解析式繪製水、乙醇與液態氮的飽和蒸氣壓曲線 $P_{\\text{sat}}(T)$（並以國際標準大氣 ISA 對流層氣壓公式換算海拔 $0\\text{–}9{,}000\\,\\text{m}$ 對應大氣壓）：",
-      "charStart": 4439,
-      "charEnd": 4584,
+      "charStart": 4625,
+      "charEnd": 4770,
       "contentHash": "7fb8b55faa4eb2be52b8c72032371e6924ceb89de9210db4b9e8d248b4535891",
       "contextNote": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線 · 第 1 段"
     },
@@ -16679,8 +16679,8 @@
       "sectionTitle": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線",
       "paragraphIndex": 1,
       "exactQuote": "1. **從海平面登上聖母峰**：在「水（$\\text{H}_2\\text{O}$）」模式下，向右拖動「海拔高度」滑桿或點擊「玉山主峰」「聖母峰頂」預設按鈕，觀察環境壓力水平線下移如何讓交點向左滑動、直接壓低沸點溫度。",
-      "charStart": 4732,
-      "charEnd": 4841,
+      "charStart": 4918,
+      "charEnd": 5027,
       "contentHash": "dab43ec95075999e0dc348334b7d39e60d3214855415938de5a212b2b4dbb187",
       "contextNote": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線 · 第 2 段"
     },
@@ -16691,8 +16691,8 @@
       "sectionTitle": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線",
       "paragraphIndex": 1,
       "exactQuote": "2. **切換壓力鍋加壓**：調整「額外加壓（快鍋表壓）」滑桿至 $+80\\,\\text{kPa}$，觀察交點沿指數曲線向右上方攀升，突破 $115^\\circ\\text{C}$。",
-      "charStart": 4842,
-      "charEnd": 4932,
+      "charStart": 5028,
+      "charEnd": 5118,
       "contentHash": "6dfb28d7522e50b7abad7951973221a368ed0e47d0f4ddfbebcdcaa4a93f91b0",
       "contextNote": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線 · 第 2 段"
     },
@@ -16703,8 +16703,8 @@
       "sectionTitle": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線",
       "paragraphIndex": 1,
       "exactQuote": "3. **比較不同物質的汽化焓**：切換至「乙醇（$\\Delta H_{\\text{vap}} \\approx 38.56\\,\\text{kJ/mol}$）」或「液態氮（$\\Delta H_{\\text{vap}} \\approx 5.57\\,\\text{kJ/mol}$）」，對照汽化焓越小的物質其 $P$–$T$ 曲線對溫度越敏感的物理直覺。",
-      "charStart": 4933,
-      "charEnd": 5106,
+      "charStart": 5119,
+      "charEnd": 5292,
       "contentHash": "ef4065cccdee8feccaf60841941bfda9844feb86b96b9c2201ba0c8ab5516078",
       "contextNote": "三、動手驗證：海拔氣壓、快鍋增壓與三種純物質沸點曲線 · 第 2 段"
     },
@@ -16715,8 +16715,8 @@
       "sectionTitle": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準",
       "paragraphIndex": 0,
       "exactQuote": "克勞修斯－克拉佩龍積分式簡潔優雅，但工程與地球科學應用必須清楚它的兩項核心簡化邊界：\n1. **$\\Delta H_{\\text{vap}}(T)$ 其實隨溫度下降**：水在 $0^\\circ\\text{C}$ 時莫耳汽化焓約 $45.05\\,\\text{kJ/mol}$，在 $100^\\circ\\text{C}$ 降至 $40.65\\,\\text{kJ/mol}$，到了臨界點 $373.95^\\circ\\text{C}$ 更會徹底歸零（液氣兩相變得無法區分）。",
-      "charStart": 5483,
-      "charEnd": 5716,
+      "charStart": 5669,
+      "charEnd": 5902,
       "contentHash": "73499e0961fecbd0c4394bf2bef8be887f69eb5713fddeb4239ef46595e80373",
       "contextNote": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準 · 第 1 段"
     },
@@ -16727,8 +16727,8 @@
       "sectionTitle": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準",
       "paragraphIndex": 0,
       "exactQuote": "因此在遠離參考沸點 $T_{\\text{ref}}$ 的大溫差區間，定值 $\\Delta H_{\\text{vap}}$ 近似會逐漸累積誤差。",
-      "charStart": 5717,
-      "charEnd": 5788,
+      "charStart": 5903,
+      "charEnd": 5974,
       "contentHash": "fb4887318b5b8129f5daf023b35fee6b5edd1d8d985c8cdfd701f76f7b729092",
       "contextNote": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準 · 第 1 段"
     },
@@ -16739,8 +16739,8 @@
       "sectionTitle": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準",
       "paragraphIndex": 0,
       "exactQuote": "2. **高壓非理想氣體效應**：當壓力升高至數十個大氣壓以上，水蒸氣分子間交互作用顯著、壓縮因子 $Z \\neq 1$，且液相體積 $V_{m,L}$ 不再可忽略。",
-      "charStart": 5789,
-      "charEnd": 5872,
+      "charStart": 5975,
+      "charEnd": 6058,
       "contentHash": "1706d118272ebdd64f8f4b1c13c7d8bb1a55b9f25ae0d53da088d6525e751f91",
       "contextNote": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準 · 第 1 段"
     },
@@ -16751,8 +16751,8 @@
       "sectionTitle": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準",
       "paragraphIndex": 0,
       "exactQuote": "此時發電廠渦輪機與行星大氣模擬必須改用基於亥姆霍茲自由能的多參數狀態方程——例如 Wolfgang Wagner 與 Andreas Pruß（2002）發表的 **IAPWS-95 國際標準**，在整個液－氣共存區提供極高精度的熱力學基準值。",
-      "charStart": 5873,
-      "charEnd": 5995,
+      "charStart": 6059,
+      "charEnd": 6181,
       "contentHash": "1d66dd45c698a2d185f1db6aba4d7e51b81399d601b22ad84bc80ccfb41266f2",
       "contextNote": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準 · 第 1 段"
     },
@@ -16763,8 +16763,8 @@
       "sectionTitle": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準",
       "paragraphIndex": 1,
       "exactQuote": "在大氣科學中，克勞修斯－克拉佩龍方程更支配著全球暖化的核心水循環法則：地表氣溫每上升 $1\\,\\text{K}$，大氣飽和水氣壓約增加 **$6.5\\%\\text{–}7\\%$**，這正是極端強降雨隨暖化顯著加劇的底層熱力學引擎。",
-      "charStart": 6508,
-      "charEnd": 6623,
+      "charStart": 6694,
+      "charEnd": 6809,
       "contentHash": "85c82a01087a7658d461b8aea90a1ae861793e7771f4dd7c51c3dab8c992ad93",
       "contextNote": "四、常數汽化焓近似的適用邊界與 IAPWS-95 精密標準 · 第 2 段"
     }
