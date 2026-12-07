@@ -1,0 +1,94 @@
+---
+id: "art-muon-time-dilation-relativity"
+slug: "muon-time-dilation-special-relativity"
+version: 1
+publishedDate: "2026-12-07"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "dual_frame_relativity_paradox"
+format: "depth"
+formatBadgeText: "狹義相對論與粒子物理"
+title: "壽命僅 2.2 微秒的宇宙射線渺子，為何能活著抵達地表？時間膨脹與長度收縮的雙視角對照"
+subtitle: "從 Rossi–Hall（1941）與 Frisch–Smith（1963）經典實驗出發，在地球參考系與渺子靜止系之間驗證完全一致的存活比例"
+summary: "高能宇宙射線撞擊距離地表約 10 至 15 公里的高層大氣時，會產生大量不穩定的基本粒子——渺子（Muon）。渺子在靜止時的平均壽命僅有 τ₀ ≈ 2.197 微秒；按非相對論古典力學估算，即使以 0.995 倍光速俯衝，它們平均只能飛行約 655 公尺就會衰變，穿過 10 公里大氣的存活率不到百萬分之一。然而地表探測器每秒仍不斷捕捉到大量渺子。1941 年 Bruno Rossi 與 David B. Hall，以及 1963 年 David H. Frisch 與 James H. Smith 透過高山與海平面對照實驗，精準驗證了狹義相對論的雙重預測：在地球參考系裡，高速渺子的壽命因時間膨脹拉長為 γτ₀；在渺子自己的靜止系裡，10 公里厚的大氣層因長度收縮壓扁成 H/γ。兩種視角最終給出分毫不差的存活比例。"
+topicIds:
+  - "topic-astrophysics-gravity"
+  - "topic-quantum-matter"
+tags:
+  - "狹義相對論"
+  - "時間膨脹"
+  - "長度收縮"
+  - "宇宙射線渺子"
+  - "勞倫茲因子"
+  - "參考系等價"
+difficultyLevel: "intermediate"
+interactiveComponent: "MuonRelativitySimulator"
+interactiveType: "relativity_dual_frame"
+estimatedReadTimeMinutes: 13
+leadParagraph: "就在你閱讀這段文字的每一秒鐘，大約有一顆來自高層大氣的宇宙射線「渺子（Muon）」正穿過你的手掌。這件事按牛頓力學看來幾乎是不可能發生的奇蹟：渺子在實驗室靜止狀態下的平均壽命只有 2.197 微秒，就算以 99.5% 光速筆直往下衝，它在衰變前平均只能飛約 655 公尺。從 10 公里高空一路飛到海平面，相當於超過 15 個平均壽命——按古典衰變公式計算，每四百萬顆渺子裡活不到一顆。它們究竟是如何活著穿越整層大氣抵達地表的？"
+quoteLead: "地球觀測者看見渺子的時鐘變慢了，渺子自己卻看見整層地球大氣被壓扁了；兩種截然不同的敘事，在數學上導出完全相同的存活機率。"
+authors:
+  - name: "MIRARI 理論物理與相對論組"
+    role: "科學撰稿"
+references:
+  - id: "ref-rossi-hall-1941"
+    citation: "Rossi, B., & Hall, D. B. (1941). \"Variation of the Rate of Decay of Mesotrons with Momentum.\" Physical Review, 59(3), 223–228."
+    doi: "10.1103/PhysRev.59.223"
+  - id: "ref-frisch-smith-1963"
+    citation: "Frisch, D. H., & Smith, J. H. (1963). \"Measurement of the Relativistic Time Dilation Using μ-Mesons.\" American Journal of Physics, 31(5), 342–355."
+    doi: "10.1119/1.1969508"
+---
+
+## 一、古典力學的百萬分之一困境
+
+渺子（$\mu^\pm$）是電子的「重表親」，質量約為電子的 $207$ 倍，透過弱交互作用衰變為電子與微中子，其靜止系平均壽命（**固有壽命，Proper Lifetime**）為 $\tau_0 \approx 2.197 \times 10^{-6}\,\text{s}$。放射性與粒子衰變服從指數律：經歷時間 $t$ 後，仍未衰變的粒子比例為 $N / N_0 = \exp(-t / \tau)$。
+
+如果忽略狹義相對論，把一顆以速率 $v = 0.995\,c$（$c \approx 2.998 \times 10^8\,\text{m/s}$）在高空 $H = 10\,\text{km}$ 生成的渺子當作古典粒子計算：
+- 平均衰變距離僅為 $L_{\text{classical}} = v \tau_0 \approx 655.3\,\text{m}$；
+- 飛越 $H = 10{,}000\,\text{m}$ 所需時間為 $t_{\text{Earth}} = H / v \approx 33.52\,\mu\text{s}$，相當於 $15.26$ 倍平均壽命；
+- 古典預測存活比例驟降至：
+  $$\left(\frac{N}{N_0}\right)_{\text{classical}} = \exp\!\left(-\frac{H}{v\tau_0}\right) \approx e^{-15.26} \approx 2.36 \times 10^{-7}$$
+
+這代表每四百萬顆高空渺子中，幾乎全軍覆沒。但實際觀測到的地表渺子通量卻遠高於此值整整六個數量級！
+
+## 二、地球視角 vs 渺子視角：同一枚硬幣的兩面
+
+愛因斯坦狹義相對論中，隨兩參考系相對速率 $\beta = v/c$ 而定的時間膨脹與長度收縮轉換因子為**勞倫茲因子（Lorentz Factor）**：
+
+$$\gamma = \frac{1}{\sqrt{1 - \beta^2}}, \qquad \beta = \frac{v}{c}$$
+
+須留意 **$\gamma$ 隨相對速率而變，並不是勞倫茲不變量**；真正跨參考系不變的物理量，是同一條世界線上的**固有時間 $\Delta\tau$**，以及經正確參考系變換後對應同一物理事件的抵達存活機率。
+
+在恆定速率 $\beta = 0.995$、生成高度 $H = 10\,\text{km}$ 的理想化模型下（此為理論教學模型計算，**並非**特定歷史實驗之實測通量），$\gamma = 1/\sqrt{1 - 0.995^2} \approx 10.01$。狹義相對論用兩種完全對等、卻看似迥異的物理圖像，給出相同的理想模型存活率：
+
+### 地球參考系（時間膨脹，Time Dilation）
+
+站在地表的觀測者看到大氣厚度仍是 $H = 10\,\text{km}$，但高速運動的渺子內部衰變「時鐘」變慢了 $\gamma$ 倍，實驗室系中的平均壽命拉長為 $\tau_{\text{lab}} = \gamma \tau_0 \approx 22.00\,\mu\text{s}$，平均衰變距離隨之暴增為 $\gamma v \tau_0 \approx 6{,}562\,\text{m}$。因此存活比例變為：
+
+$$\frac{N}{N_0} = \exp\!\left(-\frac{H}{\gamma v \tau_0}\right) \approx e^{-1.524} \approx 21.8\%$$
+
+### 渺子靜止系（長度收縮，Length Contraction）
+
+跳到與渺子一同飛行的參考系裡，渺子認為自己是靜止的，自己的平均壽命依然是短短的 $\tau_0 = 2.197\,\mu\text{s}$——**它並沒有感覺自己變長壽！** 但迎面以 $0.995\,c$ 撞過來的地球大氣層，沿運動方向發生了勞倫茲長度收縮，厚度壓扁成 $H' = H / \gamma \approx 998.7\,\text{m}$。這層變薄的大氣飛過渺子身邊只需固有時間 $t' = H' / v = H / (\gamma v) \approx 3.35\,\mu\text{s}$，於是存活比例為：
+
+$$\frac{N}{N_0} = \exp\!\left(-\frac{t'}{\tau_0}\right) = \exp\!\left(-\frac{H}{\gamma v \tau_0}\right) \approx 21.8\%$$
+
+兩種參考系描述的物理圖像截然不同（一邊說壽命拉長、一邊說大氣壓扁），但最終算出的無因次指數引數 $H / (\gamma v \tau_0)$ 與對應同一事件的理想模型存活機率（$21.8\%$）分毫不差地重合！
+
+歷史上兩項獨立的里程碑實驗分別為此提供了關鍵實證（兩者為不同場址與設計之獨立實驗，不可混用速度與計數）：
+- **Rossi & Hall（1941）**（《Physical Review》，DOI: `10.1103/PhysRev.59.223`）：比較不同海拔與不同動量區間的宇宙射線渺子衰變率，首度定量證實高動量粒子的衰變率確實隨動量顯著降低。
+- **Frisch & Smith（1963）**（《American Journal of Physics》，DOI: `10.1119/1.1969508`，[原文 PDF](https://web.mit.edu/8.13/8.13c/references-fall/muons/frisch-smith-1963.pdf)）：在美國華盛頓山（海拔約 $1{,}910\,\text{m}$）與麻州劍橋海平面進行對照實驗，於山頂選取速率落於 **$0.9950\,c\text{–}0.9954\,c$** 區間的渺子；實驗**實測**時間膨脹因子約為 **$8.8 \pm 0.8$**，而論文依沿程速度損失與偵測幾何計算之**有效理論預測**約為 **$8.4 \pm 2$**，兩者在誤差範圍內高度一致。
+
+## 三、動手驗證：切換速率 $\beta$ 與高度 $H$ 的雙參考系對照
+
+下方模擬器採恆定速率、忽略大氣電離能量損失的理想狹義相對論模型（$\tau_0 = 2.197\,\mu\text{s}$），同步展示地球參考系與渺子靜止系的視覺幾何與存活率（預設 $\beta = 0.995$、$H = 10\,\text{km}$）：
+
+1. **驗證雙系等價**：在預設 $\beta = 0.995$、$H = 10\,\text{km}$ 下，對照左側地球系（大氣 $10.0\,\text{km}$、膨脹壽命 $22.0\,\mu\text{s}$）與右側渺子系（收縮大氣 $1.00\,\text{km}$、固有壽命 $2.20\,\mu\text{s}$），確認兩側計算出的相對論存活率皆為 `21.8%`，而古典預測僅 `0.000024%`。
+2. **測試非相對論極限**：將速率 $\beta$ 向左拉低至 `0.50`（$\gamma \approx 1.15$），觀察兩參考系差異迅速縮小，且無論是否考慮相對論，高空渺子幾乎都無法抵達地表。
+3. **逼近光速極限**：點擊「高能極限 ($\beta = 0.999$)」或拖動滑桿至 `0.999`，觀察 $\gamma$ 躍升至約 $22.4$，即使穿越 $10\,\text{km}$ 大氣仍有超過 $50\%$ 渺子存活。
+
+<InteractiveExperiment id="MuonRelativitySimulator" />
+
+## 四、真實大氣實驗的額外考量
+
+必須留意，上述單一恆定速率模型是闡明時間膨脹與長度收縮等價性的理想化框架，其 $21.8\%$ 數值非歷史實測通量。在真實大氣實驗中，渺子穿過空氣時還會因電離作用持續損失動能而減速，因此實驗物理學家必須在高山站加上等效吸收層，藉此分離「純粹因距離與時間流逝造成的衰變」與「因空氣阻擋造成的減速吸收」，才能精準鎖定相對論時間膨脹的貢獻。

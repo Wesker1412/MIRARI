@@ -1,0 +1,92 @@
+---
+id: "art-central-limit-theorem-galton"
+slug: "central-limit-theorem-galton-board"
+version: 1
+publishedDate: "2026-12-07"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "stochastic_convergence_paradox"
+format: "depth"
+formatBadgeText: "機率論與統計物理"
+title: "為何許多獨立微擾相加會逼近鐘形曲線？中央極限定理與柯西分佈的失效邊界"
+subtitle: "從 Lindeberg（1922）截尾尾部條件出發，觀察具獨立同分佈且有限非零變異數之母體如何依分佈收斂至常態，並見證期望值與變異數未定義之柯西分佈如何拒絕收斂"
+summary: "當一個隨機量由同一母體獨立抽樣（獨立同分佈，i.i.d.）、且具有有限非零變異數的隨機變數相加而成時，其標準化後的和或樣本平均在樣本數增大時會依分佈收斂至標準常態分佈（Gaussian Distribution）——這正是機率論的核心支柱「中央極限定理（Central Limit Theorem, CLT）」。本文結合 Hans Fischer（2011）的中央極限定理史學綜述與 Jarl Waldemar Lindeberg（1922）在《Mathematische Zeitschrift》奠定的現代收斂條件，釐清 i.i.d. 中央極限定理不須假設第三與第四動差存在、Lindeberg 截尾尾部二次動差條件的精確意義，並透過互動模擬器對照均勻、指數偏態、雙峰母體的有限樣本近似過程，以及期望值與變異數未定義（第二非中心動差發散）的標準柯西分佈為何拒絕收斂至常態。"
+topicIds:
+  - "topic-information-compute"
+  - "topic-thermodynamics-statmech"
+tags:
+  - "中央極限定理"
+  - "常態分佈"
+  - "Lindeberg條件"
+  - "柯西分佈"
+  - "重尾分佈"
+  - "隨機過程"
+difficultyLevel: "intermediate"
+interactiveComponent: "CentralLimitSimulator"
+interactiveType: "stochastic_distribution_convergence"
+estimatedReadTimeMinutes: 13
+leadParagraph: "擲一顆公平的六面骰子，每一面出現的機率完全一樣，畫出來的離散機率分佈是平的；若獨立擲兩顆骰子取平均，分佈會呈現離散的三角形狀；而當你從同一母體獨立抽樣並把 10 顆、20 顆骰子的平均加以「標準化」後，其分佈會在有限樣本下逐步近似一條圓潤對稱的標準常態鐘形曲線。就算換成極度右偏的指數分佈，或是中間凹陷的雙峰分佈，只要是具獨立同分佈（i.i.d.）且變異數有限非零的母體，樣本數增大時標準化後的平均全都會依分佈收斂至同一條標準常態曲線。這條極限定理為何成立？它又會在什麼條件下失效？"
+quoteLead: "常態分佈之所以在統計上如此核心，並非因為單一事件天生對稱，而是因為只要從具獨立同分佈（i.i.d.）且有限非零變異數的母體抽樣，標準化後的總和或平均便會隨樣本數增大依分佈收斂至標準常態。"
+authors:
+  - name: "MIRARI 數學物理與統計組"
+    role: "科學撰稿"
+references:
+  - id: "ref-lindeberg-1922"
+    citation: "Lindeberg, J. W. (1922). \"Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung.\" Mathematische Zeitschrift, 15(1), 211–225."
+    doi: "10.1007/BF01494395"
+  - id: "ref-fischer-2011"
+    citation: "Fischer, H. (2011). A History of the Central Limit Theorem: From Classical to Modern Probability Theory. Springer, New York."
+    doi: "10.1007/978-0-387-87857-7"
+---
+
+## 一、標準化樣本平均為何走向同一個極限？
+
+設 $X_1, X_2, \dots, X_n$ 是一組**獨立同分佈（i.i.d.）**的隨機變數，各自具有有限期望值 $\mu = \mathbb{E}[X_i]$ 與有限正變異數 $\sigma^2 = \mathrm{Var}(X_i) \in (0, \infty)$。將這 $n$ 個樣本取算術平均 $\bar{X}_n = \frac{1}{n}\sum_{i=1}^n X_i$，其期望值維持 $\mu$，而標準差則以 $\sigma / \sqrt{n}$ 的速率縮小。
+
+為了在 $n \to \infty$ 時不讓分佈塌縮成一點，我們定義無因次的**標準化隨機變數 $Z_n$**：
+
+$$Z_n = \frac{\bar{X}_n - \mu}{\sigma / \sqrt{n}} = \frac{\sum_{i=1}^n (X_i - \mu)}{\sigma\sqrt{n}}$$
+
+**中央極限定理（Central Limit Theorem, CLT）** 證明：只要 $X_i$ 為獨立同分佈且具備有限非零變異數 $\sigma^2 \in (0, \infty)$（**無須假設第三或第四動差存在**），當 $n \to \infty$ 時，$Z_n$ 必然依分佈收斂至**標準常態分佈 $\mathcal{N}(0, 1)$**：
+
+$$\lim_{n \to \infty} P(Z_n \le z) = \Phi(z) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{z} e^{-t^2 / 2}\,\mathrm{d}t$$
+
+從傅立葉分析（特徵函數 $\varphi_X(t) = \mathbb{E}[e^{itX}]$）可以一眼看穿這個奇蹟的數學根源：獨立變數相加對應特徵函數相乘。對零均值單位變異數變數 $Y_i = (X_i - \mu)/\sigma$，其特徵函數在原點附近泰勒展開為 $\varphi_Y(t) = 1 - \frac{t^2}{2} + o(t^2)$。將 $n$ 個相加並除以 $\sqrt{n}$ 後：
+
+$$\varphi_{Z_n}(t) = \left[\varphi_Y\!\left(\frac{t}{\sqrt{n}}\right)\right]^n = \left(1 - \frac{t^2}{2n} + o\!\left(\frac{1}{n}\right)\right)^n \xrightarrow{n \to \infty} e^{-t^2 / 2}$$
+
+這恰好就是標準常態分佈的特徵函數！只要二階變異數有限，展開式中的餘項 $o(t^2/n)$ 在 $n \to \infty$ 時消散，無須假設高階動差存在，即可導出普適的高斯極限分佈。
+
+## 二、Lindeberg 條件與柯西分佈的「拒絕收斂」
+
+如果每個相加的隨機變數並不完全同分佈（例如獨立非同分佈的三角陣列，以下 $X_k$ 為 $X_{n,k}$ 之簡寫）呢？1922 年，芬蘭數學家亞爾·瓦爾德馬·林德伯格（Jarl Waldemar Lindeberg）在《Mathematische Zeitschrift》發表里程碑論文，提出著名的 **Lindeberg 條件**：設總變異數 $s_n^2 = \sum_{k=1}^n \sigma_k^2$，對**每一個 $\varepsilon > 0$**，截尾尾部二次動差總和除以總變異數必須在 $n \to \infty$ 時趨近於零：
+
+$$\lim_{n \to \infty} \frac{1}{s_n^2} \sum_{k=1}^n \mathbb{E}\!\left[(X_k - \mu_k)^2 \,\mathbf{1}_{\{|X_k - \mu_k| > \varepsilon s_n\}}\right] = 0$$
+
+此條件比單純要求最大單項變異數占比趨零更為嚴格（後者僅為必要而非充分，不可等價替代），確保極端尾部貢獻在總和尺度下消失。正如 Hans Fischer（2011）在《A History of the Central Limit Theorem》所梳理，這項突破奠定了現代嚴格機率論的基石。
+
+反之，一旦違反「有限變異數」前提，中央極限定理便不再適用！最經典的反例就是**標準柯西分佈（Cauchy Distribution）**：
+
+$$f(x) = \frac{1}{\pi (1 + x^2)}$$
+
+標準柯西分佈的尾巴按 $1/x^2$ 緩慢衰減，導致其**期望值與變異數皆未定義**（第二非中心動差 $\mathbb{E}[X^2]$ 發散，不可將其變異數當作可用的無限值代入標準化公式）。其特徵函數為 $\varphi(t) = e^{-|t|}$，因此 $n$ 個獨立同分佈標準柯西變數的算術平均 $\bar{X}_n$ 之特徵函數為：
+
+$$\varphi_{\bar{X}_n}(t) = \left(e^{-|t|/n}\right)^n = e^{-|t|}$$
+
+**完全沒有變！** 無論你把 $10$ 個還是 $10{,}000$ 個柯西樣本拿來取平均，平均值 $\bar{X}_n$ 的分佈依然是原本那條重尾柯西曲線，永遠不會縮小，也永遠不會變成常態鐘形——因為偶爾出現的一筆極端巨量離群值，就足以把前面幾千筆樣本的平均值一把拉偏。
+
+## 三、動手驗證：四種母體分佈的收斂與失效對照
+
+下方模擬器每次抽取 `2,000` 組獨立樣本平均（每組包含 $n$ 個獨立隨機變數，$n \in [1, 30]$），將標準化直方圖與紅色標準常態理論曲線 $\mathcal{N}(0, 1)$ 疊圖對照（預設為「指數偏態分佈」、$n = 1$）：
+
+1. **見證偏態融化成鐘形**：在預設「指數偏態（$\lambda = 1$）」下，先看 $n = 1$ 時極度右偏的原始分佈；接著把「每組相加樣本數 $n$」逐步拉高至 `5`、`15`、`30`，觀察直方圖如何迅速對齊紅色高斯鐘形曲線。
+2. **測試雙峰母體**：切換至「雙峰 U 形（$\pm 1$ 雜訊）」，$n = 1$ 時中央幾乎是空的，拉高至 $n = 6$ 以上時中央明顯隆起並逐步近似紅色常態曲線（有限次抽樣僅為近似，非嚴格常態）。
+3. **親眼見證柯西分佈失效**：點擊「柯西重尾（變異數未定義，CLT 失效）」，直接繪製未標準化之樣本平均 $\bar{X}_n$ 並對照標準常態曲線；無論把 $n$ 拉到 `30`，分佈依然出現極端離群截斷與尖峰重尾，徹底拒絕收斂成鐘形。
+
+<InteractiveExperiment id="CentralLimitSimulator" />
+
+## 四、金融風險與科學統計的警世邊界
+
+中央極限定理是現代實驗誤差分析、t 檢定與信賴區間的基石，但它絕非無條件萬靈丹：
+- **有限樣本收斂速率**：對高度偏斜的分佈（如指數或對數常態），雖然最終必收斂，但 Berry–Esseen 定理指出在**第三絕對中心動差 $\mathbb{E}[|X - \mu|^3] < \infty$** 條件下，收斂誤差上界與 $\mathbb{E}[|X - \mu|^3]/(\sigma^3\sqrt{n})$ 成正比，小樣本直接套用常態近似可能產生顯著的累積分佈與尾部誤差（並非對所有尾機率皆單向低估）。
+- **重尾與相依系統**：金融市場極端崩盤、地震震級（古登堡－芮克特律）與社群網路度分佈常呈現冪律重尾或強時間相關性；在這類違反獨立性或有限變異數的系統中，盲目套用常態「六標準差事件不可能發生」的直覺，正是歷次系統性風險失算的數學根源。

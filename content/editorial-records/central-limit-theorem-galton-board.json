@@ -1,0 +1,108 @@
+{
+  "articleId": "art-central-limit-theorem-galton",
+  "slug": "central-limit-theorem-galton-board",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-07T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-lindeberg-1922",
+        "citation": "Lindeberg, J. W. (1922). \"Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung.\" Mathematische Zeitschrift, 15(1), 211–225.",
+        "doi": "10.1007/BF01494395",
+        "peerReviewStatus": "已完成同行評審 (Mathematische Zeitschrift 1922 年 Lindeberg 條件奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Jarl Waldemar Lindeberg (University of Helsinki)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Mathematische Zeitschrift Vol. 15, No. 1, pp. 211–225 (1922), DOI: 10.1007/BF01494395：確認非同分佈獨立隨機變數總和收斂至常態分佈之 Lindeberg 條件。"
+        },
+        "verifiedClaims": [
+          "獨立同分佈且具有限非零變異數之隨機變數，無須第三或第四動差，其標準化樣本平均 Z_n = (X̄_n - μ)/(σ/√n) 依分佈收斂至標準常態分佈 N(0, 1)",
+          "Lindeberg 條件要求對每個 ε > 0，截尾尾部二次動差總和除以總變異數趨於零，不可用最大單項變異數占比等價替代",
+          "標準柯西分佈期望值與變異數皆未定義（第二非中心動差發散），特徵函數 φ(t) = exp(-|t|)，獨立同分佈樣本平均仍服從同一標準柯西分佈，不收斂至常態"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "特徵函數證明 φ_{Z_n}(t) → exp(-t²/2) 與柯西分佈穩定性 φ_{X̄_n}(t) = exp(-|t|)"
+          ],
+          "empiricalFindings": [
+            "大量獨立微擾疊加之物理量測誤差與熱雜訊直方圖逼近高斯分佈，而重尾金融／地震極端事件顯著偏離高斯尾部"
+          ],
+          "hypothesesAndModels": [
+            "互動模擬器採固定種子 2,000 組抽樣直方圖演示有限樣本收斂，非無限樣本解析卷積"
+          ]
+        }
+      },
+      {
+        "id": "ref-fischer-2011",
+        "citation": "Fischer, H. (2011). A History of the Central Limit Theorem: From Classical to Modern Probability Theory. Springer, New York.",
+        "doi": "10.1007/978-0-387-87857-7",
+        "peerReviewStatus": "已完成同行評審 (Springer 2011 年機率論史學權威專著)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Hans Fischer (Catholic University of Eichstätt-Ingolstadt)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Springer ISBN 978-0-387-87857-7 (2011), DOI: 10.1007/978-0-387-87857-7：確認中央極限定理從 1810 Laplace 至 1920 年代 Lindeberg、Lévy 與 Cramér 現代嚴格化之歷史脈絡。"
+        },
+        "verifiedClaims": [
+          "中央極限定理於 1920 年代由 Lindeberg、Lévy 等人完成現代嚴格化並釐清有限變異數與極限穩定分佈之邊界"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "CLT 歷史演進與 Berry–Esseen O(1/√n) 有限樣本收斂速率邊界"
+          ],
+          "empiricalFindings": [
+            "不同偏度母體在有限 n 下逼近常態之速率差異"
+          ],
+          "hypothesesAndModels": [
+            "實務應用須先檢驗獨立性與尾部衰減，不可無條件假設常態近似"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "Z_n = \\frac{\\bar{X}_n - \\mu}{\\sigma / \\sqrt{n}}",
+        "unitConsistency": "分子 X̄_n - μ 與分母 σ/√n 具相同原隨機變數單位，相除得無因次標準化分數 Z_n",
+        "verified": true
+      },
+      {
+        "formula": "\\varphi_{Z_n}(t) = \\left[\\varphi_Y\\!\\left(\\frac{t}{\\sqrt{n}}\\right)\\right]^n \\xrightarrow{n \\to \\infty} e^{-t^2 / 2}",
+        "unitConsistency": "特徵函數自變數 t 與輸出 φ(t) 均為無因次量，極限 exp(-t²/2) 精確對應 N(0,1)",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以確定性偽隨機數產生器對四種母體（均勻、指數偏態、雙峰 U 形、柯西重尾）各抽取 2,000 組每組 n 個樣本（n ∈ [1, 30]），前導三者繪製標準化 Z_n 直方圖，柯西母體繪製未標準化樣本平均 X̄_n（截斷顯示區間 [-4, 4]）並與標準常態 PDF 疊圖對照",
+      "numericalMethod": "於 [-4, 4] 區間劃分 40 個等寬直方箱計算經驗機率密度，同步統計超出 [-4, 4] 顯示視窗之極端離群比例，直觀凸顯柯西重尾不收斂特徵",
+      "modelAssumptionsAndLimits": "2,000 組有限抽樣具蒙地卡羅統計漲落；柯西模式因 μ 與 σ 未定義，橫軸顯示未標準化樣本平均 X̄_n 而非 Z_n"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "擲骰子從離散水平到三角形狀與標準化逼近鐘形 -> 定義標準化 Z_n 與有限二階動差的特徵函數近似 -> Lindeberg 截尾尾部條件與柯西變異數未定義拒絕收斂 -> 互動模擬器對照四種母體與重尾離群比例 -> 金融風險與小樣本 Berry–Esseen 邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "特徵函數（Characteristic Function）",
+        "intuitiveExplanation": "機率分佈的「傅立葉頻譜」；兩個獨立隨機變數相加時，它們的頻譜會直接相乘，讓相加很多次的極限分析變得像次方運算一樣簡單"
+      },
+      {
+        "term": "柯西分佈（Cauchy Distribution）",
+        "intuitiveExplanation": "一種尾巴極度肥厚（按 1/x² 衰減）的機率分佈，偶爾跳出的天文數字離群值會徹底毀掉平均值，使變異數無窮大、中央極限定理失效"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何均勻、極度右偏甚至中間凹陷的雙峰母體在獨立相加後全都會收斂成同一條高斯鐘形曲線，而柯西分佈卻無論加幾千次都拒絕收斂？",
+    "interactiveRole": "CentralLimitSimulator 讓讀者切換均勻、指數偏態、雙峰與柯西四種母體並拖動樣本數 n（1–30），即時對照 2,000 組抽樣直方圖與紅色標準常態曲線，並以視窗外離群比例直觀見證柯西重尾失效"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "修正標題、摘要與正文：移除「幾乎所有自然雜訊皆呈鐘形」之過度概括；釐清 i.i.d. CLT 不須第三與第四動差、Berry–Esseen 需有限第三絕對中心動差、Lindeberg 條件為每個 ε>0 截尾尾部二次動差總和除以總變異數趨零、標準柯西期望值與變異數皆未定義且第二非中心動差發散",
+    "補註小樣本 Berry–Esseen O(1/√n) 收斂速率與相依／重尾系統風險邊界"
+  ],
+  "unconfirmedLimits": [
+    "模擬器未納入 α-穩定分佈（Lévy Flight）之廣義中央極限定理收斂曲線"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-06T09:00:00.000Z",
+  "lastUpdated": "2026-12-07T09:00:00.000Z",
   "editorialMemoryDescription": "MIRARI 自主編輯品質管理記憶庫：記錄近期篇章學科分佈、敘事風格、互動模式與編輯檢查規則，提供每日自主創作管線跨日延續性與防重複依據。",
   "recentArticles": [
     {
@@ -1307,6 +1307,42 @@
       "coreConcept": "化學勢平衡導出克拉佩龍方程、克勞修斯－克拉佩龍指數蒸氣壓公式與高山／快鍋沸點物理",
       "pedagogyKey": "玉山主峰煮不熟泡麵與快鍋燉牛筋破題，對照冰水負斜率熔化線與 IAPWS-95 精密基準",
       "limitsIdentified": "定值汽化焓與理想氣體近似，遠離參考沸點或逼近臨界點須採 IAPWS-95 多參數狀態方程"
+    },
+    {
+      "articleId": "art-muon-time-dilation-relativity",
+      "slug": "muon-time-dilation-special-relativity",
+      "editorialCategory": "scientific_principles",
+      "discipline": "狹義相對論與高能粒子物理",
+      "narrativeStyle": "dual_frame_relativity_paradox",
+      "interactiveType": "relativity_dual_frame",
+      "interactiveComponent": "MuonRelativitySimulator",
+      "coreConcept": "宇宙射線渺子於地球系時間膨脹 γτ₀ 與渺子系大氣長度收縮 H/γ 給出完全一致之存活比例 exp(-H/(γvτ₀))",
+      "pedagogyKey": "每秒一顆渺子穿過手掌與古典百萬分之一存活率破題，並排對照雙參考系視角等價性",
+      "limitsIdentified": "恆定速率理想模型，忽略大氣電離能量損失與連續能譜分佈"
+    },
+    {
+      "articleId": "art-central-limit-theorem-galton",
+      "slug": "central-limit-theorem-galton-board",
+      "editorialCategory": "scientific_principles",
+      "discipline": "機率論與統計物理",
+      "narrativeStyle": "stochastic_convergence_paradox",
+      "interactiveType": "stochastic_distribution_convergence",
+      "interactiveComponent": "CentralLimitSimulator",
+      "coreConcept": "有限非零二階動差之特徵函數近似導出標準常態極限、Lindeberg 截尾尾部條件與變異數未定義之標準柯西分佈拒絕收斂",
+      "pedagogyKey": "擲骰子與歪斜分佈相加變鐘形破題，以柯西重尾反例劃清有限變異數適用邊界",
+      "limitsIdentified": "2,000 組有限抽樣具統計漲落，未納入 α-穩定分佈廣義極限曲線"
+    },
+    {
+      "articleId": "art-nernst-ghk-resting-potential",
+      "slug": "nernst-ghk-resting-membrane-potential",
+      "editorialCategory": "scientific_principles",
+      "discipline": "生物電化學與神經生理",
+      "narrativeStyle": "electrochemical_equilibrium_balance",
+      "interactiveType": "electrochemical_membrane_potential",
+      "interactiveComponent": "NernstGhkSimulator",
+      "coreConcept": "單離子能斯特電化學平衡與 GHK 多離子滲透率加權靜止膜電位（-67.3 mV）、高血鉀去極化與鈉湧入翻正",
+      "pedagogyKey": "5 奈米細胞膜千萬伏特每公尺電場破題，對照純鉀能斯特直線與 GHK 曲線低鉀偏離",
+      "limitsIdentified": "恆定電場單價離子穩態模型，未納入生電性鈉鉀幫浦直接電流與雙價鈣離子滲透"
     }
   ],
   "cumulativeGuidelines": {
@@ -1324,7 +1360,7 @@
           "displayName": "科學原理與思想實驗",
           "scope": "收錄一般科普、經典科學知識、科學現象、數學原理、理論解釋及思想實驗",
           "purpose": "主要目的是讓讀者理解科學，而非追逐最新消息。不限制物理學，也不要求每篇一定具有思想實驗",
-          "currentArticles": 73
+          "currentArticles": 76
         },
         "journal_interpretation": {
           "displayName": "期刊解讀",

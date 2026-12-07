@@ -1,0 +1,33 @@
+{
+  "articleId": "art-central-limit-theorem-galton",
+  "slug": "central-limit-theorem-galton-board",
+  "title": "為何許多獨立微擾相加會逼近鐘形曲線？中央極限定理與柯西分佈的失效邊界",
+  "knowledgePoints": [
+    {
+      "id": "kp-clt-characteristic-function",
+      "label": "中央極限定理與特徵函數高斯不動點",
+      "suggestedQuestion": "為什麼把均勻、偏態甚至雙峰分佈的獨立樣本相加，最後全都會變成常態鐘形曲線？",
+      "keywords": [
+        "中央極限定理",
+        "標準化樣本平均",
+        "特徵函數",
+        "常態分佈"
+      ],
+      "plainExplanation": "獨立同分佈隨機變數相加對應特徵函數相乘。只要單一變數具有限非零變異數（無須假設第三或第四動差存在），將 n 個標準化樣本相加並除以 √n 後，特徵函數展開式餘項隨 n 增大而消散，[1 - t²/(2n) + o(1/n)]^n → exp(-t²/2)，依分佈收斂至標準常態分佈 N(0, 1)。",
+      "anchorSentenceId": "sent-7313a871"
+    },
+    {
+      "id": "kp-clt-cauchy-failure",
+      "label": "Lindeberg 條件與柯西重尾分佈的失效邊界",
+      "suggestedQuestion": "在什麼條件下中央極限定理會徹底失效，就算取一萬筆平均也不會變成鐘形？",
+      "keywords": [
+        "Lindeberg條件",
+        "柯西分佈",
+        "變異數未定義",
+        "重尾分佈"
+      ],
+      "plainExplanation": "Lindeberg 條件要求對每個 ε > 0，截尾尾部二次動差總和除以總變異數趨於零（不可用最大單項變異數占比等價替代）。標準柯西分佈尾巴按 1/x² 緩慢衰減，期望值與變異數皆未定義且第二非中心動差發散；其特徵函數 φ(t) = exp(-|t|) 使任意 n 筆獨立同分佈樣本平均仍服從同一柯西分佈，不收斂至常態。",
+      "anchorSentenceId": "sent-a33c3132"
+    }
+  ]
+}

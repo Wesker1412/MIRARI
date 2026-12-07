@@ -1,0 +1,33 @@
+{
+  "articleId": "art-nernst-ghk-resting-potential",
+  "slug": "nernst-ghk-resting-membrane-potential",
+  "title": "為何靜止神經元內外存在 −70 mV 電壓差？能斯特方程與 GHK 膜電位平衡",
+  "knowledgePoints": [
+    {
+      "id": "kp-nernst-equilibrium",
+      "label": "單離子能斯特電化學平衡電位",
+      "suggestedQuestion": "細胞膜兩側的鉀離子濃度差是如何產生約 −89 mV 負電位的？",
+      "keywords": [
+        "能斯特方程",
+        "電化學平衡",
+        "鉀離子梯度",
+        "靜止膜電位"
+      ],
+      "plainExplanation": "細胞內 K⁺ 濃度（140 mM）遠高於細胞外（5 mM），熱擴散推著正電 K⁺ 外流並在膜內留下負電荷；當向內拉回的靜電位能與向外推的化學擴散功打平時，淨通量歸零，此時跨膜電位由能斯特方程 E_K = (RT/F) ln([K⁺]_o/[K⁺]_i) 給出，在 37°C 下約為 −89.1 mV。",
+      "anchorSentenceId": "sent-27ad71db"
+    },
+    {
+      "id": "kp-ghk-multi-ion-balance",
+      "label": "GHK 多離子滲透率加權與高血鉀去極化",
+      "suggestedQuestion": "既然 E_K 是 −89.1 mV，為何靜止神經元實測膜電位卻偏正落在 −67 mV 附近？",
+      "keywords": [
+        "GHK方程",
+        "恆定電場假設",
+        "鈉滲透率",
+        "高血鉀"
+      ],
+      "plainExplanation": "真實靜止細胞膜對 K⁺、Na⁺ 與 Cl⁻ 同時具不同滲透率（範例常數 P_K : P_Na : P_Cl = 1 : 0.04 : 0.45）。依 Goldman–Hodgkin–Katz 電壓方程多離子加權計算，37°C 下 [K⁺]_o = 5 mM 時 V_m 約 -67.3 mV（與 E_K ≈ -89.1 mV 之 +21.8 mV 差距為多離子共同加權結果，非全歸因鈉）；[K⁺]_o 升至 12 mM 時模型值去極化至 -57.3 mV，P_Na/P_K = 20 時模型值約 +47.6 mV。",
+      "anchorSentenceId": "sent-1dfbd40d"
+    }
+  ]
+}

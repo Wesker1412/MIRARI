@@ -1,0 +1,107 @@
+{
+  "articleId": "art-nernst-ghk-resting-potential",
+  "slug": "nernst-ghk-resting-membrane-potential",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-07T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-goldman-1943",
+        "citation": "Goldman, D. E. (1943). \"Potential, Impedance, and Rectification in Membranes.\" The Journal of General Physiology, 27(1), 37–60.",
+        "doi": "10.1085/jgp.27.1.37",
+        "peerReviewStatus": "已完成同行評審 (The Journal of General Physiology 1943 年恆定電場方程奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David E. Goldman (Columbia University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 The Journal of General Physiology Vol. 27, No. 1, pp. 37–60 (1943), DOI: 10.1085/jgp.27.1.37：確認基於跨膜恆定電場假設積分電擴散方程導出多離子膜電位公式。"
+        },
+        "verifiedClaims": [
+          "單一離子之化學擴散與靜電漂移平衡決定能斯特電位 E_X = (RT/zF) ln([X]_o / [X]_i)",
+          "在跨膜恆定電場假設下，K⁺、Na⁺ 與 Cl⁻ 共同滲透之零淨電流穩態膜電位由 GHK 電壓方程給出"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "能斯特電化學平衡方程與 GHK 恆定電場電壓方程之精確解析形式"
+          ],
+          "empiricalFindings": [
+            "典型哺乳動物神經元於 37°C 之靜止膜電位約 -67 至 -70 mV，在低 [K⁺]_o 區顯著偏離純鉀能斯特直線"
+          ],
+          "hypothesesAndModels": [
+            "GHK 方程假設均勻連續介質與恆定電場，忽略生電性鈉鉀幫浦直接電流（約 -2 至 -5 mV）與離子通道單列多離子佔位效應"
+          ]
+        }
+      },
+      {
+        "id": "ref-hodgkin-katz-1949",
+        "citation": "Hodgkin, A. L., & Katz, B. (1949). \"The effect of sodium ions on the electrical activity of the giant axon of the squid.\" The Journal of Physiology, 108(1), 37–77.",
+        "doi": "10.1113/jphysiol.1949.sp004310",
+        "peerReviewStatus": "已完成同行評審 (The Journal of Physiology 1949 年鈉假說與 GHK 應用經典論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Alan L. Hodgkin (University of Cambridge)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 The Journal of Physiology Vol. 108, No. 1, pp. 37–77 (1949), DOI: 10.1113/jphysiol.1949.sp004310：確認烏賊巨軸突實驗驗證靜止與動作電位對細胞外 Na⁺/K⁺ 濃度與相對滲透率之 GHK 定量關係。"
+        },
+        "verifiedClaims": [
+          "靜止時高 P_K 使膜電位貼近 E_K，而動作電位峰值時 P_Na/P_K 暴增至 20 以上使膜電位翻正過衝"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "相對滲透率權重控制膜電位在 E_K 與 E_Na 之間切換之定量機制"
+          ],
+          "empiricalFindings": [
+            "Hodgkin & Katz (1949) 改變外液鈉濃度直接改變烏賊巨軸突動作電位峰值與上升速率"
+          ],
+          "hypothesesAndModels": [
+            "單價離子 GHK 方程未直接納入 Ca²⁺ 等雙價離子滲透項"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "E_X = \\frac{RT}{z F} \\ln\\!\\left(\\frac{[X]_o}{[X]_i}\\right)",
+        "unitConsistency": "RT/F 單位為 (J/(mol·K)·K)/(C/mol) = J/C = V，37°C 時為 26.73 mV，對數引數 [X]_o/[X]_i 無因次",
+        "verified": true
+      },
+      {
+        "formula": "V_m = \\frac{RT}{F} \\ln\\!\\left( \\frac{P_{\\text{K}}[\\text{K}^+]_o + P_{\\text{Na}}[\\text{Na}^+]_o + P_{\\text{Cl}}[\\text{Cl}^-]_i}{P_{\\text{K}}[\\text{K}^+]_i + P_{\\text{Na}}[\\text{Na}^+]_i + P_{\\text{Cl}}[\\text{Cl}^-]_o} \\right)",
+        "unitConsistency": "分子與分母各項同具 [m/s · mol/m³] 因次，比值無因次，乘以 RT/F 得跨膜電位 V_m [mV]；預設參數精確輸出 -67.3 mV",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 T = 37°C（RT/F = 26.73 mV）、[K⁺]_i = 140 mM、[Na⁺]_i = 15 mM、[Na⁺]_o = 145 mM、[Cl⁻]_i = 10 mM、[Cl⁻]_o = 110 mM 即時求解能斯特電位 E_K, E_Na, E_Cl 與 GHK 電壓 V_m",
+      "numericalMethod": "於對數橫軸 [K⁺]_o ∈ [2, 100] mM 採 60 點均勻對數步進繪製 GHK 曲線與純鉀能斯特直線，確保正文所有範例數值（-89.1 mV, +60.6 mV, -64.1 mV, -67.3 mV）與模擬器完全一致",
+      "modelAssumptionsAndLimits": "採單價離子恆定電場穩態公式，未納入生電性鈉鉀幫浦直接超極化電流與雙價鈣離子滲透"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "5 奈米細胞膜上千萬伏特每公尺電場破題 -> 單離子擴散與靜電拉回導出能斯特方程 -> 三離子滲透率加權拔河導出 GHK 方程 -> 精算 -67.3 mV 與動作電位翻正 -> 互動模擬器觀察低 [K⁺]_o 偏離與高血鉀去極化 -> 鈉鉀幫浦與蛋白質濾孔邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "能斯特平衡電位（Nernst Potential）",
+        "intuitiveExplanation": "某一種離子「想順濃度擴散出去」與「被膜內異性電荷拉回來」剛好打平、淨流動歸零時的跨膜電壓"
+      },
+      {
+        "term": "GHK 恆定電場方程",
+        "intuitiveExplanation": "當鉀、鈉、氯三種離子同時透過不同大小的門縫進出細胞膜時，依各自滲透率加權算出最終零淨電流膜電位的總平衡式"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "沒有金屬電極也沒有強酸的神經元，如何單靠離子濃度梯度與滲透率差異，在 5 奈米細胞膜上穩穩鎖住約 −67 mV 的靜止膜電位？",
+    "interactiveRole": "NernstGhkSimulator 在對數 [K⁺]_o 座標上同圖對照 GHK 曲線與純鉀能斯特直線，讓讀者親手測試高血鉀去極化與動作電位鈉滲透率暴增翻正效應"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "精確對齊 37°C 同組模擬常數之 GHK 輸出：[K⁺]_o = 5 → 12 mM 為 -67.3 → -57.3 mV，P_Na/P_K = 20 為 +47.6 mV（明標為模型值，非普遍哺乳類動作電位或臨床閾值），並釐清與 E_K ≈ -89.1 mV 之 +21.8 mV 差距屬多離子加權結果而非全歸因鈉",
+    "明確補註生電性 Na⁺/K⁺-ATPase 幫浦之直接貢獻（約 -2 至 -5 mV）與單列濾孔非均勻介質邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入動態電壓門控通道動力學（參見站內 Hodgkin–Huxley 動作電位篇）與細胞體積滲透壓耦合"
+  ]
+}

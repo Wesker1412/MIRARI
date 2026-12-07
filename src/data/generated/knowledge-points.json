@@ -1727,6 +1727,39 @@
     ]
   },
   {
+    "articleId": "art-central-limit-theorem-galton",
+    "slug": "central-limit-theorem-galton-board",
+    "title": "為何許多獨立微擾相加會逼近鐘形曲線？中央極限定理與柯西分佈的失效邊界",
+    "knowledgePoints": [
+      {
+        "id": "kp-clt-characteristic-function",
+        "label": "中央極限定理與特徵函數高斯不動點",
+        "suggestedQuestion": "為什麼把均勻、偏態甚至雙峰分佈的獨立樣本相加，最後全都會變成常態鐘形曲線？",
+        "keywords": [
+          "中央極限定理",
+          "標準化樣本平均",
+          "特徵函數",
+          "常態分佈"
+        ],
+        "plainExplanation": "獨立同分佈隨機變數相加對應特徵函數相乘。只要單一變數具有限非零變異數（無須假設第三或第四動差存在），將 n 個標準化樣本相加並除以 √n 後，特徵函數展開式餘項隨 n 增大而消散，[1 - t²/(2n) + o(1/n)]^n → exp(-t²/2)，依分佈收斂至標準常態分佈 N(0, 1)。",
+        "anchorSentenceId": "sent-7313a871"
+      },
+      {
+        "id": "kp-clt-cauchy-failure",
+        "label": "Lindeberg 條件與柯西重尾分佈的失效邊界",
+        "suggestedQuestion": "在什麼條件下中央極限定理會徹底失效，就算取一萬筆平均也不會變成鐘形？",
+        "keywords": [
+          "Lindeberg條件",
+          "柯西分佈",
+          "變異數未定義",
+          "重尾分佈"
+        ],
+        "plainExplanation": "Lindeberg 條件要求對每個 ε > 0，截尾尾部二次動差總和除以總變異數趨於零（不可用最大單項變異數占比等價替代）。標準柯西分佈尾巴按 1/x² 緩慢衰減，期望值與變異數皆未定義且第二非中心動差發散；其特徵函數 φ(t) = exp(-|t|) 使任意 n 筆獨立同分佈樣本平均仍服從同一柯西分佈，不收斂至常態。",
+        "anchorSentenceId": "sent-a33c3132"
+      }
+    ]
+  },
+  {
     "articleId": "art-chandrasekhar-limit",
     "slug": "chandrasekhar-limit-white-dwarf",
     "title": "恆星命運的重力休止符：錢德拉塞卡極限與電子簡併壓的極致博弈",
@@ -5105,6 +5138,72 @@
         ],
         "plainExplanation": "量子色動力學在低能下無法用傳統公式展開。過去理論依賴對撞機實驗數據推算強子真空極化；然而 BMW 協作組在超級電腦上將時空切成微觀網格進行直接路徑積分，算出強子真空極化的數值明顯大於傳統方法，將理論值大幅向上推升，使得理論與實測的差距縮小至僅 1.5 到 2 個標準差，讓新物理信號重新陷入迷霧。",
         "anchorSentenceId": "sent-7f5792a7"
+      }
+    ]
+  },
+  {
+    "articleId": "art-muon-time-dilation-relativity",
+    "slug": "muon-time-dilation-special-relativity",
+    "title": "壽命僅 2.2 微秒的宇宙射線渺子，為何能活著抵達地表？時間膨脹與長度收縮的雙視角對照",
+    "knowledgePoints": [
+      {
+        "id": "kp-muon-classical-paradox",
+        "label": "渺子固有壽命與古典存活困境",
+        "suggestedQuestion": "按牛頓古典力學估算，為什麼高空生成的宇宙射線渺子幾乎不可能活著抵達地表？",
+        "keywords": [
+          "宇宙射線渺子",
+          "固有壽命",
+          "指數衰變",
+          "古典困境"
+        ],
+        "plainExplanation": "渺子在靜止時的平均壽命僅 τ₀ ≈ 2.197 微秒。以 0.995c 飛行時，古典平均衰變距離只有約 655 公尺；穿越 10 公里大氣相當於超過 15 個平均壽命，古典預測存活比例驟降至 exp(-15.26) ≈ 2.36×10⁻⁷，每四百萬顆活不到一顆。",
+        "anchorSentenceId": "sent-5f36179a"
+      },
+      {
+        "id": "kp-muon-dual-frame-equivalence",
+        "label": "時間膨脹與長度收縮的雙參考系等價",
+        "suggestedQuestion": "地球觀測者與渺子自己看到的物理現象完全不同，為何兩邊算出的存活率一模一樣？",
+        "keywords": [
+          "時間膨脹",
+          "長度收縮",
+          "勞倫茲因子",
+          "參考系等價"
+        ],
+        "plainExplanation": "在 β = 0.995（γ ≈ 10.01）下，地球系看到大氣厚 10 公里但渺子壽命拉長為 γτ₀ ≈ 22.0 微秒；渺子系看到自己壽命仍是 2.197 微秒但大氣收縮成 H/γ ≈ 1.00 公里。兩者算出的無因次指數引數皆為 H/(γvτ₀)，給出完全相同的 21.8% 存活率。",
+        "anchorSentenceId": "sent-34ceca85"
+      }
+    ]
+  },
+  {
+    "articleId": "art-nernst-ghk-resting-potential",
+    "slug": "nernst-ghk-resting-membrane-potential",
+    "title": "為何靜止神經元內外存在 −70 mV 電壓差？能斯特方程與 GHK 膜電位平衡",
+    "knowledgePoints": [
+      {
+        "id": "kp-nernst-equilibrium",
+        "label": "單離子能斯特電化學平衡電位",
+        "suggestedQuestion": "細胞膜兩側的鉀離子濃度差是如何產生約 −89 mV 負電位的？",
+        "keywords": [
+          "能斯特方程",
+          "電化學平衡",
+          "鉀離子梯度",
+          "靜止膜電位"
+        ],
+        "plainExplanation": "細胞內 K⁺ 濃度（140 mM）遠高於細胞外（5 mM），熱擴散推著正電 K⁺ 外流並在膜內留下負電荷；當向內拉回的靜電位能與向外推的化學擴散功打平時，淨通量歸零，此時跨膜電位由能斯特方程 E_K = (RT/F) ln([K⁺]_o/[K⁺]_i) 給出，在 37°C 下約為 −89.1 mV。",
+        "anchorSentenceId": "sent-27ad71db"
+      },
+      {
+        "id": "kp-ghk-multi-ion-balance",
+        "label": "GHK 多離子滲透率加權與高血鉀去極化",
+        "suggestedQuestion": "既然 E_K 是 −89.1 mV，為何靜止神經元實測膜電位卻偏正落在 −67 mV 附近？",
+        "keywords": [
+          "GHK方程",
+          "恆定電場假設",
+          "鈉滲透率",
+          "高血鉀"
+        ],
+        "plainExplanation": "真實靜止細胞膜對 K⁺、Na⁺ 與 Cl⁻ 同時具不同滲透率（範例常數 P_K : P_Na : P_Cl = 1 : 0.04 : 0.45）。依 Goldman–Hodgkin–Katz 電壓方程多離子加權計算，37°C 下 [K⁺]_o = 5 mM 時 V_m 約 -67.3 mV（與 E_K ≈ -89.1 mV 之 +21.8 mV 差距為多離子共同加權結果，非全歸因鈉）；[K⁺]_o 升至 12 mM 時模型值去極化至 -57.3 mV，P_Na/P_K = 20 時模型值約 +47.6 mV。",
+        "anchorSentenceId": "sent-1dfbd40d"
       }
     ]
   },

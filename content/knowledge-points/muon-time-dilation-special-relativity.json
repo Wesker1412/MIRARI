@@ -1,0 +1,33 @@
+{
+  "articleId": "art-muon-time-dilation-relativity",
+  "slug": "muon-time-dilation-special-relativity",
+  "title": "壽命僅 2.2 微秒的宇宙射線渺子，為何能活著抵達地表？時間膨脹與長度收縮的雙視角對照",
+  "knowledgePoints": [
+    {
+      "id": "kp-muon-classical-paradox",
+      "label": "渺子固有壽命與古典存活困境",
+      "suggestedQuestion": "按牛頓古典力學估算，為什麼高空生成的宇宙射線渺子幾乎不可能活著抵達地表？",
+      "keywords": [
+        "宇宙射線渺子",
+        "固有壽命",
+        "指數衰變",
+        "古典困境"
+      ],
+      "plainExplanation": "渺子在靜止時的平均壽命僅 τ₀ ≈ 2.197 微秒。以 0.995c 飛行時，古典平均衰變距離只有約 655 公尺；穿越 10 公里大氣相當於超過 15 個平均壽命，古典預測存活比例驟降至 exp(-15.26) ≈ 2.36×10⁻⁷，每四百萬顆活不到一顆。",
+      "anchorSentenceId": "sent-5f36179a"
+    },
+    {
+      "id": "kp-muon-dual-frame-equivalence",
+      "label": "時間膨脹與長度收縮的雙參考系等價",
+      "suggestedQuestion": "地球觀測者與渺子自己看到的物理現象完全不同，為何兩邊算出的存活率一模一樣？",
+      "keywords": [
+        "時間膨脹",
+        "長度收縮",
+        "勞倫茲因子",
+        "參考系等價"
+      ],
+      "plainExplanation": "在 β = 0.995（γ ≈ 10.01）下，地球系看到大氣厚 10 公里但渺子壽命拉長為 γτ₀ ≈ 22.0 微秒；渺子系看到自己壽命仍是 2.197 微秒但大氣收縮成 H/γ ≈ 1.00 公里。兩者算出的無因次指數引數皆為 H/(γvτ₀)，給出完全相同的 21.8% 存活率。",
+      "anchorSentenceId": "sent-34ceca85"
+    }
+  ]
+}
