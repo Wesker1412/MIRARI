@@ -1,0 +1,33 @@
+{
+  "articleId": "art-central-limit-theorem-galton",
+  "slug": "central-limit-theorem-galton-board",
+  "title": "為何幾乎所有自然雜訊都長成鐘形曲線？中央極限定理與柯西分佈的失效邊界",
+  "knowledgePoints": [
+    {
+      "id": "kp-clt-characteristic-function",
+      "label": "中央極限定理與特徵函數高斯不動點",
+      "suggestedQuestion": "為什麼把均勻、偏態甚至雙峰分佈的獨立樣本相加，最後全都會變成常態鐘形曲線？",
+      "keywords": [
+        "中央極限定理",
+        "標準化樣本平均",
+        "特徵函數",
+        "常態分佈"
+      ],
+      "plainExplanation": "獨立隨機變數相加對應特徵函數相乘。只要單一變數變異數有限（σ² < ∞），將 n 個標準化樣本相加並除以 √n 後，特徵函數展開式中的三階偏度與更高階項會隨 n 增大而消散，只剩下 [1 - t²/(2n)]^n → exp(-t²/2)，精確收斂至標準常態分佈 N(0, 1)。",
+      "anchorSentenceId": "sent-4372a73a"
+    },
+    {
+      "id": "kp-clt-cauchy-failure",
+      "label": "Lindeberg 條件與柯西重尾分佈的失效邊界",
+      "suggestedQuestion": "在什麼條件下中央極限定理會徹底失效，就算取一萬筆平均也不會變成鐘形？",
+      "keywords": [
+        "Lindeberg條件",
+        "柯西分佈",
+        "無限變異數",
+        "重尾分佈"
+      ],
+      "plainExplanation": "標準柯西分佈尾巴按 1/x² 緩慢衰減，期望值未定義且變異數發散至無窮大。其特徵函數 φ(t) = exp(-|t|) 使得任意 n 筆獨立樣本平均依然服從一模一樣的柯西分佈，偶發的極端離群值永遠能一把拉偏平均，徹底拒絕收斂成高斯鐘形。",
+      "anchorSentenceId": "sent-31528a8c"
+    }
+  ]
+}

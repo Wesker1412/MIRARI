@@ -108,6 +108,9 @@ import { MilankovitchOrbitSimulator } from '../article/MilankovitchOrbitSimulato
 import { Bb84QkdSimulator } from '../article/Bb84QkdSimulator';
 import { ChladniPlateSimulator } from '../article/ChladniPlateSimulator';
 import { ClausiusClapeyronSimulator } from '../article/ClausiusClapeyronSimulator';
+import { MuonRelativitySimulator } from '../article/MuonRelativitySimulator';
+import { CentralLimitSimulator } from '../article/CentralLimitSimulator';
+import { NernstGhkSimulator } from '../article/NernstGhkSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1401,6 +1404,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['克勞修斯－克拉佩龍方程', '飽和蒸氣壓', '海拔與沸點', '壓力鍋熱力學', 'IAPWS-95'],
     component: ClausiusClapeyronSimulator,
+  },
+  MuonRelativitySimulator: {
+    id: 'MuonRelativitySimulator',
+    nameZh: '宇宙射線渺子雙參考系（時間膨脹 vs 長度收縮）模擬器',
+    descriptionZh: '並排呈現地球參考系之時間膨脹與渺子靜止系之大氣長度收縮，驗證雙系給出完全一致之相對論存活率並對比古典衰變預測。',
+    parameters: [],
+    keyConcepts: ['狹義相對論', '時間膨脹', '長度收縮', '勞倫茲因子', '宇宙射線渺子'],
+    component: MuonRelativitySimulator,
+  },
+  CentralLimitSimulator: {
+    id: 'CentralLimitSimulator',
+    nameZh: '中央極限定理收斂與柯西重尾失效模擬器',
+    descriptionZh: '以 2,000 組獨立抽樣對照均勻、指數偏態與雙峰母體收斂至標準常態 N(0, 1) 之過程，並呈現無限變異數柯西分佈拒絕收斂之重尾失效邊界。',
+    parameters: [],
+    keyConcepts: ['中央極限定理', '特徵函數', 'Lindeberg 條件', '柯西分佈', '重尾失效'],
+    component: CentralLimitSimulator,
+  },
+  NernstGhkSimulator: {
+    id: 'NernstGhkSimulator',
+    nameZh: '能斯特平衡與 GHK 多離子靜止膜電位模擬器',
+    descriptionZh: '於對數細胞外鉀濃度座標同圖對照 GHK 多離子膜電位曲線與純鉀能斯特直線，直觀展示低鉀區鈉漏偏離、高血鉀去極化與動作電位翻正。',
+    parameters: [],
+    keyConcepts: ['能斯特方程', 'GHK 電壓方程', '靜止膜電位', '相對離子滲透率', '高血鉀去極化'],
+    component: NernstGhkSimulator,
   },
 };
 

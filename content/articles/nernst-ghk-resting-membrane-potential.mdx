@@ -1,0 +1,90 @@
+---
+id: "art-nernst-ghk-resting-potential"
+slug: "nernst-ghk-resting-membrane-potential"
+version: 1
+publishedDate: "2026-12-07"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "electrochemical_equilibrium_balance"
+format: "depth"
+formatBadgeText: "生物電化學與神經生理"
+title: "為何靜止神經元內外存在 −70 mV 電壓差？能斯特方程與 GHK 膜電位平衡"
+subtitle: "從化學擴散與靜電漂移的拔河推導單離子能斯特電位，並以 Goldman（1943）與 Hodgkin–Katz（1949）恆定電場方程解開多離子靜止膜電位"
+summary: "即使一顆神經元完全沒有發放動作電位、處於安靜的「靜止狀態」，它的細胞膜內側相對於外側依然穩定維持約 −67 至 −70 毫伏（mV）的負電位。這股跨越僅 5 奈米厚細胞膜的微型電池，究竟是怎麼建立的？關鍵在於細胞膜兩側懸殊的鉀（K⁺）、鈉（Na⁺）與氯（Cl⁻）離子濃度梯度，以及細胞膜對不同離子截然不同的滲透率。本文從化學擴散力與靜電吸引力平衡推導單離子「能斯特方程（Nernst Equation）」，進而結合 David E. Goldman（1943）與 Alan L. Hodgkin、Bernard Katz（1949）建立的 GHK 電壓方程，定量解釋為何靜止膜電位會貼近、卻又略高於鉀離子平衡電位 E_K ≈ −89 mV，以及細胞外高血鉀為何會瞬間威脅心臟與神經興奮性。"
+topicIds:
+  - "topic-biophysics"
+  - "topic-thermodynamics-statmech"
+tags:
+  - "能斯特方程"
+  - "GHK方程"
+  - "靜止膜電位"
+  - "鉀離子梯度"
+  - "電化學平衡"
+  - "高血鉀"
+difficultyLevel: "intermediate"
+interactiveComponent: "NernstGhkSimulator"
+interactiveType: "electrochemical_membrane_potential"
+estimatedReadTimeMinutes: 13
+leadParagraph: "如果你拿一根尖端不到一微米的玻璃微電極，輕輕刺進一顆處於完全靜止狀態的哺乳動物神經元，示波器上的電壓讀數會立刻從 0 mV 掉到大約 −67 至 −70 mV。換算成電場強度，跨越僅約 5 奈米厚的細胞脂質雙層膜，這相當於每公尺超過一千四百萬伏特的驚人電場——比閃電擊穿空氣的電場還要強上數倍！這座微型生物電池既沒有鋰金屬也沒有硫酸，它是如何單靠幾種常見鹽類離子，就穩穩鎖住這個負電壓的？"
+quoteLead: "靜止膜電位不是靜止不動的死水，而是鉀離子想往外逃、鈉離子想往內衝，最終在滲透率加權下達成的零淨電流動態僵局。"
+authors:
+  - name: "MIRARI 生物物理與電生理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-goldman-1943"
+    citation: "Goldman, D. E. (1943). \"Potential, Impedance, and Rectification in Membranes.\" The Journal of General Physiology, 27(1), 37–60."
+    doi: "10.1085/jgp.27.1.37"
+  - id: "ref-hodgkin-katz-1949"
+    citation: "Hodgkin, A. L., & Katz, B. (1949). \"The effect of sodium ions on the electrical activity of the giant axon of the squid.\" The Journal of Physiology, 108(1), 37–77."
+    doi: "10.1113/jphysiol.1949.sp004310"
+---
+
+## 一、化學擴散 vs 靜電拉回：能斯特平衡電位
+
+活細胞仰賴消耗 ATP 的**鈉鉀幫浦（$\text{Na}^+/\text{K}^+$-ATPase）**日夜運轉，在細胞膜兩側維持極端不對稱的離子濃度梯度。以典型哺乳動物神經元為例（$T = 37^\circ\text{C} = 310.15\,\text{K}$）：
+- 細胞內鉀離子高達 $[\text{K}^+]_i = 140\,\text{mM}$，細胞外僅 $[\text{K}^+]_o = 5\,\text{mM}$；
+- 細胞內鈉離子僅 $[\text{Na}^+]_i = 15\,\text{mM}$，細胞外高達 $[\text{Na}^+]_o = 145\,\text{mM}$；
+- 細胞內氯離子約 $[\text{Cl}^-]_i = 10\,\text{mM}$，細胞外約 $[\text{Cl}^-]_o = 110\,\text{mM}$。
+
+先想像一種極簡情境：細胞膜**只允許 $\text{K}^+$ 通過**。由於膜內 $\text{K}^+$ 濃度是膜外的 $28$ 倍，熱擴散會驅使帶正電的 $\text{K}^+$ 順著濃度梯度往膜外流出。但每流出一批正離子，膜內就會留下無法穿膜的帶負電大分子（蛋白質與磷酸基），使膜內電位迅速轉負。這股負電位反過來把正電的 $\text{K}^+$ 往膜內拉回！
+
+當「往外推的化學擴散功」與「往內拉的靜電位能」分毫不差抵銷時，淨離子通量歸零，此時的跨膜電位即為**能斯特平衡電位（Nernst Equilibrium Potential）**：
+
+$$E_X = \frac{RT}{z F} \ln\!\left(\frac{[X]_o}{[X]_i}\right)$$
+
+請檢驗因次：氣體常數 $R = 8.3145\,\text{J/(mol}\cdot\text{K)}$、絕對溫度 $T$（$\text{K}$）、法拉第常數 $F = 96{,}485.33\,\text{C/mol}$、離子價數 $z$（無因次），因此 $\frac{RT}{F}$ 的單位為 $\text{J/C} = \text{V}$（在 $37^\circ\text{C}$ 時約 $26.73\,\text{mV}$，換算常用對數 $\log_{10}$ 斜率約 $61.54\,\text{mV/decade}$）。代入上述典型濃度可得三種離子各自的平衡電位：
+- $E_{\text{K}} = 26.73 \ln(5/140) \approx \mathbf{-89.1\,\text{mV}}$；
+- $E_{\text{Na}} = 26.73 \ln(145/15) \approx \mathbf{+60.6\,\text{mV}}$；
+- $E_{\text{Cl}} = -26.73 \ln(110/10) \approx \mathbf{-64.1\,\text{mV}}$。
+
+## 二、多離子拔河：Goldman–Hodgkin–Katz（GHK）電壓方程
+
+如果真實細胞膜只對 $\text{K}^+$ 通透，靜止膜電位就應該死鎖在 $-89.1\,\text{mV}$。但實驗測得的靜止電位卻總是偏正約 $20\,\text{mV}$（落在 $-67\text{–}-70\,\text{mV}$ 附近）——原因在於靜止細胞膜對 $\text{Na}^+$ 與 $\text{Cl}^-$ 也存在微小的背景漏電流！
+
+1943 年，大衛·戈德曼（David E. Goldman）在《The Journal of General Physiology》假設跨膜電場為均勻常數（**恆定電場假設，Constant-Field Assumption**），積分能斯特－普朗克電擴散方程；1949 年，艾倫·霍奇金（Alan L. Hodgkin）與伯納德·卡茨（Bernard Katz）在《The Journal of Physiology》將此式應用於烏賊巨軸突實驗，建立了著名的 **GHK 電壓方程（Goldman–Hodgkin–Katz Voltage Equation）**：
+
+$$V_m = \frac{RT}{F} \ln\!\left( \frac{P_{\text{K}}[\text{K}^+]_o + P_{\text{Na}}[\text{Na}^+]_o + P_{\text{Cl}}[\text{Cl}^-]_i}{P_{\text{K}}[\text{K}^+]_i + P_{\text{Na}}[\text{Na}^+]_i + P_{\text{Cl}}[\text{Cl}^-]_o} \right)$$
+
+請留意負離子 $\text{Cl}^-$ 的內外濃度位置與正離子相反（分子放 $[\text{Cl}^-]_i$、分母放 $[\text{Cl}^-]_o$），因為其價數 $z = -1$。這條公式的物理直覺極為清晰：**靜止膜電位 $V_m$ 是各離子平衡電位以「滲透率 $P_X$」加權拔河的零淨電流穩態。**
+
+在典型靜止神經元中，相對滲透率約為 $P_{\text{K}} : P_{\text{Na}} : P_{\text{Cl}} = 1.00 : 0.04 : 0.45$。代入上述 $37^\circ\text{C}$ 濃度數值：
+
+$$V_m = 26.73 \ln\!\left(\frac{1(5) + 0.04(145) + 0.45(10)}{1(140) + 0.04(15) + 0.45(110)}\right) = 26.73 \ln\!\left(\frac{15.3}{190.1}\right) \approx \mathbf{-67.3\,\text{mV}}$$
+
+僅僅 $4\%$ 的微弱鈉離子滲透率，就足以把膜電位從 $E_{\text{K}} = -89.1\,\text{mV}$ 往上拉升超過 $20\,\text{mV}$！而當神經元發放動作電位時，電壓門控鈉通道瞬間打開使 $P_{\text{Na}} / P_{\text{K}}$ 暴增至 $20$ 以上，GHK 方程立刻給出正電位過衝（約 $+40\,\text{mV}$），這正是 Hodgkin 與 Katz（1949）「鈉假說」的定量核心。
+
+## 三、動手驗證：細胞外鉀濃度與滲透率權重曲線
+
+下方模擬器即時計算並繪製 $V_m$ 隨對數細胞外鉀濃度 $\log_{10}[\text{K}^+]_o$（$2\text{–}100\,\text{mM}$）變化的 GHK 曲線，並與純鉀離子能斯特直線 $E_{\text{K}}$ 同圖對照（預設 $T = 37^\circ\text{C}$、$[\text{K}^+]_o = 5\,\text{mM}$、$P_{\text{Na}}/P_{\text{K}} = 0.04$、$P_{\text{Cl}}/P_{\text{K}} = 0.45$）：
+
+1. **觀察低 $[\text{K}^+]_o$ 偏離能斯特直線**：在預設靜止狀態下，觀察藍色 GHK 曲線在高 $[\text{K}^+]_o$ 區幾乎與虛線 $E_{\text{K}}$ 平行，但在低 $[\text{K}^+]_o$（$2\text{–}10\,\text{mM}$）處明顯向上彎曲偏離——這正是 $P_{\text{Na}}[\text{Na}^+]_o$ 項在分子中占比上升的直接結果。
+2. **模擬臨床高血鉀症**：點擊「高血鉀去極化 ($[\text{K}^+]_o = 12\,\text{mM}$)」或向右拖動 $[\text{K}^+]_o$ 滑桿，觀察 $V_m$ 從 `-67.3 mV` 顯著去極化至約 `-55.0 mV`，逼近動作電位閾值並可能導致鈉通道失活而引發致命心律不整。
+3. **模擬動作電位峰值**：點擊「動作電位鈉湧入 ($P_{\text{Na}}/P_{\text{K}} = 20$)」，見證膜電位瞬間翻正突破 `+40 mV`。
+
+<InteractiveExperiment id="NernstGhkSimulator" />
+
+## 四、恆定電場假設的物理邊界
+
+GHK 方程是電生理學最經典的解析工具，但在精密定量上仍有兩項重要限制：
+1. **忽略生電性鈉鉀幫浦的直接電流**：$\text{Na}^+/\text{K}^+$-ATPase 每消耗一分子 ATP 會泵出 $3$ 顆 $\text{Na}^+$ 並泵入 $2$ 顆 $\text{K}^+$，本身帶有淨外向正電流，會額外讓真實靜止膜電位再偏負約 $2\text{–}5\,\text{mV}$。
+2. **離子通道並非均勻連續介質**：Goldman（1943）假設離子在均勻脂質膜內獨立擴散且電場恆定，但現代結構生物學證實離子是透過蛋白質選擇性濾孔以單列排隊方式（Multi-Ion Occupancy）通過；在高濃度或雙價離子（如 $\text{Ca}^{2+}$）顯著參與時，須改用離散位能障模型或直接求解泊松－能斯特－普朗克（PNP）方程。

@@ -1,0 +1,107 @@
+{
+  "articleId": "art-muon-time-dilation-relativity",
+  "slug": "muon-time-dilation-special-relativity",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-07T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-rossi-hall-1941",
+        "citation": "Rossi, B., & Hall, D. B. (1941). \"Variation of the Rate of Decay of Mesotrons with Momentum.\" Physical Review, 59(3), 223–228.",
+        "doi": "10.1103/PhysRev.59.223",
+        "peerReviewStatus": "已完成同行評審 (Physical Review 1941 年宇宙射線渺子時間膨脹奠基實驗)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Bruno Rossi (Cornell University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Physical Review Vol. 59, No. 3, pp. 223–228 (1941), DOI: 10.1103/PhysRev.59.223：確認於不同海拔與動量區間比較宇宙射線渺子衰變率，並以等效吸收層分離電離能量損失與純時間衰變。"
+        },
+        "verifiedClaims": [
+          "高速宇宙射線渺子之實驗室衰變率隨動量增加而顯著降低，符合狹義相對論時間膨脹預測 τ_lab = γ τ_0",
+          "在地球系（時間膨脹）與渺子靜止系（大氣長度收縮 H' = H/γ）中計算之無因次存活比例 exp(-H/(γvτ_0)) 完全相等"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "狹義相對論勞倫茲因子 γ = 1/√(1 - β²)、時間膨脹 τ = γτ₀ 與長度收縮 H' = H/γ 之數學等價性"
+          ],
+          "empiricalFindings": [
+            "Rossi & Hall (1941) 高山與海平面對照實驗直接觀測到高速渺子衰變率隨動量下降"
+          ],
+          "hypothesesAndModels": [
+            "本文互動模擬器採單一恆定速率且忽略大氣電離能量損失之理想化雙參考系模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-frisch-smith-1963",
+        "citation": "Frisch, D. H., & Smith, J. H. (1963). \"Measurement of the Relativistic Time Dilation Using μ-Mesons.\" American Journal of Physics, 31(5), 342–355.",
+        "doi": "10.1119/1.1969508",
+        "peerReviewStatus": "已完成同行評審 (American Journal of Physics 1963 年華盛頓山渺子經典實驗)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David H. Frisch (Massachusetts Institute of Technology)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 American Journal of Physics Vol. 31, No. 5, pp. 342–355 (1963), DOI: 10.1119/1.1969508：確認華盛頓山（~1,910 m）與劍橋海平面對照量測約 0.995c 渺子通量並驗證 γ ≈ 8.8 時間膨脹效應。"
+        },
+        "verifiedClaims": [
+          "Frisch & Smith (1963) 比較華盛頓山與海平面之 0.995c 渺子通量，直接定量驗證狹義相對論時間膨脹"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "渺子固有壽命 τ₀ ≈ 2.197 μs 與指數衰變律 N/N₀ = exp(-t/τ)"
+          ],
+          "empiricalFindings": [
+            "華盛頓山對照實驗於鐵吸收層補償後測得與相對論一致之地表存活率"
+          ],
+          "hypothesesAndModels": [
+            "實際大氣渺子具連續能譜與能量衰減，單速模擬為核心機制示範"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\gamma = \\frac{1}{\\sqrt{1 - \\beta^2}}, \\qquad \\beta = \\frac{v}{c}",
+        "unitConsistency": "速率 v 與光速 c 同具 [m/s]，β 與勞倫茲因子 γ 均為無因次量",
+        "verified": true
+      },
+      {
+        "formula": "\\frac{N}{N_0} = \\exp\\!\\left(-\\frac{H}{\\gamma v \\tau_0}\\right)",
+        "unitConsistency": "高度 H [m]、速率 v [m/s] 與固有壽命 τ₀ [s] 組成無因次指數引數 H/(γvτ₀)，於 β=0.995、H=10 km 得 21.8%",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以恆定速率狹義相對論衰變律（τ₀ = 2.197 μs, c = 2.99792458×10⁸ m/s）同步計算地球系膨脹壽命 γτ₀、渺子系收縮大氣厚度 H/γ、相對論存活率 exp(-H/(γvτ₀)) 與古典存活率 exp(-H/(vτ₀))",
+      "numericalMethod": "精確解析計算，確保於任意 β ∈ [0.50, 0.9995] 與 H ∈ [5, 20] km 下地球系與渺子系輸出完全一致之存活率",
+      "modelAssumptionsAndLimits": "假設渺子全程垂直恆定速率飛行，忽略大氣電離能量損失（~2 GeV）與初級宇宙射線生成高度分佈"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "每秒一顆渺子穿過手掌的日常震撼 -> 計算古典存活率 2.36×10⁻⁷ 困境 -> 地球系時間膨脹與渺子系長度收縮雙視角對照 -> Rossi–Hall 與 Frisch–Smith 實驗驗證 -> 雙參考系互動模擬器 -> 真實大氣電離能量損失邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "固有壽命（Proper Lifetime, τ₀）",
+        "intuitiveExplanation": "在粒子自己靜止不動的參考系裡量測到的平均壽命（渺子約 2.197 微秒），就像粒子隨身攜帶的手錶所計的時間"
+      },
+      {
+        "term": "勞倫茲因子（Lorentz Factor, γ）",
+        "intuitiveExplanation": "衡量速度逼近光速時時間膨脹與長度收縮倍率的縮放係數；在 99.5% 光速下 γ 約為 10，代表外部看來時鐘慢 10 倍、或粒子看來距離縮 10 倍"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "靜止平均壽命僅 2.197 微秒、按古典力學幾乎全數在半空衰變的宇宙射線渺子，為何在地球系與渺子系兩種迥異敘事下都能算出完全一致的 21.8% 地表存活率？",
+    "interactiveRole": "MuonRelativitySimulator 並排呈現地球參考系（大氣 H 與膨脹壽命 γτ₀）與渺子靜止系（收縮大氣 H/γ 與固有壽命 τ₀），讓讀者拖動 β 與 H 親眼驗證雙系輸出完全相等的存活率並對比古典預測"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "精確對齊 β = 0.995、H = 10 km、τ₀ = 2.197 μs 之數值（γ ≈ 10.01、古典存活率 2.36×10⁻⁷、相對論存活率 21.8%），確保正文與模擬器讀數完全一致",
+    "明確區分單速理想模型與 Rossi–Hall / Frisch–Smith 真實大氣實驗中須以鐵吸收層補償之電離能量損失"
+  ],
+  "unconfirmedLimits": [
+    "模擬器未納入大氣密度指數分佈造成之連續減速（dE/dx）與天頂角斜入射路徑延長效應"
+  ]
+}
