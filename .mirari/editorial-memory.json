@@ -1328,7 +1328,7 @@
       "narrativeStyle": "stochastic_convergence_paradox",
       "interactiveType": "stochastic_distribution_convergence",
       "interactiveComponent": "CentralLimitSimulator",
-      "coreConcept": "特徵函數展開抹平高階矩導出標準常態極限、Lindeberg 條件與無限變異數柯西分佈拒絕收斂",
+      "coreConcept": "有限非零二階動差之特徵函數近似導出標準常態極限、Lindeberg 截尾尾部條件與變異數未定義之標準柯西分佈拒絕收斂",
       "pedagogyKey": "擲骰子與歪斜分佈相加變鐘形破題，以柯西重尾反例劃清有限變異數適用邊界",
       "limitsIdentified": "2,000 組有限抽樣具統計漲落，未納入 α-穩定分佈廣義極限曲線"
     },

@@ -1416,7 +1416,7 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
   CentralLimitSimulator: {
     id: 'CentralLimitSimulator',
     nameZh: '中央極限定理收斂與柯西重尾失效模擬器',
-    descriptionZh: '以 2,000 組獨立抽樣對照均勻、指數偏態與雙峰母體收斂至標準常態 N(0, 1) 之過程，並呈現無限變異數柯西分佈拒絕收斂之重尾失效邊界。',
+    descriptionZh: '以 2,000 組獨立抽樣對照均勻、指數偏態與雙峰母體之標準化平均有限樣本近似 N(0, 1)，並呈現期望值與變異數未定義之標準柯西分佈拒絕收斂之失效邊界。',
     parameters: [],
     keyConcepts: ['中央極限定理', '特徵函數', 'Lindeberg 條件', '柯西分佈', '重尾失效'],
     component: CentralLimitSimulator,
@@ -1424,7 +1424,7 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
   NernstGhkSimulator: {
     id: 'NernstGhkSimulator',
     nameZh: '能斯特平衡與 GHK 多離子靜止膜電位模擬器',
-    descriptionZh: '於對數細胞外鉀濃度座標同圖對照 GHK 多離子膜電位曲線與純鉀能斯特直線，直觀展示低鉀區鈉漏偏離、高血鉀去極化與動作電位翻正。',
+    descriptionZh: '於對數細胞外鉀濃度座標同圖對照 GHK 多離子膜電位曲線與純鉀能斯特直線，直觀展示低鉀區多離子項造成偏離、高血鉀去極化與高鈉滲透率模型翻正。',
     parameters: [],
     keyConcepts: ['能斯特方程', 'GHK 電壓方程', '靜止膜電位', '相對離子滲透率', '高血鉀去極化'],
     component: NernstGhkSimulator,

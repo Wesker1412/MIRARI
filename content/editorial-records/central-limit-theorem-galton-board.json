@@ -82,7 +82,7 @@
   },
   "readability": {
     "language": "繁體中文",
-    "pedagogyProgression": "擲骰子從水平線變鐘形曲線的直覺驚奇 -> 定義標準化 Z_n 與特徵函數抹平高階矩 -> Lindeberg 條件與柯西分佈拒絕收斂 -> 互動模擬器對照四種母體與重尾離群比例 -> 金融風險與小樣本 Berry–Esseen 邊界",
+    "pedagogyProgression": "擲骰子從離散水平到三角形狀與標準化逼近鐘形 -> 定義標準化 Z_n 與有限二階動差的特徵函數近似 -> Lindeberg 截尾尾部條件與柯西變異數未定義拒絕收斂 -> 互動模擬器對照四種母體與重尾離群比例 -> 金融風險與小樣本 Berry–Esseen 邊界",
     "technicalTermsDemystified": [
       {
         "term": "特徵函數（Characteristic Function）",
