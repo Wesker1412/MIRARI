@@ -14443,15 +14443,15 @@
       "contextNote": "一、標準化樣本平均為何走向同一個極限？ · 第 8 段"
     },
     {
-      "sentenceId": "sent-c655a439",
+      "sentenceId": "sent-67eb9328",
       "articleId": "art-central-limit-theorem-galton",
       "sectionId": "sec-2-e7fe52",
       "sectionTitle": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」",
       "paragraphIndex": 0,
-      "exactQuote": "如果每個相加的隨機變數並不完全同分佈（例如獨立非同分佈的三角陣列）呢？",
+      "exactQuote": "如果每個相加的隨機變數並不完全同分佈（例如獨立非同分佈的三角陣列，以下 $X_k$ 為 $X_{n,k}$ 之簡寫）呢？",
       "charStart": 1569,
-      "charEnd": 1604,
-      "contentHash": "c655a439cb7e5f27d5d1c4aaf7bdae7934ec5eede6d1e5228801ded477731d1c",
+      "charEnd": 1629,
+      "contentHash": "67eb9328bc9ba9c8bbfe1edeaa39975bf196fd3abbce467c49e6e6bbb5fd78f3",
       "contextNote": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」 · 第 1 段"
     },
     {
@@ -14461,8 +14461,8 @@
       "sectionTitle": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」",
       "paragraphIndex": 0,
       "exactQuote": "1922 年，芬蘭數學家亞爾·瓦爾德馬·林德伯格（Jarl Waldemar Lindeberg）在《Mathematische Zeitschrift》發表里程碑論文，提出著名的 **Lindeberg 條件**：設總變異數 $s_n^2 = \\sum_{k=1}^n \\sigma_k^2$，對**每一個 $\\varepsilon > 0$**，截尾尾部二次動差總和除以總變異數必須在 $n \\to \\infty$ 時趨近於零：",
-      "charStart": 1605,
-      "charEnd": 1821,
+      "charStart": 1630,
+      "charEnd": 1846,
       "contentHash": "f4aa6113401fd8a50192d895e70607938bb76e4b8c233394522b02eb336f1e1a",
       "contextNote": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」 · 第 1 段"
     },
@@ -14473,8 +14473,8 @@
       "sectionTitle": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」",
       "paragraphIndex": 2,
       "exactQuote": "此條件比單純要求最大單項變異數占比趨零更為嚴格（後者僅為必要而非充分，不可等價替代），確保極端尾部貢獻在總和尺度下消失。",
-      "charStart": 2075,
-      "charEnd": 2135,
+      "charStart": 2125,
+      "charEnd": 2185,
       "contentHash": "65d45f329eaf57476d1eddcb245d64dd61045fefeda8a4c4e7faf61d389d4814",
       "contextNote": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」 · 第 3 段"
     },
@@ -14485,8 +14485,8 @@
       "sectionTitle": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」",
       "paragraphIndex": 2,
       "exactQuote": "正如 Hans Fischer（2011）在《A History of the Central Limit Theorem》所梳理，這項突破奠定了現代嚴格機率論的基石。",
-      "charStart": 2136,
-      "charEnd": 2220,
+      "charStart": 2186,
+      "charEnd": 2270,
       "contentHash": "78e66e430cf3d5c91bd2399884e0165cd4fa6dbb4a53aeb39ba63f4d4e3285ac",
       "contextNote": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」 · 第 3 段"
     },
@@ -14497,8 +14497,8 @@
       "sectionTitle": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」",
       "paragraphIndex": 3,
       "exactQuote": "反之，一旦違反「有限變異數」前提，中央極限定理便不再適用！",
-      "charStart": 2367,
-      "charEnd": 2396,
+      "charStart": 2417,
+      "charEnd": 2446,
       "contentHash": "3038d0e8f4be2922485a936d8a46093b7ff9052a631656d6f2d61d1b4711f157",
       "contextNote": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」 · 第 4 段"
     },
@@ -14509,8 +14509,8 @@
       "sectionTitle": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」",
       "paragraphIndex": 3,
       "exactQuote": "最經典的反例就是**標準柯西分佈（Cauchy Distribution）**：",
-      "charStart": 2397,
-      "charEnd": 2437,
+      "charStart": 2447,
+      "charEnd": 2487,
       "contentHash": "b8cb22accc398b825e37a10358bd89b8c30494216c97de66efcfa6d7048444f5",
       "contextNote": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」 · 第 4 段"
     },
@@ -14521,8 +14521,8 @@
       "sectionTitle": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」",
       "paragraphIndex": 5,
       "exactQuote": "標準柯西分佈的尾巴按 $1/x^2$ 緩慢衰減，導致其**期望值與變異數皆未定義**（第二非中心動差 $\\mathbb{E}[X^2]$ 發散，不可將其變異數當作可用的無限值代入標準化公式）。",
-      "charStart": 2509,
-      "charEnd": 2605,
+      "charStart": 2559,
+      "charEnd": 2655,
       "contentHash": "6ed063ad10582570899e1d38c57e2c84800af2f60e5ca0a22321dee4cd5c62ab",
       "contextNote": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」 · 第 6 段"
     },
@@ -14533,8 +14533,8 @@
       "sectionTitle": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」",
       "paragraphIndex": 5,
       "exactQuote": "其特徵函數為 $\\varphi(t) = e^{-|t|}$，因此 $n$ 個獨立同分佈標準柯西變數的算術平均 $\\bar{X}_n$ 之特徵函數為：",
-      "charStart": 2606,
-      "charEnd": 2681,
+      "charStart": 2656,
+      "charEnd": 2731,
       "contentHash": "6410ed884c7be738263c7ad839b8eeeb2f9ae66297641c8a0c1bc0dd1eda57d0",
       "contextNote": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」 · 第 6 段"
     },
@@ -14545,8 +14545,8 @@
       "sectionTitle": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」",
       "paragraphIndex": 7,
       "exactQuote": "**完全沒有變！**",
-      "charStart": 2855,
-      "charEnd": 2865,
+      "charStart": 2905,
+      "charEnd": 2915,
       "contentHash": "2b95089d61a202b779fceb12bd3b6806b43c517a9c7782439bd78b5a10cf93b1",
       "contextNote": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」 · 第 8 段"
     },
@@ -14557,8 +14557,8 @@
       "sectionTitle": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」",
       "paragraphIndex": 7,
       "exactQuote": "無論你把 $10$ 個還是 $10{,}000$ 個柯西樣本拿來取平均，平均值 $\\bar{X}_n$ 的分佈依然是原本那條重尾柯西曲線，永遠不會縮小，也永遠不會變成常態鐘形——因為偶爾出現的一筆極端巨量離群值，就足以把前面幾千筆樣本的平均值一把拉偏。",
-      "charStart": 2866,
-      "charEnd": 2992,
+      "charStart": 2916,
+      "charEnd": 3042,
       "contentHash": "6c1b14033d375a71229727913b6168c92d599a3319d4ad4a9bfb3847e632e242",
       "contextNote": "二、Lindeberg 條件與柯西分佈的「拒絕收斂」 · 第 8 段"
     },
@@ -14569,8 +14569,8 @@
       "sectionTitle": "三、動手驗證：四種母體分佈的收斂與失效對照",
       "paragraphIndex": 0,
       "exactQuote": "下方模擬器每次抽取 `2,000` 組獨立樣本平均（每組包含 $n$ 個獨立隨機變數，$n \\in [1, 30]$），將標準化直方圖與紅色標準常態理論曲線 $\\mathcal{N}(0, 1)$ 疊圖對照（預設為「指數偏態分佈」、$n = 1$）：",
-      "charStart": 3132,
-      "charEnd": 3257,
+      "charStart": 3182,
+      "charEnd": 3307,
       "contentHash": "2990e26b86eae90295baf1dd83a5b1aac2dc68e469829d82d59ed5b3e036eaf4",
       "contextNote": "三、動手驗證：四種母體分佈的收斂與失效對照 · 第 1 段"
     },
@@ -14581,8 +14581,8 @@
       "sectionTitle": "三、動手驗證：四種母體分佈的收斂與失效對照",
       "paragraphIndex": 1,
       "exactQuote": "1. **見證偏態融化成鐘形**：在預設「指數偏態（$\\lambda = 1$）」下，先看 $n = 1$ 時極度右偏的原始分佈；接著把「每組相加樣本數 $n$」逐步拉高至 `5`、`15`、`30`，觀察直方圖如何迅速對齊紅色高斯鐘形曲線。",
-      "charStart": 3385,
-      "charEnd": 3506,
+      "charStart": 3435,
+      "charEnd": 3556,
       "contentHash": "dd5c1762f52523998a0a3a545c14ebe35aafe50db561d07f4b7a5c4d8c32526f",
       "contextNote": "三、動手驗證：四種母體分佈的收斂與失效對照 · 第 2 段"
     },
@@ -14593,8 +14593,8 @@
       "sectionTitle": "三、動手驗證：四種母體分佈的收斂與失效對照",
       "paragraphIndex": 1,
       "exactQuote": "2. **測試雙峰母體**：切換至「雙峰 U 形（$\\pm 1$ 雜訊）」，$n = 1$ 時中央幾乎是空的，拉高至 $n = 6$ 以上時中央明顯隆起並逐步近似紅色常態曲線（有限次抽樣僅為近似，非嚴格常態）。",
-      "charStart": 3507,
-      "charEnd": 3612,
+      "charStart": 3557,
+      "charEnd": 3662,
       "contentHash": "5285557cce95f573324156246791580c628b439ea1fe68bdfa34ffe6fc1c19ed",
       "contextNote": "三、動手驗證：四種母體分佈的收斂與失效對照 · 第 2 段"
     },
@@ -14605,21 +14605,21 @@
       "sectionTitle": "三、動手驗證：四種母體分佈的收斂與失效對照",
       "paragraphIndex": 1,
       "exactQuote": "3. **親眼見證柯西分佈失效**：點擊「柯西重尾（變異數未定義，CLT 失效）」，直接繪製未標準化之樣本平均 $\\bar{X}_n$ 並對照標準常態曲線；無論把 $n$ 拉到 `30`，分佈依然出現極端離群截斷與尖峰重尾，徹底拒絕收斂成鐘形。",
-      "charStart": 3613,
-      "charEnd": 3735,
+      "charStart": 3663,
+      "charEnd": 3785,
       "contentHash": "7d436ec2abd4bbb2492085ce1e0f66766cf5042b181087535e015ecc0f96d2ff",
       "contextNote": "三、動手驗證：四種母體分佈的收斂與失效對照 · 第 2 段"
     },
     {
-      "sentenceId": "sent-277aafe8",
+      "sentenceId": "sent-f0efb488",
       "articleId": "art-central-limit-theorem-galton",
       "sectionId": "sec-4-6e7f21",
       "sectionTitle": "四、金融風險與科學統計的警世邊界",
       "paragraphIndex": 0,
-      "exactQuote": "中央極限定理是現代實驗誤差分析、t 檢定與信賴區間的基石，但它絕非無條件萬靈丹：\n- **有限樣本收斂速率**：對高度偏斜的分佈（如指數或對數常態），雖然最終必收斂，但 Berry–Esseen 定理指出在**第三絕對中心動差 $\\mathbb{E}[|X - \\mu|^3] < \\infty$** 條件下，收斂誤差上界與 $\\mathbb{E}[|X - \\mu|^3]/(\\sigma^3\\sqrt{n})$ 成正比，小樣本直接套用常態近似會低估尾部機率。",
-      "charStart": 4088,
-      "charEnd": 4319,
-      "contentHash": "277aafe8f22219f55dfebd6e21fc55407ed792f965cf034a6f153b25671fd97a",
+      "exactQuote": "中央極限定理是現代實驗誤差分析、t 檢定與信賴區間的基石，但它絕非無條件萬靈丹：\n- **有限樣本收斂速率**：對高度偏斜的分佈（如指數或對數常態），雖然最終必收斂，但 Berry–Esseen 定理指出在**第三絕對中心動差 $\\mathbb{E}[|X - \\mu|^3] < \\infty$** 條件下，收斂誤差上界與 $\\mathbb{E}[|X - \\mu|^3]/(\\sigma^3\\sqrt{n})$ 成正比，小樣本直接套用常態近似可能產生顯著的累積分佈與尾部誤差（並非對所有尾機率皆單向低估）。",
+      "charStart": 4138,
+      "charEnd": 4393,
+      "contentHash": "f0efb48807ef70671b80bf09070134b6d2deaced8ac540c5658f45770b796e4a",
       "contextNote": "四、金融風險與科學統計的警世邊界 · 第 1 段"
     },
     {
@@ -14629,8 +14629,8 @@
       "sectionTitle": "四、金融風險與科學統計的警世邊界",
       "paragraphIndex": 0,
       "exactQuote": "- **重尾與相依系統**：金融市場極端崩盤、地震震級（古登堡－芮克特律）與社群網路度分佈常呈現冪律重尾或強時間相關性；在這類違反獨立性或有限變異數的系統中，盲目套用常態「六標準差事件不可能發生」的直覺，正是歷次系統性風險失算的數學根源。",
-      "charStart": 4320,
-      "charEnd": 4439,
+      "charStart": 4394,
+      "charEnd": 4513,
       "contentHash": "5a6f63f9f25e351535a699cb87010d7b9738f10d4a6433de5880f445d30ae303",
       "contextNote": "四、金融風險與科學統計的警世邊界 · 第 1 段"
     }
@@ -43225,15 +43225,15 @@
       "contextNote": "二、地球視角 vs 渺子視角：同一枚硬幣的兩面 · 第 7 段"
     },
     {
-      "sentenceId": "sent-33e4d8d6",
+      "sentenceId": "sent-dfbcdaa6",
       "articleId": "art-muon-time-dilation-relativity",
       "sectionId": "sec-2-85e81b",
       "sectionTitle": "二、地球視角 vs 渺子視角：同一枚硬幣的兩面",
       "paragraphIndex": 6,
-      "exactQuote": "- **Frisch & Smith（1963）**（《American Journal of Physics》，DOI: `10.1119/1.1969508`）：在美國華盛頓山（海拔約 $1{,}910\\,\\text{m}$）與麻州劍橋海平面進行對照實驗，於山頂選取速率落於 **$0.9950\\,c\\text{–}0.9954\\,c$** 區間的渺子，扣除沿程大氣減速等系統效應後，實測對應的有效時間膨脹因子約為 **$8.8 \\pm 0.8$**，與狹義相對論預測高度吻合。",
+      "exactQuote": "- **Frisch & Smith（1963）**（《American Journal of Physics》，DOI: `10.1119/1.1969508`，[原文 PDF](https://web.mit.edu/8.13/8.13c/references-fall/muons/frisch-smith-1963.pdf)）：在美國華盛頓山（海拔約 $1{,}910\\,\\text{m}$）與麻州劍橋海平面進行對照實驗，於山頂選取速率落於 **$0.9950\\,c\\text{–}0.9954\\,c$** 區間的渺子；實驗**實測**時間膨脹因子約為 **$8.8 \\pm 0.8$**，而論文依沿程速度損失與偵測幾何計算之**有效理論預測**約為 **$8.4 \\pm 2$**，兩者在誤差範圍內高度一致。",
       "charStart": 4080,
-      "charEnd": 4321,
-      "contentHash": "33e4d8d6b449019fa408e071ba5cf62b16a6a99ba65c75d0aa167c8d4f7cd64e",
+      "charEnd": 4439,
+      "contentHash": "dfbcdaa6a193c5f43444c7717b795fa268d9823f736c6ae7e3815db57e6c4e07",
       "contextNote": "二、地球視角 vs 渺子視角：同一枚硬幣的兩面 · 第 7 段"
     },
     {
@@ -43243,8 +43243,8 @@
       "sectionTitle": "三、動手驗證：切換速率 $\\beta$ 與高度 $H$ 的雙參考系對照",
       "paragraphIndex": 0,
       "exactQuote": "下方模擬器採恆定速率、忽略大氣電離能量損失的理想狹義相對論模型（$\\tau_0 = 2.197\\,\\mu\\text{s}$），同步展示地球參考系與渺子靜止系的視覺幾何與存活率（預設 $\\beta = 0.995$、$H = 10\\,\\text{km}$）：",
-      "charStart": 4742,
-      "charEnd": 4870,
+      "charStart": 4978,
+      "charEnd": 5106,
       "contentHash": "da19618facaed00760f79fe0011c441782609cb8da6b123d3333840ce3e07895",
       "contextNote": "三、動手驗證：切換速率 $\\beta$ 與高度 $H$ 的雙參考系對照 · 第 1 段"
     },
@@ -43255,8 +43255,8 @@
       "sectionTitle": "三、動手驗證：切換速率 $\\beta$ 與高度 $H$ 的雙參考系對照",
       "paragraphIndex": 1,
       "exactQuote": "1. **驗證雙系等價**：在預設 $\\beta = 0.995$、$H = 10\\,\\text{km}$ 下，對照左側地球系（大氣 $10.0\\,\\text{km}$、膨脹壽命 $22.0\\,\\mu\\text{s}$）與右側渺子系（收縮大氣 $1.00\\,\\text{km}$、固有壽命 $2.20\\,\\mu\\text{s}$），確認兩側計算出的相對論存活率皆為 `21.8%`，而古典預測僅 `0.000024%`。",
-      "charStart": 5001,
-      "charEnd": 5211,
+      "charStart": 5237,
+      "charEnd": 5447,
       "contentHash": "86dcff9e19bc19105fe754bd942b837db8125ac8eb57f72218ffafebfbee3164",
       "contextNote": "三、動手驗證：切換速率 $\\beta$ 與高度 $H$ 的雙參考系對照 · 第 2 段"
     },
@@ -43267,8 +43267,8 @@
       "sectionTitle": "三、動手驗證：切換速率 $\\beta$ 與高度 $H$ 的雙參考系對照",
       "paragraphIndex": 1,
       "exactQuote": "2. **測試非相對論極限**：將速率 $\\beta$ 向左拉低至 `0.50`（$\\gamma \\approx 1.15$），觀察兩參考系差異迅速縮小，且無論是否考慮相對論，高空渺子幾乎都無法抵達地表。",
-      "charStart": 5212,
-      "charEnd": 5314,
+      "charStart": 5448,
+      "charEnd": 5550,
       "contentHash": "8e13f018588ab2f86d5dddc96e2ce19583917a0c7e94c57cc94492fa1f4de137",
       "contextNote": "三、動手驗證：切換速率 $\\beta$ 與高度 $H$ 的雙參考系對照 · 第 2 段"
     },
@@ -43279,8 +43279,8 @@
       "sectionTitle": "三、動手驗證：切換速率 $\\beta$ 與高度 $H$ 的雙參考系對照",
       "paragraphIndex": 1,
       "exactQuote": "3. **逼近光速極限**：點擊「高能極限 ($\\beta = 0.999$)」或拖動滑桿至 `0.999`，觀察 $\\gamma$ 躍升至約 $22.4$，即使穿越 $10\\,\\text{km}$ 大氣仍有超過 $50\\%$ 渺子存活。",
-      "charStart": 5315,
-      "charEnd": 5434,
+      "charStart": 5551,
+      "charEnd": 5670,
       "contentHash": "ba8bc4b574799a813df9fc3c85f82cba0ba5b021666ab3ff9935ab90d861c49f",
       "contextNote": "三、動手驗證：切換速率 $\\beta$ 與高度 $H$ 的雙參考系對照 · 第 2 段"
     },
@@ -43291,8 +43291,8 @@
       "sectionTitle": "四、真實大氣實驗的額外考量",
       "paragraphIndex": 0,
       "exactQuote": "必須留意，上述單一恆定速率模型是闡明時間膨脹與長度收縮等價性的理想化框架，其 $21.8\\%$ 數值非歷史實測通量。",
-      "charStart": 5870,
-      "charEnd": 5928,
+      "charStart": 6106,
+      "charEnd": 6164,
       "contentHash": "aadbfc4e323e71b3d9d3c23b2372f02fc75ee713d1792f2a233a4ca43cd0a02b",
       "contextNote": "四、真實大氣實驗的額外考量 · 第 1 段"
     },
@@ -43303,8 +43303,8 @@
       "sectionTitle": "四、真實大氣實驗的額外考量",
       "paragraphIndex": 0,
       "exactQuote": "在真實大氣實驗中，渺子穿過空氣時還會因電離作用持續損失動能而減速，因此實驗物理學家必須在高山站加上等效吸收層，藉此分離「純粹因距離與時間流逝造成的衰變」與「因空氣阻擋造成的減速吸收」，才能精準鎖定相對論時間膨脹的貢獻。",
-      "charStart": 5929,
-      "charEnd": 6038,
+      "charStart": 6165,
+      "charEnd": 6274,
       "contentHash": "0de93cf95e61bc3c4255ac419fcba172d6336504019ab2b84797f0229bf655ab",
       "contextNote": "四、真實大氣實驗的額外考量 · 第 1 段"
     }
@@ -43539,15 +43539,15 @@
       "contextNote": "三、動手驗證：細胞外鉀濃度與滲透率權重曲線 · 第 1 段"
     },
     {
-      "sentenceId": "sent-3a351804",
+      "sentenceId": "sent-f37d56d9",
       "articleId": "art-nernst-ghk-resting-potential",
       "sectionId": "sec-3-b1be37",
       "sectionTitle": "三、動手驗證：細胞外鉀濃度與滲透率權重曲線",
       "paragraphIndex": 1,
-      "exactQuote": "1. **觀察低 $[\\text{K}^+]_o$ 偏離能斯特直線**：在預設靜止狀態下，觀察藍色 GHK 曲線在高 $[\\text{K}^+]_o$ 區幾乎與虛線 $E_{\\text{K}}$ 平行，但在低 $[\\text{K}^+]_o$（$2\\text{–}10\\,\\text{mM}$）處明顯向上彎曲偏離——這正是 $P_{\\text{Na}}[\\text{Na}^+]_o$ 項在分子中占比上升的直接結果。",
+      "exactQuote": "1. **觀察低 $[\\text{K}^+]_o$ 偏離能斯特直線**：在預設靜止狀態下，觀察藍色 GHK 曲線在高 $[\\text{K}^+]_o$ 區幾乎與虛線 $E_{\\text{K}}$ 平行，但在低 $[\\text{K}^+]_o$（$2\\text{–}10\\,\\text{mM}$）處明顯向上彎曲偏離——這正是分子內固定的 $\\text{Na}^+$ 與 $\\text{Cl}^-$ 項（$P_{\\text{Na}}[\\text{Na}^+]_o + P_{\\text{Cl}}[\\text{Cl}^-]_i$）相對占比增大的直接結果。",
       "charStart": 5043,
-      "charEnd": 5251,
-      "contentHash": "3a351804d88a435bffaa010ceb48b7c6b00b91008506045d704002089f7ad6ed",
+      "charEnd": 5317,
+      "contentHash": "f37d56d94ad2ffa5a56889690ad4ffc6dfc506a0d7b4d5c7d7fe6501c3755f3d",
       "contextNote": "三、動手驗證：細胞外鉀濃度與滲透率權重曲線 · 第 2 段"
     },
     {
@@ -43557,8 +43557,8 @@
       "sectionTitle": "三、動手驗證：細胞外鉀濃度與滲透率權重曲線",
       "paragraphIndex": 1,
       "exactQuote": "2. **模擬高血鉀情境**：點擊「高血鉀去極化 ($[\\text{K}^+]_o = 12\\,\\text{mM}$)」或向右拖動 $[\\text{K}^+]_o$ 滑桿，觀察本組常數模型之 $V_m$ 從 `-67.3 mV` 去極化至 **`-57.3 mV`**（約去極化 $10.0\\,\\text{mV}$），呈現細胞外鉀濃度升高對靜止膜電位的直接影響。",
-      "charStart": 5252,
-      "charEnd": 5433,
+      "charStart": 5318,
+      "charEnd": 5499,
       "contentHash": "3fda135521e4ef95d8f4b77a52ecbae68e255f9cb05414f44f20ba81450f4a36",
       "contextNote": "三、動手驗證：細胞外鉀濃度與滲透率權重曲線 · 第 2 段"
     },
@@ -43569,8 +43569,8 @@
       "sectionTitle": "三、動手驗證：細胞外鉀濃度與滲透率權重曲線",
       "paragraphIndex": 1,
       "exactQuote": "3. **測試高鈉滲透率極限**：點擊「動作電位鈉湧入 ($P_{\\text{Na}}/P_{\\text{K}} = 20$)」，觀察同一常數模型之 $V_m$ 翻正至 **`+47.6 mV`**（此為該參數組合下之模型值，非普遍哺乳類動作電位或臨床閾值）。",
-      "charStart": 5434,
-      "charEnd": 5564,
+      "charStart": 5500,
+      "charEnd": 5630,
       "contentHash": "0f81c202768359cc711db6bba0a24497d5dbae198c90100f2909eab07fa6a014",
       "contextNote": "三、動手驗證：細胞外鉀濃度與滲透率權重曲線 · 第 2 段"
     },
@@ -43581,8 +43581,8 @@
       "sectionTitle": "四、恆定電場假設的物理邊界",
       "paragraphIndex": 0,
       "exactQuote": "GHK 方程是電生理學最經典的解析工具，但在精密定量上仍有兩項重要限制：\n1. **忽略生電性鈉鉀幫浦的直接電流**：$\\text{Na}^+/\\text{K}^+$-ATPase 每消耗一分子 ATP 會泵出 $3$ 顆 $\\text{Na}^+$ 並泵入 $2$ 顆 $\\text{K}^+$，本身帶有淨外向正電流，會額外讓真實靜止膜電位再偏負約 $2\\text{–}5\\,\\text{mV}$。",
-      "charStart": 6088,
-      "charEnd": 6288,
+      "charStart": 6220,
+      "charEnd": 6420,
       "contentHash": "999bf5fed0e1ea21b9419f4e0197567f2d3c5002f1e42f7f4ce075b54b1aa7b0",
       "contextNote": "四、恆定電場假設的物理邊界 · 第 1 段"
     },
@@ -43593,8 +43593,8 @@
       "sectionTitle": "四、恆定電場假設的物理邊界",
       "paragraphIndex": 0,
       "exactQuote": "2. **離子通道並非均勻連續介質**：Goldman（1943）假設離子在均勻脂質膜內獨立擴散且電場恆定，但現代結構生物學證實離子是透過蛋白質選擇性濾孔以單列排隊方式（Multi-Ion Occupancy）通過；在高濃度或雙價離子（如 $\\text{Ca}^{2+}$）顯著參與時，須改用離散位能障模型或直接求解泊松－能斯特－普朗克（PNP）方程。",
-      "charStart": 6289,
-      "charEnd": 6465,
+      "charStart": 6421,
+      "charEnd": 6597,
       "contentHash": "8ae95767742d45d70d6a03b50bd6f8f79059a4ab2171289c2fadf8dcc5519e9c",
       "contextNote": "四、恆定電場假設的物理邊界 · 第 1 段"
     }
