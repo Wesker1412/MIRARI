@@ -112,7 +112,7 @@ export const CentralLimitSimulator: React.FC = () => {
             ['exponential', '指數偏態 (λ=1)'],
             ['uniform', '均勻分佈 [0,1]'],
             ['bimodal', '雙峰 U 形 (±1)'],
-            ['cauchy', '柯西重尾 (σ²=∞，CLT 失效)'],
+            ['cauchy', '柯西重尾 (變異數未定義，CLT 失效)'],
           ] as [DistId, string][]
         ).map(([id, label]) => (
           <button
@@ -186,7 +186,7 @@ export const CentralLimitSimulator: React.FC = () => {
           <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-2.5">
             <div className="text-[11px] text-slate-400">收斂狀態</div>
             <div className="font-mono text-sm font-semibold text-emerald-300">
-              {dist === 'cauchy' ? '不收斂 (σ²=∞)' : nSum >= 10 ? '逼近 N(0,1)' : '收斂中'}
+              {dist === 'cauchy' ? '不收斂 (變異數未定義)' : nSum >= 10 ? '近似 N(0,1)' : '收斂中'}
             </div>
           </div>
         </div>

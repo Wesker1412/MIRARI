@@ -26,7 +26,7 @@
         "鈉滲透率",
         "高血鉀"
       ],
-      "plainExplanation": "真實靜止細胞膜對 Na⁺ 與 Cl⁻ 仍存在微小滲透率（P_K : P_Na : P_Cl ≈ 1 : 0.04 : 0.45）。依 Goldman–Hodgkin–Katz 電壓方程加權計算，僅 4% 的鈉漏滲透率就會把靜止膜電位從 −89.1 mV 往上拉至 −67.3 mV；而細胞外血鉀升高時會直接減小鉀梯度使膜電位去極化。",
+      "plainExplanation": "真實靜止細胞膜對 K⁺、Na⁺ 與 Cl⁻ 同時具不同滲透率（範例常數 P_K : P_Na : P_Cl = 1 : 0.04 : 0.45）。依 Goldman–Hodgkin–Katz 電壓方程多離子加權計算，37°C 下 [K⁺]_o = 5 mM 時 V_m 約 -67.3 mV（與 E_K ≈ -89.1 mV 之 +21.8 mV 差距為多離子共同加權結果，非全歸因鈉）；[K⁺]_o 升至 12 mM 時模型值去極化至 -57.3 mV，P_Na/P_K = 20 時模型值約 +47.6 mV。",
       "anchorSentenceId": "sent-1dfbd40d"
     }
   ]

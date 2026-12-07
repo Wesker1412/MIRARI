@@ -1729,7 +1729,7 @@
   {
     "articleId": "art-central-limit-theorem-galton",
     "slug": "central-limit-theorem-galton-board",
-    "title": "為何幾乎所有自然雜訊都長成鐘形曲線？中央極限定理與柯西分佈的失效邊界",
+    "title": "為何許多獨立微擾相加會逼近鐘形曲線？中央極限定理與柯西分佈的失效邊界",
     "knowledgePoints": [
       {
         "id": "kp-clt-characteristic-function",
@@ -1741,8 +1741,8 @@
           "特徵函數",
           "常態分佈"
         ],
-        "plainExplanation": "獨立隨機變數相加對應特徵函數相乘。只要單一變數變異數有限（σ² < ∞），將 n 個標準化樣本相加並除以 √n 後，特徵函數展開式中的三階偏度與更高階項會隨 n 增大而消散，只剩下 [1 - t²/(2n)]^n → exp(-t²/2)，精確收斂至標準常態分佈 N(0, 1)。",
-        "anchorSentenceId": "sent-4372a73a"
+        "plainExplanation": "獨立同分佈隨機變數相加對應特徵函數相乘。只要單一變數具有限非零變異數（無須假設第三或第四動差存在），將 n 個標準化樣本相加並除以 √n 後，特徵函數展開式餘項隨 n 增大而消散，[1 - t²/(2n) + o(1/n)]^n → exp(-t²/2)，依分佈收斂至標準常態分佈 N(0, 1)。",
+        "anchorSentenceId": "sent-7313a871"
       },
       {
         "id": "kp-clt-cauchy-failure",
@@ -1754,8 +1754,8 @@
           "無限變異數",
           "重尾分佈"
         ],
-        "plainExplanation": "標準柯西分佈尾巴按 1/x² 緩慢衰減，期望值未定義且變異數發散至無窮大。其特徵函數 φ(t) = exp(-|t|) 使得任意 n 筆獨立樣本平均依然服從一模一樣的柯西分佈，偶發的極端離群值永遠能一把拉偏平均，徹底拒絕收斂成高斯鐘形。",
-        "anchorSentenceId": "sent-31528a8c"
+        "plainExplanation": "Lindeberg 條件要求對每個 ε > 0，截尾尾部二次動差總和除以總變異數趨於零（不可用最大單項變異數占比等價替代）。標準柯西分佈尾巴按 1/x² 緩慢衰減，期望值與變異數皆未定義且第二非中心動差發散；其特徵函數 φ(t) = exp(-|t|) 使任意 n 筆獨立同分佈樣本平均仍服從同一柯西分佈，不收斂至常態。",
+        "anchorSentenceId": "sent-a33c3132"
       }
     ]
   },
@@ -5170,7 +5170,7 @@
           "參考系等價"
         ],
         "plainExplanation": "在 β = 0.995（γ ≈ 10.01）下，地球系看到大氣厚 10 公里但渺子壽命拉長為 γτ₀ ≈ 22.0 微秒；渺子系看到自己壽命仍是 2.197 微秒但大氣收縮成 H/γ ≈ 1.00 公里。兩者算出的無因次指數引數皆為 H/(γvτ₀)，給出完全相同的 21.8% 存活率。",
-        "anchorSentenceId": "sent-beb4112f"
+        "anchorSentenceId": "sent-34ceca85"
       }
     ]
   },
@@ -5202,7 +5202,7 @@
           "鈉滲透率",
           "高血鉀"
         ],
-        "plainExplanation": "真實靜止細胞膜對 Na⁺ 與 Cl⁻ 仍存在微小滲透率（P_K : P_Na : P_Cl ≈ 1 : 0.04 : 0.45）。依 Goldman–Hodgkin–Katz 電壓方程加權計算，僅 4% 的鈉漏滲透率就會把靜止膜電位從 −89.1 mV 往上拉至 −67.3 mV；而細胞外血鉀升高時會直接減小鉀梯度使膜電位去極化。",
+        "plainExplanation": "真實靜止細胞膜對 K⁺、Na⁺ 與 Cl⁻ 同時具不同滲透率（範例常數 P_K : P_Na : P_Cl = 1 : 0.04 : 0.45）。依 Goldman–Hodgkin–Katz 電壓方程多離子加權計算，37°C 下 [K⁺]_o = 5 mM 時 V_m 約 -67.3 mV（與 E_K ≈ -89.1 mV 之 +21.8 mV 差距為多離子共同加權結果，非全歸因鈉）；[K⁺]_o 升至 12 mM 時模型值去極化至 -57.3 mV，P_Na/P_K = 20 時模型值約 +47.6 mV。",
         "anchorSentenceId": "sent-1dfbd40d"
       }
     ]
