@@ -8,9 +8,9 @@ editorialCategory: "scientific_principles"
 narrativeStyle: "celestial_optimization_geometry"
 format: "depth"
 formatBadgeText: "天體力學與太空動力學"
-title: "為何飛往火星不能「瞄準就直飛」？霍曼轉移軌道與最少燃料的雙脈衝幾何"
-subtitle: "從 Walter Hohmann（1925）與 John Prussing（1992）全域最佳性證明出發，以活力公式精算地球到火星 5.59 km/s 速度增量與 259 天航程"
-summary: "在科幻電影裡，太空船飛往火星彷彿只要把船頭對準紅色星球、點火直線加速就能抵達；但真實太陽系裡所有行星都在太陽強大重力井中高速繞行，太空船燃料極度受限，必須順著克卜勒橢圓軌道滑行。1925 年德國工程師 Walter Hohmann 提出「霍曼轉移軌道（Hohmann Transfer Orbit）」：利用兩次切向脈衝點火，讓太空船沿著同時內切地球軌道與外切火星軌道的半橢圓滑行。1992 年 John E. Prussing 在《Journal of Guidance, Control, and Dynamics》給出簡潔微積分證明，確認在所有共面圓軌道「雙脈衝」轉移方案中，霍曼轉移消耗的總速度增量 Δv 嚴格全域最小。本文以活力公式精算地球至火星（Δv ≈ 5.59 km/s、258.9 天）與近地至地球同步軌道參數，並釐清三脈衝雙橢圓轉移於半徑比 r₂/r₁ > 11.94 時超越霍曼的邊界。"
+title: "為何飛往火星不能「瞄準就直飛」？霍曼轉移軌道與共面雙脈衝 Δv 最佳化"
+subtitle: "從 Walter Hohmann（1925）與 John Prussing（1992）共面圓軌道雙脈衝全域最佳性證明出發，以活力公式精算理想地火 5.60 km/s 速度增量與 258.9 天航程"
+summary: "在科幻電影裡，太空船飛往火星彷彿只要把船頭對準紅色星球、點火直線加速就能抵達；但真實太陽系裡所有行星都在太陽強大重力井中高速繞行，太空船燃料極度受限，必須順著克卜勒橢圓軌道滑行。1925 年德國工程師 Walter Hohmann 提出「霍曼轉移軌道（Hohmann Transfer Orbit）」：利用兩次切向脈衝點火，讓太空船沿著同時內切起點圓軌道與外切目標圓軌道的半橢圓滑行。1992 年 John E. Prussing 在《Journal of Guidance, Control, and Dynamics》給出簡潔微積分證明，確認在「共面圓軌道雙脈衝」轉移類別中，霍曼轉移消耗的總速度增量 Δv 嚴格全域最小。本文以活力公式精算理想共面正圓地火轉移（Δv ≈ 5.60 km/s、258.9 天，並對照 NASA JPL 毅力號實際 203 天航程）與地金轉移（5.21 km/s、146.0 天），並釐清三脈衝雙橢圓轉移於半徑比 r_外/r_內 > 11.94 且中繼遠點足夠大時才可能超越霍曼的邊界。"
 topicIds:
   - "topic-astrophysics-gravity"
   - "topic-nonlinear-chaos"
@@ -25,15 +25,15 @@ difficultyLevel: "intermediate"
 interactiveComponent: "HohmannTransferSimulator"
 interactiveType: "orbital_transfer_mechanics"
 estimatedReadTimeMinutes: 13
-leadParagraph: "地球與火星最近時距離約 5,500 萬公里，但無論 NASA 的毅力號或任何真實火星探測器，從來都不是在兩顆行星「最近的那一天」直線飛過去，而是提前數個月點火，沿著一條長達數億公里的巨大弧線繞過太陽半圈，歷時約八個半月才與火星在軌道另一端精準會合。為什麼太空任務寧願多繞這麼大一圈？答案寫在火箭燃料與克卜勒軌道的能量帳本裡。"
-quoteLead: "在太陽重力井裡，最省燃料的路徑從來不是兩點之間的直線，而是剛好同時與起點圓軌道內切、與終點圓軌道外切的半條克卜勒橢圓。"
+leadParagraph: "地球與火星最近時距離約 5,500 萬公里，但真實火星探測器從來不是在兩顆行星「最近的那一天」直線飛過去，而是提前數個月點火、沿著巨大弧線繞行太陽約半圈再與火星會合——例如 NASA JPL 的毅力號（Perseverance）實際飛了 203 天抵達火星，而理想共面正圓霍曼轉移模型的單程航時則約為 258.9 天。為什麼太空任務寧願多繞這麼大一圈？答案寫在火箭燃料與克卜勒軌道的能量帳本裡。"
+quoteLead: "在共面圓軌道雙脈衝轉移的限制下，總速度增量最小的路徑從來不是兩點之間的直線，而是剛好同時與起點圓軌道內切、與終點圓軌道外切的半條克卜勒橢圓。"
 authors:
   - name: "MIRARI 天體力學與軌道物理組"
     role: "科學撰稿"
 references:
   - id: "ref-hohmann-1925"
     citation: "Hohmann, W. (1925). Die Erreichbarkeit der Himmelskörper (The Attainability of Heavenly Bodies). R. Oldenbourg, Munich and Berlin."
-    doi: "10.2514/3.20941"
+    url: "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000006217676"
   - id: "ref-prussing-1992"
     citation: "Prussing, J. E. (1992). \"Simple proof of the global optimality of the Hohmann transfer.\" Journal of Guidance, Control, and Dynamics, 15(4), 1037–1038."
     doi: "10.2514/3.20941"
@@ -57,24 +57,24 @@ $$\Delta v_2 = \sqrt{\frac{\mu}{r_2}} \left( 1 - \sqrt{\frac{2 r_1}{r_1 + r_2}} 
 
 $$T_{\text{trans}} = \pi \sqrt{\frac{a_t^3}{\mu}}$$
 
-以**理想共面正圓的地球軌道（$r_1 = 1.000\,\text{AU}$）飛往火星軌道（$r_2 = 1.524\,\text{AU}$）**為例（$1\,\text{AU} = 1.495978707 \times 10^8\,\text{km}$）：
+以**理想共面正圓的地球軌道（$r_1 = 1.000\,\text{AU}$）飛往火星軌道（$r_2 = 1.524\,\text{AU}$）**模型為例（$1\,\text{AU} = 1.495978707 \times 10^8\,\text{km}$）：
 - 地球公轉速率 $v_1 \approx 29.78\,\text{km/s}$，火星公轉速率 $v_2 \approx 24.13\,\text{km/s}$；
-- 轉移橢圓半長軸 $a_t = 1.262\,\text{AU}$，近日點加速需求 $\Delta v_1 \approx \mathbf{2.94\,\text{km/s}}$，遠日點入軌補速 $\Delta v_2 \approx \mathbf{2.65\,\text{km/s}}$；
-- **總速度增量 $\Delta v_{\text{total}} \approx 5.59\,\text{km/s}$**，單程飛行時間 **$T_{\text{trans}} \approx 258.9\,\text{天}$**（約 $8.5$ 個月）。
+- 轉移橢圓半長軸 $a_t = 1.262\,\text{AU}$，近日點加速需求 $\Delta v_1 \approx \mathbf{2.95\,\text{km/s}}$，遠日點入軌補速 $\Delta v_2 \approx \mathbf{2.65\,\text{km/s}}$；
+- **總速度增量 $\Delta v_{\text{total}} \approx 5.60\,\text{km/s}$**，單程理想模型航時 **$T_{\text{trans}} \approx 258.9\,\text{天}$**（此為理想共面圓軌道模型值；真實任務常採用較快速之非純霍曼軌跡，例如 [NASA JPL 毅力號](https://www.jpl.nasa.gov/news/touchdown-nasas-mars-perseverance-rover-safely-lands-on-red-planet/) 實際航程為 $203$ 天）。
 
 ## 二、全域最佳性證明與「三脈衝雙橢圓」的意外反轉
 
 霍曼在 1925 年提出此軌道並猜想其最省燃料，直到數十年後才由最佳控制理論嚴格證明；1992 年，約翰·普魯辛（John E. Prussing）在《Journal of Guidance, Control, and Dynamics》發表〈Simple proof of the global optimality of the Hohmann transfer〉，僅用標準微積分與軌道偏心率 $e$、半通徑 $p$ 就簡潔證明：**在所有共面圓軌道間的「雙脈衝」轉移中，霍曼轉移的總 $\Delta v$ 嚴格為全域最小值。**
 
-然而，物理學的精妙之處在於「前提一旦改變，結論就可能翻轉」：如果允許**三次脈衝點火**，先用一次較大點火把太空船甩向極遠的暫時遠日點 $r_b > r_2$，在遠日點以極小代價微調近日點至 $r_2$，最後在 $r_2$ 煞車入軌——這就是**雙橢圓轉移（Bi-Elliptic Transfer）**。當目標軌道半徑比 **$r_2 / r_1 > 11.94$**（且 $r_b$ 足夠大）時，雙橢圓轉移的總 $\Delta v$ 反而會低於霍曼轉移！代價則是飛行時間可能拉長數倍甚至數十年。
+然而，物理學的精妙之處在於「前提一旦改變，結論就可能翻轉」：如果允許**三次脈衝點火**，先用一次較大點火把太空船甩向極遠的暫時遠日點 $r_b > r_{\text{外}}$，在遠日點以極小代價微調近日點至 $r_2$，最後在 $r_2$ 煞車入軌——這就是**雙橢圓轉移（Bi-Elliptic Transfer）**。當外內軌道半徑比 **$r_{\text{外}} / r_{\text{內}} > 11.94$** 且**中繼遠點 $r_b$ 足夠大**時，三脈衝雙橢圓轉移才可能比霍曼轉移更省總 $\Delta v$！代價則是飛行時間可能拉長數倍甚至數十年。
 
 ## 三、動手驗證：太陽系行星轉移與軌道半徑比 $\Delta v$ 曲線
 
 下方模擬器在理想二體、共面正圓軌道與瞬時脈衝假設下，即時計算並繪製霍曼轉移橢圓與總 $\Delta v$（預設為「地球 → 火星」，$r_1 = 1.000\,\text{AU}, r_2 = 1.524\,\text{AU}$）：
 
-1. **核對地火轉移參數**：在預設「地球 → 火星」下，確認 $\Delta v_1 = 2.94\,\text{km/s}$、$\Delta v_2 = 2.65\,\text{km/s}$、總 $\Delta v = 5.59\,\text{km/s}$ 與單程航時 `258.9 天`。
-2. **切換內行星減速轉移**：點擊「地球 → 金星（$r_2 = 0.723\,\text{AU}$）」，觀察兩次點火改為逆行減速（降軌），總 $\Delta v \approx 5.20\,\text{km/s}$、航時約 `146.1 天`。
-3. **跨過 $r_2 / r_1 = 11.94$ 門檻**：點擊「遠距外行星（$r_2 = 15.0\,\text{AU}$）」或向右拖動 $r_2$ 滑桿至超過 $11.94\,\text{AU}$，介面將標示已進入「三脈衝雙橢圓轉移可比霍曼更省 $\Delta v$」的區間。
+1. **核對地火轉移參數**：在預設「地球 → 火星」下，確認 $\Delta v_1 = 2.95\,\text{km/s}$、$\Delta v_2 = 2.65\,\text{km/s}$、總 $\Delta v = 5.60\,\text{km/s}$ 與單程理想航時 `258.9 天`。
+2. **切換內行星減速轉移**：點擊「地球 → 金星（$r_2 = 0.723\,\text{AU}$）」，觀察兩次點火改為逆行減速（降軌），總 $\Delta v = 5.21\,\text{km/s}$、航時 `146.0 天`。
+3. **跨過 $r_{\text{外}} / r_{\text{內}} \approx 11.94$ 界線**：點擊「遠距外行星（$r_2 = 15.0\,\text{AU}$）」或向右拖動 $r_2$ 滑桿至超過 $11.94\,\text{AU}$，介面將標示已進入「中繼遠點足夠大時，三脈衝雙橢圓轉移可能比霍曼更省 $\Delta v$」的區間。
 
 <InteractiveExperiment id="HohmannTransferSimulator" />
 

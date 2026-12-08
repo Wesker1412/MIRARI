@@ -1,7 +1,7 @@
 {
   "articleId": "art-hohmann-transfer-orbit",
   "slug": "hohmann-transfer-orbit-delta-v",
-  "title": "為何飛往火星不能「瞄準就直飛」？霍曼轉移軌道與最少燃料的雙脈衝幾何",
+  "title": "為何飛往火星不能「瞄準就直飛」？霍曼轉移軌道與共面雙脈衝 Δv 最佳化",
   "knowledgePoints": [
     {
       "id": "kp-hohmann-vis-viva",
@@ -13,12 +13,12 @@
         "速度增量DeltaV",
         "克卜勒橢圓"
       ],
-      "plainExplanation": "霍曼轉移以半長軸 a_t = (r₁ + r₂)/2 的半橢圓同時內切起點圓與外切終點圓，僅需兩次切向點火。以理想共面正圓地火轉移（1.000 → 1.524 AU）為例，Δv₁ = 2.94 km/s、Δv₂ = 2.65 km/s，總 Δv = 5.59 km/s，單程 258.9 天。",
+      "plainExplanation": "霍曼轉移以半長軸 a_t = (r₁ + r₂)/2 的半橢圓同時內切起點圓與外切終點圓，僅需兩次切向點火。以理想共面正圓地火轉移（1.000 → 1.524 AU）模型為例，Δv₁ = 2.95 km/s、Δv₂ = 2.65 km/s，總 Δv = 5.60 km/s，單程理想模型 258.9 天（對照 NASA JPL 毅力號實際航程 203 天）。",
       "anchorSentenceId": "sent-74199f92"
     },
     {
       "id": "kp-hohmann-bielliptic-limit",
-      "label": "雙脈衝全域最佳性與 r₂/r₁ > 11.94 雙橢圓反轉",
+      "label": "雙脈衝全域最佳性與 r_外/r_內 > 11.94 雙橢圓反轉",
       "suggestedQuestion": "霍曼轉移永遠是所有軌道轉移中最省燃料的嗎？什麼情況下會被超越？",
       "keywords": [
         "全域最佳性",
@@ -26,8 +26,8 @@
         "三脈衝",
         "Prussing"
       ],
-      "plainExplanation": "Prussing（1992）證明在所有共面圓軌道「雙脈衝」轉移中，霍曼轉移總 Δv 嚴格全域最小。但若放寬為「三次脈衝」的雙橢圓轉移，當目標半徑比 r₂/r₁ > 11.94 時反而可比霍曼更省燃料，代價是航程大幅拉長。",
-      "anchorSentenceId": "sent-20dc3f16"
+      "plainExplanation": "Prussing（1992）證明在「共面圓軌道雙脈衝」轉移類別中，霍曼轉移總 Δv 嚴格全域最小。但若放寬為「三次脈衝」的雙橢圓轉移，當半徑比 r_外/r_內 > 11.94 且中繼遠點足夠大時，可能比霍曼更省 Δv，代價是航程大幅拉長。",
+      "anchorSentenceId": "sent-4730d8cd"
     }
   ]
 }

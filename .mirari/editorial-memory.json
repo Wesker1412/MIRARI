@@ -1353,7 +1353,7 @@
       "interactiveType": "fresnel_polarization_optics",
       "interactiveComponent": "BrewsterFresnelSimulator",
       "coreConcept": "無損非磁性介電界面之菲涅耳反射方程與布魯斯特角 θ_B = arctan(n₂/n₁) 處 p 偏振零反射電偶極盲區",
-      "pedagogyKey": "偏振太陽眼鏡一秒濾掉水面眩光破題，對照水／冕玻璃／鑽石布魯斯特角與 90° 正交反射折射幾何",
+      "pedagogyKey": "偏振太陽眼鏡大幅削弱水面眩光破題，對照水／冕玻璃（15.7%）／鑽石布魯斯特角與 90° 正交反射折射幾何",
       "limitsIdentified": "平滑無吸收非磁性介電界面假設，未納入吸收介質偽布魯斯特角與折射率色散"
     },
     {
@@ -1365,7 +1365,7 @@
       "interactiveType": "population_genetics_equilibrium",
       "interactiveComponent": "HardyWeinbergSimulator",
       "coreConcept": "單基因座雙等位基因哈代－溫伯格代數平衡 p² + 2pq + q² = 1 與異型合子對稀有隱性致死基因之屏蔽遞減",
-      "pedagogyKey": "1908 年短指症 3:1 迷思破題，以拋物線與 50 世代隱性致死遞推展示為何稀有隱性基因極難徹底清除",
+      "pedagogyKey": "Punnett 與 Hardy（1908）關於顯性比例之討論破題，以拋物線與 50 世代隱性選擇遞推展示為何稀有隱性等位基因極難徹底清除",
       "limitsIdentified": "無限大隨機交配決定論模型，未納入有限族群隨機漂變與多基因連鎖"
     },
     {
@@ -1377,7 +1377,7 @@
       "interactiveType": "orbital_transfer_mechanics",
       "interactiveComponent": "HohmannTransferSimulator",
       "coreConcept": "二體活力公式導出霍曼雙脈衝切向半橢圓轉移、Prussing 雙脈衝全域最佳性與 r₂/r₁ > 11.94 三脈衝雙橢圓反轉",
-      "pedagogyKey": "火星任務為何不趁最近時直線飛過去破題，精算地火 5.59 km/s 與 258.9 天並對照雙橢圓門檻",
+      "pedagogyKey": "火星任務為何不趁最近時直線飛過去破題，精算理想地火 5.60 km/s 與 258.9 天（對照毅力號 203 天）並標示雙橢圓 11.94 界線",
       "limitsIdentified": "理想共面正圓無行星重力井瞬時脈衝模型，未計入分片圓錐逃逸與軌道偏心率傾角"
     }
   ],

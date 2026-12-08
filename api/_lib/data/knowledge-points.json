@@ -1396,7 +1396,7 @@
   {
     "articleId": "art-brewster-angle-fresnel",
     "slug": "brewster-angle-fresnel-polarization",
-    "title": "為何偏振太陽眼鏡能一秒濾掉水面眩光？布魯斯特角與菲涅耳反射方程",
+    "title": "偏振太陽眼鏡為何能大幅削弱水面眩光？布魯斯特角與菲涅耳反射方程",
     "knowledgePoints": [
       {
         "id": "kp-fresnel-sp-polarization",
@@ -1421,7 +1421,7 @@
           "偏振太陽眼鏡",
           "布魯斯特窗"
         ],
-        "plainExplanation": "當反射光與折射光互相垂直時，介質內受 p 偏振折射光驅動的電偶極子振盪軸線正好對準反射方向；由於偶極子沿自身軸線零輻射，p 偏振反射率嚴格為 0（水約 53.1°、玻璃約 56.7°），反射光全為水平 s 偏振，因此能被偏振太陽眼鏡濾除。",
+        "plainExplanation": "當反射光與折射光互相垂直（180° - (θ_i + θ_t) = 90°）時，介質內受 p 偏振折射光驅動的電偶極子振盪軸線正好對準反射方向；由於偶極子沿自身軸線零輻射，理想介面之 p 偏振反射率嚴格為 0（水約 53.1°、冕玻璃約 56.7°），使反射光偏重水平 s 偏振而能被偏振太陽眼鏡大幅衰減。",
         "anchorSentenceId": "sent-79c19a05"
       }
     ]
@@ -3321,7 +3321,7 @@
   {
     "articleId": "art-hardy-weinberg-equilibrium",
     "slug": "hardy-weinberg-equilibrium-allele-frequency",
-    "title": "為何顯性基因不會隨世代把隱性基因「淘汰光」？哈代－溫伯格平衡與異型合子屏蔽",
+    "title": "為何顯性等位基因不會隨世代把隱性等位基因「淘汰光」？哈代－溫伯格平衡與異型合子屏蔽",
     "knowledgePoints": [
       {
         "id": "kp-hwe-conservation",
@@ -3346,7 +3346,7 @@
           "帶原者",
           "突變選擇平衡"
         ],
-        "plainExplanation": "當隱性基因稀有（如 q₀ = 0.10）時，逾 90% 的 a 等位基因藏在表現型正常的 Aa 異型合子內躲過天擇。在純隱性致死（s = 1）下，頻率依 q_t = q₀/(1 + t q₀) 遞減，經過 50 世代後仍殘留 1.67%。",
+        "plainExplanation": "當隱性等位基因稀有（如 q₀ = 0.10）時，異型合子所攜帶的 a 占全部 a 等位基因比例為 pq/(q²+pq) = p = 1 - q = 90.0%，藏於表現型正常的 Aa 體內躲過天擇。在 aa 無繁殖貢獻（s = 1）下，頻率依 q_t = q₀/(1 + t q₀) 遞減，經過 50 世代後仍殘留 1.67%。",
         "anchorSentenceId": "sent-0989f51f"
       }
     ]
@@ -3468,7 +3468,7 @@
   {
     "articleId": "art-hohmann-transfer-orbit",
     "slug": "hohmann-transfer-orbit-delta-v",
-    "title": "為何飛往火星不能「瞄準就直飛」？霍曼轉移軌道與最少燃料的雙脈衝幾何",
+    "title": "為何飛往火星不能「瞄準就直飛」？霍曼轉移軌道與共面雙脈衝 Δv 最佳化",
     "knowledgePoints": [
       {
         "id": "kp-hohmann-vis-viva",
@@ -3480,12 +3480,12 @@
           "速度增量DeltaV",
           "克卜勒橢圓"
         ],
-        "plainExplanation": "霍曼轉移以半長軸 a_t = (r₁ + r₂)/2 的半橢圓同時內切起點圓與外切終點圓，僅需兩次切向點火。以理想共面正圓地火轉移（1.000 → 1.524 AU）為例，Δv₁ = 2.94 km/s、Δv₂ = 2.65 km/s，總 Δv = 5.59 km/s，單程 258.9 天。",
+        "plainExplanation": "霍曼轉移以半長軸 a_t = (r₁ + r₂)/2 的半橢圓同時內切起點圓與外切終點圓，僅需兩次切向點火。以理想共面正圓地火轉移（1.000 → 1.524 AU）模型為例，Δv₁ = 2.95 km/s、Δv₂ = 2.65 km/s，總 Δv = 5.60 km/s，單程理想模型 258.9 天（對照 NASA JPL 毅力號實際航程 203 天）。",
         "anchorSentenceId": "sent-74199f92"
       },
       {
         "id": "kp-hohmann-bielliptic-limit",
-        "label": "雙脈衝全域最佳性與 r₂/r₁ > 11.94 雙橢圓反轉",
+        "label": "雙脈衝全域最佳性與 r_外/r_內 > 11.94 雙橢圓反轉",
         "suggestedQuestion": "霍曼轉移永遠是所有軌道轉移中最省燃料的嗎？什麼情況下會被超越？",
         "keywords": [
           "全域最佳性",
@@ -3493,8 +3493,8 @@
           "三脈衝",
           "Prussing"
         ],
-        "plainExplanation": "Prussing（1992）證明在所有共面圓軌道「雙脈衝」轉移中，霍曼轉移總 Δv 嚴格全域最小。但若放寬為「三次脈衝」的雙橢圓轉移，當目標半徑比 r₂/r₁ > 11.94 時反而可比霍曼更省燃料，代價是航程大幅拉長。",
-        "anchorSentenceId": "sent-20dc3f16"
+        "plainExplanation": "Prussing（1992）證明在「共面圓軌道雙脈衝」轉移類別中，霍曼轉移總 Δv 嚴格全域最小。但若放寬為「三次脈衝」的雙橢圓轉移，當半徑比 r_外/r_內 > 11.94 且中繼遠點足夠大時，可能比霍曼更省 Δv，代價是航程大幅拉長。",
+        "anchorSentenceId": "sent-4730d8cd"
       }
     ]
   },

@@ -137,11 +137,11 @@ export const HohmannTransferSimulator: React.FC = () => {
           </div>
 
           <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2 text-center text-xs">
-            <span className="text-slate-400">半徑比 r₂/r₁ = {ratio.toFixed(2)}：</span>
+            <span className="text-slate-400">半徑比 r_外/r_內 = {ratio.toFixed(2)}：</span>
             <span className={biEllipticBetter ? 'font-semibold text-amber-300' : 'text-emerald-300'}>
               {biEllipticBetter
-                ? '已超過 11.94（三脈衝雙橢圓可更省 Δv）'
-                : '雙脈衝霍曼轉移為全域最優'}
+                ? '超過 11.94（中繼遠點足夠大時三脈衝雙橢圓可能更省 Δv）'
+                : '共面圓軌道雙脈衝內霍曼轉移為全域最優'}
             </span>
           </div>
         </div>

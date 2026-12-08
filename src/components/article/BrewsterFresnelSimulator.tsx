@@ -63,7 +63,7 @@ export const BrewsterFresnelSimulator: React.FC = () => {
             type="button"
             onClick={() => {
               setN2(1.333);
-              setThetaDeg(53.1);
+              setThetaDeg(Number(((Math.atan(1.333) * 180) / Math.PI).toFixed(2)));
             }}
             className="rounded-lg border border-sky-700/70 bg-sky-950/60 px-2.5 py-1 text-xs text-sky-300 hover:bg-sky-900/60"
           >
@@ -73,7 +73,7 @@ export const BrewsterFresnelSimulator: React.FC = () => {
             type="button"
             onClick={() => {
               setN2(1.52);
-              setThetaDeg(56.7);
+              setThetaDeg(Number(((Math.atan(1.52) * 180) / Math.PI).toFixed(2)));
             }}
             className="rounded-lg border border-emerald-700/70 bg-emerald-950/60 px-2.5 py-1 text-xs text-emerald-300 hover:bg-emerald-900/60"
           >
@@ -83,7 +83,7 @@ export const BrewsterFresnelSimulator: React.FC = () => {
             type="button"
             onClick={() => {
               setN2(2.417);
-              setThetaDeg(67.5);
+              setThetaDeg(Number(((Math.atan(2.417) * 180) / Math.PI).toFixed(2)));
             }}
             className="rounded-lg border border-amber-700/70 bg-amber-950/60 px-2.5 py-1 text-xs text-amber-300 hover:bg-amber-900/60"
           >
@@ -174,9 +174,9 @@ export const BrewsterFresnelSimulator: React.FC = () => {
           </div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
-          <div className="text-[11px] text-slate-400">反射＋折射夾角</div>
+          <div className="text-[11px] text-slate-400">反射與折射光夾角</div>
           <div className="font-mono text-sm font-semibold text-emerald-300">
-            {(thetaDeg + cur.thetaTDeg).toFixed(1)}°
+            {(180 - (thetaDeg + cur.thetaTDeg)).toFixed(1)}°
           </div>
         </div>
       </div>

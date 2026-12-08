@@ -9,17 +9,24 @@ export const HardyWeinbergSimulator: React.FC = () => {
   const fAa = 2 * p0 * q0;
   const faa = q0 * q0;
 
+  const isExtinct = q0 >= 1 && selS >= 1;
+
   const trajectory = useMemo(() => {
     const pts: { gen: number; q: number }[] = [{ gen: 0, q: q0 }];
+    if (isExtinct) {
+      return pts;
+    }
     let q = q0;
     for (let t = 1; t <= 50; t++) {
-      q = (q - selS * q * q) / (1 - selS * q * q);
+      const denom = 1 - selS * q * q;
+      if (denom <= 1e-12) break;
+      q = (q - selS * q * q) / denom;
       pts.push({ gen: t, q });
     }
     return pts;
-  }, [q0, selS]);
+  }, [q0, selS, isExtinct]);
 
-  const q50 = trajectory[50].q;
+  const q50 = trajectory[trajectory.length - 1].q;
 
   // HWE parabola SVG
   const pw = 240;
@@ -187,7 +194,9 @@ export const HardyWeinbergSimulator: React.FC = () => {
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
           <div className="text-[11px] text-slate-400">第 50 世代 q_50</div>
-          <div className="font-mono text-sm font-semibold text-amber-300">{(q50 * 100).toFixed(2)}%</div>
+          <div className="font-mono text-sm font-semibold text-amber-300">
+            {isExtinct ? '無繁殖族群' : `${(q50 * 100).toFixed(2)}%`}
+          </div>
         </div>
       </div>
     </div>

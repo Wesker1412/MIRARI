@@ -1,7 +1,7 @@
 {
   "articleId": "art-hardy-weinberg-equilibrium",
   "slug": "hardy-weinberg-equilibrium-allele-frequency",
-  "title": "為何顯性基因不會隨世代把隱性基因「淘汰光」？哈代－溫伯格平衡與異型合子屏蔽",
+  "title": "為何顯性等位基因不會隨世代把隱性等位基因「淘汰光」？哈代－溫伯格平衡與異型合子屏蔽",
   "knowledgePoints": [
     {
       "id": "kp-hwe-conservation",
@@ -26,7 +26,7 @@
         "帶原者",
         "突變選擇平衡"
       ],
-      "plainExplanation": "當隱性基因稀有（如 q₀ = 0.10）時，逾 90% 的 a 等位基因藏在表現型正常的 Aa 異型合子內躲過天擇。在純隱性致死（s = 1）下，頻率依 q_t = q₀/(1 + t q₀) 遞減，經過 50 世代後仍殘留 1.67%。",
+      "plainExplanation": "當隱性等位基因稀有（如 q₀ = 0.10）時，異型合子所攜帶的 a 占全部 a 等位基因比例為 pq/(q²+pq) = p = 1 - q = 90.0%，藏於表現型正常的 Aa 體內躲過天擇。在 aa 無繁殖貢獻（s = 1）下，頻率依 q_t = q₀/(1 + t q₀) 遞減，經過 50 世代後仍殘留 1.67%。",
       "anchorSentenceId": "sent-0989f51f"
     }
   ]
