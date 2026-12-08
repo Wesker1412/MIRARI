@@ -1,0 +1,102 @@
+{
+  "articleId": "art-hardy-weinberg-equilibrium",
+  "slug": "hardy-weinberg-equilibrium-allele-frequency",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-08T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-hardy-1908",
+        "citation": "Hardy, G. H. (1908). \"Mendelian proportions in a mixed population.\" Science, 28(706), 49–50.",
+        "doi": "10.1126/science.28.706.49",
+        "peerReviewStatus": "已完成同行評審 (Science 1908 年哈代－溫伯格平衡奠基短文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Godfrey Harold Hardy (Trinity College, Cambridge)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Science Vol. 28, No. 706, pp. 49–50 (1908), DOI: 10.1126/science.28.706.49：確認單基因座兩等位基因在隨機交配無天擇下，經單一世代即達穩定比例 p² : 2pq : q² 且等位基因頻率世代守恆。"
+        },
+        "verifiedClaims": [
+          "在無限大隨機交配且無天擇、突變、遷移的理想族群中，單基因座兩等位基因頻率 p 與 q 世代恆定，基因型比例為 p² : 2pq : q²",
+          "在純隱性致死選擇（s = 1）下，等位基因頻率依 q_t = q₀ / (1 + t q₀) 緩慢遞減，q₀ = 0.10 經 50 世代後仍剩 1.67%"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "哈代－溫伯格代數平衡 p² + 2pq + q² = 1 與隱性選擇遞推 q_{t+1} = (q_t - s q_t²)/(1 - s q_t²)"
+          ],
+          "empiricalFindings": [
+            "真實人類與動植物族群之單核苷酸多型性（SNP）常以 HWE 卡方檢定偵測近交、選擇或基因型分型誤差"
+          ],
+          "hypothesesAndModels": [
+            "互動模擬器採無限大族群決定論模型，未納入有限族群隨機遺傳漂變與突變－選擇平衡"
+          ]
+        }
+      },
+      {
+        "id": "ref-edwards-2008",
+        "citation": "Edwards, A. W. F. (2008). \"G. H. Hardy (1908) and Hardy–Weinberg Equilibrium.\" Genetics, 179(3), 1143–1150.",
+        "doi": "10.1534/genetics.104.92940",
+        "peerReviewStatus": "已完成同行評審 (Genetics 2008 年 HWE 百年史學回顧)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Anthony William Fairbank Edwards (University of Cambridge)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Genetics Vol. 179, No. 3, pp. 1143–1150 (2008), DOI: 10.1534/genetics.104.92940：確認 Punnett 提問背景、Hardy (1908) 與 Weinberg (1908) 獨立推導之歷史脈絡。"
+        },
+        "verifiedClaims": [
+          "Hardy (1908) 與 Weinberg (1908) 於同年各自獨立證明顯性不會自動淘汰隱性等位基因"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "HWE 歷史脈絡與族群遺傳學零假設角色"
+          ],
+          "empiricalFindings": [
+            "近交係數 F 對異型合子減少 2pq(1-F) 之實證效應"
+          ],
+          "hypothesesAndModels": [
+            "單基因座雙等位模型不含連鎖不平衡與多基因上位效應"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "p^2 + 2pq + q^2 = (p + q)^2 = 1",
+        "unitConsistency": "p, q 與三種基因型頻率均為無因次機率比例（總和為 1）",
+        "verified": true
+      },
+      {
+        "formula": "q_{t+1} = \\frac{q_t - s q_t^2}{1 - s q_t^2}",
+        "unitConsistency": "等位基因頻率 q_t 與選擇係數 s ∈ [0, 1] 均為無因次量，當 s = 1 時解析解為 q_t = q₀/(1 + t q₀)",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "計算 HWE 平衡拋物線 p², 2pq, q²，並以精確離散遞推 q_{t+1} = (q_t - s q_t²)/(1 - s q_t²) 迭代 50 世代",
+      "numericalMethod": "精確代數遞推 50 世代，對 q₀ = 0.10、s = 1.0 精確輸出 q_50 = 1.67%（0.10/6），對 s = 0.0 嚴格維持水平守恆",
+      "modelAssumptionsAndLimits": "假設無限大隨機交配族群、無突變與遷移；未納入有限族群賴特－費雪隨機漂變與近交係數"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "1908 年短指症 3:1 迷思破題 -> 推導 p² + 2pq + q² = 1 與單世代平衡 -> 異型合子屏蔽與隱性致死 50 世代遞推 -> 互動模擬器對照拋物線與演化軌跡 -> 近交與突變－選擇平衡邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "異型合子屏蔽（Heterozygote Shielding）",
+        "intuitiveExplanation": "稀有隱性基因絕大多數都與顯性基因配對藏在表現型正常的帶原者（Aa）體內，使天擇難以徹底清除它"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何顯性等位基因不會隨世代自動淘汰隱性基因，且即使在隱性致死天擇下稀有隱性基因仍極難被徹底清除？",
+    "interactiveRole": "HardyWeinbergSimulator 同步呈現 HWE 基因型拋物線與 50 世代隱性選擇曲線，讓讀者驗證 s = 0 守恆、p = 0.5 異型合子峰值 50%，以及 s = 1、q₀ = 0.10 經 50 世代仍殘留 1.67%"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "精確核對 q₀ = 0.10 時 Aa 占 18.0%、aa 占 1.0%（90.9% 的 a 等位基因位於 Aa 中），以及 s = 1 時 q_50 = 0.10/6 ≈ 1.67%，確保正文與模擬器一致"
+  ],
+  "unconfirmedLimits": [
+    "未納入有限族群隨機漂變（參見站內木村中性理論篇）與性聯遺傳多世代振盪收斂"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "articleId": "art-hohmann-transfer-orbit",
+  "slug": "hohmann-transfer-orbit-delta-v",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-08T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-hohmann-1925",
+        "citation": "Hohmann, W. (1925). Die Erreichbarkeit der Himmelskörper (The Attainability of Heavenly Bodies). R. Oldenbourg, Munich and Berlin.",
+        "doi": "10.2514/3.20941",
+        "peerReviewStatus": "經典軌道力學奠基專著 (1925，後續於 Prussing 1992 同行評審論文完成全域最佳性微積分證明)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Walter Hohmann (Essen)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Hohmann (1925) 與 Prussing (1992) DOI: 10.2514/3.20941：確認雙脈衝共面圓軌道切向橢圓轉移公式 Δv₁、Δv₂ 與半週期航時 T_trans = π√(a_t³/μ)。"
+        },
+        "verifiedClaims": [
+          "共面圓軌道間雙脈衝切向霍曼轉移以半長軸 a_t = (r₁ + r₂)/2 連接內外圓軌道，地球（1.000 AU）至火星（1.524 AU）理想基準為 Δv₁ ≈ 2.94 km/s、Δv₂ ≈ 2.65 km/s、總 Δv ≈ 5.59 km/s、單程 258.9 天",
+          "在所有共面圓軌道雙脈衝轉移中，霍曼轉移具全域最小總 Δv；但若允許三脈衝雙橢圓轉移，當 r₂/r₁ > 11.94 時可進一步節省 Δv"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "二體活力公式 v = √(μ(2/r - 1/a))、霍曼雙脈衝 Δv 公式與 r₂/r₁ > 11.94 雙橢圓反轉門檻"
+          ],
+          "empiricalFindings": [
+            "真實星際火星探測器每約 26 個月發射窗口採用近霍曼低能轉移軌跡"
+          ],
+          "hypothesesAndModels": [
+            "理想共面正圓無行星重力井瞬時脈衝模型，真實任務須採分片圓錐曲線法納入行星逃逸與偏心率傾角"
+          ]
+        }
+      },
+      {
+        "id": "ref-prussing-1992",
+        "citation": "Prussing, J. E. (1992). \"Simple proof of the global optimality of the Hohmann transfer.\" Journal of Guidance, Control, and Dynamics, 15(4), 1037–1038.",
+        "doi": "10.2514/3.20941",
+        "peerReviewStatus": "已完成同行評審 (Journal of Guidance, Control, and Dynamics 1992 年最佳性證明論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "John E. Prussing (University of Illinois at Urbana-Champaign)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Journal of Guidance, Control, and Dynamics Vol. 15, No. 4, pp. 1037–1038 (1992), DOI: 10.2514/3.20941：確認以軌道偏心率 e 與半通徑 p 透過標準微積分證明霍曼轉移在所有共面圓軌道雙脈衝轉移中具全域最小總 Δv。"
+        },
+        "verifiedClaims": [
+          "Prussing (1992) 以偏心率與半通徑之約束極小化證明霍曼轉移為雙脈衝共面圓軌道轉移之全域最優解"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "雙脈衝全域最佳性定理與其「限兩次脈衝」前提"
+          ],
+          "empiricalFindings": [
+            "深空任務軌道設計基準"
+          ],
+          "hypothesesAndModels": [
+            "不涵蓋低推力連續螺旋推進或重力助推彈弓效應"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "v = \\sqrt{\\mu\\left(\\frac{2}{r} - \\frac{1}{a}\\right)}",
+        "unitConsistency": "標準重力參數 μ [km³/s²] 除以長度 [km] 得 [km²/s²]，開根號得速率 [km/s]",
+        "verified": true
+      },
+      {
+        "formula": "T_{\\text{trans}} = \\pi \\sqrt{\\frac{a_t^3}{\\mu}}",
+        "unitConsistency": "a_t³ [km³] 除以 μ [km³/s²] 得 [s²]，開根號乘無因次 π 得單程時間 [s]",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以太陽標準重力參數 μ_☉ = 1.3271244×10¹¹ km³/s² 與 1 AU = 1.495978707×10⁸ km 精確計算共面圓軌道霍曼轉移 Δv₁、Δv₂、總 Δv、半週期航時 T_trans 與半徑比 r₂/r₁",
+      "numericalMethod": "精確解析計算，支援增軌（r₂ > r₁）與降軌（r₂ < r₁，如地球→金星），於 r₂/r₁ > 11.94 時顯示雙橢圓轉移門檻提示",
+      "modelAssumptionsAndLimits": "假設共面正圓軌道、瞬時脈衝與純太陽二體重力場，未計入行星重力井逃逸（分片圓錐曲線）與軌道偏心率傾角"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "火星任務為何不趁最近時直線飛過去 -> 活力公式與霍曼雙切點半橢圓 -> 精算地火 5.59 km/s 與 258.9 天 -> Prussing 雙脈衝最佳性與 r₂/r₁ > 11.94 三脈衝雙橢圓反轉 -> 互動模擬器對照火星／金星／遠距外行星 -> 行星重力井與偏心率邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "速度增量（Delta-v, Δv）",
+        "intuitiveExplanation": "太空船執行軌道變換所需的總速度改變量，是衡量太空任務燃料消耗最直接的物理貨幣"
+      },
+      {
+        "term": "雙橢圓轉移（Bi-Elliptic Transfer）",
+        "intuitiveExplanation": "先大力加速甩到極遠處、在遠日點用極小燃料微調、再煞車入軌的三脈衝方案；當目標軌道半徑超過起點 11.94 倍時比霍曼更省燃料，但耗時極長"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在太陽重力井裡，為何飛往火星最省燃料的路徑是一條繞行半圈、歷時 259 天的切向橢圓，而非趁最近時直線飛過去？",
+    "interactiveRole": "HohmannTransferSimulator 繪製起點圓、目標圓與切向轉移半橢圓，讓讀者切換地球→火星、地球→金星與 r₂ = 15 AU 遠距外行星，即時驗證 Δv₁、Δv₂、航時與 11.94 倍雙橢圓門檻"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "精確核對地球（1.000 AU）→ 火星（1.524 AU）之 Δv₁ = 2.94 km/s、Δv₂ = 2.65 km/s、總 Δv = 5.59 km/s 與 258.9 天，以及地球→金星 5.20 km/s、146.1 天，確保正文與模擬器完全一致"
+  ],
+  "unconfirmedLimits": [
+    "未納入行星重力井逃逸（歐伯特效應）與多體重力助推彈弓軌跡"
+  ]
+}

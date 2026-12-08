@@ -111,6 +111,9 @@ import { ClausiusClapeyronSimulator } from '../article/ClausiusClapeyronSimulato
 import { MuonRelativitySimulator } from '../article/MuonRelativitySimulator';
 import { CentralLimitSimulator } from '../article/CentralLimitSimulator';
 import { NernstGhkSimulator } from '../article/NernstGhkSimulator';
+import { BrewsterFresnelSimulator } from '../article/BrewsterFresnelSimulator';
+import { HardyWeinbergSimulator } from '../article/HardyWeinbergSimulator';
+import { HohmannTransferSimulator } from '../article/HohmannTransferSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1428,6 +1431,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['能斯特方程', 'GHK 電壓方程', '靜止膜電位', '相對離子滲透率', '高血鉀去極化'],
     component: NernstGhkSimulator,
+  },
+  BrewsterFresnelSimulator: {
+    id: 'BrewsterFresnelSimulator',
+    nameZh: '菲涅耳反射率與布魯斯特角模擬器',
+    descriptionZh: '於 0°–89° 掃描無損非磁性介電界面之 s 與 p 偏振能量反射率，直觀呈現 θ_B = arctan(n₂/n₁) 處 p 偏振反射嚴格歸零且反射與折射光互相垂直。',
+    parameters: [],
+    keyConcepts: ['布魯斯特角', '菲涅耳反射方程', 's 偏振與 p 偏振', '電偶極軸向零輻射'],
+    component: BrewsterFresnelSimulator,
+  },
+  HardyWeinbergSimulator: {
+    id: 'HardyWeinbergSimulator',
+    nameZh: '哈代－溫伯格平衡與 50 世代隱性選擇模擬器',
+    descriptionZh: '於無限大隨機交配決定論模型中同步繪製 HWE 基因型拋物線與 50 世代隱性選擇曲線，驗證無天擇守恆與異型合子對稀有隱性基因之屏蔽效應。',
+    parameters: [],
+    keyConcepts: ['哈代－溫伯格平衡', '等位基因頻率守恆', '異型合子屏蔽', '隱性選擇遞推'],
+    component: HardyWeinbergSimulator,
+  },
+  HohmannTransferSimulator: {
+    id: 'HohmannTransferSimulator',
+    nameZh: '霍曼雙脈衝轉移軌道模擬器',
+    descriptionZh: '於共面正圓理想二體模型中以活力公式精算 Δv₁、Δv₂、總速度增量與半橢圓航時，並於半徑比超過 11.94 時標示三脈衝雙橢圓轉移門檻。',
+    parameters: [],
+    keyConcepts: ['霍曼轉移軌道', '活力公式', '速度增量 Δv', '雙脈衝全域最佳性', '雙橢圓轉移門檻'],
+    component: HohmannTransferSimulator,
   },
 };
 
