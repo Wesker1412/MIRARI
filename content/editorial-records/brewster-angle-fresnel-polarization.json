@@ -1,0 +1,102 @@
+{
+  "articleId": "art-brewster-angle-fresnel",
+  "slug": "brewster-angle-fresnel-polarization",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-08T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-brewster-1815",
+        "citation": "Brewster, D. (1815). \"On the laws which regulate the polarisation of light by reflexion from transparent bodies.\" Philosophical Transactions of the Royal Society of London, 105, 125–159.",
+        "doi": "10.1098/rstl.1815.0010",
+        "peerReviewStatus": "已完成同行評審 (Philosophical Transactions of the Royal Society 1815 年布魯斯特角奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David Brewster (Edinburgh)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Philosophical Transactions of the Royal Society of London Vol. 105, pp. 125–159 (1815), DOI: 10.1098/rstl.1815.0010：確認透明介電質反射偏振角滿足 tan θ_B = n₂/n₁，且反射光與折射光互相垂直（θ_B + θ_t = 90°）。"
+        },
+        "verifiedClaims": [
+          "透明無損非磁性介電質界面於 θ_B = arctan(n₂/n₁) 時，反射光與折射光夾角為 90°，平行入射面之 p 偏振反射率嚴格為零",
+          "空氣（n₁ = 1.000）入射水（1.333）、冕玻璃（1.520）與鑽石（2.417）之布魯斯特角分別約為 53.1°、56.7° 與 67.5°"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "菲涅耳反射方程 R_s, R_p 與布魯斯特角條件 θ_B = arctan(n₂/n₁)"
+          ],
+          "empiricalFindings": [
+            "Brewster (1815) 實驗量測多組透明介質反射偏振角並與折射率正切關係吻合"
+          ],
+          "hypothesesAndModels": [
+            "R_p(θ_B) = 0 假設平滑、無吸收（實數折射率）且非磁性（μ₁ = μ₂ = μ₀）之單一介電界面；吸收介質僅具偽布魯斯特極小值"
+          ]
+        }
+      },
+      {
+        "id": "ref-born-wolf-1999",
+        "citation": "Born, M., & Wolf, E. (1999). Principles of Optics: Electromagnetic Theory of Propagation, Interference and Diffraction of Light (7th expanded ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139644181",
+        "peerReviewStatus": "已完成同行評審 (Cambridge University Press 1999 年經典光學權威專著)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Max Born (University of Edinburgh)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press 7th expanded ed. (1999), DOI: 10.1017/CBO9781139644181：確認由馬克士威電磁場切向連續邊界條件推導菲涅耳反射率公式 R_s、R_p 與布魯斯特零反射條件。"
+        },
+        "verifiedClaims": [
+          "由馬克士威方程切向場連續條件精確導出 R_s = sin²(θ_i - θ_t)/sin²(θ_i + θ_t) 與 R_p = tan²(θ_i - θ_t)/tan²(θ_i + θ_t)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "經典電磁場邊界條件與菲涅耳公式"
+          ],
+          "empiricalFindings": [
+            "雷射布魯斯特窗與偏振濾鏡消除水平眩光之工程實證"
+          ],
+          "hypothesesAndModels": [
+            "忽略色散（n(λ) 隨波長變化）與薄膜干涉多層反射"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "R_p(\\theta_i) = \\frac{\\tan^2(\\theta_i - \\theta_t)}{\\tan^2(\\theta_i + \\theta_t)}, \\qquad \\theta_B = \\arctan\\!\\left(\\frac{n_2}{n_1}\\right)",
+        "unitConsistency": "折射率 n₁, n₂ 與角度三角函數均為無因次量，能量反射率 R_p ∈ [0, 1] 無因次",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以司乃耳定律 sin θ_t = (n₁/n₂) sin θ_i 與精確菲涅耳能量反射率公式計算 θ_i ∈ [0°, 89°] 之 R_s(θ_i) 與 R_p(θ_i)，同步輸出布魯斯特角 θ_B 與夾角 θ_i + θ_t",
+      "numericalMethod": "於 0°–89° 採 1° 解析掃描並在正入射 θ_i = 0° 以精確極限 R_0 = ((n₁ - n₂)/(n₁ + n₂))² 避免 0/0 奇異點",
+      "modelAssumptionsAndLimits": "假設單色光、無吸收實數折射率、非磁性平滑介電界面，未納入金屬複數折射率偽布魯斯特效應與多層鍍膜干涉"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "偏振太陽眼鏡一秒濾除水面眩光 -> s 與 p 偏振及菲涅耳雙軌反射公式 -> θ_B + θ_t = 90° 電偶極子軸向零輻射圖像 -> 互動模擬器對照水／玻璃／鑽石布魯斯特零點 -> 吸收介質與雷射布魯斯特窗邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "布魯斯特角（Brewster's Angle, θ_B）",
+        "intuitiveExplanation": "讓反射光與折射光剛好互相垂直（夾角 90°）的特定入射角，此時 p 偏振反射率歸零，反射光變成純 s 偏振光"
+      },
+      {
+        "term": "s 偏振與 p 偏振",
+        "intuitiveExplanation": "把光波電場拆成「平行水面橫向振動（s 偏振）」與「在入射面內斜向振動（p 偏振）」兩組正交分量"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "非偏振陽光只是在水面反彈一下，為何在特定角度會轉為純 s 偏振光並能被偏振太陽眼鏡一秒濾除？",
+    "interactiveRole": "BrewsterFresnelSimulator 即時繪製 R_s 與 R_p 菲涅耳反射曲線，讓讀者切換水、冕玻璃與鑽石並對準布魯斯特角，親眼確認 R_p = 0.0% 且 θ_i + θ_t = 90.0°"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "精確核對水（53.1°, R_s=7.8%）、冕玻璃（56.7°, R_s=15.7%，精確值 15.6692%）與鑽石（67.5°, R_s=50.1%）布魯斯特角與反射率，並將模擬器出射光夾角改為精確幾何公式 180° - (θ_i + θ_t)",
+    "收斂標題、摘要與正文：明示理想無損非磁性介面僅於特定布魯斯特角使 p 分量歸零，偏振眼鏡於真實波浪水面係大幅衰減而非絕對完全消除眩光"
+  ],
+  "unconfirmedLimits": [
+    "模擬器未納入折射率色散 n(λ) 與表面粗糙度散射"
+  ]
+}

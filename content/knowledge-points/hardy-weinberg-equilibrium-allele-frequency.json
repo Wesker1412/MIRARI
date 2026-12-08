@@ -1,0 +1,33 @@
+{
+  "articleId": "art-hardy-weinberg-equilibrium",
+  "slug": "hardy-weinberg-equilibrium-allele-frequency",
+  "title": "為何顯性等位基因不會隨世代把隱性等位基因「淘汰光」？哈代－溫伯格平衡與異型合子屏蔽",
+  "knowledgePoints": [
+    {
+      "id": "kp-hwe-conservation",
+      "label": "哈代－溫伯格平衡 p² + 2pq + q² = 1",
+      "suggestedQuestion": "為什麼顯性性狀在孟德爾雜交中占 3:1 多數，卻不會隨世代把隱性基因淘汰光？",
+      "keywords": [
+        "哈代-溫伯格平衡",
+        "等位基因頻率",
+        "隨機交配",
+        "族群遺傳學"
+      ],
+      "plainExplanation": "顯性只決定外在表現型，不影響配子傳遞機率。在無限大隨機交配且無天擇、突變、遷移的理想族群中，單世代後基因型即達 p² : 2pq : q² 平衡，下一代等位基因頻率 p' = p² + pq = p 嚴格守恆不變。",
+      "anchorSentenceId": "sent-0f02c150"
+    },
+    {
+      "id": "kp-hwe-heterozygote-shielding",
+      "label": "異型合子屏蔽與隱性致死緩慢遞減",
+      "suggestedQuestion": "即使隱性同型合子 aa 完全無法繁殖（s = 1），為什麼天擇仍極難徹底清除稀有隱性基因？",
+      "keywords": [
+        "異型合子屏蔽",
+        "隱性選擇",
+        "帶原者",
+        "突變選擇平衡"
+      ],
+      "plainExplanation": "當隱性等位基因稀有（如 q₀ = 0.10）時，異型合子所攜帶的 a 占全部 a 等位基因比例為 pq/(q²+pq) = p = 1 - q = 90.0%，藏於表現型正常的 Aa 體內躲過天擇。在 aa 無繁殖貢獻（s = 1）下，頻率依 q_t = q₀/(1 + t q₀) 遞減，經過 50 世代後仍殘留 1.67%。",
+      "anchorSentenceId": "sent-0989f51f"
+    }
+  ]
+}

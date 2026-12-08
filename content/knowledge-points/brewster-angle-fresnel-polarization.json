@@ -1,0 +1,33 @@
+{
+  "articleId": "art-brewster-angle-fresnel",
+  "slug": "brewster-angle-fresnel-polarization",
+  "title": "偏振太陽眼鏡為何能大幅削弱水面眩光？布魯斯特角與菲涅耳反射方程",
+  "knowledgePoints": [
+    {
+      "id": "kp-fresnel-sp-polarization",
+      "label": "s 與 p 偏振之菲涅耳能量反射率",
+      "suggestedQuestion": "光波在水面反射時，為什麼水平偏振（s）與垂直入射面內偏振（p）的反射率不同？",
+      "keywords": [
+        "菲涅耳方程",
+        "s偏振",
+        "p偏振",
+        "電磁邊界條件"
+      ],
+      "plainExplanation": "依據馬克士威電磁場切向連續條件與司乃耳定律，無損非磁性介電界面對 s 偏振與 p 偏振分別給出 R_s = sin²(θ_i - θ_t)/sin²(θ_i + θ_t) 與 R_p = tan²(θ_i - θ_t)/tan²(θ_i + θ_t)。兩者在正入射相等，但隨角度增大表現截然不同。",
+      "anchorSentenceId": "sent-669fe030"
+    },
+    {
+      "id": "kp-brewster-dipole-zero",
+      "label": "布魯斯特角 tan θ_B = n₂/n₁ 與電偶極子盲區",
+      "suggestedQuestion": "為什麼在 θ_B + θ_t = 90° 時，p 偏振反射率會嚴格歸零？",
+      "keywords": [
+        "布魯斯特角",
+        "電偶極輻射",
+        "偏振太陽眼鏡",
+        "布魯斯特窗"
+      ],
+      "plainExplanation": "當反射光與折射光互相垂直（180° - (θ_i + θ_t) = 90°）時，介質內受 p 偏振折射光驅動的電偶極子振盪軸線正好對準反射方向；由於偶極子沿自身軸線零輻射，理想介面之 p 偏振反射率嚴格為 0（水約 53.1°、冕玻璃約 56.7°），使反射光偏重水平 s 偏振而能被偏振太陽眼鏡大幅衰減。",
+      "anchorSentenceId": "sent-79c19a05"
+    }
+  ]
+}

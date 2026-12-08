@@ -1,0 +1,86 @@
+---
+id: "art-brewster-angle-fresnel"
+slug: "brewster-angle-fresnel-polarization"
+version: 1
+publishedDate: "2026-12-08"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "electromagnetic_boundary_optics"
+format: "depth"
+formatBadgeText: "電磁光學與波動物理"
+title: "偏振太陽眼鏡為何能大幅削弱水面眩光？布魯斯特角與菲涅耳反射方程"
+subtitle: "從 David Brewster（1815）實驗定律與 Born–Wolf 電磁邊界條件出發，看懂理想介電界面在 tan θ_B = n₂/n₁ 時 p 偏振反射率為何嚴格歸零"
+summary: "晴天站在湖畔或開車行經積水路面時，水面斜射反射的眩光常讓人睜不開眼；戴上偏振太陽眼鏡可大幅衰減這類水平偏振眩光，改善水下景物的視覺對比。這背後的波動光學核心正是 1815 年蘇格蘭物理學家 David Brewster 在《Philosophical Transactions of the Royal Society》發表的布魯斯特角（Brewster's Angle）定律。本文結合 Max Born 與 Emil Wolf《Principles of Optics》的菲涅耳反射方程，從電偶極子無法沿自身振盪軸輻射的物理圖像出發，推導無損非磁性理想介電界面在 θ_B = arctan(n₂/n₁)（空氣到水約 53.1°、到冕玻璃約 56.7°、到鑽石約 67.5°）時，平行入射面的 p 偏振反射率 R_p 為何嚴格等於零，同時釐清真實水面波浪與角度分佈下偏振眼鏡無法絕對完全消除眩光的物理邊界。"
+topicIds:
+  - "topic-optics-photonics"
+  - "topic-quantum-matter"
+tags:
+  - "布魯斯特角"
+  - "菲涅耳方程"
+  - "偏振光"
+  - "偏振太陽眼鏡"
+  - "電偶極輻射"
+  - "電磁邊界條件"
+difficultyLevel: "intermediate"
+interactiveComponent: "BrewsterFresnelSimulator"
+interactiveType: "fresnel_polarization_optics"
+estimatedReadTimeMinutes: 13
+leadParagraph: "大太陽下走過湖邊，水面常把斜射陽光反彈成刺眼的眩光；戴上偏振太陽眼鏡或轉動相機前的偏振濾鏡，往往能大幅削弱這片眩光、讓原本被掩蓋的水下輪廓變得較清楚。太陽發出的明明是各種偏振方向混雜在一起的「非偏振光」，為什麼光線只不過在平滑水面上斜射反彈，就會在特定角度附近強烈偏向水平偏振，進而能被偏振片大幅攔截？"
+quoteLead: "當反射光與折射光剛好互相垂直（θ_B + θ_t = 90°）時，介質內部的電偶極子無法沿著自身振盪軸向反射方向發射電磁波，p 偏振反射率於是嚴格歸零。"
+authors:
+  - name: "MIRARI 電磁光學與波動物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-brewster-1815"
+    citation: "Brewster, D. (1815). \"On the laws which regulate the polarisation of light by reflexion from transparent bodies.\" Philosophical Transactions of the Royal Society of London, 105, 125–159."
+    doi: "10.1098/rstl.1815.0010"
+  - id: "ref-born-wolf-1999"
+    citation: "Born, M., & Wolf, E. (1999). Principles of Optics: Electromagnetic Theory of Propagation, Interference and Diffraction of Light (7th expanded ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139644181"
+---
+
+## 一、s 偏振與 p 偏振：菲涅耳反射方程的雙軌命運
+
+光是一種橫向電磁波，其電場向量 $\mathbf{E}$ 永遠垂直於行進方向。當一束光線以入射角 $\theta_i$ 斜射到兩種無損、非磁性透明介電質（折射率分別為 $n_1$ 與 $n_2$，磁導率 $\mu_1 = \mu_2 = \mu_0$）的平坦界面時，入射光線與界面法線共同張出一個**入射面（Plane of Incidence）**。任何偏振態都可以唯一分解為兩個正交分量：
+
+- **$s$ 偏振（TE 波）**：電場向量垂直於入射面（平行於水面等水平界面）。
+- **$p$ 偏振（TM 波）**：電場向量平行於入射面。
+
+依據馬克士威方程組在界面的切向電場與磁場連續邊界條件（詳見 Born & Wolf, 1999《Principles of Optics》），配合司乃耳折射定律 $n_1 \sin\theta_i = n_2 \sin\theta_t$，兩種偏振的能量反射率由**菲涅耳方程（Fresnel Equations）**精確決定：
+
+$$R_s(\theta_i) = \left| \frac{n_1 \cos\theta_i - n_2 \cos\theta_t}{n_1 \cos\theta_i + n_2 \cos\theta_t} \right|^2 = \frac{\sin^2(\theta_i - \theta_t)}{\sin^2(\theta_i + \theta_t)}$$
+
+$$R_p(\theta_i) = \left| \frac{n_1 \cos\theta_t - n_2 \cos\theta_i}{n_1 \cos\theta_t + n_2 \cos\theta_i} \right|^2 = \frac{\tan^2(\theta_i - \theta_t)}{\tan^2(\theta_i + \theta_t)}$$
+
+請檢驗因次：折射率 $n_1, n_2$ 與三角函數均為無因次量，反射率 $R_s, R_p \in [0, 1]$ 代表反射功率占入射功率的無因次比例。在正入射（$\theta_i = 0^\circ$）時兩者相等，皆為 $R_0 = \left(\frac{n_1 - n_2}{n_1 + n_2}\right)^2$（空氣到水約 $2.0\%$，空氣到冕玻璃約 $4.3\%$）；而在掠射極限（$\theta_i \to 90^\circ$）時兩者皆趨近 $100\%$。
+
+## 二、布魯斯特角 $\tan\theta_B = n_2 / n_1$ 與電偶極子盲區
+
+盯緊 $R_p(\theta_i)$ 的分母 $\tan^2(\theta_i + \theta_t)$：當入射角與折射角之和恰好等於 $90^\circ$（即反射光與折射光互相垂直）時，$\tan(\theta_i + \theta_t) \to \infty$，導致 **$R_p(\theta_B) = 0$**！將 $\theta_t = 90^\circ - \theta_B$ 代入司乃耳定律 $n_1 \sin\theta_B = n_2 \sin(90^\circ - \theta_B) = n_2 \cos\theta_B$，立刻導出大衛·布魯斯特（David Brewster）於 1815 年發現的**布魯斯特角（Brewster's Angle）**：
+
+$$\theta_B = \arctan\!\left(\frac{n_2}{n_1}\right)$$
+
+這背後藏著一個極度直觀的微觀電磁圖像：當折射光進入第二介質時，會驅動介質內的束縛電子形成振盪的**電偶極子（Electric Dipoles）**，而反射光本質上就是這些電偶極子往回輻射的電磁波。對於 $p$ 偏振光，偶極子在入射面內垂直於折射光方向振盪；一旦 $\theta_B + \theta_t = 90^\circ$，偶極子的振盪軸線剛好**正對著反射光的前進方向**！由於振盪電偶極子沿著自身軸線方向的輻射強度嚴格為零，因此根本無法向反射方向送出任何 $p$ 偏振光子。
+
+在空氣（$n_1 = 1.000$）入射常見透明介質的理想平面時，布魯斯特角與該角度下的 $s$ 偏振反射率分別為：
+- **水（$n_2 = 1.333$）**：$\theta_B \approx 53.1^\circ$，$R_p = 0.0\%$，$R_s \approx 7.8\%$；
+- **冕玻璃（$n_2 = 1.520$）**：$\theta_B \approx 56.7^\circ$，$R_p = 0.0\%$，$R_s \approx 15.7\%$（精確值 $15.6692\%$）；
+- **鑽石（$n_2 = 2.417$）**：$\theta_B \approx 67.5^\circ$，$R_p = 0.0\%$，$R_s \approx 50.1\%$。
+
+這正是偏振太陽眼鏡能顯著削弱水面與路面眩光的原理：在接近布魯斯特角的有限斜射角度範圍內，水平平滑介面的反射光中 $s$ 偏振（水平方向）占主導地位；太陽眼鏡內的垂直透光軸偏振片可阻擋大部分水平偏振分量，同時讓垂直偏振的景物透射光通過。不過在真實戶外環境裡，水面波浪起伏、入射角分佈廣泛且水下散射亦具部分偏振，因此偏振太陽眼鏡係**大幅衰減**而非絕對完全消除所有眩光。
+
+## 三、動手驗證：菲涅耳反射曲線與布魯斯特零點
+
+下方模擬器在無損非磁性介電界面模型（$n_1 = 1.000$，掃描角度 $0^\circ\text{–}89^\circ$）下即時繪製 $R_s(\theta_i)$ 與 $R_p(\theta_i)$ 曲線：
+
+1. **對準水面布魯斯特角**：預設為「水（$n_2 = 1.333$）」、$\theta_i = 53.1^\circ$，確認 $R_p = 0.0\%$、$R_s = 7.8\%$，且反射光與折射光之實際夾角 $180^\circ - (\theta_i + \theta_t) = 90.0^\circ$。
+2. **切換高折射率介質**：點擊「冕玻璃（$n_2 = 1.520$）」與「鑽石（$n_2 = 2.417$）」，觀察布魯斯特角隨 $n_2$ 增大向右移至 $56.7^\circ$ 與 $67.5^\circ$，同時該處的 $s$ 偏振反射率分別為 $15.7\%$ 與 $50.1\%$。
+3. **掃描掠射角**：將入射角滑桿拖至 $85^\circ$ 以上，觀察 $R_s$ 與 $R_p$ 雙雙陡升逼近 $100\%$。
+
+<InteractiveExperiment id="BrewsterFresnelSimulator" />
+
+## 四、真實界面的工程邊界與雷射布魯斯特窗
+
+上述 $R_p(\theta_B) = 0$ 嚴格成立於「理想平滑、無吸收（實數折射率）、非磁性」的單一介電界面。在實際應用中仍須留意兩項邊界：
+- **吸收性介質（如金屬或有色液體）**：當折射率包含虛部（$\tilde{n} = n + i\kappa$）時，$R_p$ 只會出現極小值（稱為偽布魯斯特角）而不再嚴格歸零。
+- **雷射光學的布魯斯特窗（Brewster Window）**：在氣體雷射（如氦氖雷射）共振腔內，將石英玻璃窗精準傾斜至布魯斯特角（$\sim 56^\circ$），可讓 $p$ 偏振光無反射損耗地來回放大，進而輸出高純度的線偏振雷射光束。
