@@ -1,0 +1,97 @@
+{
+  "articleId": "art-photoelectric-einstein-photon",
+  "slug": "photoelectric-effect-einstein-photon",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-09T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-einstein-1905",
+        "citation": "Einstein, A. (1905). \"Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt.\" Annalen der Physik, 322(6), 132–148.",
+        "doi": "10.1002/andp.19053220607",
+        "peerReviewStatus": "已完成同行評審 (Annalen der Physik 1905 年光量子奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Albert Einstein (Bern)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Annalen der Physik Vol. 322, No. 6, pp. 132–148 (1905), DOI: 10.1002/andp.19053220607：確認光量子假說與光電方程 K_max = eV₀ = hν - φ。"
+        },
+        "verifiedClaims": [
+          "單光子線性光電發射滿足 K_max = eV₀ = hc/λ - φ，截止波長 λ₀ = hc/φ",
+          "對鈉（φ = 2.28 eV，λ₀ = 543.8 nm），400 nm 紫光給出 E_photon = 3.10 eV、K_max = 0.82 eV；600 nm 橘紅光 E_photon = 2.07 eV < φ 無光電流"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "愛因斯坦單光子光電方程 K_max = hν - φ 與普適斜率 h/e"
+          ],
+          "empiricalFindings": [
+            "Millikan (1916) 超高真空實驗精確驗證 V₀(ν) 線性關係並測出普朗克常數 h"
+          ],
+          "hypothesesAndModels": [
+            "常規線性單光子模型不涵蓋超強飛秒雷射下之多光子游離效應"
+          ]
+        }
+      },
+      {
+        "id": "ref-millikan-1916",
+        "citation": "Millikan, R. A. (1916). \"A Direct Photoelectric Determination of Planck's 'h'.\" Physical Review, 7(3), 355–388.",
+        "doi": "10.1103/PhysRev.7.355",
+        "peerReviewStatus": "已完成同行評審 (Physical Review 1916 年密立根光電實驗論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Robert Andrews Millikan (University of Chicago)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Physical Review Vol. 7, No. 3, pp. 355–388 (1916), DOI: 10.1103/PhysRev.7.355：確認真空內刮除金屬表面氧化層並量測不同頻率遏止電位 V₀(ν)，測得普適斜率 h/e。"
+        },
+        "verifiedClaims": [
+          "Millikan (1916) 實驗驗證不同金屬之 V₀(ν) 直線彼此平行，斜率皆為 h/e ≈ 4.136×10⁻¹⁵ V·s"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "遏止電位與頻率之線性斜率 h/e"
+          ],
+          "empiricalFindings": [
+            "真空清潔金屬表面實驗數據精準吻合愛因斯坦預測"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用典型多晶功函數（鈉 2.28 eV、銫 2.14 eV、銅 4.70 eV），實際單晶功函數隨晶面取向略有差異"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "K_{\\max} = e V_0 = \\frac{hc}{\\lambda} - \\phi",
+        "unitConsistency": "hc ≈ 1239.84 eV·nm 除以 λ [nm] 得 [eV]，與 φ [eV] 及 eV₀ [eV] 因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 hc = 1239.841984 eV·nm 精確計算單光子能量 E = hc/λ、最大動能 K_max = max(0, E - φ)、截止波長 λ₀ = hc/φ 與相對光電流（高於門檻時正比於光強，低於門檻時嚴格為 0）",
+      "numericalMethod": "精確解析計算，於鈉（2.28 eV）400 nm 輸出 3.10 eV / 0.82 eV，600 nm 輸出 2.07 eV / 0.00 eV，銅（4.70 eV）250 nm 輸出 4.96 eV / 0.26 eV",
+      "modelAssumptionsAndLimits": "線性單光子近似，未計入超強雷射多光子游離與溫度費米－狄拉克熱尾展寬"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "600 nm 強紅光打不出電子 vs 400 nm 微弱紫光瞬間擊出 -> 愛因斯坦光量子與 K_max = hc/λ - φ -> 密立根十年真空實驗與普適斜率 h/e -> 互動模擬器測試門檻與功函數 -> 表面氧化與飛秒多光子游離邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "功函數（Work Function, φ）",
+        "intuitiveExplanation": "把電子從金屬內部拉到金屬表面外自由空間所需的最低「逃逸入場費」（單位 eV）"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何低於截止頻率的強紅光無論照得多亮都打不出電子，高於門檻的微弱紫光卻能瞬間擊出光電子？",
+    "interactiveRole": "PhotoelectricEffectSimulator 繪製 K_max(ν) 直線與截止門檻，讓讀者切換鈉／銫／銅並調整波長與光強，親眼驗證低於門檻時調高光強仍無光電流"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "精確對齊鈉（2.28 eV, λ₀ = 543.8 nm, 400 nm → 0.82 eV, 600 nm → 0 eV）與銅（4.70 eV, λ₀ = 263.8 nm, 250 nm → 0.26 eV），並補註多光子游離邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入高溫費米分佈熱尾與超強脈衝雷射多光子發射機制"
+  ]
+}

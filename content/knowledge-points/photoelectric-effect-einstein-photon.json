@@ -1,0 +1,33 @@
+{
+  "articleId": "art-photoelectric-einstein-photon",
+  "slug": "photoelectric-effect-einstein-photon",
+  "title": "為何紅光再強也打不出電子，微弱紫光卻能瞬間擊出？光電效應與愛因斯坦光量子",
+  "knowledgePoints": [
+    {
+      "id": "kp-photoelectric-threshold",
+      "label": "愛因斯坦光電方程與截止波長門檻",
+      "suggestedQuestion": "為什麼 600 nm 強橘紅光照在鈉金屬上打不出電子，400 nm 微弱紫光卻可以？",
+      "keywords": [
+        "光電效應",
+        "愛因斯坦",
+        "功函數",
+        "截止波長"
+      ],
+      "plainExplanation": "在常規單光子線性光電發射中，電子一次吸收單顆光子能量 E = hc/λ，必須超過金屬功函數 φ 才能逸出，最大動能 K_max = hc/λ - φ。鈉的功函數 φ = 2.28 eV（截止波長 543.8 nm），600 nm 光子僅 2.07 eV 不足門檻，400 nm 光子達 3.10 eV 則給出 K_max = 0.82 eV。",
+      "anchorSentenceId": "sent-d95451b2"
+    },
+    {
+      "id": "kp-millikan-universal-slope",
+      "label": "密立根遏止電位直線與普適斜率 h/e",
+      "suggestedQuestion": "密立根 1916 年的光電實驗如何直接測出普朗克常數 h？",
+      "keywords": [
+        "密立根實驗",
+        "遏止電位",
+        "普朗克常數",
+        "多光子游離"
+      ],
+      "plainExplanation": "Millikan（1916）在超高真空中刮除金屬表面氧化層並量測不同頻率下的遏止電位 V₀(ν)，發現所有金屬的數據都落在平行直線上，截距取決於功函數 -φ/e，而斜率恆為普適常數 h/e ≈ 4.136×10⁻¹⁵ V·s，直接證實愛因斯坦光電方程。",
+      "anchorSentenceId": "sent-e8eb7f6b"
+    }
+  ]
+}

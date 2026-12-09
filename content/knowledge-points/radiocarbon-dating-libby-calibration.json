@@ -1,0 +1,33 @@
+{
+  "articleId": "art-radiocarbon-dating-libby",
+  "slug": "radiocarbon-dating-libby-calibration",
+  "title": "如何用碳-14 替五萬年內的古物量測年代？放射性碳定年與 IntCal20 校正曲線",
+  "knowledgePoints": [
+    {
+      "id": "kp-c14-dual-halflife",
+      "label": "碳-14 指數衰變與雙半衰期（5,568 vs 5,730 年）",
+      "suggestedQuestion": "既然物理界已精測碳-14 半衰期為 5,730 年，為什麼實驗室仍用 Libby 的 5,568 年算傳統 BP 年代？",
+      "keywords": [
+        "放射性碳定年",
+        "Libby半衰期",
+        "劍橋半衰期",
+        "指數衰變"
+      ],
+      "plainExplanation": "為避免數十年來文獻基準混亂，國際實驗室計算傳統 BP 年代時仍統一採用 Libby 歷史半衰期 5,568 年（以 25% 殘餘為例得 11,136 yr，劍橋半衰期 5,730 年則得 11,460 yr），這項 2.9% 系統差異會在後續校正步驟中一併修正。",
+      "anchorSentenceId": "sent-56972663"
+    },
+    {
+      "id": "kp-c14-intcal20-calibration",
+      "label": "IntCal20 校正曲線與五萬年定年上限",
+      "suggestedQuestion": "為什麼原始放射性碳年代不能直接當作真實日曆年，又為何碳-14 不能測恐龍化石？",
+      "keywords": [
+        "IntCal20",
+        "校正曲線",
+        "海洋儲庫效應",
+        "定年上限"
+      ],
+      "plainExplanation": "地磁場與太陽活動會改變歷史大氣 ¹⁴C 濃度，因此須以 Reimer 等人（2020）的 IntCal20 樹輪／石筍校正曲線（0–55 cal kBP）將 BP 年代換算為真實日曆年。超過約 5–5.5 萬年後殘餘 ¹⁴C 低於 0.2%，易被現代碳污染淹沒，故無法測百萬年前化石。",
+      "anchorSentenceId": "sent-8ce39cfe"
+    }
+  ]
+}

@@ -114,6 +114,9 @@ import { NernstGhkSimulator } from '../article/NernstGhkSimulator';
 import { BrewsterFresnelSimulator } from '../article/BrewsterFresnelSimulator';
 import { HardyWeinbergSimulator } from '../article/HardyWeinbergSimulator';
 import { HohmannTransferSimulator } from '../article/HohmannTransferSimulator';
+import { BernoulliVenturiSimulator } from '../article/BernoulliVenturiSimulator';
+import { PhotoelectricEffectSimulator } from '../article/PhotoelectricEffectSimulator';
+import { RadiocarbonDatingSimulator } from '../article/RadiocarbonDatingSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1455,6 +1458,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['霍曼轉移軌道', '活力公式', '速度增量 Δv', '雙脈衝全域最佳性', '雙橢圓轉移門檻'],
     component: HohmannTransferSimulator,
+  },
+  BernoulliVenturiSimulator: {
+    id: 'BernoulliVenturiSimulator',
+    nameZh: '文氏管白努利壓降與氣穴門檻模擬器',
+    descriptionZh: '於穩態不可壓縮無黏滯水平管流模型計算文氏管喉部流速與靜壓降，並以 20°C 水飽和蒸氣壓 2.3 kPa 標示氣穴失效紅線。',
+    parameters: [],
+    keyConcepts: ['白努利方程', '文氏管', '連續方程', '氣穴現象'],
+    component: BernoulliVenturiSimulator,
+  },
+  PhotoelectricEffectSimulator: {
+    id: 'PhotoelectricEffectSimulator',
+    nameZh: '愛因斯坦光電效應與遏止電位模擬器',
+    descriptionZh: '以單光子線性光電方程 K_max = hc/λ − φ 對照鈉、銫、銅之截止波長與遏止電位直線，驗證低於門檻時調高光強仍無光電流。',
+    parameters: [],
+    keyConcepts: ['光電效應', '愛因斯坦光量子', '功函數', '遏止電位', '普適斜率 h/e'],
+    component: PhotoelectricEffectSimulator,
+  },
+  RadiocarbonDatingSimulator: {
+    id: 'RadiocarbonDatingSimulator',
+    nameZh: '放射性碳-14 指數衰變與雙半衰期模擬器',
+    descriptionZh: '同步對照 Libby 傳統 BP 半衰期（5,568 年）與劍橋半衰期（5,730 年）之指數衰變年代，說明為何真實日曆年須經 IntCal20 曲線校正。',
+    parameters: [],
+    keyConcepts: ['放射性碳定年', '指數衰變', 'Libby 半衰期', '劍橋半衰期', 'IntCal20 校正曲線'],
+    component: RadiocarbonDatingSimulator,
   },
 };
 

@@ -1,0 +1,97 @@
+{
+  "articleId": "art-bernoulli-venturi-pressure",
+  "slug": "bernoulli-venturi-pressure-velocity",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-09T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-batchelor-2000",
+        "citation": "Batchelor, G. K. (2000). An Introduction to Fluid Dynamics (Cambridge Mathematical Library ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9780511800955",
+        "peerReviewStatus": "已完成同行評審 (Cambridge University Press 經典流體力學權威專著)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "George Keith Batchelor (University of Cambridge)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press DOI: 10.1017/CBO9780511800955：確認穩態不可壓縮無黏滯沿流線白努利方程 P + ½ρv² = const 與連續方程 A₁v₁ = A₂v₂。"
+        },
+        "verifiedClaims": [
+          "穩態不可壓縮無黏滯水平管流滿足連續方程 v₂ = v₁(D₁/D₂)² 與白努利壓降 ΔP = ½ρ(v₂² - v₁²)",
+          "對 ρ = 1,000 kg/m³、P₁ = 150.0 kPa、v₁ = 2.0 m/s、D₂/D₁ = 0.50，精算 v₂ = 8.00 m/s、ΔP = 30.0 kPa、P₂ = 120.0 kPa"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "沿流線機械能守恆白努利方程與體積流率守恆連續方程"
+          ],
+          "empiricalFindings": [
+            "文氏管流量計廣泛透過壓差 ΔP 反推管內體積流率"
+          ],
+          "hypothesesAndModels": [
+            "理想模型忽略管壁黏滯摩擦損失（達西－威斯巴赫水頭損失）與可壓縮效應（氣體 Ma > 0.3）"
+          ]
+        }
+      },
+      {
+        "id": "ref-brennen-1995",
+        "citation": "Brennen, C. E. (1995). Cavitation and Bubble Dynamics. Oxford University Press.",
+        "doi": "10.1093/oso/9780195094091.001.0001",
+        "peerReviewStatus": "已完成同行評審 (Oxford University Press 氣穴與氣泡動力學權威專著)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Christopher E. Brennen (California Institute of Technology)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Oxford University Press (1995), DOI: 10.1093/oso/9780195094091.001.0001：確認局部靜壓跌破液體飽和蒸氣壓（20°C 水約 2.3 kPa）引發氣穴現象與單相白努利失效邊界。"
+        },
+        "verifiedClaims": [
+          "當喉部局部靜壓跌破 20°C 水飽和蒸氣壓（約 2.3 kPa）時，液體會發生局部沸騰氣穴，單相白努利模型失效"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "氣穴起始壓力門檻 P_2 ≤ P_v 與下游高壓區氣泡內爆侵蝕機制"
+          ],
+          "empiricalFindings": [
+            "船艦螺旋槳與水泵葉片於高流速低壓區之氣穴侵蝕實證"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 2.3 kPa 作為氣穴警示紅線，未實作兩相流 Rayleigh–Plesset 氣泡動力學求解"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "P_1 + \\frac{1}{2}\\rho v_1^2 = P_2 + \\frac{1}{2}\\rho v_2^2",
+        "unitConsistency": "靜壓 P [Pa = kg/(m·s²)] 與動壓 ½ρv² [(kg/m³)(m/s)² = Pa] 因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以穩態不可壓縮無黏滯水平文氏管方程 v₂ = v₁/(D₂/D₁)²、ΔP = ½ρ(v₂² - v₁²)、P₂ = P₁ - ΔP 計算喉部流速與靜壓，並對照 2.3 kPa 氣穴門檻",
+      "numericalMethod": "精確解析計算，於預設 v₁ = 2.0 m/s、D₂/D₁ = 0.50 輸出 v₂ = 8.00 m/s、ΔP = 30.0 kPa、P₂ = 120.0 kPa；於 v₁ = 4.5 m/s 標示氣穴風險",
+      "modelAssumptionsAndLimits": "忽略黏滯邊界層摩擦水頭損失與兩相氣泡動力學；氣穴門檻以下單相公式僅作理論警示"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "捏細水管靜壓反降的直覺反轉 -> 連續方程與白努利沿流線能量守恆 -> 精算 30.0 kPa 壓降 -> 跌破 2.3 kPa 水蒸氣壓引發氣穴紅線 -> 互動模擬器實測 -> 黏滯損失與可壓縮馬赫數邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "氣穴現象（Cavitation）",
+        "intuitiveExplanation": "高速水流把局部靜壓拉低到水蒸氣壓以下，讓常溫水在管內瞬間沸騰冒出氣泡，隨後在高壓區內爆侵蝕金屬葉片的現象"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何水流擠進狹窄文氏管時靜壓反而大幅下降，而流速拉得太高又為何會讓常溫水在管內沸騰？",
+    "interactiveRole": "BernoulliVenturiSimulator 繪製文氏管幾何與沿管軸靜壓分佈曲線，讓讀者拖動喉部直徑比與入口流速，驗證 30.0 kPa 基準壓降並親手觸發 2.3 kPa 氣穴警示紅線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "精確對齊預設 v₁ = 2.0 m/s、D₂/D₁ = 0.50（v₂ = 8.00 m/s, ΔP = 30.0 kPa, P₂ = 120.0 kPa）與氣穴預設 v₁ = 4.5 m/s（ΔP = 151.9 kPa, 理論 P₂ = -1.9 kPa < 2.3 kPa）"
+  ],
+  "unconfirmedLimits": [
+    "未納入管壁黏滯摩阻、擴散段流動分離與真實兩相氣穴流場模擬"
+  ]
+}
