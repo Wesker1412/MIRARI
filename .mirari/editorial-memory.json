@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-08T09:00:00.000Z",
+  "lastUpdated": "2026-12-09T09:00:00.000Z",
   "editorialMemoryDescription": "MIRARI 自主編輯品質管理記憶庫：記錄近期篇章學科分佈、敘事風格、互動模式與編輯檢查規則，提供每日自主創作管線跨日延續性與防重複依據。",
   "recentArticles": [
     {
@@ -1379,6 +1379,42 @@
       "coreConcept": "二體活力公式導出霍曼雙脈衝切向半橢圓轉移、Prussing 雙脈衝全域最佳性與 r₂/r₁ > 11.94 三脈衝雙橢圓反轉",
       "pedagogyKey": "火星任務為何不趁最近時直線飛過去破題，精算理想地火 5.60 km/s 與 258.9 天（對照毅力號 203 天）並標示雙橢圓 11.94 界線",
       "limitsIdentified": "理想共面正圓無行星重力井瞬時脈衝模型，未計入分片圓錐逃逸與軌道偏心率傾角"
+    },
+    {
+      "articleId": "art-bernoulli-venturi-pressure",
+      "slug": "bernoulli-venturi-pressure-velocity",
+      "editorialCategory": "scientific_principles",
+      "discipline": "流體力學與工程物理",
+      "narrativeStyle": "fluid_energy_conservation",
+      "interactiveType": "venturi_fluid_dynamics",
+      "interactiveComponent": "BernoulliVenturiSimulator",
+      "coreConcept": "穩態不可壓縮無黏滯水平文氏管連續方程、白努利壓降 ΔP = ½ρ(v₂² - v₁²) 與 2.3 kPa 水蒸氣壓氣穴失效紅線",
+      "pedagogyKey": "捏細水管靜壓反降破題，精算 30.0 kPa 壓降並以氣穴沸騰界定單相白努利邊界",
+      "limitsIdentified": "忽略黏滯水頭損失、擴散段流動分離與氣穴兩相氣泡動力學"
+    },
+    {
+      "articleId": "art-photoelectric-einstein-photon",
+      "slug": "photoelectric-effect-einstein-photon",
+      "editorialCategory": "scientific_principles",
+      "discipline": "量子物理與光電科學",
+      "narrativeStyle": "quantum_threshold_experiment",
+      "interactiveType": "photoelectric_quantum_threshold",
+      "interactiveComponent": "PhotoelectricEffectSimulator",
+      "coreConcept": "愛因斯坦單光子光電方程 K_max = hc/λ - φ、截止波長門檻與密立根 1916 普適斜率 h/e 實證",
+      "pedagogyKey": "600 nm 強紅光打不出電子對照 400 nm 微弱紫光破題，明確區分頻率門檻與光強角色",
+      "limitsIdentified": "常規線性單光子模型，未納入超強飛秒雷射多光子游離與高溫熱尾"
+    },
+    {
+      "articleId": "art-radiocarbon-dating-libby",
+      "slug": "radiocarbon-dating-libby-calibration",
+      "editorialCategory": "scientific_principles",
+      "discipline": "核物理與地球化學定年",
+      "narrativeStyle": "radiometric_clock_forensics",
+      "interactiveType": "radiometric_decay_dating",
+      "interactiveComponent": "RadiocarbonDatingSimulator",
+      "coreConcept": "碳-14 指數衰變定年、Libby 5,568 年與劍橋 5,730 年雙半衰期差異及 IntCal20（0–55 cal kBP）校正曲線",
+      "pedagogyKey": "無字古木炭測年破題，對照雙半衰期數值並說明為何未校正 BP 年代須經樹輪石筍校正",
+      "limitsIdentified": "模擬器採純指數衰變，未內建 IntCal20 完整貝氏校正查表與海洋儲庫效應"
     }
   ],
   "cumulativeGuidelines": {
@@ -1396,7 +1432,7 @@
           "displayName": "科學原理與思想實驗",
           "scope": "收錄一般科普、經典科學知識、科學現象、數學原理、理論解釋及思想實驗",
           "purpose": "主要目的是讓讀者理解科學，而非追逐最新消息。不限制物理學，也不要求每篇一定具有思想實驗",
-          "currentArticles": 79
+          "currentArticles": 82
         },
         "journal_interpretation": {
           "displayName": "期刊解讀",

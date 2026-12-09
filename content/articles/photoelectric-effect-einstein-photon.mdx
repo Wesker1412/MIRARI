@@ -1,0 +1,83 @@
+---
+id: "art-photoelectric-einstein-photon"
+slug: "photoelectric-effect-einstein-photon"
+version: 1
+publishedDate: "2026-12-09"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "quantum_threshold_experiment"
+format: "depth"
+formatBadgeText: "量子物理與光電科學"
+title: "常規單光子條件下，為何紅光再強也打不出電子？光電效應與愛因斯坦光量子"
+subtitle: "從 Albert Einstein（1905）光量子假說與 Robert Millikan（1916）十年真空精密實驗出發，推導 K_max = hc/λ − φ 與普適斜率（對 ν 為 h、對 hν 為 1）"
+summary: "在常規光強的單光子線性條件下，十九世紀古典電磁波理論預測只要把紅光調得夠亮、照得夠久，金屬電子終究會吸滿能量跳出來；但實驗顯示低於金屬截止頻率 ν₀ 的紅光無論多強都無法引發光電發射，而高於 ν₀ 的微弱紫光一照即產生光電流。1905 年 Albert Einstein 在《Annalen der Physik》提出光量子假說，寫下光電方程 K_max = hν − φ；1916 年 Robert A. Millikan 在《Physical Review》以超高真空實驗精確驗證 V₀ 對頻率 ν 的直線斜率 h/e 並直接測出普朗克常數 h。本文以鈉（φ = 2.28 eV，截止波長 543.8 nm）與銅（φ = 4.70 eV）為例，解析單光子一對一能量交接的量子門檻。"
+topicIds:
+  - "topic-quantum-matter"
+  - "topic-optics-photonics"
+tags:
+  - "光電效應"
+  - "光量子"
+  - "愛因斯坦"
+  - "功函數"
+  - "遏止電位"
+  - "密立根實驗"
+difficultyLevel: "intermediate"
+interactiveComponent: "PhotoelectricEffectSimulator"
+interactiveType: "photoelectric_quantum_threshold"
+estimatedReadTimeMinutes: 13
+leadParagraph: "把一片乾淨的鈉金屬放進真空光電管裡，用一盞刺眼的 600 奈米橘紅光猛力照射——就算把燈光功率調大一百倍，電流計指針依然紋風不動地停在零；但只要換成一束微弱得多、波長 400 奈米的紫光，開關按下的瞬間就有電子從金屬表面噴出。如果光只是連續的電磁波，為什麼「把海浪調高一百倍」推不動沙灘上的石頭，一朵頻率較高的小浪花卻能立刻把它掀飛？"
+quoteLead: "光電效應把光的「強度」與「單顆光子的能量」徹底拆開：頻率決定能不能打出電子與最大動能，光強只決定每秒能打出多少顆電子。"
+authors:
+  - name: "MIRARI 量子物理與光電科學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-einstein-1905"
+    citation: "Einstein, A. (1905). \"Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt.\" Annalen der Physik, 322(6), 132–148."
+    doi: "10.1002/andp.19053220607"
+  - id: "ref-millikan-1916"
+    citation: "Millikan, R. A. (1916). \"A Direct Photoelectric Determination of Planck's 'h'.\" Physical Review, 7(3), 355–388."
+    doi: "10.1103/PhysRev.7.355"
+    url: "https://journals.aps.org/pr/abstract/10.1103/PhysRev.7.355"
+---
+
+## 一、愛因斯坦 1905 光電方程與截止波長
+
+1905 年，阿爾伯特·愛因斯坦（Albert Einstein）在《Annalen der Physik》發表奇蹟年首篇論文，大膽主張光在與物質交換能量時並非連續波，而是以一顆顆能量為 $E_{\text{photon}} = h\nu = \frac{hc}{\lambda}$ 的離散**光量子（Light Quanta，後稱光子）**形式進行「一對一」吸收。
+
+金屬內部的束縛電子至少需要獲得等於該金屬**功函數（Work Function, $\phi$）**的最小脫出功，才能掙脫金屬表面束縛。因此，被單顆光子擊出的光電子所能擁有的**最大動能 $K_{\max}$** 與對應的**遏止電位（Stopping Potential, $V_0$）**嚴格滿足愛因斯坦光電方程：
+
+$$K_{\max} = e V_0 = h\nu - \phi = \frac{hc}{\lambda} - \phi$$
+
+請檢驗因次：普朗克常數 $h \approx 6.626 \times 10^{-34}\,\text{J}\cdot\text{s}$ 乘以頻率 $\nu$（$\text{s}^{-1}$）得能量 $[\text{J}]$，換算電子伏特常用常數 $hc \approx 1239.84\,\text{eV}\cdot\text{nm}$ 除以波長 $\lambda$（$\text{nm}$）得 $[\text{eV}]$，與功函數 $\phi$（$\text{eV}$）及 $eV_0$ 因次一致。
+
+當 $K_{\max} = 0$ 時，即定義出該金屬的**截止波長 $\lambda_0$**：
+
+$$\lambda_0 = \frac{hc}{\phi}$$
+
+以兩種常見金屬的典型多晶功函數為例：
+- **鈉（Na，$\phi = 2.28\,\text{eV}$）**：截止波長 $\lambda_0 = 1239.84 / 2.28 \approx \mathbf{543.8\,\text{nm}}$。
+  - 照射 **$400\,\text{nm}$ 紫光**時，單光子能量 $E_{\text{photon}} \approx \mathbf{3.10\,\text{eV}}$，溢出動能 $K_{\max} = 3.10 - 2.28 = \mathbf{0.82\,\text{eV}}$（遏止電位 $V_0 = 0.82\,\text{V}$）。
+  - 照射 **$600\,\text{nm}$ 橘紅光**時，單光子能量僅 $\mathbf{2.07\,\text{eV}} < 2.28\,\text{eV}$，單顆光子無法支付入場費，即使光強暴增百倍也打不出電子（在常規線性單光子條件下）。
+- **銅（Cu，$\phi = 4.70\,\text{eV}$）**：截止波長深入紫外區 $\lambda_0 \approx \mathbf{263.8\,\text{nm}}$；照射 **$250\,\text{nm}$ 紫外光**（$E_{\text{photon}} \approx 4.96\,\text{eV}$）時，$K_{\max} \approx \mathbf{0.26\,\text{eV}}$。
+
+## 二、密立根 1916 年的「反證變驗證」與普適斜率 $h/e$
+
+1905 年愛因斯坦提出光量子假說時，幾乎整個物理學界都持懷疑態度，因為楊氏雙狹縫干涉早已確立光的波動性。美國實驗物理學家羅伯特·密立根（Robert A. Millikan）耗費十年在超高真空中設計「真空內車床」，於實驗前即時刮除鈉、鋰、鉀金屬表面的氧化層，精準量測不同頻率單色光下的遏止電位 $V_0(\nu)$。
+
+1916 年密立根在《Physical Review》發表結果：不同金屬的 $V_0$ 對 $\nu$ 數據點竟完美落在彼此平行的直線上——縱軸截距隨金屬功函數 $-\phi/e$ 改變，但**斜率永遠等於普適常數 $h/e \approx 4.136 \times 10^{-15}\,\text{V}\cdot\text{s}$**！這組實驗直接由光電效應測出普朗克常數 $h$，為愛因斯坦 1921 年與密立根 1923 年的諾貝爾物理學獎奠定基石。
+
+## 三、動手驗證：金屬功函數、波長門檻與 $K_{\max}(h\nu)$ 直線
+
+下方模擬器以精確愛因斯坦單光子光電方程（$hc = 1239.84\,\text{eV}\cdot\text{nm}$）繪製最大動能 $K_{\max}$ 對單光子能量 $h\nu$ 之直線（預設「鈉 Na，$\phi = 2.28\,\text{eV}$」、波長 $\lambda = 400\,\text{nm}$）。請注意座標軸斜率的對應關係：**當橫軸為光子能量 $h\nu$ 時，$K_{\max} = h\nu - \phi$ 的直線斜率恆為 $1$**；若將橫軸改以頻率 $\nu$ 表示，斜率才是普朗克常數 $h$（對應 $V_0$ 對 $\nu$ 的斜率為 $h/e$）。
+
+1. **驗證紫光擊出電子**：在預設鈉金屬、$\lambda = 400\,\text{nm}$ 下，確認單光子能量 `3.10 eV`、最大動能 `0.82 eV`（遏止電位 `0.82 V`），相對光電流隨光強線性增加。
+2. **測試紅光截止門檻**：點擊「600 nm 橘紅光（低於門檻）」或向右拖動波長滑桿超過 `543.8 nm`，觀察單光子能量跌至 `2.07 eV`：此時無光電子發射，**光電流為 `0%`**，而最大動能 $K_{\max}$ 與遏止電位 $V_0$ 皆標示為「未發射（不適用）」，調高光強滑桿亦無法產生任何光電流。
+3. **切換高功函數金屬**：點擊「銅 Cu ($\phi = 4.70\,\text{eV}$, $250\,\text{nm}$ 紫外)」，觀察直線向右平移（截止波長縮至 `263.8 nm`），但 $K_{\max}$ 對 $h\nu$ 的直線斜率始終維持為 `1`（對頻率 $\nu$ 之斜率恆為 $h$）。
+
+<InteractiveExperiment id="PhotoelectricEffectSimulator" />
+
+## 四、單光子線性模型的適用邊界
+
+愛因斯坦光電方程描述的是常規光強下的**單光子線性光電發射**，實際材料與極端光場中須留意兩項邊界：
+- **表面氧化與晶面差異**：真實金屬功函數對表面清潔度與晶面取向極為敏感（數十分之一電子伏特差異），這正是密立根當年必須在真空中現刮新鮮金屬表面的原因。
+- **超強飛秒雷射多光子游離**：在現代超強脈衝雷射（高光子通量密度）照射下，單一電子可於極短時間內同時吸收兩顆以上低頻光子而發生**多光子光電效應（Multiphoton Photoemission）**，突破常規線性單光子截止波長限制。

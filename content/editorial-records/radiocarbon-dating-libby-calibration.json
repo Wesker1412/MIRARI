@@ -1,0 +1,98 @@
+{
+  "articleId": "art-radiocarbon-dating-libby",
+  "slug": "radiocarbon-dating-libby-calibration",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-09T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-arnold-libby-1949",
+        "citation": "Arnold, J. R., & Libby, W. F. (1949). \"Age Determinations by Radiocarbon Content: Checks with Samples of Known Age.\" Science, 110(2869), 678–680.",
+        "doi": "10.1126/science.110.2869.678",
+        "peerReviewStatus": "已完成同行評審 (Science 1949 年放射性碳定年奠基驗證論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "James R. Arnold (University of Chicago)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Science Vol. 110, No. 2869, pp. 678–680 (1949), DOI: 10.1126/science.110.2869.678：確認以古埃及文物與紅杉樹輪等已知年代樣本驗證放射性碳定年法。"
+        },
+        "verifiedClaims": [
+          "有機體死亡後 ¹⁴C 依指數衰變律 N(t)/N₀ = 2^(-t/T_{1/2}) 遞減，可反解未校正年代 t = -(T_{1/2}/ln 2) ln(f)",
+          "國際慣例以 Libby 半衰期 5,568 年計算傳統 BP 年代，而現代物理精測劍橋半衰期為 5,730 年"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "放射性指數衰變定年公式與 Libby（5,568 yr）vs 劍橋（5,730 yr）雙半衰期定義"
+          ],
+          "empiricalFindings": [
+            "Arnold & Libby (1949) 已知歷史年代樣本實測驗證"
+          ],
+          "hypothesesAndModels": [
+            "純指數衰變假設初始大氣 ¹⁴C 濃度恆定，實際日曆年換算須仰賴 IntCal20 等實證校正曲線"
+          ]
+        }
+      },
+      {
+        "id": "ref-reimer-2020",
+        "citation": "Reimer, P. J., Austin, W. E. N., Bard, E., et al. (2020). \"The IntCal20 Northern Hemisphere Radiocarbon Age Calibration Curve (0–55 cal kBP).\" Radiocarbon, 62(4), 725–757.",
+        "doi": "10.1017/RDC.2020.41",
+        "peerReviewStatus": "已完成同行評審 (Radiocarbon 2020 年 IntCal20 國際標準校正曲線論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Paula J. Reimer (Queen's University Belfast)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Radiocarbon Vol. 62, Issue 4, pp. 725–757 (2020), DOI: 10.1017/RDC.2020.41：確認 IntCal20 結合連續 13,900 年樹輪紀錄與石筍／珊瑚／沉積物將北半球校正範圍延伸至 55 cal kBP。"
+        },
+        "verifiedClaims": [
+          "IntCal20 以樹輪、石筍與珊瑚等獨立定年載體建立 0–55 cal kBP 北半球校正曲線，修正大氣 ¹⁴C 濃度歷史波動與半衰期差異"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "傳統放射性碳年（BP）與校正後日曆年（cal BP）之區分"
+          ],
+          "empiricalFindings": [
+            "IntCal20 連續 13,900 年樹輪至 55,000 cal BP 校正數據集"
+          ],
+          "hypothesesAndModels": [
+            "互動模擬器演示純指數衰變與雙半衰期差異，未內建完整 IntCal20 貝氏校正查表"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "t = -\\frac{T_{1/2}}{\\ln 2} \\ln(f)",
+        "unitConsistency": "殘餘比例 f 與 ln 2 無因次，T_{1/2} 具 [yr] 因次，得年代 t [yr]；對 f = 25% 得 Libby 11,136 yr 與劍橋 11,460 yr",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以指數衰變反解公式同步計算 Libby（5,568 yr）與劍橋（5,730 yr）半衰期對應之未校正年代及兩者差值",
+      "numericalMethod": "精確解析計算，於 f = 50% 輸出 5,568 / 5,730 yr、f = 25% 輸出 11,136 / 11,460 yr、f = 1% 輸出 36,993 / 38,069 yr、f = 0.2% 輸出 49,921 / 51,374 yr（橫軸 0–55,000 yr 不夾斷）",
+      "modelAssumptionsAndLimits": "純指數衰變模型未內建 IntCal20 大氣波動校正表與海洋儲庫偏移修正"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "無字古木炭如何測年 -> 宇宙射線生成 ¹⁴C 與指數衰變公式 -> Libby 5,568 年與劍橋 5,730 年雙半衰期對照 -> 互動模擬器觀察低殘餘區陡升 -> IntCal20 校正曲線與海洋儲庫效應",
+    "technicalTermsDemystified": [
+      {
+        "term": "傳統放射性碳年代（BP）",
+        "intuitiveExplanation": "實驗室依國際慣例以 Libby 半衰期 5,568 年與 1950 年為零點算出的原始未校正年代，須經校正曲線換算才成為真實日曆年（cal BP）"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "碳-14 衰變速率明明恆定不變，為何實驗室報告仍要區分 5,568 年與 5,730 年兩種半衰期，且必須經 IntCal20 曲線校正才能得到真實日曆年？",
+    "interactiveRole": "RadiocarbonDatingSimulator 同步繪製 Libby 與劍橋兩條指數衰變曲線，讓讀者拖動殘餘比例（0.2%–100%）直接讀取雙半衰期年代差與逼近五萬年上限時的靈敏度陡升"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "精確對齊 50%（5,568 / 5,730 yr）、25%（11,136 / 11,460 yr）、10%（18,496 / 19,035 yr）、1%（36,993 / 38,069 yr）與 0.2%（49,921 / 51,374 yr）雙半衰期數值，並明示未校正年代與 IntCal20 校正日曆年之區別",
+    "擴大橫軸至 0–55,000 年避免 0.2% 標記被夾在 45,000 年，標籤改為「兩種模型估算年齡差」，並區分樣本實務測年極限與 IntCal20 校正曲線 55,000 cal BP 涵蓋範圍"
+  ],
+  "unconfirmedLimits": [
+    "模擬器未內建 IntCal20 完整貝氏校正曲線（如 OxCal 演算法）"
+  ]
+}

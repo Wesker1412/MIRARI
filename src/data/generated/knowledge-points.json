@@ -976,6 +976,39 @@
     ]
   },
   {
+    "articleId": "art-bernoulli-venturi-pressure",
+    "slug": "bernoulli-venturi-pressure-velocity",
+    "title": "管子變細時為何水壓反而變低？白努利方程、文氏管壓降與氣穴門檻",
+    "knowledgePoints": [
+      {
+        "id": "kp-venturi-bernoulli-drop",
+        "label": "連續方程與白努利靜壓降",
+        "suggestedQuestion": "為什麼水平水管變細一半時，喉部流速變快四倍而靜壓反而下降？",
+        "keywords": [
+          "白努利方程",
+          "文氏管",
+          "連續方程",
+          "靜壓與動壓"
+        ],
+        "plainExplanation": "在穩態不可壓縮無黏滯水平管流中，質量守恆要求 v₂ = v₁(D₁/D₂)²，管徑減半使流速增為四倍；沿流線機械能守恆 P₁ + ½ρv₁² = P₂ + ½ρv₂² 將靜壓能轉為動能。以 v₁ = 2.0 m/s、入口絕對靜壓 P₁ = 150.0 kPa (abs)、D₂/D₁ = 0.50 的水為例，v₂ = 8.00 m/s，壓降達 30.0 kPa，喉部絕對靜壓為 120.0 kPa (abs)。",
+        "anchorSentenceId": "sent-030eb183"
+      },
+      {
+        "id": "kp-venturi-cavitation-limit",
+        "label": "飽和蒸氣壓與氣穴（Cavitation）失效紅線",
+        "suggestedQuestion": "文氏管流速無止境調高時會發生什麼事？單相白努利方程何時失效？",
+        "keywords": [
+          "氣穴現象",
+          "水蒸氣壓",
+          "兩相流",
+          "葉片侵蝕"
+        ],
+        "plainExplanation": "20°C 純水的飽和蒸氣壓（絕對壓）約為 2.3 kPa (abs)。在理想單相模型中，當推算的喉部絕對靜壓跌破 2.3 kPa 時僅能作為氣穴風險警示（不保證瞬間沸騰），若模型算得負值則屬單相外推而非真實壓力；若實際流場發生氣穴，氣泡在下游高壓區內爆會侵蝕葉片，單相白努利方程亦不再適用。",
+        "anchorSentenceId": "sent-da08b5aa"
+      }
+    ]
+  },
+  {
     "articleId": "art-biomolecular-condensates",
     "slug": "biomolecular-condensates-phase-separation",
     "title": "無膜胞器如何自己凝聚成型？生物大分子液－液相分離與 Flory-Huggins 熱力學",
@@ -5706,6 +5739,39 @@
     ]
   },
   {
+    "articleId": "art-photoelectric-einstein-photon",
+    "slug": "photoelectric-effect-einstein-photon",
+    "title": "常規單光子條件下，為何紅光再強也打不出電子？光電效應與愛因斯坦光量子",
+    "knowledgePoints": [
+      {
+        "id": "kp-photoelectric-threshold",
+        "label": "愛因斯坦光電方程與截止波長門檻",
+        "suggestedQuestion": "為什麼 600 nm 強橘紅光照在鈉金屬上打不出電子，400 nm 微弱紫光卻可以？",
+        "keywords": [
+          "光電效應",
+          "愛因斯坦",
+          "功函數",
+          "截止波長"
+        ],
+        "plainExplanation": "在常規單光子線性光電發射中，電子一次吸收單顆光子能量 E = hν = hc/λ，必須超過金屬功函數 φ 才能逸出，最大動能 K_max = hν - φ（對 hν 斜率為 1，對頻率 ν 斜率為 h）。鈉的功函數 φ = 2.28 eV（截止波長 543.8 nm），600 nm 光子僅 2.07 eV 不足門檻（光電流為 0，K_max 與 V₀ 不適用），400 nm 光子達 3.10 eV 則給出 K_max = 0.82 eV。",
+        "anchorSentenceId": "sent-d95451b2"
+      },
+      {
+        "id": "kp-millikan-universal-slope",
+        "label": "密立根遏止電位直線與普適斜率 h/e",
+        "suggestedQuestion": "密立根 1916 年的光電實驗如何直接測出普朗克常數 h？",
+        "keywords": [
+          "密立根實驗",
+          "遏止電位",
+          "普朗克常數",
+          "多光子游離"
+        ],
+        "plainExplanation": "Millikan（1916）在超高真空中刮除金屬表面氧化層並量測不同頻率下的遏止電位 V₀(ν)，發現所有金屬的數據都落在平行直線上，截距取決於功函數 -φ/e，而斜率恆為普適常數 h/e ≈ 4.136×10⁻¹⁵ V·s，直接證實愛因斯坦光電方程。",
+        "anchorSentenceId": "sent-e8eb7f6b"
+      }
+    ]
+  },
+  {
     "articleId": "art-pta-gravitational-waves",
     "slug": "pulsar-timing-array-gravitational-waves",
     "title": "銀河尺度的重力波天線：脈衝星計時陣列與 Hellings-Downs 曲線如何傾聽奈赫茲宇宙背景？",
@@ -6170,6 +6236,39 @@
         ],
         "plainExplanation": "1992 年國際晶體學聯合會（IUCr）正式放棄「晶體必須具有三維週期性平移重複」的百年狹義條件，將晶體重新定義為「任何本質上呈現離散繞射圖譜的固體」。這項修訂讓傳統週期晶體成為有理切片下的特例，並把展現五重、八重、十重對稱的準晶正式納入晶體科學版圖。",
         "anchorSentenceId": "sent-f7e8d835"
+      }
+    ]
+  },
+  {
+    "articleId": "art-radiocarbon-dating-libby",
+    "slug": "radiocarbon-dating-libby-calibration",
+    "title": "如何用碳-14 替五萬年內的古物量測年代？放射性碳定年與 IntCal20 校正曲線",
+    "knowledgePoints": [
+      {
+        "id": "kp-c14-dual-halflife",
+        "label": "碳-14 指數衰變與雙半衰期（5,568 vs 5,730 年）",
+        "suggestedQuestion": "既然物理界已精測碳-14 半衰期為 5,730 年，為什麼實驗室仍用 Libby 的 5,568 年算傳統 BP 年代？",
+        "keywords": [
+          "放射性碳定年",
+          "Libby半衰期",
+          "劍橋半衰期",
+          "指數衰變"
+        ],
+        "plainExplanation": "為避免數十年來文獻基準混亂，國際實驗室計算傳統 BP 年代時仍統一採用 Libby 歷史半衰期 5,568 年（以 25% 殘餘為例得 11,136 yr，劍橋半衰期 5,730 年則得 11,460 yr），這項 2.9% 系統差異會在後續校正步驟中一併修正。",
+        "anchorSentenceId": "sent-56972663"
+      },
+      {
+        "id": "kp-c14-intcal20-calibration",
+        "label": "IntCal20 校正曲線與五萬年定年上限",
+        "suggestedQuestion": "為什麼原始放射性碳年代不能直接當作真實日曆年，又為何碳-14 不能測恐龍化石？",
+        "keywords": [
+          "IntCal20",
+          "校正曲線",
+          "海洋儲庫效應",
+          "定年上限"
+        ],
+        "plainExplanation": "地磁場與太陽活動會改變歷史大氣 ¹⁴C 濃度，因此須以 Reimer 等人（2020）的 IntCal20 樹輪／石筍校正曲線（涵蓋 0–55,000 cal BP）將 BP 年代換算為真實日曆年。實務上樣本殘餘 ¹⁴C 降至約 0.2% 附近（對應未校正 Libby 49,921 年、劍橋 51,374 年）時極易被現代碳污染淹沒，構成樣本測年極限，與校正曲線涵蓋範圍應予區分。",
+        "anchorSentenceId": "sent-07e12e90"
       }
     ]
   },
