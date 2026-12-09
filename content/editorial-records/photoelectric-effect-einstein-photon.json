@@ -69,8 +69,8 @@
       }
     ],
     "simulationValidation": {
-      "governingEquations": "以 hc = 1239.841984 eV·nm 精確計算單光子能量 E = hc/λ、最大動能 K_max = max(0, E - φ)、截止波長 λ₀ = hc/φ 與相對光電流（高於門檻時正比於光強，低於門檻時嚴格為 0）",
-      "numericalMethod": "精確解析計算，於鈉（2.28 eV）400 nm 輸出 3.10 eV / 0.82 eV，600 nm 輸出 2.07 eV / 0.00 eV，銅（4.70 eV）250 nm 輸出 4.96 eV / 0.26 eV",
+      "governingEquations": "以 hc = 1239.841984 eV·nm 精確計算單光子能量 E = hν = hc/λ、最大動能 K_max = hν - φ（橫軸為 hν 時斜率為 1，對頻率 ν 為 h）、截止波長 λ₀ = hc/φ；低於門檻時光電流為 0%，K_max 與遏止電位 V₀ 標示為未發射（不適用）",
+      "numericalMethod": "精確解析計算，於鈉（2.28 eV）400 nm 輸出 3.10 eV / 0.82 eV，600 nm 輸出 2.07 eV / 未發射（不適用）且光電流 0%，銅（4.70 eV）250 nm 輸出 4.96 eV / 0.26 eV",
       "modelAssumptionsAndLimits": "線性單光子近似，未計入超強雷射多光子游離與溫度費米－狄拉克熱尾展寬"
     }
   },
@@ -86,10 +86,11 @@
   },
   "aestheticsAndNarrative": {
     "coreQuestion": "為何低於截止頻率的強紅光無論照得多亮都打不出電子，高於門檻的微弱紫光卻能瞬間擊出光電子？",
-    "interactiveRole": "PhotoelectricEffectSimulator 繪製 K_max(ν) 直線與截止門檻，讓讀者切換鈉／銫／銅並調整波長與光強，親眼驗證低於門檻時調高光強仍無光電流"
+    "interactiveRole": "PhotoelectricEffectSimulator 繪製 K_max(hν) 直線（對 hν 斜率為 1，對 ν 斜率為 h）與截止門檻，讓讀者切換鈉／銫／銅並調整波長與光強，驗證低於門檻時光電流為 0 且 K_max／V₀ 不適用"
   },
   "issuesIdentifiedAndCorrected": [
-    "精確對齊鈉（2.28 eV, λ₀ = 543.8 nm, 400 nm → 0.82 eV, 600 nm → 0 eV）與銅（4.70 eV, λ₀ = 263.8 nm, 250 nm → 0.26 eV），並補註多光子游離邊界"
+    "精確對齊鈉（2.28 eV, λ₀ = 543.8 nm, 400 nm → 0.82 eV, 600 nm → 未發射）與銅（4.70 eV, λ₀ = 263.8 nm, 250 nm → 0.26 eV），並補註多光子游離邊界",
+    "統一橫軸為 hν 時 K_max 斜率為 1（對 ν 為 h）、低於門檻時 K_max 與 V₀ 顯示未發射（不適用）僅光電流為 0、標題摘要限定常規單光子條件，並補附 Millikan (1916) APS 連結"
   ],
   "unconfirmedLimits": [
     "未納入高溫費米分佈熱尾與超強脈衝雷射多光子發射機制"

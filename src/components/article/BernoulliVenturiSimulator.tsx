@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 
 const RHO_WATER = 1000; // kg/m^3
-const P1_KPA = 150.0; // kPa
-const PV_KPA = 2.3; // 20°C water vapor pressure
+const P1_KPA = 150.0; // kPa (absolute)
+const PV_KPA = 2.3; // 20°C water vapor pressure (absolute, kPa)
 
 export const BernoulliVenturiSimulator: React.FC = () => {
   const [v1, setV1] = useState<number>(2.0);
@@ -25,7 +25,7 @@ export const BernoulliVenturiSimulator: React.FC = () => {
             文氏管白努利壓降與氣穴門檻模擬器（理想不可壓縮水平管）
           </h4>
           <p className="text-xs text-slate-400">
-            水 ρ = 1,000 kg/m³ · 入口靜壓 P₁ = 150.0 kPa · 20°C 水飽和蒸氣壓紅線 P_v = 2.3 kPa
+            水 ρ = 1,000 kg/m³ · 入口絕對靜壓 P₁ = 150.0 kPa (abs) · 20°C 水飽和蒸氣壓警示線 P_v = 2.3 kPa (abs)
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -80,12 +80,14 @@ export const BernoulliVenturiSimulator: React.FC = () => {
             v₂ = {v2.toFixed(2)} m/s
           </text>
           <text x={370} y={cy + 4} textAnchor="middle" fill="#bae6fd" fontSize="10.5">
-            P₁ = 150.0 kPa
+            P₁ = 150.0 kPa (abs)
           </text>
           <text x={220} y={136} textAnchor="middle" fill={isCavitation ? '#fb7185' : '#94a3b8'} fontSize="10">
             {isCavitation
-              ? '警示：理想靜壓跌破 2.3 kPa 水蒸氣壓，發生氣穴現象（單相白努利失效）'
-              : `喉部靜壓 P₂ = ${p2Kpa.toFixed(1)} kPa（壓降 ΔP = ${dpKpa.toFixed(1)} kPa）`}
+              ? p2Kpa < 0
+                ? '警示：單相模型外推 P₂ < 0（非實壓）且低於 2.3 kPa 絕對蒸氣壓，屬氣穴風險警示'
+                : '警示：理想模型 P₂ 低於 2.3 kPa 絕對蒸氣壓，屬氣穴風險警示（不保證瞬間沸騰）'
+              : `喉部絕對靜壓 P₂ = ${p2Kpa.toFixed(1)} kPa (abs)（壓降 ΔP = ${dpKpa.toFixed(1)} kPa）`}
           </text>
         </svg>
       </div>
@@ -134,13 +136,17 @@ export const BernoulliVenturiSimulator: React.FC = () => {
           <div className="font-mono text-sm font-semibold text-amber-300">{dpKpa.toFixed(1)} kPa</div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
-          <div className="text-[11px] text-slate-400">理想喉部靜壓 P₂</div>
-          <div className="font-mono text-sm font-semibold text-rose-400">{p2Kpa.toFixed(1)} kPa</div>
+          <div className="text-[11px] text-slate-400">
+            {p2Kpa < 0 ? '單相外推 P₂ (非實壓)' : '理想絕對靜壓 P₂'}
+          </div>
+          <div className="font-mono text-sm font-semibold text-rose-400">
+            {p2Kpa < 0 ? `${p2Kpa.toFixed(1)} kPa (外推)` : `${p2Kpa.toFixed(1)} kPa (abs)`}
+          </div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
-          <div className="text-[11px] text-slate-400">流態判定</div>
+          <div className="text-[11px] text-slate-400">模型判定</div>
           <div className="font-mono text-sm font-semibold text-emerald-300">
-            {isCavitation ? '氣穴風險' : '單相穩態'}
+            {isCavitation ? '氣穴風險警示' : '單相穩態'}
           </div>
         </div>
       </div>

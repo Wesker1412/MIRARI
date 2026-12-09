@@ -658,7 +658,7 @@
       }
     ],
     "totalWordCount": 4967,
-    "lastIndexedAt": "2026-12-09T01:04:38.156Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.031Z"
   },
   {
     "id": "art-neuron-action-potential",
@@ -1100,7 +1100,7 @@
       }
     ],
     "totalWordCount": 1930,
-    "lastIndexedAt": "2026-12-09T01:04:38.175Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.037Z"
   },
   {
     "id": "art-active-matter-vicsek",
@@ -1976,7 +1976,7 @@
       }
     ],
     "totalWordCount": 6268,
-    "lastIndexedAt": "2026-12-09T01:04:38.180Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.042Z"
   },
   {
     "id": "art-altermagnetism-spin-splitting",
@@ -2730,7 +2730,7 @@
       }
     ],
     "totalWordCount": 5790,
-    "lastIndexedAt": "2026-12-09T01:04:38.191Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.048Z"
   },
   {
     "id": "art-ambient-nickelate-superconductivity",
@@ -3393,7 +3393,7 @@
       }
     ],
     "totalWordCount": 5606,
-    "lastIndexedAt": "2026-12-09T01:04:38.199Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.054Z"
   },
   {
     "id": "art-amoc-tipping-fovs",
@@ -4136,7 +4136,7 @@
       }
     ],
     "totalWordCount": 4961,
-    "lastIndexedAt": "2026-12-09T01:04:38.207Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.057Z"
   },
   {
     "id": "art-amygdala-memory-encoding",
@@ -4672,7 +4672,7 @@
       }
     ],
     "totalWordCount": 2692,
-    "lastIndexedAt": "2026-12-09T01:04:38.215Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.059Z"
   },
   {
     "id": "art-anderson-localization",
@@ -5328,7 +5328,7 @@
       }
     ],
     "totalWordCount": 4276,
-    "lastIndexedAt": "2026-12-09T01:04:38.227Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.061Z"
   },
   {
     "id": "art-atp-synthase-rotary",
@@ -6010,7 +6010,7 @@
       }
     ],
     "totalWordCount": 3670,
-    "lastIndexedAt": "2026-12-09T01:04:38.235Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.063Z"
   },
   {
     "id": "art-attosecond-hhg",
@@ -6634,7 +6634,7 @@
       }
     ],
     "totalWordCount": 4727,
-    "lastIndexedAt": "2026-12-09T01:04:38.239Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.065Z"
   },
   {
     "id": "art-bacterial-chemotaxis",
@@ -7672,7 +7672,7 @@
       }
     ],
     "totalWordCount": 7882,
-    "lastIndexedAt": "2026-12-09T01:04:38.246Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.068Z"
   },
   {
     "id": "art-bb84-quantum-key-distribution",
@@ -8219,7 +8219,7 @@
       }
     ],
     "totalWordCount": 3704,
-    "lastIndexedAt": "2026-12-09T01:04:38.253Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.075Z"
   },
   {
     "id": "art-bcs-superconductivity",
@@ -9007,7 +9007,7 @@
       }
     ],
     "totalWordCount": 4019,
-    "lastIndexedAt": "2026-12-09T01:04:38.257Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.077Z"
   },
   {
     "id": "art-bell-inequality-entanglement",
@@ -9747,7 +9747,7 @@
       }
     ],
     "totalWordCount": 4130,
-    "lastIndexedAt": "2026-12-09T01:04:38.262Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.081Z"
   },
   {
     "id": "art-bz-chemical-oscillator",
@@ -10268,7 +10268,7 @@
       }
     ],
     "totalWordCount": 3103,
-    "lastIndexedAt": "2026-12-09T01:04:38.270Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.083Z"
   },
   {
     "id": "art-bernoulli-venturi-pressure",
@@ -10282,7 +10282,7 @@
     "formatBadgeText": "流體力學與工程物理",
     "title": "管子變細時為何水壓反而變低？白努利方程、文氏管壓降與氣穴門檻",
     "subtitle": "從 G. K. Batchelor 不可壓縮理想流體能量守恆出發，以連續方程推導喉部流速暴增四倍與 30 kPa 壓降，並界定水蒸氣壓引發氣穴現象的物理邊界",
-    "summary": "直覺常讓人誤以為水流擠進狹窄管段時會「擠在一起、壓力升高」；但在穩態、不可壓縮、無黏滯的水平文氏管（Venturi Tube）裡，管徑縮小反而讓流速劇增、靜壓大幅下降。本文結合 G. K. Batchelor《An Introduction to Fluid Dynamics》與 Christopher E. Brennen《Cavitation and Bubble Dynamics》，從質量守恆連續方程與沿流線機械能守恆推導白努利方程 P + ½ρv² = 常數。以直徑縮減為一半（D₂/D₁ = 0.50）、入口流速 2.0 m/s、入口靜壓 150 kPa 的水平水管為例，精算喉部流速升至 8.00 m/s、壓降達 30.0 kPa；並說明當流速過高使局部靜壓跌破 20°C 水飽和蒸氣壓（約 2.3 kPa）時，液體會發生氣穴（Cavitation）沸騰而使單相白努利方程失效。",
+    "summary": "直覺常讓人誤以為水流擠進狹窄管段時會「擠在一起、壓力升高」；但在穩態、不可壓縮、無黏滯的水平文氏管（Venturi Tube）裡，管徑縮小反而讓流速劇增、靜壓大幅下降。本文結合 G. K. Batchelor《An Introduction to Fluid Dynamics》與 Christopher E. Brennen《Cavitation and Bubble Dynamics》，從質量守恆連續方程與沿流線機械能守恆推導白努利方程 P + ½ρv² = 常數。以直徑縮減為一半（D₂/D₁ = 0.50）、入口流速 2.0 m/s、入口絕對靜壓 150 kPa 的水平水管為例，精算喉部流速升至 8.00 m/s、壓降達 30.0 kPa；並說明當理想單相模型推算之局部絕對靜壓跌破 20°C 水飽和蒸氣壓（絕對壓約 2.3 kPa）時，僅能作為氣穴風險警示（不保證瞬間沸騰），且模型若外推出負值亦非真實壓力，代表單相白努利方程已達適用邊界。",
     "topicIds": [
       "topic-nonlinear-chaos",
       "topic-thermodynamics-statmech"
@@ -10316,10 +10316,11 @@
       {
         "id": "ref-brennen-1995",
         "citation": "Brennen, C. E. (1995). Cavitation and Bubble Dynamics. Oxford University Press.",
-        "doi": "10.1093/oso/9780195094091.001.0001"
+        "doi": "10.1093/oso/9780195094091.001.0001",
+        "url": "https://media.library.caltech.edu/CaltechBOOK%3A1995.001/chap1.htm"
       }
     ],
-    "contentHash": "c287f5b99b6a8806f956498be0e0f556c53c855eb2b8b8a3b79a40b7f740de63",
+    "contentHash": "f20fcc037ad5eefea8b94e3e6f89f8ffa32ac0418e25ffe7e7217185c39ec3b9",
     "sections": [
       {
         "id": "sec-1-7c3f6a",
@@ -10333,7 +10334,7 @@
           "$$P_1 + \\frac{1}{2}\\rho v_1^2 = P_2 + \\frac{1}{2}\\rho v_2^2$$",
           "請檢驗因次：靜壓 $P$ 單位為 $\\text{Pa} = \\text{N/m}^2 = \\text{kg/(m}\\cdot\\text{s}^2)$，動壓項 $\\frac{1}{2}\\rho v^2$ 單位為 $(\\text{kg/m}^3)\\cdot(\\text{m/s})^2 = \\text{kg/(m}\\cdot\\text{s}^2) = \\text{Pa}$，兩者同為單位體積能量（$\\text{J/m}^3$）。整理即得文氏管喉部壓降：",
           "$$\\Delta P = P_1 - P_2 = \\frac{1}{2}\\rho \\left(v_2^2 - v_1^2\\right)$$",
-          "以純水（$\\rho = 1{,}000\\,\\text{kg/m}^3$）、入口靜壓 $P_1 = 150.0\\,\\text{kPa}$、入口流速 $v_1 = 2.0\\,\\text{m/s}$、直徑比 $D_2 / D_1 = 0.50$ 為例：\n- 喉部流速 $v_2 = 2.0 / 0.50^2 = \\mathbf{8.00\\,\\text{m/s}}$；\n- 動壓增量（亦即靜壓降）$\\Delta P = \\frac{1}{2}(1000)(8^2 - 2^2) = \\mathbf{30.0\\,\\text{kPa}}$；\n- 喉部靜壓 $P_2 = 150.0 - 30.0 = \\mathbf{120.0\\,\\text{kPa}}$。",
+          "以純水（$\\rho = 1{,}000\\,\\text{kg/m}^3$）、入口**絕對靜壓** $P_1 = 150.0\\,\\text{kPa}$（abs）、入口流速 $v_1 = 2.0\\,\\text{m/s}$、直徑比 $D_2 / D_1 = 0.50$ 為例：\n- 喉部流速 $v_2 = 2.0 / 0.50^2 = \\mathbf{8.00\\,\\text{m/s}}$；\n- 動壓增量（亦即靜壓降）$\\Delta P = \\frac{1}{2}(1000)(8^2 - 2^2) = \\mathbf{30.0\\,\\text{kPa}}$；\n- 喉部絕對靜壓 $P_2 = 150.0 - 30.0 = \\mathbf{120.0\\,\\text{kPa}}$（abs）。",
           "這正是工業界「文氏管流量計（Venturi Meter）」的工作原理：只需量測寬窄兩處的靜壓差 $\\Delta P$，即可反推出管內精確流量，而無需在管內安裝阻礙水流的葉輪。"
         ],
         "sentences": [
@@ -10422,15 +10423,15 @@
             "contextNote": "一、連續方程與沿流線能量守恆 · 第 6 段"
           },
           {
-            "sentenceId": "sent-ec63ccd3",
+            "sentenceId": "sent-e26863ce",
             "articleId": "art-bernoulli-venturi-pressure",
             "sectionId": "sec-1-7c3f6a",
             "sectionTitle": "一、連續方程與沿流線能量守恆",
             "paragraphIndex": 7,
-            "exactQuote": "以純水（$\\rho = 1{,}000\\,\\text{kg/m}^3$）、入口靜壓 $P_1 = 150.0\\,\\text{kPa}$、入口流速 $v_1 = 2.0\\,\\text{m/s}$、直徑比 $D_2 / D_1 = 0.50$ 為例：\n- 喉部流速 $v_2 = 2.0 / 0.50^2 = \\mathbf{8.00\\,\\text{m/s}}$；\n- 動壓增量（亦即靜壓降）$\\Delta P = \\frac{1}{2}(1000)(8^2 - 2^2) = \\mathbf{30.0\\,\\text{kPa}}$；\n- 喉部靜壓 $P_2 = 150.0 - 30.0 = \\mathbf{120.0\\,\\text{kPa}}$。",
+            "exactQuote": "以純水（$\\rho = 1{,}000\\,\\text{kg/m}^3$）、入口**絕對靜壓** $P_1 = 150.0\\,\\text{kPa}$（abs）、入口流速 $v_1 = 2.0\\,\\text{m/s}$、直徑比 $D_2 / D_1 = 0.50$ 為例：\n- 喉部流速 $v_2 = 2.0 / 0.50^2 = \\mathbf{8.00\\,\\text{m/s}}$；\n- 動壓增量（亦即靜壓降）$\\Delta P = \\frac{1}{2}(1000)(8^2 - 2^2) = \\mathbf{30.0\\,\\text{kPa}}$；\n- 喉部絕對靜壓 $P_2 = 150.0 - 30.0 = \\mathbf{120.0\\,\\text{kPa}}$（abs）。",
             "charStart": 1141,
-            "charEnd": 1463,
-            "contentHash": "ec63ccd3fe8b9e44d07d35c5f8b851d2891d2be0fd99580147ddd22b9e8f73cc",
+            "charEnd": 1481,
+            "contentHash": "e26863ced67f06d44df50e04c894acda865331f5e03d7972e73b2b313401a935",
             "contextNote": "一、連續方程與沿流線能量守恆 · 第 8 段"
           },
           {
@@ -10440,8 +10441,8 @@
             "sectionTitle": "一、連續方程與沿流線能量守恆",
             "paragraphIndex": 8,
             "exactQuote": "這正是工業界「文氏管流量計（Venturi Meter）」的工作原理：只需量測寬窄兩處的靜壓差 $\\Delta P$，即可反推出管內精確流量，而無需在管內安裝阻礙水流的葉輪。",
-            "charStart": 1788,
-            "charEnd": 1875,
+            "charStart": 1824,
+            "charEnd": 1911,
             "contentHash": "8648d5c00651eb8215abbf9d2e5165a7b7d3654d8f7f4c6d99f5a2a93e48df59",
             "contextNote": "一、連續方程與沿流線能量守恆 · 第 9 段"
           }
@@ -10458,57 +10459,57 @@
         "title": "二、當靜壓跌破蒸氣壓：氣穴現象（Cavitation）的物理紅線",
         "level": 2,
         "paragraphs": [
-          "如果我們繼續調高入口流速，喉部靜壓 $P_2$ 會一路往下掉；但它不可能無限掉成負壓！正如 Christopher E. Brennen（1995）在《Cavitation and Bubble Dynamics》所詳述，純水在 $20^\\circ\\text{C}$ 的飽和蒸氣壓約為 **$P_v \\approx 2.3\\,\\text{kPa}$**。",
-          "一旦喉部局部靜壓跌破 $P_v$（例如在同一根 $D_2/D_1 = 0.50$、$P_1 = 150.0\\,\\text{kPa}$ 水管中將入口流速拉高至 $v_1 = 4.5\\,\\text{m/s}$，理想公式算得 $v_2 = 18.00\\,\\text{m/s}$、$\\Delta P = 151.9\\,\\text{kPa}$、理論 $P_2 = -1.9\\,\\text{kPa} < 2.3\\,\\text{kPa}$），水在室溫下就會瞬間在喉部局部沸騰，產生大量水蒸氣微氣泡——這就是**氣穴現象（Cavitation）**！",
-          "當這些氣泡隨水流衝出喉部、進入下游高壓區時，會於微秒內劇烈內爆潰滅，產生局部極高衝擊壓力與微射流，足以把堅硬的船艦螺旋槳與水泵葉片侵蝕出蜂窩狀坑洞；同時流場轉為氣液兩相流，單相理想白努利方程在此門檻以下即告失效。"
+          "如果我們繼續調高入口流速，喉部絕對靜壓 $P_2$ 會一路往下掉。正如 Christopher E. Brennen（1995）在《Cavitation and Bubble Dynamics》所詳述，純水在 $20^\\circ\\text{C}$ 的飽和蒸氣壓（絕對壓）約為 **$P_v \\approx 2.3\\,\\text{kPa}$（abs）**。",
+          "在理想單相模型中，一旦推算的喉部絕對靜壓跌破 $P_v$（例如在同一根 $D_2/D_1 = 0.50$、入口絕對靜壓 $P_1 = 150.0\\,\\text{kPa}$ 水管中將入口流速拉高至 $v_1 = 4.5\\,\\text{m/s}$，理想公式算得 $v_2 = 18.00\\,\\text{m/s}$、$\\Delta P = 151.9\\,\\text{kPa}$、單相模型外推值 $P_2 = -1.9\\,\\text{kPa} < 2.3\\,\\text{kPa}$），**$2.3\\,\\text{kPa}$ 僅能作為理想模型的氣穴風險警示門檻，並不保證液體必然瞬間沸騰**——實際氣穴初生（Cavitation Inception）仍受水中成核微氣泡、溶解氣體與局部紊流條件影響；而公式算出的負值（$-1.9\\,\\text{kPa}$）亦僅是單相理想模型的外推數值，而非管內真實靜壓。",
+          "若真實流場中確實發生**氣穴現象（Cavitation）**並產生大量蒸氣微氣泡，當這些氣泡隨水流衝出喉部、進入下游高壓區時，會於微秒內劇烈內爆潰滅，產生局部極高衝擊壓力與微射流，足以把堅硬的船艦螺旋槳與水泵葉片侵蝕出蜂窩狀坑洞；同時流場轉為氣液兩相流，單相理想白努利方程在此風險門檻以下即不再適用。"
         ],
         "sentences": [
           {
-            "sentenceId": "sent-ce5ed899",
+            "sentenceId": "sent-da08b5aa",
             "articleId": "art-bernoulli-venturi-pressure",
             "sectionId": "sec-2-409714",
             "sectionTitle": "二、當靜壓跌破蒸氣壓：氣穴現象（Cavitation）的物理紅線",
             "paragraphIndex": 0,
-            "exactQuote": "如果我們繼續調高入口流速，喉部靜壓 $P_2$ 會一路往下掉；但它不可能無限掉成負壓！",
-            "charStart": 1965,
-            "charEnd": 2008,
-            "contentHash": "ce5ed89994953078edca7108f9a93e51fba5e8b147728854e3ccfab67fc7b60a",
+            "exactQuote": "如果我們繼續調高入口流速，喉部絕對靜壓 $P_2$ 會一路往下掉。",
+            "charStart": 2001,
+            "charEnd": 2034,
+            "contentHash": "da08b5aac6b7c15ffe0dc8846059623fac3f63da6f2f19e44b5fc22fe30a3a4e",
             "contextNote": "二、當靜壓跌破蒸氣壓：氣穴現象（Cavitation）的物理紅線 · 第 1 段"
           },
           {
-            "sentenceId": "sent-cf1a9b2a",
+            "sentenceId": "sent-ae2ba70b",
             "articleId": "art-bernoulli-venturi-pressure",
             "sectionId": "sec-2-409714",
             "sectionTitle": "二、當靜壓跌破蒸氣壓：氣穴現象（Cavitation）的物理紅線",
             "paragraphIndex": 0,
-            "exactQuote": "正如 Christopher E. Brennen（1995）在《Cavitation and Bubble Dynamics》所詳述，純水在 $20^\\circ\\text{C}$ 的飽和蒸氣壓約為 **$P_v \\approx 2.3\\,\\text{kPa}$**。",
-            "charStart": 2009,
-            "charEnd": 2143,
-            "contentHash": "cf1a9b2a0863e6878230d93f4928707249c8e9e5db5b817097bb9df20f2d5578",
+            "exactQuote": "正如 Christopher E. Brennen（1995）在《Cavitation and Bubble Dynamics》所詳述，純水在 $20^\\circ\\text{C}$ 的飽和蒸氣壓（絕對壓）約為 **$P_v \\approx 2.3\\,\\text{kPa}$（abs）**。",
+            "charStart": 2035,
+            "charEnd": 2179,
+            "contentHash": "ae2ba70b1346e3ca7f19554b5f82be82542c26b87284d8661afcaa076481bd01",
             "contextNote": "二、當靜壓跌破蒸氣壓：氣穴現象（Cavitation）的物理紅線 · 第 1 段"
           },
           {
-            "sentenceId": "sent-f03a095b",
+            "sentenceId": "sent-b86581ff",
             "articleId": "art-bernoulli-venturi-pressure",
             "sectionId": "sec-2-409714",
             "sectionTitle": "二、當靜壓跌破蒸氣壓：氣穴現象（Cavitation）的物理紅線",
             "paragraphIndex": 1,
-            "exactQuote": "一旦喉部局部靜壓跌破 $P_v$（例如在同一根 $D_2/D_1 = 0.50$、$P_1 = 150.0\\,\\text{kPa}$ 水管中將入口流速拉高至 $v_1 = 4.5\\,\\text{m/s}$，理想公式算得 $v_2 = 18.00\\,\\text{m/s}$、$\\Delta P = 151.9\\,\\text{kPa}$、理論 $P_2 = -1.9\\,\\text{kPa} < 2.3\\,\\text{kPa}$），水在室溫下就會瞬間在喉部局部沸騰，產生大量水蒸氣微氣泡——這就是**氣穴現象（Cavitation）**！",
-            "charStart": 2323,
-            "charEnd": 2590,
-            "contentHash": "f03a095b9df72e33243d82be0947eb7b7186a6296454df0c78ad3e18e47c771c",
+            "exactQuote": "在理想單相模型中，一旦推算的喉部絕對靜壓跌破 $P_v$（例如在同一根 $D_2/D_1 = 0.50$、入口絕對靜壓 $P_1 = 150.0\\,\\text{kPa}$ 水管中將入口流速拉高至 $v_1 = 4.5\\,\\text{m/s}$，理想公式算得 $v_2 = 18.00\\,\\text{m/s}$、$\\Delta P = 151.9\\,\\text{kPa}$、單相模型外推值 $P_2 = -1.9\\,\\text{kPa} < 2.3\\,\\text{kPa}$），**$2.3\\,\\text{kPa}$ 僅能作為理想模型的氣穴風險警示門檻，並不保證液體必然瞬間沸騰**——實際氣穴初生（Cavitation Inception）仍受水中成核微氣泡、溶解氣體與局部紊流條件影響；而公式算出的負值（$-1.9\\,\\text{kPa}$）亦僅是單相理想模型的外推數值，而非管內真實靜壓。",
+            "charStart": 2359,
+            "charEnd": 2755,
+            "contentHash": "b86581ff755cd3fafbb580320e895da5c15891538681d20ddfa042bcb8a82d3a",
             "contextNote": "二、當靜壓跌破蒸氣壓：氣穴現象（Cavitation）的物理紅線 · 第 2 段"
           },
           {
-            "sentenceId": "sent-bc3ca0bf",
+            "sentenceId": "sent-c8303477",
             "articleId": "art-bernoulli-venturi-pressure",
             "sectionId": "sec-2-409714",
             "sectionTitle": "二、當靜壓跌破蒸氣壓：氣穴現象（Cavitation）的物理紅線",
             "paragraphIndex": 2,
-            "exactQuote": "當這些氣泡隨水流衝出喉部、進入下游高壓區時，會於微秒內劇烈內爆潰滅，產生局部極高衝擊壓力與微射流，足以把堅硬的船艦螺旋槳與水泵葉片侵蝕出蜂窩狀坑洞；同時流場轉為氣液兩相流，單相理想白努利方程在此門檻以下即告失效。",
-            "charStart": 2860,
-            "charEnd": 2966,
-            "contentHash": "bc3ca0bf2761778d343a16de2ac595bcd530101f4c725e3e50dd8f7fee70bf2d",
+            "exactQuote": "若真實流場中確實發生**氣穴現象（Cavitation）**並產生大量蒸氣微氣泡，當這些氣泡隨水流衝出喉部、進入下游高壓區時，會於微秒內劇烈內爆潰滅，產生局部極高衝擊壓力與微射流，足以把堅硬的船艦螺旋槳與水泵葉片侵蝕出蜂窩狀坑洞；同時流場轉為氣液兩相流，單相理想白努利方程在此風險門檻以下即不再適用。",
+            "charStart": 3154,
+            "charEnd": 3304,
+            "contentHash": "c83034776f41e9626ece2b7ed40d196a6cdd8e48810c027be92bcbe035077269",
             "contextNote": "二、當靜壓跌破蒸氣壓：氣穴現象（Cavitation）的物理紅線 · 第 3 段"
           }
         ],
@@ -10520,45 +10521,45 @@
         "title": "三、動手驗證：調整喉部直徑比與入口流速",
         "level": 2,
         "paragraphs": [
-          "下方模擬器採穩態、不可壓縮、無黏滯理想水平文氏管模型（水 $\\rho = 1{,}000\\,\\text{kg/m}^3$、入口靜壓固定 $P_1 = 150.0\\,\\text{kPa}$、預設 $v_1 = 2.0\\,\\text{m/s}$、$D_2/D_1 = 0.50$）：",
-          "1. **核對預設基準**：在預設 $v_1 = 2.0\\,\\text{m/s}$、$D_2/D_1 = 0.50$ 下，確認 $v_2 = 8.00\\,\\text{m/s}$、壓降 $\\Delta P = 30.0\\,\\text{kPa}$、喉部靜壓 $P_2 = 120.0\\,\\text{kPa}$。\n2. **觸發氣穴門檻**：點擊「高流速氣穴警示 ($v_1 = 4.5\\,\\text{m/s}$)」或將入口流速滑桿向右拉高，觀察理想計算 $P_2$ 跌破 $2.3\\,\\text{kPa}$ 水蒸氣壓紅線，介面即時標示「氣穴風險（單相模型失效）」。\n3. **驗證等徑直管**：將直徑比 $D_2/D_1$ 拉回 `1.00`，確認無收縮時 $v_2 = v_1$、理想壓降 $\\Delta P = 0.0\\,\\text{kPa}$。",
+          "下方模擬器採穩態、不可壓縮、無黏滯理想水平文氏管模型（水 $\\rho = 1{,}000\\,\\text{kg/m}^3$、入口絕對靜壓固定 $P_1 = 150.0\\,\\text{kPa}$ abs、預設 $v_1 = 2.0\\,\\text{m/s}$、$D_2/D_1 = 0.50$）：",
+          "1. **核對預設基準**：在預設 $v_1 = 2.0\\,\\text{m/s}$、$D_2/D_1 = 0.50$ 下，確認 $v_2 = 8.00\\,\\text{m/s}$、壓降 $\\Delta P = 30.0\\,\\text{kPa}$、喉部絕對靜壓 $P_2 = 120.0\\,\\text{kPa}$。\n2. **觸發氣穴風險警示**：點擊「高流速氣穴警示 ($v_1 = 4.5\\,\\text{m/s}$)」或將入口流速滑桿向右拉高，觀察理想單相模型外推之 $P_2$（$-1.9\\,\\text{kPa}$，非實壓）跌破 $2.3\\,\\text{kPa}$ 絕對蒸氣壓警示線，介面即時標示「氣穴風險警示（單相外推，非實壓）」。\n3. **驗證等徑直管**：將直徑比 $D_2/D_1$ 拉回 `1.00`，確認無收縮時 $v_2 = v_1$、理想壓降 $\\Delta P = 0.0\\,\\text{kPa}$。",
           "<InteractiveExperiment id=\"BernoulliVenturiSimulator\" />"
         ],
         "sentences": [
           {
-            "sentenceId": "sent-ca6abec9",
+            "sentenceId": "sent-78782413",
             "articleId": "art-bernoulli-venturi-pressure",
             "sectionId": "sec-3-143133",
             "sectionTitle": "三、動手驗證：調整喉部直徑比與入口流速",
             "paragraphIndex": 0,
-            "exactQuote": "下方模擬器採穩態、不可壓縮、無黏滯理想水平文氏管模型（水 $\\rho = 1{,}000\\,\\text{kg/m}^3$、入口靜壓固定 $P_1 = 150.0\\,\\text{kPa}$、預設 $v_1 = 2.0\\,\\text{m/s}$、$D_2/D_1 = 0.50$）：",
-            "charStart": 3075,
-            "charEnd": 3214,
-            "contentHash": "ca6abec99a538bc9cde95f3b31f5cb7a6ee2007b2446b5a0009d5ef9f715c23a",
+            "exactQuote": "下方模擬器採穩態、不可壓縮、無黏滯理想水平文氏管模型（水 $\\rho = 1{,}000\\,\\text{kg/m}^3$、入口絕對靜壓固定 $P_1 = 150.0\\,\\text{kPa}$ abs、預設 $v_1 = 2.0\\,\\text{m/s}$、$D_2/D_1 = 0.50$）：",
+            "charStart": 3457,
+            "charEnd": 3602,
+            "contentHash": "78782413132abc10e8974ba09f7a23590965af3d3d0c0af3b3d80076e68070c3",
             "contextNote": "三、動手驗證：調整喉部直徑比與入口流速 · 第 1 段"
           },
           {
-            "sentenceId": "sent-0b0087a6",
+            "sentenceId": "sent-33d226cb",
             "articleId": "art-bernoulli-venturi-pressure",
             "sectionId": "sec-3-143133",
             "sectionTitle": "三、動手驗證：調整喉部直徑比與入口流速",
             "paragraphIndex": 1,
-            "exactQuote": "1. **核對預設基準**：在預設 $v_1 = 2.0\\,\\text{m/s}$、$D_2/D_1 = 0.50$ 下，確認 $v_2 = 8.00\\,\\text{m/s}$、壓降 $\\Delta P = 30.0\\,\\text{kPa}$、喉部靜壓 $P_2 = 120.0\\,\\text{kPa}$。",
-            "charStart": 3356,
-            "charEnd": 3509,
-            "contentHash": "0b0087a6913d47a3d2807972ee748174cc472cc4d831bb1ccc8e24638a735eae",
+            "exactQuote": "1. **核對預設基準**：在預設 $v_1 = 2.0\\,\\text{m/s}$、$D_2/D_1 = 0.50$ 下，確認 $v_2 = 8.00\\,\\text{m/s}$、壓降 $\\Delta P = 30.0\\,\\text{kPa}$、喉部絕對靜壓 $P_2 = 120.0\\,\\text{kPa}$。",
+            "charStart": 3750,
+            "charEnd": 3905,
+            "contentHash": "33d226cb3e939aebb87da7603919b16570df70fec6d20498a42464980b4aa037",
             "contextNote": "三、動手驗證：調整喉部直徑比與入口流速 · 第 2 段"
           },
           {
-            "sentenceId": "sent-39e2874d",
+            "sentenceId": "sent-2215fc4b",
             "articleId": "art-bernoulli-venturi-pressure",
             "sectionId": "sec-3-143133",
             "sectionTitle": "三、動手驗證：調整喉部直徑比與入口流速",
             "paragraphIndex": 1,
-            "exactQuote": "2. **觸發氣穴門檻**：點擊「高流速氣穴警示 ($v_1 = 4.5\\,\\text{m/s}$)」或將入口流速滑桿向右拉高，觀察理想計算 $P_2$ 跌破 $2.3\\,\\text{kPa}$ 水蒸氣壓紅線，介面即時標示「氣穴風險（單相模型失效）」。",
-            "charStart": 3510,
-            "charEnd": 3636,
-            "contentHash": "39e2874d0e903616d059f29faa2d2ed18ff7208d73d169eae157e043e821e5c0",
+            "exactQuote": "2. **觸發氣穴風險警示**：點擊「高流速氣穴警示 ($v_1 = 4.5\\,\\text{m/s}$)」或將入口流速滑桿向右拉高，觀察理想單相模型外推之 $P_2$（$-1.9\\,\\text{kPa}$，非實壓）跌破 $2.3\\,\\text{kPa}$ 絕對蒸氣壓警示線，介面即時標示「氣穴風險警示（單相外推，非實壓）」。",
+            "charStart": 3906,
+            "charEnd": 4068,
+            "contentHash": "2215fc4bc5cf628a1ab4d1c74c206f646a5221d63f23461920ebb4924d6d690a",
             "contextNote": "三、動手驗證：調整喉部直徑比與入口流速 · 第 2 段"
           },
           {
@@ -10568,8 +10569,8 @@
             "sectionTitle": "三、動手驗證：調整喉部直徑比與入口流速",
             "paragraphIndex": 1,
             "exactQuote": "3. **驗證等徑直管**：將直徑比 $D_2/D_1$ 拉回 `1.00`，確認無收縮時 $v_2 = v_1$、理想壓降 $\\Delta P = 0.0\\,\\text{kPa}$。",
-            "charStart": 3637,
-            "charEnd": 3729,
+            "charStart": 4069,
+            "charEnd": 4161,
             "contentHash": "f133784842397c6cadbe50118b283ea315db921d2d42a31d2667f31c32ca9e54",
             "contextNote": "三、動手驗證：調整喉部直徑比與入口流速 · 第 2 段"
           }
@@ -10592,8 +10593,8 @@
             "sectionTitle": "四、理想模型的適用邊界",
             "paragraphIndex": 0,
             "exactQuote": "在真實工程管路中，白努利方程須搭配以下修正：\n- **黏滯水頭損失**：真實流體在管壁存在邊界層摩擦與擴散段流動分離，會造成不可逆機械能損耗（達西－威斯巴赫摩擦損失），使下游無法 $100\\%$ 恢復至 $P_1$。",
-            "charStart": 4105,
-            "charEnd": 4213,
+            "charStart": 4575,
+            "charEnd": 4683,
             "contentHash": "5406e3b5f7e3516d59c7067031b75720c0db47e7763ba74c80e7d16195250b72",
             "contextNote": "四、理想模型的適用邊界 · 第 1 段"
           },
@@ -10604,8 +10605,8 @@
             "sectionTitle": "四、理想模型的適用邊界",
             "paragraphIndex": 0,
             "exactQuote": "- **可壓縮性邊界**：對氣體流場而言，當馬赫數 $\\mathrm{Ma} > 0.3$ 時密度變化不可忽略，須改用可壓縮等熵流方程，不可直接套用不可壓縮白努利公式。",
-            "charStart": 4214,
-            "charEnd": 4298,
+            "charStart": 4684,
+            "charEnd": 4768,
             "contentHash": "07495af7659879dad50d1efc83ab19e536316a388c541c82026f3c7d226c4d4c",
             "contextNote": "四、理想模型的適用邊界 · 第 1 段"
           }
@@ -10614,8 +10615,8 @@
         "interactiveComponentId": null
       }
     ],
-    "totalWordCount": 2377,
-    "lastIndexedAt": "2026-12-09T01:04:38.276Z"
+    "totalWordCount": 2609,
+    "lastIndexedAt": "2026-12-09T09:46:47.085Z"
   },
   {
     "id": "art-biomolecular-condensates",
@@ -11417,7 +11418,7 @@
       }
     ],
     "totalWordCount": 5300,
-    "lastIndexedAt": "2026-12-09T01:04:38.284Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.087Z"
   },
   {
     "id": "art-biomolecular-diffusion-af3",
@@ -11890,7 +11891,7 @@
       }
     ],
     "totalWordCount": 3276,
-    "lastIndexedAt": "2026-12-09T01:04:38.288Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.090Z"
   },
   {
     "id": "art-bismuth-sulfide-photovoltaics",
@@ -12522,7 +12523,7 @@
       }
     ],
     "totalWordCount": 2919,
-    "lastIndexedAt": "2026-12-09T01:04:38.292Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.093Z"
   },
   {
     "id": "art-blackbody-planck-quantum",
@@ -13243,7 +13244,7 @@
       }
     ],
     "totalWordCount": 5352,
-    "lastIndexedAt": "2026-12-09T01:04:38.297Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.095Z"
   },
   {
     "id": "art-boson-sampling-quantum",
@@ -13959,7 +13960,7 @@
       }
     ],
     "totalWordCount": 3703,
-    "lastIndexedAt": "2026-12-09T01:04:38.302Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.097Z"
   },
   {
     "id": "art-brachistochrone-variational",
@@ -14710,7 +14711,7 @@
       }
     ],
     "totalWordCount": 4608,
-    "lastIndexedAt": "2026-12-09T01:04:38.305Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.099Z"
   },
   {
     "id": "art-bragg-diffraction-xray",
@@ -15154,7 +15155,7 @@
       }
     ],
     "totalWordCount": 3085,
-    "lastIndexedAt": "2026-12-09T01:04:38.311Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.101Z"
   },
   {
     "id": "art-brewster-angle-fresnel",
@@ -15549,7 +15550,7 @@
       }
     ],
     "totalWordCount": 2882,
-    "lastIndexedAt": "2026-12-09T01:04:38.315Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.105Z"
   },
   {
     "id": "art-bridge-rna-is110",
@@ -16411,7 +16412,7 @@
       }
     ],
     "totalWordCount": 6060,
-    "lastIndexedAt": "2026-12-09T01:04:38.319Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.108Z"
   },
   {
     "id": "art-brownian-ratchet-motors",
@@ -17116,7 +17117,7 @@
       }
     ],
     "totalWordCount": 3332,
-    "lastIndexedAt": "2026-12-09T01:04:38.330Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.114Z"
   },
   {
     "id": "art-car-t-immunology",
@@ -17692,7 +17693,7 @@
       }
     ],
     "totalWordCount": 3087,
-    "lastIndexedAt": "2026-12-09T01:04:38.335Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.116Z"
   },
   {
     "id": "art-casimir-vacuum-force",
@@ -18265,7 +18266,7 @@
       }
     ],
     "totalWordCount": 3944,
-    "lastIndexedAt": "2026-12-09T01:04:38.338Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.118Z"
   },
   {
     "id": "art-cellular-automata-universality",
@@ -18905,7 +18906,7 @@
       }
     ],
     "totalWordCount": 4616,
-    "lastIndexedAt": "2026-12-09T01:04:38.346Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.120Z"
   },
   {
     "id": "art-central-limit-theorem-galton",
@@ -19332,7 +19333,7 @@
       }
     ],
     "totalWordCount": 2968,
-    "lastIndexedAt": "2026-12-09T01:04:38.350Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.122Z"
   },
   {
     "id": "art-chandrasekhar-limit",
@@ -20052,7 +20053,7 @@
       }
     ],
     "totalWordCount": 3556,
-    "lastIndexedAt": "2026-12-09T01:04:38.353Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.123Z"
   },
   {
     "id": "art-chaos-double-pendulum",
@@ -20575,7 +20576,7 @@
       }
     ],
     "totalWordCount": 2065,
-    "lastIndexedAt": "2026-12-09T01:04:38.355Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.124Z"
   },
   {
     "id": "art-cherenkov-radiation",
@@ -21256,7 +21257,7 @@
       }
     ],
     "totalWordCount": 4353,
-    "lastIndexedAt": "2026-12-09T01:04:38.358Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.128Z"
   },
   {
     "id": "art-chladni-vibrating-plate-modes",
@@ -21654,7 +21655,7 @@
       }
     ],
     "totalWordCount": 3252,
-    "lastIndexedAt": "2026-12-09T01:04:38.361Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.130Z"
   },
   {
     "id": "art-circadian-feedback-oscillator",
@@ -22189,7 +22190,7 @@
       }
     ],
     "totalWordCount": 3671,
-    "lastIndexedAt": "2026-12-09T01:04:38.369Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.131Z"
   },
   {
     "id": "art-clausius-clapeyron-phase-boiling",
@@ -22600,7 +22601,7 @@
       }
     ],
     "totalWordCount": 3841,
-    "lastIndexedAt": "2026-12-09T01:04:38.372Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.133Z"
   },
   {
     "id": "art-compressed-sensing-l1",
@@ -23527,7 +23528,7 @@
       }
     ],
     "totalWordCount": 6694,
-    "lastIndexedAt": "2026-12-09T01:04:38.383Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.134Z"
   },
   {
     "id": "art-coriolis-geostrophic",
@@ -24200,7 +24201,7 @@
       }
     ],
     "totalWordCount": 3371,
-    "lastIndexedAt": "2026-12-09T01:04:38.389Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.139Z"
   },
   {
     "id": "art-crispr-prime-editing",
@@ -25310,7 +25311,7 @@
       }
     ],
     "totalWordCount": 5882,
-    "lastIndexedAt": "2026-12-09T01:04:38.392Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.141Z"
   },
   {
     "id": "art-desi-bao-dark-energy",
@@ -25932,7 +25933,7 @@
       }
     ],
     "totalWordCount": 4769,
-    "lastIndexedAt": "2026-12-09T01:04:38.403Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.144Z"
   },
   {
     "id": "art-donnan-osmosis",
@@ -26588,7 +26589,7 @@
       }
     ],
     "totalWordCount": 4846,
-    "lastIndexedAt": "2026-12-09T01:04:38.406Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.148Z"
   },
   {
     "id": "art-drosophila-connectome-flywire",
@@ -27232,7 +27233,7 @@
       }
     ],
     "totalWordCount": 4740,
-    "lastIndexedAt": "2026-12-09T01:04:38.409Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.151Z"
   },
   {
     "id": "art-earth-inner-core-backtracking",
@@ -28104,7 +28105,7 @@
       }
     ],
     "totalWordCount": 6116,
-    "lastIndexedAt": "2026-12-09T01:04:38.415Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.153Z"
   },
   {
     "id": "art-entorhinal-grid-cells",
@@ -28612,7 +28613,7 @@
       }
     ],
     "totalWordCount": 2970,
-    "lastIndexedAt": "2026-12-09T01:04:38.420Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.156Z"
   },
   {
     "id": "art-eht-polarization-magnetic-fields",
@@ -29411,7 +29412,7 @@
       }
     ],
     "totalWordCount": 4301,
-    "lastIndexedAt": "2026-12-09T01:04:38.425Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.158Z"
   },
   {
     "id": "art-faraday-parametric-waves",
@@ -30101,7 +30102,7 @@
       }
     ],
     "totalWordCount": 4638,
-    "lastIndexedAt": "2026-12-09T01:04:38.436Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.160Z"
   },
   {
     "id": "art-feynman-path-integral",
@@ -30699,7 +30700,7 @@
       }
     ],
     "totalWordCount": 4351,
-    "lastIndexedAt": "2026-12-09T01:04:38.440Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.164Z"
   },
   {
     "id": "art-fput-recurrence",
@@ -31300,7 +31301,7 @@
       }
     ],
     "totalWordCount": 4128,
-    "lastIndexedAt": "2026-12-09T01:04:38.446Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.166Z"
   },
   {
     "id": "art-gencast-diffusion-weather",
@@ -31960,7 +31961,7 @@
       }
     ],
     "totalWordCount": 5405,
-    "lastIndexedAt": "2026-12-09T01:04:38.450Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.168Z"
   },
   {
     "id": "art-gibbs-fourier-overshoot",
@@ -32635,7 +32636,7 @@
       }
     ],
     "totalWordCount": 4390,
-    "lastIndexedAt": "2026-12-09T01:04:38.455Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.173Z"
   },
   {
     "id": "art-glymphatic-sleep-waves",
@@ -33266,7 +33267,7 @@
       }
     ],
     "totalWordCount": 4765,
-    "lastIndexedAt": "2026-12-09T01:04:38.461Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.175Z"
   },
   {
     "id": "art-gravitational-waves-kerr",
@@ -33879,7 +33880,7 @@
       }
     ],
     "totalWordCount": 3547,
-    "lastIndexedAt": "2026-12-09T01:04:38.468Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.180Z"
   },
   {
     "id": "art-gw230529-mass-gap",
@@ -34591,7 +34592,7 @@
       }
     ],
     "totalWordCount": 5188,
-    "lastIndexedAt": "2026-12-09T01:04:38.472Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.183Z"
   },
   {
     "id": "art-hardy-weinberg-equilibrium",
@@ -34959,7 +34960,7 @@
       }
     ],
     "totalWordCount": 2344,
-    "lastIndexedAt": "2026-12-09T01:04:38.481Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.185Z"
   },
   {
     "id": "art-hawk-dove-ess",
@@ -35960,7 +35961,7 @@
       }
     ],
     "totalWordCount": 2689,
-    "lastIndexedAt": "2026-12-09T01:04:38.484Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.187Z"
   },
   {
     "id": "art-hofstadter-butterfly",
@@ -36635,7 +36636,7 @@
       }
     ],
     "totalWordCount": 4279,
-    "lastIndexedAt": "2026-12-09T01:04:38.488Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.189Z"
   },
   {
     "id": "art-hohmann-transfer-orbit",
@@ -36970,7 +36971,7 @@
       }
     ],
     "totalWordCount": 2963,
-    "lastIndexedAt": "2026-12-09T01:04:38.493Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.191Z"
   },
   {
     "id": "art-insect-flight-lev",
@@ -38070,7 +38071,7 @@
       }
     ],
     "totalWordCount": 6968,
-    "lastIndexedAt": "2026-12-09T01:04:38.497Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.193Z"
   },
   {
     "id": "art-ising-2d-criticality",
@@ -38754,7 +38755,7 @@
       }
     ],
     "totalWordCount": 4728,
-    "lastIndexedAt": "2026-12-09T01:04:38.503Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.200Z"
   },
   {
     "id": "art-jwst-cosmos-web-lensing",
@@ -39406,7 +39407,7 @@
       }
     ],
     "totalWordCount": 3591,
-    "lastIndexedAt": "2026-12-09T01:04:38.507Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.202Z"
   },
   {
     "id": "art-jwst-jades-gs-z14",
@@ -40075,7 +40076,7 @@
       }
     ],
     "totalWordCount": 5781,
-    "lastIndexedAt": "2026-12-09T01:04:38.513Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.206Z"
   },
   {
     "id": "art-karman-vortex-street",
@@ -40704,7 +40705,7 @@
       }
     ],
     "totalWordCount": 4293,
-    "lastIndexedAt": "2026-12-09T01:04:38.544Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.209Z"
   },
   {
     "id": "art-katrin-neutrino-mass",
@@ -41373,7 +41374,7 @@
       }
     ],
     "totalWordCount": 4910,
-    "lastIndexedAt": "2026-12-09T01:04:38.548Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.211Z"
   },
   {
     "id": "art-kdv-soliton",
@@ -42030,7 +42031,7 @@
       }
     ],
     "totalWordCount": 4300,
-    "lastIndexedAt": "2026-12-09T01:04:38.552Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.215Z"
   },
   {
     "id": "art-kimura-neutral-evolution",
@@ -42896,7 +42897,7 @@
       }
     ],
     "totalWordCount": 4314,
-    "lastIndexedAt": "2026-12-09T01:04:38.556Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.217Z"
   },
   {
     "id": "art-kpz-surface-growth",
@@ -43668,7 +43669,7 @@
       }
     ],
     "totalWordCount": 5510,
-    "lastIndexedAt": "2026-12-09T01:04:38.560Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.219Z"
   },
   {
     "id": "art-kuramoto-synchronization",
@@ -44391,7 +44392,7 @@
       }
     ],
     "totalWordCount": 4597,
-    "lastIndexedAt": "2026-12-09T01:04:38.567Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.221Z"
   },
   {
     "id": "art-lagrange-points-cr3bp",
@@ -45353,7 +45354,7 @@
       }
     ],
     "totalWordCount": 6839,
-    "lastIndexedAt": "2026-12-09T01:04:38.572Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.223Z"
   },
   {
     "id": "art-laser-doppler-cooling",
@@ -46008,7 +46009,7 @@
       }
     ],
     "totalWordCount": 4289,
-    "lastIndexedAt": "2026-12-09T01:04:38.584Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.225Z"
   },
   {
     "id": "art-levinthal-paradox-funnel",
@@ -46819,7 +46820,7 @@
       }
     ],
     "totalWordCount": 3540,
-    "lastIndexedAt": "2026-12-09T01:04:38.587Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.227Z"
   },
   {
     "id": "art-lotka-volterra-cycles",
@@ -47930,7 +47931,7 @@
       }
     ],
     "totalWordCount": 7093,
-    "lastIndexedAt": "2026-12-09T01:04:38.593Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.233Z"
   },
   {
     "id": "art-magic-angle-graphene",
@@ -48786,7 +48787,7 @@
       }
     ],
     "totalWordCount": 4149,
-    "lastIndexedAt": "2026-12-09T01:04:38.598Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.236Z"
   },
   {
     "id": "art-magnetic-reconnection",
@@ -49405,7 +49406,7 @@
       }
     ],
     "totalWordCount": 4044,
-    "lastIndexedAt": "2026-12-09T01:04:38.605Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.240Z"
   },
   {
     "id": "art-marangoni-tears-of-wine",
@@ -49945,7 +49946,7 @@
       }
     ],
     "totalWordCount": 4374,
-    "lastIndexedAt": "2026-12-09T01:04:38.608Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.242Z"
   },
   {
     "id": "art-marcus-inverted-region",
@@ -51226,7 +51227,7 @@
       }
     ],
     "totalWordCount": 10066,
-    "lastIndexedAt": "2026-12-09T01:04:38.612Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.245Z"
   },
   {
     "id": "art-maxwells-demon-entropy",
@@ -51862,7 +51863,7 @@
       }
     ],
     "totalWordCount": 2262,
-    "lastIndexedAt": "2026-12-09T01:04:38.620Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.250Z"
   },
   {
     "id": "art-mcmc-metropolis-hastings",
@@ -52514,7 +52515,7 @@
       }
     ],
     "totalWordCount": 4778,
-    "lastIndexedAt": "2026-12-09T01:04:38.624Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.251Z"
   },
   {
     "id": "art-cof-carbon-capture",
@@ -53178,7 +53179,7 @@
       }
     ],
     "totalWordCount": 4885,
-    "lastIndexedAt": "2026-12-09T01:04:38.634Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.254Z"
   },
   {
     "id": "art-michaelis-menten-hill",
@@ -53874,7 +53875,7 @@
       }
     ],
     "totalWordCount": 5522,
-    "lastIndexedAt": "2026-12-09T01:04:38.637Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.257Z"
   },
   {
     "id": "art-microrna-threshold-dynamics",
@@ -54492,7 +54493,7 @@
       }
     ],
     "totalWordCount": 4553,
-    "lastIndexedAt": "2026-12-09T01:04:38.640Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.259Z"
   },
   {
     "id": "art-milankovitch-ice-age-pacemaker",
@@ -54917,7 +54918,7 @@
       }
     ],
     "totalWordCount": 3202,
-    "lastIndexedAt": "2026-12-09T01:04:38.644Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.261Z"
   },
   {
     "id": "art-muon-g-2-discrepancy",
@@ -56146,7 +56147,7 @@
       }
     ],
     "totalWordCount": 8188,
-    "lastIndexedAt": "2026-12-09T01:04:38.649Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.263Z"
   },
   {
     "id": "art-muon-time-dilation-relativity",
@@ -56580,7 +56581,7 @@
       }
     ],
     "totalWordCount": 3156,
-    "lastIndexedAt": "2026-12-09T01:04:38.662Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.291Z"
   },
   {
     "id": "art-nernst-ghk-resting-potential",
@@ -56988,7 +56989,7 @@
       }
     ],
     "totalWordCount": 3820,
-    "lastIndexedAt": "2026-12-09T01:04:38.666Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.292Z"
   },
   {
     "id": "art-neutral-atom-logical-qubits",
@@ -57558,7 +57559,7 @@
       }
     ],
     "totalWordCount": 3921,
-    "lastIndexedAt": "2026-12-09T01:04:38.669Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.294Z"
   },
   {
     "id": "art-nif-inertial-ignition",
@@ -58276,7 +58277,7 @@
       }
     ],
     "totalWordCount": 5091,
-    "lastIndexedAt": "2026-12-09T01:04:38.673Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.296Z"
   },
   {
     "id": "art-optical-tweezers-dna",
@@ -58812,7 +58813,7 @@
       }
     ],
     "totalWordCount": 3839,
-    "lastIndexedAt": "2026-12-09T01:04:38.684Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.299Z"
   },
   {
     "id": "art-orbital-resonance-tidal-heating",
@@ -59463,7 +59464,7 @@
       }
     ],
     "totalWordCount": 4020,
-    "lastIndexedAt": "2026-12-09T01:04:38.688Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.301Z"
   },
   {
     "id": "art-parker-alfven-surface",
@@ -60074,7 +60075,7 @@
       }
     ],
     "totalWordCount": 4070,
-    "lastIndexedAt": "2026-12-09T01:04:38.691Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.303Z"
   },
   {
     "id": "art-percolation-phase-transition",
@@ -61215,7 +61216,7 @@
       }
     ],
     "totalWordCount": 5617,
-    "lastIndexedAt": "2026-12-09T01:04:38.697Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.307Z"
   },
   {
     "id": "art-photoelectric-einstein-photon",
@@ -61227,9 +61228,9 @@
     "narrativeStyle": "quantum_threshold_experiment",
     "format": "depth",
     "formatBadgeText": "量子物理與光電科學",
-    "title": "為何紅光再強也打不出電子，微弱紫光卻能瞬間擊出？光電效應與愛因斯坦光量子",
-    "subtitle": "從 Albert Einstein（1905）光量子假說與 Robert Millikan（1916）十年真空精密實驗出發，推導 K_max = hc/λ − φ 與普適斜率 h/e",
-    "summary": "依據十九世紀古典電磁波理論，光的能量連續分佈在波前上，只要把紅光強度調得夠亮、照得夠久，金屬裡的電子終究會吸滿能量跳出來；但實驗結果卻徹底打臉古典預測：低於金屬截止頻率 ν₀ 的紅光無論多強都打不出半顆電子，而高於 ν₀ 的微弱紫光一照就瞬間產生光電流。1905 年 Albert Einstein 在《Annalen der Physik》提出光量子假說，寫下光電方程 K_max = hν − φ；1916 年原本懷疑此說的 Robert A. Millikan 在《Physical Review》以超高真空實驗精確驗證該直線關係並直接測出普朗克常數 h。本文以鈉（φ = 2.28 eV，截止波長 543.8 nm）與銅（φ = 4.70 eV）為例，解析單光子一對一能量交接的量子門檻。",
+    "title": "常規單光子條件下，為何紅光再強也打不出電子？光電效應與愛因斯坦光量子",
+    "subtitle": "從 Albert Einstein（1905）光量子假說與 Robert Millikan（1916）十年真空精密實驗出發，推導 K_max = hc/λ − φ 與普適斜率（對 ν 為 h、對 hν 為 1）",
+    "summary": "在常規光強的單光子線性條件下，十九世紀古典電磁波理論預測只要把紅光調得夠亮、照得夠久，金屬電子終究會吸滿能量跳出來；但實驗顯示低於金屬截止頻率 ν₀ 的紅光無論多強都無法引發光電發射，而高於 ν₀ 的微弱紫光一照即產生光電流。1905 年 Albert Einstein 在《Annalen der Physik》提出光量子假說，寫下光電方程 K_max = hν − φ；1916 年 Robert A. Millikan 在《Physical Review》以超高真空實驗精確驗證 V₀ 對頻率 ν 的直線斜率 h/e 並直接測出普朗克常數 h。本文以鈉（φ = 2.28 eV，截止波長 543.8 nm）與銅（φ = 4.70 eV）為例，解析單光子一對一能量交接的量子門檻。",
     "topicIds": [
       "topic-quantum-matter",
       "topic-optics-photonics"
@@ -61263,10 +61264,11 @@
       {
         "id": "ref-millikan-1916",
         "citation": "Millikan, R. A. (1916). \"A Direct Photoelectric Determination of Planck's 'h'.\" Physical Review, 7(3), 355–388.",
-        "doi": "10.1103/PhysRev.7.355"
+        "doi": "10.1103/PhysRev.7.355",
+        "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.7.355"
       }
     ],
-    "contentHash": "42da43b909dbf2809353b55079840ff4f8504733c7e1163c24de31a78e82dce4",
+    "contentHash": "d35c6198b4599985f4ea0272aaf8e736a59d31ed5af434d068fcebebe96cc27b",
     "sections": [
       {
         "id": "sec-1-464dd0",
@@ -61459,62 +61461,74 @@
         "interactiveComponentId": null
       },
       {
-        "id": "sec-3-8a4d4a",
-        "title": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(\\nu)$ 直線",
+        "id": "sec-3-d9e0f5",
+        "title": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(h\\nu)$ 直線",
         "level": 2,
         "paragraphs": [
-          "下方模擬器以精確愛因斯坦單光子光電方程（$hc = 1239.84\\,\\text{eV}\\cdot\\text{nm}$）繪製 $K_{\\max}$ 對頻率 $\\nu$ 之直線（預設「鈉 Na，$\\phi = 2.28\\,\\text{eV}$」、波長 $\\lambda = 400\\,\\text{nm}$）：",
-          "1. **驗證紫光擊出電子**：在預設鈉金屬、$\\lambda = 400\\,\\text{nm}$ 下，確認單光子能量 `3.10 eV`、最大動能 `0.82 eV`（遏止電位 `0.82 V`），相對光電流隨光強線性增加。\n2. **測試紅光截止門檻**：點擊「600 nm 橘紅光（低於門檻）」或向右拖動波長滑桿超過 `543.8 nm`，觀察單光子能量跌至 `2.07 eV`、$K_{\\max}$ 與光電流同步歸零，此時調高光強滑桿亦無法產生任何光電流。\n3. **切換高功函數金屬**：點擊「銅 Cu ($\\phi = 4.70\\,\\text{eV}$, $250\\,\\text{nm}$ 紫外)」，觀察直線向右平移（截止波長縮至 `263.8 nm`），但直線斜率 $h$ 始終不變。",
+          "下方模擬器以精確愛因斯坦單光子光電方程（$hc = 1239.84\\,\\text{eV}\\cdot\\text{nm}$）繪製最大動能 $K_{\\max}$ 對單光子能量 $h\\nu$ 之直線（預設「鈉 Na，$\\phi = 2.28\\,\\text{eV}$」、波長 $\\lambda = 400\\,\\text{nm}$）。請注意座標軸斜率的對應關係：**當橫軸為光子能量 $h\\nu$ 時，$K_{\\max} = h\\nu - \\phi$ 的直線斜率恆為 $1$**；若將橫軸改以頻率 $\\nu$ 表示，斜率才是普朗克常數 $h$（對應 $V_0$ 對 $\\nu$ 的斜率為 $h/e$）。",
+          "1. **驗證紫光擊出電子**：在預設鈉金屬、$\\lambda = 400\\,\\text{nm}$ 下，確認單光子能量 `3.10 eV`、最大動能 `0.82 eV`（遏止電位 `0.82 V`），相對光電流隨光強線性增加。\n2. **測試紅光截止門檻**：點擊「600 nm 橘紅光（低於門檻）」或向右拖動波長滑桿超過 `543.8 nm`，觀察單光子能量跌至 `2.07 eV`：此時無光電子發射，**光電流為 `0%`**，而最大動能 $K_{\\max}$ 與遏止電位 $V_0$ 皆標示為「未發射（不適用）」，調高光強滑桿亦無法產生任何光電流。\n3. **切換高功函數金屬**：點擊「銅 Cu ($\\phi = 4.70\\,\\text{eV}$, $250\\,\\text{nm}$ 紫外)」，觀察直線向右平移（截止波長縮至 `263.8 nm`），但 $K_{\\max}$ 對 $h\\nu$ 的直線斜率始終維持為 `1`（對頻率 $\\nu$ 之斜率恆為 $h$）。",
           "<InteractiveExperiment id=\"PhotoelectricEffectSimulator\" />"
         ],
         "sentences": [
           {
-            "sentenceId": "sent-149f6a52",
+            "sentenceId": "sent-0c75ae72",
             "articleId": "art-photoelectric-einstein-photon",
-            "sectionId": "sec-3-8a4d4a",
-            "sectionTitle": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(\\nu)$ 直線",
+            "sectionId": "sec-3-d9e0f5",
+            "sectionTitle": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(h\\nu)$ 直線",
             "paragraphIndex": 0,
-            "exactQuote": "下方模擬器以精確愛因斯坦單光子光電方程（$hc = 1239.84\\,\\text{eV}\\cdot\\text{nm}$）繪製 $K_{\\max}$ 對頻率 $\\nu$ 之直線（預設「鈉 Na，$\\phi = 2.28\\,\\text{eV}$」、波長 $\\lambda = 400\\,\\text{nm}$）：",
+            "exactQuote": "下方模擬器以精確愛因斯坦單光子光電方程（$hc = 1239.84\\,\\text{eV}\\cdot\\text{nm}$）繪製最大動能 $K_{\\max}$ 對單光子能量 $h\\nu$ 之直線（預設「鈉 Na，$\\phi = 2.28\\,\\text{eV}$」、波長 $\\lambda = 400\\,\\text{nm}$）。",
             "charStart": 3356,
-            "charEnd": 3509,
-            "contentHash": "149f6a521308355b2c1fb8b4adf2c8a6fbbe64fa97a0227cc812e2d61834aeab",
-            "contextNote": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(\\nu)$ 直線 · 第 1 段"
+            "charEnd": 3517,
+            "contentHash": "0c75ae7281526ed62900346e4477401127520d0ec8141eeec1fe5031938a6fb3",
+            "contextNote": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(h\\nu)$ 直線 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-13b6adbb",
+            "articleId": "art-photoelectric-einstein-photon",
+            "sectionId": "sec-3-d9e0f5",
+            "sectionTitle": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(h\\nu)$ 直線",
+            "paragraphIndex": 0,
+            "exactQuote": "請注意座標軸斜率的對應關係：**當橫軸為光子能量 $h\\nu$ 時，$K_{\\max} = h\\nu - \\phi$ 的直線斜率恆為 $1$**；若將橫軸改以頻率 $\\nu$ 表示，斜率才是普朗克常數 $h$（對應 $V_0$ 對 $\\nu$ 的斜率為 $h/e$）。",
+            "charStart": 3518,
+            "charEnd": 3652,
+            "contentHash": "13b6adbb1e151bd4ac86b19ab503bf090ef321102c6761e4867805f009db3855",
+            "contextNote": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(h\\nu)$ 直線 · 第 1 段"
           },
           {
             "sentenceId": "sent-dfe52e98",
             "articleId": "art-photoelectric-einstein-photon",
-            "sectionId": "sec-3-8a4d4a",
-            "sectionTitle": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(\\nu)$ 直線",
+            "sectionId": "sec-3-d9e0f5",
+            "sectionTitle": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(h\\nu)$ 直線",
             "paragraphIndex": 1,
             "exactQuote": "1. **驗證紫光擊出電子**：在預設鈉金屬、$\\lambda = 400\\,\\text{nm}$ 下，確認單光子能量 `3.10 eV`、最大動能 `0.82 eV`（遏止電位 `0.82 V`），相對光電流隨光強線性增加。",
-            "charStart": 3665,
-            "charEnd": 3778,
+            "charStart": 3950,
+            "charEnd": 4063,
             "contentHash": "dfe52e98d9330766d50d38d2dae46bfb962aa08ccade2bf258f16a13587c9439",
-            "contextNote": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(\\nu)$ 直線 · 第 2 段"
+            "contextNote": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(h\\nu)$ 直線 · 第 2 段"
           },
           {
-            "sentenceId": "sent-d88f2950",
+            "sentenceId": "sent-3d5b7f55",
             "articleId": "art-photoelectric-einstein-photon",
-            "sectionId": "sec-3-8a4d4a",
-            "sectionTitle": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(\\nu)$ 直線",
+            "sectionId": "sec-3-d9e0f5",
+            "sectionTitle": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(h\\nu)$ 直線",
             "paragraphIndex": 1,
-            "exactQuote": "2. **測試紅光截止門檻**：點擊「600 nm 橘紅光（低於門檻）」或向右拖動波長滑桿超過 `543.8 nm`，觀察單光子能量跌至 `2.07 eV`、$K_{\\max}$ 與光電流同步歸零，此時調高光強滑桿亦無法產生任何光電流。",
-            "charStart": 3779,
-            "charEnd": 3897,
-            "contentHash": "d88f2950d97034e5639c4c9860cb902f6c2a4868103398781345abb16f5b594c",
-            "contextNote": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(\\nu)$ 直線 · 第 2 段"
+            "exactQuote": "2. **測試紅光截止門檻**：點擊「600 nm 橘紅光（低於門檻）」或向右拖動波長滑桿超過 `543.8 nm`，觀察單光子能量跌至 `2.07 eV`：此時無光電子發射，**光電流為 `0%`**，而最大動能 $K_{\\max}$ 與遏止電位 $V_0$ 皆標示為「未發射（不適用）」，調高光強滑桿亦無法產生任何光電流。",
+            "charStart": 4064,
+            "charEnd": 4227,
+            "contentHash": "3d5b7f5562102c38ef6b0f05e899297de405c00882a655cb990fc3441e25986e",
+            "contextNote": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(h\\nu)$ 直線 · 第 2 段"
           },
           {
-            "sentenceId": "sent-ec98c989",
+            "sentenceId": "sent-d729c0d9",
             "articleId": "art-photoelectric-einstein-photon",
-            "sectionId": "sec-3-8a4d4a",
-            "sectionTitle": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(\\nu)$ 直線",
+            "sectionId": "sec-3-d9e0f5",
+            "sectionTitle": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(h\\nu)$ 直線",
             "paragraphIndex": 1,
-            "exactQuote": "3. **切換高功函數金屬**：點擊「銅 Cu ($\\phi = 4.70\\,\\text{eV}$, $250\\,\\text{nm}$ 紫外)」，觀察直線向右平移（截止波長縮至 `263.8 nm`），但直線斜率 $h$ 始終不變。",
-            "charStart": 3898,
-            "charEnd": 4014,
-            "contentHash": "ec98c9893b556069a24603576957ff3306f14298ccb7a6475fe4687a62ffa72a",
-            "contextNote": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(\\nu)$ 直線 · 第 2 段"
+            "exactQuote": "3. **切換高功函數金屬**：點擊「銅 Cu ($\\phi = 4.70\\,\\text{eV}$, $250\\,\\text{nm}$ 紫外)」，觀察直線向右平移（截止波長縮至 `263.8 nm`），但 $K_{\\max}$ 對 $h\\nu$ 的直線斜率始終維持為 `1`（對頻率 $\\nu$ 之斜率恆為 $h$）。",
+            "charStart": 4228,
+            "charEnd": 4387,
+            "contentHash": "d729c0d973282a5ac63cb327dfad1d215b2da3b5409da028c4f0c3fb509a65ee",
+            "contextNote": "三、動手驗證：金屬功函數、波長門檻與 $K_{\\max}(h\\nu)$ 直線 · 第 2 段"
           }
         ],
         "formulas": [],
@@ -61535,8 +61549,8 @@
             "sectionTitle": "四、單光子線性模型的適用邊界",
             "paragraphIndex": 0,
             "exactQuote": "愛因斯坦光電方程描述的是常規光強下的**單光子線性光電發射**，實際材料與極端光場中須留意兩項邊界：\n- **表面氧化與晶面差異**：真實金屬功函數對表面清潔度與晶面取向極為敏感（數十分之一電子伏特差異），這正是密立根當年必須在真空中現刮新鮮金屬表面的原因。",
-            "charStart": 4366,
-            "charEnd": 4495,
+            "charStart": 4827,
+            "charEnd": 4956,
             "contentHash": "5d378de58de024b6d1c072304ebcea905d102901c8373a9febd071614454f041",
             "contextNote": "四、單光子線性模型的適用邊界 · 第 1 段"
           },
@@ -61547,8 +61561,8 @@
             "sectionTitle": "四、單光子線性模型的適用邊界",
             "paragraphIndex": 0,
             "exactQuote": "- **超強飛秒雷射多光子游離**：在現代超強脈衝雷射（高光子通量密度）照射下，單一電子可於極短時間內同時吸收兩顆以上低頻光子而發生**多光子光電效應（Multiphoton Photoemission）**，突破常規線性單光子截止波長限制。",
-            "charStart": 4496,
-            "charEnd": 4617,
+            "charStart": 4957,
+            "charEnd": 5078,
             "contentHash": "41a1caf1c2247c9c692baf91822dc2346427027a8a7d0a0bbe93a23a837c8ea7",
             "contextNote": "四、單光子線性模型的適用邊界 · 第 1 段"
           }
@@ -61557,8 +61571,8 @@
         "interactiveComponentId": null
       }
     ],
-    "totalWordCount": 2501,
-    "lastIndexedAt": "2026-12-09T01:04:38.704Z"
+    "totalWordCount": 2706,
+    "lastIndexedAt": "2026-12-09T09:46:47.310Z"
   },
   {
     "id": "art-pta-gravitational-waves",
@@ -62311,7 +62325,7 @@
       }
     ],
     "totalWordCount": 5713,
-    "lastIndexedAt": "2026-12-09T01:04:38.706Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.312Z"
   },
   {
     "id": "art-purcell-scallop-stokes",
@@ -63140,7 +63154,7 @@
       }
     ],
     "totalWordCount": 5748,
-    "lastIndexedAt": "2026-12-09T01:04:38.711Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.316Z"
   },
   {
     "id": "art-quantum-surface-code",
@@ -63782,7 +63796,7 @@
       }
     ],
     "totalWordCount": 3633,
-    "lastIndexedAt": "2026-12-09T01:04:38.719Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.318Z"
   },
   {
     "id": "art-quantum-hall-anyons",
@@ -64655,7 +64669,7 @@
       }
     ],
     "totalWordCount": 4789,
-    "lastIndexedAt": "2026-12-09T01:04:38.724Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.320Z"
   },
   {
     "id": "art-quantum-mpemba-effect",
@@ -65396,7 +65410,7 @@
       }
     ],
     "totalWordCount": 5733,
-    "lastIndexedAt": "2026-12-09T01:04:38.734Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.323Z"
   },
   {
     "id": "art-quantum-tunneling-stm",
@@ -66224,7 +66238,7 @@
       }
     ],
     "totalWordCount": 4935,
-    "lastIndexedAt": "2026-12-09T01:04:38.739Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.326Z"
   },
   {
     "id": "art-quasicrystals-aperiodic",
@@ -67279,7 +67293,7 @@
       }
     ],
     "totalWordCount": 7567,
-    "lastIndexedAt": "2026-12-09T01:04:38.745Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.329Z"
   },
   {
     "id": "art-radiocarbon-dating-libby",
@@ -67330,7 +67344,7 @@
         "doi": "10.1017/RDC.2020.41"
       }
     ],
-    "contentHash": "8cc6bb420c7cd2a2e37ab6f2ca469a9282f88bf0352e92663cc38d765f657bc6",
+    "contentHash": "627a4f37de57b040bacfbe02d08b71d583d50de9ead4360ddf096ebd520dbf88",
     "sections": [
       {
         "id": "sec-1-482a43",
@@ -67431,8 +67445,8 @@
         "level": 2,
         "paragraphs": [
           "閱讀考古報告時常會遇到一個有趣的歷史慣例：物理學界後來精測出 $^{14}\\text{C}$ 更準確的**劍橋半衰期（Cambridge Half-Life）為 $5{,}730 \\pm 40\\,\\text{年}$**，但國際放射性碳實驗室在報導「傳統放射性碳年代（Conventional Radiocarbon Age, BP，以西元 1950 年為零點）」時，至今仍統一採用 Libby 當年使用的 **$5{,}568\\,\\text{年}$**（對應平均壽命 $8{,}033\\,\\text{年}$），以免新舊文獻混亂——這項約 $2.9\\%$ 的差異會在後續校正步驟中一併修正！",
-          "以兩組半衰期對照幾個關鍵殘餘比例 $f$：\n- **$f = 50.0\\%$**：Libby 模型 **$5{,}568\\,\\text{年}$** vs 劍橋半衰期 **$5{,}730\\,\\text{年}$**；\n- **$f = 25.0\\%$**：Libby 模型 **$11{,}136\\,\\text{年}$** vs 劍橋半衰期 **$11{,}460\\,\\text{年}$**；\n- **$f = 10.0\\%$**：Libby 模型 **$18{,}496\\,\\text{年}$** vs 劍橋半衰期 **$19{,}035\\,\\text{年}$**；\n- **$f = 1.0\\%$**：Libby 模型 **$36{,}993\\,\\text{年}$** vs 劍橋半衰期 **$38{,}069\\,\\text{年}$**。",
-          "當樣本年代超過約 **$50{,}000\\text{–}55{,}000\\,\\text{年}$**（約 $9\\text{–}10$ 個半衰期），殘餘 $^{14}\\text{C}$ 低於原值的 $0.2\\%$，極易被現代微量碳污染淹沒，這也是碳-14 定年的物理上限（因此無法用於測定數百萬年前的恐龍化石）。"
+          "以兩組半衰期對照幾個關鍵殘餘比例 $f$：\n- **$f = 50.0\\%$**：Libby 模型 **$5{,}568\\,\\text{年}$** vs 劍橋半衰期 **$5{,}730\\,\\text{年}$**；\n- **$f = 25.0\\%$**：Libby 模型 **$11{,}136\\,\\text{年}$** vs 劍橋半衰期 **$11{,}460\\,\\text{年}$**；\n- **$f = 10.0\\%$**：Libby 模型 **$18{,}496\\,\\text{年}$** vs 劍橋半衰期 **$19{,}035\\,\\text{年}$**；\n- **$f = 1.0\\%$**：Libby 模型 **$36{,}993\\,\\text{年}$** vs 劍橋半衰期 **$38{,}069\\,\\text{年}$**；\n- **$f = 0.2\\%$**：Libby 模型 **$49{,}921\\,\\text{年}$** vs 劍橋半衰期 **$51{,}374\\,\\text{年}$**（兩種模型估算年齡差達 $1{,}453\\,\\text{年}$）。",
+          "隨著樣本年代推近約 **$50{,}000\\,\\text{年}$** 左右，殘餘 $^{14}\\text{C}$ 比例降至約 $0.2\\%$ 附近（例如 $f = 0.2\\%$ 對應未校正 Libby 年代 $49{,}921\\,\\text{yr}$、劍橋年代 $51{,}374\\,\\text{yr}$），極易被現代微量碳污染與背景計數淹沒，構成**實際樣本測年的實務極限**（因此無法用於測定數百萬年前的恐龍化石）。另一方面，Reimer 等人（2020）發表的 **IntCal20 校正曲線**本身涵蓋至 **$55{,}000\\,\\text{cal BP}$**，兩者分別代表個別樣本的實務偵測上限與校正曲線的定義範圍。"
         ],
         "sentences": [
           {
@@ -67448,27 +67462,39 @@
             "contextNote": "二、為何有兩個半衰期？Libby 5,568 年 vs 劍橋 5,730 年 · 第 1 段"
           },
           {
-            "sentenceId": "sent-46e4581c",
+            "sentenceId": "sent-62886966",
             "articleId": "art-radiocarbon-dating-libby",
             "sectionId": "sec-2-fa18c5",
             "sectionTitle": "二、為何有兩個半衰期？Libby 5,568 年 vs 劍橋 5,730 年",
             "paragraphIndex": 1,
-            "exactQuote": "以兩組半衰期對照幾個關鍵殘餘比例 $f$：\n- **$f = 50.0\\%$**：Libby 模型 **$5{,}568\\,\\text{年}$** vs 劍橋半衰期 **$5{,}730\\,\\text{年}$**；\n- **$f = 25.0\\%$**：Libby 模型 **$11{,}136\\,\\text{年}$** vs 劍橋半衰期 **$11{,}460\\,\\text{年}$**；\n- **$f = 10.0\\%$**：Libby 模型 **$18{,}496\\,\\text{年}$** vs 劍橋半衰期 **$19{,}035\\,\\text{年}$**；\n- **$f = 1.0\\%$**：Libby 模型 **$36{,}993\\,\\text{年}$** vs 劍橋半衰期 **$38{,}069\\,\\text{年}$**。",
+            "exactQuote": "以兩組半衰期對照幾個關鍵殘餘比例 $f$：\n- **$f = 50.0\\%$**：Libby 模型 **$5{,}568\\,\\text{年}$** vs 劍橋半衰期 **$5{,}730\\,\\text{年}$**；\n- **$f = 25.0\\%$**：Libby 模型 **$11{,}136\\,\\text{年}$** vs 劍橋半衰期 **$11{,}460\\,\\text{年}$**；\n- **$f = 10.0\\%$**：Libby 模型 **$18{,}496\\,\\text{年}$** vs 劍橋半衰期 **$19{,}035\\,\\text{年}$**；\n- **$f = 1.0\\%$**：Libby 模型 **$36{,}993\\,\\text{年}$** vs 劍橋半衰期 **$38{,}069\\,\\text{年}$**；\n- **$f = 0.2\\%$**：Libby 模型 **$49{,}921\\,\\text{年}$** vs 劍橋半衰期 **$51{,}374\\,\\text{年}$**（兩種模型估算年齡差達 $1{,}453\\,\\text{年}$）。",
             "charStart": 1849,
-            "charEnd": 2219,
-            "contentHash": "46e4581cb24ac5ccead0c899975d8c48ed037ce388dd71f8db433b737da9e04d",
+            "charEnd": 2338,
+            "contentHash": "62886966f87d2e167aacaee4561a944cea30272ae8e023708dc26686e1ba4373",
             "contextNote": "二、為何有兩個半衰期？Libby 5,568 年 vs 劍橋 5,730 年 · 第 2 段"
           },
           {
-            "sentenceId": "sent-27614fda",
+            "sentenceId": "sent-562de0c6",
             "articleId": "art-radiocarbon-dating-libby",
             "sectionId": "sec-2-fa18c5",
             "sectionTitle": "二、為何有兩個半衰期？Libby 5,568 年 vs 劍橋 5,730 年",
             "paragraphIndex": 2,
-            "exactQuote": "當樣本年代超過約 **$50{,}000\\text{–}55{,}000\\,\\text{年}$**（約 $9\\text{–}10$ 個半衰期），殘餘 $^{14}\\text{C}$ 低於原值的 $0.2\\%$，極易被現代微量碳污染淹沒，這也是碳-14 定年的物理上限（因此無法用於測定數百萬年前的恐龍化石）。",
-            "charStart": 2592,
-            "charEnd": 2746,
-            "contentHash": "27614fda800fb5b34a738d3d52e58de405570c4731d6313a641531bf21b2f348",
+            "exactQuote": "隨著樣本年代推近約 **$50{,}000\\,\\text{年}$** 左右，殘餘 $^{14}\\text{C}$ 比例降至約 $0.2\\%$ 附近（例如 $f = 0.2\\%$ 對應未校正 Libby 年代 $49{,}921\\,\\text{yr}$、劍橋年代 $51{,}374\\,\\text{yr}$），極易被現代微量碳污染與背景計數淹沒，構成**實際樣本測年的實務極限**（因此無法用於測定數百萬年前的恐龍化石）。",
+            "charStart": 2830,
+            "charEnd": 3040,
+            "contentHash": "562de0c63f54d7e4875b6613854ad62bf579b2570a7e5e8ef68c0fe2ea48bf72",
+            "contextNote": "二、為何有兩個半衰期？Libby 5,568 年 vs 劍橋 5,730 年 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-4d63d250",
+            "articleId": "art-radiocarbon-dating-libby",
+            "sectionId": "sec-2-fa18c5",
+            "sectionTitle": "二、為何有兩個半衰期？Libby 5,568 年 vs 劍橋 5,730 年",
+            "paragraphIndex": 2,
+            "exactQuote": "另一方面，Reimer 等人（2020）發表的 **IntCal20 校正曲線**本身涵蓋至 **$55{,}000\\,\\text{cal BP}$**，兩者分別代表個別樣本的實務偵測上限與校正曲線的定義範圍。",
+            "charStart": 3041,
+            "charEnd": 3146,
+            "contentHash": "4d63d2503cdf0cc84187621d5fb8c2726c5acf4693058f644db5503216749643",
             "contextNote": "二、為何有兩個半衰期？Libby 5,568 年 vs 劍橋 5,730 年 · 第 3 段"
           }
         ],
@@ -67480,33 +67506,33 @@
         "title": "三、動手驗證：指數衰變曲線與雙半衰期對照",
         "level": 2,
         "paragraphs": [
-          "下方模擬器以純指數衰變公式 $t = -(T_{1/2}/\\ln 2)\\ln(f)$ 即時計算並繪製 Libby（$5{,}568\\,\\text{yr}$）與劍橋（$5{,}730\\,\\text{yr}$）兩組未校正年代（預設殘餘比例 $f = 25.0\\%$）：",
-          "1. **對照兩組半衰期差異**：在預設 $f = 25.0\\%$ 下，確認 Libby 傳統模型給出 `11,136 yr`、劍橋半衰期給出 `11,460 yr`（相差 `324 yr`）。\n2. **測試單一半衰期**：點擊「殘餘 50%」，確認精準對應 `5,568 yr` 與 `5,730 yr`。\n3. **逼近定年極限**：點擊「殘餘 1%（近四萬年）」或向左拖動滑桿至 `0.2%`，觀察年代曲線在低殘餘區急劇陡升，微小量測雜訊即造成龐大年代誤差。",
+          "下方模擬器以純指數衰變公式 $t = -(T_{1/2}/\\ln 2)\\ln(f)$ 即時計算並繪製 Libby（$5{,}568\\,\\text{yr}$）與劍橋（$5{,}730\\,\\text{yr}$）兩組未校正年代（橫軸涵蓋 $0\\text{–}55{,}000\\,\\text{yr}$，預設殘餘比例 $f = 25.0\\%$）：",
+          "1. **對照兩種模型估算年齡差**：在預設 $f = 25.0\\%$ 下，確認 Libby 傳統模型給出 `11,136 yr`、劍橋半衰期給出 `11,460 yr`（兩種模型估算年齡差 `+324 yr`）。\n2. **測試單一半衰期**：點擊「殘餘 50%」，確認精準對應 `5,568 yr` 與 `5,730 yr`。\n3. **逼近定年極限**：點擊「殘餘 1%（近四萬年）」或點擊「殘餘 0.2%（約五萬年）」／將滑桿拉至 `0.2%`，確認 Libby 顯示 `49,921 yr`、劍橋顯示 `51,374 yr` 且標記正確落在 $0\\text{–}55{,}000\\,\\text{yr}$ 圖域內不被夾斷，觀察曲線在低殘餘區急劇陡升。",
           "<InteractiveExperiment id=\"RadiocarbonDatingSimulator\" />"
         ],
         "sentences": [
           {
-            "sentenceId": "sent-8ce39cfe",
+            "sentenceId": "sent-75d726e3",
             "articleId": "art-radiocarbon-dating-libby",
             "sectionId": "sec-3-1f5744",
             "sectionTitle": "三、動手驗證：指數衰變曲線與雙半衰期對照",
             "paragraphIndex": 0,
-            "exactQuote": "下方模擬器以純指數衰變公式 $t = -(T_{1/2}/\\ln 2)\\ln(f)$ 即時計算並繪製 Libby（$5{,}568\\,\\text{yr}$）與劍橋（$5{,}730\\,\\text{yr}$）兩組未校正年代（預設殘餘比例 $f = 25.0\\%$）：",
-            "charStart": 2903,
-            "charEnd": 3035,
-            "contentHash": "8ce39cfefc81f01a75040cd94a0c7b184b56fc5db05ecc75974af3804810edf7",
+            "exactQuote": "下方模擬器以純指數衰變公式 $t = -(T_{1/2}/\\ln 2)\\ln(f)$ 即時計算並繪製 Libby（$5{,}568\\,\\text{yr}$）與劍橋（$5{,}730\\,\\text{yr}$）兩組未校正年代（橫軸涵蓋 $0\\text{–}55{,}000\\,\\text{yr}$，預設殘餘比例 $f = 25.0\\%$）：",
+            "charStart": 3464,
+            "charEnd": 3632,
+            "contentHash": "75d726e3c979f8a516c6c07ebe56c066427715672df490596ad5c3acd66b1e7a",
             "contextNote": "三、動手驗證：指數衰變曲線與雙半衰期對照 · 第 1 段"
           },
           {
-            "sentenceId": "sent-1a392623",
+            "sentenceId": "sent-a5745c20",
             "articleId": "art-radiocarbon-dating-libby",
             "sectionId": "sec-3-1f5744",
             "sectionTitle": "三、動手驗證：指數衰變曲線與雙半衰期對照",
             "paragraphIndex": 1,
-            "exactQuote": "1. **對照兩組半衰期差異**：在預設 $f = 25.0\\%$ 下，確認 Libby 傳統模型給出 `11,136 yr`、劍橋半衰期給出 `11,460 yr`（相差 `324 yr`）。",
-            "charStart": 3170,
-            "charEnd": 3267,
-            "contentHash": "1a392623b987b1ba98cd9e858b99727f035bf2981c88e76dce7f497c98e48139",
+            "exactQuote": "1. **對照兩種模型估算年齡差**：在預設 $f = 25.0\\%$ 下，確認 Libby 傳統模型給出 `11,136 yr`、劍橋半衰期給出 `11,460 yr`（兩種模型估算年齡差 `+324 yr`）。",
+            "charStart": 3803,
+            "charEnd": 3910,
+            "contentHash": "a5745c2084cb6143f8de50f79ec61be51400df58e650808b80f5d8cf1402ecca",
             "contextNote": "三、動手驗證：指數衰變曲線與雙半衰期對照 · 第 2 段"
           },
           {
@@ -67516,21 +67542,21 @@
             "sectionTitle": "三、動手驗證：指數衰變曲線與雙半衰期對照",
             "paragraphIndex": 1,
             "exactQuote": "2. **測試單一半衰期**：點擊「殘餘 50%」，確認精準對應 `5,568 yr` 與 `5,730 yr`。",
-            "charStart": 3268,
-            "charEnd": 3325,
+            "charStart": 3911,
+            "charEnd": 3968,
             "contentHash": "07e12e903b6bdedd1d60a2a215df996909fa3b31a0cbed46f061ef62a94879b6",
             "contextNote": "三、動手驗證：指數衰變曲線與雙半衰期對照 · 第 2 段"
           },
           {
-            "sentenceId": "sent-4274f875",
+            "sentenceId": "sent-b54cc26a",
             "articleId": "art-radiocarbon-dating-libby",
             "sectionId": "sec-3-1f5744",
             "sectionTitle": "三、動手驗證：指數衰變曲線與雙半衰期對照",
             "paragraphIndex": 1,
-            "exactQuote": "3. **逼近定年極限**：點擊「殘餘 1%（近四萬年）」或向左拖動滑桿至 `0.2%`，觀察年代曲線在低殘餘區急劇陡升，微小量測雜訊即造成龐大年代誤差。",
-            "charStart": 3326,
-            "charEnd": 3403,
-            "contentHash": "4274f8751ec7dda6b1afcce2acea841eae1bbcae3cdf23a7586ed5b4424cabd1",
+            "exactQuote": "3. **逼近定年極限**：點擊「殘餘 1%（近四萬年）」或點擊「殘餘 0.2%（約五萬年）」／將滑桿拉至 `0.2%`，確認 Libby 顯示 `49,921 yr`、劍橋顯示 `51,374 yr` 且標記正確落在 $0\\text{–}55{,}000\\,\\text{yr}$ 圖域內不被夾斷，觀察曲線在低殘餘區急劇陡升。",
+            "charStart": 3969,
+            "charEnd": 4132,
+            "contentHash": "b54cc26ac27df4f3a80f41fbeb124bceb1edb546607d6a1990cdfea335bd1f76",
             "contextNote": "三、動手驗證：指數衰變曲線與雙半衰期對照 · 第 2 段"
           }
         ],
@@ -67553,8 +67579,8 @@
             "sectionTitle": "四、IntCal20 校正曲線與海洋儲庫效應",
             "paragraphIndex": 0,
             "exactQuote": "指數公式假設大氣初始 $^{14}\\text{C}$ 濃度數萬年來恆定不變，但地磁場強弱與太陽活動變化會持續改寫宇宙射線通量。",
-            "charStart": 3639,
-            "charEnd": 3702,
+            "charStart": 4464,
+            "charEnd": 4527,
             "contentHash": "ccd402090a46a384883141411ea7661830bce02ff455e8549192e0fa0ba6dc3e",
             "contextNote": "四、IntCal20 校正曲線與海洋儲庫效應 · 第 1 段"
           },
@@ -67565,8 +67591,8 @@
             "sectionTitle": "四、IntCal20 校正曲線與海洋儲庫效應",
             "paragraphIndex": 0,
             "exactQuote": "因此現代實驗室必須將傳統 BP 年代對照國際校正曲線——例如 Paula J. Reimer 等人（2020）在《Radiocarbon》發表的 **IntCal20 北半球校正曲線**，結合長達 $13{,}900$ 年的連續樹輪年輪紀錄與洞穴石筍、珊瑚、湖泊沉積物，將校正範圍推進至 **$55{,}000\\,\\text{cal BP}$**。",
-            "charStart": 3703,
-            "charEnd": 3877,
+            "charStart": 4528,
+            "charEnd": 4702,
             "contentHash": "072b1ff1f8b04017b6cab68cb88499783be5bf6af57d45b33b842e55dc90df9f",
             "contextNote": "四、IntCal20 校正曲線與海洋儲庫效應 · 第 1 段"
           },
@@ -67577,8 +67603,8 @@
             "sectionTitle": "四、IntCal20 校正曲線與海洋儲庫效應",
             "paragraphIndex": 1,
             "exactQuote": "此外，海洋深水混合緩慢，使海洋生物體內的表觀碳年齡常比同時代陸地生物「偏老」數百年（**海洋儲庫效應，Marine Reservoir Effect**）；而工業革命後燃燒不含 $^{14}\\text{C}$ 的化石燃料（蘇斯效應）與 1950–1960 年代核試（核彈脈衝），則大幅擾動了近代大氣碳-14 基準。",
-            "charStart": 4117,
-            "charEnd": 4274,
+            "charStart": 4942,
+            "charEnd": 5099,
             "contentHash": "7249c5cb8431c2e070bb74b0c01db2aee11383bc0146bbc00dd54e56bab8ad70",
             "contextNote": "四、IntCal20 校正曲線與海洋儲庫效應 · 第 2 段"
           }
@@ -67587,8 +67613,8 @@
         "interactiveComponentId": null
       }
     ],
-    "totalWordCount": 2304,
-    "lastIndexedAt": "2026-12-09T01:04:38.752Z"
+    "totalWordCount": 2683,
+    "lastIndexedAt": "2026-12-09T09:46:47.332Z"
   },
   {
     "id": "art-rfdiffusion-protein-design",
@@ -68323,7 +68349,7 @@
       }
     ],
     "totalWordCount": 5187,
-    "lastIndexedAt": "2026-12-09T01:04:38.756Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.334Z"
   },
   {
     "id": "art-rna-world-ribozyme",
@@ -68972,7 +68998,7 @@
       }
     ],
     "totalWordCount": 3321,
-    "lastIndexedAt": "2026-12-09T01:04:38.761Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.338Z"
   },
   {
     "id": "art-rutherford-scattering",
@@ -69648,7 +69674,7 @@
       }
     ],
     "totalWordCount": 5207,
-    "lastIndexedAt": "2026-12-09T01:04:38.766Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.342Z"
   },
   {
     "id": "art-sandpile-soc",
@@ -70139,7 +70165,7 @@
       }
     ],
     "totalWordCount": 3590,
-    "lastIndexedAt": "2026-12-09T01:04:38.771Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.344Z"
   },
   {
     "id": "art-shannon-channel-capacity",
@@ -70790,7 +70816,7 @@
       }
     ],
     "totalWordCount": 4470,
-    "lastIndexedAt": "2026-12-09T01:04:38.782Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.348Z"
   },
   {
     "id": "art-shear-thickening-jamming",
@@ -71380,7 +71406,7 @@
       }
     ],
     "totalWordCount": 4621,
-    "lastIndexedAt": "2026-12-09T01:04:38.789Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.351Z"
   },
   {
     "id": "art-sonoluminescence-sbsl",
@@ -72402,7 +72428,7 @@
       }
     ],
     "totalWordCount": 7202,
-    "lastIndexedAt": "2026-12-09T01:04:38.802Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.354Z"
   },
   {
     "id": "art-sir-epidemic-herd-immunity",
@@ -72941,7 +72967,7 @@
       }
     ],
     "totalWordCount": 3939,
-    "lastIndexedAt": "2026-12-09T01:04:38.806Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.357Z"
   },
   {
     "id": "art-snn-neuromorphic-compute",
@@ -73561,7 +73587,7 @@
       }
     ],
     "totalWordCount": 3713,
-    "lastIndexedAt": "2026-12-09T01:04:38.809Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.359Z"
   },
   {
     "id": "art-stochastic-resonance-kramers",
@@ -74521,7 +74547,7 @@
       }
     ],
     "totalWordCount": 6903,
-    "lastIndexedAt": "2026-12-09T01:04:38.812Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.361Z"
   },
   {
     "id": "art-supershear-earthquake-rupture",
@@ -75075,7 +75101,7 @@
       }
     ],
     "totalWordCount": 3511,
-    "lastIndexedAt": "2026-12-09T01:04:38.820Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.364Z"
   },
   {
     "id": "art-thermoelectric-zt",
@@ -75910,7 +75936,7 @@
       }
     ],
     "totalWordCount": 6005,
-    "lastIndexedAt": "2026-12-09T01:04:38.823Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.367Z"
   },
   {
     "id": "art-thorium-nuclear-clock",
@@ -76493,7 +76519,7 @@
       }
     ],
     "totalWordCount": 3193,
-    "lastIndexedAt": "2026-12-09T01:04:38.834Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.369Z"
   },
   {
     "id": "art-tokamak-elm-instability",
@@ -77330,7 +77356,7 @@
       }
     ],
     "totalWordCount": 2669,
-    "lastIndexedAt": "2026-12-09T01:04:38.838Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.378Z"
   },
   {
     "id": "art-topological-insulators-edge",
@@ -78037,7 +78063,7 @@
       }
     ],
     "totalWordCount": 4049,
-    "lastIndexedAt": "2026-12-09T01:04:38.842Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.379Z"
   },
   {
     "id": "art-turbulence-kolmogorov-cascade",
@@ -78871,7 +78897,7 @@
       }
     ],
     "totalWordCount": 4164,
-    "lastIndexedAt": "2026-12-09T01:04:38.851Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.382Z"
   },
   {
     "id": "art-turing-reaction-diffusion",
@@ -79778,7 +79804,7 @@
       }
     ],
     "totalWordCount": 3346,
-    "lastIndexedAt": "2026-12-09T01:04:38.855Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.385Z"
   },
   {
     "id": "art-exoplanet-transit",
@@ -80307,7 +80333,7 @@
       }
     ],
     "totalWordCount": 1679,
-    "lastIndexedAt": "2026-12-09T01:04:38.859Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.386Z"
   },
   {
     "id": "art-mammoth-chromoglass",
@@ -81109,6 +81135,6 @@
       }
     ],
     "totalWordCount": 5153,
-    "lastIndexedAt": "2026-12-09T01:04:38.864Z"
+    "lastIndexedAt": "2026-12-09T09:46:47.388Z"
   }
 ]

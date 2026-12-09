@@ -51,7 +51,7 @@ export const PhotoelectricEffectSimulator: React.FC = () => {
             愛因斯坦光電效應與遏止電位模擬器（單光子線性模型）
           </h4>
           <p className="text-xs text-slate-400">
-            K_max = hc/λ − φ · 截止波長 λ₀ = {cutoffNm.toFixed(1)} nm · 斜率恆為普適常數 h
+            K_max = hν − φ · 截止波長 λ₀ = {cutoffNm.toFixed(1)} nm · 橫軸為 hν 時斜率為 1（對頻率 ν 為 h）
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -118,12 +118,23 @@ export const PhotoelectricEffectSimulator: React.FC = () => {
           <line x1={x0} y1={toY(0)} x2={xEnd} y2={yEnd} stroke="#38bdf8" strokeWidth="2.4" />
           <circle
             cx={Math.min(w - padR, Math.max(padL, toX(ePhoton)))}
-            cy={toY(kMax)}
+            cy={emitted ? toY(kMax) : toY(0)}
             r="4.5"
             fill={emitted ? '#34d399' : '#f43f5e'}
           />
+          {!emitted && (
+            <text
+              x={Math.min(w - padR - 44, Math.max(padL + 44, toX(ePhoton)))}
+              y={toY(0) - 10}
+              textAnchor="middle"
+              fill="#fb7185"
+              fontSize="9.5"
+            >
+              低於門檻（未發射）
+            </text>
+          )}
           <text x={padL + plotW / 2} y={h - 6} textAnchor="middle" fill="#94a3b8" fontSize="10">
-            單光子能量 hν = hc/λ (1.5 – 6.5 eV)
+            單光子能量 hν = hc/λ (1.5 – 6.5 eV，直線斜率 dK_max/d(hν) = 1)
           </text>
         </svg>
       </div>
@@ -169,16 +180,20 @@ export const PhotoelectricEffectSimulator: React.FC = () => {
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
           <div className="text-[11px] text-slate-400">最大動能 K_max</div>
-          <div className="font-mono text-sm font-semibold text-emerald-300">{kMax.toFixed(2)} eV</div>
+          <div className="font-mono text-sm font-semibold text-emerald-300">
+            {emitted ? `${kMax.toFixed(2)} eV` : '未發射（不適用）'}
+          </div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
           <div className="text-[11px] text-slate-400">遏止電位 V₀</div>
-          <div className="font-mono text-sm font-semibold text-amber-300">{kMax.toFixed(2)} V</div>
+          <div className="font-mono text-sm font-semibold text-amber-300">
+            {emitted ? `${kMax.toFixed(2)} V` : '未發射（不適用）'}
+          </div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
           <div className="text-[11px] text-slate-400">相對光電流</div>
           <div className="font-mono text-sm font-semibold text-rose-400">
-            {emitted ? `${photocurrent}%` : '0% (未達門檻)'}
+            {emitted ? `${photocurrent}%` : '0%（未達門檻）'}
           </div>
         </div>
       </div>

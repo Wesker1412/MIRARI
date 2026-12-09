@@ -1,7 +1,7 @@
 {
   "articleId": "art-photoelectric-einstein-photon",
   "slug": "photoelectric-effect-einstein-photon",
-  "title": "為何紅光再強也打不出電子，微弱紫光卻能瞬間擊出？光電效應與愛因斯坦光量子",
+  "title": "常規單光子條件下，為何紅光再強也打不出電子？光電效應與愛因斯坦光量子",
   "knowledgePoints": [
     {
       "id": "kp-photoelectric-threshold",
@@ -13,7 +13,7 @@
         "功函數",
         "截止波長"
       ],
-      "plainExplanation": "在常規單光子線性光電發射中，電子一次吸收單顆光子能量 E = hc/λ，必須超過金屬功函數 φ 才能逸出，最大動能 K_max = hc/λ - φ。鈉的功函數 φ = 2.28 eV（截止波長 543.8 nm），600 nm 光子僅 2.07 eV 不足門檻，400 nm 光子達 3.10 eV 則給出 K_max = 0.82 eV。",
+      "plainExplanation": "在常規單光子線性光電發射中，電子一次吸收單顆光子能量 E = hν = hc/λ，必須超過金屬功函數 φ 才能逸出，最大動能 K_max = hν - φ（對 hν 斜率為 1，對頻率 ν 斜率為 h）。鈉的功函數 φ = 2.28 eV（截止波長 543.8 nm），600 nm 光子僅 2.07 eV 不足門檻（光電流為 0，K_max 與 V₀ 不適用），400 nm 光子達 3.10 eV 則給出 K_max = 0.82 eV。",
       "anchorSentenceId": "sent-d95451b2"
     },
     {

@@ -44,7 +44,7 @@
           "auditNotes": "核實 Oxford University Press (1995), DOI: 10.1093/oso/9780195094091.001.0001：確認局部靜壓跌破液體飽和蒸氣壓（20°C 水約 2.3 kPa）引發氣穴現象與單相白努利失效邊界。"
         },
         "verifiedClaims": [
-          "當喉部局部靜壓跌破 20°C 水飽和蒸氣壓（約 2.3 kPa）時，液體會發生局部沸騰氣穴，單相白努利模型失效"
+          "當理想單相模型推算之喉部絕對靜壓跌破 20°C 水飽和蒸氣壓（絕對壓約 2.3 kPa）時，僅作氣穴風險警示（不保證瞬間沸騰），且負值僅為單相模型外推而非真實壓力"
         ],
         "distinctions": {
           "establishedKnowledge": [
@@ -80,7 +80,7 @@
     "technicalTermsDemystified": [
       {
         "term": "氣穴現象（Cavitation）",
-        "intuitiveExplanation": "高速水流把局部靜壓拉低到水蒸氣壓以下，讓常溫水在管內瞬間沸騰冒出氣泡，隨後在高壓區內爆侵蝕金屬葉片的現象"
+        "intuitiveExplanation": "高速水流使局部絕對靜壓降至水飽和蒸氣壓（20°C 約 2.3 kPa）附近或以下時可能誘發的蒸氣泡生成風險；若實際形成氣泡並於下游高壓區內爆，會侵蝕金屬葉片"
       }
     ]
   },
@@ -89,7 +89,8 @@
     "interactiveRole": "BernoulliVenturiSimulator 繪製文氏管幾何與沿管軸靜壓分佈曲線，讓讀者拖動喉部直徑比與入口流速，驗證 30.0 kPa 基準壓降並親手觸發 2.3 kPa 氣穴警示紅線"
   },
   "issuesIdentifiedAndCorrected": [
-    "精確對齊預設 v₁ = 2.0 m/s、D₂/D₁ = 0.50（v₂ = 8.00 m/s, ΔP = 30.0 kPa, P₂ = 120.0 kPa）與氣穴預設 v₁ = 4.5 m/s（ΔP = 151.9 kPa, 理論 P₂ = -1.9 kPa < 2.3 kPa）"
+    "精確對齊預設 v₁ = 2.0 m/s、D₂/D₁ = 0.50（v₂ = 8.00 m/s, ΔP = 30.0 kPa, P₂ = 120.0 kPa abs）與氣穴預設 v₁ = 4.5 m/s（ΔP = 151.9 kPa, 單相外推 P₂ = -1.9 kPa < 2.3 kPa abs）",
+    "明確標示入口靜壓與蒸氣壓皆為絕對壓，2.3 kPa 僅作理想模型氣穴風險警示（不保證瞬間沸騰），負值標為單相模型外推而非實壓，並補附 Brennen (1995) Caltech 原著連結"
   ],
   "unconfirmedLimits": [
     "未納入管壁黏滯摩阻、擴散段流動分離與真實兩相氣穴流場模擬"

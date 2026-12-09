@@ -18,7 +18,7 @@ export const RadiocarbonDatingSimulator: React.FC = () => {
   const padB = 28;
   const plotW = w - padL - padR;
   const plotH = h - padT - padB;
-  const maxAge = 45000;
+  const maxAge = 55000;
 
   const toX = (age: number) => padL + (Math.min(maxAge, age) / maxAge) * plotW;
   const toY = (f: number) => padT + (1 - f) * plotH;
@@ -69,6 +69,13 @@ export const RadiocarbonDatingSimulator: React.FC = () => {
           >
             殘餘 1%（近四萬年）
           </button>
+          <button
+            type="button"
+            onClick={() => setRemainPct(0.2)}
+            className="rounded-lg border border-rose-700/70 bg-rose-950/60 px-2.5 py-1 text-xs text-rose-300 hover:bg-rose-900/60"
+          >
+            殘餘 0.2%（約五萬年）
+          </button>
         </div>
       </div>
 
@@ -86,7 +93,7 @@ export const RadiocarbonDatingSimulator: React.FC = () => {
           <path d={camPath} fill="none" stroke="#38bdf8" strokeWidth="2.2" />
           <circle cx={toX(ageCambridge)} cy={toY(frac)} r="4.5" fill="#f43f5e" />
           <text x={padL + plotW / 2} y={h - 6} textAnchor="middle" fill="#94a3b8" fontSize="10">
-            未校正放射性碳年代 (0 – 45,000 年)
+            未校正放射性碳年代 (0 – 55,000 年)
           </text>
         </svg>
       </div>
@@ -123,7 +130,7 @@ export const RadiocarbonDatingSimulator: React.FC = () => {
           </div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
-          <div className="text-[11px] text-slate-400">兩者半衰期差</div>
+          <div className="text-[11px] text-slate-400">兩種模型估算年齡差</div>
           <div className="font-mono text-sm font-semibold text-rose-400">
             +{(ageCambridge - ageLibby).toLocaleString()} yr
           </div>
