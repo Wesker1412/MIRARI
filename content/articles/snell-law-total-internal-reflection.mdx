@@ -1,0 +1,79 @@
+---
+id: "art-snell-total-internal-reflection"
+slug: "snell-law-total-internal-reflection"
+version: 1
+publishedDate: "2026-12-10"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "wave_optics_guiding"
+format: "depth"
+formatBadgeText: "波動光學與光纖通訊"
+title: "為何玻璃光纖不必鍍銀就能把光鎖在管內跑上百公里？史奈爾定律與全內反射"
+subtitle: "從 Born & Wolf（1999）電磁邊界條件與高錕（Kao & Hockham, 1966）光纖通訊奠基論文出發，精算臨界角 θ_c 與數值孔徑 NA"
+summary: "跨洋海底光纜裡的雷射訊號每秒承載數十兆位元資料，卻不需要在玻璃纖維外壁鍍上一層昂貴的銀鏡；讓光線乖乖留在纖芯內折返前進的秘密，是光由光密介質射向光疏介質時觸發的「全內反射（Total Internal Reflection, TIR）」。本文結合 Born & Wolf《Principles of Optics》與高錕（Charles K. Kao）及 George A. Hockham（1966）奠定現代光纖通訊的經典論文，從史奈爾定律 n₁ sinθ₁ = n₂ sinθ₂ 推導臨界角 θ_c = arcsin(n₂/n₁)。精算玻璃對空氣（n₁ = 1.50, n₂ = 1.00 → θ_c = 41.8°；30.0° 入射得折射角 48.6°、45.0° 觸發全反射）、水對空氣（θ_c = 48.6°）與階躍光纖纖芯－包層（n₁ = 1.48, n₂ = 1.46 → θ_c = 80.6°、數值孔徑 NA = 0.242），並釐清衰逝波與穿隧效應等波動光學邊界。"
+topicIds:
+  - "topic-optics-photonics"
+  - "topic-quantum-matter"
+tags:
+  - "史奈爾定律"
+  - "全內反射"
+  - "臨界角"
+  - "光纖通訊"
+  - "高錕"
+  - "數值孔徑"
+difficultyLevel: "intermediate"
+interactiveComponent: "SnellTirSimulator"
+interactiveType: "snell_total_internal_reflection"
+estimatedReadTimeMinutes: 12
+leadParagraph: "拿一面最頂級的家用銀鏡，每反射一次光線仍有約 2% 到 5% 的能量被金屬吸收轉成熱；如果把雷射光關進銀鏡管裡反射一千次，光早就暗到看不見了。然而現代跨洋光纖裡的透明石英玻璃既沒鍍銀也沒鍍鋁，卻能讓光線在纖芯裡反射成千上萬次而不漏出管壁——究竟是什麼物理機制，能造出比任何金屬鏡子更接近完美的反射面？"
+quoteLead: "當光由高折射率介質以大於臨界角 θ_c = arcsin(n₂/n₁) 射向低折射率介質時，幾何折射解不復存在，理想介面將入射光 100% 反射回原介質。"
+authors:
+  - name: "MIRARI 波動光學與光纖通訊組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kao-hockham-1966"
+    citation: "Kao, K. C., & Hockham, G. A. (1966). \"Dielectric-fibre surface waveguides for optical frequencies.\" Proceedings of the Institution of Electrical Engineers, 113(7), 1151–1158."
+    doi: "10.1049/piee.1966.0189"
+  - id: "ref-born-wolf-1999"
+    citation: "Born, M., & Wolf, E. (1999). Principles of Optics: Electromagnetic Theory of Propagation, Interference and Diffraction of Light (7th expanded ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139644181"
+---
+
+## 一、史奈爾定律與臨界角 $\theta_c$ 的幾何推導
+
+當一束單色平面光波跨越兩種均勻透明介質（折射率分別為 $n_1$ 與 $n_2$）的理想平坦介面時，電磁場切線分量在邊界處的相位連續性要求入射角 $\theta_1$ 與折射角 $\theta_2$（皆以法線為基準）嚴格滿足**史奈爾定律（Snell's Law）**（詳見 Born & Wolf, 1999）：
+
+$$n_1 \sin\theta_1 = n_2 \sin\theta_2$$
+
+請檢驗因次：折射率 $n_1 = c/v_1$ 與 $n_2 = c/v_2$ 皆為光速比值（無因次），正弦函數 $\sin\theta$ 亦無因次，等式兩側因次完全一致。
+
+當光從**光密介質射向光疏介質（$n_1 > n_2$）**時，折射光線偏離法線（$\theta_2 > \theta_1$）。隨著入射角 $\theta_1$ 增大，折射角 $\theta_2$ 率先達到 $90^\circ$（$\sin\theta_2 = 1$），此時對應的入射角即為**臨界角（Critical Angle, $\theta_c$）**：
+
+$$\theta_c = \arcsin\!\left(\frac{n_2}{n_1}\right) \quad (n_1 > n_2)$$
+
+一旦 $\theta_1 > \theta_c$，公式給出 $\sin\theta_2 = (n_1/n_2)\sin\theta_1 > 1$，實數折射角不復存在，幾何光學中不再有穿透進入第二介質的傳播光線，理想介面處發生**全內反射（Total Internal Reflection, TIR）**。
+
+## 二、從玻璃空氣介面到高錕 1966 年光纖通訊
+
+以三組經典介質對照臨界角 $\theta_c$：
+- **玻璃 → 空氣（$n_1 = 1.50, n_2 = 1.00$）**：$\theta_c = \arcsin(1/1.50) \approx \mathbf{41.8^\circ}$。當 $\theta_1 = 30.0^\circ$ 時，$\theta_2 = \arcsin(1.50 \sin 30^\circ) \approx \mathbf{48.6^\circ}$；當 $\theta_1 = 45.0^\circ > 41.8^\circ$ 時，觸發全內反射（無實折射光線）。
+- **水 → 空氣（$n_1 = 1.333, n_2 = 1.00$）**：$\theta_c = \arcsin(1/1.333) \approx \mathbf{48.6^\circ}$。這也是水下潛水員抬頭看水面時，整個上半球天空被壓縮在頂角約 $97.2^\circ$ 圓錐（史奈爾窗）內的原因。
+- **階躍折射率光纖（纖芯 $n_1 = 1.48$、包層 $n_2 = 1.46$）**：兩層石英玻璃折射率僅差 $0.02$，臨界角高達 $\theta_c = \arcsin(1.46/1.48) \approx \mathbf{80.6^\circ}$，對應的**數值孔徑**為 $\mathrm{NA} = \sqrt{n_1^2 - n_2^2} \approx \mathbf{0.242}$。
+
+1966 年，高錕（Charles K. Kao，2009 年諾貝爾物理學獎得主）與 George A. Hockham 在《Proceedings of the IEE》發表奠基論文，指出當時光纖嚴重衰減並非全內反射原理缺陷，而是玻璃中的雜質吸收與瑞利散射；並提出將衰減降至 $20\,\text{dB/km}$ 作為**早期光纖通訊的可行性門檻**（需注意 $20\,\text{dB/km}$ 代表每公里僅剩 $1\%$ 的光功率，並不足以直接跨洲傳輸；真正實現長途與跨洋通訊，仍須仰賴後續更低損耗的極純石英光纖與沿途光放大器／中繼站）。
+
+## 三、動手驗證：調整折射率組合與入射角
+
+下方模擬器以精確史奈爾定律 $n_1 \sin\theta_1 = n_2 \sin\theta_2$ 繪製理想平坦介面之入射、反射與折射光線（預設「玻璃 → 空氣，$n_1 = 1.50, n_2 = 1.00$」、入射角 $\theta_1 = 30.0^\circ$）：
+
+1. **核對預設折射**：在預設玻璃對空氣、$\theta_1 = 30.0^\circ$ 下，確認臨界角 $\theta_c = 41.8^\circ$、折射角 $\theta_2 = 48.6^\circ$（尚未發生全內反射）。
+2. **觸發全內反射**：點擊「玻璃 45°（全內反射）」或將入射角滑桿拖過 `41.8°`，觀察折射光線消失、狀態切換為「全內反射 (TIR)」，折射角改標示為「無（全內反射）」。
+3. **切換光纖纖芯－包層**：點擊「光纖纖芯 (1.48 → 1.46, 入射角 82°)」，確認臨界角躍升至 `80.6°`、數值孔徑 $\mathrm{NA} = 0.242$，此時**相對法線入射角 `82°`（距介面僅 `8°`）**成功觸發全內反射而鎖在纖芯內。
+
+<InteractiveExperiment id="SnellTirSimulator" />
+
+## 四、波動光學的精細邊界：衰逝波與受抑全內反射
+
+雖然幾何光學中全內反射沒有穿透能量流，但在波動電磁理論下仍須留意兩項真實物理現象（Born & Wolf, 1999）：
+- **衰逝波（Evanescent Wave）與受抑全內反射（FTIR）**：電磁場在第二介質內並非瞬間歸零，而是沿法線方向以波長尺度指數衰減。**全內反射螢光顯微鏡（TIRF）**正是利用這層極薄的衰逝場選擇性激發介面附近的螢光分子；而若在距離介面約一個波長以內靠近另一塊高折射率介質，使光能量透過光學穿隧耦合過去（例如光纖耦合器），才屬於**受抑全內反射（FTIR）**，兩者機制不可混為一談。
+- **彎曲損耗與材料吸收**：真實光纖若彎曲半徑過小，局部入射角可能跌破 $\theta_c$ 而導致光洩漏；長距離傳輸仍受石英材料本徵瑞利散射與紅外吸收限制。

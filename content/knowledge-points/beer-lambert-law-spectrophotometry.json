@@ -1,0 +1,33 @@
+{
+  "articleId": "art-beer-lambert-spectrophotometry",
+  "slug": "beer-lambert-law-spectrophotometry",
+  "title": "濃度加倍，透光率為何通常不會減半？比爾－朗伯定律與吸光度的對數線性關係",
+  "knowledgePoints": [
+    {
+      "id": "kp-beer-lambert-log-linear",
+      "label": "比爾－朗伯定律與透光率指數衰減",
+      "suggestedQuestion": "為什麼溶液濃度加倍時，透光率不是減半而是呈指數驟降？",
+      "keywords": [
+        "比爾朗伯定律",
+        "吸光度",
+        "透光率",
+        "莫耳吸光係數"
+      ],
+      "plainExplanation": "在固定光徑、莫耳吸光係數與理想單色無散射稀薄溶液中，濃度加倍會使透光率由 T 變為 T²（僅在原本 50% 時恰好降為 25%），而吸光度 A = εcℓ 與濃度及光徑成正比。以 ε = 1.0×10⁴ L·mol⁻¹·cm⁻¹、ℓ = 1.0 cm 為例，100 μM 得 A = 1.00 (T = 10.0%)，200 μM 得 A = 2.00 (T = 1.0%)。",
+      "anchorSentenceId": "sent-445fea90"
+    },
+    {
+      "id": "kp-beer-lambert-limits",
+      "label": "常用工作範圍與高濃度偏離邊界",
+      "suggestedQuestion": "為什麼分光光度計常以 A = 0.1 至 1.0 作為常用工作範圍，高濃度時為何會偏離線性？",
+      "keywords": [
+        "分光光度計",
+        "雜散光",
+        "稀薄極限",
+        "折射率效應"
+      ],
+      "plainExplanation": "吸光度過高（A > 2.0）時穿透訊號極弱，儀器雜散光會使實測曲線下彎；此外當溶質濃度過高（c ≳ 0.01 M）時，分子靜電交互作用、折射率變化與散射皆會破壞單一 ε 線性假設，故須先稀釋再測。",
+      "anchorSentenceId": "sent-66544cc3"
+    }
+  ]
+}

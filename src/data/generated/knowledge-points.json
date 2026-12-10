@@ -878,6 +878,39 @@
     ]
   },
   {
+    "articleId": "art-beer-lambert-spectrophotometry",
+    "slug": "beer-lambert-law-spectrophotometry",
+    "title": "濃度加倍，透光率為何通常不會減半？比爾－朗伯定律與吸光度的對數線性關係",
+    "knowledgePoints": [
+      {
+        "id": "kp-beer-lambert-log-linear",
+        "label": "比爾－朗伯定律與透光率指數衰減",
+        "suggestedQuestion": "為什麼溶液濃度加倍時，透光率不是減半而是呈指數驟降？",
+        "keywords": [
+          "比爾朗伯定律",
+          "吸光度",
+          "透光率",
+          "莫耳吸光係數"
+        ],
+        "plainExplanation": "在固定光徑、莫耳吸光係數與理想單色無散射稀薄溶液中，濃度加倍會使透光率由 T 變為 T²（僅在原本 50% 時恰好降為 25%），而吸光度 A = εcℓ 與濃度及光徑成正比。以 ε = 1.0×10⁴ L·mol⁻¹·cm⁻¹、ℓ = 1.0 cm 為例，100 μM 得 A = 1.00 (T = 10.0%)，200 μM 得 A = 2.00 (T = 1.0%)。",
+        "anchorSentenceId": "sent-445fea90"
+      },
+      {
+        "id": "kp-beer-lambert-limits",
+        "label": "常用工作範圍與高濃度偏離邊界",
+        "suggestedQuestion": "為什麼分光光度計常以 A = 0.1 至 1.0 作為常用工作範圍，高濃度時為何會偏離線性？",
+        "keywords": [
+          "分光光度計",
+          "雜散光",
+          "稀薄極限",
+          "折射率效應"
+        ],
+        "plainExplanation": "吸光度過高（A > 2.0）時穿透訊號極弱，儀器雜散光會使實測曲線下彎；此外當溶質濃度過高（c ≳ 0.01 M）時，分子靜電交互作用、折射率變化與散射皆會破壞單一 ε 線性假設，故須先稀釋再測。",
+        "anchorSentenceId": "sent-66544cc3"
+      }
+    ]
+  },
+  {
     "articleId": "art-bell-inequality-entanglement",
     "slug": "bell-inequality-quantum-entanglement",
     "title": "超光速幽靈與局域實在論之死：貝爾不等式與量子糾纏檢驗",
@@ -3348,6 +3381,39 @@
         ],
         "plainExplanation": "單憑 GW230529 中等訊噪比的重力波數據，由於缺少高頻潮汐變形精確約束與電磁對應體，人類並未直接量到它是否具備固體表面。若結合核物理狀態方程與重脈衝星上限（~2.1–2.3 M☉），它極大機率是人類觀測過最輕的恆星級黑洞，但極端硬核狀態下的重中子星假說仍在統計邊界內未能徹底排除。",
         "anchorSentenceId": "sent-0d9bbae9"
+      }
+    ]
+  },
+  {
+    "articleId": "art-hagen-poiseuille-laminar-flow",
+    "slug": "hagen-poiseuille-laminar-flow-resistance",
+    "title": "管徑縮小一半為何流量暴跌十六倍？泊肅葉定律與層流阻力的四次方效應",
+    "knowledgePoints": [
+      {
+        "id": "kp-poiseuille-r4-law",
+        "label": "哈根－泊肅葉層流公式與 r⁴ 放大效應",
+        "suggestedQuestion": "為什麼圓管半徑縮小一半，截面積只剩四分之一，層流流量卻會掉到十六分之一？",
+        "keywords": [
+          "泊肅葉定律",
+          "層流",
+          "四次方定律",
+          "拋物線流速剖面"
+        ],
+        "plainExplanation": "管壁無滑移黏滯摩擦使流速呈拋物線分佈：半徑縮小一半時，截面積 πr² 與平均流速 v̄ 各自縮小為原來的 1/4，兩者相乘使體積流率 Q = πΔPr⁴/(8ηL) 驟降至 1/16（6.25%），阻力暴增 16 倍。",
+        "anchorSentenceId": "sent-a8f5c735"
+      },
+      {
+        "id": "kp-poiseuille-vascular-limits",
+        "label": "臨床導管選擇與理想層流適用邊界",
+        "suggestedQuestion": "泊肅葉定律可以直接套用在所有真實動脈血管嗎？有哪些物理邊界？",
+        "keywords": [
+          "雷諾數",
+          "非牛頓流體",
+          "靜脈導管",
+          "微循環阻力"
+        ],
+        "plainExplanation": "泊肅葉定律說明為何選用粗短導管比提高輸液高度更有效，但其假設為剛性圓管、穩態牛頓流體與充分發展層流（圓管轉捩常出現於 Re ≈ 2,000–2,300 附近，但受入口擾動與粗糙度影響並非普遍硬門檻）。真實動脈具彈性管壁與脈動流，微血管血液則呈非牛頓剪稀特性，套用時須留意模型邊界。",
+        "anchorSentenceId": "sent-78e31c0a"
       }
     ]
   },
@@ -6825,6 +6891,39 @@
         ],
         "plainExplanation": "壓平曲線能降低高峰時的現役感染者基數 I_max，直接削減跨越門檻後的流行過衝，從而大幅減少最終累計感染總人數。此外，若疫苗阻斷傳播的有效率為 E（小於 100%），達成群體免疫所需的實際接種覆蓋率必須提高為 v_c = (1 - 1/R₀)/E。",
         "anchorSentenceId": "sent-0eb44e3e"
+      }
+    ]
+  },
+  {
+    "articleId": "art-snell-total-internal-reflection",
+    "slug": "snell-law-total-internal-reflection",
+    "title": "為何玻璃光纖不必鍍銀就能把光鎖在管內跑上百公里？史奈爾定律與全內反射",
+    "knowledgePoints": [
+      {
+        "id": "kp-snell-critical-angle",
+        "label": "史奈爾定律與全內反射臨界角 θ_c",
+        "suggestedQuestion": "什麼條件下會發生全內反射？玻璃對空氣與光纖的臨界角各是多少？",
+        "keywords": [
+          "史奈爾定律",
+          "全內反射",
+          "臨界角",
+          "數值孔徑"
+        ],
+        "plainExplanation": "光由光密介質射向光疏介質（n₁ > n₂）且入射角大於臨界角 θ_c = arcsin(n₂/n₁) 時，實數折射角不存在而觸發全內反射。玻璃對空氣（1.50→1.00）θ_c = 41.8°；石英光纖（1.48→1.46）θ_c = 80.6°、NA = 0.242。",
+        "anchorSentenceId": "sent-8dc39d56"
+      },
+      {
+        "id": "kp-tir-evanescent-wave",
+        "label": "高錕光纖通訊與衰逝波波動邊界",
+        "suggestedQuestion": "全內反射時光波真的完全沒進入第二介質嗎？為何需要高純度石英？",
+        "keywords": [
+          "高錕",
+          "光纖通訊",
+          "衰逝波",
+          "受抑全內反射"
+        ],
+        "plainExplanation": "高錕（1966）提出 20 dB/km 作為早期光纖通訊可行性門檻（每公里僅剩 1% 光功率，長途仍須靠更低損耗光纖與沿途光放大）。此外波動光學顯示第二介質存在波長尺度的指數衰減衰逝波：TIRF 顯微鏡利用衰逝場激發螢光，而近距耦合穿隧（如光纖耦合器）則屬受抑全內反射（FTIR）。",
+        "anchorSentenceId": "sent-17e47ee7"
       }
     ]
   },

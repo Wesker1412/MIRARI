@@ -117,6 +117,9 @@ import { HohmannTransferSimulator } from '../article/HohmannTransferSimulator';
 import { BernoulliVenturiSimulator } from '../article/BernoulliVenturiSimulator';
 import { PhotoelectricEffectSimulator } from '../article/PhotoelectricEffectSimulator';
 import { RadiocarbonDatingSimulator } from '../article/RadiocarbonDatingSimulator';
+import { BeerLambertSimulator } from '../article/BeerLambertSimulator';
+import { PoiseuilleFlowSimulator } from '../article/PoiseuilleFlowSimulator';
+import { SnellTirSimulator } from '../article/SnellTirSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1482,6 +1485,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['放射性碳定年', '指數衰變', 'Libby 半衰期', '劍橋半衰期', 'IntCal20 校正曲線'],
     component: RadiocarbonDatingSimulator,
+  },
+  BeerLambertSimulator: {
+    id: 'BeerLambertSimulator',
+    nameZh: '比爾－朗伯定律與透光率指數衰減模擬器',
+    descriptionZh: '以理想稀薄單色模型 A = εcℓ = −log₁₀(T) 繪製透光率隨濃度之指數衰減曲線，直觀驗證吸光度線性增加與透光率指數驟降。',
+    parameters: [],
+    keyConcepts: ['比爾－朗伯定律', '吸光度', '透光率', '莫耳吸光係數', '分光光度計'],
+    component: BeerLambertSimulator,
+  },
+  PoiseuilleFlowSimulator: {
+    id: 'PoiseuilleFlowSimulator',
+    nameZh: '泊肅葉定律與 r⁴ 層流阻力模擬器',
+    descriptionZh: '於理想剛性圓管牛頓層流模型中繪製相對流量對半徑比之四次方曲線，對照管徑縮窄 50% 造成流量驟降至 6.25% 與阻力暴增 16 倍。',
+    parameters: [],
+    keyConcepts: ['泊肅葉定律', '圓管層流', '四次方定律', '黏滯阻力'],
+    component: PoiseuilleFlowSimulator,
+  },
+  SnellTirSimulator: {
+    id: 'SnellTirSimulator',
+    nameZh: '史奈爾定律與全內反射 (TIR) 模擬器',
+    descriptionZh: '於理想平坦介電介面即時繪製入射、反射與折射光線，驗證跨過臨界角 θ_c = arcsin(n₂/n₁) 後觸發全內反射與光纖導光原理。',
+    parameters: [],
+    keyConcepts: ['史奈爾定律', '全內反射', '臨界角', '數值孔徑', '光纖通訊'],
+    component: SnellTirSimulator,
   },
 };
 
