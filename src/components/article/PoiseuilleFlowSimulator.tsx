@@ -17,10 +17,10 @@ export const PoiseuilleFlowSimulator: React.FC = () => {
   const plotH = h - padT - padB;
   const minR = 0.4;
   const maxR = 1.25;
-  const maxFlowPct = 260;
+  const maxFlowPct = 500;
 
   const toX = (r: number) => padL + ((r - minR) / (maxR - minR)) * plotW;
-  const toY = (q: number) => padT + (1 - Math.min(maxFlowPct, q) / maxFlowPct) * plotH;
+  const toY = (q: number) => padT + (1 - q / maxFlowPct) * plotH;
 
   const curvePath = useMemo(() => {
     const pts: string[] = [];
@@ -89,7 +89,7 @@ export const PoiseuilleFlowSimulator: React.FC = () => {
 
       <div className="rounded-xl border border-slate-800 bg-slate-900/80 p-3">
         <svg viewBox={`0 0 ${w} ${h}`} className="h-auto w-full">
-          {[0, 50, 100, 150, 200, 250].map((tick) => (
+          {[0, 100, 200, 300, 400, 500].map((tick) => (
             <g key={tick}>
               <line x1={padL} y1={toY(tick)} x2={w - padR} y2={toY(tick)} stroke="#1e293b" />
               <text x={padL - 6} y={toY(tick) + 3} textAnchor="end" fill="#64748b" fontSize="9">

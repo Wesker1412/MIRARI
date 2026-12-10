@@ -7203,52 +7203,52 @@
       "contextNote": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律 · 第 6 段"
     },
     {
-      "sentenceId": "sent-61fab50a",
+      "sentenceId": "sent-1f1d05dc",
       "articleId": "art-beer-lambert-spectrophotometry",
       "sectionId": "sec-1-22908d",
       "sectionTitle": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律",
       "paragraphIndex": 6,
-      "exactQuote": "這正是為何吸光度每增加 $1$，透光率就縮小為原來的十分之一，而不是線性減半。",
+      "exactQuote": "這正是為何在固定光徑、莫耳吸光係數與理想條件下，濃度加倍會使透光率由 $T$ 變為 $T^2$：只有原本透光率恰好為 $50\\%$ 時，濃度加倍才會正好減半為 $25\\%$；若原本為 $10.0\\%$，濃度加倍後則會降至 $1.0\\%$，而非線性減半。",
       "charStart": 2104,
-      "charEnd": 2143,
-      "contentHash": "61fab50a1f68fa9842a47fe803d4a1f85911a6b81267c191c9998ca8075fc9cb",
+      "charEnd": 2230,
+      "contentHash": "1f1d05dc4cfb2c815d9e6d85087035c64b851bfb74834e43efe3001d93a10d50",
       "contextNote": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律 · 第 7 段"
     },
     {
       "sentenceId": "sent-cd74bea4",
       "articleId": "art-beer-lambert-spectrophotometry",
-      "sectionId": "sec-2-69cbcd",
-      "sectionTitle": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？",
+      "sectionId": "sec-2-d935a4",
+      "sectionTitle": "二、為何分光光度計常以「$A = 0.1$ 至 $1.0$」作為常用工作範圍？",
       "paragraphIndex": 0,
       "exactQuote": "在真實分光光度計中，偵測器量測的是光強度比值 $T = I/I_0$，而非直接讀取 $A$。",
-      "charStart": 2185,
-      "charEnd": 2231,
+      "charStart": 2359,
+      "charEnd": 2405,
       "contentHash": "cd74bea49a83b2a037c7b930fe6ba353df68e2b42fac1c95fd8bc3f8acdf0bfe",
-      "contextNote": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？ · 第 1 段"
+      "contextNote": "二、為何分光光度計常以「$A = 0.1$ 至 $1.0$」作為常用工作範圍？ · 第 1 段"
     },
     {
-      "sentenceId": "sent-04378c8a",
+      "sentenceId": "sent-38030964",
       "articleId": "art-beer-lambert-spectrophotometry",
-      "sectionId": "sec-2-69cbcd",
-      "sectionTitle": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？",
+      "sectionId": "sec-2-d935a4",
+      "sectionTitle": "二、為何分光光度計常以「$A = 0.1$ 至 $1.0$」作為常用工作範圍？",
       "paragraphIndex": 0,
-      "exactQuote": "當吸光度過低（$A < 0.05$，$T > 89\\%$）時，微小的光源漂移就會在 $I/I_0$ 上造成可觀的相對濃度誤差；反過來，當吸光度過高（$A > 2.0$，$T < 1\\%$）時，穿透樣本的訊號極度微弱，儀器內部的**雜散光（Stray Light）**與暗電流雜訊會迅速主導讀數，使實測吸光度曲線向下彎曲、不再隨濃度線性上升。",
-      "charStart": 2232,
-      "charEnd": 2402,
-      "contentHash": "04378c8ab456fadc5eee21a60b8b358fa1d628d5e6e829e0439654daa35a65fe",
-      "contextNote": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？ · 第 1 段"
+      "exactQuote": "當吸光度過低（$A < 0.05$，$T > 89\\%$）時，微小的光源漂移就會在 $I/I_0$ 上造成較大的相對濃度誤差；反過來，當吸光度過高（$A > 2.0$，$T < 1\\%$）時，穿透樣本的訊號極度微弱，儀器內部的**雜散光（Stray Light）**與暗電流雜訊容易主導讀數，使實測吸光度曲線向下彎曲、不再隨濃度線性上升。",
+      "charStart": 2406,
+      "charEnd": 2575,
+      "contentHash": "38030964e73d72c408dcb02c465ede0aa37764bb732729ce1d23c09c45092a32",
+      "contextNote": "二、為何分光光度計常以「$A = 0.1$ 至 $1.0$」作為常用工作範圍？ · 第 1 段"
     },
     {
-      "sentenceId": "sent-d991d154",
+      "sentenceId": "sent-66544cc3",
       "articleId": "art-beer-lambert-spectrophotometry",
-      "sectionId": "sec-2-69cbcd",
-      "sectionTitle": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？",
+      "sectionId": "sec-2-d935a4",
+      "sectionTitle": "二、為何分光光度計常以「$A = 0.1$ 至 $1.0$」作為常用工作範圍？",
       "paragraphIndex": 1,
-      "exactQuote": "因此實驗室在測定高濃度樣本時，通常會先進行定量稀釋，讓讀數落回 $A \\approx 0.1\\text{–}1.0$ 的高精準區間。",
-      "charStart": 2621,
-      "charEnd": 2687,
-      "contentHash": "d991d154a5071da5f3bfb672aa407eccc7c8677ce67e8fb8b3cac1f734220c2d",
-      "contextNote": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？ · 第 2 段"
+      "exactQuote": "因此實驗室在測定高濃度樣本時，通常會先進行定量稀釋，讓讀數落回 $A \\approx 0.1\\text{–}1.0$ 的**常用工作範圍**（需注意這只是實務上兼顧訊噪比與雜散光的經驗工作區間，實際最佳精度仍取決於儀器偵測器雜訊特性，並非通用精度保證）。",
+      "charStart": 2793,
+      "charEnd": 2920,
+      "contentHash": "66544cc302b422858df2cea8e4bc5e365b4a7ffaaa5c8764baaaa4fc71166920",
+      "contextNote": "二、為何分光光度計常以「$A = 0.1$ 至 $1.0$」作為常用工作範圍？ · 第 2 段"
     },
     {
       "sentenceId": "sent-ce81d190",
@@ -7257,8 +7257,8 @@
       "sectionTitle": "三、動手驗證：濃度、光徑與透光率指數衰減曲線",
       "paragraphIndex": 0,
       "exactQuote": "下方模擬器以精確比爾－朗伯理想模型 $A = \\varepsilon c \\ell$ 與 $T = 10^{-A}$（固定 $\\varepsilon = 1.0 \\times 10^4\\,\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{cm}^{-1}$，預設 $c = 100\\,\\mu\\text{M}$、光徑 $\\ell = 1.0\\,\\text{cm}$）即時繪製透光率隨濃度之指數衰減曲線：",
-      "charStart": 2756,
-      "charEnd": 2970,
+      "charStart": 3050,
+      "charEnd": 3264,
       "contentHash": "ce81d19042d50bbeeb8c7fefa0964ce52b11dc6f74074cc2b4b613e7c2338fe6",
       "contextNote": "三、動手驗證：濃度、光徑與透光率指數衰減曲線 · 第 1 段"
     },
@@ -7269,8 +7269,8 @@
       "sectionTitle": "三、動手驗證：濃度、光徑與透光率指數衰減曲線",
       "paragraphIndex": 1,
       "exactQuote": "1. **核對預設基準**：在預設 $c = 100\\,\\mu\\text{M}$、$\\ell = 1.0\\,\\text{cm}$ 下，確認吸光度 $A = 1.00$、透光率 $T = 10.0\\%$。",
-      "charStart": 3187,
-      "charEnd": 3288,
+      "charStart": 3481,
+      "charEnd": 3582,
       "contentHash": "191ab0c3b16f84b91d059f7130d35a5d1b1e8af0d092ecdf4da1b96d4ed301d6",
       "contextNote": "三、動手驗證：濃度、光徑與透光率指數衰減曲線 · 第 2 段"
     },
@@ -7281,8 +7281,8 @@
       "sectionTitle": "三、動手驗證：濃度、光徑與透光率指數衰減曲線",
       "paragraphIndex": 1,
       "exactQuote": "2. **驗證「半透光」與「加倍濃度」**：依序點擊「30 μM（約半透光）」確認 $A = 0.30$、$T = 50.1\\%$；再點擊「200 μM（雙倍濃度）」確認 $A = 2.00$、透光率暴跌至 $1.0\\%$ 而非 $5\\%$。",
-      "charStart": 3289,
-      "charEnd": 3410,
+      "charStart": 3583,
+      "charEnd": 3704,
       "contentHash": "72d4d0608870df93e064ff192d8b59de4521fda62ebfc82f37be617b5edbb738",
       "contextNote": "三、動手驗證：濃度、光徑與透光率指數衰減曲線 · 第 2 段"
     },
@@ -7293,8 +7293,8 @@
       "sectionTitle": "三、動手驗證：濃度、光徑與透光率指數衰減曲線",
       "paragraphIndex": 1,
       "exactQuote": "3. **驗證光徑等價性**：將濃度維持在 $100\\,\\mu\\text{M}$ 並把光徑 $\\ell$ 調至 `2.0 cm`，確認與「$200\\,\\mu\\text{M}$、$1.0\\,\\text{cm}$」給出完全相同的 $A = 2.00$ 與 $T = 1.0\\%$。",
-      "charStart": 3411,
-      "charEnd": 3549,
+      "charStart": 3705,
+      "charEnd": 3843,
       "contentHash": "afd63f1d381d028d6735d168df3be7afe4dcddea3ac5534e3b07b844be66478e",
       "contextNote": "三、動手驗證：濃度、光徑與透光率指數衰減曲線 · 第 2 段"
     },
@@ -7305,8 +7305,8 @@
       "sectionTitle": "四、理想線性定律的適用邊界",
       "paragraphIndex": 0,
       "exactQuote": "正如 Mayerhöfer 等人（2020）在《ChemPhysChem》從麥克斯韋電磁理論出發所詳述，比爾－朗伯定律本質上是一個**稀薄極限近似**，以下條件被破壞時會出現顯著偏離：\n- **高濃度交互作用**：當溶質濃度過高（通常 $c \\gtrsim 0.01\\,\\text{mol/L}$）時，溶質分子間的靜電交互作用與溶液折射率變化會改變有效 $\\varepsilon$，破壞嚴格線性。",
-      "charStart": 3914,
-      "charEnd": 4112,
+      "charStart": 4208,
+      "charEnd": 4406,
       "contentHash": "b530eac7381c0e3f40ed6cf920e57afd1cecb26fd25e5b4f5aa9c6a8314ead18",
       "contextNote": "四、理想線性定律的適用邊界 · 第 1 段"
     },
@@ -7317,8 +7317,8 @@
       "sectionTitle": "四、理想線性定律的適用邊界",
       "paragraphIndex": 0,
       "exactQuote": "- **非單色光與雜散光**：若入射光頻寬寬於吸收峰寬度，不同波長具不同 $\\varepsilon(\\lambda)$，合成吸光度將低於理想線性外推。",
-      "charStart": 4113,
-      "charEnd": 4188,
+      "charStart": 4407,
+      "charEnd": 4482,
       "contentHash": "b40a0f197bfb428d312b152eeb76df65a05f66a4adf1f00219fcd19281b235f3",
       "contextNote": "四、理想線性定律的適用邊界 · 第 1 段"
     },
@@ -7329,8 +7329,8 @@
       "sectionTitle": "四、理想線性定律的適用邊界",
       "paragraphIndex": 0,
       "exactQuote": "- **散射與化學平衡偏移**：懸浮微粒造成的瑞利／米氏散射，或酸鹼解離隨稀釋比例改變（如重鉻酸鹽／鉻酸鹽平衡），都會使單一 $\\varepsilon$ 假設失效。",
-      "charStart": 4189,
-      "charEnd": 4271,
+      "charStart": 4483,
+      "charEnd": 4565,
       "contentHash": "2f44411105ae1ba1192947d4c74d6130e825fbad3eb00eeaddb8c1ef5d1faa45",
       "contextNote": "四、理想線性定律的適用邊界 · 第 1 段"
     }
@@ -27313,15 +27313,15 @@
       "contextNote": "三、動手驗證：管徑四次方縮放與阻力暴增曲線 · 第 2 段"
     },
     {
-      "sentenceId": "sent-9115eb68",
+      "sentenceId": "sent-8da9cf4d",
       "articleId": "art-hagen-poiseuille-laminar-flow",
       "sectionId": "sec-4-f5ac58",
       "sectionTitle": "四、理想層流模型的適用邊界",
       "paragraphIndex": 0,
-      "exactQuote": "將泊肅葉定律套用於工程管路或真實人體血管時，必須牢記其四項理想假設的邊界：\n- **層流雷諾數限制**：當雷諾數 $\\mathrm{Re} = \\frac{\\rho \\bar{v} (2r)}{\\eta}$ 超過約 $2{,}300$ 轉入紊流時，能量耗散不再與流速呈線性關係，泊肅葉公式失效。",
+      "exactQuote": "將泊肅葉定律套用於工程管路或真實人體血管時，必須牢記其四項理想假設的邊界：\n- **層流轉捩邊界**：圓管流由層流轉入紊流通常在雷諾數 $\\mathrm{Re} = \\frac{\\rho \\bar{v} (2r)}{\\eta}$ 約 $2{,}000\\text{–}2{,}300$ 附近開始出現，但實際轉捩值受入口擾動與管壁粗糙度影響，並非普遍硬門檻；一旦進入紊流，能量耗散不再與流速呈線性關係，泊肅葉公式即不再適用。",
       "charStart": 3484,
-      "charEnd": 3631,
-      "contentHash": "9115eb681cd7112f8a2f67b2a7eb8c108cd1a820f0cbc5742ea0c3e5cb1f8b78",
+      "charEnd": 3694,
+      "contentHash": "8da9cf4d909f397df590de51c1c9276a847f45df2dd171437a41a511616bef9d",
       "contextNote": "四、理想層流模型的適用邊界 · 第 1 段"
     },
     {
@@ -27331,8 +27331,8 @@
       "sectionTitle": "四、理想層流模型的適用邊界",
       "paragraphIndex": 0,
       "exactQuote": "- **入口段與分叉幾何**：流體剛進入管口或流經血管分叉時，拋物線流速剖面尚未完全發展，局部壓降高於公式預測。",
-      "charStart": 3632,
-      "charEnd": 3688,
+      "charStart": 3695,
+      "charEnd": 3751,
       "contentHash": "7fa4ea422078688ef00b16903136af349136194647c51a4129d7e83446b9e87c",
       "contextNote": "四、理想層流模型的適用邊界 · 第 1 段"
     },
@@ -27343,8 +27343,8 @@
       "sectionTitle": "四、理想層流模型的適用邊界",
       "paragraphIndex": 0,
       "exactQuote": "- **非牛頓與脈動特性**：真實血液含有紅血球，在微血管中具剪稀（Shear-Thinning）與法雷烏斯－林奎斯特效應（Fåhræus–Lindqvist Effect），且動脈為彈性管壁搭配心臟脈動流，不可直接視為剛性穩態牛頓流體。",
-      "charStart": 3689,
-      "charEnd": 3808,
+      "charStart": 3752,
+      "charEnd": 3871,
       "contentHash": "2031cb63ed59e20503dc26ce45c740f843f879b250566c2b48b32577dbf5f2de",
       "contextNote": "四、理想層流模型的適用邊界 · 第 1 段"
     }
@@ -57735,15 +57735,15 @@
       "contextNote": "二、從玻璃空氣介面到高錕 1966 年光纖通訊 · 第 1 段"
     },
     {
-      "sentenceId": "sent-2d8fe8b4",
+      "sentenceId": "sent-f13102f8",
       "articleId": "art-snell-total-internal-reflection",
       "sectionId": "sec-2-24ea25",
       "sectionTitle": "二、從玻璃空氣介面到高錕 1966 年光纖通訊",
       "paragraphIndex": 1,
-      "exactQuote": "1966 年，高錕（Charles K. Kao，2009 年諾貝爾物理學獎得主）與 George A. Hockham 在《Proceedings of the IEE》發表奠基論文，指出當時光纖嚴重衰減並非全內反射原理缺陷，而是玻璃中的雜質吸收與瑞利散射；只要將石英玻璃提純至衰減低於 $20\\,\\text{dB/km}$，全內反射光纖就能成為跨洲際光通訊骨幹。",
+      "exactQuote": "1966 年，高錕（Charles K. Kao，2009 年諾貝爾物理學獎得主）與 George A. Hockham 在《Proceedings of the IEE》發表奠基論文，指出當時光纖嚴重衰減並非全內反射原理缺陷，而是玻璃中的雜質吸收與瑞利散射；並提出將衰減降至 $20\\,\\text{dB/km}$ 作為**早期光纖通訊的可行性門檻**（需注意 $20\\,\\text{dB/km}$ 代表每公里僅剩 $1\\%$ 的光功率，並不足以直接跨洲傳輸；真正實現長途與跨洋通訊，仍須仰賴後續更低損耗的極純石英光纖與沿途光放大器／中繼站）。",
       "charStart": 2444,
-      "charEnd": 2627,
-      "contentHash": "2d8fe8b45fc8c9500224393c933f34803ce724e24192fd37b8dbdb6430848a4c",
+      "charEnd": 2716,
+      "contentHash": "f13102f866147fac3a564c0d6d2e10b7c641f28f89f4d7abfd2212deecdb3d03",
       "contextNote": "二、從玻璃空氣介面到高錕 1966 年光纖通訊 · 第 2 段"
     },
     {
@@ -57753,8 +57753,8 @@
       "sectionTitle": "三、動手驗證：調整折射率組合與入射角",
       "paragraphIndex": 0,
       "exactQuote": "下方模擬器以精確史奈爾定律 $n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$ 繪製理想平坦介面之入射、反射與折射光線（預設「玻璃 → 空氣，$n_1 = 1.50, n_2 = 1.00$」、入射角 $\\theta_1 = 30.0^\\circ$）：",
-      "charStart": 2813,
-      "charEnd": 2951,
+      "charStart": 2991,
+      "charEnd": 3129,
       "contentHash": "17e47ee71f32239b74a7ae06b02dbdcb87bfaa30c8b5fae23320f5cc8024eb04",
       "contextNote": "三、動手驗證：調整折射率組合與入射角 · 第 1 段"
     },
@@ -57765,8 +57765,8 @@
       "sectionTitle": "三、動手驗證：調整折射率組合與入射角",
       "paragraphIndex": 1,
       "exactQuote": "1. **核對預設折射**：在預設玻璃對空氣、$\\theta_1 = 30.0^\\circ$ 下，確認臨界角 $\\theta_c = 41.8^\\circ$、折射角 $\\theta_2 = 48.6^\\circ$（尚未發生全內反射）。",
-      "charStart": 3092,
-      "charEnd": 3209,
+      "charStart": 3270,
+      "charEnd": 3387,
       "contentHash": "e999bb2c7dee459711a4d4db41bfdada32381f8a833bf3a4f9851be603ed6f3b",
       "contextNote": "三、動手驗證：調整折射率組合與入射角 · 第 2 段"
     },
@@ -57777,21 +57777,21 @@
       "sectionTitle": "三、動手驗證：調整折射率組合與入射角",
       "paragraphIndex": 1,
       "exactQuote": "2. **觸發全內反射**：點擊「玻璃 45°（全內反射）」或將入射角滑桿拖過 `41.8°`，觀察折射光線消失、狀態切換為「全內反射 (TIR)」，折射角改標示為「無（全內反射）」。",
-      "charStart": 3210,
-      "charEnd": 3302,
+      "charStart": 3388,
+      "charEnd": 3480,
       "contentHash": "f226ed35066d864933acf4e69dcf0abdc03ae3e6cff1d78dcaceec27a893abcc",
       "contextNote": "三、動手驗證：調整折射率組合與入射角 · 第 2 段"
     },
     {
-      "sentenceId": "sent-8d9a1137",
+      "sentenceId": "sent-5e0dc2b5",
       "articleId": "art-snell-total-internal-reflection",
       "sectionId": "sec-3-5f1299",
       "sectionTitle": "三、動手驗證：調整折射率組合與入射角",
       "paragraphIndex": 1,
-      "exactQuote": "3. **切換光纖纖芯－包層**：點擊「光纖纖芯 (1.48 → 1.46, 82°)」，確認臨界角躍升至 `80.6°`、數值孔徑 $\\mathrm{NA} = 0.242$，且 `82°` 掠射角成功鎖在纖芯內。",
-      "charStart": 3303,
-      "charEnd": 3411,
-      "contentHash": "8d9a1137556645a7d122a3b78743c937a1518baecebe486c8a4b378a55573e3a",
+      "exactQuote": "3. **切換光纖纖芯－包層**：點擊「光纖纖芯 (1.48 → 1.46, 入射角 82°)」，確認臨界角躍升至 `80.6°`、數值孔徑 $\\mathrm{NA} = 0.242$，此時**相對法線入射角 `82°`（距介面僅 `8°`）**成功觸發全內反射而鎖在纖芯內。",
+      "charStart": 3481,
+      "charEnd": 3619,
+      "contentHash": "5e0dc2b5daa37cec6ea15c47da1652447d90a11bcfa87c520c2baf11609cde53",
       "contextNote": "三、動手驗證：調整折射率組合與入射角 · 第 2 段"
     },
     {
@@ -57801,21 +57801,21 @@
       "sectionTitle": "四、波動光學的精細邊界：衰逝波與受抑全內反射",
       "paragraphIndex": 0,
       "exactQuote": "雖然幾何光學中全內反射沒有穿透能量流，但在波動電磁理論下仍須留意兩項真實物理現象（Born & Wolf, 1999）：\n- **衰逝波（Evanescent Wave）與受抑全內反射（FTIR）**：電磁場在第二介質內並非瞬間歸零，而是沿法線方向以波長尺度指數衰減。",
-      "charStart": 3733,
-      "charEnd": 3867,
+      "charStart": 3971,
+      "charEnd": 4105,
       "contentHash": "544cbcb624c851b42fb5195afe4c015db401bd4fbc4a0ac70be781b9bcdc8b2a",
       "contextNote": "四、波動光學的精細邊界：衰逝波與受抑全內反射 · 第 1 段"
     },
     {
-      "sentenceId": "sent-21e13c5a",
+      "sentenceId": "sent-d691a938",
       "articleId": "art-snell-total-internal-reflection",
       "sectionId": "sec-4-c0e262",
       "sectionTitle": "四、波動光學的精細邊界：衰逝波與受抑全內反射",
       "paragraphIndex": 0,
-      "exactQuote": "若在距離介面約一個波長以內靠近另一塊高折射率介質，光能量就能透過「光學穿隧」耦合過去，這正是光纖耦合器與全內反射螢光顯微鏡（TIRF）的工作原理。",
-      "charStart": 3868,
-      "charEnd": 3941,
-      "contentHash": "21e13c5ae6e858160538ca4639ab2ae050079e1e398efbf96afa4cac77975a58",
+      "exactQuote": "**全內反射螢光顯微鏡（TIRF）**正是利用這層極薄的衰逝場選擇性激發介面附近的螢光分子；而若在距離介面約一個波長以內靠近另一塊高折射率介質，使光能量透過光學穿隧耦合過去（例如光纖耦合器），才屬於**受抑全內反射（FTIR）**，兩者機制不可混為一談。",
+      "charStart": 4106,
+      "charEnd": 4233,
+      "contentHash": "d691a93837d910af0854cb6d17a661fb11684b80cc82db5f59c5ee2ab8e5b829",
       "contextNote": "四、波動光學的精細邊界：衰逝波與受抑全內反射 · 第 1 段"
     },
     {
@@ -57825,8 +57825,8 @@
       "sectionTitle": "四、波動光學的精細邊界：衰逝波與受抑全內反射",
       "paragraphIndex": 0,
       "exactQuote": "- **彎曲損耗與材料吸收**：真實光纖若彎曲半徑過小，局部入射角可能跌破 $\\theta_c$ 而導致光洩漏；長距離傳輸仍受石英材料本徵瑞利散射與紅外吸收限制。",
-      "charStart": 3942,
-      "charEnd": 4023,
+      "charStart": 4234,
+      "charEnd": 4315,
       "contentHash": "cd8c4bee9529173c982402f04bc40046b62fc96e4ff76aa456b3d35c786ecdd1",
       "contextNote": "四、波動光學的精細邊界：衰逝波與受抑全內反射 · 第 1 段"
     }

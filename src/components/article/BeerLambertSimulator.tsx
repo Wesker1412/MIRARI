@@ -143,7 +143,7 @@ export const BeerLambertSimulator: React.FC = () => {
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
           <div className="text-[11px] text-slate-400">量測區間提示</div>
           <div className="font-mono text-sm font-semibold text-emerald-300">
-            {absorbance < 0.1 ? '偏低 (雜訊敏感)' : absorbance > 2.0 ? '偏高 (雜散光風險)' : '黃金線性區'}
+            {absorbance < 0.1 ? '偏低 (雜訊敏感)' : absorbance > 1.0 ? '高吸光 (宜稀釋)' : '常用工作範圍'}
           </div>
         </div>
       </div>

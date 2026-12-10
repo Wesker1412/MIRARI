@@ -77,7 +77,7 @@ export const SnellTirSimulator: React.FC = () => {
             }}
             className="rounded-lg border border-emerald-700/70 bg-emerald-950/60 px-2.5 py-1 text-xs text-emerald-300 hover:bg-emerald-900/60"
           >
-            光纖纖芯 (1.48 → 1.46, 82°)
+            光纖纖芯 (1.48 → 1.46, 入射角 82°)
           </button>
         </div>
       </div>
@@ -138,7 +138,7 @@ export const SnellTirSimulator: React.FC = () => {
       <div className="mt-4">
         <label className="block rounded-xl border border-slate-800 bg-slate-900/60 p-3 text-xs">
           <div className="mb-1 flex justify-between">
-            <span className="text-slate-300">入射角 θ₁（相對法線）</span>
+            <span className="text-slate-300">入射角 θ₁（相對法線，距介面 {(90 - theta1Deg).toFixed(1)}°）</span>
             <span className="font-mono text-amber-300">{theta1Deg.toFixed(1)}°</span>
           </div>
           <input
