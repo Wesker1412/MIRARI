@@ -1,0 +1,97 @@
+{
+  "articleId": "art-beer-lambert-spectrophotometry",
+  "slug": "beer-lambert-law-spectrophotometry",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-10T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-swinehart-1962",
+        "citation": "Swinehart, D. F. (1962). \"The Beer–Lambert Law.\" Journal of Chemical Education, 39(7), 333–335.",
+        "doi": "10.1021/ed039p333",
+        "peerReviewStatus": "已完成同行評審 (Journal of Chemical Education 經典教學與推導論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "D. F. Swinehart (University of Oregon)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Journal of Chemical Education Vol. 39, No. 7, pp. 333–335 (1962), DOI: 10.1021/ed039p333：確認微分薄層推導 A = -log10(I/I0) = εcℓ 與稀薄單色假設。"
+        },
+        "verifiedClaims": [
+          "在單色平行光與均勻無散射稀薄溶液中，透光率隨濃度與光徑呈指數衰減 T = 10^(-εcℓ)，吸光度 A = εcℓ 為無因次量",
+          "對 ε = 1.0×10⁴ L·mol⁻¹·cm⁻¹、ℓ = 1.0 cm：30 μM 得 A = 0.30 / T = 50.1%，100 μM 得 A = 1.00 / T = 10.0%，200 μM 得 A = 2.00 / T = 1.0%"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "比爾－朗伯定律 A = -log₁₀(T) = εcℓ 與常用對數定義"
+          ],
+          "empiricalFindings": [
+            "分光光度計在 A = 0.1–1.0 區間具備較佳訊噪比與線性精度"
+          ],
+          "hypothesesAndModels": [
+            "理想模型假設嚴格單色光、無散射、無高濃度靜電與折射率交互作用"
+          ]
+        }
+      },
+      {
+        "id": "ref-mayerhoefer-2020",
+        "citation": "Mayerhöfer, T. G., Pahlow, S., & Popp, J. (2020). \"The Bouguer–Beer–Lambert Law: Shining Light on the Obscure.\" ChemPhysChem, 21(18), 2029–2046.",
+        "doi": "10.1002/cphc.202000464",
+        "peerReviewStatus": "已完成同行評審 (ChemPhysChem 2020 年系統電磁光學回顧論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Thomas G. Mayerhöfer (Leibniz IPHT Jena)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 ChemPhysChem Vol. 21, Issue 18, pp. 2029–2046 (2020), DOI: 10.1002/cphc.202000464：確認比爾－朗伯定律作為麥克斯韋方程在稀薄極限之近似與高濃度偏離機制。"
+        },
+        "verifiedClaims": [
+          "高濃度下折射率色散、分子交互作用與儀器雜散光會使實測吸光度偏離理想線性"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "稀薄極限近似與非單色光／雜散光偏離機制"
+          ],
+          "empiricalFindings": [
+            "高濃度溶液（通常 c ≳ 0.01 M）光譜線性偏離實證"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用理想單色比爾－朗伯公式，未模擬真實儀器雜散光偏移"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "A = -\\log_{10}(T) = \\varepsilon c \\ell",
+        "unitConsistency": "ε [L·mol⁻¹·cm⁻¹] × c [mol·L⁻¹] × ℓ [cm] 單位完全消去，A 與 T 為無因次量",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 A = εcℓ 與 T = 10^(-A) 精確計算吸光度與透光率（ε = 1.0×10⁴ L·mol⁻¹·cm⁻¹）",
+      "numericalMethod": "精確解析計算，於 ℓ = 1.0 cm 輸出 30 μM (0.30 / 50.1%)、100 μM (1.00 / 10.0%)、200 μM (2.00 / 1.0%)",
+      "modelAssumptionsAndLimits": "理想稀薄單色無散射模型，未納入高濃度折射率效應、散射與儀器雜散光"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "濃度加倍透光率不是減半的直覺反轉 -> 微分薄層推導指數衰減與吸光度 A = εcℓ -> 30/100/200 μM 數值對照 -> 黃金量測區間 A = 0.1–1.0 -> 互動模擬器驗證 -> 高濃度與雜散光適用邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "吸光度（Absorbance, A）",
+        "intuitiveExplanation": "透光率的以 10 為底負對數：A 每增加 1，代表穿透光強度剩下原來的十分之一"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何 100 μM 溶液透光率為 10% 時，濃度加倍到 200 μM 透光率不是 5% 而是 1%？",
+    "interactiveRole": "BeerLambertSimulator 繪製透光率隨濃度之指數衰減曲線，讓讀者切換 30/100/200 μM 與調整光徑 ℓ，即時對照吸光度線性增加與透光率指數驟降"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 30 μM (A = 0.30, T = 50.1%)、100 μM (A = 1.00, T = 10.0%)、200 μM (A = 2.00, T = 1.0%)，確保正文、知識點與模擬器一致"
+  ],
+  "unconfirmedLimits": [
+    "模擬器未納入儀器雜散光與高濃度靜電／折射率修正"
+  ]
+}

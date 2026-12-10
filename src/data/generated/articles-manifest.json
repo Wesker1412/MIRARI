@@ -658,7 +658,7 @@
       }
     ],
     "totalWordCount": 4967,
-    "lastIndexedAt": "2026-12-09T09:46:47.031Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.804Z"
   },
   {
     "id": "art-neuron-action-potential",
@@ -1100,7 +1100,7 @@
       }
     ],
     "totalWordCount": 1930,
-    "lastIndexedAt": "2026-12-09T09:46:47.037Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.814Z"
   },
   {
     "id": "art-active-matter-vicsek",
@@ -1976,7 +1976,7 @@
       }
     ],
     "totalWordCount": 6268,
-    "lastIndexedAt": "2026-12-09T09:46:47.042Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.824Z"
   },
   {
     "id": "art-altermagnetism-spin-splitting",
@@ -2730,7 +2730,7 @@
       }
     ],
     "totalWordCount": 5790,
-    "lastIndexedAt": "2026-12-09T09:46:47.048Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.831Z"
   },
   {
     "id": "art-ambient-nickelate-superconductivity",
@@ -3393,7 +3393,7 @@
       }
     ],
     "totalWordCount": 5606,
-    "lastIndexedAt": "2026-12-09T09:46:47.054Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.838Z"
   },
   {
     "id": "art-amoc-tipping-fovs",
@@ -4136,7 +4136,7 @@
       }
     ],
     "totalWordCount": 4961,
-    "lastIndexedAt": "2026-12-09T09:46:47.057Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.843Z"
   },
   {
     "id": "art-amygdala-memory-encoding",
@@ -4672,7 +4672,7 @@
       }
     ],
     "totalWordCount": 2692,
-    "lastIndexedAt": "2026-12-09T09:46:47.059Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.846Z"
   },
   {
     "id": "art-anderson-localization",
@@ -5328,7 +5328,7 @@
       }
     ],
     "totalWordCount": 4276,
-    "lastIndexedAt": "2026-12-09T09:46:47.061Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.850Z"
   },
   {
     "id": "art-atp-synthase-rotary",
@@ -6010,7 +6010,7 @@
       }
     ],
     "totalWordCount": 3670,
-    "lastIndexedAt": "2026-12-09T09:46:47.063Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.854Z"
   },
   {
     "id": "art-attosecond-hhg",
@@ -6634,7 +6634,7 @@
       }
     ],
     "totalWordCount": 4727,
-    "lastIndexedAt": "2026-12-09T09:46:47.065Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.857Z"
   },
   {
     "id": "art-bacterial-chemotaxis",
@@ -7672,7 +7672,7 @@
       }
     ],
     "totalWordCount": 7882,
-    "lastIndexedAt": "2026-12-09T09:46:47.068Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.864Z"
   },
   {
     "id": "art-bb84-quantum-key-distribution",
@@ -8219,7 +8219,7 @@
       }
     ],
     "totalWordCount": 3704,
-    "lastIndexedAt": "2026-12-09T09:46:47.075Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.871Z"
   },
   {
     "id": "art-bcs-superconductivity",
@@ -9007,7 +9007,326 @@
       }
     ],
     "totalWordCount": 4019,
-    "lastIndexedAt": "2026-12-09T09:46:47.077Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.874Z"
+  },
+  {
+    "id": "art-beer-lambert-spectrophotometry",
+    "slug": "beer-lambert-law-spectrophotometry",
+    "version": 1,
+    "publishedDate": "2026-12-10",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "analytical_optics_law",
+    "format": "depth",
+    "formatBadgeText": "物理化學與光譜分析",
+    "title": "為何溶液濃度加倍時透光率不是減半？比爾－朗伯定律與吸光度的對數線性關係",
+    "subtitle": "從 Swinehart（1962）與 Mayerhöfer 等人（2020）光譜分析架構出發，推導 A = εcℓ = −log₁₀(T) 的指數衰減機制與高濃度偏離邊界",
+    "summary": "在生化檢驗與環境水質分析中，分光光度計只需讓一束單色光穿過樣本管，就能精準反推出溶質濃度。然而直覺常讓人誤以為「濃度加倍、透光率就減半」；實際上，光強度隨穿透深度呈指數衰減，真正與濃度 c 及光徑 ℓ 成正比的是以 10 為底的負對數——吸光度 A = εcℓ = −log₁₀(T)。本文結合 D. F. Swinehart（1962）與 T. G. Mayerhöfer 等人（2020）的系統回顧，以莫耳吸光係數 ε = 1.0×10⁴ L·mol⁻¹·cm⁻¹、標準 1.0 cm 比色皿為例，精算 30 μM（A = 0.30, T = 50.1%）、100 μM（A = 1.00, T = 10.0%）與 200 μM（A = 2.00, T = 1.0%）的精確對應，並釐清稀薄、單色、無散射溶液的適用邊界。",
+    "topicIds": [
+      "topic-optics-photonics",
+      "topic-quantum-matter"
+    ],
+    "tags": [
+      "比爾朗伯定律",
+      "吸光度",
+      "分光光度計",
+      "透光率",
+      "莫耳吸光係數",
+      "光譜分析"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "BeerLambertSimulator",
+    "interactiveType": "beer_lambert_absorption",
+    "estimatedReadTimeMinutes": 12,
+    "leadParagraph": "走進任何一座化學或分子生物實驗室，你都會看到實驗人員把一管淡藍或淡黃色的透明溶液放進分光光度計，幾秒內螢幕就跳出精確到微莫耳（μM）的濃度讀數。但如果一管 100 μM 的溶液已經擋掉了 90% 的入射光（只剩 10% 穿透），把濃度加倍到 200 μM 時，透光率會變成 5% 嗎？答案是錯——它會一口氣暴跌到只剩 1.0%！",
+    "quoteLead": "每一層等厚的均勻溶液都按相同比例吸收穿過它的光，因此透光率呈指數衰減，而吸光度 A = −log₁₀(T) 才與濃度和光徑保持線性正比。",
+    "authors": [
+      {
+        "name": "MIRARI 物理化學與光譜分析組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-swinehart-1962",
+        "citation": "Swinehart, D. F. (1962). \"The Beer–Lambert Law.\" Journal of Chemical Education, 39(7), 333–335.",
+        "doi": "10.1021/ed039p333"
+      },
+      {
+        "id": "ref-mayerhoefer-2020",
+        "citation": "Mayerhöfer, T. G., Pahlow, S., & Popp, J. (2020). \"The Bouguer–Beer–Lambert Law: Shining Light on the Obscure.\" ChemPhysChem, 21(18), 2029–2046.",
+        "doi": "10.1002/cphc.202000464"
+      }
+    ],
+    "contentHash": "7d3b8b090180a2cdee1441977b8966c36a14120ca29c5142b7ee7cf74a34be3d",
+    "sections": [
+      {
+        "id": "sec-1-22908d",
+        "title": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律",
+        "level": 2,
+        "paragraphs": [
+          "設一束強度為 $I_0$ 的**單色平行光**垂直射入均勻、無散射的稀薄吸光溶液。將總光徑 $\\ell$ 切成無數厚度為 $\\mathrm{d}x$ 的極薄液層：每一薄層內的吸光分子數正比於溶質濃度 $c$ 與厚度 $\\mathrm{d}x$，因此光強度在該薄層的相對衰減量 $-\\mathrm{d}I / I$ 滿足（詳見 Swinehart, 1962）：",
+          "$$-\\frac{\\mathrm{d}I}{I} = \\kappa c\\,\\mathrm{d}x$$",
+          "從入口 $x = 0$（強度 $I_0$）積分至出口 $x = \\ell$（強度 $I$），並依分析化學慣例改寫為常用對數（以 $10$ 為底，令 $\\varepsilon = \\kappa / \\ln 10$），即得**比爾－朗伯定律（Beer–Lambert Law）**：",
+          "$$A = -\\log_{10}\\!\\left(\\frac{I}{I_0}\\right) = -\\log_{10}(T) = \\varepsilon c \\ell$$",
+          "其中 $T = I/I_0 = 10^{-A}$ 為無因次**透光率（Transmittance）**。請檢驗因次：莫耳吸光係數 $\\varepsilon$ 單位為 $\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{cm}^{-1}$，濃度 $c$ 為 $\\text{mol}\\cdot\\text{L}^{-1}$，光徑 $\\ell$ 為 $\\text{cm}$，三者相乘所有單位完全消去，吸光度 $A$ 為無因次純數。",
+          "以常見標準設定 $\\varepsilon = 1.0 \\times 10^4\\,\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{cm}^{-1}$、比色皿光徑 $\\ell = 1.0\\,\\text{cm}$ 為例：\n- **$c = 30\\,\\mu\\text{M}$（$3.0 \\times 10^{-5}\\,\\text{mol/L}$）**：$A = \\mathbf{0.30}$，透光率 $T = 10^{-0.30} \\approx \\mathbf{50.1\\%}$；\n- **$c = 100\\,\\mu\\text{M}$（$1.0 \\times 10^{-4}\\,\\text{mol/L}$）**：$A = \\mathbf{1.00}$，透光率 $T = 10^{-1.00} = \\mathbf{10.0\\%}$；\n- **$c = 200\\,\\mu\\text{M}$（$2.0 \\times 10^{-4}\\,\\text{mol/L}$）**：$A = \\mathbf{2.00}$，透光率 $T = 10^{-2.00} = \\mathbf{1.0\\%}$。",
+          "這正是為何吸光度每增加 $1$，透光率就縮小為原來的十分之一，而不是線性減半。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-9521fc58",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-1-22908d",
+            "sectionTitle": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律",
+            "paragraphIndex": 0,
+            "exactQuote": "設一束強度為 $I_0$ 的**單色平行光**垂直射入均勻、無散射的稀薄吸光溶液。",
+            "charStart": 0,
+            "charEnd": 41,
+            "contentHash": "9521fc585638d2b24763ccb2cc68617253906815fc7b5a32aa82e994515008f7",
+            "contextNote": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-39709e27",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-1-22908d",
+            "sectionTitle": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律",
+            "paragraphIndex": 0,
+            "exactQuote": "將總光徑 $\\ell$ 切成無數厚度為 $\\mathrm{d}x$ 的極薄液層：每一薄層內的吸光分子數正比於溶質濃度 $c$ 與厚度 $\\mathrm{d}x$，因此光強度在該薄層的相對衰減量 $-\\mathrm{d}I / I$ 滿足（詳見 Swinehart, 1962）：",
+            "charStart": 42,
+            "charEnd": 181,
+            "contentHash": "39709e27c2ccf9ffd4f936584e537c2a297df53494cf2ac355c80d3a0ebb9d5e",
+            "contextNote": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-445fea90",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-1-22908d",
+            "sectionTitle": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律",
+            "paragraphIndex": 2,
+            "exactQuote": "從入口 $x = 0$（強度 $I_0$）積分至出口 $x = \\ell$（強度 $I$），並依分析化學慣例改寫為常用對數（以 $10$ 為底，令 $\\varepsilon = \\kappa / \\ln 10$），即得**比爾－朗伯定律（Beer–Lambert Law）**：",
+            "charStart": 364,
+            "charEnd": 503,
+            "contentHash": "445fea907feb3d9f909df16c19f141c5bd204a58b0490ead06c55d52bf82a568",
+            "contextNote": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-254d9e94",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-1-22908d",
+            "sectionTitle": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律",
+            "paragraphIndex": 4,
+            "exactQuote": "其中 $T = I/I_0 = 10^{-A}$ 為無因次**透光率（Transmittance）**。",
+            "charStart": 645,
+            "charEnd": 697,
+            "contentHash": "254d9e94085a34fc4e7094b6cf26d634dd1c2e8bc4189e05736278849d9b10ef",
+            "contextNote": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律 · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-48fe008e",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-1-22908d",
+            "sectionTitle": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律",
+            "paragraphIndex": 4,
+            "exactQuote": "請檢驗因次：莫耳吸光係數 $\\varepsilon$ 單位為 $\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{cm}^{-1}$，濃度 $c$ 為 $\\text{mol}\\cdot\\text{L}^{-1}$，光徑 $\\ell$ 為 $\\text{cm}$，三者相乘所有單位完全消去，吸光度 $A$ 為無因次純數。",
+            "charStart": 698,
+            "charEnd": 871,
+            "contentHash": "48fe008eb6a1de604dadc3e13a060ef928b6566112b85be09e11de3684f738d1",
+            "contextNote": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律 · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-5d390088",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-1-22908d",
+            "sectionTitle": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律",
+            "paragraphIndex": 5,
+            "exactQuote": "以常見標準設定 $\\varepsilon = 1.0 \\times 10^4\\,\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{cm}^{-1}$、比色皿光徑 $\\ell = 1.0\\,\\text{cm}$ 為例：\n- **$c = 30\\,\\mu\\text{M}$（$3.0 \\times 10^{-5}\\,\\text{mol/L}$）**：$A = \\mathbf{0.30}$，透光率 $T = 10^{-0.30} \\approx \\mathbf{50.1\\%}$；\n- **$c = 100\\,\\mu\\text{M}$（$1.0 \\times 10^{-4}\\,\\text{mol/L}$）**：$A = \\mathbf{1.00}$，透光率 $T = 10^{-1.00} = \\mathbf{10.0\\%}$；\n- **$c = 200\\,\\mu\\text{M}$（$2.0 \\times 10^{-4}\\,\\text{mol/L}$）**：$A = \\mathbf{2.00}$，透光率 $T = 10^{-2.00} = \\mathbf{1.0\\%}$。",
+            "charStart": 1099,
+            "charEnd": 1600,
+            "contentHash": "5d39008876c025ce867c33a3a66f0fcc4bc2aa272590dde348e9dd15880d1255",
+            "contextNote": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律 · 第 6 段"
+          },
+          {
+            "sentenceId": "sent-61fab50a",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-1-22908d",
+            "sectionTitle": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律",
+            "paragraphIndex": 6,
+            "exactQuote": "這正是為何吸光度每增加 $1$，透光率就縮小為原來的十分之一，而不是線性減半。",
+            "charStart": 2104,
+            "charEnd": 2143,
+            "contentHash": "61fab50a1f68fa9842a47fe803d4a1f85911a6b81267c191c9998ca8075fc9cb",
+            "contextNote": "一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律 · 第 7 段"
+          }
+        ],
+        "formulas": [
+          "$$-\\frac{\\mathrm{d}I}{I} = \\kappa c\\,\\mathrm{d}x$$",
+          "$$A = -\\log_{10}\\!\\left(\\frac{I}{I_0}\\right) = -\\log_{10}(T) = \\varepsilon c \\ell$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-69cbcd",
+        "title": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？",
+        "level": 2,
+        "paragraphs": [
+          "在真實分光光度計中，偵測器量測的是光強度比值 $T = I/I_0$，而非直接讀取 $A$。當吸光度過低（$A < 0.05$，$T > 89\\%$）時，微小的光源漂移就會在 $I/I_0$ 上造成可觀的相對濃度誤差；反過來，當吸光度過高（$A > 2.0$，$T < 1\\%$）時，穿透樣本的訊號極度微弱，儀器內部的**雜散光（Stray Light）**與暗電流雜訊會迅速主導讀數，使實測吸光度曲線向下彎曲、不再隨濃度線性上升。",
+          "因此實驗室在測定高濃度樣本時，通常會先進行定量稀釋，讓讀數落回 $A \\approx 0.1\\text{–}1.0$ 的高精準區間。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-cd74bea4",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-2-69cbcd",
+            "sectionTitle": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？",
+            "paragraphIndex": 0,
+            "exactQuote": "在真實分光光度計中，偵測器量測的是光強度比值 $T = I/I_0$，而非直接讀取 $A$。",
+            "charStart": 2185,
+            "charEnd": 2231,
+            "contentHash": "cd74bea49a83b2a037c7b930fe6ba353df68e2b42fac1c95fd8bc3f8acdf0bfe",
+            "contextNote": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-04378c8a",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-2-69cbcd",
+            "sectionTitle": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？",
+            "paragraphIndex": 0,
+            "exactQuote": "當吸光度過低（$A < 0.05$，$T > 89\\%$）時，微小的光源漂移就會在 $I/I_0$ 上造成可觀的相對濃度誤差；反過來，當吸光度過高（$A > 2.0$，$T < 1\\%$）時，穿透樣本的訊號極度微弱，儀器內部的**雜散光（Stray Light）**與暗電流雜訊會迅速主導讀數，使實測吸光度曲線向下彎曲、不再隨濃度線性上升。",
+            "charStart": 2232,
+            "charEnd": 2402,
+            "contentHash": "04378c8ab456fadc5eee21a60b8b358fa1d628d5e6e829e0439654daa35a65fe",
+            "contextNote": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-d991d154",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-2-69cbcd",
+            "sectionTitle": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？",
+            "paragraphIndex": 1,
+            "exactQuote": "因此實驗室在測定高濃度樣本時，通常會先進行定量稀釋，讓讀數落回 $A \\approx 0.1\\text{–}1.0$ 的高精準區間。",
+            "charStart": 2621,
+            "charEnd": 2687,
+            "contentHash": "d991d154a5071da5f3bfb672aa407eccc7c8677ce67e8fb8b3cac1f734220c2d",
+            "contextNote": "二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？ · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-ef4047",
+        "title": "三、動手驗證：濃度、光徑與透光率指數衰減曲線",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器以精確比爾－朗伯理想模型 $A = \\varepsilon c \\ell$ 與 $T = 10^{-A}$（固定 $\\varepsilon = 1.0 \\times 10^4\\,\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{cm}^{-1}$，預設 $c = 100\\,\\mu\\text{M}$、光徑 $\\ell = 1.0\\,\\text{cm}$）即時繪製透光率隨濃度之指數衰減曲線：",
+          "1. **核對預設基準**：在預設 $c = 100\\,\\mu\\text{M}$、$\\ell = 1.0\\,\\text{cm}$ 下，確認吸光度 $A = 1.00$、透光率 $T = 10.0\\%$。\n2. **驗證「半透光」與「加倍濃度」**：依序點擊「30 μM（約半透光）」確認 $A = 0.30$、$T = 50.1\\%$；再點擊「200 μM（雙倍濃度）」確認 $A = 2.00$、透光率暴跌至 $1.0\\%$ 而非 $5\\%$。\n3. **驗證光徑等價性**：將濃度維持在 $100\\,\\mu\\text{M}$ 並把光徑 $\\ell$ 調至 `2.0 cm`，確認與「$200\\,\\mu\\text{M}$、$1.0\\,\\text{cm}$」給出完全相同的 $A = 2.00$ 與 $T = 1.0\\%$。",
+          "<InteractiveExperiment id=\"BeerLambertSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-ce81d190",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-3-ef4047",
+            "sectionTitle": "三、動手驗證：濃度、光徑與透光率指數衰減曲線",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器以精確比爾－朗伯理想模型 $A = \\varepsilon c \\ell$ 與 $T = 10^{-A}$（固定 $\\varepsilon = 1.0 \\times 10^4\\,\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{cm}^{-1}$，預設 $c = 100\\,\\mu\\text{M}$、光徑 $\\ell = 1.0\\,\\text{cm}$）即時繪製透光率隨濃度之指數衰減曲線：",
+            "charStart": 2756,
+            "charEnd": 2970,
+            "contentHash": "ce81d19042d50bbeeb8c7fefa0964ce52b11dc6f74074cc2b4b613e7c2338fe6",
+            "contextNote": "三、動手驗證：濃度、光徑與透光率指數衰減曲線 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-191ab0c3",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-3-ef4047",
+            "sectionTitle": "三、動手驗證：濃度、光徑與透光率指數衰減曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **核對預設基準**：在預設 $c = 100\\,\\mu\\text{M}$、$\\ell = 1.0\\,\\text{cm}$ 下，確認吸光度 $A = 1.00$、透光率 $T = 10.0\\%$。",
+            "charStart": 3187,
+            "charEnd": 3288,
+            "contentHash": "191ab0c3b16f84b91d059f7130d35a5d1b1e8af0d092ecdf4da1b96d4ed301d6",
+            "contextNote": "三、動手驗證：濃度、光徑與透光率指數衰減曲線 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-72d4d060",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-3-ef4047",
+            "sectionTitle": "三、動手驗證：濃度、光徑與透光率指數衰減曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **驗證「半透光」與「加倍濃度」**：依序點擊「30 μM（約半透光）」確認 $A = 0.30$、$T = 50.1\\%$；再點擊「200 μM（雙倍濃度）」確認 $A = 2.00$、透光率暴跌至 $1.0\\%$ 而非 $5\\%$。",
+            "charStart": 3289,
+            "charEnd": 3410,
+            "contentHash": "72d4d0608870df93e064ff192d8b59de4521fda62ebfc82f37be617b5edbb738",
+            "contextNote": "三、動手驗證：濃度、光徑與透光率指數衰減曲線 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-afd63f1d",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-3-ef4047",
+            "sectionTitle": "三、動手驗證：濃度、光徑與透光率指數衰減曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **驗證光徑等價性**：將濃度維持在 $100\\,\\mu\\text{M}$ 並把光徑 $\\ell$ 調至 `2.0 cm`，確認與「$200\\,\\mu\\text{M}$、$1.0\\,\\text{cm}$」給出完全相同的 $A = 2.00$ 與 $T = 1.0\\%$。",
+            "charStart": 3411,
+            "charEnd": 3549,
+            "contentHash": "afd63f1d381d028d6735d168df3be7afe4dcddea3ac5534e3b07b844be66478e",
+            "contextNote": "三、動手驗證：濃度、光徑與透光率指數衰減曲線 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "BeerLambertSimulator"
+      },
+      {
+        "id": "sec-4-068939",
+        "title": "四、理想線性定律的適用邊界",
+        "level": 2,
+        "paragraphs": [
+          "正如 Mayerhöfer 等人（2020）在《ChemPhysChem》從麥克斯韋電磁理論出發所詳述，比爾－朗伯定律本質上是一個**稀薄極限近似**，以下條件被破壞時會出現顯著偏離：\n- **高濃度交互作用**：當溶質濃度過高（通常 $c \\gtrsim 0.01\\,\\text{mol/L}$）時，溶質分子間的靜電交互作用與溶液折射率變化會改變有效 $\\varepsilon$，破壞嚴格線性。\n- **非單色光與雜散光**：若入射光頻寬寬於吸收峰寬度，不同波長具不同 $\\varepsilon(\\lambda)$，合成吸光度將低於理想線性外推。\n- **散射與化學平衡偏移**：懸浮微粒造成的瑞利／米氏散射，或酸鹼解離隨稀釋比例改變（如重鉻酸鹽／鉻酸鹽平衡），都會使單一 $\\varepsilon$ 假設失效。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-b530eac7",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-4-068939",
+            "sectionTitle": "四、理想線性定律的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "正如 Mayerhöfer 等人（2020）在《ChemPhysChem》從麥克斯韋電磁理論出發所詳述，比爾－朗伯定律本質上是一個**稀薄極限近似**，以下條件被破壞時會出現顯著偏離：\n- **高濃度交互作用**：當溶質濃度過高（通常 $c \\gtrsim 0.01\\,\\text{mol/L}$）時，溶質分子間的靜電交互作用與溶液折射率變化會改變有效 $\\varepsilon$，破壞嚴格線性。",
+            "charStart": 3914,
+            "charEnd": 4112,
+            "contentHash": "b530eac7381c0e3f40ed6cf920e57afd1cecb26fd25e5b4f5aa9c6a8314ead18",
+            "contextNote": "四、理想線性定律的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-b40a0f19",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-4-068939",
+            "sectionTitle": "四、理想線性定律的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "- **非單色光與雜散光**：若入射光頻寬寬於吸收峰寬度，不同波長具不同 $\\varepsilon(\\lambda)$，合成吸光度將低於理想線性外推。",
+            "charStart": 4113,
+            "charEnd": 4188,
+            "contentHash": "b40a0f197bfb428d312b152eeb76df65a05f66a4adf1f00219fcd19281b235f3",
+            "contextNote": "四、理想線性定律的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-2f444111",
+            "articleId": "art-beer-lambert-spectrophotometry",
+            "sectionId": "sec-4-068939",
+            "sectionTitle": "四、理想線性定律的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "- **散射與化學平衡偏移**：懸浮微粒造成的瑞利／米氏散射，或酸鹼解離隨稀釋比例改變（如重鉻酸鹽／鉻酸鹽平衡），都會使單一 $\\varepsilon$ 假設失效。",
+            "charStart": 4189,
+            "charEnd": 4271,
+            "contentHash": "2f44411105ae1ba1192947d4c74d6130e825fbad3eb00eeaddb8c1ef5d1faa45",
+            "contextNote": "四、理想線性定律的適用邊界 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 2379,
+    "lastIndexedAt": "2026-12-10T01:04:11.879Z"
   },
   {
     "id": "art-bell-inequality-entanglement",
@@ -9747,7 +10066,7 @@
       }
     ],
     "totalWordCount": 4130,
-    "lastIndexedAt": "2026-12-09T09:46:47.081Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.883Z"
   },
   {
     "id": "art-bz-chemical-oscillator",
@@ -10268,7 +10587,7 @@
       }
     ],
     "totalWordCount": 3103,
-    "lastIndexedAt": "2026-12-09T09:46:47.083Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.889Z"
   },
   {
     "id": "art-bernoulli-venturi-pressure",
@@ -10320,7 +10639,7 @@
         "url": "https://media.library.caltech.edu/CaltechBOOK%3A1995.001/chap1.htm"
       }
     ],
-    "contentHash": "f20fcc037ad5eefea8b94e3e6f89f8ffa32ac0418e25ffe7e7217185c39ec3b9",
+    "contentHash": "b86c6a53ba6006f34c04c28a6e47726c252478fcb5997cec0f2c62996e6112d2",
     "sections": [
       {
         "id": "sec-1-7c3f6a",
@@ -10616,7 +10935,7 @@
       }
     ],
     "totalWordCount": 2609,
-    "lastIndexedAt": "2026-12-09T09:46:47.085Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.894Z"
   },
   {
     "id": "art-biomolecular-condensates",
@@ -11418,7 +11737,7 @@
       }
     ],
     "totalWordCount": 5300,
-    "lastIndexedAt": "2026-12-09T09:46:47.087Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.898Z"
   },
   {
     "id": "art-biomolecular-diffusion-af3",
@@ -11891,7 +12210,7 @@
       }
     ],
     "totalWordCount": 3276,
-    "lastIndexedAt": "2026-12-09T09:46:47.090Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.904Z"
   },
   {
     "id": "art-bismuth-sulfide-photovoltaics",
@@ -12523,7 +12842,7 @@
       }
     ],
     "totalWordCount": 2919,
-    "lastIndexedAt": "2026-12-09T09:46:47.093Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.907Z"
   },
   {
     "id": "art-blackbody-planck-quantum",
@@ -13244,7 +13563,7 @@
       }
     ],
     "totalWordCount": 5352,
-    "lastIndexedAt": "2026-12-09T09:46:47.095Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.911Z"
   },
   {
     "id": "art-boson-sampling-quantum",
@@ -13960,7 +14279,7 @@
       }
     ],
     "totalWordCount": 3703,
-    "lastIndexedAt": "2026-12-09T09:46:47.097Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.916Z"
   },
   {
     "id": "art-brachistochrone-variational",
@@ -14711,7 +15030,7 @@
       }
     ],
     "totalWordCount": 4608,
-    "lastIndexedAt": "2026-12-09T09:46:47.099Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.918Z"
   },
   {
     "id": "art-bragg-diffraction-xray",
@@ -15155,7 +15474,7 @@
       }
     ],
     "totalWordCount": 3085,
-    "lastIndexedAt": "2026-12-09T09:46:47.101Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.921Z"
   },
   {
     "id": "art-brewster-angle-fresnel",
@@ -15550,7 +15869,7 @@
       }
     ],
     "totalWordCount": 2882,
-    "lastIndexedAt": "2026-12-09T09:46:47.105Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.924Z"
   },
   {
     "id": "art-bridge-rna-is110",
@@ -16412,7 +16731,7 @@
       }
     ],
     "totalWordCount": 6060,
-    "lastIndexedAt": "2026-12-09T09:46:47.108Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.931Z"
   },
   {
     "id": "art-brownian-ratchet-motors",
@@ -17117,7 +17436,7 @@
       }
     ],
     "totalWordCount": 3332,
-    "lastIndexedAt": "2026-12-09T09:46:47.114Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.935Z"
   },
   {
     "id": "art-car-t-immunology",
@@ -17693,7 +18012,7 @@
       }
     ],
     "totalWordCount": 3087,
-    "lastIndexedAt": "2026-12-09T09:46:47.116Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.937Z"
   },
   {
     "id": "art-casimir-vacuum-force",
@@ -18266,7 +18585,7 @@
       }
     ],
     "totalWordCount": 3944,
-    "lastIndexedAt": "2026-12-09T09:46:47.118Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.939Z"
   },
   {
     "id": "art-cellular-automata-universality",
@@ -18906,7 +19225,7 @@
       }
     ],
     "totalWordCount": 4616,
-    "lastIndexedAt": "2026-12-09T09:46:47.120Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.947Z"
   },
   {
     "id": "art-central-limit-theorem-galton",
@@ -19333,7 +19652,7 @@
       }
     ],
     "totalWordCount": 2968,
-    "lastIndexedAt": "2026-12-09T09:46:47.122Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.953Z"
   },
   {
     "id": "art-chandrasekhar-limit",
@@ -20053,7 +20372,7 @@
       }
     ],
     "totalWordCount": 3556,
-    "lastIndexedAt": "2026-12-09T09:46:47.123Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.956Z"
   },
   {
     "id": "art-chaos-double-pendulum",
@@ -20576,7 +20895,7 @@
       }
     ],
     "totalWordCount": 2065,
-    "lastIndexedAt": "2026-12-09T09:46:47.124Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.963Z"
   },
   {
     "id": "art-cherenkov-radiation",
@@ -21257,7 +21576,7 @@
       }
     ],
     "totalWordCount": 4353,
-    "lastIndexedAt": "2026-12-09T09:46:47.128Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.966Z"
   },
   {
     "id": "art-chladni-vibrating-plate-modes",
@@ -21655,7 +21974,7 @@
       }
     ],
     "totalWordCount": 3252,
-    "lastIndexedAt": "2026-12-09T09:46:47.130Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.968Z"
   },
   {
     "id": "art-circadian-feedback-oscillator",
@@ -22190,7 +22509,7 @@
       }
     ],
     "totalWordCount": 3671,
-    "lastIndexedAt": "2026-12-09T09:46:47.131Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.970Z"
   },
   {
     "id": "art-clausius-clapeyron-phase-boiling",
@@ -22601,7 +22920,7 @@
       }
     ],
     "totalWordCount": 3841,
-    "lastIndexedAt": "2026-12-09T09:46:47.133Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.972Z"
   },
   {
     "id": "art-compressed-sensing-l1",
@@ -23528,7 +23847,7 @@
       }
     ],
     "totalWordCount": 6694,
-    "lastIndexedAt": "2026-12-09T09:46:47.134Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.974Z"
   },
   {
     "id": "art-coriolis-geostrophic",
@@ -24201,7 +24520,7 @@
       }
     ],
     "totalWordCount": 3371,
-    "lastIndexedAt": "2026-12-09T09:46:47.139Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.979Z"
   },
   {
     "id": "art-crispr-prime-editing",
@@ -25311,7 +25630,7 @@
       }
     ],
     "totalWordCount": 5882,
-    "lastIndexedAt": "2026-12-09T09:46:47.141Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.983Z"
   },
   {
     "id": "art-desi-bao-dark-energy",
@@ -25933,7 +26252,7 @@
       }
     ],
     "totalWordCount": 4769,
-    "lastIndexedAt": "2026-12-09T09:46:47.144Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.987Z"
   },
   {
     "id": "art-donnan-osmosis",
@@ -26589,7 +26908,7 @@
       }
     ],
     "totalWordCount": 4846,
-    "lastIndexedAt": "2026-12-09T09:46:47.148Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.990Z"
   },
   {
     "id": "art-drosophila-connectome-flywire",
@@ -27233,7 +27552,7 @@
       }
     ],
     "totalWordCount": 4740,
-    "lastIndexedAt": "2026-12-09T09:46:47.151Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.994Z"
   },
   {
     "id": "art-earth-inner-core-backtracking",
@@ -28105,7 +28424,7 @@
       }
     ],
     "totalWordCount": 6116,
-    "lastIndexedAt": "2026-12-09T09:46:47.153Z"
+    "lastIndexedAt": "2026-12-10T01:04:11.998Z"
   },
   {
     "id": "art-entorhinal-grid-cells",
@@ -28613,7 +28932,7 @@
       }
     ],
     "totalWordCount": 2970,
-    "lastIndexedAt": "2026-12-09T09:46:47.156Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.002Z"
   },
   {
     "id": "art-eht-polarization-magnetic-fields",
@@ -29412,7 +29731,7 @@
       }
     ],
     "totalWordCount": 4301,
-    "lastIndexedAt": "2026-12-09T09:46:47.158Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.004Z"
   },
   {
     "id": "art-faraday-parametric-waves",
@@ -30102,7 +30421,7 @@
       }
     ],
     "totalWordCount": 4638,
-    "lastIndexedAt": "2026-12-09T09:46:47.160Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.017Z"
   },
   {
     "id": "art-feynman-path-integral",
@@ -30700,7 +31019,7 @@
       }
     ],
     "totalWordCount": 4351,
-    "lastIndexedAt": "2026-12-09T09:46:47.164Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.020Z"
   },
   {
     "id": "art-fput-recurrence",
@@ -31301,7 +31620,7 @@
       }
     ],
     "totalWordCount": 4128,
-    "lastIndexedAt": "2026-12-09T09:46:47.166Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.023Z"
   },
   {
     "id": "art-gencast-diffusion-weather",
@@ -31961,7 +32280,7 @@
       }
     ],
     "totalWordCount": 5405,
-    "lastIndexedAt": "2026-12-09T09:46:47.168Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.027Z"
   },
   {
     "id": "art-gibbs-fourier-overshoot",
@@ -32636,7 +32955,7 @@
       }
     ],
     "totalWordCount": 4390,
-    "lastIndexedAt": "2026-12-09T09:46:47.173Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.031Z"
   },
   {
     "id": "art-glymphatic-sleep-waves",
@@ -33267,7 +33586,7 @@
       }
     ],
     "totalWordCount": 4765,
-    "lastIndexedAt": "2026-12-09T09:46:47.175Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.034Z"
   },
   {
     "id": "art-gravitational-waves-kerr",
@@ -33880,7 +34199,7 @@
       }
     ],
     "totalWordCount": 3547,
-    "lastIndexedAt": "2026-12-09T09:46:47.180Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.038Z"
   },
   {
     "id": "art-gw230529-mass-gap",
@@ -34592,7 +34911,302 @@
       }
     ],
     "totalWordCount": 5188,
-    "lastIndexedAt": "2026-12-09T09:46:47.183Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.041Z"
+  },
+  {
+    "id": "art-hagen-poiseuille-laminar-flow",
+    "slug": "hagen-poiseuille-laminar-flow-resistance",
+    "version": 1,
+    "publishedDate": "2026-12-10",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "fluid_resistance_scaling",
+    "format": "depth",
+    "formatBadgeText": "流體力學與生物物理",
+    "title": "管徑縮小一半為何流量暴跌十六倍？泊肅葉定律與層流阻力的四次方效應",
+    "subtitle": "從 Sutera & Skalak（1993）與 Pfitzner（1976）流體力學回顧出發，推導圓管層流 Q = πΔPr⁴/(8ηL) 與半徑四次方靈敏度",
+    "summary": "在沒有阻力損失的理想直覺裡，管子半徑縮小一半，截面積縮小為四分之一，流量大概也只剩四分之一吧？但在真實黏滯流體的圓管層流中，答案遠比這殘酷四倍：流量會驟降為原來的 1/16（6.25%），流體阻力暴增 16 倍！十九世紀法國醫師兼物理學家 Jean Léonard Marie Poiseuille 與德國工程師 Gotthilf Hagen 獨立發現的泊肅葉定律 Q = πΔPr⁴/(8ηL) 揭示了半徑四次方（r⁴）的驚人放大效應。本文結合 Sutera & Skalak（1993）與 Pfitzner（1976）的系統回顧，以標準化基準管徑 r/r₀ = 1.00 為例，精算狹窄 20%（r/r₀ = 0.80 → 流量 40.96%、阻力 2.44×）、狹窄 50%（r/r₀ = 0.50 → 流量 6.25%、阻力 16.00×）與擴張 20%（r/r₀ = 1.20 → 流量 207.36%），並界定牛頓流體、剛性圓管與層流（Re < 2300）的模型邊界。",
+    "topicIds": [
+      "topic-nonlinear-chaos",
+      "topic-thermodynamics-statmech"
+    ],
+    "tags": [
+      "泊肅葉定律",
+      "層流",
+      "黏滯阻力",
+      "四次方定律",
+      "流體力學",
+      "血管血流"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "PoiseuilleFlowSimulator",
+    "interactiveType": "poiseuille_laminar_flow",
+    "estimatedReadTimeMinutes": 13,
+    "leadParagraph": "拿兩根長度相同、但內徑差了一倍的細吸管，用同樣的吸力喝同一杯蜂蜜水。直覺告訴你：細吸管的截面積是粗吸管的四分之一，所以流量大概也剩四分之一吧？但實際測下來，細吸管的流量竟然只剩十六分之一！那多出來的四倍損失，究竟被誰吞掉了？",
+    "quoteLead": "管壁的無滑移黏滯摩擦讓流速呈拋物線分佈：管徑縮小一半不只把截面積砍成四分之一，還把管中心最高流速再砍成四分之一，兩者相乘鑄就了驚人的 r⁴ 定律。",
+    "authors": [
+      {
+        "name": "MIRARI 流體力學與生物物理組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-sutera-skalak-1993",
+        "citation": "Sutera, S. P., & Skalak, R. (1993). \"The History of Poiseuille's Law.\" Annual Review of Fluid Mechanics, 25, 1–20.",
+        "doi": "10.1146/annurev.fl.25.010193.000245"
+      },
+      {
+        "id": "ref-pfitzner-1976",
+        "citation": "Pfitzner, J. (1976). \"Poiseuille and his law.\" Anaesthesia, 31(2), 273–275.",
+        "doi": "10.1111/j.1365-2044.1976.tb11804.x"
+      }
+    ],
+    "contentHash": "44405428725f650f85ed3375e046476a98f693b71a10ea5566470c60832cd134",
+    "sections": [
+      {
+        "id": "sec-1-908e12",
+        "title": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式",
+        "level": 2,
+        "paragraphs": [
+          "在**穩態、不可壓縮、牛頓黏滯流體、完全發展層流**的剛性直圓管內（詳見 Sutera & Skalak, 1993），管壁處流體受「無滑移邊界條件」束縛而速度為零，流速從管壁向管中心呈對稱拋物線分佈：",
+          "$$v(s) = \\frac{\\Delta P}{4 \\eta L}\\left(r^2 - s^2\\right)$$",
+          "其中 $s$ 為距管軸中心的徑向距離，$r$ 為圓管內半徑，$\\Delta P$ 為管段兩端壓差，$\\eta$ 為流體動力黏度，$L$ 為管長。將流速剖面在整個圓截面上積分（$Q = \\int_0^r v(s)\\,2\\pi s\\,\\mathrm{d}s$），即得經典的**哈根－泊肅葉定律（Hagen–Poiseuille Law）**：",
+          "$$Q = \\frac{\\pi \\Delta P r^4}{8 \\eta L} \\quad \\Longrightarrow \\quad R_h = \\frac{\\Delta P}{Q} = \\frac{8 \\eta L}{\\pi r^4}$$",
+          "請檢驗因次：壓差 $\\Delta P$ 單位為 $\\text{Pa} = \\text{kg/(m}\\cdot\\text{s}^2)$，半徑四次方 $r^4$ 為 $\\text{m}^4$，黏度 $\\eta$ 為 $\\text{Pa}\\cdot\\text{s}$，管長 $L$ 為 $\\text{m}$；故 $Q$ 的因次為 $\\frac{\\text{Pa}\\cdot\\text{m}^4}{(\\text{Pa}\\cdot\\text{s})\\cdot\\text{m}} = \\text{m}^3/\\text{s}$，與體積流率完全一致。",
+          "直覺之所以少算了一個平方，是因為半徑縮小一半時：\n- 流通截面積 $\\pi r^2$ 縮小為原來的 **$1/4$**；\n- 管內平均流速 $\\bar{v} = \\frac{\\Delta P r^2}{8 \\eta L}$ 也因為更貼近管壁黏滯阻礙而同步縮小為原來的 **$1/4$**。",
+          "兩者相乘，體積流率 $Q = A\\bar{v}$ 便精準縮小為原來的 $1/4 \\times 1/4 = \\mathbf{1/16}$！"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-9a09ddfc",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-1-908e12",
+            "sectionTitle": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式",
+            "paragraphIndex": 0,
+            "exactQuote": "在**穩態、不可壓縮、牛頓黏滯流體、完全發展層流**的剛性直圓管內（詳見 Sutera & Skalak, 1993），管壁處流體受「無滑移邊界條件」束縛而速度為零，流速從管壁向管中心呈對稱拋物線分佈：",
+            "charStart": 0,
+            "charEnd": 101,
+            "contentHash": "9a09ddfc9d029d58daa6c1b5e33ef12eb410c812b8c528cb612de6b2e313e316",
+            "contextNote": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-63f71c73",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-1-908e12",
+            "sectionTitle": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式",
+            "paragraphIndex": 2,
+            "exactQuote": "其中 $s$ 為距管軸中心的徑向距離，$r$ 為圓管內半徑，$\\Delta P$ 為管段兩端壓差，$\\eta$ 為流體動力黏度，$L$ 為管長。",
+            "charStart": 205,
+            "charEnd": 277,
+            "contentHash": "63f71c73e46412c57876a917b5d2d918485c48d0bad171c2c85ff010c3e1221b",
+            "contextNote": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-a8f5c735",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-1-908e12",
+            "sectionTitle": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式",
+            "paragraphIndex": 2,
+            "exactQuote": "將流速剖面在整個圓截面上積分（$Q = \\int_0^r v(s)\\,2\\pi s\\,\\mathrm{d}s$），即得經典的**哈根－泊肅葉定律（Hagen–Poiseuille Law）**：",
+            "charStart": 278,
+            "charEnd": 375,
+            "contentHash": "a8f5c735e2364ec2a997c893cfa5e33977ae955f9f0c14225efccd79675f6853",
+            "contextNote": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-4ff24788",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-1-908e12",
+            "sectionTitle": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式",
+            "paragraphIndex": 4,
+            "exactQuote": "請檢驗因次：壓差 $\\Delta P$ 單位為 $\\text{Pa} = \\text{kg/(m}\\cdot\\text{s}^2)$，半徑四次方 $r^4$ 為 $\\text{m}^4$，黏度 $\\eta$ 為 $\\text{Pa}\\cdot\\text{s}$，管長 $L$ 為 $\\text{m}$；故 $Q$ 的因次為 $\\frac{\\text{Pa}\\cdot\\text{m}^4}{(\\text{Pa}\\cdot\\text{s})\\cdot\\text{m}} = \\text{m}^3/\\text{s}$，與體積流率完全一致。",
+            "charStart": 547,
+            "charEnd": 814,
+            "contentHash": "4ff247880e0120ed922fb69a03bc572bf400275a1c2cc90171789a2cc545874d",
+            "contextNote": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式 · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-29937644",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-1-908e12",
+            "sectionTitle": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式",
+            "paragraphIndex": 5,
+            "exactQuote": "直覺之所以少算了一個平方，是因為半徑縮小一半時：\n- 流通截面積 $\\pi r^2$ 縮小為原來的 **$1/4$**；\n- 管內平均流速 $\\bar{v} = \\frac{\\Delta P r^2}{8 \\eta L}$ 也因為更貼近管壁黏滯阻礙而同步縮小為原來的 **$1/4$**。",
+            "charStart": 1084,
+            "charEnd": 1228,
+            "contentHash": "299376449fe6b197b88ce0939cbafe296f02a7830849ec747a1c51f73a2a17b8",
+            "contextNote": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式 · 第 6 段"
+          },
+          {
+            "sentenceId": "sent-64d1cbbd",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-1-908e12",
+            "sectionTitle": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式",
+            "paragraphIndex": 6,
+            "exactQuote": "兩者相乘，體積流率 $Q = A\\bar{v}$ 便精準縮小為原來的 $1/4 \\times 1/4 = \\mathbf{1/16}$！",
+            "charStart": 1375,
+            "charEnd": 1443,
+            "contentHash": "64d1cbbd651565c1f1a06033446e1cfd84ac32ada752fde21af8865b1cbae906",
+            "contextNote": "一、為何是半徑的四次方？拋物線流速剖面與泊肅葉公式 · 第 7 段"
+          }
+        ],
+        "formulas": [
+          "$$v(s) = \\frac{\\Delta P}{4 \\eta L}\\left(r^2 - s^2\\right)$$",
+          "$$Q = \\frac{\\pi \\Delta P r^4}{8 \\eta L} \\quad \\Longrightarrow \\quad R_h = \\frac{\\Delta P}{Q} = \\frac{8 \\eta L}{\\pi r^4}$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-2c0b40",
+        "title": "二、微小管徑變化的放大效應：靜脈導管與微循環調控",
+        "level": 2,
+        "paragraphs": [
+          "以固定壓差 $\\Delta P$、固定管長 $L$ 與固定黏度 $\\eta$ 的理想層流圓管為基準（$r / r_0 = 1.00$ 時 $Q/Q_0 = 100.00\\%$、阻力 $R/R_0 = 1.00\\times$），對照四個代表性半徑比例（Pfitzner, 1976 曾以此說明臨床輸液導管口徑選擇的關鍵性）：\n- **$r / r_0 = 0.80$（半徑僅縮窄 20%）**：流量驟降至 $0.80^4 = \\mathbf{40.96\\%}$，阻力升至 $\\mathbf{2.44\\times}$；\n- **$r / r_0 = 0.50$（半徑縮窄一半）**：流量暴跌至 $0.50^4 = \\mathbf{6.25\\%}$，阻力暴增至 $\\mathbf{16.00\\times}$；\n- **$r / r_0 = 1.20$（半徑擴張 20%）**：流量一口氣翻倍至 $1.20^4 = \\mathbf{207.36\\%}$，阻力降至 $\\mathbf{0.48\\times}$。",
+          "這也解釋了為何臨床急診輸液時，選用稍粗一號的短導管（增大 $r$、縮短 $L$）比把點滴架掛得更高（增大 $\\Delta P$）有效得多；同時在生理微循環中，小動脈平滑肌只需微調管徑十幾個百分比，就能極大幅度重分配局部組織的灌流阻力。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-30ec4c11",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-2-2c0b40",
+            "sectionTitle": "二、微小管徑變化的放大效應：靜脈導管與微循環調控",
+            "paragraphIndex": 0,
+            "exactQuote": "以固定壓差 $\\Delta P$、固定管長 $L$ 與固定黏度 $\\eta$ 的理想層流圓管為基準（$r / r_0 = 1.00$ 時 $Q/Q_0 = 100.00\\%$、阻力 $R/R_0 = 1.00\\times$），對照四個代表性半徑比例（Pfitzner, 1976 曾以此說明臨床輸液導管口徑選擇的關鍵性）：\n- **$r / r_0 = 0.80$（半徑僅縮窄 20%）**：流量驟降至 $0.80^4 = \\mathbf{40.96\\%}$，阻力升至 $\\mathbf{2.44\\times}$；\n- **$r / r_0 = 0.50$（半徑縮窄一半）**：流量暴跌至 $0.50^4 = \\mathbf{6.25\\%}$，阻力暴增至 $\\mathbf{16.00\\times}$；\n- **$r / r_0 = 1.20$（半徑擴張 20%）**：流量一口氣翻倍至 $1.20^4 = \\mathbf{207.36\\%}$，阻力降至 $\\mathbf{0.48\\times}$。",
+            "charStart": 1514,
+            "charEnd": 1964,
+            "contentHash": "30ec4c1120dd4bbb97e75d830d19d8c029eb4cd31df3af44e62b0b5803b3b9bf",
+            "contextNote": "二、微小管徑變化的放大效應：靜脈導管與微循環調控 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-9b07d22c",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-2-2c0b40",
+            "sectionTitle": "二、微小管徑變化的放大效應：靜脈導管與微循環調控",
+            "paragraphIndex": 1,
+            "exactQuote": "這也解釋了為何臨床急診輸液時，選用稍粗一號的短導管（增大 $r$、縮短 $L$）比把點滴架掛得更高（增大 $\\Delta P$）有效得多；同時在生理微循環中，小動脈平滑肌只需微調管徑十幾個百分比，就能極大幅度重分配局部組織的灌流阻力。",
+            "charStart": 2417,
+            "charEnd": 2534,
+            "contentHash": "9b07d22c59e6aabdfdfa50121cc4a886064fcf4f9d57c66d7a4cf8ab05ce8c94",
+            "contextNote": "二、微小管徑變化的放大效應：靜脈導管與微循環調控 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-4da0cf",
+        "title": "三、動手驗證：管徑四次方縮放與阻力暴增曲線",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器以精確泊肅葉理想層流模型 $Q/Q_0 = (r/r_0)^4 \\cdot (\\Delta P / \\Delta P_0) / (\\eta/\\eta_0)$ 繪製標準化流量對半徑比之四次方曲線（預設基準 $r/r_0 = 1.00$、相對壓差 $1.00$、相對黏度 $1.00$）：",
+          "1. **核對基準狀態**：在預設 $r/r_0 = 1.00$ 下，確認相對流量 $Q/Q_0 = 100.00\\%$、相對阻力 $R/R_0 = 1.00\\times$。\n2. **測試半徑減半**：點擊「半徑縮窄 50% ($r/r_0 = 0.50$)」，確認流量驟降至 `6.25%`、阻力暴增至 `16.00×`。\n3. **對照 20% 縮窄與擴張**：分別點擊「縮窄 20% ($0.80$)」與「擴張 20% ($1.20$)」，核對流量由 `40.96%` 躍升至 `207.36%`，體會四次方非線性之劇烈。",
+          "<InteractiveExperiment id=\"PoiseuilleFlowSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-010d15da",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-3-4da0cf",
+            "sectionTitle": "三、動手驗證：管徑四次方縮放與阻力暴增曲線",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器以精確泊肅葉理想層流模型 $Q/Q_0 = (r/r_0)^4 \\cdot (\\Delta P / \\Delta P_0) / (\\eta/\\eta_0)$ 繪製標準化流量對半徑比之四次方曲線（預設基準 $r/r_0 = 1.00$、相對壓差 $1.00$、相對黏度 $1.00$）：",
+            "charStart": 2654,
+            "charEnd": 2801,
+            "contentHash": "010d15da01c824e2ea20e75c9ed68311a52deda3b01860e7ceeb4e4a6e1590ea",
+            "contextNote": "三、動手驗證：管徑四次方縮放與阻力暴增曲線 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-9203e10b",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-3-4da0cf",
+            "sectionTitle": "三、動手驗證：管徑四次方縮放與阻力暴增曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **核對基準狀態**：在預設 $r/r_0 = 1.00$ 下，確認相對流量 $Q/Q_0 = 100.00\\%$、相對阻力 $R/R_0 = 1.00\\times$。",
+            "charStart": 2951,
+            "charEnd": 3038,
+            "contentHash": "9203e10be18edf31f19b2ec649b4afd6024fc482072788d1153283f58b166788",
+            "contextNote": "三、動手驗證：管徑四次方縮放與阻力暴增曲線 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-78e31c0a",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-3-4da0cf",
+            "sectionTitle": "三、動手驗證：管徑四次方縮放與阻力暴增曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **測試半徑減半**：點擊「半徑縮窄 50% ($r/r_0 = 0.50$)」，確認流量驟降至 `6.25%`、阻力暴增至 `16.00×`。",
+            "charStart": 3039,
+            "charEnd": 3114,
+            "contentHash": "78e31c0a2c25ef6a3aac3567a14d4d9a73f888253ab6973f390748410b3a4e4b",
+            "contextNote": "三、動手驗證：管徑四次方縮放與阻力暴增曲線 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-11cced57",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-3-4da0cf",
+            "sectionTitle": "三、動手驗證：管徑四次方縮放與阻力暴增曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **對照 20% 縮窄與擴張**：分別點擊「縮窄 20% ($0.80$)」與「擴張 20% ($1.20$)」，核對流量由 `40.96%` 躍升至 `207.36%`，體會四次方非線性之劇烈。",
+            "charStart": 3115,
+            "charEnd": 3216,
+            "contentHash": "11cced57b944e1b68fe42251aa77db0ac5ea7f75e77b86d5c1a66d69909cc47e",
+            "contextNote": "三、動手驗證：管徑四次方縮放與阻力暴增曲線 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "PoiseuilleFlowSimulator"
+      },
+      {
+        "id": "sec-4-f5ac58",
+        "title": "四、理想層流模型的適用邊界",
+        "level": 2,
+        "paragraphs": [
+          "將泊肅葉定律套用於工程管路或真實人體血管時，必須牢記其四項理想假設的邊界：\n- **層流雷諾數限制**：當雷諾數 $\\mathrm{Re} = \\frac{\\rho \\bar{v} (2r)}{\\eta}$ 超過約 $2{,}300$ 轉入紊流時，能量耗散不再與流速呈線性關係，泊肅葉公式失效。\n- **入口段與分叉幾何**：流體剛進入管口或流經血管分叉時，拋物線流速剖面尚未完全發展，局部壓降高於公式預測。\n- **非牛頓與脈動特性**：真實血液含有紅血球，在微血管中具剪稀（Shear-Thinning）與法雷烏斯－林奎斯特效應（Fåhræus–Lindqvist Effect），且動脈為彈性管壁搭配心臟脈動流，不可直接視為剛性穩態牛頓流體。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-9115eb68",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-4-f5ac58",
+            "sectionTitle": "四、理想層流模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "將泊肅葉定律套用於工程管路或真實人體血管時，必須牢記其四項理想假設的邊界：\n- **層流雷諾數限制**：當雷諾數 $\\mathrm{Re} = \\frac{\\rho \\bar{v} (2r)}{\\eta}$ 超過約 $2{,}300$ 轉入紊流時，能量耗散不再與流速呈線性關係，泊肅葉公式失效。",
+            "charStart": 3484,
+            "charEnd": 3631,
+            "contentHash": "9115eb681cd7112f8a2f67b2a7eb8c108cd1a820f0cbc5742ea0c3e5cb1f8b78",
+            "contextNote": "四、理想層流模型的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-7fa4ea42",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-4-f5ac58",
+            "sectionTitle": "四、理想層流模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "- **入口段與分叉幾何**：流體剛進入管口或流經血管分叉時，拋物線流速剖面尚未完全發展，局部壓降高於公式預測。",
+            "charStart": 3632,
+            "charEnd": 3688,
+            "contentHash": "7fa4ea422078688ef00b16903136af349136194647c51a4129d7e83446b9e87c",
+            "contextNote": "四、理想層流模型的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-2031cb63",
+            "articleId": "art-hagen-poiseuille-laminar-flow",
+            "sectionId": "sec-4-f5ac58",
+            "sectionTitle": "四、理想層流模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "- **非牛頓與脈動特性**：真實血液含有紅血球，在微血管中具剪稀（Shear-Thinning）與法雷烏斯－林奎斯特效應（Fåhræus–Lindqvist Effect），且動脈為彈性管壁搭配心臟脈動流，不可直接視為剛性穩態牛頓流體。",
+            "charStart": 3689,
+            "charEnd": 3808,
+            "contentHash": "2031cb63ed59e20503dc26ce45c740f843f879b250566c2b48b32577dbf5f2de",
+            "contextNote": "四、理想層流模型的適用邊界 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 2169,
+    "lastIndexedAt": "2026-12-10T01:04:12.046Z"
   },
   {
     "id": "art-hardy-weinberg-equilibrium",
@@ -34960,7 +35574,7 @@
       }
     ],
     "totalWordCount": 2344,
-    "lastIndexedAt": "2026-12-09T09:46:47.185Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.048Z"
   },
   {
     "id": "art-hawk-dove-ess",
@@ -35961,7 +36575,7 @@
       }
     ],
     "totalWordCount": 2689,
-    "lastIndexedAt": "2026-12-09T09:46:47.187Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.050Z"
   },
   {
     "id": "art-hofstadter-butterfly",
@@ -36636,7 +37250,7 @@
       }
     ],
     "totalWordCount": 4279,
-    "lastIndexedAt": "2026-12-09T09:46:47.189Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.053Z"
   },
   {
     "id": "art-hohmann-transfer-orbit",
@@ -36971,7 +37585,7 @@
       }
     ],
     "totalWordCount": 2963,
-    "lastIndexedAt": "2026-12-09T09:46:47.191Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.056Z"
   },
   {
     "id": "art-insect-flight-lev",
@@ -38071,7 +38685,7 @@
       }
     ],
     "totalWordCount": 6968,
-    "lastIndexedAt": "2026-12-09T09:46:47.193Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.065Z"
   },
   {
     "id": "art-ising-2d-criticality",
@@ -38755,7 +39369,7 @@
       }
     ],
     "totalWordCount": 4728,
-    "lastIndexedAt": "2026-12-09T09:46:47.200Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.069Z"
   },
   {
     "id": "art-jwst-cosmos-web-lensing",
@@ -39407,7 +40021,7 @@
       }
     ],
     "totalWordCount": 3591,
-    "lastIndexedAt": "2026-12-09T09:46:47.202Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.077Z"
   },
   {
     "id": "art-jwst-jades-gs-z14",
@@ -40076,7 +40690,7 @@
       }
     ],
     "totalWordCount": 5781,
-    "lastIndexedAt": "2026-12-09T09:46:47.206Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.080Z"
   },
   {
     "id": "art-karman-vortex-street",
@@ -40705,7 +41319,7 @@
       }
     ],
     "totalWordCount": 4293,
-    "lastIndexedAt": "2026-12-09T09:46:47.209Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.085Z"
   },
   {
     "id": "art-katrin-neutrino-mass",
@@ -41374,7 +41988,7 @@
       }
     ],
     "totalWordCount": 4910,
-    "lastIndexedAt": "2026-12-09T09:46:47.211Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.088Z"
   },
   {
     "id": "art-kdv-soliton",
@@ -42031,7 +42645,7 @@
       }
     ],
     "totalWordCount": 4300,
-    "lastIndexedAt": "2026-12-09T09:46:47.215Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.091Z"
   },
   {
     "id": "art-kimura-neutral-evolution",
@@ -42897,7 +43511,7 @@
       }
     ],
     "totalWordCount": 4314,
-    "lastIndexedAt": "2026-12-09T09:46:47.217Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.094Z"
   },
   {
     "id": "art-kpz-surface-growth",
@@ -43669,7 +44283,7 @@
       }
     ],
     "totalWordCount": 5510,
-    "lastIndexedAt": "2026-12-09T09:46:47.219Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.096Z"
   },
   {
     "id": "art-kuramoto-synchronization",
@@ -44392,7 +45006,7 @@
       }
     ],
     "totalWordCount": 4597,
-    "lastIndexedAt": "2026-12-09T09:46:47.221Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.100Z"
   },
   {
     "id": "art-lagrange-points-cr3bp",
@@ -45354,7 +45968,7 @@
       }
     ],
     "totalWordCount": 6839,
-    "lastIndexedAt": "2026-12-09T09:46:47.223Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.102Z"
   },
   {
     "id": "art-laser-doppler-cooling",
@@ -46009,7 +46623,7 @@
       }
     ],
     "totalWordCount": 4289,
-    "lastIndexedAt": "2026-12-09T09:46:47.225Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.106Z"
   },
   {
     "id": "art-levinthal-paradox-funnel",
@@ -46820,7 +47434,7 @@
       }
     ],
     "totalWordCount": 3540,
-    "lastIndexedAt": "2026-12-09T09:46:47.227Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.115Z"
   },
   {
     "id": "art-lotka-volterra-cycles",
@@ -47931,7 +48545,7 @@
       }
     ],
     "totalWordCount": 7093,
-    "lastIndexedAt": "2026-12-09T09:46:47.233Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.119Z"
   },
   {
     "id": "art-magic-angle-graphene",
@@ -48787,7 +49401,7 @@
       }
     ],
     "totalWordCount": 4149,
-    "lastIndexedAt": "2026-12-09T09:46:47.236Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.121Z"
   },
   {
     "id": "art-magnetic-reconnection",
@@ -49406,7 +50020,7 @@
       }
     ],
     "totalWordCount": 4044,
-    "lastIndexedAt": "2026-12-09T09:46:47.240Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.124Z"
   },
   {
     "id": "art-marangoni-tears-of-wine",
@@ -49946,7 +50560,7 @@
       }
     ],
     "totalWordCount": 4374,
-    "lastIndexedAt": "2026-12-09T09:46:47.242Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.128Z"
   },
   {
     "id": "art-marcus-inverted-region",
@@ -51227,7 +51841,7 @@
       }
     ],
     "totalWordCount": 10066,
-    "lastIndexedAt": "2026-12-09T09:46:47.245Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.131Z"
   },
   {
     "id": "art-maxwells-demon-entropy",
@@ -51863,7 +52477,7 @@
       }
     ],
     "totalWordCount": 2262,
-    "lastIndexedAt": "2026-12-09T09:46:47.250Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.136Z"
   },
   {
     "id": "art-mcmc-metropolis-hastings",
@@ -52515,7 +53129,7 @@
       }
     ],
     "totalWordCount": 4778,
-    "lastIndexedAt": "2026-12-09T09:46:47.251Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.141Z"
   },
   {
     "id": "art-cof-carbon-capture",
@@ -53179,7 +53793,7 @@
       }
     ],
     "totalWordCount": 4885,
-    "lastIndexedAt": "2026-12-09T09:46:47.254Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.147Z"
   },
   {
     "id": "art-michaelis-menten-hill",
@@ -53875,7 +54489,7 @@
       }
     ],
     "totalWordCount": 5522,
-    "lastIndexedAt": "2026-12-09T09:46:47.257Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.150Z"
   },
   {
     "id": "art-microrna-threshold-dynamics",
@@ -54493,7 +55107,7 @@
       }
     ],
     "totalWordCount": 4553,
-    "lastIndexedAt": "2026-12-09T09:46:47.259Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.152Z"
   },
   {
     "id": "art-milankovitch-ice-age-pacemaker",
@@ -54918,7 +55532,7 @@
       }
     ],
     "totalWordCount": 3202,
-    "lastIndexedAt": "2026-12-09T09:46:47.261Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.163Z"
   },
   {
     "id": "art-muon-g-2-discrepancy",
@@ -56147,7 +56761,7 @@
       }
     ],
     "totalWordCount": 8188,
-    "lastIndexedAt": "2026-12-09T09:46:47.263Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.177Z"
   },
   {
     "id": "art-muon-time-dilation-relativity",
@@ -56581,7 +57195,7 @@
       }
     ],
     "totalWordCount": 3156,
-    "lastIndexedAt": "2026-12-09T09:46:47.291Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.180Z"
   },
   {
     "id": "art-nernst-ghk-resting-potential",
@@ -56989,7 +57603,7 @@
       }
     ],
     "totalWordCount": 3820,
-    "lastIndexedAt": "2026-12-09T09:46:47.292Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.182Z"
   },
   {
     "id": "art-neutral-atom-logical-qubits",
@@ -57559,7 +58173,7 @@
       }
     ],
     "totalWordCount": 3921,
-    "lastIndexedAt": "2026-12-09T09:46:47.294Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.184Z"
   },
   {
     "id": "art-nif-inertial-ignition",
@@ -58277,7 +58891,7 @@
       }
     ],
     "totalWordCount": 5091,
-    "lastIndexedAt": "2026-12-09T09:46:47.296Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.186Z"
   },
   {
     "id": "art-optical-tweezers-dna",
@@ -58813,7 +59427,7 @@
       }
     ],
     "totalWordCount": 3839,
-    "lastIndexedAt": "2026-12-09T09:46:47.299Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.189Z"
   },
   {
     "id": "art-orbital-resonance-tidal-heating",
@@ -59464,7 +60078,7 @@
       }
     ],
     "totalWordCount": 4020,
-    "lastIndexedAt": "2026-12-09T09:46:47.301Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.191Z"
   },
   {
     "id": "art-parker-alfven-surface",
@@ -60075,7 +60689,7 @@
       }
     ],
     "totalWordCount": 4070,
-    "lastIndexedAt": "2026-12-09T09:46:47.303Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.196Z"
   },
   {
     "id": "art-percolation-phase-transition",
@@ -61216,7 +61830,7 @@
       }
     ],
     "totalWordCount": 5617,
-    "lastIndexedAt": "2026-12-09T09:46:47.307Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.203Z"
   },
   {
     "id": "art-photoelectric-einstein-photon",
@@ -61268,7 +61882,7 @@
         "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.7.355"
       }
     ],
-    "contentHash": "d35c6198b4599985f4ea0272aaf8e736a59d31ed5af434d068fcebebe96cc27b",
+    "contentHash": "8680a1f6d1f197a5b5893780dc15cfd00e54aec086da64a3e7c0621cb9efeade",
     "sections": [
       {
         "id": "sec-1-464dd0",
@@ -61572,7 +62186,7 @@
       }
     ],
     "totalWordCount": 2706,
-    "lastIndexedAt": "2026-12-09T09:46:47.310Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.205Z"
   },
   {
     "id": "art-pta-gravitational-waves",
@@ -62325,7 +62939,7 @@
       }
     ],
     "totalWordCount": 5713,
-    "lastIndexedAt": "2026-12-09T09:46:47.312Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.207Z"
   },
   {
     "id": "art-purcell-scallop-stokes",
@@ -63154,7 +63768,7 @@
       }
     ],
     "totalWordCount": 5748,
-    "lastIndexedAt": "2026-12-09T09:46:47.316Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.211Z"
   },
   {
     "id": "art-quantum-surface-code",
@@ -63796,7 +64410,7 @@
       }
     ],
     "totalWordCount": 3633,
-    "lastIndexedAt": "2026-12-09T09:46:47.318Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.214Z"
   },
   {
     "id": "art-quantum-hall-anyons",
@@ -64669,7 +65283,7 @@
       }
     ],
     "totalWordCount": 4789,
-    "lastIndexedAt": "2026-12-09T09:46:47.320Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.216Z"
   },
   {
     "id": "art-quantum-mpemba-effect",
@@ -65410,7 +66024,7 @@
       }
     ],
     "totalWordCount": 5733,
-    "lastIndexedAt": "2026-12-09T09:46:47.323Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.219Z"
   },
   {
     "id": "art-quantum-tunneling-stm",
@@ -66238,7 +66852,7 @@
       }
     ],
     "totalWordCount": 4935,
-    "lastIndexedAt": "2026-12-09T09:46:47.326Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.223Z"
   },
   {
     "id": "art-quasicrystals-aperiodic",
@@ -67293,7 +67907,7 @@
       }
     ],
     "totalWordCount": 7567,
-    "lastIndexedAt": "2026-12-09T09:46:47.329Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.230Z"
   },
   {
     "id": "art-radiocarbon-dating-libby",
@@ -67344,7 +67958,7 @@
         "doi": "10.1017/RDC.2020.41"
       }
     ],
-    "contentHash": "627a4f37de57b040bacfbe02d08b71d583d50de9ead4360ddf096ebd520dbf88",
+    "contentHash": "2b9abc020a699670fa7f10556b4145b1c304aac0fa1a55c506c8042d1b7db80a",
     "sections": [
       {
         "id": "sec-1-482a43",
@@ -67614,7 +68228,7 @@
       }
     ],
     "totalWordCount": 2683,
-    "lastIndexedAt": "2026-12-09T09:46:47.332Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.234Z"
   },
   {
     "id": "art-rfdiffusion-protein-design",
@@ -68349,7 +68963,7 @@
       }
     ],
     "totalWordCount": 5187,
-    "lastIndexedAt": "2026-12-09T09:46:47.334Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.238Z"
   },
   {
     "id": "art-rna-world-ribozyme",
@@ -68998,7 +69612,7 @@
       }
     ],
     "totalWordCount": 3321,
-    "lastIndexedAt": "2026-12-09T09:46:47.338Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.245Z"
   },
   {
     "id": "art-rutherford-scattering",
@@ -69674,7 +70288,7 @@
       }
     ],
     "totalWordCount": 5207,
-    "lastIndexedAt": "2026-12-09T09:46:47.342Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.248Z"
   },
   {
     "id": "art-sandpile-soc",
@@ -70165,7 +70779,7 @@
       }
     ],
     "totalWordCount": 3590,
-    "lastIndexedAt": "2026-12-09T09:46:47.344Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.253Z"
   },
   {
     "id": "art-shannon-channel-capacity",
@@ -70816,7 +71430,7 @@
       }
     ],
     "totalWordCount": 4470,
-    "lastIndexedAt": "2026-12-09T09:46:47.348Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.256Z"
   },
   {
     "id": "art-shear-thickening-jamming",
@@ -71406,7 +72020,7 @@
       }
     ],
     "totalWordCount": 4621,
-    "lastIndexedAt": "2026-12-09T09:46:47.351Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.270Z"
   },
   {
     "id": "art-sonoluminescence-sbsl",
@@ -72428,7 +73042,7 @@
       }
     ],
     "totalWordCount": 7202,
-    "lastIndexedAt": "2026-12-09T09:46:47.354Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.273Z"
   },
   {
     "id": "art-sir-epidemic-herd-immunity",
@@ -72967,7 +73581,337 @@
       }
     ],
     "totalWordCount": 3939,
-    "lastIndexedAt": "2026-12-09T09:46:47.357Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.280Z"
+  },
+  {
+    "id": "art-snell-total-internal-reflection",
+    "slug": "snell-law-total-internal-reflection",
+    "version": 1,
+    "publishedDate": "2026-12-10",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "wave_optics_guiding",
+    "format": "depth",
+    "formatBadgeText": "波動光學與光纖通訊",
+    "title": "為何玻璃光纖不必鍍銀就能把光鎖在管內跑上百公里？史奈爾定律與全內反射",
+    "subtitle": "從 Born & Wolf（1999）電磁邊界條件與高錕（Kao & Hockham, 1966）光纖通訊奠基論文出發，精算臨界角 θ_c 與數值孔徑 NA",
+    "summary": "跨洋海底光纜裡的雷射訊號每秒承載數十兆位元資料，卻不需要在玻璃纖維外壁鍍上一層昂貴的銀鏡；讓光線乖乖留在纖芯內折返前進的秘密，是光由光密介質射向光疏介質時觸發的「全內反射（Total Internal Reflection, TIR）」。本文結合 Born & Wolf《Principles of Optics》與高錕（Charles K. Kao）及 George A. Hockham（1966）奠定現代光纖通訊的經典論文，從史奈爾定律 n₁ sinθ₁ = n₂ sinθ₂ 推導臨界角 θ_c = arcsin(n₂/n₁)。精算玻璃對空氣（n₁ = 1.50, n₂ = 1.00 → θ_c = 41.8°；30.0° 入射得折射角 48.6°、45.0° 觸發全反射）、水對空氣（θ_c = 48.6°）與階躍光纖纖芯－包層（n₁ = 1.48, n₂ = 1.46 → θ_c = 80.6°、數值孔徑 NA = 0.242），並釐清衰逝波與穿隧效應等波動光學邊界。",
+    "topicIds": [
+      "topic-optics-photonics",
+      "topic-quantum-matter"
+    ],
+    "tags": [
+      "史奈爾定律",
+      "全內反射",
+      "臨界角",
+      "光纖通訊",
+      "高錕",
+      "數值孔徑"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "SnellTirSimulator",
+    "interactiveType": "snell_total_internal_reflection",
+    "estimatedReadTimeMinutes": 12,
+    "leadParagraph": "拿一面最頂級的家用銀鏡，每反射一次光線仍有約 2% 到 5% 的能量被金屬吸收轉成熱；如果把雷射光關進銀鏡管裡反射一千次，光早就暗到看不見了。然而現代跨洋光纖裡的透明石英玻璃既沒鍍銀也沒鍍鋁，卻能讓光線在纖芯裡反射成千上萬次而不漏出管壁——究竟是什麼物理機制，能造出比任何金屬鏡子更接近完美的反射面？",
+    "quoteLead": "當光由高折射率介質以大於臨界角 θ_c = arcsin(n₂/n₁) 射向低折射率介質時，幾何折射解不復存在，理想介面將入射光 100% 反射回原介質。",
+    "authors": [
+      {
+        "name": "MIRARI 波動光學與光纖通訊組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-kao-hockham-1966",
+        "citation": "Kao, K. C., & Hockham, G. A. (1966). \"Dielectric-fibre surface waveguides for optical frequencies.\" Proceedings of the Institution of Electrical Engineers, 113(7), 1151–1158.",
+        "doi": "10.1049/piee.1966.0189"
+      },
+      {
+        "id": "ref-born-wolf-1999",
+        "citation": "Born, M., & Wolf, E. (1999). Principles of Optics: Electromagnetic Theory of Propagation, Interference and Diffraction of Light (7th expanded ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139644181"
+      }
+    ],
+    "contentHash": "5bc57c4c15742b6e2e505834b6127b4e69091854aec9d1f857a577fec6b1d056",
+    "sections": [
+      {
+        "id": "sec-1-12f7f8",
+        "title": "一、史奈爾定律與臨界角 $\\theta_c$ 的幾何推導",
+        "level": 2,
+        "paragraphs": [
+          "當一束單色平面光波跨越兩種均勻透明介質（折射率分別為 $n_1$ 與 $n_2$）的理想平坦介面時，電磁場切線分量在邊界處的相位連續性要求入射角 $\\theta_1$ 與折射角 $\\theta_2$（皆以法線為基準）嚴格滿足**史奈爾定律（Snell's Law）**（詳見 Born & Wolf, 1999）：",
+          "$$n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$$",
+          "請檢驗因次：折射率 $n_1 = c/v_1$ 與 $n_2 = c/v_2$ 皆為光速比值（無因次），正弦函數 $\\sin\\theta$ 亦無因次，等式兩側因次完全一致。",
+          "當光從**光密介質射向光疏介質（$n_1 > n_2$）**時，折射光線偏離法線（$\\theta_2 > \\theta_1$）。隨著入射角 $\\theta_1$ 增大，折射角 $\\theta_2$ 率先達到 $90^\\circ$（$\\sin\\theta_2 = 1$），此時對應的入射角即為**臨界角（Critical Angle, $\\theta_c$）**：",
+          "$$\\theta_c = \\arcsin\\!\\left(\\frac{n_2}{n_1}\\right) \\quad (n_1 > n_2)$$",
+          "一旦 $\\theta_1 > \\theta_c$，公式給出 $\\sin\\theta_2 = (n_1/n_2)\\sin\\theta_1 > 1$，實數折射角不復存在，幾何光學中不再有穿透進入第二介質的傳播光線，理想介面處發生**全內反射（Total Internal Reflection, TIR）**。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-8550a4d1",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-1-12f7f8",
+            "sectionTitle": "一、史奈爾定律與臨界角 $\\theta_c$ 的幾何推導",
+            "paragraphIndex": 0,
+            "exactQuote": "當一束單色平面光波跨越兩種均勻透明介質（折射率分別為 $n_1$ 與 $n_2$）的理想平坦介面時，電磁場切線分量在邊界處的相位連續性要求入射角 $\\theta_1$ 與折射角 $\\theta_2$（皆以法線為基準）嚴格滿足**史奈爾定律（Snell's Law）**（詳見 Born & Wolf, 1999）：",
+            "charStart": 0,
+            "charEnd": 157,
+            "contentHash": "8550a4d1804fbe68e40e526cb93c6f8be120db224fc43839b604f4c9f7251baa",
+            "contextNote": "一、史奈爾定律與臨界角 $\\theta_c$ 的幾何推導 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-d139e1b2",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-1-12f7f8",
+            "sectionTitle": "一、史奈爾定律與臨界角 $\\theta_c$ 的幾何推導",
+            "paragraphIndex": 2,
+            "exactQuote": "請檢驗因次：折射率 $n_1 = c/v_1$ 與 $n_2 = c/v_2$ 皆為光速比值（無因次），正弦函數 $\\sin\\theta$ 亦無因次，等式兩側因次完全一致。",
+            "charStart": 317,
+            "charEnd": 403,
+            "contentHash": "d139e1b2cbb71b57368f3e889453f599db25391e8b98e5ebe63cd976a504817b",
+            "contextNote": "一、史奈爾定律與臨界角 $\\theta_c$ 的幾何推導 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-8dc39d56",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-1-12f7f8",
+            "sectionTitle": "一、史奈爾定律與臨界角 $\\theta_c$ 的幾何推導",
+            "paragraphIndex": 3,
+            "exactQuote": "當光從**光密介質射向光疏介質（$n_1 > n_2$）**時，折射光線偏離法線（$\\theta_2 > \\theta_1$）。",
+            "charStart": 492,
+            "charEnd": 556,
+            "contentHash": "8dc39d56d8935e3602a03b69aeaa90b6d78b585a44f60cb78a597528ecabfc18",
+            "contextNote": "一、史奈爾定律與臨界角 $\\theta_c$ 的幾何推導 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-9e2b8758",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-1-12f7f8",
+            "sectionTitle": "一、史奈爾定律與臨界角 $\\theta_c$ 的幾何推導",
+            "paragraphIndex": 3,
+            "exactQuote": "隨著入射角 $\\theta_1$ 增大，折射角 $\\theta_2$ 率先達到 $90^\\circ$（$\\sin\\theta_2 = 1$），此時對應的入射角即為**臨界角（Critical Angle, $\\theta_c$）**：",
+            "charStart": 557,
+            "charEnd": 674,
+            "contentHash": "9e2b87582daab692bcb65e977ae7f74fb1ba1b35fc29e2ca8325c3c84ce7f4b5",
+            "contextNote": "一、史奈爾定律與臨界角 $\\theta_c$ 的幾何推導 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-d795b1ef",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-1-12f7f8",
+            "sectionTitle": "一、史奈爾定律與臨界角 $\\theta_c$ 的幾何推導",
+            "paragraphIndex": 5,
+            "exactQuote": "一旦 $\\theta_1 > \\theta_c$，公式給出 $\\sin\\theta_2 = (n_1/n_2)\\sin\\theta_1 > 1$，實數折射角不復存在，幾何光學中不再有穿透進入第二介質的傳播光線，理想介面處發生**全內反射（Total Internal Reflection, TIR）**。",
+            "charStart": 858,
+            "charEnd": 1011,
+            "contentHash": "d795b1efb28074306ac670fc8d71e5f6c564ff662d8d1c5166bbbf7b2ab08965",
+            "contextNote": "一、史奈爾定律與臨界角 $\\theta_c$ 的幾何推導 · 第 6 段"
+          }
+        ],
+        "formulas": [
+          "$$n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$$",
+          "$$\\theta_c = \\arcsin\\!\\left(\\frac{n_2}{n_1}\\right) \\quad (n_1 > n_2)$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-24ea25",
+        "title": "二、從玻璃空氣介面到高錕 1966 年光纖通訊",
+        "level": 2,
+        "paragraphs": [
+          "以三組經典介質對照臨界角 $\\theta_c$：\n- **玻璃 → 空氣（$n_1 = 1.50, n_2 = 1.00$）**：$\\theta_c = \\arcsin(1/1.50) \\approx \\mathbf{41.8^\\circ}$。當 $\\theta_1 = 30.0^\\circ$ 時，$\\theta_2 = \\arcsin(1.50 \\sin 30^\\circ) \\approx \\mathbf{48.6^\\circ}$；當 $\\theta_1 = 45.0^\\circ > 41.8^\\circ$ 時，觸發全內反射（無實折射光線）。\n- **水 → 空氣（$n_1 = 1.333, n_2 = 1.00$）**：$\\theta_c = \\arcsin(1/1.333) \\approx \\mathbf{48.6^\\circ}$。這也是水下潛水員抬頭看水面時，整個上半球天空被壓縮在頂角約 $97.2^\\circ$ 圓錐（史奈爾窗）內的原因。\n- **階躍折射率光纖（纖芯 $n_1 = 1.48$、包層 $n_2 = 1.46$）**：兩層石英玻璃折射率僅差 $0.02$，臨界角高達 $\\theta_c = \\arcsin(1.46/1.48) \\approx \\mathbf{80.6^\\circ}$，對應的**數值孔徑**為 $\\mathrm{NA} = \\sqrt{n_1^2 - n_2^2} \\approx \\mathbf{0.242}$。",
+          "1966 年，高錕（Charles K. Kao，2009 年諾貝爾物理學獎得主）與 George A. Hockham 在《Proceedings of the IEE》發表奠基論文，指出當時光纖嚴重衰減並非全內反射原理缺陷，而是玻璃中的雜質吸收與瑞利散射；只要將石英玻璃提純至衰減低於 $20\\,\\text{dB/km}$，全內反射光纖就能成為跨洲際光通訊骨幹。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-d0a0509c",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-2-24ea25",
+            "sectionTitle": "二、從玻璃空氣介面到高錕 1966 年光纖通訊",
+            "paragraphIndex": 0,
+            "exactQuote": "以三組經典介質對照臨界角 $\\theta_c$：\n- **玻璃 → 空氣（$n_1 = 1.50, n_2 = 1.00$）**：$\\theta_c = \\arcsin(1/1.50) \\approx \\mathbf{41.8^\\circ}$。",
+            "charStart": 1167,
+            "charEnd": 1289,
+            "contentHash": "d0a0509c266a598767ae2297a226fd0c03e6f0ad475c426a8d52c202e2ff1fb4",
+            "contextNote": "二、從玻璃空氣介面到高錕 1966 年光纖通訊 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-535c136f",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-2-24ea25",
+            "sectionTitle": "二、從玻璃空氣介面到高錕 1966 年光纖通訊",
+            "paragraphIndex": 0,
+            "exactQuote": "當 $\\theta_1 = 30.0^\\circ$ 時，$\\theta_2 = \\arcsin(1.50 \\sin 30^\\circ) \\approx \\mathbf{48.6^\\circ}$；當 $\\theta_1 = 45.0^\\circ > 41.8^\\circ$ 時，觸發全內反射（無實折射光線）。",
+            "charStart": 1290,
+            "charEnd": 1443,
+            "contentHash": "535c136f9ef143139617c5d20502d36fe69efcbd5f9a09762e7f7c1454000c66",
+            "contextNote": "二、從玻璃空氣介面到高錕 1966 年光纖通訊 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-a7a2784b",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-2-24ea25",
+            "sectionTitle": "二、從玻璃空氣介面到高錕 1966 年光纖通訊",
+            "paragraphIndex": 0,
+            "exactQuote": "- **水 → 空氣（$n_1 = 1.333, n_2 = 1.00$）**：$\\theta_c = \\arcsin(1/1.333) \\approx \\mathbf{48.6^\\circ}$。",
+            "charStart": 1444,
+            "charEnd": 1542,
+            "contentHash": "a7a2784ba619a07a845fcbfda5cff710c6450bf992944c4a4e6298c75c3eee2b",
+            "contextNote": "二、從玻璃空氣介面到高錕 1966 年光纖通訊 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-e74dc79a",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-2-24ea25",
+            "sectionTitle": "二、從玻璃空氣介面到高錕 1966 年光纖通訊",
+            "paragraphIndex": 0,
+            "exactQuote": "這也是水下潛水員抬頭看水面時，整個上半球天空被壓縮在頂角約 $97.2^\\circ$ 圓錐（史奈爾窗）內的原因。",
+            "charStart": 1543,
+            "charEnd": 1599,
+            "contentHash": "e74dc79a8eb2c1058bb6a7f3a476c5074bf7f63233b9bbf2f33c1f6b85110c9b",
+            "contextNote": "二、從玻璃空氣介面到高錕 1966 年光纖通訊 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-37505ac0",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-2-24ea25",
+            "sectionTitle": "二、從玻璃空氣介面到高錕 1966 年光纖通訊",
+            "paragraphIndex": 0,
+            "exactQuote": "- **階躍折射率光纖（纖芯 $n_1 = 1.48$、包層 $n_2 = 1.46$）**：兩層石英玻璃折射率僅差 $0.02$，臨界角高達 $\\theta_c = \\arcsin(1.46/1.48) \\approx \\mathbf{80.6^\\circ}$，對應的**數值孔徑**為 $\\mathrm{NA} = \\sqrt{n_1^2 - n_2^2} \\approx \\mathbf{0.242}$。",
+            "charStart": 1600,
+            "charEnd": 1805,
+            "contentHash": "37505ac01bb382fec48c95740a97584b0ae435492f9ab707cb747b343ad38c2e",
+            "contextNote": "二、從玻璃空氣介面到高錕 1966 年光纖通訊 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-2d8fe8b4",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-2-24ea25",
+            "sectionTitle": "二、從玻璃空氣介面到高錕 1966 年光纖通訊",
+            "paragraphIndex": 1,
+            "exactQuote": "1966 年，高錕（Charles K. Kao，2009 年諾貝爾物理學獎得主）與 George A. Hockham 在《Proceedings of the IEE》發表奠基論文，指出當時光纖嚴重衰減並非全內反射原理缺陷，而是玻璃中的雜質吸收與瑞利散射；只要將石英玻璃提純至衰減低於 $20\\,\\text{dB/km}$，全內反射光纖就能成為跨洲際光通訊骨幹。",
+            "charStart": 2444,
+            "charEnd": 2627,
+            "contentHash": "2d8fe8b45fc8c9500224393c933f34803ce724e24192fd37b8dbdb6430848a4c",
+            "contextNote": "二、從玻璃空氣介面到高錕 1966 年光纖通訊 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-5f1299",
+        "title": "三、動手驗證：調整折射率組合與入射角",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器以精確史奈爾定律 $n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$ 繪製理想平坦介面之入射、反射與折射光線（預設「玻璃 → 空氣，$n_1 = 1.50, n_2 = 1.00$」、入射角 $\\theta_1 = 30.0^\\circ$）：",
+          "1. **核對預設折射**：在預設玻璃對空氣、$\\theta_1 = 30.0^\\circ$ 下，確認臨界角 $\\theta_c = 41.8^\\circ$、折射角 $\\theta_2 = 48.6^\\circ$（尚未發生全內反射）。\n2. **觸發全內反射**：點擊「玻璃 45°（全內反射）」或將入射角滑桿拖過 `41.8°`，觀察折射光線消失、狀態切換為「全內反射 (TIR)」，折射角改標示為「無（全內反射）」。\n3. **切換光纖纖芯－包層**：點擊「光纖纖芯 (1.48 → 1.46, 82°)」，確認臨界角躍升至 `80.6°`、數值孔徑 $\\mathrm{NA} = 0.242$，且 `82°` 掠射角成功鎖在纖芯內。",
+          "<InteractiveExperiment id=\"SnellTirSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-17e47ee7",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-3-5f1299",
+            "sectionTitle": "三、動手驗證：調整折射率組合與入射角",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器以精確史奈爾定律 $n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$ 繪製理想平坦介面之入射、反射與折射光線（預設「玻璃 → 空氣，$n_1 = 1.50, n_2 = 1.00$」、入射角 $\\theta_1 = 30.0^\\circ$）：",
+            "charStart": 2813,
+            "charEnd": 2951,
+            "contentHash": "17e47ee71f32239b74a7ae06b02dbdcb87bfaa30c8b5fae23320f5cc8024eb04",
+            "contextNote": "三、動手驗證：調整折射率組合與入射角 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-e999bb2c",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-3-5f1299",
+            "sectionTitle": "三、動手驗證：調整折射率組合與入射角",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **核對預設折射**：在預設玻璃對空氣、$\\theta_1 = 30.0^\\circ$ 下，確認臨界角 $\\theta_c = 41.8^\\circ$、折射角 $\\theta_2 = 48.6^\\circ$（尚未發生全內反射）。",
+            "charStart": 3092,
+            "charEnd": 3209,
+            "contentHash": "e999bb2c7dee459711a4d4db41bfdada32381f8a833bf3a4f9851be603ed6f3b",
+            "contextNote": "三、動手驗證：調整折射率組合與入射角 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-f226ed35",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-3-5f1299",
+            "sectionTitle": "三、動手驗證：調整折射率組合與入射角",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **觸發全內反射**：點擊「玻璃 45°（全內反射）」或將入射角滑桿拖過 `41.8°`，觀察折射光線消失、狀態切換為「全內反射 (TIR)」，折射角改標示為「無（全內反射）」。",
+            "charStart": 3210,
+            "charEnd": 3302,
+            "contentHash": "f226ed35066d864933acf4e69dcf0abdc03ae3e6cff1d78dcaceec27a893abcc",
+            "contextNote": "三、動手驗證：調整折射率組合與入射角 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-8d9a1137",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-3-5f1299",
+            "sectionTitle": "三、動手驗證：調整折射率組合與入射角",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **切換光纖纖芯－包層**：點擊「光纖纖芯 (1.48 → 1.46, 82°)」，確認臨界角躍升至 `80.6°`、數值孔徑 $\\mathrm{NA} = 0.242$，且 `82°` 掠射角成功鎖在纖芯內。",
+            "charStart": 3303,
+            "charEnd": 3411,
+            "contentHash": "8d9a1137556645a7d122a3b78743c937a1518baecebe486c8a4b378a55573e3a",
+            "contextNote": "三、動手驗證：調整折射率組合與入射角 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "SnellTirSimulator"
+      },
+      {
+        "id": "sec-4-c0e262",
+        "title": "四、波動光學的精細邊界：衰逝波與受抑全內反射",
+        "level": 2,
+        "paragraphs": [
+          "雖然幾何光學中全內反射沒有穿透能量流，但在波動電磁理論下仍須留意兩項真實物理現象（Born & Wolf, 1999）：\n- **衰逝波（Evanescent Wave）與受抑全內反射（FTIR）**：電磁場在第二介質內並非瞬間歸零，而是沿法線方向以波長尺度指數衰減。若在距離介面約一個波長以內靠近另一塊高折射率介質，光能量就能透過「光學穿隧」耦合過去，這正是光纖耦合器與全內反射螢光顯微鏡（TIRF）的工作原理。\n- **彎曲損耗與材料吸收**：真實光纖若彎曲半徑過小，局部入射角可能跌破 $\\theta_c$ 而導致光洩漏；長距離傳輸仍受石英材料本徵瑞利散射與紅外吸收限制。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-544cbcb6",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-4-c0e262",
+            "sectionTitle": "四、波動光學的精細邊界：衰逝波與受抑全內反射",
+            "paragraphIndex": 0,
+            "exactQuote": "雖然幾何光學中全內反射沒有穿透能量流，但在波動電磁理論下仍須留意兩項真實物理現象（Born & Wolf, 1999）：\n- **衰逝波（Evanescent Wave）與受抑全內反射（FTIR）**：電磁場在第二介質內並非瞬間歸零，而是沿法線方向以波長尺度指數衰減。",
+            "charStart": 3733,
+            "charEnd": 3867,
+            "contentHash": "544cbcb624c851b42fb5195afe4c015db401bd4fbc4a0ac70be781b9bcdc8b2a",
+            "contextNote": "四、波動光學的精細邊界：衰逝波與受抑全內反射 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-21e13c5a",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-4-c0e262",
+            "sectionTitle": "四、波動光學的精細邊界：衰逝波與受抑全內反射",
+            "paragraphIndex": 0,
+            "exactQuote": "若在距離介面約一個波長以內靠近另一塊高折射率介質，光能量就能透過「光學穿隧」耦合過去，這正是光纖耦合器與全內反射螢光顯微鏡（TIRF）的工作原理。",
+            "charStart": 3868,
+            "charEnd": 3941,
+            "contentHash": "21e13c5ae6e858160538ca4639ab2ae050079e1e398efbf96afa4cac77975a58",
+            "contextNote": "四、波動光學的精細邊界：衰逝波與受抑全內反射 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-cd8c4bee",
+            "articleId": "art-snell-total-internal-reflection",
+            "sectionId": "sec-4-c0e262",
+            "sectionTitle": "四、波動光學的精細邊界：衰逝波與受抑全內反射",
+            "paragraphIndex": 0,
+            "exactQuote": "- **彎曲損耗與材料吸收**：真實光纖若彎曲半徑過小，局部入射角可能跌破 $\\theta_c$ 而導致光洩漏；長距離傳輸仍受石英材料本徵瑞利散射與紅外吸收限制。",
+            "charStart": 3942,
+            "charEnd": 4023,
+            "contentHash": "cd8c4bee9529173c982402f04bc40046b62fc96e4ff76aa456b3d35c786ecdd1",
+            "contextNote": "四、波動光學的精細邊界：衰逝波與受抑全內反射 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 2206,
+    "lastIndexedAt": "2026-12-10T01:04:12.282Z"
   },
   {
     "id": "art-snn-neuromorphic-compute",
@@ -73587,7 +74531,7 @@
       }
     ],
     "totalWordCount": 3713,
-    "lastIndexedAt": "2026-12-09T09:46:47.359Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.284Z"
   },
   {
     "id": "art-stochastic-resonance-kramers",
@@ -74547,7 +75491,7 @@
       }
     ],
     "totalWordCount": 6903,
-    "lastIndexedAt": "2026-12-09T09:46:47.361Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.288Z"
   },
   {
     "id": "art-supershear-earthquake-rupture",
@@ -75101,7 +76045,7 @@
       }
     ],
     "totalWordCount": 3511,
-    "lastIndexedAt": "2026-12-09T09:46:47.364Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.301Z"
   },
   {
     "id": "art-thermoelectric-zt",
@@ -75936,7 +76880,7 @@
       }
     ],
     "totalWordCount": 6005,
-    "lastIndexedAt": "2026-12-09T09:46:47.367Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.305Z"
   },
   {
     "id": "art-thorium-nuclear-clock",
@@ -76519,7 +77463,7 @@
       }
     ],
     "totalWordCount": 3193,
-    "lastIndexedAt": "2026-12-09T09:46:47.369Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.313Z"
   },
   {
     "id": "art-tokamak-elm-instability",
@@ -77356,7 +78300,7 @@
       }
     ],
     "totalWordCount": 2669,
-    "lastIndexedAt": "2026-12-09T09:46:47.378Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.316Z"
   },
   {
     "id": "art-topological-insulators-edge",
@@ -78063,7 +79007,7 @@
       }
     ],
     "totalWordCount": 4049,
-    "lastIndexedAt": "2026-12-09T09:46:47.379Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.318Z"
   },
   {
     "id": "art-turbulence-kolmogorov-cascade",
@@ -78897,7 +79841,7 @@
       }
     ],
     "totalWordCount": 4164,
-    "lastIndexedAt": "2026-12-09T09:46:47.382Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.321Z"
   },
   {
     "id": "art-turing-reaction-diffusion",
@@ -79804,7 +80748,7 @@
       }
     ],
     "totalWordCount": 3346,
-    "lastIndexedAt": "2026-12-09T09:46:47.385Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.323Z"
   },
   {
     "id": "art-exoplanet-transit",
@@ -80333,7 +81277,7 @@
       }
     ],
     "totalWordCount": 1679,
-    "lastIndexedAt": "2026-12-09T09:46:47.386Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.330Z"
   },
   {
     "id": "art-mammoth-chromoglass",
@@ -81135,6 +82079,6 @@
       }
     ],
     "totalWordCount": 5153,
-    "lastIndexedAt": "2026-12-09T09:46:47.388Z"
+    "lastIndexedAt": "2026-12-10T01:04:12.333Z"
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "articleId": "art-snell-total-internal-reflection",
+  "slug": "snell-law-total-internal-reflection",
+  "title": "為何玻璃光纖不必鍍銀就能把光鎖在管內跑上百公里？史奈爾定律與全內反射",
+  "knowledgePoints": [
+    {
+      "id": "kp-snell-critical-angle",
+      "label": "史奈爾定律與全內反射臨界角 θ_c",
+      "suggestedQuestion": "什麼條件下會發生全內反射？玻璃對空氣與光纖的臨界角各是多少？",
+      "keywords": [
+        "史奈爾定律",
+        "全內反射",
+        "臨界角",
+        "數值孔徑"
+      ],
+      "plainExplanation": "光由光密介質射向光疏介質（n₁ > n₂）且入射角大於臨界角 θ_c = arcsin(n₂/n₁) 時，實數折射角不存在而觸發全內反射。玻璃對空氣（1.50→1.00）θ_c = 41.8°；石英光纖（1.48→1.46）θ_c = 80.6°、NA = 0.242。",
+      "anchorSentenceId": "sent-8dc39d56"
+    },
+    {
+      "id": "kp-tir-evanescent-wave",
+      "label": "高錕光纖通訊與衰逝波波動邊界",
+      "suggestedQuestion": "全內反射時光波真的完全沒進入第二介質嗎？為何需要高純度石英？",
+      "keywords": [
+        "高錕",
+        "光纖通訊",
+        "衰逝波",
+        "受抑全內反射"
+      ],
+      "plainExplanation": "高錕（1966）指出早期光纖衰減源於玻璃雜質而非全內反射缺陷，提純石英開啟跨洋光通訊。此外波動光學顯示第二介質存在波長尺度的指數衰減衰逝波，近距耦合可產生受抑全內反射（FTIR）。",
+      "anchorSentenceId": "sent-17e47ee7"
+    }
+  ]
+}

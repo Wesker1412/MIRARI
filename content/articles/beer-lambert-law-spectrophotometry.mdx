@@ -1,0 +1,82 @@
+---
+id: "art-beer-lambert-spectrophotometry"
+slug: "beer-lambert-law-spectrophotometry"
+version: 1
+publishedDate: "2026-12-10"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "analytical_optics_law"
+format: "depth"
+formatBadgeText: "物理化學與光譜分析"
+title: "為何溶液濃度加倍時透光率不是減半？比爾－朗伯定律與吸光度的對數線性關係"
+subtitle: "從 Swinehart（1962）與 Mayerhöfer 等人（2020）光譜分析架構出發，推導 A = εcℓ = −log₁₀(T) 的指數衰減機制與高濃度偏離邊界"
+summary: "在生化檢驗與環境水質分析中，分光光度計只需讓一束單色光穿過樣本管，就能精準反推出溶質濃度。然而直覺常讓人誤以為「濃度加倍、透光率就減半」；實際上，光強度隨穿透深度呈指數衰減，真正與濃度 c 及光徑 ℓ 成正比的是以 10 為底的負對數——吸光度 A = εcℓ = −log₁₀(T)。本文結合 D. F. Swinehart（1962）與 T. G. Mayerhöfer 等人（2020）的系統回顧，以莫耳吸光係數 ε = 1.0×10⁴ L·mol⁻¹·cm⁻¹、標準 1.0 cm 比色皿為例，精算 30 μM（A = 0.30, T = 50.1%）、100 μM（A = 1.00, T = 10.0%）與 200 μM（A = 2.00, T = 1.0%）的精確對應，並釐清稀薄、單色、無散射溶液的適用邊界。"
+topicIds:
+  - "topic-optics-photonics"
+  - "topic-quantum-matter"
+tags:
+  - "比爾朗伯定律"
+  - "吸光度"
+  - "分光光度計"
+  - "透光率"
+  - "莫耳吸光係數"
+  - "光譜分析"
+difficultyLevel: "intermediate"
+interactiveComponent: "BeerLambertSimulator"
+interactiveType: "beer_lambert_absorption"
+estimatedReadTimeMinutes: 12
+leadParagraph: "走進任何一座化學或分子生物實驗室，你都會看到實驗人員把一管淡藍或淡黃色的透明溶液放進分光光度計，幾秒內螢幕就跳出精確到微莫耳（μM）的濃度讀數。但如果一管 100 μM 的溶液已經擋掉了 90% 的入射光（只剩 10% 穿透），把濃度加倍到 200 μM 時，透光率會變成 5% 嗎？答案是錯——它會一口氣暴跌到只剩 1.0%！"
+quoteLead: "每一層等厚的均勻溶液都按相同比例吸收穿過它的光，因此透光率呈指數衰減，而吸光度 A = −log₁₀(T) 才與濃度和光徑保持線性正比。"
+authors:
+  - name: "MIRARI 物理化學與光譜分析組"
+    role: "科學撰稿"
+references:
+  - id: "ref-swinehart-1962"
+    citation: "Swinehart, D. F. (1962). \"The Beer–Lambert Law.\" Journal of Chemical Education, 39(7), 333–335."
+    doi: "10.1021/ed039p333"
+  - id: "ref-mayerhoefer-2020"
+    citation: "Mayerhöfer, T. G., Pahlow, S., & Popp, J. (2020). \"The Bouguer–Beer–Lambert Law: Shining Light on the Obscure.\" ChemPhysChem, 21(18), 2029–2046."
+    doi: "10.1002/cphc.202000464"
+---
+
+## 一、為何透光率呈指數衰減？從微分薄層推導比爾－朗伯定律
+
+設一束強度為 $I_0$ 的**單色平行光**垂直射入均勻、無散射的稀薄吸光溶液。將總光徑 $\ell$ 切成無數厚度為 $\mathrm{d}x$ 的極薄液層：每一薄層內的吸光分子數正比於溶質濃度 $c$ 與厚度 $\mathrm{d}x$，因此光強度在該薄層的相對衰減量 $-\mathrm{d}I / I$ 滿足（詳見 Swinehart, 1962）：
+
+$$-\frac{\mathrm{d}I}{I} = \kappa c\,\mathrm{d}x$$
+
+從入口 $x = 0$（強度 $I_0$）積分至出口 $x = \ell$（強度 $I$），並依分析化學慣例改寫為常用對數（以 $10$ 為底，令 $\varepsilon = \kappa / \ln 10$），即得**比爾－朗伯定律（Beer–Lambert Law）**：
+
+$$A = -\log_{10}\!\left(\frac{I}{I_0}\right) = -\log_{10}(T) = \varepsilon c \ell$$
+
+其中 $T = I/I_0 = 10^{-A}$ 為無因次**透光率（Transmittance）**。請檢驗因次：莫耳吸光係數 $\varepsilon$ 單位為 $\text{L}\cdot\text{mol}^{-1}\cdot\text{cm}^{-1}$，濃度 $c$ 為 $\text{mol}\cdot\text{L}^{-1}$，光徑 $\ell$ 為 $\text{cm}$，三者相乘所有單位完全消去，吸光度 $A$ 為無因次純數。
+
+以常見標準設定 $\varepsilon = 1.0 \times 10^4\,\text{L}\cdot\text{mol}^{-1}\cdot\text{cm}^{-1}$、比色皿光徑 $\ell = 1.0\,\text{cm}$ 為例：
+- **$c = 30\,\mu\text{M}$（$3.0 \times 10^{-5}\,\text{mol/L}$）**：$A = \mathbf{0.30}$，透光率 $T = 10^{-0.30} \approx \mathbf{50.1\%}$；
+- **$c = 100\,\mu\text{M}$（$1.0 \times 10^{-4}\,\text{mol/L}$）**：$A = \mathbf{1.00}$，透光率 $T = 10^{-1.00} = \mathbf{10.0\%}$；
+- **$c = 200\,\mu\text{M}$（$2.0 \times 10^{-4}\,\text{mol/L}$）**：$A = \mathbf{2.00}$，透光率 $T = 10^{-2.00} = \mathbf{1.0\%}$。
+
+這正是為何吸光度每增加 $1$，透光率就縮小為原來的十分之一，而不是線性減半。
+
+## 二、為何分光光度計偏好「$A = 0.1$ 至 $1.0$」的黃金量測區間？
+
+在真實分光光度計中，偵測器量測的是光強度比值 $T = I/I_0$，而非直接讀取 $A$。當吸光度過低（$A < 0.05$，$T > 89\%$）時，微小的光源漂移就會在 $I/I_0$ 上造成可觀的相對濃度誤差；反過來，當吸光度過高（$A > 2.0$，$T < 1\%$）時，穿透樣本的訊號極度微弱，儀器內部的**雜散光（Stray Light）**與暗電流雜訊會迅速主導讀數，使實測吸光度曲線向下彎曲、不再隨濃度線性上升。
+
+因此實驗室在測定高濃度樣本時，通常會先進行定量稀釋，讓讀數落回 $A \approx 0.1\text{–}1.0$ 的高精準區間。
+
+## 三、動手驗證：濃度、光徑與透光率指數衰減曲線
+
+下方模擬器以精確比爾－朗伯理想模型 $A = \varepsilon c \ell$ 與 $T = 10^{-A}$（固定 $\varepsilon = 1.0 \times 10^4\,\text{L}\cdot\text{mol}^{-1}\cdot\text{cm}^{-1}$，預設 $c = 100\,\mu\text{M}$、光徑 $\ell = 1.0\,\text{cm}$）即時繪製透光率隨濃度之指數衰減曲線：
+
+1. **核對預設基準**：在預設 $c = 100\,\mu\text{M}$、$\ell = 1.0\,\text{cm}$ 下，確認吸光度 $A = 1.00$、透光率 $T = 10.0\%$。
+2. **驗證「半透光」與「加倍濃度」**：依序點擊「30 μM（約半透光）」確認 $A = 0.30$、$T = 50.1\%$；再點擊「200 μM（雙倍濃度）」確認 $A = 2.00$、透光率暴跌至 $1.0\%$ 而非 $5\%$。
+3. **驗證光徑等價性**：將濃度維持在 $100\,\mu\text{M}$ 並把光徑 $\ell$ 調至 `2.0 cm`，確認與「$200\,\mu\text{M}$、$1.0\,\text{cm}$」給出完全相同的 $A = 2.00$ 與 $T = 1.0\%$。
+
+<InteractiveExperiment id="BeerLambertSimulator" />
+
+## 四、理想線性定律的適用邊界
+
+正如 Mayerhöfer 等人（2020）在《ChemPhysChem》從麥克斯韋電磁理論出發所詳述，比爾－朗伯定律本質上是一個**稀薄極限近似**，以下條件被破壞時會出現顯著偏離：
+- **高濃度交互作用**：當溶質濃度過高（通常 $c \gtrsim 0.01\,\text{mol/L}$）時，溶質分子間的靜電交互作用與溶液折射率變化會改變有效 $\varepsilon$，破壞嚴格線性。
+- **非單色光與雜散光**：若入射光頻寬寬於吸收峰寬度，不同波長具不同 $\varepsilon(\lambda)$，合成吸光度將低於理想線性外推。
+- **散射與化學平衡偏移**：懸浮微粒造成的瑞利／米氏散射，或酸鹼解離隨稀釋比例改變（如重鉻酸鹽／鉻酸鹽平衡），都會使單一 $\varepsilon$ 假設失效。

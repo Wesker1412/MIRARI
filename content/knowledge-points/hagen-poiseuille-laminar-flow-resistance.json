@@ -1,0 +1,33 @@
+{
+  "articleId": "art-hagen-poiseuille-laminar-flow",
+  "slug": "hagen-poiseuille-laminar-flow-resistance",
+  "title": "管徑縮小一半為何流量暴跌十六倍？泊肅葉定律與層流阻力的四次方效應",
+  "knowledgePoints": [
+    {
+      "id": "kp-poiseuille-r4-law",
+      "label": "哈根－泊肅葉層流公式與 r⁴ 放大效應",
+      "suggestedQuestion": "為什麼圓管半徑縮小一半，截面積只剩四分之一，層流流量卻會掉到十六分之一？",
+      "keywords": [
+        "泊肅葉定律",
+        "層流",
+        "四次方定律",
+        "拋物線流速剖面"
+      ],
+      "plainExplanation": "管壁無滑移黏滯摩擦使流速呈拋物線分佈：半徑縮小一半時，截面積 πr² 與平均流速 v̄ 各自縮小為原來的 1/4，兩者相乘使體積流率 Q = πΔPr⁴/(8ηL) 驟降至 1/16（6.25%），阻力暴增 16 倍。",
+      "anchorSentenceId": "sent-a8f5c735"
+    },
+    {
+      "id": "kp-poiseuille-vascular-limits",
+      "label": "臨床導管選擇與理想層流適用邊界",
+      "suggestedQuestion": "泊肅葉定律可以直接套用在所有真實動脈血管嗎？有哪些物理邊界？",
+      "keywords": [
+        "雷諾數",
+        "非牛頓流體",
+        "靜脈導管",
+        "微循環阻力"
+      ],
+      "plainExplanation": "泊肅葉定律說明為何選用粗短導管比提高輸液高度更有效，但其假設為剛性圓管、穩態牛頓流體與層流（Re < 2,300）。真實動脈具彈性管壁與脈動流，微血管血液則呈非牛頓剪稀特性，套用時須留意模型邊界。",
+      "anchorSentenceId": "sent-78e31c0a"
+    }
+  ]
+}
