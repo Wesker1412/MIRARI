@@ -1,0 +1,33 @@
+{
+  "articleId": "art-arrhenius-activation-energy",
+  "slug": "arrhenius-equation-activation-energy",
+  "title": "溫度每升 10°C 反應速率真的都會變兩倍嗎？阿瑞尼士方程與活化能門檻",
+  "knowledgePoints": [
+    {
+      "id": "kp-arrhenius-q10",
+      "label": "阿瑞尼士方程與活化能決定 Q₁₀ 倍率",
+      "suggestedQuestion": "為什麼「每升溫 10°C 反應速率變兩倍」只是特例，而不是所有化學反應的通則？",
+      "keywords": [
+        "阿瑞尼士方程",
+        "活化能",
+        "溫度係數Q10",
+        "反應速率"
+      ],
+      "plainExplanation": "由 k(T) = A exp(-E_a/RT) 可知，活化能 E_a 是由速率常數溫度依賴性取得的經驗參數（不可一般性等同微觀能障）。以 25°C 升至 35°C 為例，E_a = 20 kJ/mol 僅 1.30×、50 kJ/mol 為 1.92×、80 kJ/mol 達 2.85×，約 53 kJ/mol 才對應 2×。",
+      "anchorSentenceId": "sent-230c5035"
+    },
+    {
+      "id": "kp-eyring-limits",
+      "label": "過渡態理論與酵素熱變性／量子穿隧邊界",
+      "suggestedQuestion": "簡單阿瑞尼士方程在什麼情況下會偏離真實實驗結果？",
+      "keywords": [
+        "過渡態理論",
+        "酵素熱變性",
+        "量子穿隧",
+        "指前因子"
+      ],
+      "plainExplanation": "Eyring 過渡態理論指出指前項本身含溫度因子 T；此外生物酵素超過最適溫度可能因構象改變或熱變性（可逆或不可逆）而使活性下降，極低溫下的質子轉移則可能因量子穿隧高於古典阿瑞尼士外推。",
+      "anchorSentenceId": "sent-fcbc52c6"
+    }
+  ]
+}

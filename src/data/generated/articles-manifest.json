@@ -658,7 +658,7 @@
       }
     ],
     "totalWordCount": 4967,
-    "lastIndexedAt": "2026-12-10T10:47:56.124Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.872Z"
   },
   {
     "id": "art-neuron-action-potential",
@@ -1100,7 +1100,7 @@
       }
     ],
     "totalWordCount": 1930,
-    "lastIndexedAt": "2026-12-10T10:47:56.129Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.878Z"
   },
   {
     "id": "art-active-matter-vicsek",
@@ -1976,7 +1976,7 @@
       }
     ],
     "totalWordCount": 6268,
-    "lastIndexedAt": "2026-12-10T10:47:56.133Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.883Z"
   },
   {
     "id": "art-altermagnetism-spin-splitting",
@@ -2730,7 +2730,7 @@
       }
     ],
     "totalWordCount": 5790,
-    "lastIndexedAt": "2026-12-10T10:47:56.137Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.887Z"
   },
   {
     "id": "art-ambient-nickelate-superconductivity",
@@ -3393,7 +3393,7 @@
       }
     ],
     "totalWordCount": 5606,
-    "lastIndexedAt": "2026-12-10T10:47:56.143Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.893Z"
   },
   {
     "id": "art-amoc-tipping-fovs",
@@ -4136,7 +4136,7 @@
       }
     ],
     "totalWordCount": 4961,
-    "lastIndexedAt": "2026-12-10T10:47:56.148Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.898Z"
   },
   {
     "id": "art-amygdala-memory-encoding",
@@ -4672,7 +4672,7 @@
       }
     ],
     "totalWordCount": 2692,
-    "lastIndexedAt": "2026-12-10T10:47:56.152Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.900Z"
   },
   {
     "id": "art-anderson-localization",
@@ -5328,7 +5328,301 @@
       }
     ],
     "totalWordCount": 4276,
-    "lastIndexedAt": "2026-12-10T10:47:56.155Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.903Z"
+  },
+  {
+    "id": "art-arrhenius-activation-energy",
+    "slug": "arrhenius-equation-activation-energy",
+    "version": 1,
+    "publishedDate": "2026-12-11",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "chemical_kinetics_barrier",
+    "format": "depth",
+    "formatBadgeText": "物理化學與反應動力學",
+    "title": "溫度每升 10°C 反應速率真的都會變兩倍嗎？阿瑞尼士方程與活化能門檻",
+    "subtitle": "從 Laidler（1984）歷史回顧與 Eyring（1935）過渡態理論出發，精算 k(T) = A exp(−E_a/RT) 如何隨活化能改寫溫度靈敏度",
+    "summary": "化學與生物課本常流傳一條經驗口訣：「溫度每升高 10°C，反應速率大概變成兩倍（Q₁₀ ≈ 2）」。這條口訣只是一項粗略估算，遠非普適定律！1889 年 Svante Arrhenius 歸納的阿瑞尼士方程 k(T) = A exp(−E_a / RT) 揭示：溫度對反應速率的放大倍率劇烈取決於反應的活化能 E_a。本文結合 K. J. Laidler（1984）對阿瑞尼士方程發展的系統回顧與 Henry Eyring（1935）的過渡態理論，以精確氣體常數 R = 8.3145 J·mol⁻¹·K⁻¹ 計算由 25°C 升溫至 35°C（+10°C）的倍率：E_a = 50 kJ/mol 時為 1.92×（接近兩倍），但 E_a = 20 kJ/mol 時僅 1.30×，而 E_a = 80 kJ/mol 時高達 2.85×；並釐清指前因子溫度相依性與酵素熱變性邊界。",
+    "topicIds": [
+      "topic-thermodynamics-statmech",
+      "topic-quantum-matter"
+    ],
+    "tags": [
+      "阿瑞尼士方程",
+      "活化能",
+      "反應速率常數",
+      "過渡態理論",
+      "物理化學",
+      "溫度係數Q10"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "ArrheniusKineticsSimulator",
+    "interactiveType": "arrhenius_activation_kinetics",
+    "estimatedReadTimeMinutes": 12,
+    "leadParagraph": "把同一份鮮奶放進 4°C 冰箱可以保存好幾天，留在 35°C 夏日室溫卻幾小時就酸敗；化學課本常順口給出一條「每升溫 10°C 反應速率變兩倍」的經驗法則。但仔細一想：所有化學反應的分子斷鍵難度天差地遠，怎麼可能不管什麼反應都剛好每 10°C 翻一倍？",
+    "quoteLead": "在簡化碰撞模型的直觀解釋裡，升溫加速反應的主因是能跨過能量門檻的高能分子比例呈指數增加；但嚴格而言，阿瑞尼士活化能 E_a 是由速率常數溫度依賴性擬合出的經驗參數，不可一般性等同單一微觀能障。",
+    "authors": [
+      {
+        "name": "MIRARI 物理化學與反應動力學組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-laidler-1984",
+        "citation": "Laidler, K. J. (1984). \"The development of the Arrhenius equation.\" Journal of Chemical Education, 61(6), 494–498.",
+        "doi": "10.1021/ed061p494"
+      },
+      {
+        "id": "ref-eyring-1935",
+        "citation": "Eyring, H. (1935). \"The Activated Complex in Chemical Reactions.\" The Journal of Chemical Physics, 3(2), 107–115.",
+        "doi": "10.1063/1.1749604"
+      }
+    ],
+    "contentHash": "eeaa639cc6ccd1cf663a7b9c385b83b903ca5f49b2c3090db1b984a1001aa69a",
+    "sections": [
+      {
+        "id": "sec-1-862026",
+        "title": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例",
+        "level": 2,
+        "paragraphs": [
+          "在簡化碰撞模型的直觀解釋中，溫度從 $298.15\\,\\text{K}$（$25^\\circ\\text{C}$）升至 $308.15\\,\\text{K}$（$35^\\circ\\text{C}$）時，分子平均熱運動速率只增加約 $1.7\\%$，遠不足以解釋反應速率倍增；真正主導溫度敏感度的是擁有足夠動能跨越能量門檻的波茲曼尾部比例。不過嚴格來說，1889 年 Svante Arrhenius 歸納出的**阿瑞尼士方程（Arrhenius Equation）**中，**活化能 $E_a$ 本質上是由速率常數溫度依賴性（$\\ln k$ 對 $1/T$ 斜率）取得的經驗參數**，不可一般性直接等同微觀單一步驟的勢能能障（詳見 Laidler, 1984）：",
+          "$$k(T) = A \\exp\\!\\left(-\\frac{E_a}{R T}\\right)$$",
+          "其中 $A$ 為指前因子（Pre-exponential Factor），$R = 8.31446\\,\\text{J}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$ 為理想氣體常數，$T$ 必採**絕對溫度（$\\text{K}$）**。請檢驗因次：指數內 $E_a$ 單位為 $\\text{J/mol}$，分母 $RT$ 為 $(\\text{J}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1})\\cdot\\text{K} = \\text{J/mol}$，兩者相除為無因次純數，故 $k(T)$ 與 $A$ 具相同速率常數因次。",
+          "若假設在狹窄溫域內 $A$ 與 $E_a$ 近似為常數，則溫度由參考溫 $T_0$ 變為 $T$ 時的相對速率倍率為：",
+          "$$\\frac{k(T)}{k(T_0)} = \\exp\\!\\left[\\frac{E_a}{R}\\left(\\frac{1}{T_0} - \\frac{1}{T}\\right)\\right]$$",
+          "以 $T_0 = 25^\\circ\\text{C}$（$298.15\\,\\text{K}$）升溫 $+10^\\circ\\text{C}$ 至 $T = 35^\\circ\\text{C}$（$308.15\\,\\text{K}$）為例，對照三組不同活化能 $E_a$：\n- **$E_a = 20\\,\\text{kJ/mol}$**（低能壘擴散或快速反應）：$k(35^\\circ\\text{C})/k(25^\\circ\\text{C}) \\approx \\mathbf{1.30\\times}$；\n- **$E_a = 50\\,\\text{kJ/mol}$**（常見室溫有機或生化反應算例）：$k(35^\\circ\\text{C})/k(25^\\circ\\text{C}) \\approx \\mathbf{1.92\\times}$；\n- **$E_a = 80\\,\\text{kJ/mol}$**（高活化能算例）：$k(35^\\circ\\text{C})/k(25^\\circ\\text{C}) \\approx \\mathbf{2.85\\times}$。",
+          "以 $25^\\circ\\text{C} \\to 35^\\circ\\text{C}$ 的算例來看，活化能須約為 **$53\\,\\text{kJ/mol}$** 時倍率才恰好對應 $2\\times$；可見「每升 $10^\\circ\\text{C}$ 速率加倍」僅在特定溫度與特定 $E_a$ 範圍內近似成立，絕非普遍規律。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-3d359f4b",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-1-862026",
+            "sectionTitle": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例",
+            "paragraphIndex": 0,
+            "exactQuote": "在簡化碰撞模型的直觀解釋中，溫度從 $298.15\\,\\text{K}$（$25^\\circ\\text{C}$）升至 $308.15\\,\\text{K}$（$35^\\circ\\text{C}$）時，分子平均熱運動速率只增加約 $1.7\\%$，遠不足以解釋反應速率倍增；真正主導溫度敏感度的是擁有足夠動能跨越能量門檻的波茲曼尾部比例。",
+            "charStart": 0,
+            "charEnd": 166,
+            "contentHash": "3d359f4b9eb7015126c9f68b42116a0b8c699f2bf0bbc87e9651d27baa856ac3",
+            "contextNote": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-77d3052e",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-1-862026",
+            "sectionTitle": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例",
+            "paragraphIndex": 0,
+            "exactQuote": "不過嚴格來說，1889 年 Svante Arrhenius 歸納出的**阿瑞尼士方程（Arrhenius Equation）**中，**活化能 $E_a$ 本質上是由速率常數溫度依賴性（$\\ln k$ 對 $1/T$ 斜率）取得的經驗參數**，不可一般性直接等同微觀單一步驟的勢能能障（詳見 Laidler, 1984）：",
+            "charStart": 167,
+            "charEnd": 329,
+            "contentHash": "77d3052e385630f5f76130139d4c961279f362e9a3f9866866dd32aefc563f7a",
+            "contextNote": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-230c5035",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-1-862026",
+            "sectionTitle": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例",
+            "paragraphIndex": 2,
+            "exactQuote": "其中 $A$ 為指前因子（Pre-exponential Factor），$R = 8.31446\\,\\text{J}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$ 為理想氣體常數，$T$ 必採**絕對溫度（$\\text{K}$）**。",
+            "charStart": 660,
+            "charEnd": 794,
+            "contentHash": "230c50350587f0f9136fdaab3c86c099d1f2dce18eb92b4c4a338c4a83433f63",
+            "contextNote": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-d09bcbe0",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-1-862026",
+            "sectionTitle": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例",
+            "paragraphIndex": 2,
+            "exactQuote": "請檢驗因次：指數內 $E_a$ 單位為 $\\text{J/mol}$，分母 $RT$ 為 $(\\text{J}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1})\\cdot\\text{K} = \\text{J/mol}$，兩者相除為無因次純數，故 $k(T)$ 與 $A$ 具相同速率常數因次。",
+            "charStart": 795,
+            "charEnd": 955,
+            "contentHash": "d09bcbe0854b1f6bf919e45aac7c0c6442080d7dc28d2a1f67d33459f5f7495d",
+            "contextNote": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-7ac4a497",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-1-862026",
+            "sectionTitle": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例",
+            "paragraphIndex": 3,
+            "exactQuote": "若假設在狹窄溫域內 $A$ 與 $E_a$ 近似為常數，則溫度由參考溫 $T_0$ 變為 $T$ 時的相對速率倍率為：",
+            "charStart": 1252,
+            "charEnd": 1311,
+            "contentHash": "7ac4a4976e729984b3f982fcf52c4a258b7b811cea7d77ffe94dd6e899c8410f",
+            "contextNote": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-2a1c0a47",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-1-862026",
+            "sectionTitle": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例",
+            "paragraphIndex": 5,
+            "exactQuote": "以 $T_0 = 25^\\circ\\text{C}$（$298.15\\,\\text{K}$）升溫 $+10^\\circ\\text{C}$ 至 $T = 35^\\circ\\text{C}$（$308.15\\,\\text{K}$）為例，對照三組不同活化能 $E_a$：\n- **$E_a = 20\\,\\text{kJ/mol}$**（低能壘擴散或快速反應）：$k(35^\\circ\\text{C})/k(25^\\circ\\text{C}) \\approx \\mathbf{1.30\\times}$；\n- **$E_a = 50\\,\\text{kJ/mol}$**（常見室溫有機或生化反應算例）：$k(35^\\circ\\text{C})/k(25^\\circ\\text{C}) \\approx \\mathbf{1.92\\times}$；\n- **$E_a = 80\\,\\text{kJ/mol}$**（高活化能算例）：$k(35^\\circ\\text{C})/k(25^\\circ\\text{C}) \\approx \\mathbf{2.85\\times}$。",
+            "charStart": 1373,
+            "charEnd": 1849,
+            "contentHash": "2a1c0a47db019d153ab45a333c8234e2a8326551456ca616618371eb82987f65",
+            "contextNote": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例 · 第 6 段"
+          },
+          {
+            "sentenceId": "sent-abff642c",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-1-862026",
+            "sectionTitle": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例",
+            "paragraphIndex": 6,
+            "exactQuote": "以 $25^\\circ\\text{C} \\to 35^\\circ\\text{C}$ 的算例來看，活化能須約為 **$53\\,\\text{kJ/mol}$** 時倍率才恰好對應 $2\\times$；可見「每升 $10^\\circ\\text{C}$ 速率加倍」僅在特定溫度與特定 $E_a$ 範圍內近似成立，絕非普遍規律。",
+            "charStart": 2328,
+            "charEnd": 2487,
+            "contentHash": "abff642c45c251675b38c20cc2874ee33c4330ffc16f05e7b57804cb9f2329bf",
+            "contextNote": "一、阿瑞尼士方程與為何「每升 10°C 變兩倍」只是特例 · 第 7 段"
+          }
+        ],
+        "formulas": [
+          "$$k(T) = A \\exp\\!\\left(-\\frac{E_a}{R T}\\right)$$",
+          "$$\\frac{k(T)}{k(T_0)} = \\exp\\!\\left[\\frac{E_a}{R}\\left(\\frac{1}{T_0} - \\frac{1}{T}\\right)\\right]$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-c990f9",
+        "title": "二、從經驗公式到 Eyring 過渡態理論",
+        "level": 2,
+        "paragraphs": [
+          "1935 年，Henry Eyring 在《The Journal of Chemical Physics》提出**過渡態理論（Transition State Theory）**，從統計力學賦予經驗參數微觀意義：反應物須先形成位於勢能面鞍點的「活化複合體」，速率常數寫為 $k(T) = \\kappa \\frac{k_B T}{h}\\exp(-\\Delta G^\\ddagger / RT)$。這意味著在更寬廣的溫度範圍內，指前項本身亦含溫度因子 $T$，因此 $\\ln k$ 對 $1/T$ 的阿瑞尼士作圖（Arrhenius Plot）在寬溫域下可能呈現輕微彎曲。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-02a43708",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-2-c990f9",
+            "sectionTitle": "二、從經驗公式到 Eyring 過渡態理論",
+            "paragraphIndex": 0,
+            "exactQuote": "1935 年，Henry Eyring 在《The Journal of Chemical Physics》提出**過渡態理論（Transition State Theory）**，從統計力學賦予經驗參數微觀意義：反應物須先形成位於勢能面鞍點的「活化複合體」，速率常數寫為 $k(T) = \\kappa \\frac{k_B T}{h}\\exp(-\\Delta G^\\ddagger / RT)$。",
+            "charStart": 2649,
+            "charEnd": 2847,
+            "contentHash": "02a43708eac6921b690467a0a04faf38793bee5a65dc9ce9b69e972f788b2608",
+            "contextNote": "二、從經驗公式到 Eyring 過渡態理論 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-fcbc52c6",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-2-c990f9",
+            "sectionTitle": "二、從經驗公式到 Eyring 過渡態理論",
+            "paragraphIndex": 0,
+            "exactQuote": "這意味著在更寬廣的溫度範圍內，指前項本身亦含溫度因子 $T$，因此 $\\ln k$ 對 $1/T$ 的阿瑞尼士作圖（Arrhenius Plot）在寬溫域下可能呈現輕微彎曲。",
+            "charStart": 2848,
+            "charEnd": 2935,
+            "contentHash": "fcbc52c6caf45e54ef0c41396736ce8142f7fe7b8711a717fd5f90a2377e1f2d",
+            "contextNote": "二、從經驗公式到 Eyring 過渡態理論 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-097610",
+        "title": "三、動手驗證：活化能 $E_a$ 與 $+10^\\circ\\text{C}$ 倍率曲線",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器以精確阿瑞尼士相對倍率公式 $k(T)/k(25^\\circ\\text{C}) = \\exp[(E_a/R)(1/298.15 - 1/T)]$ 繪製 $0^\\circ\\text{C}$ 至 $80^\\circ\\text{C}$ 之速率倍率曲線（預設 $E_a = 50\\,\\text{kJ/mol}$、目標溫度 $T = 35^\\circ\\text{C}$）：",
+          "1. **核對預設基準**：在預設 $E_a = 50\\,\\text{kJ/mol}$、$T = 35^\\circ\\text{C}$ 下，確認相對 $25^\\circ\\text{C}$ 之速率倍率為 `1.92×`（接近經驗值兩倍）。\n2. **對照低能壘與高能壘**：依序點擊「低活化能 (20 kJ/mol, 35°C)」確認倍率僅 `1.30×`；再點擊「高活化能 (80 kJ/mol, 35°C)」確認倍率躍升至 `2.85×`，驗證 $Q_{10}$ 強烈依賴 $E_a$。\n3. **觀察低溫壓低倍率**：將溫度滑桿向左拖至 `5°C`，觀察在固定 $E_a$ 的理想模型下低溫如何大幅壓低相對速率倍率（註：真實食品如鮮奶腐敗牽涉複雜微生物生長與多步驟反應，不可直接用單一固定阿瑞尼士模型定量預測）。",
+          "<InteractiveExperiment id=\"ArrheniusKineticsSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-d749b7af",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-3-097610",
+            "sectionTitle": "三、動手驗證：活化能 $E_a$ 與 $+10^\\circ\\text{C}$ 倍率曲線",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器以精確阿瑞尼士相對倍率公式 $k(T)/k(25^\\circ\\text{C}) = \\exp[(E_a/R)(1/298.15 - 1/T)]$ 繪製 $0^\\circ\\text{C}$ 至 $80^\\circ\\text{C}$ 之速率倍率曲線（預設 $E_a = 50\\,\\text{kJ/mol}$、目標溫度 $T = 35^\\circ\\text{C}$）：",
+            "charStart": 3223,
+            "charEnd": 3409,
+            "contentHash": "d749b7afb18d8e958f9d49d20551a6c19a0207bc950f0a00d7a659c61b1b62bc",
+            "contextNote": "三、動手驗證：活化能 $E_a$ 與 $+10^\\circ\\text{C}$ 倍率曲線 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-63dc3a94",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-3-097610",
+            "sectionTitle": "三、動手驗證：活化能 $E_a$ 與 $+10^\\circ\\text{C}$ 倍率曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **核對預設基準**：在預設 $E_a = 50\\,\\text{kJ/mol}$、$T = 35^\\circ\\text{C}$ 下，確認相對 $25^\\circ\\text{C}$ 之速率倍率為 `1.92×`（接近經驗值兩倍）。",
+            "charStart": 3598,
+            "charEnd": 3715,
+            "contentHash": "63dc3a941c93ddb69d36ac30ebd9bd070b221cb5eb1468ba5be9ad8e36cea103",
+            "contextNote": "三、動手驗證：活化能 $E_a$ 與 $+10^\\circ\\text{C}$ 倍率曲線 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-8034391c",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-3-097610",
+            "sectionTitle": "三、動手驗證：活化能 $E_a$ 與 $+10^\\circ\\text{C}$ 倍率曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **對照低能壘與高能壘**：依序點擊「低活化能 (20 kJ/mol, 35°C)」確認倍率僅 `1.30×`；再點擊「高活化能 (80 kJ/mol, 35°C)」確認倍率躍升至 `2.85×`，驗證 $Q_{10}$ 強烈依賴 $E_a$。",
+            "charStart": 3716,
+            "charEnd": 3841,
+            "contentHash": "8034391c3dc449f0744c8d6fb5c9982f3ef415ebbff6f2314e04753713290d3f",
+            "contextNote": "三、動手驗證：活化能 $E_a$ 與 $+10^\\circ\\text{C}$ 倍率曲線 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-e542a329",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-3-097610",
+            "sectionTitle": "三、動手驗證：活化能 $E_a$ 與 $+10^\\circ\\text{C}$ 倍率曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **觀察低溫壓低倍率**：將溫度滑桿向左拖至 `5°C`，觀察在固定 $E_a$ 的理想模型下低溫如何大幅壓低相對速率倍率（註：真實食品如鮮奶腐敗牽涉複雜微生物生長與多步驟反應，不可直接用單一固定阿瑞尼士模型定量預測）。",
+            "charStart": 3842,
+            "charEnd": 3955,
+            "contentHash": "e542a329c88407a255c1460846448373bb288057e703758630df15239de073aa",
+            "contextNote": "三、動手驗證：活化能 $E_a$ 與 $+10^\\circ\\text{C}$ 倍率曲線 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "ArrheniusKineticsSimulator"
+      },
+      {
+        "id": "sec-4-2bb7e2",
+        "title": "四、阿瑞尼士模型的適用邊界",
+        "level": 2,
+        "paragraphs": [
+          "將簡單阿瑞尼士方程套用於真實系統時須注意兩項常見偏離：\n- **多步驟與酵素熱穩定性**：生物酵素催化反應雖在低溫段隨溫度加速，但超過最適溫度後，蛋白質結構可能因構象改變或熱變性（視酵素與加熱條件呈可逆或不可逆）而使催化活性急劇下降，不會隨溫度無止境指數飆升。\n- **量子穿隧與擴散控制**：在極低溫下的質子／氫原子轉移反應中，**量子穿隧效應**會使實測速率顯著高於古典阿瑞尼士外推；而在極快溶液中，速率上限會受溶劑擴散黏度控制。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-20fa701d",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-4-2bb7e2",
+            "sectionTitle": "四、阿瑞尼士模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "將簡單阿瑞尼士方程套用於真實系統時須注意兩項常見偏離：\n- **多步驟與酵素熱穩定性**：生物酵素催化反應雖在低溫段隨溫度加速，但超過最適溫度後，蛋白質結構可能因構象改變或熱變性（視酵素與加熱條件呈可逆或不可逆）而使催化活性急劇下降，不會隨溫度無止境指數飆升。",
+            "charStart": 4315,
+            "charEnd": 4445,
+            "contentHash": "20fa701d96ba6ef8148916439c2e0da62fd06be00e5360a2db91213cf4300de8",
+            "contextNote": "四、阿瑞尼士模型的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-f90914e3",
+            "articleId": "art-arrhenius-activation-energy",
+            "sectionId": "sec-4-2bb7e2",
+            "sectionTitle": "四、阿瑞尼士模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "- **量子穿隧與擴散控制**：在極低溫下的質子／氫原子轉移反應中，**量子穿隧效應**會使實測速率顯著高於古典阿瑞尼士外推；而在極快溶液中，速率上限會受溶劑擴散黏度控制。",
+            "charStart": 4446,
+            "charEnd": 4532,
+            "contentHash": "f90914e37bb5e3f64f93da2acd16ac055e4e4d91031d94c8f838aeca3de7e6a6",
+            "contextNote": "四、阿瑞尼士模型的適用邊界 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 2506,
+    "lastIndexedAt": "2026-12-11T09:05:39.905Z"
   },
   {
     "id": "art-atp-synthase-rotary",
@@ -6010,7 +6304,7 @@
       }
     ],
     "totalWordCount": 3670,
-    "lastIndexedAt": "2026-12-10T10:47:56.158Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.907Z"
   },
   {
     "id": "art-attosecond-hhg",
@@ -6634,7 +6928,7 @@
       }
     ],
     "totalWordCount": 4727,
-    "lastIndexedAt": "2026-12-10T10:47:56.160Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.909Z"
   },
   {
     "id": "art-bacterial-chemotaxis",
@@ -7672,7 +7966,7 @@
       }
     ],
     "totalWordCount": 7882,
-    "lastIndexedAt": "2026-12-10T10:47:56.164Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.914Z"
   },
   {
     "id": "art-bb84-quantum-key-distribution",
@@ -8219,7 +8513,7 @@
       }
     ],
     "totalWordCount": 3704,
-    "lastIndexedAt": "2026-12-10T10:47:56.172Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.918Z"
   },
   {
     "id": "art-bcs-superconductivity",
@@ -9007,7 +9301,7 @@
       }
     ],
     "totalWordCount": 4019,
-    "lastIndexedAt": "2026-12-10T10:47:56.175Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.921Z"
   },
   {
     "id": "art-beer-lambert-spectrophotometry",
@@ -9058,7 +9352,7 @@
         "doi": "10.1002/cphc.202000464"
       }
     ],
-    "contentHash": "b70ee675a2347dd35cbcfd623659b88fccf205dafccc7d960f00cfffbefbd97a",
+    "contentHash": "32aac8cbdd281944ca62a8b861e3639e20a12f1f28952aec57307a00cd5729af",
     "sections": [
       {
         "id": "sec-1-22908d",
@@ -9326,7 +9620,7 @@
       }
     ],
     "totalWordCount": 2520,
-    "lastIndexedAt": "2026-12-10T10:47:56.177Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.924Z"
   },
   {
     "id": "art-bell-inequality-entanglement",
@@ -10066,7 +10360,7 @@
       }
     ],
     "totalWordCount": 4130,
-    "lastIndexedAt": "2026-12-10T10:47:56.180Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.926Z"
   },
   {
     "id": "art-bz-chemical-oscillator",
@@ -10587,7 +10881,7 @@
       }
     ],
     "totalWordCount": 3103,
-    "lastIndexedAt": "2026-12-10T10:47:56.183Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.928Z"
   },
   {
     "id": "art-bernoulli-venturi-pressure",
@@ -10935,7 +11229,7 @@
       }
     ],
     "totalWordCount": 2609,
-    "lastIndexedAt": "2026-12-10T10:47:56.185Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.931Z"
   },
   {
     "id": "art-biomolecular-condensates",
@@ -11737,7 +12031,7 @@
       }
     ],
     "totalWordCount": 5300,
-    "lastIndexedAt": "2026-12-10T10:47:56.187Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.937Z"
   },
   {
     "id": "art-biomolecular-diffusion-af3",
@@ -12210,7 +12504,7 @@
       }
     ],
     "totalWordCount": 3276,
-    "lastIndexedAt": "2026-12-10T10:47:56.192Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.939Z"
   },
   {
     "id": "art-bismuth-sulfide-photovoltaics",
@@ -12842,7 +13136,7 @@
       }
     ],
     "totalWordCount": 2919,
-    "lastIndexedAt": "2026-12-10T10:47:56.194Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.941Z"
   },
   {
     "id": "art-blackbody-planck-quantum",
@@ -13563,7 +13857,7 @@
       }
     ],
     "totalWordCount": 5352,
-    "lastIndexedAt": "2026-12-10T10:47:56.197Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.943Z"
   },
   {
     "id": "art-boson-sampling-quantum",
@@ -14279,7 +14573,7 @@
       }
     ],
     "totalWordCount": 3703,
-    "lastIndexedAt": "2026-12-10T10:47:56.200Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.946Z"
   },
   {
     "id": "art-brachistochrone-variational",
@@ -15030,7 +15324,7 @@
       }
     ],
     "totalWordCount": 4608,
-    "lastIndexedAt": "2026-12-10T10:47:56.202Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.949Z"
   },
   {
     "id": "art-bragg-diffraction-xray",
@@ -15474,7 +15768,7 @@
       }
     ],
     "totalWordCount": 3085,
-    "lastIndexedAt": "2026-12-10T10:47:56.205Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.951Z"
   },
   {
     "id": "art-brewster-angle-fresnel",
@@ -15869,7 +16163,7 @@
       }
     ],
     "totalWordCount": 2882,
-    "lastIndexedAt": "2026-12-10T10:47:56.206Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.954Z"
   },
   {
     "id": "art-bridge-rna-is110",
@@ -16731,7 +17025,7 @@
       }
     ],
     "totalWordCount": 6060,
-    "lastIndexedAt": "2026-12-10T10:47:56.210Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.956Z"
   },
   {
     "id": "art-brownian-ratchet-motors",
@@ -17436,7 +17730,7 @@
       }
     ],
     "totalWordCount": 3332,
-    "lastIndexedAt": "2026-12-10T10:47:56.213Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.958Z"
   },
   {
     "id": "art-car-t-immunology",
@@ -18012,7 +18306,339 @@
       }
     ],
     "totalWordCount": 3087,
-    "lastIndexedAt": "2026-12-10T10:47:56.215Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.960Z"
+  },
+  {
+    "id": "art-carnot-cycle-efficiency",
+    "slug": "carnot-cycle-heat-engine-efficiency",
+    "version": 1,
+    "publishedDate": "2026-12-11",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "thermodynamic_limit_analysis",
+    "format": "depth",
+    "formatBadgeText": "熱力學與能源物理",
+    "title": "為何就算消除所有摩擦，熱機效率也永遠到不了 100%？卡諾極限與有限時間功率權衡",
+    "subtitle": "從熱力學第二定律推導卡諾效率 η = 1 − T_C/T_H，並結合 Curzon & Ahlborn（1975）與 Bejan（1996）解析最大輸出功率模型基準",
+    "summary": "如果工程師把發電廠渦輪機的軸承磨到零摩擦、把鍋爐絕熱做到零散熱，熱機就能把 100% 的熱能都轉成電能嗎？熱力學第二定律給出斬釘截鐵的否定答案：任何在絕對高溫熱源 T_H 與低溫冷源 T_C 之間循環運作的熱機，其熱效率上限受限於卡諾極限 η_Carnot = 1 − T_C/T_H（溫度必採絕對克氏溫標 K）。本文以 600 K / 300 K（50.0%）、900 K / 300 K（66.7%）與 100°C / 20°C（21.4%）三組溫差為例，說明為何卡諾循環須無限緩慢（淨輸出功率趨近於零），並結合 Curzon & Ahlborn（1975）內可逆最大功率基準 η_CA = 1 − √(T_C/T_H) 與 Bejan（1996）有限時間熱力學回顧，釐清理論上限與特定模型基準之界線。",
+    "topicIds": [
+      "topic-thermodynamics-statmech",
+      "topic-nonlinear-chaos"
+    ],
+    "tags": [
+      "卡諾循環",
+      "熱力學第二定律",
+      "熱機效率",
+      "克氏溫標",
+      "熵增原理",
+      "有限時間熱力學"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "CarnotEfficiencySimulator",
+    "interactiveType": "carnot_thermodynamic_limit",
+    "estimatedReadTimeMinutes": 13,
+    "leadParagraph": "火力發電廠每天把巨量廢熱排進冷卻塔或大海裡，看起來像是一場驚人的浪費。如果我們把渦輪葉片磨到完全無摩擦、管線包上完美絕熱層，能不能把這些廢熱徹底消滅，做出一台效率 100% 的超級熱機？答案是不能——就算沒有半點摩擦，宇宙的熵增定律也強制你必須把一部分熱量「倒進冷源」，否則熱機連一圈都轉不完。",
+    "quoteLead": "熱機之所以必須排熱，不是因為工程技術不夠好，而是為了把從高溫熱源帶進來的熵排出去，讓工作物質能回到初始狀態完成循環。",
+    "authors": [
+      {
+        "name": "MIRARI 熱力學與能源物理組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-curzon-ahlborn-1975",
+        "citation": "Curzon, F. L., & Ahlborn, B. (1975). \"Efficiency of a Carnot engine at maximum power output.\" American Journal of Physics, 43(1), 22–24.",
+        "doi": "10.1119/1.10023"
+      },
+      {
+        "id": "ref-bejan-1996",
+        "citation": "Bejan, A. (1996). \"Entropy generation minimization: The new thermodynamics of finite-size devices and finite-time processes.\" Journal of Applied Physics, 79(3), 1191–1218.",
+        "doi": "10.1063/1.362674"
+      }
+    ],
+    "contentHash": "7d418f0fed0705154dd0ca127580c3dc52cb5d80bbfbbc0da16dc15a4e594c1c",
+    "sections": [
+      {
+        "id": "sec-1-212f67",
+        "title": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$",
+        "level": 2,
+        "paragraphs": [
+          "設一台週期性熱機在每一循環中，從恆溫高溫熱源（絕對溫度 $T_H$）吸收熱量 $Q_H$，對外輸出淨功 $W$，並向恆溫低溫冷源（絕對溫度 $T_C$）排出熱量 $Q_C$。由熱力學第一定律（能量守恆）知 $W = Q_H - Q_C$。",
+          "由於工作物質走完一整圈必須回到原狀態，其自身熵變 $\\Delta S_{\\text{sys}} = 0$。熱力學第二定律要求宇宙總熵變 $\\Delta S_{\\text{univ}} = \\frac{Q_C}{T_C} - \\frac{Q_H}{T_H} \\ge 0$，整理得 $\\frac{Q_C}{Q_H} \\ge \\frac{T_C}{T_H}$。代入熱效率定義 $\\eta = W / Q_H = 1 - Q_C / Q_H$，即得**卡諾效率上限（Carnot Efficiency）**：",
+          "$$\\eta \\le \\eta_{\\text{Carnot}} = 1 - \\frac{T_C}{T_H}$$",
+          "請檢驗因次與溫標：分子 $T_C$ 與分母 $T_H$ 皆必須採用**絕對溫度（克氏溫標 $\\text{K}$）**，比值 $T_C / T_H$ 無因次，故效率 $\\eta$ 亦為無因次比例（不可直接代入攝氏溫度，否則在 $T_C \\le 0^\\circ\\text{C}$ 時會得出荒謬結果）。",
+          "以三組代表性絕對溫差為例：\n- **$T_H = 600\\,\\text{K}$、$T_C = 300\\,\\text{K}$**：$\\eta_{\\text{Carnot}} = 1 - 300/600 = \\mathbf{50.0\\%}$；\n- **$T_H = 900\\,\\text{K}$、$T_C = 300\\,\\text{K}$**：$\\eta_{\\text{Carnot}} = 1 - 300/900 = \\mathbf{66.7\\%}$；\n- **沸水對室溫（$T_H = 373.15\\,\\text{K}$ 即 $100^\\circ\\text{C}$、$T_C = 293.15\\,\\text{K}$ 即 $20^\\circ\\text{C}$）**：$\\eta_{\\text{Carnot}} = 1 - 293.15/373.15 \\approx \\mathbf{21.4\\%}$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-0db9baba",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-1-212f67",
+            "sectionTitle": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$",
+            "paragraphIndex": 0,
+            "exactQuote": "設一台週期性熱機在每一循環中，從恆溫高溫熱源（絕對溫度 $T_H$）吸收熱量 $Q_H$，對外輸出淨功 $W$，並向恆溫低溫冷源（絕對溫度 $T_C$）排出熱量 $Q_C$。",
+            "charStart": 0,
+            "charEnd": 87,
+            "contentHash": "0db9baba0187f28960c51de4ba485ac96a4365d535fbd6afb42050d2867239e8",
+            "contextNote": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-cc7f0657",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-1-212f67",
+            "sectionTitle": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$",
+            "paragraphIndex": 0,
+            "exactQuote": "由熱力學第一定律（能量守恆）知 $W = Q_H - Q_C$。",
+            "charStart": 88,
+            "charEnd": 120,
+            "contentHash": "cc7f065733f1b8c5c49febca47e9f055794ccaffaad0f3bf6082ac9510a20b6d",
+            "contextNote": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-a73fa3b8",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-1-212f67",
+            "sectionTitle": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$",
+            "paragraphIndex": 1,
+            "exactQuote": "由於工作物質走完一整圈必須回到原狀態，其自身熵變 $\\Delta S_{\\text{sys}} = 0$。",
+            "charStart": 242,
+            "charEnd": 295,
+            "contentHash": "a73fa3b88f2596260b1a7827e2d4d2c72430ab45a776197294aba25c0b8b8f7b",
+            "contextNote": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-f95a0686",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-1-212f67",
+            "sectionTitle": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$",
+            "paragraphIndex": 1,
+            "exactQuote": "熱力學第二定律要求宇宙總熵變 $\\Delta S_{\\text{univ}} = \\frac{Q_C}{T_C} - \\frac{Q_H}{T_H} \\ge 0$，整理得 $\\frac{Q_C}{Q_H} \\ge \\frac{T_C}{T_H}$。",
+            "charStart": 296,
+            "charEnd": 420,
+            "contentHash": "f95a06863bf1ecaae5e7714dab165026186c9188b282858d50fb2a7b109a8052",
+            "contextNote": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-2059775b",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-1-212f67",
+            "sectionTitle": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$",
+            "paragraphIndex": 1,
+            "exactQuote": "代入熱效率定義 $\\eta = W / Q_H = 1 - Q_C / Q_H$，即得**卡諾效率上限（Carnot Efficiency）**：",
+            "charStart": 421,
+            "charEnd": 494,
+            "contentHash": "2059775bd1fa3cab65705a4d28b5b1fea6d3bd1277da71ac22448a7903a3da35",
+            "contextNote": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-ad1b0b01",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-1-212f67",
+            "sectionTitle": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$",
+            "paragraphIndex": 3,
+            "exactQuote": "請檢驗因次與溫標：分子 $T_C$ 與分母 $T_H$ 皆必須採用**絕對溫度（克氏溫標 $\\text{K}$）**，比值 $T_C / T_H$ 無因次，故效率 $\\eta$ 亦為無因次比例（不可直接代入攝氏溫度，否則在 $T_C \\le 0^\\circ\\text{C}$ 時會得出荒謬結果）。",
+            "charStart": 747,
+            "charEnd": 895,
+            "contentHash": "ad1b0b01ee488a11301de2ea6960a50ea8583fec86eb325312be4b04da0fa36a",
+            "contextNote": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$ · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-451b6143",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-1-212f67",
+            "sectionTitle": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$",
+            "paragraphIndex": 4,
+            "exactQuote": "以三組代表性絕對溫差為例：\n- **$T_H = 600\\,\\text{K}$、$T_C = 300\\,\\text{K}$**：$\\eta_{\\text{Carnot}} = 1 - 300/600 = \\mathbf{50.0\\%}$；\n- **$T_H = 900\\,\\text{K}$、$T_C = 300\\,\\text{K}$**：$\\eta_{\\text{Carnot}} = 1 - 300/900 = \\mathbf{66.7\\%}$；\n- **沸水對室溫（$T_H = 373.15\\,\\text{K}$ 即 $100^\\circ\\text{C}$、$T_C = 293.15\\,\\text{K}$ 即 $20^\\circ\\text{C}$）**：$\\eta_{\\text{Carnot}} = 1 - 293.15/373.15 \\approx \\mathbf{21.4\\%}$。",
+            "charStart": 1046,
+            "charEnd": 1445,
+            "contentHash": "451b61437856bb8bb8525a33cb302700e9723d9c107ec349156928dd3a90fee0",
+            "contextNote": "一、從熵平衡推導卡諾效率極限 $\\eta_{\\text{Carnot}}$ · 第 5 段"
+          }
+        ],
+        "formulas": [
+          "$$\\eta \\le \\eta_{\\text{Carnot}} = 1 - \\frac{T_C}{T_H}$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-2c0879",
+        "title": "二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準",
+        "level": 2,
+        "paragraphs": [
+          "卡諾效率的等號只在**完全可逆、準靜態（無限緩慢）**的理想循環中成立：要讓傳熱過程不產生熵，熱機與熱源之間不能有溫差，但沒有溫差就無法在有限時間內傳遞熱量，因此理想卡諾熱機的**淨輸出功率嚴格趨近於零**。",
+          "真實發電廠必須在有限時間內輸出龐大功率。1975 年 F. L. Curzon 與 B. Ahlborn 在《American Journal of Physics》提出一個簡化的**內可逆（Endoreversible）有限時間熱傳模型**：假設熱機內部仍可逆，僅在與高低溫熱源的有限熱導介面存在線性牛頓冷卻溫差，求解最大輸出功率時的效率基準：",
+          "$$\\eta_{\\text{CA}} = 1 - \\sqrt{\\frac{T_C}{T_H}}$$",
+          "對上述三組溫差，$\\eta_{\\text{CA}}$ 分別為 **$29.3\\%$**（$600/300\\,\\text{K}$）、**$42.3\\%$**（$900/300\\,\\text{K}$）與 **$11.4\\%$**（$373.15/293.15\\,\\text{K}$）。正如 Adrian Bejan（1996）在《Journal of Applied Physics》所強調，$\\eta_{\\text{CA}}$ 是特定有限熱導內可逆模型下的最大功率參考點，**並非所有真實熱機的普適上限或必經值**——真實發電廠同時受機械摩擦、不可逆膨脹與熱漏洩影響，但也未必運行在純最大功率點上。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-8c44db15",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-2-2c0879",
+            "sectionTitle": "二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準",
+            "paragraphIndex": 0,
+            "exactQuote": "卡諾效率的等號只在**完全可逆、準靜態（無限緩慢）**的理想循環中成立：要讓傳熱過程不產生熵，熱機與熱源之間不能有溫差，但沒有溫差就無法在有限時間內傳遞熱量，因此理想卡諾熱機的**淨輸出功率嚴格趨近於零**。",
+            "charStart": 1847,
+            "charEnd": 1951,
+            "contentHash": "8c44db155e1455002243ff98ec1ccda9977c73611404e8c629f97b5ef60f33b9",
+            "contextNote": "二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-67564690",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-2-2c0879",
+            "sectionTitle": "二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準",
+            "paragraphIndex": 1,
+            "exactQuote": "真實發電廠必須在有限時間內輸出龐大功率。",
+            "charStart": 2058,
+            "charEnd": 2078,
+            "contentHash": "67564690d5df9df337d25f74993e8e080a7742f58af8b087953c2294e074317d",
+            "contextNote": "二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-d45c9e98",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-2-2c0879",
+            "sectionTitle": "二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準",
+            "paragraphIndex": 1,
+            "exactQuote": "1975 年 F. L. Curzon 與 B. Ahlborn 在《American Journal of Physics》提出一個簡化的**內可逆（Endoreversible）有限時間熱傳模型**：假設熱機內部仍可逆，僅在與高低溫熱源的有限熱導介面存在線性牛頓冷卻溫差，求解最大輸出功率時的效率基準：",
+            "charStart": 2079,
+            "charEnd": 2232,
+            "contentHash": "d45c9e989f9e468ddefa38bf1cc548eeca0721aa14409162b01be0fce56b765b",
+            "contextNote": "二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-aec9a802",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-2-2c0879",
+            "sectionTitle": "二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準",
+            "paragraphIndex": 3,
+            "exactQuote": "對上述三組溫差，$\\eta_{\\text{CA}}$ 分別為 **$29.3\\%$**（$600/300\\,\\text{K}$）、**$42.3\\%$**（$900/300\\,\\text{K}$）與 **$11.4\\%$**（$373.15/293.15\\,\\text{K}$）。",
+            "charStart": 2408,
+            "charEnd": 2548,
+            "contentHash": "aec9a802d8fe421face96c45561cd0942e337ace2b35d0be509e236a4f3e7ffd",
+            "contextNote": "二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-fc317cac",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-2-2c0879",
+            "sectionTitle": "二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準",
+            "paragraphIndex": 3,
+            "exactQuote": "正如 Adrian Bejan（1996）在《Journal of Applied Physics》所強調，$\\eta_{\\text{CA}}$ 是特定有限熱導內可逆模型下的最大功率參考點，**並非所有真實熱機的普適上限或必經值**——真實發電廠同時受機械摩擦、不可逆膨脹與熱漏洩影響，但也未必運行在純最大功率點上。",
+            "charStart": 2549,
+            "charEnd": 2707,
+            "contentHash": "fc317cacb6ef6d53e99bb942b5fb00fc842c5654f5557678e500b24db926ecee",
+            "contextNote": "二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準 · 第 4 段"
+          }
+        ],
+        "formulas": [
+          "$$\\eta_{\\text{CA}} = 1 - \\sqrt{\\frac{T_C}{T_H}}$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-518770",
+        "title": "三、動手驗證：溫差、卡諾上限與內可逆基準曲線",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器以精確絕對溫度公式繪製卡諾效率上限 $\\eta_{\\text{Carnot}} = 1 - T_C/T_H$ 與 Curzon–Ahlborn 內可逆基準 $\\eta_{\\text{CA}} = 1 - \\sqrt{T_C/T_H}$（預設高溫 $T_H = 600\\,\\text{K}$、低溫 $T_C = 300\\,\\text{K}$）：",
+          "1. **核對預設基準**：在預設 $T_H = 600\\,\\text{K}$、$T_C = 300\\,\\text{K}$ 下，確認卡諾上限為 `50.0%`、Curzon–Ahlborn 基準為 `29.3%`。\n2. **提升高溫熱源**：點擊「高溫燃氣 (900 K / 300 K)」，觀察卡諾上限升至 `66.7%`、內可逆基準升至 `42.3%`，理解為何現代超超臨界電廠致力於突破材料耐溫極限。\n3. **對照低溫差情境**：點擊「沸水對室溫 (373.15 K / 293.15 K)」，確認即使溫差達 $80^\\circ\\text{C}$，卡諾理論上限也僅有 `21.4%`。",
+          "<InteractiveExperiment id=\"CarnotEfficiencySimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-f3e4e5c2",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-3-518770",
+            "sectionTitle": "三、動手驗證：溫差、卡諾上限與內可逆基準曲線",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器以精確絕對溫度公式繪製卡諾效率上限 $\\eta_{\\text{Carnot}} = 1 - T_C/T_H$ 與 Curzon–Ahlborn 內可逆基準 $\\eta_{\\text{CA}} = 1 - \\sqrt{T_C/T_H}$（預設高溫 $T_H = 600\\,\\text{K}$、低溫 $T_C = 300\\,\\text{K}$）：",
+            "charStart": 3008,
+            "charEnd": 3184,
+            "contentHash": "f3e4e5c2efa93359db5483657d856f7f8f7c460ca0705ff2825e26d2d38c6836",
+            "contextNote": "三、動手驗證：溫差、卡諾上限與內可逆基準曲線 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-33021473",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-3-518770",
+            "sectionTitle": "三、動手驗證：溫差、卡諾上限與內可逆基準曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **核對預設基準**：在預設 $T_H = 600\\,\\text{K}$、$T_C = 300\\,\\text{K}$ 下，確認卡諾上限為 `50.0%`、Curzon–Ahlborn 基準為 `29.3%`。",
+            "charStart": 3363,
+            "charEnd": 3470,
+            "contentHash": "330214731efe530508906c0e966a6f74a4d7696c9c01a0bd49d19c437b26ce54",
+            "contextNote": "三、動手驗證：溫差、卡諾上限與內可逆基準曲線 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-49d5f900",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-3-518770",
+            "sectionTitle": "三、動手驗證：溫差、卡諾上限與內可逆基準曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **提升高溫熱源**：點擊「高溫燃氣 (900 K / 300 K)」，觀察卡諾上限升至 `66.7%`、內可逆基準升至 `42.3%`，理解為何現代超超臨界電廠致力於突破材料耐溫極限。",
+            "charStart": 3471,
+            "charEnd": 3567,
+            "contentHash": "49d5f900273132987490e7aebd5e97092acd643e98b400e64ac23a75d12a742f",
+            "contextNote": "三、動手驗證：溫差、卡諾上限與內可逆基準曲線 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-8c825a58",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-3-518770",
+            "sectionTitle": "三、動手驗證：溫差、卡諾上限與內可逆基準曲線",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **對照低溫差情境**：點擊「沸水對室溫 (373.15 K / 293.15 K)」，確認即使溫差達 $80^\\circ\\text{C}$，卡諾理論上限也僅有 `21.4%`。",
+            "charStart": 3568,
+            "charEnd": 3660,
+            "contentHash": "8c825a5872ca46174884acc0711507326c512c5cc936ee6fc9ae654969651fdb",
+            "contextNote": "三、動手驗證：溫差、卡諾上限與內可逆基準曲線 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "CarnotEfficiencySimulator"
+      },
+      {
+        "id": "sec-4-2debbf",
+        "title": "四、熱力學極限的適用邊界",
+        "level": 2,
+        "paragraphs": [
+          "在評估能源轉換裝置時，須區分以下邊界：\n- **僅適用於「熱功轉換」熱機**：卡諾極限約束的是將熱能轉化為機械功的循環熱機；**燃料電池（Fuel Cell）**直接將化學反應吉布斯自由能 $\\Delta G$ 轉為電能，不受卡諾熱機溫差公式限制。\n- **熱源恆溫假設**：若高溫熱源隨放熱而降溫（如有限熱容排氣），理論最大可提取功須改由**可用能（Exergy）**積分計算，低於以最高初溫代入的卡諾值。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-e1e32ed6",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-4-2debbf",
+            "sectionTitle": "四、熱力學極限的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "在評估能源轉換裝置時，須區分以下邊界：\n- **僅適用於「熱功轉換」熱機**：卡諾極限約束的是將熱能轉化為機械功的循環熱機；**燃料電池（Fuel Cell）**直接將化學反應吉布斯自由能 $\\Delta G$ 轉為電能，不受卡諾熱機溫差公式限制。",
+            "charStart": 3960,
+            "charEnd": 4084,
+            "contentHash": "e1e32ed6ee3a3a5da5b862bb4c769703c29592e921cc2ccecd03a27943533f01",
+            "contextNote": "四、熱力學極限的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-e4f539ed",
+            "articleId": "art-carnot-cycle-efficiency",
+            "sectionId": "sec-4-2debbf",
+            "sectionTitle": "四、熱力學極限的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "- **熱源恆溫假設**：若高溫熱源隨放熱而降溫（如有限熱容排氣），理論最大可提取功須改由**可用能（Exergy）**積分計算，低於以最高初溫代入的卡諾值。",
+            "charStart": 4085,
+            "charEnd": 4164,
+            "contentHash": "e4f539ed9af895dd399106584ba47ff44a25ee8b1b110a82b6352ec7e7d1f319",
+            "contextNote": "四、熱力學極限的適用邊界 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 2258,
+    "lastIndexedAt": "2026-12-11T09:05:39.962Z"
   },
   {
     "id": "art-casimir-vacuum-force",
@@ -18585,7 +19211,7 @@
       }
     ],
     "totalWordCount": 3944,
-    "lastIndexedAt": "2026-12-10T10:47:56.216Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.963Z"
   },
   {
     "id": "art-cellular-automata-universality",
@@ -19225,7 +19851,7 @@
       }
     ],
     "totalWordCount": 4616,
-    "lastIndexedAt": "2026-12-10T10:47:56.218Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.966Z"
   },
   {
     "id": "art-central-limit-theorem-galton",
@@ -19652,7 +20278,7 @@
       }
     ],
     "totalWordCount": 2968,
-    "lastIndexedAt": "2026-12-10T10:47:56.221Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.972Z"
   },
   {
     "id": "art-chandrasekhar-limit",
@@ -20372,7 +20998,7 @@
       }
     ],
     "totalWordCount": 3556,
-    "lastIndexedAt": "2026-12-10T10:47:56.222Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.974Z"
   },
   {
     "id": "art-chaos-double-pendulum",
@@ -20895,7 +21521,7 @@
       }
     ],
     "totalWordCount": 2065,
-    "lastIndexedAt": "2026-12-10T10:47:56.226Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.976Z"
   },
   {
     "id": "art-cherenkov-radiation",
@@ -21576,7 +22202,7 @@
       }
     ],
     "totalWordCount": 4353,
-    "lastIndexedAt": "2026-12-10T10:47:56.228Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.977Z"
   },
   {
     "id": "art-chladni-vibrating-plate-modes",
@@ -21974,7 +22600,7 @@
       }
     ],
     "totalWordCount": 3252,
-    "lastIndexedAt": "2026-12-10T10:47:56.231Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.980Z"
   },
   {
     "id": "art-circadian-feedback-oscillator",
@@ -22509,7 +23135,7 @@
       }
     ],
     "totalWordCount": 3671,
-    "lastIndexedAt": "2026-12-10T10:47:56.233Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.982Z"
   },
   {
     "id": "art-clausius-clapeyron-phase-boiling",
@@ -22920,7 +23546,7 @@
       }
     ],
     "totalWordCount": 3841,
-    "lastIndexedAt": "2026-12-10T10:47:56.234Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.984Z"
   },
   {
     "id": "art-compressed-sensing-l1",
@@ -23847,7 +24473,313 @@
       }
     ],
     "totalWordCount": 6694,
-    "lastIndexedAt": "2026-12-10T10:47:56.236Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.987Z"
+  },
+  {
+    "id": "art-compton-scattering-photon",
+    "slug": "compton-scattering-photon-momentum",
+    "version": 1,
+    "publishedDate": "2026-12-11",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "quantum_collision_evidence",
+    "format": "depth",
+    "formatBadgeText": "量子物理與粒子碰撞",
+    "title": "沒有靜止質量的光子如何把電子撞飛？康普頓散射與光子的動量鐵證",
+    "subtitle": "從 Arthur H. Compton（1923）X 射線石墨散射實驗與 Klein–Nishina（1929）相對論量子電動力學出發，推導 Δλ = λ_C(1 − cosθ)",
+    "summary": "古典電磁波理論預測，當單色 X 射線照在輕元素電子上時，電子只會以與入射波相同的頻率振盪並重新輻射出完全相同波長的散射波；但 1923 年 Arthur H. Compton 在《Physical Review》發表實驗結果，發現散射 X 射線中竟出現一條波長變長的新譜線，且波長位移 Δλ 僅取決於散射角 θ 而與入射波長無關！Compton 把光子與靜止自由電子當成兩顆滿足相對論能量與動量守恆的撞球，推導出 Δλ = (h/m_e c)(1 − cosθ)，其中電子康普頓波長 λ_C ≈ 2.4263 pm。本文結合 Compton（1923）與 Klein & Nishina（1929）原典，以鉬 Kα₁ X 射線（70.93 pm，17.48 keV）精算 0°（0.00 pm）、90°（2.43 pm，反衝電子動能 0.58 keV）與 180°（4.85 pm，1.12 keV），並說明束縛內層電子產生未位移譜線的物理邊界。",
+    "topicIds": [
+      "topic-quantum-matter",
+      "topic-optics-photonics"
+    ],
+    "tags": [
+      "康普頓散射",
+      "光子動量",
+      "康普頓波長",
+      "相對論碰撞",
+      "X射線",
+      "波粒二象性"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "ComptonScatteringSimulator",
+    "interactiveType": "compton_photon_collision",
+    "estimatedReadTimeMinutes": 13,
+    "leadParagraph": "愛因斯坦在 1905 年提出光子具有離散能量 E = hν 時，學界仍爭論這究竟只是數學技巧，還是光真的像粒子一樣存在。直到 1923 年，美國物理學家康普頓用 X 射線轟擊石墨，發現散射出來的光竟然「變紅（波長變長）」了——而且波長變長的量完全符合兩顆高速撞球的彈性碰撞公式！沒有靜止質量的光子，竟然真的帶著動量 p = h/λ 把電子撞飛。",
+    "quoteLead": "康普頓散射證明光子不只是一份份離散的能量，更攜帶確定的線動量 p = h/λ，與自由電子碰撞時嚴格遵守相對論能量與動量守恆。",
+    "authors": [
+      {
+        "name": "MIRARI 量子物理與粒子碰撞組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-compton-1923",
+        "citation": "Compton, A. H. (1923). \"A Quantum Theory of the Scattering of X-rays by Light Elements.\" Physical Review, 21(5), 483–502.",
+        "doi": "10.1103/PhysRev.21.483"
+      },
+      {
+        "id": "ref-klein-nishina-1929",
+        "citation": "Klein, O., & Nishina, Y. (1929). \"Über die Streuung von Strahlung durch freie Elektronen nach der neuen relativistischen Quantendynamik von Dirac.\" Zeitschrift für Physik, 52(11–12), 853–868.",
+        "doi": "10.1007/BF01366453"
+      }
+    ],
+    "contentHash": "cb3718415d8ba82e906ae8d59c02d654a2528811b67d52a89e9406618fa308a0",
+    "sections": [
+      {
+        "id": "sec-1-fd9786",
+        "title": "一、相對論能量－動量守恆與康普頓位移公式",
+        "level": 2,
+        "paragraphs": [
+          "設一顆波長為 $\\lambda$、能量 $E = hc/\\lambda$、動量 $p = h/\\lambda$ 的入射光子，與一顆原本靜止（能量 $m_e c^2$、動量為 $0$）的**自由電子**發生彈性碰撞。碰撞後光子以散射角 $\\theta$ 飛出（新波長 $\\lambda'$、動量 $p' = h/\\lambda'$），電子則獲得相對論動能 $K_e$ 與動量 $p_e$。",
+          "聯立能量守恆 $E + m_e c^2 = E' + \\sqrt{(p_e c)^2 + (m_e c^2)^2}$ 與二維動量守恆 $\\mathbf{p} = \\mathbf{p}' + \\mathbf{p}_e$，消去反衝電子動量 $p_e$ 後，即得著名的**康普頓散射公式（Compton Scattering Formula）**（詳見 Compton, 1923）：",
+          "$$\\Delta\\lambda = \\lambda' - \\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta) = \\lambda_C (1 - \\cos\\theta)$$",
+          "其中電子**康普頓波長**為 $\\lambda_C = \\frac{h}{m_e c} \\approx \\mathbf{2.4263\\,\\text{pm}}$（$2.4263 \\times 10^{-12}\\,\\text{m}$）。請檢驗因次：普朗克常數 $h$ 單位為 $\\text{kg}\\cdot\\text{m}^2/\\text{s}$，分母 $m_e c$ 為 $\\text{kg}\\cdot(\\text{m/s})$，相除精確得長度因次 $[\\text{m}]$。",
+          "反衝電子獲得的動能則嚴格等於光子損失的能量：",
+          "$$K_e = E - E' = \\frac{hc}{\\lambda} - \\frac{hc}{\\lambda'}$$",
+          "以康普頓 1923 年實驗採用的鉬 $K\\alpha_1$ 特徵 X 射線（$\\lambda = 70.93\\,\\text{pm}$，$E \\approx 17.48\\,\\text{keV}$）為例：\n- **$\\theta = 0^\\circ$（前向散射：無波長位移、無能量轉移）**：$\\Delta\\lambda = \\mathbf{0.00\\,\\text{pm}}$，$\\lambda' = 70.93\\,\\text{pm}$，$K_e = \\mathbf{0.00\\,\\text{keV}}$；\n- **$\\theta = 90^\\circ$（直角散射）**：$\\Delta\\lambda = \\lambda_C \\approx \\mathbf{2.43\\,\\text{pm}}$，$\\lambda' = \\mathbf{73.36\\,\\text{pm}}$，$E' \\approx \\mathbf{16.90\\,\\text{keV}}$，反衝電子動能 $K_e \\approx \\mathbf{0.58\\,\\text{keV}}$；\n- **$\\theta = 180^\\circ$（完全背向散射）**：$\\Delta\\lambda = 2\\lambda_C \\approx \\mathbf{4.85\\,\\text{pm}}$，$\\lambda' = \\mathbf{75.78\\,\\text{pm}}$，$E' \\approx \\mathbf{16.36\\,\\text{keV}}$，反衝電子達最大動能（康普頓邊緣）$K_e \\approx \\mathbf{1.12\\,\\text{keV}}$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-d968054a",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-1-fd9786",
+            "sectionTitle": "一、相對論能量－動量守恆與康普頓位移公式",
+            "paragraphIndex": 0,
+            "exactQuote": "設一顆波長為 $\\lambda$、能量 $E = hc/\\lambda$、動量 $p = h/\\lambda$ 的入射光子，與一顆原本靜止（能量 $m_e c^2$、動量為 $0$）的**自由電子**發生彈性碰撞。",
+            "charStart": 0,
+            "charEnd": 107,
+            "contentHash": "d968054a1039963df92227fa41e6271e9ebb023dbe9a1e1a6c1b2887dfbb0ddf",
+            "contextNote": "一、相對論能量－動量守恆與康普頓位移公式 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-71665b99",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-1-fd9786",
+            "sectionTitle": "一、相對論能量－動量守恆與康普頓位移公式",
+            "paragraphIndex": 0,
+            "exactQuote": "碰撞後光子以散射角 $\\theta$ 飛出（新波長 $\\lambda'$、動量 $p' = h/\\lambda'$），電子則獲得相對論動能 $K_e$ 與動量 $p_e$。",
+            "charStart": 108,
+            "charEnd": 194,
+            "contentHash": "71665b99f310cffdbce1091ab8544ed3fa2543adc024d259e31e07f3095edd21",
+            "contextNote": "一、相對論能量－動量守恆與康普頓位移公式 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-ead07bad",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-1-fd9786",
+            "sectionTitle": "一、相對論能量－動量守恆與康普頓位移公式",
+            "paragraphIndex": 1,
+            "exactQuote": "聯立能量守恆 $E + m_e c^2 = E' + \\sqrt{(p_e c)^2 + (m_e c^2)^2}$ 與二維動量守恆 $\\mathbf{p} = \\mathbf{p}' + \\mathbf{p}_e$，消去反衝電子動量 $p_e$ 後，即得著名的**康普頓散射公式（Compton Scattering Formula）**（詳見 Compton, 1923）：",
+            "charStart": 390,
+            "charEnd": 579,
+            "contentHash": "ead07bad56da3f2beedd912d894d4242273cdc9f13958277a99788ab4980c462",
+            "contextNote": "一、相對論能量－動量守恆與康普頓位移公式 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-71e982d2",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-1-fd9786",
+            "sectionTitle": "一、相對論能量－動量守恆與康普頓位移公式",
+            "paragraphIndex": 3,
+            "exactQuote": "其中電子**康普頓波長**為 $\\lambda_C = \\frac{h}{m_e c} \\approx \\mathbf{2.4263\\,\\text{pm}}$（$2.4263 \\times 10^{-12}\\,\\text{m}$）。",
+            "charStart": 771,
+            "charEnd": 887,
+            "contentHash": "71e982d2a8dba8c0c96412e462a484b8b418e48dc5c92ed8fbd11e67c3c0bf30",
+            "contextNote": "一、相對論能量－動量守恆與康普頓位移公式 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-70d2c219",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-1-fd9786",
+            "sectionTitle": "一、相對論能量－動量守恆與康普頓位移公式",
+            "paragraphIndex": 3,
+            "exactQuote": "請檢驗因次：普朗克常數 $h$ 單位為 $\\text{kg}\\cdot\\text{m}^2/\\text{s}$，分母 $m_e c$ 為 $\\text{kg}\\cdot(\\text{m/s})$，相除精確得長度因次 $[\\text{m}]$。",
+            "charStart": 888,
+            "charEnd": 1009,
+            "contentHash": "70d2c219d19fc2a8324c1c440ffa46692aa62a37606028b5e19909050b276793",
+            "contextNote": "一、相對論能量－動量守恆與康普頓位移公式 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-5c7c1029",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-1-fd9786",
+            "sectionTitle": "一、相對論能量－動量守恆與康普頓位移公式",
+            "paragraphIndex": 4,
+            "exactQuote": "反衝電子獲得的動能則嚴格等於光子損失的能量：",
+            "charStart": 1249,
+            "charEnd": 1271,
+            "contentHash": "5c7c1029879424d0128ec42facecd497ba9dd89089c994c73625834da08f24f0",
+            "contextNote": "一、相對論能量－動量守恆與康普頓位移公式 · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-423ad39c",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-1-fd9786",
+            "sectionTitle": "一、相對論能量－動量守恆與康普頓位移公式",
+            "paragraphIndex": 6,
+            "exactQuote": "以康普頓 1923 年實驗採用的鉬 $K\\alpha_1$ 特徵 X 射線（$\\lambda = 70.93\\,\\text{pm}$，$E \\approx 17.48\\,\\text{keV}$）為例：\n- **$\\theta = 0^\\circ$（前向散射：無波長位移、無能量轉移）**：$\\Delta\\lambda = \\mathbf{0.00\\,\\text{pm}}$，$\\lambda' = 70.93\\,\\text{pm}$，$K_e = \\mathbf{0.00\\,\\text{keV}}$；\n- **$\\theta = 90^\\circ$（直角散射）**：$\\Delta\\lambda = \\lambda_C \\approx \\mathbf{2.43\\,\\text{pm}}$，$\\lambda' = \\mathbf{73.36\\,\\text{pm}}$，$E' \\approx \\mathbf{16.90\\,\\text{keV}}$，反衝電子動能 $K_e \\approx \\mathbf{0.58\\,\\text{keV}}$；\n- **$\\theta = 180^\\circ$（完全背向散射）**：$\\Delta\\lambda = 2\\lambda_C \\approx \\mathbf{4.85\\,\\text{pm}}$，$\\lambda' = \\mathbf{75.78\\,\\text{pm}}$，$E' \\approx \\mathbf{16.36\\,\\text{keV}}$，反衝電子達最大動能（康普頓邊緣）$K_e \\approx \\mathbf{1.12\\,\\text{keV}}$。",
+            "charStart": 1296,
+            "charEnd": 2000,
+            "contentHash": "423ad39c9b5e195be9c8545ba9496bf01d6effd23e725ae48f66c4b8748f7373",
+            "contextNote": "一、相對論能量－動量守恆與康普頓位移公式 · 第 7 段"
+          }
+        ],
+        "formulas": [
+          "$$\\Delta\\lambda = \\lambda' - \\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta) = \\lambda_C (1 - \\cos\\theta)$$",
+          "$$K_e = E - E' = \\frac{hc}{\\lambda} - \\frac{hc}{\\lambda'}$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-2a1705",
+        "title": "二、為何可見光幾乎看不到康普頓位移？",
+        "level": 2,
+        "paragraphs": [
+          "康普頓波長位移 $\\Delta\\lambda$ 的上限僅 $2\\lambda_C \\approx 4.85\\,\\text{pm}$。因此相對波長位移 $\\Delta\\lambda / \\lambda$ 會隨著入射波長 $\\lambda$ 變短而單調增大，**本身並無硬性的波段門檻**：對波長 $500\\,\\text{nm}$（$500{,}000\\,\\text{pm}$）的可見光而言，最大相對位移不到十萬分之一，且單光子能量遠低於原子束縛能；而在更短波長的 X 射線或伽馬射線區段，相對位移顯著放大，實際能否清晰量測取決於入射譜線寬度、分光儀器解析度以及靶材的束縛電子效應。1929 年 Oskar Klein 與仁科芳雄（Yoshio Nishina）進一步以狄拉克相對論量子電動力學推導出精確的 **Klein–Nishina 微分散射截面**，定量解釋高能散射角分佈的前向集中特性。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-f0fe4c2d",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-2-2a1705",
+            "sectionTitle": "二、為何可見光幾乎看不到康普頓位移？",
+            "paragraphIndex": 0,
+            "exactQuote": "康普頓波長位移 $\\Delta\\lambda$ 的上限僅 $2\\lambda_C \\approx 4.85\\,\\text{pm}$。",
+            "charStart": 2707,
+            "charEnd": 2773,
+            "contentHash": "f0fe4c2d9e6838e935e3aca0a46f2fdc7d57a47ae9ce5497cfccc2cee0b5ee40",
+            "contextNote": "二、為何可見光幾乎看不到康普頓位移？ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-48b100db",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-2-2a1705",
+            "sectionTitle": "二、為何可見光幾乎看不到康普頓位移？",
+            "paragraphIndex": 0,
+            "exactQuote": "因此相對波長位移 $\\Delta\\lambda / \\lambda$ 會隨著入射波長 $\\lambda$ 變短而單調增大，**本身並無硬性的波段門檻**：對波長 $500\\,\\text{nm}$（$500{,}000\\,\\text{pm}$）的可見光而言，最大相對位移不到十萬分之一，且單光子能量遠低於原子束縛能；而在更短波長的 X 射線或伽馬射線區段，相對位移顯著放大，實際能否清晰量測取決於入射譜線寬度、分光儀器解析度以及靶材的束縛電子效應。",
+            "charStart": 2774,
+            "charEnd": 2997,
+            "contentHash": "48b100dbff6dc31286e8b0207b71a109ca229abc8ccc254df7970dfe1e04a60b",
+            "contextNote": "二、為何可見光幾乎看不到康普頓位移？ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-d18d062b",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-2-2a1705",
+            "sectionTitle": "二、為何可見光幾乎看不到康普頓位移？",
+            "paragraphIndex": 0,
+            "exactQuote": "1929 年 Oskar Klein 與仁科芳雄（Yoshio Nishina）進一步以狄拉克相對論量子電動力學推導出精確的 **Klein–Nishina 微分散射截面**，定量解釋高能散射角分佈的前向集中特性。",
+            "charStart": 2998,
+            "charEnd": 3105,
+            "contentHash": "d18d062b3837c12cff9a015d05fa71eafc4fb79ecc8091eec8d6017061b28e1c",
+            "contextNote": "二、為何可見光幾乎看不到康普頓位移？ · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-83c2db",
+        "title": "三、動手驗證：散射角 $\\theta$、波長位移與反衝電子動能",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器以精確康普頓公式（$\\lambda_C = 2.42631\\,\\text{pm}$、$hc = 1{,}239{,}842\\,\\text{eV}\\cdot\\text{pm}$）計算自由電子散射後之波長位移 $\\Delta\\lambda$ 與反衝電子動能 $K_e$（預設鉬 $K\\alpha_1$ X 射線 $\\lambda = 70.93\\,\\text{pm}$、散射角 $\\theta = 90^\\circ$）：",
+          "1. **核對直角散射**：在預設 $\\lambda = 70.93\\,\\text{pm}$、$\\theta = 90^\\circ$ 下，確認 $\\Delta\\lambda = 2.43\\,\\text{pm}$、散射波長 `73.36 pm`、散射光子能量 `16.90 keV`、反衝電子動能 `0.58 keV`。\n2. **驗證最大位移（背向散射）**：點擊「180° 背向散射」，確認 $\\Delta\\lambda = 4.85\\,\\text{pm}$（$2\\lambda_C$）、散射波長 `75.78 pm`、反衝電子動能升至 `1.12 keV`。\n3. **驗證前向散射無位移**：點擊「0° 前向散射：無波長位移、無能量轉移」，確認 $\\Delta\\lambda = 0.00\\,\\text{pm}$、反衝電子動能歸零。",
+          "<InteractiveExperiment id=\"ComptonScatteringSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-60225048",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-3-83c2db",
+            "sectionTitle": "三、動手驗證：散射角 $\\theta$、波長位移與反衝電子動能",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器以精確康普頓公式（$\\lambda_C = 2.42631\\,\\text{pm}$、$hc = 1{,}239{,}842\\,\\text{eV}\\cdot\\text{pm}$）計算自由電子散射後之波長位移 $\\Delta\\lambda$ 與反衝電子動能 $K_e$（預設鉬 $K\\alpha_1$ X 射線 $\\lambda = 70.93\\,\\text{pm}$、散射角 $\\theta = 90^\\circ$）：",
+            "charStart": 3504,
+            "charEnd": 3717,
+            "contentHash": "60225048eb9e467943b01400ee4ea5449b4a8949a51c1744d83f22ba425bdc2c",
+            "contextNote": "三、動手驗證：散射角 $\\theta$、波長位移與反衝電子動能 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-9f67e4e8",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-3-83c2db",
+            "sectionTitle": "三、動手驗證：散射角 $\\theta$、波長位移與反衝電子動能",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **核對直角散射**：在預設 $\\lambda = 70.93\\,\\text{pm}$、$\\theta = 90^\\circ$ 下，確認 $\\Delta\\lambda = 2.43\\,\\text{pm}$、散射波長 `73.36 pm`、散射光子能量 `16.90 keV`、反衝電子動能 `0.58 keV`。",
+            "charStart": 3933,
+            "charEnd": 4092,
+            "contentHash": "9f67e4e8f7eda9299ac75b36b69c165eb372788f008e33b540a35ea98d1d2205",
+            "contextNote": "三、動手驗證：散射角 $\\theta$、波長位移與反衝電子動能 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-404ee506",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-3-83c2db",
+            "sectionTitle": "三、動手驗證：散射角 $\\theta$、波長位移與反衝電子動能",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **驗證最大位移（背向散射）**：點擊「180° 背向散射」，確認 $\\Delta\\lambda = 4.85\\,\\text{pm}$（$2\\lambda_C$）、散射波長 `75.78 pm`、反衝電子動能升至 `1.12 keV`。",
+            "charStart": 4093,
+            "charEnd": 4214,
+            "contentHash": "404ee506cd549bbee58b1ca05fa2df063f4503dd980bceca20ecade5181e39fa",
+            "contextNote": "三、動手驗證：散射角 $\\theta$、波長位移與反衝電子動能 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-335c0682",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-3-83c2db",
+            "sectionTitle": "三、動手驗證：散射角 $\\theta$、波長位移與反衝電子動能",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **驗證前向散射無位移**：點擊「0° 前向散射：無波長位移、無能量轉移」，確認 $\\Delta\\lambda = 0.00\\,\\text{pm}$、反衝電子動能歸零。",
+            "charStart": 4215,
+            "charEnd": 4302,
+            "contentHash": "335c0682bf0bd8278b641b0fcd26023177cbafcd9179ae40d0d2bc4e1b0aae60",
+            "contextNote": "三、動手驗證：散射角 $\\theta$、波長位移與反衝電子動能 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "ComptonScatteringSimulator"
+      },
+      {
+        "id": "sec-4-573c00",
+        "title": "四、自由電子理想模型的適用邊界",
+        "level": 2,
+        "paragraphs": [
+          "在真實原子靶（如石墨）的 X 射線散射光譜中，除了位移後的康普頓峰外，還會同時觀察到一條**未位移的原始波長譜線（$\\Delta\\lambda = 0$）**：\n- **束縛電子的相干原子散射（瑞利散射）vs 自由電子湯姆森近似**：當 X 射線與緊密束縛在原子內的電子發生相干散射時，反衝動量由整個原子承受（等效質量 $M_{\\text{atom}} \\gg m_e$），因而產生幾乎無波長位移的**瑞利散射（Rayleigh Scattering）**峰；這與**湯姆森散射（Thomson Scattering）**——亦即自由電子在低能古典極限（$h\\nu \\ll m_e c^2$）下的無位移近似——物理機制並不相同，兩者應予區分。\n- **束縛電子的動量展寬（康普頓剖面）**：真實靶材中的束縛電子並非靜止，其初始軌道動量分佈會使非相干的康普頓散射峰產生都卜勒展寬（Compton Profile），呈現有限峰寬而非無限尖銳的單線。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-134ea7d6",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-4-573c00",
+            "sectionTitle": "四、自由電子理想模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "在真實原子靶（如石墨）的 X 射線散射光譜中，除了位移後的康普頓峰外，還會同時觀察到一條**未位移的原始波長譜線（$\\Delta\\lambda = 0$）**：\n- **束縛電子的相干原子散射（瑞利散射）vs 自由電子湯姆森近似**：當 X 射線與緊密束縛在原子內的電子發生相干散射時，反衝動量由整個原子承受（等效質量 $M_{\\text{atom}} \\gg m_e$），因而產生幾乎無波長位移的**瑞利散射（Rayleigh Scattering）**峰；這與**湯姆森散射（Thomson Scattering）**——亦即自由電子在低能古典極限（$h\\nu \\ll m_e c^2$）下的無位移近似——物理機制並不相同，兩者應予區分。",
+            "charStart": 4674,
+            "charEnd": 4995,
+            "contentHash": "134ea7d6613cf8ed4ee27ebf30bb2cf5c4e36065202a7ea10c9313bc85f4b95e",
+            "contextNote": "四、自由電子理想模型的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-6d9ed245",
+            "articleId": "art-compton-scattering-photon",
+            "sectionId": "sec-4-573c00",
+            "sectionTitle": "四、自由電子理想模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "- **束縛電子的動量展寬（康普頓剖面）**：真實靶材中的束縛電子並非靜止，其初始軌道動量分佈會使非相干的康普頓散射峰產生都卜勒展寬（Compton Profile），呈現有限峰寬而非無限尖銳的單線。",
+            "charStart": 4996,
+            "charEnd": 5096,
+            "contentHash": "6d9ed24535a06b65590aa15593cf22d2335a606b80a38beb27325f594c9e12ee",
+            "contextNote": "四、自由電子理想模型的適用邊界 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 2831,
+    "lastIndexedAt": "2026-12-11T09:05:39.990Z"
   },
   {
     "id": "art-coriolis-geostrophic",
@@ -24520,7 +25452,7 @@
       }
     ],
     "totalWordCount": 3371,
-    "lastIndexedAt": "2026-12-10T10:47:56.238Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.992Z"
   },
   {
     "id": "art-crispr-prime-editing",
@@ -25630,7 +26562,7 @@
       }
     ],
     "totalWordCount": 5882,
-    "lastIndexedAt": "2026-12-10T10:47:56.242Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.994Z"
   },
   {
     "id": "art-desi-bao-dark-energy",
@@ -26252,7 +27184,7 @@
       }
     ],
     "totalWordCount": 4769,
-    "lastIndexedAt": "2026-12-10T10:47:56.245Z"
+    "lastIndexedAt": "2026-12-11T09:05:39.997Z"
   },
   {
     "id": "art-donnan-osmosis",
@@ -26908,7 +27840,7 @@
       }
     ],
     "totalWordCount": 4846,
-    "lastIndexedAt": "2026-12-10T10:47:56.248Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.000Z"
   },
   {
     "id": "art-drosophila-connectome-flywire",
@@ -27552,7 +28484,7 @@
       }
     ],
     "totalWordCount": 4740,
-    "lastIndexedAt": "2026-12-10T10:47:56.251Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.003Z"
   },
   {
     "id": "art-earth-inner-core-backtracking",
@@ -28424,7 +29356,7 @@
       }
     ],
     "totalWordCount": 6116,
-    "lastIndexedAt": "2026-12-10T10:47:56.255Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.006Z"
   },
   {
     "id": "art-entorhinal-grid-cells",
@@ -28932,7 +29864,7 @@
       }
     ],
     "totalWordCount": 2970,
-    "lastIndexedAt": "2026-12-10T10:47:56.260Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.011Z"
   },
   {
     "id": "art-eht-polarization-magnetic-fields",
@@ -29731,7 +30663,7 @@
       }
     ],
     "totalWordCount": 4301,
-    "lastIndexedAt": "2026-12-10T10:47:56.264Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.013Z"
   },
   {
     "id": "art-faraday-parametric-waves",
@@ -30421,7 +31353,7 @@
       }
     ],
     "totalWordCount": 4638,
-    "lastIndexedAt": "2026-12-10T10:47:56.270Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.015Z"
   },
   {
     "id": "art-feynman-path-integral",
@@ -31019,7 +31951,7 @@
       }
     ],
     "totalWordCount": 4351,
-    "lastIndexedAt": "2026-12-10T10:47:56.272Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.017Z"
   },
   {
     "id": "art-fput-recurrence",
@@ -31620,7 +32552,7 @@
       }
     ],
     "totalWordCount": 4128,
-    "lastIndexedAt": "2026-12-10T10:47:56.274Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.019Z"
   },
   {
     "id": "art-gencast-diffusion-weather",
@@ -32280,7 +33212,7 @@
       }
     ],
     "totalWordCount": 5405,
-    "lastIndexedAt": "2026-12-10T10:47:56.276Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.022Z"
   },
   {
     "id": "art-gibbs-fourier-overshoot",
@@ -32955,7 +33887,7 @@
       }
     ],
     "totalWordCount": 4390,
-    "lastIndexedAt": "2026-12-10T10:47:56.279Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.025Z"
   },
   {
     "id": "art-glymphatic-sleep-waves",
@@ -33586,7 +34518,7 @@
       }
     ],
     "totalWordCount": 4765,
-    "lastIndexedAt": "2026-12-10T10:47:56.283Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.027Z"
   },
   {
     "id": "art-gravitational-waves-kerr",
@@ -34199,7 +35131,7 @@
       }
     ],
     "totalWordCount": 3547,
-    "lastIndexedAt": "2026-12-10T10:47:56.287Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.030Z"
   },
   {
     "id": "art-gw230529-mass-gap",
@@ -34911,7 +35843,7 @@
       }
     ],
     "totalWordCount": 5188,
-    "lastIndexedAt": "2026-12-10T10:47:56.289Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.033Z"
   },
   {
     "id": "art-hagen-poiseuille-laminar-flow",
@@ -34962,7 +35894,7 @@
         "doi": "10.1111/j.1365-2044.1976.tb11804.x"
       }
     ],
-    "contentHash": "c7d7d89c03905ef31fa6941f881d65d4f4777049367c4aedabcc07a17529c18f",
+    "contentHash": "2db4f3720b1e2ec57410cd237a45a415993ed310c38ccb6c8a611be7d132a7d1",
     "sections": [
       {
         "id": "sec-1-908e12",
@@ -35206,7 +36138,7 @@
       }
     ],
     "totalWordCount": 2232,
-    "lastIndexedAt": "2026-12-10T10:47:56.292Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.035Z"
   },
   {
     "id": "art-hardy-weinberg-equilibrium",
@@ -35574,7 +36506,7 @@
       }
     ],
     "totalWordCount": 2344,
-    "lastIndexedAt": "2026-12-10T10:47:56.293Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.037Z"
   },
   {
     "id": "art-hawk-dove-ess",
@@ -36575,7 +37507,7 @@
       }
     ],
     "totalWordCount": 2689,
-    "lastIndexedAt": "2026-12-10T10:47:56.295Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.038Z"
   },
   {
     "id": "art-hofstadter-butterfly",
@@ -37250,7 +38182,7 @@
       }
     ],
     "totalWordCount": 4279,
-    "lastIndexedAt": "2026-12-10T10:47:56.298Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.043Z"
   },
   {
     "id": "art-hohmann-transfer-orbit",
@@ -37585,7 +38517,7 @@
       }
     ],
     "totalWordCount": 2963,
-    "lastIndexedAt": "2026-12-10T10:47:56.302Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.046Z"
   },
   {
     "id": "art-insect-flight-lev",
@@ -38685,7 +39617,7 @@
       }
     ],
     "totalWordCount": 6968,
-    "lastIndexedAt": "2026-12-10T10:47:56.309Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.049Z"
   },
   {
     "id": "art-ising-2d-criticality",
@@ -39369,7 +40301,7 @@
       }
     ],
     "totalWordCount": 4728,
-    "lastIndexedAt": "2026-12-10T10:47:56.312Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.053Z"
   },
   {
     "id": "art-jwst-cosmos-web-lensing",
@@ -40021,7 +40953,7 @@
       }
     ],
     "totalWordCount": 3591,
-    "lastIndexedAt": "2026-12-10T10:47:56.314Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.055Z"
   },
   {
     "id": "art-jwst-jades-gs-z14",
@@ -40690,7 +41622,7 @@
       }
     ],
     "totalWordCount": 5781,
-    "lastIndexedAt": "2026-12-10T10:47:56.316Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.057Z"
   },
   {
     "id": "art-karman-vortex-street",
@@ -41319,7 +42251,7 @@
       }
     ],
     "totalWordCount": 4293,
-    "lastIndexedAt": "2026-12-10T10:47:56.318Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.059Z"
   },
   {
     "id": "art-katrin-neutrino-mass",
@@ -41988,7 +42920,7 @@
       }
     ],
     "totalWordCount": 4910,
-    "lastIndexedAt": "2026-12-10T10:47:56.321Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.062Z"
   },
   {
     "id": "art-kdv-soliton",
@@ -42645,7 +43577,7 @@
       }
     ],
     "totalWordCount": 4300,
-    "lastIndexedAt": "2026-12-10T10:47:56.324Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.065Z"
   },
   {
     "id": "art-kimura-neutral-evolution",
@@ -43511,7 +44443,7 @@
       }
     ],
     "totalWordCount": 4314,
-    "lastIndexedAt": "2026-12-10T10:47:56.328Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.067Z"
   },
   {
     "id": "art-kpz-surface-growth",
@@ -44283,7 +45215,7 @@
       }
     ],
     "totalWordCount": 5510,
-    "lastIndexedAt": "2026-12-10T10:47:56.331Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.069Z"
   },
   {
     "id": "art-kuramoto-synchronization",
@@ -45006,7 +45938,7 @@
       }
     ],
     "totalWordCount": 4597,
-    "lastIndexedAt": "2026-12-10T10:47:56.334Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.072Z"
   },
   {
     "id": "art-lagrange-points-cr3bp",
@@ -45968,7 +46900,7 @@
       }
     ],
     "totalWordCount": 6839,
-    "lastIndexedAt": "2026-12-10T10:47:56.336Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.079Z"
   },
   {
     "id": "art-laser-doppler-cooling",
@@ -46623,7 +47555,7 @@
       }
     ],
     "totalWordCount": 4289,
-    "lastIndexedAt": "2026-12-10T10:47:56.339Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.082Z"
   },
   {
     "id": "art-levinthal-paradox-funnel",
@@ -47434,7 +48366,7 @@
       }
     ],
     "totalWordCount": 3540,
-    "lastIndexedAt": "2026-12-10T10:47:56.345Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.084Z"
   },
   {
     "id": "art-lotka-volterra-cycles",
@@ -48545,7 +49477,7 @@
       }
     ],
     "totalWordCount": 7093,
-    "lastIndexedAt": "2026-12-10T10:47:56.348Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.087Z"
   },
   {
     "id": "art-magic-angle-graphene",
@@ -49401,7 +50333,7 @@
       }
     ],
     "totalWordCount": 4149,
-    "lastIndexedAt": "2026-12-10T10:47:56.352Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.090Z"
   },
   {
     "id": "art-magnetic-reconnection",
@@ -50020,7 +50952,7 @@
       }
     ],
     "totalWordCount": 4044,
-    "lastIndexedAt": "2026-12-10T10:47:56.354Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.093Z"
   },
   {
     "id": "art-marangoni-tears-of-wine",
@@ -50560,7 +51492,7 @@
       }
     ],
     "totalWordCount": 4374,
-    "lastIndexedAt": "2026-12-10T10:47:56.357Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.096Z"
   },
   {
     "id": "art-marcus-inverted-region",
@@ -51841,7 +52773,7 @@
       }
     ],
     "totalWordCount": 10066,
-    "lastIndexedAt": "2026-12-10T10:47:56.360Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.100Z"
   },
   {
     "id": "art-maxwells-demon-entropy",
@@ -52477,7 +53409,7 @@
       }
     ],
     "totalWordCount": 2262,
-    "lastIndexedAt": "2026-12-10T10:47:56.366Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.104Z"
   },
   {
     "id": "art-mcmc-metropolis-hastings",
@@ -53129,7 +54061,7 @@
       }
     ],
     "totalWordCount": 4778,
-    "lastIndexedAt": "2026-12-10T10:47:56.367Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.106Z"
   },
   {
     "id": "art-cof-carbon-capture",
@@ -53793,7 +54725,7 @@
       }
     ],
     "totalWordCount": 4885,
-    "lastIndexedAt": "2026-12-10T10:47:56.369Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.109Z"
   },
   {
     "id": "art-michaelis-menten-hill",
@@ -54489,7 +55421,7 @@
       }
     ],
     "totalWordCount": 5522,
-    "lastIndexedAt": "2026-12-10T10:47:56.372Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.147Z"
   },
   {
     "id": "art-microrna-threshold-dynamics",
@@ -55107,7 +56039,7 @@
       }
     ],
     "totalWordCount": 4553,
-    "lastIndexedAt": "2026-12-10T10:47:56.374Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.149Z"
   },
   {
     "id": "art-milankovitch-ice-age-pacemaker",
@@ -55532,7 +56464,7 @@
       }
     ],
     "totalWordCount": 3202,
-    "lastIndexedAt": "2026-12-10T10:47:56.383Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.151Z"
   },
   {
     "id": "art-muon-g-2-discrepancy",
@@ -56761,7 +57693,7 @@
       }
     ],
     "totalWordCount": 8188,
-    "lastIndexedAt": "2026-12-10T10:47:56.387Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.153Z"
   },
   {
     "id": "art-muon-time-dilation-relativity",
@@ -57195,7 +58127,7 @@
       }
     ],
     "totalWordCount": 3156,
-    "lastIndexedAt": "2026-12-10T10:47:56.390Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.156Z"
   },
   {
     "id": "art-nernst-ghk-resting-potential",
@@ -57603,7 +58535,7 @@
       }
     ],
     "totalWordCount": 3820,
-    "lastIndexedAt": "2026-12-10T10:47:56.399Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.157Z"
   },
   {
     "id": "art-neutral-atom-logical-qubits",
@@ -58173,7 +59105,7 @@
       }
     ],
     "totalWordCount": 3921,
-    "lastIndexedAt": "2026-12-10T10:47:56.401Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.159Z"
   },
   {
     "id": "art-nif-inertial-ignition",
@@ -58891,7 +59823,7 @@
       }
     ],
     "totalWordCount": 5091,
-    "lastIndexedAt": "2026-12-10T10:47:56.404Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.161Z"
   },
   {
     "id": "art-optical-tweezers-dna",
@@ -59427,7 +60359,7 @@
       }
     ],
     "totalWordCount": 3839,
-    "lastIndexedAt": "2026-12-10T10:47:56.406Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.163Z"
   },
   {
     "id": "art-orbital-resonance-tidal-heating",
@@ -60078,7 +61010,7 @@
       }
     ],
     "totalWordCount": 4020,
-    "lastIndexedAt": "2026-12-10T10:47:56.408Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.165Z"
   },
   {
     "id": "art-parker-alfven-surface",
@@ -60689,7 +61621,7 @@
       }
     ],
     "totalWordCount": 4070,
-    "lastIndexedAt": "2026-12-10T10:47:56.411Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.167Z"
   },
   {
     "id": "art-percolation-phase-transition",
@@ -61830,7 +62762,7 @@
       }
     ],
     "totalWordCount": 5617,
-    "lastIndexedAt": "2026-12-10T10:47:56.415Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.169Z"
   },
   {
     "id": "art-photoelectric-einstein-photon",
@@ -62186,7 +63118,7 @@
       }
     ],
     "totalWordCount": 2706,
-    "lastIndexedAt": "2026-12-10T10:47:56.417Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.171Z"
   },
   {
     "id": "art-pta-gravitational-waves",
@@ -62939,7 +63871,7 @@
       }
     ],
     "totalWordCount": 5713,
-    "lastIndexedAt": "2026-12-10T10:47:56.419Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.173Z"
   },
   {
     "id": "art-purcell-scallop-stokes",
@@ -63768,7 +64700,7 @@
       }
     ],
     "totalWordCount": 5748,
-    "lastIndexedAt": "2026-12-10T10:47:56.421Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.175Z"
   },
   {
     "id": "art-quantum-surface-code",
@@ -64410,7 +65342,7 @@
       }
     ],
     "totalWordCount": 3633,
-    "lastIndexedAt": "2026-12-10T10:47:56.423Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.177Z"
   },
   {
     "id": "art-quantum-hall-anyons",
@@ -65283,7 +66215,7 @@
       }
     ],
     "totalWordCount": 4789,
-    "lastIndexedAt": "2026-12-10T10:47:56.425Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.180Z"
   },
   {
     "id": "art-quantum-mpemba-effect",
@@ -66024,7 +66956,7 @@
       }
     ],
     "totalWordCount": 5733,
-    "lastIndexedAt": "2026-12-10T10:47:56.427Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.183Z"
   },
   {
     "id": "art-quantum-tunneling-stm",
@@ -66852,7 +67784,7 @@
       }
     ],
     "totalWordCount": 4935,
-    "lastIndexedAt": "2026-12-10T10:47:56.430Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.186Z"
   },
   {
     "id": "art-quasicrystals-aperiodic",
@@ -67907,7 +68839,7 @@
       }
     ],
     "totalWordCount": 7567,
-    "lastIndexedAt": "2026-12-10T10:47:56.434Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.189Z"
   },
   {
     "id": "art-radiocarbon-dating-libby",
@@ -68228,7 +69160,7 @@
       }
     ],
     "totalWordCount": 2683,
-    "lastIndexedAt": "2026-12-10T10:47:56.437Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.192Z"
   },
   {
     "id": "art-rfdiffusion-protein-design",
@@ -68963,7 +69895,7 @@
       }
     ],
     "totalWordCount": 5187,
-    "lastIndexedAt": "2026-12-10T10:47:56.440Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.194Z"
   },
   {
     "id": "art-rna-world-ribozyme",
@@ -69612,7 +70544,7 @@
       }
     ],
     "totalWordCount": 3321,
-    "lastIndexedAt": "2026-12-10T10:47:56.444Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.196Z"
   },
   {
     "id": "art-rutherford-scattering",
@@ -70288,7 +71220,7 @@
       }
     ],
     "totalWordCount": 5207,
-    "lastIndexedAt": "2026-12-10T10:47:56.450Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.198Z"
   },
   {
     "id": "art-sandpile-soc",
@@ -70779,7 +71711,7 @@
       }
     ],
     "totalWordCount": 3590,
-    "lastIndexedAt": "2026-12-10T10:47:56.454Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.201Z"
   },
   {
     "id": "art-shannon-channel-capacity",
@@ -71430,7 +72362,7 @@
       }
     ],
     "totalWordCount": 4470,
-    "lastIndexedAt": "2026-12-10T10:47:56.457Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.203Z"
   },
   {
     "id": "art-shear-thickening-jamming",
@@ -72020,7 +72952,7 @@
       }
     ],
     "totalWordCount": 4621,
-    "lastIndexedAt": "2026-12-10T10:47:56.460Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.205Z"
   },
   {
     "id": "art-sonoluminescence-sbsl",
@@ -73042,7 +73974,7 @@
       }
     ],
     "totalWordCount": 7202,
-    "lastIndexedAt": "2026-12-10T10:47:56.464Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.208Z"
   },
   {
     "id": "art-sir-epidemic-herd-immunity",
@@ -73581,7 +74513,7 @@
       }
     ],
     "totalWordCount": 3939,
-    "lastIndexedAt": "2026-12-10T10:47:56.469Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.212Z"
   },
   {
     "id": "art-snell-total-internal-reflection",
@@ -73632,7 +74564,7 @@
         "doi": "10.1017/CBO9781139644181"
       }
     ],
-    "contentHash": "0de2dbe6047deba08a8028867be6dd1502dad6e66dcb8faa5cd4827665965c2b",
+    "contentHash": "c379467e8773a4ee4bd078c2921632fe2963aaefd8727d6979e5949cf0370eae",
     "sections": [
       {
         "id": "sec-1-12f7f8",
@@ -73911,7 +74843,7 @@
       }
     ],
     "totalWordCount": 2373,
-    "lastIndexedAt": "2026-12-10T10:47:56.471Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.215Z"
   },
   {
     "id": "art-snn-neuromorphic-compute",
@@ -74531,7 +75463,7 @@
       }
     ],
     "totalWordCount": 3713,
-    "lastIndexedAt": "2026-12-10T10:47:56.473Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.216Z"
   },
   {
     "id": "art-stochastic-resonance-kramers",
@@ -75491,7 +76423,7 @@
       }
     ],
     "totalWordCount": 6903,
-    "lastIndexedAt": "2026-12-10T10:47:56.476Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.224Z"
   },
   {
     "id": "art-supershear-earthquake-rupture",
@@ -76045,7 +76977,7 @@
       }
     ],
     "totalWordCount": 3511,
-    "lastIndexedAt": "2026-12-10T10:47:56.481Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.228Z"
   },
   {
     "id": "art-thermoelectric-zt",
@@ -76880,7 +77812,7 @@
       }
     ],
     "totalWordCount": 6005,
-    "lastIndexedAt": "2026-12-10T10:47:56.483Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.233Z"
   },
   {
     "id": "art-thorium-nuclear-clock",
@@ -77463,7 +78395,7 @@
       }
     ],
     "totalWordCount": 3193,
-    "lastIndexedAt": "2026-12-10T10:47:56.486Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.236Z"
   },
   {
     "id": "art-tokamak-elm-instability",
@@ -78300,7 +79232,7 @@
       }
     ],
     "totalWordCount": 2669,
-    "lastIndexedAt": "2026-12-10T10:47:56.493Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.237Z"
   },
   {
     "id": "art-topological-insulators-edge",
@@ -79007,7 +79939,7 @@
       }
     ],
     "totalWordCount": 4049,
-    "lastIndexedAt": "2026-12-10T10:47:56.495Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.239Z"
   },
   {
     "id": "art-turbulence-kolmogorov-cascade",
@@ -79841,7 +80773,7 @@
       }
     ],
     "totalWordCount": 4164,
-    "lastIndexedAt": "2026-12-10T10:47:56.499Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.241Z"
   },
   {
     "id": "art-turing-reaction-diffusion",
@@ -80748,7 +81680,7 @@
       }
     ],
     "totalWordCount": 3346,
-    "lastIndexedAt": "2026-12-10T10:47:56.502Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.243Z"
   },
   {
     "id": "art-exoplanet-transit",
@@ -81277,7 +82209,7 @@
       }
     ],
     "totalWordCount": 1679,
-    "lastIndexedAt": "2026-12-10T10:47:56.503Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.245Z"
   },
   {
     "id": "art-mammoth-chromoglass",
@@ -82079,6 +83011,6 @@
       }
     ],
     "totalWordCount": 5153,
-    "lastIndexedAt": "2026-12-10T10:47:56.505Z"
+    "lastIndexedAt": "2026-12-11T09:05:40.247Z"
   }
 ]

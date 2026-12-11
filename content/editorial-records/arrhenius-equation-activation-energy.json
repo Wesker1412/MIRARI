@@ -1,0 +1,98 @@
+{
+  "articleId": "art-arrhenius-activation-energy",
+  "slug": "arrhenius-equation-activation-energy",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-11T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-laidler-1984",
+        "citation": "Laidler, K. J. (1984). \"The development of the Arrhenius equation.\" Journal of Chemical Education, 61(6), 494–498.",
+        "doi": "10.1021/ed061p494",
+        "peerReviewStatus": "已完成同行評審 (Journal of Chemical Education 反應動力學經典歷史回顧)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Keith J. Laidler (University of Ottawa)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Journal of Chemical Education Vol. 61, No. 6, pp. 494–498 (1984), DOI: 10.1021/ed061p494：確認阿瑞尼士方程 k(T) = A exp(-E_a/RT) 的歷史推導與活化能定義。"
+        },
+        "verifiedClaims": [
+          "以 R = 8.31446 J·mol⁻¹·K⁻¹ 計算 25°C → 35°C 之相對速率倍率：E_a = 20、50、80 kJ/mol 分別為 1.30×、1.92×、2.85×",
+          "每升溫 10°C 速率翻倍僅為 E_a ≈ 52–53 kJ/mol 在室溫附近的粗略經驗法則，並非普適定律"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "阿瑞尼士方程指數項 exp(-E_a/RT) 主導溫度對基元反應速率的影響"
+          ],
+          "empiricalFindings": [
+            "低溫冷藏減緩化學腐敗與高活化能反應對溫度之高度敏感性"
+          ],
+          "hypothesesAndModels": [
+            "假設狹窄溫域內指前因子 A 與活化能 E_a 為常數"
+          ]
+        }
+      },
+      {
+        "id": "ref-eyring-1935",
+        "citation": "Eyring, H. (1935). \"The Activated Complex in Chemical Reactions.\" The Journal of Chemical Physics, 3(2), 107–115.",
+        "doi": "10.1063/1.1749604",
+        "peerReviewStatus": "已完成同行評審 (Journal of Chemical Physics 過渡態理論奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Henry Eyring (Princeton University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 The Journal of Chemical Physics Vol. 3, No. 2, pp. 107–115 (1935), DOI: 10.1063/1.1749604：確認過渡態理論與指前項溫度因子 k_B T / h。"
+        },
+        "verifiedClaims": [
+          "過渡態理論顯示指前項包含溫度因子 T，寬溫域下阿瑞尼士作圖可出現微幅彎曲"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "過渡態活化複合體與自由能壘 ΔG‡"
+          ],
+          "empiricalFindings": [
+            "酵素高溫變性與低溫量子穿隧對簡單阿瑞尼士外推之偏離"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用常數 A 與 E_a 之阿瑞尼士相對倍率公式，縱軸採對數刻度避免高 E_a 截平"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "k(T) = A \\exp\\!\\left(-\\frac{E_a}{RT}\\right)",
+        "unitConsistency": "E_a [J/mol] 除以 RT [J/mol] 無因次，k(T) 與 A 具相同速率常數因次",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 k(T)/k(298.15 K) = exp[(E_a/R)(1/298.15 - 1/T)] 計算相對速率倍率與 Q₁₀",
+      "numericalMethod": "精確解析計算，於 35°C 輸出 E_a = 20/50/80 kJ/mol 對應 1.30× / 1.92× / 2.85×，對數縱軸覆蓋 0.01×–1000×",
+      "modelAssumptionsAndLimits": "假設 A 與 E_a 不隨溫度變化，未納入酵素熱變性、量子穿隧與擴散控制極限"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "破除每升 10°C 一律變兩倍的迷思 -> 阿瑞尼士方程與因次檢驗 -> 20/50/80 kJ/mol 倍率精算 -> Eyring 過渡態理論 -> 互動模擬器對照 -> 酵素變性與量子穿隧邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "活化能（Activation Energy, E_a）",
+        "intuitiveExplanation": "反應物分子必須先跨過才能轉化為產物的最低能量門檻"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何升溫 10°C 對不同化學反應的加速倍率懸殊，而不是通通剛好變成兩倍？",
+    "interactiveRole": "ArrheniusKineticsSimulator 以對數縱軸繪製相對速率曲線，讓讀者切換 20/50/80 kJ/mol 與調整溫度，直觀核對 Q₁₀ 如何隨活化能劇烈改變"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 25°C→35°C 倍率（1.30× / 1.92× / 2.85×），並採用對數縱軸確保 0–80°C 與 10–100 kJ/mol 全域不截平",
+    "明確限定分子越過能檻為簡化碰撞模型直觀解釋、Arrhenius 活化能為經驗參數不可一般性等同微觀能障；25→35°C 約 53 kJ/mol 對應 2× 改作算例；不以固定模型定量預測鮮奶腐敗，且酵素高溫活性下降不寫成必然不可逆變性"
+  ],
+  "unconfirmedLimits": [
+    "未納入高溫酵素變性曲線與低溫量子穿隧修正"
+  ]
+}

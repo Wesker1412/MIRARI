@@ -1,0 +1,81 @@
+---
+id: "art-carnot-cycle-efficiency"
+slug: "carnot-cycle-heat-engine-efficiency"
+version: 1
+publishedDate: "2026-12-11"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "thermodynamic_limit_analysis"
+format: "depth"
+formatBadgeText: "熱力學與能源物理"
+title: "為何就算消除所有摩擦，熱機效率也永遠到不了 100%？卡諾極限與有限時間功率權衡"
+subtitle: "從熱力學第二定律推導卡諾效率 η = 1 − T_C/T_H，並結合 Curzon & Ahlborn（1975）與 Bejan（1996）解析最大輸出功率模型基準"
+summary: "如果工程師把發電廠渦輪機的軸承磨到零摩擦、把鍋爐絕熱做到零散熱，熱機就能把 100% 的熱能都轉成電能嗎？熱力學第二定律給出斬釘截鐵的否定答案：任何在絕對高溫熱源 T_H 與低溫冷源 T_C 之間循環運作的熱機，其熱效率上限受限於卡諾極限 η_Carnot = 1 − T_C/T_H（溫度必採絕對克氏溫標 K）。本文以 600 K / 300 K（50.0%）、900 K / 300 K（66.7%）與 100°C / 20°C（21.4%）三組溫差為例，說明為何卡諾循環須無限緩慢（淨輸出功率趨近於零），並結合 Curzon & Ahlborn（1975）內可逆最大功率基準 η_CA = 1 − √(T_C/T_H) 與 Bejan（1996）有限時間熱力學回顧，釐清理論上限與特定模型基準之界線。"
+topicIds:
+  - "topic-thermodynamics-statmech"
+  - "topic-nonlinear-chaos"
+tags:
+  - "卡諾循環"
+  - "熱力學第二定律"
+  - "熱機效率"
+  - "克氏溫標"
+  - "熵增原理"
+  - "有限時間熱力學"
+difficultyLevel: "intermediate"
+interactiveComponent: "CarnotEfficiencySimulator"
+interactiveType: "carnot_thermodynamic_limit"
+estimatedReadTimeMinutes: 13
+leadParagraph: "火力發電廠每天把巨量廢熱排進冷卻塔或大海裡，看起來像是一場驚人的浪費。如果我們把渦輪葉片磨到完全無摩擦、管線包上完美絕熱層，能不能把這些廢熱徹底消滅，做出一台效率 100% 的超級熱機？答案是不能——就算沒有半點摩擦，宇宙的熵增定律也強制你必須把一部分熱量「倒進冷源」，否則熱機連一圈都轉不完。"
+quoteLead: "熱機之所以必須排熱，不是因為工程技術不夠好，而是為了把從高溫熱源帶進來的熵排出去，讓工作物質能回到初始狀態完成循環。"
+authors:
+  - name: "MIRARI 熱力學與能源物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-curzon-ahlborn-1975"
+    citation: "Curzon, F. L., & Ahlborn, B. (1975). \"Efficiency of a Carnot engine at maximum power output.\" American Journal of Physics, 43(1), 22–24."
+    doi: "10.1119/1.10023"
+  - id: "ref-bejan-1996"
+    citation: "Bejan, A. (1996). \"Entropy generation minimization: The new thermodynamics of finite-size devices and finite-time processes.\" Journal of Applied Physics, 79(3), 1191–1218."
+    doi: "10.1063/1.362674"
+---
+
+## 一、從熵平衡推導卡諾效率極限 $\eta_{\text{Carnot}}$
+
+設一台週期性熱機在每一循環中，從恆溫高溫熱源（絕對溫度 $T_H$）吸收熱量 $Q_H$，對外輸出淨功 $W$，並向恆溫低溫冷源（絕對溫度 $T_C$）排出熱量 $Q_C$。由熱力學第一定律（能量守恆）知 $W = Q_H - Q_C$。
+
+由於工作物質走完一整圈必須回到原狀態，其自身熵變 $\Delta S_{\text{sys}} = 0$。熱力學第二定律要求宇宙總熵變 $\Delta S_{\text{univ}} = \frac{Q_C}{T_C} - \frac{Q_H}{T_H} \ge 0$，整理得 $\frac{Q_C}{Q_H} \ge \frac{T_C}{T_H}$。代入熱效率定義 $\eta = W / Q_H = 1 - Q_C / Q_H$，即得**卡諾效率上限（Carnot Efficiency）**：
+
+$$\eta \le \eta_{\text{Carnot}} = 1 - \frac{T_C}{T_H}$$
+
+請檢驗因次與溫標：分子 $T_C$ 與分母 $T_H$ 皆必須採用**絕對溫度（克氏溫標 $\text{K}$）**，比值 $T_C / T_H$ 無因次，故效率 $\eta$ 亦為無因次比例（不可直接代入攝氏溫度，否則在 $T_C \le 0^\circ\text{C}$ 時會得出荒謬結果）。
+
+以三組代表性絕對溫差為例：
+- **$T_H = 600\,\text{K}$、$T_C = 300\,\text{K}$**：$\eta_{\text{Carnot}} = 1 - 300/600 = \mathbf{50.0\%}$；
+- **$T_H = 900\,\text{K}$、$T_C = 300\,\text{K}$**：$\eta_{\text{Carnot}} = 1 - 300/900 = \mathbf{66.7\%}$；
+- **沸水對室溫（$T_H = 373.15\,\text{K}$ 即 $100^\circ\text{C}$、$T_C = 293.15\,\text{K}$ 即 $20^\circ\text{C}$）**：$\eta_{\text{Carnot}} = 1 - 293.15/373.15 \approx \mathbf{21.4\%}$。
+
+## 二、卡諾循環的零功率悖論與 Curzon–Ahlborn 模型基準
+
+卡諾效率的等號只在**完全可逆、準靜態（無限緩慢）**的理想循環中成立：要讓傳熱過程不產生熵，熱機與熱源之間不能有溫差，但沒有溫差就無法在有限時間內傳遞熱量，因此理想卡諾熱機的**淨輸出功率嚴格趨近於零**。
+
+真實發電廠必須在有限時間內輸出龐大功率。1975 年 F. L. Curzon 與 B. Ahlborn 在《American Journal of Physics》提出一個簡化的**內可逆（Endoreversible）有限時間熱傳模型**：假設熱機內部仍可逆，僅在與高低溫熱源的有限熱導介面存在線性牛頓冷卻溫差，求解最大輸出功率時的效率基準：
+
+$$\eta_{\text{CA}} = 1 - \sqrt{\frac{T_C}{T_H}}$$
+
+對上述三組溫差，$\eta_{\text{CA}}$ 分別為 **$29.3\%$**（$600/300\,\text{K}$）、**$42.3\%$**（$900/300\,\text{K}$）與 **$11.4\%$**（$373.15/293.15\,\text{K}$）。正如 Adrian Bejan（1996）在《Journal of Applied Physics》所強調，$\eta_{\text{CA}}$ 是特定有限熱導內可逆模型下的最大功率參考點，**並非所有真實熱機的普適上限或必經值**——真實發電廠同時受機械摩擦、不可逆膨脹與熱漏洩影響，但也未必運行在純最大功率點上。
+
+## 三、動手驗證：溫差、卡諾上限與內可逆基準曲線
+
+下方模擬器以精確絕對溫度公式繪製卡諾效率上限 $\eta_{\text{Carnot}} = 1 - T_C/T_H$ 與 Curzon–Ahlborn 內可逆基準 $\eta_{\text{CA}} = 1 - \sqrt{T_C/T_H}$（預設高溫 $T_H = 600\,\text{K}$、低溫 $T_C = 300\,\text{K}$）：
+
+1. **核對預設基準**：在預設 $T_H = 600\,\text{K}$、$T_C = 300\,\text{K}$ 下，確認卡諾上限為 `50.0%`、Curzon–Ahlborn 基準為 `29.3%`。
+2. **提升高溫熱源**：點擊「高溫燃氣 (900 K / 300 K)」，觀察卡諾上限升至 `66.7%`、內可逆基準升至 `42.3%`，理解為何現代超超臨界電廠致力於突破材料耐溫極限。
+3. **對照低溫差情境**：點擊「沸水對室溫 (373.15 K / 293.15 K)」，確認即使溫差達 $80^\circ\text{C}$，卡諾理論上限也僅有 `21.4%`。
+
+<InteractiveExperiment id="CarnotEfficiencySimulator" />
+
+## 四、熱力學極限的適用邊界
+
+在評估能源轉換裝置時，須區分以下邊界：
+- **僅適用於「熱功轉換」熱機**：卡諾極限約束的是將熱能轉化為機械功的循環熱機；**燃料電池（Fuel Cell）**直接將化學反應吉布斯自由能 $\Delta G$ 轉為電能，不受卡諾熱機溫差公式限制。
+- **熱源恆溫假設**：若高溫熱源隨放熱而降溫（如有限熱容排氣），理論最大可提取功須改由**可用能（Exergy）**積分計算，低於以最高初溫代入的卡諾值。

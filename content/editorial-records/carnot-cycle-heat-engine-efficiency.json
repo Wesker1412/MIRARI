@@ -1,0 +1,97 @@
+{
+  "articleId": "art-carnot-cycle-efficiency",
+  "slug": "carnot-cycle-heat-engine-efficiency",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-11T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-curzon-ahlborn-1975",
+        "citation": "Curzon, F. L., & Ahlborn, B. (1975). \"Efficiency of a Carnot engine at maximum power output.\" American Journal of Physics, 43(1), 22–24.",
+        "doi": "10.1119/1.10023",
+        "peerReviewStatus": "已完成同行評審 (American Journal of Physics 有限時間熱力學經典論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "F. L. Curzon (University of British Columbia)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 American Journal of Physics Vol. 43, No. 1, pp. 22–24 (1975), DOI: 10.1119/1.10023：確認內可逆最大功率基準 η_CA = 1 - √(T_C/T_H) 與卡諾上限 η = 1 - T_C/T_H 之對照。"
+        },
+        "verifiedClaims": [
+          "卡諾效率 η_Carnot = 1 - T_C/T_H 須以絕對溫度 K 計算，於 600/300 K、900/300 K、373.15/293.15 K 分別為 50.0%、66.7%、21.4%",
+          "對應 Curzon–Ahlborn 內可逆最大功率模型基準分別為 29.3%、42.3%、11.4%"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "熱力學第二定律與卡諾循環效率上限 η_Carnot = 1 - T_C/T_H"
+          ],
+          "empiricalFindings": [
+            "現代火力與燃氣電廠提高主蒸汽／燃氣初溫以提升熱效率之工程趨勢"
+          ],
+          "hypothesesAndModels": [
+            "Curzon–Ahlborn 公式為特定有限熱導內可逆模型之最大功率基準，並非所有真實熱機之普適上限"
+          ]
+        }
+      },
+      {
+        "id": "ref-bejan-1996",
+        "citation": "Bejan, A. (1996). \"Entropy generation minimization: The new thermodynamics of finite-size devices and finite-time processes.\" Journal of Applied Physics, 79(3), 1191–1218.",
+        "doi": "10.1063/1.362674",
+        "peerReviewStatus": "已完成同行評審 (Journal of Applied Physics 熵產最小化權威回顧論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Adrian Bejan (Duke University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Journal of Applied Physics Vol. 79, No. 3, pp. 1191–1218 (1996), DOI: 10.1063/1.362674：確認有限時間熱力學模型假設與真實裝置不可逆性之界線。"
+        },
+        "verifiedClaims": [
+          "真實熱機同時受熱傳不可逆、機械摩擦與熱漏洩影響，須依可用能與熵產最小化綜合評估"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "燃料電池等非熱機化學能轉換不受卡諾熱機溫差公式限制"
+          ],
+          "empiricalFindings": [
+            "真實發電廠運行於效率與功率權衡點"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用恆溫熱源之理想卡諾與內可逆基準公式"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\eta_{\\text{Carnot}} = 1 - \\frac{T_C}{T_H}",
+        "unitConsistency": "T_C [K] / T_H [K] 為無因次絕對溫比，效率 η 為無因次比例",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以絕對溫度 K 計算 η_Carnot = 1 - T_C/T_H 與 η_CA = 1 - √(T_C/T_H)",
+      "numericalMethod": "精確解析計算，於 600/300 K 輸出 50.0% / 29.3%，900/300 K 輸出 66.7% / 42.3%，373.15/293.15 K 輸出 21.4% / 11.4%",
+      "modelAssumptionsAndLimits": "假設恆溫高低溫熱源；Curzon–Ahlborn 僅為特定內可逆線性熱導模型基準"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "為何零摩擦仍無法 100% 轉熱為功 -> 熵平衡推導卡諾極限 -> 絕對溫標 K 精算三組溫差 -> 零功率悖論與 Curzon–Ahlborn 基準 -> 互動模擬器驗證 -> 燃料電池與有限熱源邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "卡諾效率（Carnot Efficiency）",
+        "intuitiveExplanation": "任何在兩個恆溫熱源之間循環運作的熱機，由熵增定律所決定的最高理論熱功轉換比例"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何即使消除所有機械摩擦與散熱損失，熱機仍不可能將 100% 熱能轉化為機械功？",
+    "interactiveRole": "CarnotEfficiencySimulator 同步繪製卡諾上限與 Curzon–Ahlborn 內可逆基準曲線，讓讀者拖動高低溫熱源直觀對照絕對溫差對效率極限的影響"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 600/300 K (50.0% / 29.3%)、900/300 K (66.7% / 42.3%) 與 373.15/293.15 K (21.4% / 11.4%)，並明確區分卡諾上限與 Curzon–Ahlborn 模型基準"
+  ],
+  "unconfirmedLimits": [
+    "未納入有限熱容熱源可用能積分與真實渦輪等熵效率損耗"
+  ]
+}

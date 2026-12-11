@@ -1,0 +1,98 @@
+{
+  "articleId": "art-compton-scattering-photon",
+  "slug": "compton-scattering-photon-momentum",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-11T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-compton-1923",
+        "citation": "Compton, A. H. (1923). \"A Quantum Theory of the Scattering of X-rays by Light Elements.\" Physical Review, 21(5), 483–502.",
+        "doi": "10.1103/PhysRev.21.483",
+        "peerReviewStatus": "已完成同行評審 (Physical Review 1923 年康普頓散射奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Arthur H. Compton (Washington University in St. Louis)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Physical Review Vol. 21, No. 5, pp. 483–502 (1923), DOI: 10.1103/PhysRev.21.483：確認自由電子相對論能量－動量守恆推導 Δλ = (h/m_e c)(1 - cosθ) 與鉬 Kα X 射線石墨散射實驗。"
+        },
+        "verifiedClaims": [
+          "電子康普頓波長 λ_C = h/(m_e c) ≈ 2.4263 pm，波長位移 Δλ 僅取決於散射角 θ",
+          "對鉬 Kα₁ X 射線（70.93 pm，17.48 keV）：90° 得 Δλ = 2.43 pm、K_e = 0.58 keV；180° 得 Δλ = 4.85 pm、K_e = 1.12 keV"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "光子線動量 p = h/λ 與康普頓散射波長位移公式"
+          ],
+          "empiricalFindings": [
+            "Compton (1923) 石墨靶 X 射線散射光譜同時觀測到未位移峰與位移康普頓峰"
+          ],
+          "hypothesesAndModels": [
+            "自由靜止電子彈性碰撞模型未納入束縛內層電子之相干瑞利散射與價電子初始動量都卜勒展寬"
+          ]
+        }
+      },
+      {
+        "id": "ref-klein-nishina-1929",
+        "citation": "Klein, O., & Nishina, Y. (1929). \"Über die Streuung von Strahlung durch freie Elektronen nach der neuen relativistischen Quantendynamik von Dirac.\" Zeitschrift für Physik, 52(11–12), 853–868.",
+        "doi": "10.1007/BF01366453",
+        "peerReviewStatus": "已完成同行評審 (Zeitschrift für Physik 1929 年 QED 散射截面經典論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Oskar Klein & Yoshio Nishina",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Zeitschrift für Physik Vol. 52, pp. 853–868 (1929), DOI: 10.1007/BF01366453：確認狄拉克相對論量子電動力學下之自由電子微分散射截面。"
+        },
+        "verifiedClaims": [
+          "高能光子散射角分佈由 Klein–Nishina 公式描述，隨入射能量升高呈前向集中"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "Klein–Nishina 微分散射截面"
+          ],
+          "empiricalFindings": [
+            "高能 X 射線與伽馬射線散射角分佈實證"
+          ],
+          "hypothesesAndModels": [
+            "模擬器精確計算運動學波長位移與反衝電子動能，未繪製 Klein–Nishina 微分截面極坐標圖"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\Delta\\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta)",
+        "unitConsistency": "h [kg·m²/s] / (m_e c [kg·m/s]) = [m]，與波長位移因次一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 λ_C = 2.42631 pm、λ₀ = 70.93 pm 計算 Δλ = λ_C(1 - cosθ)、λ' = λ₀ + Δλ 與 K_e = hc/λ₀ - hc/λ'",
+      "numericalMethod": "精確解析計算，於 0°/90°/180° 輸出 0.00/2.43/4.85 pm 與 K_e = 0.00/0.58/1.12 keV",
+      "modelAssumptionsAndLimits": "假設靶電子為靜止自由電子，未納入內層束縛電子未位移峰與價電子康普頓剖面展寬"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "光子無靜止質量為何能撞飛電子 -> 相對論能量動量守恆推導康普頓位移 -> 鉬 Kα₁ 0°/90°/180° 精算 -> 為何可見光不易察覺 -> 互動模擬器驗證 -> 束縛內層電子與都卜勒展寬邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "康普頓波長（Compton Wavelength, λ_C）",
+        "intuitiveExplanation": "決定光子撞擊自由電子時波長位移尺度的自然常數，對電子而言約為 2.4263 皮米（pm）"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "沒有靜止質量的光子，為何在撞擊電子時能像撞球一樣交出動量並讓散射光波長變長？",
+    "interactiveRole": "ComptonScatteringSimulator 繪製 0°–180° 康普頓波長位移曲線，讓讀者切換 0°/90°/180° 即時核對 λ_C、2λ_C 與反衝電子動能"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算鉬 Kα₁（70.93 pm，17.48 keV）於 0°/90°/180° 之位移與反衝動能（0.00/0.58/1.12 keV），並補充束縛內層電子產生未位移峰的物理邊界",
+    "將 0° 標示改為「0° 前向散射：無波長位移、無能量轉移」；改寫相對位移隨波長變短而增大（無硬性波段門檻，取決於譜線與儀器）；區分束縛電子相干原子散射（瑞利）與自由電子湯姆森近似，並明示束縛電子初始動量導致非相干峰展寬"
+  ],
+  "unconfirmedLimits": [
+    "未納入束縛電子康普頓剖面動量展寬與 Klein–Nishina 微分截面強度分佈"
+  ]
+}
