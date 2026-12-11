@@ -13,7 +13,7 @@
         "溫度係數Q10",
         "反應速率"
       ],
-      "plainExplanation": "由 k(T) = A exp(-E_a/RT) 可知，25°C 升至 35°C 的加速倍率強烈取決於活化能 E_a：E_a = 20 kJ/mol 僅 1.30×、50 kJ/mol 為 1.92×、80 kJ/mol 達 2.85×，唯有室溫附近 E_a ≈ 52–53 kJ/mol 才接近兩倍。",
+      "plainExplanation": "由 k(T) = A exp(-E_a/RT) 可知，活化能 E_a 是由速率常數溫度依賴性取得的經驗參數（不可一般性等同微觀能障）。以 25°C 升至 35°C 為例，E_a = 20 kJ/mol 僅 1.30×、50 kJ/mol 為 1.92×、80 kJ/mol 達 2.85×，約 53 kJ/mol 才對應 2×。",
       "anchorSentenceId": "sent-230c5035"
     },
     {
@@ -26,7 +26,7 @@
         "量子穿隧",
         "指前因子"
       ],
-      "plainExplanation": "Eyring 過渡態理論指出指前項本身含溫度因子 T；此外生物酵素超過最適溫度會因熱變性而速率驟降，極低溫下的質子轉移則會因量子穿隧高於古典阿瑞尼士外推。",
+      "plainExplanation": "Eyring 過渡態理論指出指前項本身含溫度因子 T；此外生物酵素超過最適溫度可能因構象改變或熱變性（可逆或不可逆）而使活性下降，極低溫下的質子轉移則可能因量子穿隧高於古典阿瑞尼士外推。",
       "anchorSentenceId": "sent-fcbc52c6"
     }
   ]

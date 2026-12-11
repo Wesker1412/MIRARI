@@ -26,8 +26,8 @@
         "Klein-Nishina",
         "康普頓剖面"
       ],
-      "plainExplanation": "當 X 射線與緊密束縛的內層電子相干散射時，反衝動量由整個原子承受，等效康普頓波長趨近於零而產生未位移峰；高能散射角分佈則由 Klein–Nishina 相對論量子電動力學公式描述。",
-      "anchorSentenceId": "sent-94544b15"
+      "plainExplanation": "束縛電子的相干原子散射（瑞利散射）由整個原子承受反衝而幾乎無波長位移，應與自由電子低能古典極限的湯姆森近似分開；束縛電子的初始動量分佈則會使非相干康普頓散射峰產生都卜勒展寬。",
+      "anchorSentenceId": "sent-48b100db"
     }
   ]
 }

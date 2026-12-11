@@ -53,7 +53,7 @@ export const ComptonScatteringSimulator: React.FC = () => {
             onClick={() => setThetaDeg(0)}
             className="rounded-lg border border-slate-700 bg-slate-800 px-2.5 py-1 text-xs text-slate-200 hover:bg-slate-700"
           >
-            0° 前向無碰撞
+            0° 前向散射：無波長位移、無能量轉移
           </button>
           <button
             type="button"
