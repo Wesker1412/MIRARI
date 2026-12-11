@@ -564,6 +564,39 @@
     ]
   },
   {
+    "articleId": "art-arrhenius-activation-energy",
+    "slug": "arrhenius-equation-activation-energy",
+    "title": "溫度每升 10°C 反應速率真的都會變兩倍嗎？阿瑞尼士方程與活化能門檻",
+    "knowledgePoints": [
+      {
+        "id": "kp-arrhenius-q10",
+        "label": "阿瑞尼士方程與活化能決定 Q₁₀ 倍率",
+        "suggestedQuestion": "為什麼「每升溫 10°C 反應速率變兩倍」只是特例，而不是所有化學反應的通則？",
+        "keywords": [
+          "阿瑞尼士方程",
+          "活化能",
+          "溫度係數Q10",
+          "反應速率"
+        ],
+        "plainExplanation": "由 k(T) = A exp(-E_a/RT) 可知，25°C 升至 35°C 的加速倍率強烈取決於活化能 E_a：E_a = 20 kJ/mol 僅 1.30×、50 kJ/mol 為 1.92×、80 kJ/mol 達 2.85×，唯有室溫附近 E_a ≈ 52–53 kJ/mol 才接近兩倍。",
+        "anchorSentenceId": "sent-230c5035"
+      },
+      {
+        "id": "kp-eyring-limits",
+        "label": "過渡態理論與酵素熱變性／量子穿隧邊界",
+        "suggestedQuestion": "簡單阿瑞尼士方程在什麼情況下會偏離真實實驗結果？",
+        "keywords": [
+          "過渡態理論",
+          "酵素熱變性",
+          "量子穿隧",
+          "指前因子"
+        ],
+        "plainExplanation": "Eyring 過渡態理論指出指前項本身含溫度因子 T；此外生物酵素超過最適溫度會因熱變性而速率驟降，極低溫下的質子轉移則會因量子穿隧高於古典阿瑞尼士外推。",
+        "anchorSentenceId": "sent-fcbc52c6"
+      }
+    ]
+  },
+  {
     "articleId": "art-atp-synthase-rotary",
     "slug": "atp-synthase-rotary-catalysis",
     "title": "生命的質子渦輪：ATP 合成酶的旋轉催化之舞",
@@ -1690,6 +1723,39 @@
     ]
   },
   {
+    "articleId": "art-carnot-cycle-efficiency",
+    "slug": "carnot-cycle-heat-engine-efficiency",
+    "title": "為何就算消除所有摩擦，熱機效率也永遠到不了 100%？卡諾極限與有限時間功率權衡",
+    "knowledgePoints": [
+      {
+        "id": "kp-carnot-limit",
+        "label": "卡諾效率上限與絕對溫標 K",
+        "suggestedQuestion": "為什麼就算完全無摩擦，熱機也不能把 100% 熱能轉成機械功？",
+        "keywords": [
+          "卡諾循環",
+          "熱力學第二定律",
+          "熵平衡",
+          "絕對溫度"
+        ],
+        "plainExplanation": "熱力學第二定律要求循環熱機必須將輸入的熵排往低溫冷源，因此熱效率上限受限於 η_Carnot = 1 - T_C/T_H（必採克氏溫標 K）。例如 600 K/300 K 上限為 50.0%，900 K/300 K 為 66.7%。",
+        "anchorSentenceId": "sent-a73fa3b8"
+      },
+      {
+        "id": "kp-curzon-ahlborn",
+        "label": "零功率悖論與 Curzon–Ahlborn 內可逆基準",
+        "suggestedQuestion": "理想卡諾熱機的輸出功率是多少？Curzon–Ahlborn 公式代表什麼？",
+        "keywords": [
+          "有限時間熱力學",
+          "Curzon-Ahlborn",
+          "內可逆模型",
+          "燃料電池邊界"
+        ],
+        "plainExplanation": "完全可逆的卡諾循環須無限緩慢，淨輸出功率趨近於零；Curzon–Ahlborn（1975）在特定內可逆有限熱導模型下給出最大功率參考基準 η_CA = 1 - √(T_C/T_H)，並非所有真實熱機的普適上限。",
+        "anchorSentenceId": "sent-67564690"
+      }
+    ]
+  },
+  {
     "articleId": "art-casimir-vacuum-force",
     "slug": "casimir-effect-vacuum-zero-point",
     "title": "「空無一物」的推力：卡西米爾效應與兩片不帶電金屬板間的量子真空輻射壓",
@@ -2268,6 +2334,39 @@
         ],
         "plainExplanation": "MRI 硬體直接量測影像的空間頻率譜（k-空間），掃描時間與相位編碼採樣線數成正比。Lustig 等人（2007）在 Sparse MRI 中改用變密度隨機欠採樣（密集保留低頻對比度、隨機跳採高頻）將等距鬼影打散為不相干偽噪，再結合醫學影像在小波變換與全變差（TV）域的雙重稀疏先驗求解非線性 ℓ1 優化，在無須改裝磁體下大幅壓縮臨床掃描時間。",
         "anchorSentenceId": "sent-6955273d"
+      }
+    ]
+  },
+  {
+    "articleId": "art-compton-scattering-photon",
+    "slug": "compton-scattering-photon-momentum",
+    "title": "沒有靜止質量的光子如何把電子撞飛？康普頓散射與光子的動量鐵證",
+    "knowledgePoints": [
+      {
+        "id": "kp-compton-shift",
+        "label": "康普頓波長位移與光子動量 p = h/λ",
+        "suggestedQuestion": "康普頓散射如何證明沒有靜止質量的光子也攜帶動量？",
+        "keywords": [
+          "康普頓散射",
+          "光子動量",
+          "康普頓波長",
+          "相對論碰撞"
+        ],
+        "plainExplanation": "把光子（p = h/λ）與靜止自由電子當作相對論彈性碰撞，得 Δλ = λ_C(1 - cosθ)，其中 λ_C ≈ 2.4263 pm。對 70.93 pm 鉬 Kα₁ X 射線，90° 得 Δλ = 2.43 pm (K_e = 0.58 keV)，180° 得 4.85 pm (1.12 keV)。",
+        "anchorSentenceId": "sent-ead07bad"
+      },
+      {
+        "id": "kp-compton-bound-electrons",
+        "label": "束縛內層電子未位移峰與 Klein–Nishina 截面",
+        "suggestedQuestion": "為什麼真實石墨靶的散射 X 射線光譜裡，除了位移峰之外還會保留原本波長的譜線？",
+        "keywords": [
+          "瑞利散射",
+          "束縛電子",
+          "Klein-Nishina",
+          "康普頓剖面"
+        ],
+        "plainExplanation": "當 X 射線與緊密束縛的內層電子相干散射時，反衝動量由整個原子承受，等效康普頓波長趨近於零而產生未位移峰；高能散射角分佈則由 Klein–Nishina 相對論量子電動力學公式描述。",
+        "anchorSentenceId": "sent-94544b15"
       }
     ]
   },

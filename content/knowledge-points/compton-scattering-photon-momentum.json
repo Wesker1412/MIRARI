@@ -1,0 +1,33 @@
+{
+  "articleId": "art-compton-scattering-photon",
+  "slug": "compton-scattering-photon-momentum",
+  "title": "沒有靜止質量的光子如何把電子撞飛？康普頓散射與光子的動量鐵證",
+  "knowledgePoints": [
+    {
+      "id": "kp-compton-shift",
+      "label": "康普頓波長位移與光子動量 p = h/λ",
+      "suggestedQuestion": "康普頓散射如何證明沒有靜止質量的光子也攜帶動量？",
+      "keywords": [
+        "康普頓散射",
+        "光子動量",
+        "康普頓波長",
+        "相對論碰撞"
+      ],
+      "plainExplanation": "把光子（p = h/λ）與靜止自由電子當作相對論彈性碰撞，得 Δλ = λ_C(1 - cosθ)，其中 λ_C ≈ 2.4263 pm。對 70.93 pm 鉬 Kα₁ X 射線，90° 得 Δλ = 2.43 pm (K_e = 0.58 keV)，180° 得 4.85 pm (1.12 keV)。",
+      "anchorSentenceId": "sent-ead07bad"
+    },
+    {
+      "id": "kp-compton-bound-electrons",
+      "label": "束縛內層電子未位移峰與 Klein–Nishina 截面",
+      "suggestedQuestion": "為什麼真實石墨靶的散射 X 射線光譜裡，除了位移峰之外還會保留原本波長的譜線？",
+      "keywords": [
+        "瑞利散射",
+        "束縛電子",
+        "Klein-Nishina",
+        "康普頓剖面"
+      ],
+      "plainExplanation": "當 X 射線與緊密束縛的內層電子相干散射時，反衝動量由整個原子承受，等效康普頓波長趨近於零而產生未位移峰；高能散射角分佈則由 Klein–Nishina 相對論量子電動力學公式描述。",
+      "anchorSentenceId": "sent-94544b15"
+    }
+  ]
+}

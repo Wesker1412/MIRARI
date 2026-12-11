@@ -1,0 +1,79 @@
+---
+id: "art-compton-scattering-photon"
+slug: "compton-scattering-photon-momentum"
+version: 1
+publishedDate: "2026-12-11"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "quantum_collision_evidence"
+format: "depth"
+formatBadgeText: "量子物理與粒子碰撞"
+title: "沒有靜止質量的光子如何把電子撞飛？康普頓散射與光子的動量鐵證"
+subtitle: "從 Arthur H. Compton（1923）X 射線石墨散射實驗與 Klein–Nishina（1929）相對論量子電動力學出發，推導 Δλ = λ_C(1 − cosθ)"
+summary: "古典電磁波理論預測，當單色 X 射線照在輕元素電子上時，電子只會以與入射波相同的頻率振盪並重新輻射出完全相同波長的散射波；但 1923 年 Arthur H. Compton 在《Physical Review》發表實驗結果，發現散射 X 射線中竟出現一條波長變長的新譜線，且波長位移 Δλ 僅取決於散射角 θ 而與入射波長無關！Compton 把光子與靜止自由電子當成兩顆滿足相對論能量與動量守恆的撞球，推導出 Δλ = (h/m_e c)(1 − cosθ)，其中電子康普頓波長 λ_C ≈ 2.4263 pm。本文結合 Compton（1923）與 Klein & Nishina（1929）原典，以鉬 Kα₁ X 射線（70.93 pm，17.48 keV）精算 0°（0.00 pm）、90°（2.43 pm，反衝電子動能 0.58 keV）與 180°（4.85 pm，1.12 keV），並說明束縛內層電子產生未位移譜線的物理邊界。"
+topicIds:
+  - "topic-quantum-matter"
+  - "topic-optics-photonics"
+tags:
+  - "康普頓散射"
+  - "光子動量"
+  - "康普頓波長"
+  - "相對論碰撞"
+  - "X射線"
+  - "波粒二象性"
+difficultyLevel: "intermediate"
+interactiveComponent: "ComptonScatteringSimulator"
+interactiveType: "compton_photon_collision"
+estimatedReadTimeMinutes: 13
+leadParagraph: "愛因斯坦在 1905 年提出光子具有離散能量 E = hν 時，學界仍爭論這究竟只是數學技巧，還是光真的像粒子一樣存在。直到 1923 年，美國物理學家康普頓用 X 射線轟擊石墨，發現散射出來的光竟然「變紅（波長變長）」了——而且波長變長的量完全符合兩顆高速撞球的彈性碰撞公式！沒有靜止質量的光子，竟然真的帶著動量 p = h/λ 把電子撞飛。"
+quoteLead: "康普頓散射證明光子不只是一份份離散的能量，更攜帶確定的線動量 p = h/λ，與自由電子碰撞時嚴格遵守相對論能量與動量守恆。"
+authors:
+  - name: "MIRARI 量子物理與粒子碰撞組"
+    role: "科學撰稿"
+references:
+  - id: "ref-compton-1923"
+    citation: "Compton, A. H. (1923). \"A Quantum Theory of the Scattering of X-rays by Light Elements.\" Physical Review, 21(5), 483–502."
+    doi: "10.1103/PhysRev.21.483"
+  - id: "ref-klein-nishina-1929"
+    citation: "Klein, O., & Nishina, Y. (1929). \"Über die Streuung von Strahlung durch freie Elektronen nach der neuen relativistischen Quantendynamik von Dirac.\" Zeitschrift für Physik, 52(11–12), 853–868."
+    doi: "10.1007/BF01366453"
+---
+
+## 一、相對論能量－動量守恆與康普頓位移公式
+
+設一顆波長為 $\lambda$、能量 $E = hc/\lambda$、動量 $p = h/\lambda$ 的入射光子，與一顆原本靜止（能量 $m_e c^2$、動量為 $0$）的**自由電子**發生彈性碰撞。碰撞後光子以散射角 $\theta$ 飛出（新波長 $\lambda'$、動量 $p' = h/\lambda'$），電子則獲得相對論動能 $K_e$ 與動量 $p_e$。
+
+聯立能量守恆 $E + m_e c^2 = E' + \sqrt{(p_e c)^2 + (m_e c^2)^2}$ 與二維動量守恆 $\mathbf{p} = \mathbf{p}' + \mathbf{p}_e$，消去反衝電子動量 $p_e$ 後，即得著名的**康普頓散射公式（Compton Scattering Formula）**（詳見 Compton, 1923）：
+
+$$\Delta\lambda = \lambda' - \lambda = \frac{h}{m_e c}(1 - \cos\theta) = \lambda_C (1 - \cos\theta)$$
+
+其中電子**康普頓波長**為 $\lambda_C = \frac{h}{m_e c} \approx \mathbf{2.4263\,\text{pm}}$（$2.4263 \times 10^{-12}\,\text{m}$）。請檢驗因次：普朗克常數 $h$ 單位為 $\text{kg}\cdot\text{m}^2/\text{s}$，分母 $m_e c$ 為 $\text{kg}\cdot(\text{m/s})$，相除精確得長度因次 $[\text{m}]$。
+
+反衝電子獲得的動能則嚴格等於光子損失的能量：
+
+$$K_e = E - E' = \frac{hc}{\lambda} - \frac{hc}{\lambda'}$$
+
+以康普頓 1923 年實驗採用的鉬 $K\alpha_1$ 特徵 X 射線（$\lambda = 70.93\,\text{pm}$，$E \approx 17.48\,\text{keV}$）為例：
+- **$\theta = 0^\circ$（前向掠過）**：$\Delta\lambda = \mathbf{0.00\,\text{pm}}$，$\lambda' = 70.93\,\text{pm}$，$K_e = \mathbf{0.00\,\text{keV}}$；
+- **$\theta = 90^\circ$（直角散射）**：$\Delta\lambda = \lambda_C \approx \mathbf{2.43\,\text{pm}}$，$\lambda' = \mathbf{73.36\,\text{pm}}$，$E' \approx \mathbf{16.90\,\text{keV}}$，反衝電子動能 $K_e \approx \mathbf{0.58\,\text{keV}}$；
+- **$\theta = 180^\circ$（完全背向散射）**：$\Delta\lambda = 2\lambda_C \approx \mathbf{4.85\,\text{pm}}$，$\lambda' = \mathbf{75.78\,\text{pm}}$，$E' \approx \mathbf{16.36\,\text{keV}}$，反衝電子達最大動能（康普頓邊緣）$K_e \approx \mathbf{1.12\,\text{keV}}$。
+
+## 二、為何可見光幾乎看不到康普頓位移？
+
+康普頓波長位移 $\Delta\lambda$ 的上限僅 $2\lambda_C \approx 4.85\,\text{pm}$。對波長 $500\,\text{nm}$（$500{,}000\,\text{pm}$）的可見光而言，最大相對波長變化不到十萬分之一，且光子能量（$\sim 2.5\,\text{eV}$）遠不足以把原子內束縛電子當成自由電子撞飛；唯有當光子能量進入硬 X 射線或伽馬射線波段（數十 keV 至 MeV），相對波長變化才顯著浮現。1929 年 Oskar Klein 與仁科芳雄（Yoshio Nishina）進一步以狄拉克相對論量子電動力學推導出精確的 **Klein–Nishina 微分散射截面**，定量解釋高能散射角分佈的前向集中特性。
+
+## 三、動手驗證：散射角 $\theta$、波長位移與反衝電子動能
+
+下方模擬器以精確康普頓公式（$\lambda_C = 2.42631\,\text{pm}$、$hc = 1{,}239{,}842\,\text{eV}\cdot\text{pm}$）計算自由電子散射後之波長位移 $\Delta\lambda$ 與反衝電子動能 $K_e$（預設鉬 $K\alpha_1$ X 射線 $\lambda = 70.93\,\text{pm}$、散射角 $\theta = 90^\circ$）：
+
+1. **核對直角散射**：在預設 $\lambda = 70.93\,\text{pm}$、$\theta = 90^\circ$ 下，確認 $\Delta\lambda = 2.43\,\text{pm}$、散射波長 `73.36 pm`、散射光子能量 `16.90 keV`、反衝電子動能 `0.58 keV`。
+2. **驗證最大位移（背向散射）**：點擊「180° 背向散射」，確認 $\Delta\lambda = 4.85\,\text{pm}$（$2\lambda_C$）、散射波長 `75.78 pm`、反衝電子動能升至 `1.12 keV`。
+3. **驗證前向無位移**：點擊「0° 前向無碰撞」，確認 $\Delta\lambda = 0.00\,\text{pm}$、反衝電子動能歸零。
+
+<InteractiveExperiment id="ComptonScatteringSimulator" />
+
+## 四、自由電子理想模型的適用邊界
+
+在真實原子靶（如石墨）的 X 射線散射光譜中，除了位移後的康普頓峰外，還會同時觀察到一條**未位移的原始波長譜線（$\Delta\lambda = 0$）**：
+- **束縛內層電子效應**：當 X 射線與緊密束縛在原子核附近的內層電子相干散射時，反衝動量由整個原子承受；由於原子質量比電子大上數萬倍，等效康普頓波長 $h/(M_{\text{atom}} c)$ 趨近於零，因而產生幾乎無波長位移的瑞利／湯姆森散射峰。
+- **反衝電子動能展寬（都卜勒展寬）**：真實外層價電子並非嚴格靜止，其初始軌道動量分佈會使實測康普頓峰呈現有限寬度（康普頓剖面，Compton Profile）。

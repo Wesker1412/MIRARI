@@ -120,6 +120,9 @@ import { RadiocarbonDatingSimulator } from '../article/RadiocarbonDatingSimulato
 import { BeerLambertSimulator } from '../article/BeerLambertSimulator';
 import { PoiseuilleFlowSimulator } from '../article/PoiseuilleFlowSimulator';
 import { SnellTirSimulator } from '../article/SnellTirSimulator';
+import { CarnotEfficiencySimulator } from '../article/CarnotEfficiencySimulator';
+import { ArrheniusKineticsSimulator } from '../article/ArrheniusKineticsSimulator';
+import { ComptonScatteringSimulator } from '../article/ComptonScatteringSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1509,6 +1512,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['史奈爾定律', '全內反射', '臨界角', '數值孔徑', '光纖通訊'],
     component: SnellTirSimulator,
+  },
+  CarnotEfficiencySimulator: {
+    id: 'CarnotEfficiencySimulator',
+    nameZh: '卡諾熱機效率上限與 Curzon–Ahlborn 內可逆基準模擬器',
+    descriptionZh: '以絕對溫度 K 繪製卡諾效率上限 η = 1 − T_C/T_H 與 Curzon–Ahlborn 內可逆最大功率基準，對照高溫燃氣與低溫差熱源之理論極限。',
+    parameters: [],
+    keyConcepts: ['卡諾循環', '熱力學第二定律', '絕對溫度 K', 'Curzon–Ahlborn 基準'],
+    component: CarnotEfficiencySimulator,
+  },
+  ArrheniusKineticsSimulator: {
+    id: 'ArrheniusKineticsSimulator',
+    nameZh: '阿瑞尼士反應速率與活化能模擬器',
+    descriptionZh: '於對數縱軸繪製 k(T)/k(25°C) 隨溫度變化曲線，驗證 Q₁₀ 強烈取決於活化能 E_a（20/50/80 kJ/mol 分別對應 1.30×/1.92×/2.85×）。',
+    parameters: [],
+    keyConcepts: ['阿瑞尼士方程', '活化能 E_a', '溫度係數 Q₁₀', '過渡態理論'],
+    component: ArrheniusKineticsSimulator,
+  },
+  ComptonScatteringSimulator: {
+    id: 'ComptonScatteringSimulator',
+    nameZh: '康普頓散射波長位移與反衝電子動能模擬器',
+    descriptionZh: '以鉬 Kα₁ X 射線（70.93 pm）計算自由電子彈性碰撞之波長位移 Δλ = λ_C(1 − cosθ) 與反衝電子動能，驗證 90° 與 180° 背向散射。',
+    parameters: [],
+    keyConcepts: ['康普頓散射', '光子動量', '康普頓波長 λ_C', '相對論碰撞'],
+    component: ComptonScatteringSimulator,
   },
 };
 

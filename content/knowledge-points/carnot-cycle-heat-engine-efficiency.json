@@ -1,0 +1,33 @@
+{
+  "articleId": "art-carnot-cycle-efficiency",
+  "slug": "carnot-cycle-heat-engine-efficiency",
+  "title": "為何就算消除所有摩擦，熱機效率也永遠到不了 100%？卡諾極限與有限時間功率權衡",
+  "knowledgePoints": [
+    {
+      "id": "kp-carnot-limit",
+      "label": "卡諾效率上限與絕對溫標 K",
+      "suggestedQuestion": "為什麼就算完全無摩擦，熱機也不能把 100% 熱能轉成機械功？",
+      "keywords": [
+        "卡諾循環",
+        "熱力學第二定律",
+        "熵平衡",
+        "絕對溫度"
+      ],
+      "plainExplanation": "熱力學第二定律要求循環熱機必須將輸入的熵排往低溫冷源，因此熱效率上限受限於 η_Carnot = 1 - T_C/T_H（必採克氏溫標 K）。例如 600 K/300 K 上限為 50.0%，900 K/300 K 為 66.7%。",
+      "anchorSentenceId": "sent-a73fa3b8"
+    },
+    {
+      "id": "kp-curzon-ahlborn",
+      "label": "零功率悖論與 Curzon–Ahlborn 內可逆基準",
+      "suggestedQuestion": "理想卡諾熱機的輸出功率是多少？Curzon–Ahlborn 公式代表什麼？",
+      "keywords": [
+        "有限時間熱力學",
+        "Curzon-Ahlborn",
+        "內可逆模型",
+        "燃料電池邊界"
+      ],
+      "plainExplanation": "完全可逆的卡諾循環須無限緩慢，淨輸出功率趨近於零；Curzon–Ahlborn（1975）在特定內可逆有限熱導模型下給出最大功率參考基準 η_CA = 1 - √(T_C/T_H)，並非所有真實熱機的普適上限。",
+      "anchorSentenceId": "sent-67564690"
+    }
+  ]
+}
