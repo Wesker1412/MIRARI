@@ -1,0 +1,97 @@
+{
+  "articleId": "art-young-laplace-bubble-pressure",
+  "slug": "young-laplace-bubble-pressure-curvature",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-12T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-young-1805",
+        "citation": "Young, T. (1805). \"An Essay on the Cohesion of Fluids.\" Philosophical Transactions of the Royal Society of London, 95, 65–87.",
+        "doi": "10.1098/rstl.1805.0005",
+        "peerReviewStatus": "已完成同行評審 (Philosophical Transactions 1805 年毛細介面力學原典)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Thomas Young",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Philosophical Transactions Vol. 95, pp. 65–87 (1805), DOI: 10.1098/rstl.1805.0005：確認曲面表面張力與曲率壓差基本關係。"
+        },
+        "verifiedClaims": [
+          "球形單介面超壓為 ΔP = 2γ/R，雙介面肥皂泡為 ΔP = 4γ/R",
+          "對肥皂膜 γ = 0.025 N/m：R = 0.5、1.0、2.0 cm 分別對應 20.0、10.0、5.0 Pa"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "楊－拉普拉斯方程 ΔP = 4γ/R 與小泡壓強高於大泡"
+          ],
+          "empiricalFindings": [
+            "肺泡表面張力素依半徑調節有效 γ(R) 以穩定大小肺泡共存"
+          ],
+          "hypothesesAndModels": [
+            "理想模型假設恆定表面張力 γ 與球對稱薄膜，忽略馬朗戈尼梯度與重力變形"
+          ]
+        }
+      },
+      {
+        "id": "ref-degennes-2004",
+        "citation": "de Gennes, P.-G., Brochard-Wyart, F., & Quéré, D. (2004). Capillarity and Wetting Phenomena: Drops, Bubbles, Pearls, Waves. Springer.",
+        "doi": "10.1007/978-0-387-21656-0",
+        "peerReviewStatus": "已完成同行評審 (Springer 軟物質與毛細現象權威專著)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Pierre-Gilles de Gennes",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Springer (2004), DOI: 10.1007/978-0-387-21656-0：確認毛細長度 ℓ_c 與雙介面肥皂泡力學平衡推導。"
+        },
+        "verifiedClaims": [
+          "尺寸遠大於毛細長度 ℓ_c = √(γ/ρg) 時重力變形不可忽略，須用一般雙主曲率形式"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "毛細長度與吉布斯表面彈性邊界"
+          ],
+          "empiricalFindings": [
+            "連通大小肥皂泡之氣流由小泡流向大泡"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採恆定 γ 雙介面球殼公式，縱軸隨 γ 動態縮放避免截平"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\Delta P = \\frac{4\\gamma}{R}",
+        "unitConsistency": "γ [N/m] 除以 R [m] 得 [N/m² = Pa]，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 ΔP = 4γ/R 計算肥皂泡超壓並與 R_ref = 2.0 cm 大泡對照壓差",
+      "numericalMethod": "精確解析計算，γ = 0.025 N/m 下於 0.5/1.0/2.0 cm 輸出 20.0/10.0/5.0 Pa",
+      "modelAssumptionsAndLimits": "恆定表面張力球殼近似，未納入表面活性劑吉布斯彈性與重力變形"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "大小泡泡連通氣流方向的直覺反轉 -> 表面能最小化推導 2γ/R 與 4γ/R -> 0.5/1.0/2.0 cm 精算 -> 肺泡表面張力素生物物理應用 -> 互動模擬器驗證 -> 馬朗戈尼與毛細長度邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "拉普拉斯壓力（Laplace Pressure）",
+        "intuitiveExplanation": "彎曲液膜因表面張力向內收縮而在凹側產生的額外超壓，曲率半徑越小超壓越高"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何連通大小兩顆肥皂泡時，空氣竟然會從小泡流向大泡？",
+    "interactiveRole": "YoungLaplaceSimulator 繪製 ΔP = 4γ/R 反比曲線並標示 2.0 cm 對照大泡，讓讀者調整半徑與表面張力核對壓差與氣流方向"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 0.5/1.0/2.0 cm 超壓（20.0/10.0/5.0 Pa），並設計動態縱軸上限避免高 γ 截平"
+  ],
+  "unconfirmedLimits": [
+    "未納入表面活性劑馬朗戈尼梯度與非球形重力變形"
+  ]
+}

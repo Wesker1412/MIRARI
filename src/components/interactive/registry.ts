@@ -123,6 +123,9 @@ import { SnellTirSimulator } from '../article/SnellTirSimulator';
 import { CarnotEfficiencySimulator } from '../article/CarnotEfficiencySimulator';
 import { ArrheniusKineticsSimulator } from '../article/ArrheniusKineticsSimulator';
 import { ComptonScatteringSimulator } from '../article/ComptonScatteringSimulator';
+import { YoungLaplaceSimulator } from '../article/YoungLaplaceSimulator';
+import { HenrysLawSimulator } from '../article/HenrysLawSimulator';
+import { AcousticDopplerSimulator } from '../article/AcousticDopplerSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1536,6 +1539,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['康普頓散射', '光子動量', '康普頓波長 λ_C', '相對論碰撞'],
     component: ComptonScatteringSimulator,
+  },
+  YoungLaplaceSimulator: {
+    id: 'YoungLaplaceSimulator',
+    nameZh: '肥皂泡楊－拉普拉斯超壓模擬器',
+    descriptionZh: '以雙介面恆定表面張力模型 ΔP = 4γ/R 繪製肥皂泡內部超壓隨半徑之反比曲線，驗證小泡超壓高於大泡與連通氣流方向。',
+    parameters: [],
+    keyConcepts: ['楊－拉普拉斯方程', '表面張力', '曲率壓力', '肺泡表面張力素'],
+    component: YoungLaplaceSimulator,
+  },
+  HenrysLawSimulator: {
+    id: 'HenrysLawSimulator',
+    nameZh: '亨利定律氣體溶解平衡模擬器',
+    descriptionZh: '採用 Sander (2023) 25°C 純水標準亨利常數計算 CO₂、O₂、N₂ 在不同分壓下的物理平衡溶解濃度，對照碳酸飲料與深潛溶氮。',
+    parameters: [],
+    keyConcepts: ['亨利定律', '氣體溶解度', '分壓', '減壓病'],
+    component: HenrysLawSimulator,
+  },
+  AcousticDopplerSimulator: {
+    id: 'AcousticDopplerSimulator',
+    nameZh: '聲波都卜勒效應模擬器',
+    descriptionZh: '於 20°C 乾燥空氣聲速 c_s = 343.0 m/s 計算次音速移動聲源之接近與遠離頻移，呈現升幅大於降幅的不對稱特性。',
+    parameters: [],
+    keyConcepts: ['都卜勒效應', '波前壓縮', '介質參考系', '次音速頻移'],
+    component: AcousticDopplerSimulator,
   },
 };
 

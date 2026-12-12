@@ -1,0 +1,33 @@
+{
+  "articleId": "art-young-laplace-bubble-pressure",
+  "slug": "young-laplace-bubble-pressure-curvature",
+  "title": "把小肥皂泡和大肥皂泡接在一起，空氣竟然會從小泡流向大泡？楊－拉普拉斯壓力與曲率效應",
+  "knowledgePoints": [
+    {
+      "id": "kp-young-laplace-soap",
+      "label": "雙介面肥皂泡超壓 ΔP = 4γ/R",
+      "suggestedQuestion": "為什麼小肥皂泡的內部氣壓反而比大肥皂泡更高，連通時會把空氣壓進大泡？",
+      "keywords": [
+        "楊拉普拉斯方程",
+        "表面張力",
+        "肥皂泡",
+        "曲率壓力"
+      ],
+      "plainExplanation": "肥皂泡具內外兩層氣液介面，超壓為 ΔP = 4γ/R（單介面液滴為 2γ/R）。對 γ = 0.025 N/m 的肥皂膜，R = 1.0 cm 超壓達 10.0 Pa，高於 R = 2.0 cm 大泡的 5.0 Pa，因此連通時氣體從小泡流向大泡。",
+      "anchorSentenceId": "sent-862bd1c8"
+    },
+    {
+      "id": "kp-surfactant-alveoli",
+      "label": "肺泡表面張力素與毛細長度邊界",
+      "suggestedQuestion": "既然小泡泡壓力高於大泡泡，為什麼人類肺部數億個大小肺泡不會塌陷成一顆？",
+      "keywords": [
+        "肺泡表面張力素",
+        "馬朗戈尼效應",
+        "毛細長度",
+        "表面彈性"
+      ],
+      "plainExplanation": "肺泡表面張力素在肺泡縮小時濃度提高，使有效表面張力 γ(R) 下降，抵銷 1/R 壓力上升而穩定大小肺泡共存；此外尺寸遠大於毛細長度時重力變形不可忽略。",
+      "anchorSentenceId": "sent-3fd63e1e"
+    }
+  ]
+}
