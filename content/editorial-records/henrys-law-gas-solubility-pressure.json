@@ -1,0 +1,96 @@
+{
+  "articleId": "art-henrys-law-gas-solubility",
+  "slug": "henrys-law-gas-solubility-pressure",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-12T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-henry-1803",
+        "citation": "Henry, W. (1803). \"Experiments on the Quantity of Gases Absorbed by Water, at Different Temperatures, and under Different Pressures.\" Philosophical Transactions of the Royal Society of London, 93, 29–42.",
+        "doi": "10.1098/rstl.1803.0004",
+        "peerReviewStatus": "已完成同行評審 (Philosophical Transactions 1803 年亨利定律原典)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "William Henry",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Philosophical Transactions Vol. 93, pp. 29–42 (1803), DOI: 10.1098/rstl.1803.0004：確認恆溫下稀薄氣體溶解度與分壓成正比。"
+        },
+        "verifiedClaims": [
+          "恆溫稀薄平衡下，物理溶解氣體濃度與上方分壓成正比 c = Hᶜᵖ P_gas"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "亨利定律線性氣液溶解平衡"
+          ],
+          "empiricalFindings": [
+            "汽水開瓶降壓冒泡與潛水減壓過飽和成核風險"
+          ],
+          "hypothesesAndModels": [
+            "僅描述未反應之物理溶解態，不含 CO₂ 碳酸解離平衡與人體組織灌流動力學"
+          ]
+        }
+      },
+      {
+        "id": "ref-sander-2023",
+        "citation": "Sander, R. (2023). \"Compilation of Henry's law constants (version 5.0.0) for water as solvent.\" Atmospheric Chemistry and Physics, 23(19), 10901–12440.",
+        "doi": "10.5194/acp-23-10901-2023",
+        "peerReviewStatus": "已完成同行評審 (Atmospheric Chemistry and Physics 國際標準常數彙編)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Rolf Sander (Max Planck Institute for Chemistry)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 ACP Vol. 23, Issue 19, pp. 10901–12440 (2023), DOI: 10.5194/acp-23-10901-2023：確認 25°C 純水 CO₂ (33.44) 與 N₂ (0.648 mmol·L⁻¹·atm⁻¹) 標準值。"
+        },
+        "verifiedClaims": [
+          "25°C 純水中 CO₂ 於 1.0/3.0 atm 對應 33.4/100.3 mmol/L；N₂ 於 0.78/3.12 atm 對應 0.51/2.02 mmol/L"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "Sander (2023) 25°C 純水標準亨利溶解度常數"
+          ],
+          "empiricalFindings": [
+            "CO₂ 物理溶解度約為 N₂ 的五十倍"
+          ],
+          "hypothesesAndModels": [
+            "模擬器固定 25°C 純水物理溶解平衡，未計入溫度變化與高壓逸度修正"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "c = H^{cp} P_{\\text{gas}}",
+        "unitConsistency": "Hᶜᵖ [mmol·L⁻¹·atm⁻¹] × P [atm] = [mmol/L]，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 Sander (2023) 25°C 常數計算 c = Hᶜᵖ P_gas",
+      "numericalMethod": "精確解析計算，CO₂ 3.0 atm 輸出 100.3 mmol/L，N₂ 0.78/3.12 atm 輸出 0.51/2.02 mmol/L",
+      "modelAssumptionsAndLimits": "恆溫 25°C 稀薄純水物理溶解平衡，未納入化學解離、溫度效應與組織灌流動力學"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "汽水開瓶冒泡的日常現象 -> 亨利定律與因次檢驗 -> CO₂ 與 N₂ 標準數值對照 -> 潛水減壓病機制 -> 互動模擬器驗證 -> 化學解離與溫度／逸度邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "亨利溶解度常數（Hᶜᵖ）",
+        "intuitiveExplanation": "衡量特定氣體在固定溫度下「有多容易溶進水裡」的比例常數"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何開瓶降壓會讓清澈汽水瞬間冒泡，而深潛上浮過快會引發減壓病？",
+    "interactiveRole": "HenrysLawSimulator 以 25°C 標準常數繪製 c(P) 直線，讓讀者切換 CO₂/O₂/N₂ 與分壓對照碳酸飲料與水深 30 m 溶氮濃度"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 依 Sander (2023) 精算 CO₂ (33.4 / 100.3 mmol/L) 與 N₂ (0.51 / 2.02 mmol/L)，並明示物理溶解態與碳酸解離及人體灌流動力學之區別"
+  ],
+  "unconfirmedLimits": [
+    "未納入溫度相依性 van 't Hoff 修正、CO₂ 酸鹼解離與多隔室減壓動力學"
+  ]
+}

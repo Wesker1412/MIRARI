@@ -1,0 +1,77 @@
+---
+id: "art-henrys-law-gas-solubility"
+slug: "henrys-law-gas-solubility-pressure"
+version: 1
+publishedDate: "2026-12-12"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "solution_equilibrium_physics"
+format: "depth"
+formatBadgeText: "物理化學與溶液熱力學"
+title: "汽水開瓶為何瞬間冒氣，潛水太快上浮又為何會得減壓病？亨利定律與氣體溶解平衡"
+subtitle: "從 William Henry（1803）經典實驗與 Rolf Sander（2023）國際亨利常數彙編出發，精算 CO₂ 與 N₂ 在不同分壓下的平衡溶氣濃度"
+summary: "無論是打開冰涼汽水瓶蓋時瞬間湧出的二氧化碳氣泡，還是深海潛水員上升過快時體內釋出的氮氣微泡，背後都遵循同一條物理化學規律——1803 年 William Henry 在《Philosophical Transactions》發表的亨利定律（Henry's Law）：在恆定溫度與稀薄平衡條件下，氣體在液體中的平衡溶解濃度 c 與液面上方該氣體的分壓 P 成正比（c = Hᶜᵖ P）。本文採用 Rolf Sander（2023）《Atmospheric Chemistry and Physics》彙編之 25°C 純水標準常數，精算 CO₂（Hᶜᵖ ≈ 33.44 mmol·L⁻¹·atm⁻¹）於 1.0 atm（33.4 mmol/L）與 3.0 atm（100.3 mmol/L），以及 N₂（Hᶜᵖ ≈ 0.648 mmol·L⁻¹·atm⁻¹）於海面空氣（P_N₂ = 0.78 atm → 0.51 mmol/L）與水深約 30 公尺（4.0 atm 總壓、P_N₂ = 3.12 atm → 2.02 mmol/L）的倍增差異，並釐清化學解離、溫度效應與生物組織灌流動力學邊界。"
+topicIds:
+  - "topic-thermodynamics-statmech"
+  - "topic-climate-earth"
+tags:
+  - "亨利定律"
+  - "氣體溶解度"
+  - "二氧化碳"
+  - "減壓病"
+  - "分壓"
+  - "物理化學"
+difficultyLevel: "intermediate"
+interactiveComponent: "HenrysLawSimulator"
+interactiveType: "henrys_law_solubility"
+estimatedReadTimeMinutes: 12
+leadParagraph: "一瓶未開封的碳酸飲料看起來清澈平靜、幾乎沒有半顆氣泡；但只要「啵」一聲轉開瓶蓋，整瓶液體立刻像沸騰般湧出大量細密氣泡。瓶蓋裡究竟藏了什麼開關，讓原本乖乖躲在水裡的二氧化碳突然集體逃逸？"
+quoteLead: "恆溫稀薄平衡下，液體能留住多少溶解氣體完全取決於上方氣體分壓 c = Hᶜᵖ P——分壓驟降會使溶液瞬間進入過飽和狀態，驅使氣體析出成泡。"
+authors:
+  - name: "MIRARI 物理化學與溶液熱力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-henry-1803"
+    citation: "Henry, W. (1803). \"Experiments on the Quantity of Gases Absorbed by Water, at Different Temperatures, and under Different Pressures.\" Philosophical Transactions of the Royal Society of London, 93, 29–42."
+    doi: "10.1098/rstl.1803.0004"
+  - id: "ref-sander-2023"
+    citation: "Sander, R. (2023). \"Compilation of Henry's law constants (version 5.0.0) for water as solvent.\" Atmospheric Chemistry and Physics, 23(19), 10901–12440."
+    doi: "10.5194/acp-23-10901-2023"
+---
+
+## 一、亨利定律：氣液相平衡的線性比例
+
+1803 年，英國化學家威廉·亨利（William Henry）在皇家學會《Philosophical Transactions》發表定量實驗：在**恆定溫度**下，當稀薄水溶液與上方氣體達成熱力學化學勢平衡時，溶於水中的氣體莫耳濃度 $c$ 與上方該氣體之**分壓 $P_{\text{gas}}$** 嚴格成正比：
+
+$$c = H^{cp} P_{\text{gas}}$$
+
+請檢驗因次：採用 Rolf Sander（2023）《Atmospheric Chemistry and Physics》國際標準彙編的濃度－分壓型亨利溶解度常數 $H^{cp}$，若單位為 $\text{mmol}\cdot\text{L}^{-1}\cdot\text{atm}^{-1}$ 並乘以分壓 $P_{\text{gas}}$（$\text{atm}$），即直接得到平衡溶解濃度 $c$（$\text{mmol/L}$）；國際標準制（SI）單位則為 $\text{mol}\cdot\text{m}^{-3}\cdot\text{Pa}^{-1}$（注意 $1\,\text{mol/m}^3 = 1\,\text{mmol/L}$，$1\,\text{atm} = 101{,}325\,\text{Pa}$）。
+
+不同氣體在 $25^\circ\text{C}$（$298.15\,\text{K}$）純水中的 $H^{cp}$ 相差懸殊（Sander, 2023）：
+- **二氧化碳（$\text{CO}_2$）**：$H^{cp} = 3.3 \times 10^{-4}\,\text{mol}/(\text{m}^3\cdot\text{Pa}) \approx \mathbf{33.44\,\text{mmol}/(\text{L}\cdot\text{atm})}$。
+  - 在 $P_{\text{CO}_2} = 1.0\,\text{atm}$ 下，平衡溶氣濃度 $c = \mathbf{33.4\,\text{mmol/L}}$；
+  - 在密封碳酸飲料常見頂空分壓 $P_{\text{CO}_2} = 3.0\,\text{atm}$ 下，平衡溶氣濃度高達 $\mathbf{100.3\,\text{mmol/L}}$。一開瓶頂空分壓驟降至大氣中極低的 $\text{CO}_2$ 分壓（約 $4 \times 10^{-4}\,\text{atm}$），溶液立刻高度過飽和而劇烈冒泡。
+- **氮氣（$\text{N}_2$）**：$H^{cp} = 6.4 \times 10^{-6}\,\text{mol}/(\text{m}^3\cdot\text{Pa}) \approx \mathbf{0.648\,\text{mmol}/(\text{L}\cdot\text{atm})}$，溶解度僅約 $\text{CO}_2$ 的五十分之一。
+  - 在海平面 $1.0\,\text{atm}$ 空氣下（$P_{\text{N}_2} = 0.78\,\text{atm}$），純水平衡溶氮濃度為 $\mathbf{0.51\,\text{mmol/L}}$；
+  - 在水深約 $30\,\text{m}$ 處（環境總壓約 $4.0\,\text{atm}$，壓縮空氣中 $P_{\text{N}_2} = 3.12\,\text{atm}$），平衡溶氮濃度升至四倍、達 $\mathbf{2.02\,\text{mmol/L}}$。
+
+## 二、從平衡溶解度到減壓病風險
+
+潛水員在水下高壓環境呼吸壓縮空氣時，較高的氮氣分壓會驅使更多氮氣溶入血液與體組織。若上浮速度過快，環境壓力驟降使組織內氮氣處於高度過飽和狀態，便可能在血管與關節組織中析出微氣泡，引發**減壓病（Decompression Sickness）**。因此潛水須依減壓表分段停留，讓多餘氮氣透過肺部緩慢排出，避免體內成核冒泡。
+
+## 三、動手驗證：氣體種類、分壓與平衡溶解濃度
+
+下方模擬器採用 Sander（2023）$25^\circ\text{C}$ 純水標準亨利常數（$\text{CO}_2$ $33.44$、$\text{O}_2$ $1.32$、$\text{N}_2$ $0.648\,\text{mmol}\cdot\text{L}^{-1}\cdot\text{atm}^{-1}$）即時計算平衡溶解濃度（預設 $\text{CO}_2$、分壓 $P = 3.0\,\text{atm}$）：
+
+1. **核對碳酸飲料預設**：在預設 $\text{CO}_2$、$P = 3.0\,\text{atm}$ 下，確認平衡溶解濃度為 `100.3 mmol/L`，為 `1.0 atm` 時（`33.4 mmol/L`）的三倍。
+2. **切換海面與深潛氮氣**：依序點擊「N₂ 海面空氣 (0.78 atm)」與「N₂ 水深 30 m (3.12 atm)」，確認純水平衡溶氮由 `0.51 mmol/L` 倍增四倍至 `2.02 mmol/L`。
+3. **對照線性斜率**：拖動分壓滑桿觀察 $c$ 對 $P$ 呈嚴格過原點直線，斜率即為該氣體在 $25^\circ\text{C}$ 之亨利常數 $H^{cp}$。
+
+<InteractiveExperiment id="HenrysLawSimulator" />
+
+## 四、亨利定律的適用邊界
+
+將 $c = H^{cp} P_{\text{gas}}$ 套用於真實系統時須留意三項邊界：
+- **化學反應與解離**：亨利定律僅描述**物理溶解態**的未反應氣體分子（如 $\text{CO}_2(\text{aq})$）；實際上溶於水的 $\text{CO}_2$ 還會部分水合並解離為 $\text{H}_2\text{CO}_3$、$\text{HCO}_3^-$ 與 $\text{CO}_3^{2-}$，因此鹼性溶液的「總無機碳」溶解量會遠高於純物理亨利預測。
+- **溫度與高壓非理想性**：多數氣體在水中溶解為放熱過程，溫度升高會使 $H^{cp}$ 顯著下降（熱汽水更容易跑氣）；極高壓（數十至數百大氣壓）下氣體偏離理想氣體，須以**逸度（Fugacity）**取代分壓。
+- **生物動力學差異**：真實潛水減壓模型除平衡溶解度外，還須計入不同人體組織（血液、肌肉、脂肪）的氮氣灌流速率與半飽和時間。

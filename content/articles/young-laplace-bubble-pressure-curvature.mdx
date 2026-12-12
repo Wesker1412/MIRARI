@@ -1,0 +1,83 @@
+---
+id: "art-young-laplace-bubble-pressure"
+slug: "young-laplace-bubble-pressure-curvature"
+version: 1
+publishedDate: "2026-12-12"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "capillary_interface_mechanics"
+format: "depth"
+formatBadgeText: "軟物質與介面物理"
+title: "把小肥皂泡和大肥皂泡接在一起，空氣竟然會從小泡流向大泡？楊－拉普拉斯壓力與曲率效應"
+subtitle: "從 Thomas Young（1805）與 de Gennes 等人（2004）毛細介面力學出發，推導肥皂泡 ΔP = 4γ/R 與小泡壓強反高於大泡的物理機制"
+summary: "如果用一根細吸管把一個半徑 1 公分的小肥皂泡和一個半徑 2 公分的大肥皂泡連通，直覺常猜大泡會把空氣灌進小泡、讓兩者變得一樣大；但理想恆定表面張力模型給出的預測卻完全相反——小泡反而會把空氣擠進大泡，自己越縮越小！關鍵在於楊－拉普拉斯方程（Young–Laplace Equation）：彎曲液膜的表面張力向內拉扯，曲率越大的小泡泡需要越高的內部超壓才能撐住。本文結合 Thomas Young（1805）原典與 Pierre-Gilles de Gennes 等人（2004）《Capillarity and Wetting Phenomena》，區分單介面液滴（ΔP = 2γ/R）與雙介面肥皂泡（ΔP = 4γ/R），以肥皂膜 γ = 0.025 N/m 精算 R = 0.5 cm（20.0 Pa）、1.0 cm（10.0 Pa）與 2.0 cm（5.0 Pa），並釐清表面活性劑馬朗戈尼梯度與肺泡表面張力素的真實邊界。"
+topicIds:
+  - "topic-thermodynamics-statmech"
+  - "topic-nonlinear-chaos"
+tags:
+  - "楊拉普拉斯方程"
+  - "表面張力"
+  - "肥皂泡"
+  - "毛細現象"
+  - "曲率壓力"
+  - "介面物理"
+difficultyLevel: "intermediate"
+interactiveComponent: "YoungLaplaceSimulator"
+interactiveType: "young_laplace_curvature"
+estimatedReadTimeMinutes: 12
+leadParagraph: "拿一根兩端各吹出大小不同肥皂泡的 T 形細管：左邊是半徑 1 公分的小泡，右邊是半徑 2 公分的大泡。當你打開中間的閥門讓兩顆泡泡彼此連通時，直覺會告訴你「大泡氣體多，應該會流向小泡讓兩邊一樣大」——但實際在恆定表面張力的理想模型裡，卻是小泡把氣體壓進大泡、大泡越來越大、小泡徹底縮扁！"
+quoteLead: "球形液膜的內部超壓與半徑成反比（ΔP = 4γ/R）：越小的肥皂泡曲率越尖銳、表面張力向內收縮的合力越強，因此內部氣壓反而比大泡更高。"
+authors:
+  - name: "MIRARI 軟物質與介面物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-young-1805"
+    citation: "Young, T. (1805). \"An Essay on the Cohesion of Fluids.\" Philosophical Transactions of the Royal Society of London, 95, 65–87."
+    doi: "10.1098/rstl.1805.0005"
+  - id: "ref-degennes-2004"
+    citation: "de Gennes, P.-G., Brochard-Wyart, F., & Quéré, D. (2004). Capillarity and Wetting Phenomena: Drops, Bubbles, Pearls, Waves. Springer."
+    doi: "10.1007/978-0-387-21656-0"
+---
+
+## 一、從表面能最小化推導楊－拉普拉斯方程
+
+液體分子在內部受四面八方鄰居均勻吸引，但在氣液介面上少了外側鄰居，因此每增加單位介面面積都須付出能量——這就是**表面張力（Surface Tension, $\gamma$）**（詳見 Young, 1805；de Gennes et al., 2004）。
+
+考慮一顆半徑為 $R$ 的球形液滴（或水中氣泡，僅有 **1 個**氣液介面）。若半徑微增 $\mathrm{d}R$，體積增加 $\mathrm{d}V = 4\pi R^2 \mathrm{d}R$，表面積增加 $\mathrm{d}A = 8\pi R \mathrm{d}R$。力學平衡要求內部超壓 $\Delta P = P_{\text{in}} - P_{\text{out}}$ 所作之膨脹功 $\Delta P\,\mathrm{d}V$ 等於表面能增量 $\gamma\,\mathrm{d}A$：
+
+$$\Delta P_{\text{單介面}} = \frac{2\gamma}{R}$$
+
+而飄浮在空氣中的**肥皂泡**是由極薄液膜圍成，同時擁有**內、外兩個氣液介面**，表面積增量加倍為 $2\mathrm{d}A$，因此肥皂泡的內部超壓（相對於外界大氣壓）為：
+
+$$\Delta P_{\text{肥皂泡}} = \frac{4\gamma}{R}$$
+
+請檢驗因次：表面張力 $\gamma$ 單位為 $\text{N/m} = \text{kg/s}^2$，除以半徑 $R$（$\text{m}$）得 $\text{N/m}^2 = \text{Pa}$，與壓差因次完全一致。
+
+以典型肥皂膜表面張力 $\gamma = 0.025\,\text{N/m}$（約純水 $0.072\,\text{N/m}$ 的三分之一）為例：
+- **$R = 0.5\,\text{cm}$（$0.005\,\text{m}$）**：$\Delta P = 4(0.025)/0.005 = \mathbf{20.0\,\text{Pa}}$；
+- **$R = 1.0\,\text{cm}$（$0.010\,\text{m}$）**：$\Delta P = \mathbf{10.0\,\text{Pa}}$；
+- **$R = 2.0\,\text{cm}$（$0.020\,\text{m}$）**：$\Delta P = \mathbf{5.0\,\text{Pa}}$。
+
+當 $R = 1.0\,\text{cm}$ 的小泡（超壓 $10.0\,\text{Pa}$）與 $R = 2.0\,\text{cm}$ 的大泡（超壓 $5.0\,\text{Pa}$）連通時，氣體必然順著壓差從高壓的小泡流向低壓的大泡！
+
+## 二、為何人類肺泡不會全部塌陷成一顆大氣球？
+
+這套公式在生物物理上有極著名的應用：人類肺臟由數億個微米級肺泡並聯組成。若肺泡內壁液膜的表面張力 $\gamma$ 為定值，小肺泡的拉普拉斯壓力就會高於大肺泡，導致小肺泡把空氣排進大肺泡而發生塌陷（肺不張）。
+
+演化給出的精妙解方是**肺泡表面張力素（Pulmonary Surfactant）**：當肺泡呼氣縮小時，表面張力素分子在液面被擠得更密，使有效表面張力 $\gamma(R)$ 隨半徑縮小而大幅下降，進而抵銷 $1/R$ 的壓力上升趨勢，穩定大小肺泡共存。
+
+## 三、動手驗證：肥皂泡半徑、表面張力與超壓 $1/R$ 曲線
+
+下方模擬器以精確肥皂泡楊－拉普拉斯公式 $\Delta P = 4\gamma / R$ 繪製超壓隨半徑變化之反比曲線（預設肥皂膜 $\gamma = 0.025\,\text{N/m}$、半徑 $R = 1.0\,\text{cm}$，對照固定 $R_{\text{ref}} = 2.0\,\text{cm}$ 大泡）：
+
+1. **核對預設基準**：在預設 $R = 1.0\,\text{cm}$、$\gamma = 0.025\,\text{N/m}$ 下，確認內部超壓 $\Delta P = 10.0\,\text{Pa}$，高於 $2.0\,\text{cm}$ 大泡的 `5.0 Pa`，連通時氣流方向指向大泡。
+2. **測試極小泡泡**：點擊「小泡 (R = 0.5 cm)」，觀察超壓倍增至 `20.0 Pa`（為 $2.0\,\text{cm}$ 大泡的四倍）。
+3. **驗證等大平衡**：點擊「等大基準 (R = 2.0 cm)」，確認超壓降至 `5.0 Pa`，兩泡壓差歸零。
+
+<InteractiveExperiment id="YoungLaplaceSimulator" />
+
+## 四、理想恆定 $\gamma$ 模型的適用邊界
+
+套用 $\Delta P = 4\gamma / R$ 時須留意兩項現實邊界：
+- **表面活性劑濃度梯度（馬朗戈尼效應）**：真實肥皂泡收縮或拉伸時，介面活性劑密度會改變局部 $\gamma$，產生抵抗變形的表面彈性（吉布斯彈性），並非嚴格常數 $\gamma$。
+- **重力變形與毛細長度**：當液滴或泡泡尺寸遠大於毛細長度 $\ell_c = \sqrt{\gamma / (\rho g)}$（純水約 $2.7\,\text{mm}$）時，重力會使其偏離完美球形，須改用一般雙主曲率形式 $\Delta P = \gamma(1/R_1 + 1/R_2)$。

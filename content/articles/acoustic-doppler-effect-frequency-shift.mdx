@@ -1,0 +1,76 @@
+---
+id: "art-acoustic-doppler-shift"
+slug: "acoustic-doppler-effect-frequency-shift"
+version: 1
+publishedDate: "2026-12-12"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "wave_kinematics_analysis"
+format: "depth"
+formatBadgeText: "波動物理與聲學"
+title: "救護車呼嘯而過時警笛為何突然變低沉？聲波都卜勒效應與介質參考系"
+subtitle: "從 Eden（1992）歷史考證與 Nolte（2020）波動物理回顧出發，精算次音速移動聲源 f_obs = f₀ · c_s/(c_s ∓ v_s) 的不對稱頻移"
+summary: "站在馬路邊聽見救護車鳴笛駛近再遠離時，警笛音高總會在擦身而過的瞬間明顯「掉一階」。這項 1842 年由奧地利物理學家 Christian Doppler 提出的波動現象——都卜勒效應（Doppler Effect）——源於聲源運動壓縮了前方波前波長、同時拉長了後方波長。本文結合 Alec Eden（1992）《The Search for Christian Doppler》與 David D. Nolte（2020）《Physics Today》回顧，以 20°C 乾燥空氣聲速 c_s = 343.0 m/s、基準警笛頻率 f₀ = 500.0 Hz 為例，精算車速 v_s = 30.0 m/s（108 km/h）時接近頻率 547.9 Hz、遠離頻率 459.8 Hz，以及 v_s = 100.0 m/s 時 705.8 Hz vs 387.1 Hz 的顯著不對稱性，並釐清聲波介質參考系與狹義相對論光波都卜勒效應的本質差異。"
+topicIds:
+  - "topic-optics-photonics"
+  - "topic-nonlinear-chaos"
+tags:
+  - "都卜勒效應"
+  - "聲波頻移"
+  - "波前壓縮"
+  - "聲學"
+  - "馬赫錐"
+  - "波動物理"
+difficultyLevel: "intermediate"
+interactiveComponent: "AcousticDopplerSimulator"
+interactiveType: "acoustic_doppler_shift"
+estimatedReadTimeMinutes: 12
+leadParagraph: "站在路邊等紅綠燈時，一輛鳴著警笛的救護車從遠處疾駛而來：在它衝到你面前之前，警笛聽起來尖銳高亢；就在與你擦身而過的短短一秒內，音調竟突然往下掉了一大截！車上的警笛喇叭明明一直發出同一個固定頻率，究竟是誰把聲音變低了？"
+quoteLead: "移動中的聲源會在發射下一個波峰前自己向前推進一段距離，使前方波長被壓縮、後方波長被拉長——觀察者每秒收到的波峰數因而改變。"
+authors:
+  - name: "MIRARI 波動物理與聲學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-eden-1992"
+    citation: "Eden, A. (1992). The Search for Christian Doppler. Springer-Verlag Wien."
+    doi: "10.1007/978-3-7091-6900-1"
+  - id: "ref-nolte-2020"
+    citation: "Nolte, D. D. (2020). \"The fall and rise of the Doppler effect.\" Physics Today, 73(3), 30–35."
+    doi: "10.1063/PT.3.4429"
+---
+
+## 一、波前壓縮與次音速移動聲源公式
+
+聲波是在空氣介質中以固定相速度 $c_s$（$20^\circ\text{C}$ 乾燥空氣中約 $343.0\,\text{m/s}$）傳播的力學縱波。設靜止於空氣中的觀察者聆聽一具以次音速 $v_s$（$0 \le v_s < c_s$）沿連線方向直線運動的聲源，其固有發射頻率為 $f_0$（週期 $T_0 = 1/f_0$）。
+
+在一個週期 $T_0$ 內，剛發出的波前已前進 $c_s T_0$，但聲源本身也沿運動方向移動了 $v_s T_0$（詳見 Eden, 1992；Nolte, 2020）。因此，聲源正前方的相鄰波峰間距（表觀波長）被壓縮為 $\lambda_+ = (c_s - v_s)T_0$，而正後方則被拉長為 $\lambda_- = (c_s + v_s)T_0$。由 $f_{\text{obs}} = c_s / \lambda_{\text{obs}}$ 即得**靜止觀察者、移動聲源之古典聲波都卜勒公式**：
+
+$$f_{\text{obs}} = f_0 \frac{c_s}{c_s \mp v_s}$$
+
+其中「$-$」號對應聲源**接近**觀察者，「$+$」號對應聲源**遠離**觀察者。請檢驗因次：分子 $c_s$ 與分母 $c_s \mp v_s$ 同具速度因次 $[\text{m/s}]$，比值無因次，故 $f_{\text{obs}}$ 與 $f_0$ 同為頻率 $[\text{Hz}]$。
+
+以 $c_s = 343.0\,\text{m/s}$、$f_0 = 500.0\,\text{Hz}$ 為例：
+- **$v_s = 0.0\,\text{m/s}$（靜止）**：$f_+ = f_- = \mathbf{500.0\,\text{Hz}}$；
+- **$v_s = 30.0\,\text{m/s}$（$108\,\text{km/h}$）**：接近時 $f_+ = 500 \times 343/313 \approx \mathbf{547.9\,\text{Hz}}$（升高 $47.9\,\text{Hz}$），遠離時 $f_- = 500 \times 343/373 \approx \mathbf{459.8\,\text{Hz}}$（降低 $40.2\,\text{Hz}$），前後頻率比約 $1.192$（接近音樂上約三個半音的落差）；
+- **$v_s = 100.0\,\text{m/s}$（$360\,\text{km/h}$）**：接近時飆升至 $\mathbf{705.8\,\text{Hz}}$（$+205.8\,\text{Hz}$），遠離時僅降至 $\mathbf{387.1\,\text{Hz}}$（$-112.9\,\text{Hz}$），呈現顯著的**升幅大於降幅不對稱性**。
+
+## 二、為何「聲源動」與「觀察者動」在聲學中不等價？
+
+這點常令初學者驚訝：在古典聲波中，聲速 $c_s$ 是相對於**空氣介質**定義的。若改為聲源靜止、觀察者以速度 $v_o$ 迎面跑向聲源，空氣中的波長並未被壓縮，觀察者只是更快撞上波峰，公式變為 $f_{\text{obs}} = f_0 (c_s + v_o)/c_s$。當 $v = 100\,\text{m/s}$ 時，觀察者移動得 $645.8\,\text{Hz}$，與聲源移動的 $705.8\,\text{Hz}$ 並不相同！唯有在真空中不依賴介質的**電磁波（相對論都卜勒效應）**，頻移才只取決於兩者的相對速度。
+
+## 三、動手驗證：聲源速度與接近／遠離不對稱頻移
+
+下方模擬器以精確次音速移動聲源公式 $f_{\text{obs}} = f_0 \cdot c_s / (c_s \mp v_s)$（固定 $20^\circ\text{C}$ 乾燥空氣聲速 $c_s = 343.0\,\text{m/s}$、固有頻率 $f_0 = 500.0\,\text{Hz}$，預設聲源速度 $v_s = 30.0\,\text{m/s}$）繪製接近與遠離頻率曲線：
+
+1. **核對救護車基準**：在預設 $v_s = 30.0\,\text{m/s}$ 下，確認接近頻率為 `547.9 Hz`、遠離頻率為 `459.8 Hz`。
+2. **驗證靜止無頻移**：點擊「靜止聲源 (0 m/s)」，確認接近與遠離頻率皆回到 `500.0 Hz`。
+3. **觀察高速不對稱性**：點擊「高速飛行器 (100 m/s)」，確認接近頻率飆升至 `705.8 Hz`、遠離頻率降至 `387.1 Hz`，升幅明顯大於降幅。
+
+<InteractiveExperiment id="AcousticDopplerSimulator" />
+
+## 四、古典一維次音速模型的適用邊界
+
+套用 $f_{\text{obs}} = f_0 c_s / (c_s \mp v_s)$ 時須留意三項物理邊界：
+- **音障與馬赫錐（$v_s \ge c_s$）**：當聲源速度逼近聲速 $c_s$ 時，分母 $c_s - v_s \to 0$，一維次音速公式發散；超音速運動時波前在聲源後方疊加成圓錐狀衝擊波（馬赫錐），不再適用此線性頻移公式。
+- **非正面擦身（視線夾角 $\theta$）**：當救護車與觀察者有橫向距離時，實際徑向速度分量為 $v_s \cos\theta$，因此擦身瞬間音調是平滑連續滑落，而非數學上的瞬間階躍。
+- **風速與大氣溫度梯度**：強風會平移空氣介質參考系，而溫度變化會改寫當地聲速 $c_s \propto \sqrt{T}$。
