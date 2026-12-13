@@ -1,0 +1,78 @@
+---
+id: "art-rc-circuit-time-constant"
+slug: "rc-circuit-time-constant-exponential"
+version: 1
+publishedDate: "2026-12-13"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "exponential_relaxation_circuit"
+format: "depth"
+formatBadgeText: "電磁學與電路物理"
+title: "為何電容充電永遠差一點才滿，而 τ = RC 決定了 63.2% 的關鍵門檻？RC 電路指數充放電"
+subtitle: "從 Purcell & Morin（2013）電路微分方程與 Hodgkin & Rushton（1946）神經膜時間常數出發，精算 1τ 至 5τ 之充放電規律"
+summary: "相機閃光燈電容蓄能與神經元細胞膜對突觸電流的被動積分，都遵循一階指數弛豫規律——RC 電路充放電方程（常被拿來直觀類比手機充電尾段變慢，但實際鋰電池充電受恆流／恆壓 CC/CV 主動控制，並不等同理想 RC 指數曲線）。在理想串聯 RC 電路中，電容兩端電壓越接近電源電壓 V_s，電阻兩端剩餘壓差越小、充電電流就越小，導致充電曲線呈指數漸近 V_C(t) = V_s(1 − e^(−t/τ))，其特徵時間尺度由時間常數 τ = RC 唯一決定。本文結合 Purcell & Morin《Electricity and Magnetism》與 Hodgkin & Rushton（1946）神經纖維膜電常數經典論文，精算 1τ（充電 63.2% / 放電 36.8%）、2τ（86.5% / 13.5%）、3τ（95.0% / 5.0%）與 5τ（99.3% / 0.7%），並界定集總線性理想元件與高頻寄生電感／漏電流的適用邊界。"
+topicIds:
+  - "topic-nonlinear-chaos"
+  - "topic-neuro-cognition"
+tags:
+  - "RC電路"
+  - "時間常數"
+  - "電容充放電"
+  - "指數弛豫"
+  - "神經膜時間常數"
+  - "電磁學"
+difficultyLevel: "intermediate"
+interactiveComponent: "RcCircuitSimulator"
+interactiveType: "rc_exponential_relaxation"
+estimatedReadTimeMinutes: 12
+leadParagraph: "接上直流電源替一顆空電容充電時，第一個時間常數 τ 就一口氣充進了 63.2% 的電壓；但接下來同樣長度的第二個 τ 只多充了 23.3%，第三個 τ 更只剩 8.5%。為什麼電容充得越滿、進度就越慢，而且只要記住一個神奇數字 τ = RC，就能預測任何電阻與電容組合的充放電節奏？"
+quoteLead: "電容電壓每上升一點，推著電荷流進電容的剩餘壓差就少一點——變化速率永遠正比於「距離終點還差多少」，這正是自然界指數弛豫的普遍數學特徵。"
+authors:
+  - name: "MIRARI 電磁學與電路物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-morin-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+  - id: "ref-hodgkin-rushton-1946"
+    citation: "Hodgkin, A. L., & Rushton, W. A. H. (1946). \"The electrical constants of a crustacean nerve fibre.\" Proceedings of the Royal Society of London B, 133(873), 444–479."
+    doi: "10.1098/rspb.1946.0024"
+---
+
+## 一、基爾霍夫迴路方程與時間常數 $\tau = RC$
+
+考慮一組由理想直流電源 $V_s$、線性電阻 $R$ 與初始未帶電電容 $C$（$V_C(0) = 0$）串聯而成的封閉迴路（詳見 Purcell & Morin, 2013）。由基爾霍夫電壓定律 $V_s = I(t) R + V_C(t)$ 與電容定義 $I(t) = C \frac{\mathrm{d}V_C}{\mathrm{d}t}$，得一階線性常微分方程：
+
+$$R C \frac{\mathrm{d}V_C}{\mathrm{d}t} + V_C(t) = V_s$$
+
+定義特徵**時間常數 $\tau = R C$**，直接積分即得**理想 RC 充電曲線**與**從初始電壓 $V_0$ 開始的放電曲線**：
+
+$$V_{\text{充}}(t) = V_s \left(1 - e^{-t/\tau}\right), \qquad V_{\text{放}}(t) = V_0 e^{-t/\tau}$$
+
+請檢驗因次：電阻 $R = V/I$ 單位為 $\Omega = \text{V}\cdot\text{s/C}$，電容 $C = Q/V$ 單位為 $\text{F} = \text{C/V}$，兩者相乘 $\tau = RC$ 的單位精確為 $(\text{V}\cdot\text{s/C})(\text{C/V}) = \text{s}$（時間因次），故指數內 $-t/\tau$ 無因次。
+
+以標準無因次時間 $t/\tau$（例如 $R = 10\,\text{k}\Omega$、$C = 100\,\mu\text{F} \implies \tau = 1.00\,\text{s}$）對照四個工程關鍵里程碑：
+- **$t = 1\tau$**：充電達 $1 - e^{-1} \approx \mathbf{63.2\%}$，放電剩 $e^{-1} \approx \mathbf{36.8\%}$；
+- **$t = 2\tau$**：充電達 $\mathbf{86.5\%}$，放電剩 $\mathbf{13.5\%}$；
+- **$t = 3\tau$**：充電達 $\mathbf{95.0\%}$，放電剩 $\mathbf{5.0\%}$；
+- **$t = 5\tau$**：充電達 $\mathbf{99.3\%}$，放電剩 $\mathbf{0.7\%}$（工程上常視為實務穩態）。
+
+## 二、從電子濾波器到神經元細胞膜時間常數 $\tau_m$
+
+這套數學模型遠不只出現在電路板上。1946 年，Alan L. Hodgkin 與 W. A. H. Rushton 在《Proceedings of the Royal Society B》發表經典神經生物物理論文，將甲殼類神經纖維的雙層脂質細胞膜建模為並聯的膜電阻 $R_m$ 與膜電容 $C_m$，定義出**神經膜時間常數 $\tau_m = R_m C_m$**（典型值約數毫秒至數十毫秒）。$\tau_m$ 決定了神經元如何對前後抵達的突觸輸入訊號進行「時間總和（Temporal Summation）」——$\tau_m$ 越長，細胞膜電壓衰減越慢，越容易整合時間上分散的微弱訊號。
+
+## 三、動手驗證：調整電阻 $R$、電容 $C$ 與時間倍率 $t/\tau$
+
+下方模擬器以精確理想 RC 充放電公式同步繪製 $0$ 至 $5\tau$ 的充電與放電曲線（預設電源 $V_s = 10.0\,\text{V}$、$R = 10\,\text{k}\Omega$、$C = 100\,\mu\text{F} \implies \tau = 1.00\,\text{s}$、觀測時間 $t = 1.0\tau$）：
+
+1. **核對 $1\tau$ 門檻**：在預設 $t = 1.0\tau$ 下，確認充電比例為 `63.2%`（`6.32 V`）、放電剩餘 `36.8%`（`3.68 V`）。
+2. **驗證 $3\tau$ 與 $5\tau$ 穩態**：依序點擊「t = 3τ (95.0%)」與「t = 5τ (99.3%)」，確認充電電壓分別升至 `9.50 V` 與 `9.93 V`，放電電壓降至 `0.50 V` 與 `0.07 V`。
+3. **驗證 $\tau = RC$ 縮放**：調高電阻 $R$ 或電容 $C$，觀察時間常數 $\tau$ 線性增大，達到相同充電百分比所需的實際秒數等比例拉長。
+
+<InteractiveExperiment id="RcCircuitSimulator" />
+
+## 四、理想集總 RC 模型的適用邊界
+
+在實際電路與生物膜應用中須留意兩項邊界：
+- **寄生電感與等效串聯電阻（ESR）**：真實電容存在內部 ESR 與導線寄生電感，在極高頻率（MHz 以上）或極快脈衝切換時，電路會轉為二階 RLC 響應而出現振鈴過衝。
+- **神經元主動離子通道**：Hodgkin–Rushton 被動 RC 膜模型僅適用於閾下微弱電位變化；一旦膜電位跨過閾值觸發電壓門控鈉鉀通道，細胞膜電導呈強烈非線性，須改用 Hodgkin–Huxley 方程描述動作電位。

@@ -1,0 +1,33 @@
+{
+  "articleId": "art-malus-three-polarizer",
+  "slug": "malus-law-three-polarizer-optics",
+  "title": "把兩片全黑的正交偏振片中間再多插一片濾光片，光竟然變亮了？馬呂斯定律與三層偏振片奇蹟",
+  "knowledgePoints": [
+    {
+      "id": "kp-malus-three-polarizers",
+      "label": "馬呂斯定律與三層偏振片 25% 最大透射",
+      "suggestedQuestion": "為什麼在兩片全黑的正交偏振片中間插入 45° 偏振片，光反而能穿過去？",
+      "keywords": [
+        "馬呂斯定律",
+        "三層偏振片",
+        "向量投影",
+        "偏振光學"
+      ],
+      "plainExplanation": "理想偏振片對電場執行向量投影，光強滿足 I = I₁ cos²θ。在 0° 與 90° 之間插入角度 α 的偏振片得 I₃/I₁ = (1/4)sin²(2α)，α = 45° 時達第一片後 I₁ 的 25.00%（即入射非偏振光 I₀ 的 12.50%）。",
+      "anchorSentenceId": "sent-8e69d271"
+    },
+    {
+      "id": "kp-polarizer-real-limits",
+      "label": "商用偏振膜吸收損耗與有限消光比",
+      "suggestedQuestion": "真實太陽眼鏡偏振片做三片實驗時，透射率會精準等於理想值嗎？",
+      "keywords": [
+        "二向色偏振膜",
+        "消光比",
+        "介面反射",
+        "液晶顯示器"
+      ],
+      "plainExplanation": "商用二向色偏振膜存在平行方向吸收與表面反射損耗（單片對非偏振光約透射 35–42% 而非 50%），且正交時具有限消光比，實測峰值會顯著低於理想理論值。",
+      "anchorSentenceId": "sent-8caaf366"
+    }
+  ]
+}

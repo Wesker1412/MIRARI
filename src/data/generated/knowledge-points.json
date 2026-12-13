@@ -4877,6 +4877,39 @@
     ]
   },
   {
+    "articleId": "art-malus-three-polarizer",
+    "slug": "malus-law-three-polarizer-optics",
+    "title": "把兩片全黑的正交偏振片中間再多插一片濾光片，光竟然變亮了？馬呂斯定律與三層偏振片奇蹟",
+    "knowledgePoints": [
+      {
+        "id": "kp-malus-three-polarizers",
+        "label": "馬呂斯定律與三層偏振片 25% 最大透射",
+        "suggestedQuestion": "為什麼在兩片全黑的正交偏振片中間插入 45° 偏振片，光反而能穿過去？",
+        "keywords": [
+          "馬呂斯定律",
+          "三層偏振片",
+          "向量投影",
+          "偏振光學"
+        ],
+        "plainExplanation": "理想偏振片對電場執行向量投影，光強滿足 I = I₁ cos²θ。在 0° 與 90° 之間插入角度 α 的偏振片得 I₃/I₁ = (1/4)sin²(2α)，α = 45° 時達第一片後 I₁ 的 25.00%（即入射非偏振光 I₀ 的 12.50%）。",
+        "anchorSentenceId": "sent-8e69d271"
+      },
+      {
+        "id": "kp-polarizer-real-limits",
+        "label": "商用偏振膜吸收損耗與有限消光比",
+        "suggestedQuestion": "真實太陽眼鏡偏振片做三片實驗時，透射率會精準等於理想值嗎？",
+        "keywords": [
+          "二向色偏振膜",
+          "消光比",
+          "介面反射",
+          "液晶顯示器"
+        ],
+        "plainExplanation": "商用二向色偏振膜存在平行方向吸收與表面反射損耗（單片對非偏振光約透射 35–42% 而非 50%），且正交時具有限消光比，實測峰值會顯著低於理想理論值。",
+        "anchorSentenceId": "sent-8caaf366"
+      }
+    ]
+  },
+  {
     "articleId": "art-marangoni-tears-of-wine",
     "slug": "marangoni-convection-tears-of-wine",
     "title": "吉布斯－馬朗戈尼效應與「酒淚」：為何高腳杯裡的葡萄酒會違背重力自己往上爬？",
@@ -6504,6 +6537,39 @@
     ]
   },
   {
+    "articleId": "art-rc-circuit-time-constant",
+    "slug": "rc-circuit-time-constant-exponential",
+    "title": "為何電容充電永遠差一點才滿，而 τ = RC 決定了 63.2% 的關鍵門檻？RC 電路指數充放電",
+    "knowledgePoints": [
+      {
+        "id": "kp-rc-tau-milestones",
+        "label": "時間常數 τ = RC 與 1τ–5τ 充放電規律",
+        "suggestedQuestion": "RC 電路的時間常數 τ 代表什麼？充電 1τ、3τ、5τ 各達多少百分比？",
+        "keywords": [
+          "RC電路",
+          "時間常數",
+          "指數弛豫",
+          "電容充放電"
+        ],
+        "plainExplanation": "理想串聯 RC 電路滿足 V_充 = V_s(1 - e^(-t/τ)) 與 V_放 = V_0 e^(-t/τ)，其中 τ = RC 具秒數因次。1τ 充電達 63.2%（放電剩 36.8%），3τ 達 95.0%，5τ 達 99.3%。",
+        "anchorSentenceId": "sent-073a58c4"
+      },
+      {
+        "id": "kp-membrane-time-constant",
+        "label": "神經膜時間常數 τ_m 與主動通道邊界",
+        "suggestedQuestion": "RC 電路模型如何應用在神經元細胞膜？什麼時候會失效？",
+        "keywords": [
+          "神經膜時間常數",
+          "時間總和",
+          "寄生電感",
+          "動作電位"
+        ],
+        "plainExplanation": "Hodgkin & Rushton（1946）以並聯 RC 模型定義神經膜時間常數 τ_m = R_m C_m，決定閾下突觸輸入的時間總和；但跨越閾值觸發電壓門控離子通道時須改用非線性模型。",
+        "anchorSentenceId": "sent-a9d0c93e"
+      }
+    ]
+  },
+  {
     "articleId": "art-rfdiffusion-protein-design",
     "slug": "rfdiffusion-de-novo-protein-design",
     "title": "RFdiffusion 蛋白質從頭設計：從自然界億年演化的抽樣中解放結構空間",
@@ -7144,6 +7210,39 @@
         ],
         "plainExplanation": "傳統馮紐曼架構運算核心與記憶體物理分離，數據搬移消耗超過 80% 電能。類腦晶片（如天機晶片與 Loihi）將神經突觸權重直接內嵌在分佈式神經核心內部，實現存算一體，核心間僅以非同步微包路由傳遞脈衝事件，從根本上瓦解了長期困擾計算機科學的記憶體牆。",
         "anchorSentenceId": "sent-bf38ebca"
+      }
+    ]
+  },
+  {
+    "articleId": "art-stefan-boltzmann-planetary-temp",
+    "slug": "stefan-boltzmann-planetary-equilibrium-temperature",
+    "title": "地球的有效輻射溫度為何只有 −18.6°C？史蒂芬－波茲曼定律與行星能量平衡",
+    "knowledgePoints": [
+      {
+        "id": "kp-planetary-teq",
+        "label": "行星有效輻射溫度 T_eq 與地球／火星／金星對照",
+        "suggestedQuestion": "如何用史蒂芬－波茲曼定律算出地球的有效輻射溫度？為何金星 T_eq 比地球低？",
+        "keywords": [
+          "史蒂芬波茲曼定律",
+          "行星平衡溫度",
+          "邦德反照率",
+          "太陽常數"
+        ],
+        "plainExplanation": "由能量平衡得 T_eq = [S₀(1 - A)/(4σ)]^(1/4)。地球 (1361 W/m², A=0.30) 得 254.6 K (−18.6°C)，火星 (589, 0.25) 得 210.1 K，金星因高雲層反照率 (0.76) 僅 229.0 K。",
+        "anchorSentenceId": "sent-ff4fc279"
+      },
+      {
+        "id": "kp-greenhouse-gap",
+        "label": "大氣溫室效應落差與潮汐鎖定邊界",
+        "suggestedQuestion": "為什麼地球與金星的實測地表溫度遠高於輻射平衡溫度 T_eq？",
+        "keywords": [
+          "溫室效應",
+          "有效發射溫度",
+          "潮汐鎖定",
+          "內部熱源"
+        ],
+        "plainExplanation": "T_eq 採含雲層貢獻之現今邦德反照率，代表太空觀測之有效發射溫度（非移除大氣的反事實預測，與實測地表溫差亦不宜直接等同精確溫室增溫）；幾何 1/4 源自球面平均，均溫近似才依賴熱再分配。",
+        "anchorSentenceId": "sent-83d8e573"
       }
     ]
   },

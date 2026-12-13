@@ -126,6 +126,9 @@ import { ComptonScatteringSimulator } from '../article/ComptonScatteringSimulato
 import { YoungLaplaceSimulator } from '../article/YoungLaplaceSimulator';
 import { HenrysLawSimulator } from '../article/HenrysLawSimulator';
 import { AcousticDopplerSimulator } from '../article/AcousticDopplerSimulator';
+import { MalusPolarizerSimulator } from '../article/MalusPolarizerSimulator';
+import { RcCircuitSimulator } from '../article/RcCircuitSimulator';
+import { PlanetaryTempSimulator } from '../article/PlanetaryTempSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1563,6 +1566,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['都卜勒效應', '波前壓縮', '介質參考系', '次音速頻移'],
     component: AcousticDopplerSimulator,
+  },
+  MalusPolarizerSimulator: {
+    id: 'MalusPolarizerSimulator',
+    nameZh: '馬呂斯定律與三片理想偏振片透射模擬器',
+    descriptionZh: '於 P1 = 0°、P3 = 90° 正交偏振片間插入角度 α 之 P2，即時繪製 I₃/I₁ = (1/4)sin²(2α) 曲線並驗證 45° 最大透射（I₁ 之 25.00%，即非偏振 I₀ 之 12.50%）。',
+    parameters: [],
+    keyConcepts: ['馬呂斯定律', '三層偏振片', '電場投影', '偏振光學'],
+    component: MalusPolarizerSimulator,
+  },
+  RcCircuitSimulator: {
+    id: 'RcCircuitSimulator',
+    nameZh: '理想串聯 RC 電路充放電模擬器',
+    descriptionZh: '即時繪製 0–5τ 充放電曲線 V_充 = V_s(1 − e^(-t/τ)) 與 V_放 = V_0 e^(-t/τ)，驗證 1τ 達 63.2% 與 5τ 達 99.3% 之時間常數規律。',
+    parameters: [],
+    keyConcepts: ['RC 電路', '時間常數 τ', '指數弛豫', '神經膜時間常數'],
+    component: RcCircuitSimulator,
+  },
+  PlanetaryTempSimulator: {
+    id: 'PlanetaryTempSimulator',
+    nameZh: '史蒂芬－波茲曼行星有效輻射溫度模擬器',
+    descriptionZh: '以 T_eq = [S₀(1 − A)/(4σ)]^(1/4) 與現今邦德反照率計算有效輻射溫度，對照地球（254.6 K）、火星（210.1 K）與金星（229.0 K）。',
+    parameters: [],
+    keyConcepts: ['史蒂芬－波茲曼定律', '有效輻射溫度', '邦德反照率', '溫室效應'],
+    component: PlanetaryTempSimulator,
   },
 };
 

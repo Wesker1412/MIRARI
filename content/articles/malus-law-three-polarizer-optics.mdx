@@ -1,0 +1,83 @@
+---
+id: "art-malus-three-polarizer"
+slug: "malus-law-three-polarizer-optics"
+version: 1
+publishedDate: "2026-12-13"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "polarization_projection_paradox"
+format: "depth"
+formatBadgeText: "波動光學與偏振物理"
+title: "把兩片全黑的正交偏振片中間再多插一片濾光片，光竟然變亮了？馬呂斯定律與三層偏振片奇蹟"
+subtitle: "從 Born & Wolf（1999）電磁波投影與 Collett（2005）偏振光學出發，精算 I = I₁ cos²θ 與三片偏振片 45° 最大透射（為第一片後 I₁ 之 25%、入射非偏振 I₀ 之 12.5%）"
+summary: "如果把兩片理想線性偏振片以互相垂直（90°）的方向疊在一起，光線會完全被擋住、呈現一片漆黑；直覺上，再多塞一片濾光片只會擋掉更多光吧？然而只要把第三片理想偏振片以 45° 夾角插進兩片正交偏振片中間，原本全黑的畫面竟然會立刻透出 25.0% 的線偏振光強（相當於初始非偏振光的 12.5%）！這項經典光學演示源於馬呂斯定律（Malus's Law）I = I₁ cos²θ：偏振片不只是被動「篩子」，而是將電場振幅向量投影到新偏振軸上。本文結合 Born & Wolf《Principles of Optics》與 Collett《Field Guide to Polarization》，推導三片理想偏振片透射公式 I₃/I₁ = (1/4)sin²(2α)，精算 0°（0.00%）、30°（18.75%）、45°（25.00%）與 90°（0.00%），並釐清真實二向色偏振膜吸收損耗與有限消光比之邊界。"
+topicIds:
+  - "topic-optics-photonics"
+  - "topic-quantum-matter"
+tags:
+  - "馬呂斯定律"
+  - "偏振片"
+  - "三層偏振片"
+  - "波動光學"
+  - "向量投影"
+  - "液晶顯示器"
+difficultyLevel: "intermediate"
+interactiveComponent: "MalusPolarizerSimulator"
+interactiveType: "malus_polarization_optics"
+estimatedReadTimeMinutes: 12
+leadParagraph: "拿兩片太陽眼鏡的偏振鏡片，把其中一片轉 90 度疊在另一片前面，視野立刻變得一片漆黑——兩道互相垂直的閘門把光擋得死死的。現在，如果把第三片一模一樣的偏振片以 45 度角塞進這兩片「全黑」的鏡片中間，你猜會更黑還是變亮？答案徹底違反日常直覺：多加一層阻擋，光竟然反而穿過去了！"
+quoteLead: "理想偏振片不是只會扣掉光強的單純濾網，而是對電場向量執行正交投影——中間 45° 偏振片把原本垂直於終端軸的電場重新投影出非零分量，打開了原本封死的通道。"
+authors:
+  - name: "MIRARI 波動光學與偏振物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-born-wolf-1999"
+    citation: "Born, M., & Wolf, E. (1999). Principles of Optics: Electromagnetic Theory of Propagation, Interference and Diffraction of Light (7th expanded ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139644181"
+  - id: "ref-collett-2005"
+    citation: "Collett, E. (2005). Field Guide to Polarization. SPIE Press."
+    doi: "10.1117/3.626141"
+---
+
+## 一、電場投影與馬呂斯定律 $I = I_1 \cos^2\theta$
+
+光是橫向電磁波，其電場向量 $\mathbf{E}$ 垂直於傳播方向。當一束強度為 $I_1$、已沿 $0^\circ$ 方向線性偏振的光波射向另一片穿透軸夾角為 $\theta$ 的**理想無損耗線性偏振片**時，只有平行於穿透軸的電場分量 $E_\parallel = E_1 \cos\theta$ 能通過（詳見 Born & Wolf, 1999；Collett, 2005）。
+
+由於光強正比於電場振幅的平方（$I \propto |\mathbf{E}|^2$），穿透後的光強即滿足 1809 年法國物理學家馬呂斯發現的**馬呂斯定律（Malus's Law）**：
+
+$$I = I_1 \cos^2\theta$$
+
+請檢驗因次：$\cos^2\theta$ 為無因次純數，等式兩側光強 $I$ 與 $I_1$ 皆具輻照度因次 $[\text{W/m}^2]$。若入射光原本為非偏振自然光（強度 $I_0$），通過第一片理想偏振片後因各方向平均 $\langle \cos^2\phi \rangle = 1/2$，強度變為 $I_1 = \frac{1}{2}I_0$。
+
+## 二、三片偏振片奇蹟：多加一片反而透光
+
+當第一片（P1，$0^\circ$）與第三片（P3，$90^\circ$）正交放置時，$\cos^2(90^\circ) = 0$，穿透光強嚴格歸零。但若在兩者之間插入第二片理想偏振片（P2，穿透軸夾角 $\alpha$），光線須依序經過兩次向量投影：
+1. 通過 P2（夾角 $\alpha$）：強度變為 $I_2 = I_1 \cos^2\alpha$，且偏振方向轉為 $\alpha$；
+2. 通過 P3（與 P2 夾角 $90^\circ - \alpha$）：強度變為 $I_3 = I_2 \cos^2(90^\circ - \alpha) = I_2 \sin^2\alpha$。
+
+合併兩步即得三片理想偏振片相對 $I_1$ 之透射率：
+
+$$\frac{I_3}{I_1} = \cos^2\alpha \sin^2\alpha = \frac{1}{4}\sin^2(2\alpha)$$
+
+以進入 P2 的線偏振光強 $I_1 = 100.0\%$ 為基準精算四個代表角度：
+- **$\alpha = 0^\circ$ 或 $90^\circ$**：$I_3 / I_1 = \mathbf{0.00\%}$（與兩片正交相同，完全消光）；
+- **$\alpha = 30^\circ$ 或 $60^\circ$**：$I_3 / I_1 = \frac{1}{4}\sin^2(60^\circ) = \mathbf{18.75\%}$；
+- **$\alpha = 45^\circ$**：$I_3 / I_1 = \frac{1}{4}\sin^2(90^\circ) = \mathbf{25.00\%}$（最大值，相當於原始非偏振光 $I_0$ 的 $12.50\%$）。
+
+若改以單光子量子力學視角解讀，每片偏振片代表一次偏振基底量測投影，穿過 P2 的光子狀態被投影至 $|\alpha\rangle$，因而獲得 $\sin^2\alpha$ 的機率通過 P3。
+
+## 三、動手驗證：調整中間偏振片夾角 $\alpha$
+
+下方模擬器以精確三片理想偏振片公式 $I_3/I_1 = \frac{1}{4}\sin^2(2\alpha)$（固定 P1 為 $0^\circ$、P3 為 $90^\circ$，預設中間片 $\alpha = 45^\circ$）即時繪製透射率曲線：
+
+1. **核對最大透射**：在預設 $\alpha = 45^\circ$ 下，確認通過 P2 剩 `50.00%`、通過 P3 達峰值 `25.00%`（相對於 $I_1$）。
+2. **驗證正交消光**：點擊「0° 完全消光」或「90° 完全消光」，確認 $I_3 / I_1$ 精準歸零為 `0.00%`。
+3. **核對 30° 算例**：點擊「30° 中間角」，確認通過 P2 為 `75.00%`、通過 P3 為 `18.75%`。
+
+<InteractiveExperiment id="MalusPolarizerSimulator" />
+
+## 四、理想無損耗偏振片模型的適用邊界
+
+在真實光學實驗與液晶顯示器（LCD）中，須留意兩項實際偏離：
+- **二向色吸收與介面反射損耗**：商用高分子偏振膜（如碘染色 PVA）即使在平行偏振方向亦存在吸收與表面反射損耗，對非偏振光的單片實測透射率通常約 $35\%\text{–}42\%$（而非理想 $50\%$），因此三片疊加的實測峰值會顯著低於理想 $12.5\%$。
+- **有限消光比與波長相依性**：真實偏振片在正交 $90^\circ$ 時仍有極微量漏光（消光比約 $10^3\text{–}10^5$），且對紫外或紅外波段的偏振效率會隨波長改變。

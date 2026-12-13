@@ -1,0 +1,78 @@
+---
+id: "art-stefan-boltzmann-planetary-temp"
+slug: "stefan-boltzmann-planetary-equilibrium-temperature"
+version: 1
+publishedDate: "2026-12-13"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "planetary_energy_balance"
+format: "depth"
+formatBadgeText: "行星氣候與熱輻射物理"
+title: "地球的有效輻射溫度為何只有 −18.6°C？史蒂芬－波茲曼定律與行星能量平衡"
+subtitle: "從 Kopp & Lean（2011）太陽總輻照度精測與 Pierrehumbert（2010）行星氣候物理出發，精算地球、火星與金星的有效輻射溫度 T_eq"
+summary: "一顆行星持續吸收恆星照射的短波能量，同時向深空發射紅外熱輻射。由史蒂芬－波茲曼定律 j* = σT⁴（σ ≈ 5.6704×10⁻⁸ W·m⁻²·K⁻⁴）建立全球平均輻射能量平衡，即可求得行星的有效輻射溫度 T_eq = [S₀(1 − A)/(4σ)]^(1/4)。本文結合 G. Kopp & J. L. Lean（2011）衛星精測太陽常數 S₀ = 1,361 W/m² 與 Raymond T. Pierrehumbert（2010）《Principles of Planetary Climate》，以現今實測邦德反照率（含地球與金星雲層反射）精算地球（A = 0.30 → 254.6 K / −18.6°C）、火星（S₀ = 589 W/m², A = 0.25 → 210.1 K / −63.1°C）與金星（S₀ = 2,601 W/m², A = 0.76 → 229.0 K / −44.1°C），釐清此為給定現今反照率下的有效發射溫度（非移除大氣的反事實預測），並說明幾何因子 1/4 與熱再分配均溫近似之區別。"
+topicIds:
+  - "topic-climate-earth"
+  - "topic-thermodynamics-statmech"
+tags:
+  - "史蒂芬波茲曼定律"
+  - "行星平衡溫度"
+  - "反照率"
+  - "溫室效應"
+  - "太陽常數"
+  - "行星氣候"
+difficultyLevel: "intermediate"
+interactiveComponent: "PlanetaryTempSimulator"
+interactiveType: "stefan_boltzmann_planet"
+estimatedReadTimeMinutes: 13
+leadParagraph: "金星比地球更靠近太陽，接收到的太陽能幾乎是地球的兩倍；但如果只算「吸進來的陽光」和「發出去的紅外線」平衡，金星的理論平衡溫度竟然比地球還要冷上二十五度！更令人驚訝的是，照同一條公式算下來，地球的平衡溫度竟然只有零下 18.6°C——究竟是公式算錯了，還是少了什麼關鍵角色？"
+quoteLead: "行星有效輻射溫度 T_eq = [S₀(1 − A)/(4σ)]^(1/4) 描述的是從太空觀測到的等價黑體發射溫度；它採用現今反照率，並非「移除大氣後的反事實地表溫度」。"
+authors:
+  - name: "MIRARI 行星氣候與熱輻射物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-pierrehumbert-2010"
+    citation: "Pierrehumbert, R. T. (2010). Principles of Planetary Climate. Cambridge University Press."
+    doi: "10.1017/CBO9780511780783"
+  - id: "ref-kopp-lean-2011"
+    citation: "Kopp, G., & Lean, J. L. (2011). \"A new, lower value of total solar irradiance: Evidence and climate significance.\" Geophysical Research Letters, 38(1), L01706."
+    doi: "10.1029/2010GL045777"
+---
+
+## 一、史蒂芬－波茲曼定律與行星能量平衡
+
+任何處於熱平衡的理想黑體，其單位表面積向外發射的總電磁輻射功率（輻射通量密度）嚴格正比於絕對溫度的四次方，即**史蒂芬－波茲曼定律（Stefan–Boltzmann Law）**：
+
+$$j^* = \sigma T^4$$
+
+其中史蒂芬－波茲曼常數 $\sigma = 5.670374419 \times 10^{-8}\,\text{W}\cdot\text{m}^{-2}\cdot\text{K}^{-4}$。
+
+考慮一顆半徑為 $R$、現今球面邦德反照率（Bond Albedo）為 $A$、處於恆星輻照度 $S_0$（單位 $\text{W/m}^2$）下的行星（詳見 Pierrehumbert, 2010）。行星攔截陽光的截面積為圓盤面積 $\pi R^2$，吸收總功率為 $P_{\text{in}} = \pi R^2 S_0 (1 - A)$；而整個球面面積為 $4\pi R^2$，全球平均單位面積吸收通量即為 $S_0(1 - A)/4$（此幾何因子 $1/4$ 單純源自球體截面與表面積之比，不取決於自轉速度）。若進一步以單一等價黑體溫度 $T_{\text{eq}}$ 代表全球平均紅外發射，即得**行星有效輻射溫度（Effective Radiating Temperature）**：
+
+$$T_{\text{eq}} = \left[\frac{S_0 (1 - A)}{4\sigma}\right]^{1/4}$$
+
+請檢驗因次：$S_0$ 為 $\text{W/m}^2$，$(1 - A)$ 與 $4$ 無因次，除以 $\sigma$（$\text{W}\cdot\text{m}^{-2}\cdot\text{K}^{-4}$）精確得 $[\text{K}^4]$，開四次方根得絕對溫度 $[\text{K}]$。
+
+## 二、地球、火星與金星的平衡溫度對照
+
+採用 G. Kopp 與 J. L. Lean（2011）在《Geophysical Research Letters》確立的地球軌道太陽總輻照度 $S_0 = 1{,}361\,\text{W/m}^2$，對照太陽系三顆類地行星的代表參數：
+- **地球（$S_0 = 1{,}361\,\text{W/m}^2$，現今 $A = 0.30$）**：$T_{\text{eq}} = \mathbf{254.6\,\text{K}}$（$\mathbf{-18.6^\circ\text{C}}$）。實際全球平均地表溫度約 $288\,\text{K}$（$+15^\circ\text{C}$），較 $T_{\text{eq}}$ 高出約 $33\,\text{K}$。需強調的是，現今 $A = 0.30$ 已包含大氣雲層與冰雪的反射貢獻，因此 $254.6\,\text{K}$ 是「給定現今反照率下的有效輻射溫度」，**並非移除地球大氣後的反事實地表預測**，該差值亦不宜直接視為精確的溫室增溫量。
+- **火星（$S_0 = 589\,\text{W/m}^2$，$A = 0.25$）**：$T_{\text{eq}} = \mathbf{210.1\,\text{K}}$（$\mathbf{-63.1^\circ\text{C}}$），因稀薄大氣的紅外不透明度低，實測平均地表溫與 $T_{\text{eq}}$ 較為接近。
+- **金星（$S_0 = 2{,}601\,\text{W/m}^2$，現今 $A = 0.76$）**：高反照率濃密硫酸雲反射了超過四分之三的陽光，使金星在現今反照率下的有效輻射溫度僅 $\mathbf{229.0\,\text{K}}$（$\mathbf{-44.1^\circ\text{C}}$），反而低於地球；而其濃厚 $\text{CO}_2$ 大氣下的真實地表溫度則高達約 $737\,\text{K}$（$+464^\circ\text{C}$）。
+
+## 三、動手驗證：太陽輻照度、反照率與有效輻射溫度 $T_{\text{eq}}$
+
+下方模擬器以精確史蒂芬－波茲曼能量平衡公式 $T_{\text{eq}} = [S_0(1 - A)/(4\sigma)]^{1/4}$ 繪製有效輻射溫度隨反照率 $A$ 之變化曲線（預設地球現今參數 $S_0 = 1{,}361\,\text{W/m}^2$、$A = 0.30$）：
+
+1. **核對地球預設**：在預設 $S_0 = 1{,}361\,\text{W/m}^2$、$A = 0.30$ 下，確認有效輻射溫度 $T_{\text{eq}} = 254.6\,\text{K}$（`-18.6°C`）。
+2. **切換火星與金星**：依序點擊「火星 (589 W/m², A=0.25)」與「金星 (2601 W/m², A=0.76)」，核對火星 `210.1 K (-63.1°C)` 與金星 `229.0 K (-44.1°C)`，驗證高雲層反照率如何大幅壓低有效輻射溫度。
+3. **測試冰雪反照率效應**：在地球輻照度下將反照率 $A$ 調高至 `0.60`，觀察 $T_{\text{eq}}$ 進一步下降，體會高反照率對全球吸收通量的影響。
+
+<InteractiveExperiment id="PlanetaryTempSimulator" />
+
+## 四、有效輻射溫度模型的適用邊界
+
+套用 $T_{\text{eq}}$ 公式時須留意三項物理邊界：
+- **有效發射溫度 vs 真實地表溫度**：$T_{\text{eq}}$ 代表從太空觀測到的等價黑體發射溫度（且輸入的是含雲層貢獻的現今邦德反照率），不等同「移除大氣後的地表溫度」，亦不可將其與實測地表之差直接等同精確溫室增溫。
+- **幾何因子 $1/4$ 與熱再分配均溫近似**：分母的因子 $1/4$ 是球面幾何平均結果，與自轉無關；但以單一均溫 $T_{\text{eq}}$ 近似全表面溫度分布，則依賴快速自轉或大氣／海洋熱再分配。若缺乏有效熱再分配（例如無大氣潮汐鎖定行星），向陽面局部溫度將顯著高於 $T_{\text{eq}}$。
+- **行星內部熱源**：對木星、土星等氣態巨行星而言，引力收縮釋放的內部熱通量可與吸收的陽光相當，實際有效發射溫度會高於純日照平衡值。

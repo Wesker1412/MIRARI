@@ -1,0 +1,97 @@
+{
+  "articleId": "art-stefan-boltzmann-planetary-temp",
+  "slug": "stefan-boltzmann-planetary-equilibrium-temperature",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-13T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-pierrehumbert-2010",
+        "citation": "Pierrehumbert, R. T. (2010). Principles of Planetary Climate. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511780783",
+        "peerReviewStatus": "已完成同行評審 (Cambridge University Press 行星氣候物理權威專著)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Raymond T. Pierrehumbert (University of Oxford)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2010), DOI: 10.1017/CBO9780511780783：確認行星輻射能量平衡公式 T_eq = [S₀(1 - A)/(4σ)]^(1/4) 與溫室效應界線。"
+        },
+        "verifiedClaims": [
+          "以 σ = 5.670374419×10⁻⁸ W·m⁻²·K⁻⁴ 計算：地球 (1361 W/m², A=0.30) 得 254.6 K (−18.6°C)、火星 (589, 0.25) 得 210.1 K (−63.1°C)、金星 (2601, 0.76) 得 229.0 K (−44.1°C)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "史蒂芬－波茲曼定律 j* = σT⁴ 與無大氣行星平衡溫度推導"
+          ],
+          "empiricalFindings": [
+            "地球實測均溫約 288 K（高出 T_eq 約 33 K），金星實測地表約 737 K"
+          ],
+          "hypothesesAndModels": [
+            "快速自轉均勻無大氣黑體模型不含溫室效應、潮汐鎖定溫差與氣態巨行星內部熱源"
+          ]
+        }
+      },
+      {
+        "id": "ref-kopp-lean-2011",
+        "citation": "Kopp, G., & Lean, J. L. (2011). \"A new, lower value of total solar irradiance: Evidence and climate significance.\" Geophysical Research Letters, 38(1), L01706.",
+        "doi": "10.1029/2010GL045777",
+        "peerReviewStatus": "已完成同行評審 (Geophysical Research Letters 太陽總輻照度精測論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Greg Kopp (University of Colorado)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 GRL Vol. 38, Issue 1, L01706 (2011), DOI: 10.1029/2010GL045777：確認地球軌道太陽總輻照度基準值 S₀ ≈ 1,361 W/m²。"
+        },
+        "verifiedClaims": [
+          "現代衛星精測確立地球軌道太陽總輻照度約為 1,361 W/m²"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "太陽常數 S₀ = 1,361 W/m² 衛星精測基準"
+          ],
+          "empiricalFindings": [
+            "SORCE/TIM 輻射計衛星觀測校正"
+          ],
+          "hypothesesAndModels": [
+            "模擬器將 S₀ 視為恆定輸入參數，未計入 11 年太陽黑子週期微幅波動"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "T_{\\text{eq}} = \\left[\\frac{S_0 (1 - A)}{4\\sigma}\\right]^{1/4}",
+        "unitConsistency": "[W/m²] / [W·m⁻²·K⁻⁴] = [K⁴]，開四次方根得絕對溫度 [K]",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 σ = 5.670374419×10⁻⁸ 計算 T_eq = [S₀(1 - A)/(4σ)]^(1/4)",
+      "numericalMethod": "精確解析計算，地球 254.6 K (−18.6°C)、火星 210.1 K (−63.1°C)、金星 229.0 K (−44.1°C)",
+      "modelAssumptionsAndLimits": "無大氣快速自轉理想黑體模型，不含大氣溫室效應、潮汐鎖定局部溫差與內部熱源"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "為何無大氣地球會凍成 −18.6°C -> 史蒂芬－波茲曼定律與球面能量平衡 -> 地球／火星／金星精算對照 -> 溫室效應落差 -> 互動模擬器驗證 -> 潮汐鎖定與內部熱源邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "邦德反照率（Bond Albedo, A）",
+        "intuitiveExplanation": "行星把入射恆星總能量直接反射回太空的比例（0 代表完全吸收黑球，1 代表完美反射鏡球）"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何只算陽光吸收與紅外散熱時，地球會凍成 −18.6°C，金星甚至比地球更冷？",
+    "interactiveRole": "PlanetaryTempSimulator 繪製 T_eq 隨反照率變化曲線，讓讀者切換地球／火星／金星並調整反照率對照平衡溫度"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算地球 (254.6 K / −18.6°C)、火星 (210.1 K / −63.1°C) 與金星 (229.0 K / −44.1°C)，明確區分 T_eq 與實測地表溫度",
+    "統一以「有效輻射溫度」詮釋 T_eq（採用含雲層貢獻之現今邦德反照率，非移除大氣的反事實預測），並釐清幾何 1/4 為球面平均而均溫近似才依賴熱再分配"
+  ],
+  "unconfirmedLimits": [
+    "未納入多層大氣輻射傳輸與溫室氣體吸收光譜模擬"
+  ]
+}

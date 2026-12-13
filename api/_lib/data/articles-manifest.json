@@ -658,7 +658,7 @@
       }
     ],
     "totalWordCount": 4967,
-    "lastIndexedAt": "2026-12-13T07:40:35.630Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.300Z"
   },
   {
     "id": "art-acoustic-doppler-shift",
@@ -709,7 +709,7 @@
         "doi": "10.1063/PT.3.4429"
       }
     ],
-    "contentHash": "ff1eeccad93c9c5e47fade2475a35d0213b5f54ecc12656923e8db4a88b2295d",
+    "contentHash": "5097498a7d39667363d0b5c9e838aeb71895cb9bcbc64c965812de24e75f6384",
     "sections": [
       {
         "id": "sec-1-2f4e59",
@@ -997,7 +997,7 @@
       }
     ],
     "totalWordCount": 2168,
-    "lastIndexedAt": "2026-12-13T07:40:35.635Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.307Z"
   },
   {
     "id": "art-neuron-action-potential",
@@ -1439,7 +1439,7 @@
       }
     ],
     "totalWordCount": 1930,
-    "lastIndexedAt": "2026-12-13T07:40:35.636Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.310Z"
   },
   {
     "id": "art-active-matter-vicsek",
@@ -2315,7 +2315,7 @@
       }
     ],
     "totalWordCount": 6268,
-    "lastIndexedAt": "2026-12-13T07:40:35.640Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.315Z"
   },
   {
     "id": "art-altermagnetism-spin-splitting",
@@ -3069,7 +3069,7 @@
       }
     ],
     "totalWordCount": 5790,
-    "lastIndexedAt": "2026-12-13T07:40:35.644Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.328Z"
   },
   {
     "id": "art-ambient-nickelate-superconductivity",
@@ -3732,7 +3732,7 @@
       }
     ],
     "totalWordCount": 5606,
-    "lastIndexedAt": "2026-12-13T07:40:35.649Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.337Z"
   },
   {
     "id": "art-amoc-tipping-fovs",
@@ -4475,7 +4475,7 @@
       }
     ],
     "totalWordCount": 4961,
-    "lastIndexedAt": "2026-12-13T07:40:35.652Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.341Z"
   },
   {
     "id": "art-amygdala-memory-encoding",
@@ -5011,7 +5011,7 @@
       }
     ],
     "totalWordCount": 2692,
-    "lastIndexedAt": "2026-12-13T07:40:35.655Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.343Z"
   },
   {
     "id": "art-anderson-localization",
@@ -5667,7 +5667,7 @@
       }
     ],
     "totalWordCount": 4276,
-    "lastIndexedAt": "2026-12-13T07:40:35.657Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.346Z"
   },
   {
     "id": "art-arrhenius-activation-energy",
@@ -5961,7 +5961,7 @@
       }
     ],
     "totalWordCount": 2506,
-    "lastIndexedAt": "2026-12-13T07:40:35.659Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.349Z"
   },
   {
     "id": "art-atp-synthase-rotary",
@@ -6643,7 +6643,7 @@
       }
     ],
     "totalWordCount": 3670,
-    "lastIndexedAt": "2026-12-13T07:40:35.661Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.350Z"
   },
   {
     "id": "art-attosecond-hhg",
@@ -7267,7 +7267,7 @@
       }
     ],
     "totalWordCount": 4727,
-    "lastIndexedAt": "2026-12-13T07:40:35.664Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.355Z"
   },
   {
     "id": "art-bacterial-chemotaxis",
@@ -8305,7 +8305,7 @@
       }
     ],
     "totalWordCount": 7882,
-    "lastIndexedAt": "2026-12-13T07:40:35.668Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.361Z"
   },
   {
     "id": "art-bb84-quantum-key-distribution",
@@ -8852,7 +8852,7 @@
       }
     ],
     "totalWordCount": 3704,
-    "lastIndexedAt": "2026-12-13T07:40:35.671Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.365Z"
   },
   {
     "id": "art-bcs-superconductivity",
@@ -9640,7 +9640,7 @@
       }
     ],
     "totalWordCount": 4019,
-    "lastIndexedAt": "2026-12-13T07:40:35.673Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.368Z"
   },
   {
     "id": "art-beer-lambert-spectrophotometry",
@@ -9959,7 +9959,7 @@
       }
     ],
     "totalWordCount": 2520,
-    "lastIndexedAt": "2026-12-13T07:40:35.675Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.372Z"
   },
   {
     "id": "art-bell-inequality-entanglement",
@@ -10699,7 +10699,7 @@
       }
     ],
     "totalWordCount": 4130,
-    "lastIndexedAt": "2026-12-13T07:40:35.677Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.375Z"
   },
   {
     "id": "art-bz-chemical-oscillator",
@@ -11220,7 +11220,7 @@
       }
     ],
     "totalWordCount": 3103,
-    "lastIndexedAt": "2026-12-13T07:40:35.679Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.378Z"
   },
   {
     "id": "art-bernoulli-venturi-pressure",
@@ -11568,7 +11568,7 @@
       }
     ],
     "totalWordCount": 2609,
-    "lastIndexedAt": "2026-12-13T07:40:35.681Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.381Z"
   },
   {
     "id": "art-biomolecular-condensates",
@@ -12370,7 +12370,7 @@
       }
     ],
     "totalWordCount": 5300,
-    "lastIndexedAt": "2026-12-13T07:40:35.685Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.389Z"
   },
   {
     "id": "art-biomolecular-diffusion-af3",
@@ -12843,7 +12843,7 @@
       }
     ],
     "totalWordCount": 3276,
-    "lastIndexedAt": "2026-12-13T07:40:35.687Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.392Z"
   },
   {
     "id": "art-bismuth-sulfide-photovoltaics",
@@ -13475,7 +13475,7 @@
       }
     ],
     "totalWordCount": 2919,
-    "lastIndexedAt": "2026-12-13T07:40:35.689Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.395Z"
   },
   {
     "id": "art-blackbody-planck-quantum",
@@ -14196,7 +14196,7 @@
       }
     ],
     "totalWordCount": 5352,
-    "lastIndexedAt": "2026-12-13T07:40:35.690Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.398Z"
   },
   {
     "id": "art-boson-sampling-quantum",
@@ -14912,7 +14912,7 @@
       }
     ],
     "totalWordCount": 3703,
-    "lastIndexedAt": "2026-12-13T07:40:35.692Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.401Z"
   },
   {
     "id": "art-brachistochrone-variational",
@@ -15663,7 +15663,7 @@
       }
     ],
     "totalWordCount": 4608,
-    "lastIndexedAt": "2026-12-13T07:40:35.695Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.405Z"
   },
   {
     "id": "art-bragg-diffraction-xray",
@@ -16107,7 +16107,7 @@
       }
     ],
     "totalWordCount": 3085,
-    "lastIndexedAt": "2026-12-13T07:40:35.697Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.408Z"
   },
   {
     "id": "art-brewster-angle-fresnel",
@@ -16502,7 +16502,7 @@
       }
     ],
     "totalWordCount": 2882,
-    "lastIndexedAt": "2026-12-13T07:40:35.700Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.411Z"
   },
   {
     "id": "art-bridge-rna-is110",
@@ -17364,7 +17364,7 @@
       }
     ],
     "totalWordCount": 6060,
-    "lastIndexedAt": "2026-12-13T07:40:35.702Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.414Z"
   },
   {
     "id": "art-brownian-ratchet-motors",
@@ -18069,7 +18069,7 @@
       }
     ],
     "totalWordCount": 3332,
-    "lastIndexedAt": "2026-12-13T07:40:35.704Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.417Z"
   },
   {
     "id": "art-car-t-immunology",
@@ -18645,7 +18645,7 @@
       }
     ],
     "totalWordCount": 3087,
-    "lastIndexedAt": "2026-12-13T07:40:35.705Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.423Z"
   },
   {
     "id": "art-carnot-cycle-efficiency",
@@ -18977,7 +18977,7 @@
       }
     ],
     "totalWordCount": 2258,
-    "lastIndexedAt": "2026-12-13T07:40:35.707Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.424Z"
   },
   {
     "id": "art-casimir-vacuum-force",
@@ -19550,7 +19550,7 @@
       }
     ],
     "totalWordCount": 3944,
-    "lastIndexedAt": "2026-12-13T07:40:35.708Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.426Z"
   },
   {
     "id": "art-cellular-automata-universality",
@@ -20190,7 +20190,7 @@
       }
     ],
     "totalWordCount": 4616,
-    "lastIndexedAt": "2026-12-13T07:40:35.709Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.429Z"
   },
   {
     "id": "art-central-limit-theorem-galton",
@@ -20617,7 +20617,7 @@
       }
     ],
     "totalWordCount": 2968,
-    "lastIndexedAt": "2026-12-13T07:40:35.714Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.435Z"
   },
   {
     "id": "art-chandrasekhar-limit",
@@ -21337,7 +21337,7 @@
       }
     ],
     "totalWordCount": 3556,
-    "lastIndexedAt": "2026-12-13T07:40:35.715Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.438Z"
   },
   {
     "id": "art-chaos-double-pendulum",
@@ -21860,7 +21860,7 @@
       }
     ],
     "totalWordCount": 2065,
-    "lastIndexedAt": "2026-12-13T07:40:35.717Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.440Z"
   },
   {
     "id": "art-cherenkov-radiation",
@@ -22541,7 +22541,7 @@
       }
     ],
     "totalWordCount": 4353,
-    "lastIndexedAt": "2026-12-13T07:40:35.718Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.443Z"
   },
   {
     "id": "art-chladni-vibrating-plate-modes",
@@ -22939,7 +22939,7 @@
       }
     ],
     "totalWordCount": 3252,
-    "lastIndexedAt": "2026-12-13T07:40:35.720Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.447Z"
   },
   {
     "id": "art-circadian-feedback-oscillator",
@@ -23474,7 +23474,7 @@
       }
     ],
     "totalWordCount": 3671,
-    "lastIndexedAt": "2026-12-13T07:40:35.721Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.449Z"
   },
   {
     "id": "art-clausius-clapeyron-phase-boiling",
@@ -23885,7 +23885,7 @@
       }
     ],
     "totalWordCount": 3841,
-    "lastIndexedAt": "2026-12-13T07:40:35.722Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.452Z"
   },
   {
     "id": "art-compressed-sensing-l1",
@@ -24812,7 +24812,7 @@
       }
     ],
     "totalWordCount": 6694,
-    "lastIndexedAt": "2026-12-13T07:40:35.724Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.459Z"
   },
   {
     "id": "art-compton-scattering-photon",
@@ -25118,7 +25118,7 @@
       }
     ],
     "totalWordCount": 2831,
-    "lastIndexedAt": "2026-12-13T07:40:35.727Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.465Z"
   },
   {
     "id": "art-coriolis-geostrophic",
@@ -25791,7 +25791,7 @@
       }
     ],
     "totalWordCount": 3371,
-    "lastIndexedAt": "2026-12-13T07:40:35.729Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.467Z"
   },
   {
     "id": "art-crispr-prime-editing",
@@ -26901,7 +26901,7 @@
       }
     ],
     "totalWordCount": 5882,
-    "lastIndexedAt": "2026-12-13T07:40:35.731Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.473Z"
   },
   {
     "id": "art-desi-bao-dark-energy",
@@ -27523,7 +27523,7 @@
       }
     ],
     "totalWordCount": 4769,
-    "lastIndexedAt": "2026-12-13T07:40:35.734Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.478Z"
   },
   {
     "id": "art-donnan-osmosis",
@@ -28179,7 +28179,7 @@
       }
     ],
     "totalWordCount": 4846,
-    "lastIndexedAt": "2026-12-13T07:40:35.736Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.482Z"
   },
   {
     "id": "art-drosophila-connectome-flywire",
@@ -28823,7 +28823,7 @@
       }
     ],
     "totalWordCount": 4740,
-    "lastIndexedAt": "2026-12-13T07:40:35.738Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.491Z"
   },
   {
     "id": "art-earth-inner-core-backtracking",
@@ -29695,7 +29695,7 @@
       }
     ],
     "totalWordCount": 6116,
-    "lastIndexedAt": "2026-12-13T07:40:35.740Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.496Z"
   },
   {
     "id": "art-entorhinal-grid-cells",
@@ -30203,7 +30203,7 @@
       }
     ],
     "totalWordCount": 2970,
-    "lastIndexedAt": "2026-12-13T07:40:35.746Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.503Z"
   },
   {
     "id": "art-eht-polarization-magnetic-fields",
@@ -31002,7 +31002,7 @@
       }
     ],
     "totalWordCount": 4301,
-    "lastIndexedAt": "2026-12-13T07:40:35.747Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.506Z"
   },
   {
     "id": "art-faraday-parametric-waves",
@@ -31692,7 +31692,7 @@
       }
     ],
     "totalWordCount": 4638,
-    "lastIndexedAt": "2026-12-13T07:40:35.749Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.509Z"
   },
   {
     "id": "art-feynman-path-integral",
@@ -32290,7 +32290,7 @@
       }
     ],
     "totalWordCount": 4351,
-    "lastIndexedAt": "2026-12-13T07:40:35.751Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.513Z"
   },
   {
     "id": "art-fput-recurrence",
@@ -32891,7 +32891,7 @@
       }
     ],
     "totalWordCount": 4128,
-    "lastIndexedAt": "2026-12-13T07:40:35.752Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.517Z"
   },
   {
     "id": "art-gencast-diffusion-weather",
@@ -33551,7 +33551,7 @@
       }
     ],
     "totalWordCount": 5405,
-    "lastIndexedAt": "2026-12-13T07:40:35.754Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.522Z"
   },
   {
     "id": "art-gibbs-fourier-overshoot",
@@ -34226,7 +34226,7 @@
       }
     ],
     "totalWordCount": 4390,
-    "lastIndexedAt": "2026-12-13T07:40:35.757Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.529Z"
   },
   {
     "id": "art-glymphatic-sleep-waves",
@@ -34857,7 +34857,7 @@
       }
     ],
     "totalWordCount": 4765,
-    "lastIndexedAt": "2026-12-13T07:40:35.759Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.533Z"
   },
   {
     "id": "art-gravitational-waves-kerr",
@@ -35470,7 +35470,7 @@
       }
     ],
     "totalWordCount": 3547,
-    "lastIndexedAt": "2026-12-13T07:40:35.762Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.538Z"
   },
   {
     "id": "art-gw230529-mass-gap",
@@ -36182,7 +36182,7 @@
       }
     ],
     "totalWordCount": 5188,
-    "lastIndexedAt": "2026-12-13T07:40:35.765Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.541Z"
   },
   {
     "id": "art-hagen-poiseuille-laminar-flow",
@@ -36477,7 +36477,7 @@
       }
     ],
     "totalWordCount": 2232,
-    "lastIndexedAt": "2026-12-13T07:40:35.767Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.544Z"
   },
   {
     "id": "art-hardy-weinberg-equilibrium",
@@ -36845,7 +36845,7 @@
       }
     ],
     "totalWordCount": 2344,
-    "lastIndexedAt": "2026-12-13T07:40:35.768Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.546Z"
   },
   {
     "id": "art-hawk-dove-ess",
@@ -37846,7 +37846,7 @@
       }
     ],
     "totalWordCount": 2689,
-    "lastIndexedAt": "2026-12-13T07:40:35.769Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.548Z"
   },
   {
     "id": "art-henrys-law-gas-solubility",
@@ -37897,7 +37897,7 @@
         "doi": "10.5194/acp-23-10901-2023"
       }
     ],
-    "contentHash": "a89ab2c9cc8e70558e47f49612af115eb7ec6aaeae552194664506992bf99e27",
+    "contentHash": "aff7d868fe7f4a75007e85eb047662502c7f8a8554fb4605cb46b41e0695e41d",
     "sections": [
       {
         "id": "sec-1-c0910c",
@@ -38160,7 +38160,7 @@
       }
     ],
     "totalWordCount": 2797,
-    "lastIndexedAt": "2026-12-13T07:40:35.774Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.557Z"
   },
   {
     "id": "art-hofstadter-butterfly",
@@ -38835,7 +38835,7 @@
       }
     ],
     "totalWordCount": 4279,
-    "lastIndexedAt": "2026-12-13T07:40:35.775Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.559Z"
   },
   {
     "id": "art-hohmann-transfer-orbit",
@@ -39170,7 +39170,7 @@
       }
     ],
     "totalWordCount": 2963,
-    "lastIndexedAt": "2026-12-13T07:40:35.778Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.562Z"
   },
   {
     "id": "art-insect-flight-lev",
@@ -40270,7 +40270,7 @@
       }
     ],
     "totalWordCount": 6968,
-    "lastIndexedAt": "2026-12-13T07:40:35.779Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.566Z"
   },
   {
     "id": "art-ising-2d-criticality",
@@ -40954,7 +40954,7 @@
       }
     ],
     "totalWordCount": 4728,
-    "lastIndexedAt": "2026-12-13T07:40:35.782Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.570Z"
   },
   {
     "id": "art-jwst-cosmos-web-lensing",
@@ -41606,7 +41606,7 @@
       }
     ],
     "totalWordCount": 3591,
-    "lastIndexedAt": "2026-12-13T07:40:35.788Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.573Z"
   },
   {
     "id": "art-jwst-jades-gs-z14",
@@ -42275,7 +42275,7 @@
       }
     ],
     "totalWordCount": 5781,
-    "lastIndexedAt": "2026-12-13T07:40:35.790Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.576Z"
   },
   {
     "id": "art-karman-vortex-street",
@@ -42904,7 +42904,7 @@
       }
     ],
     "totalWordCount": 4293,
-    "lastIndexedAt": "2026-12-13T07:40:35.794Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.580Z"
   },
   {
     "id": "art-katrin-neutrino-mass",
@@ -43573,7 +43573,7 @@
       }
     ],
     "totalWordCount": 4910,
-    "lastIndexedAt": "2026-12-13T07:40:35.797Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.583Z"
   },
   {
     "id": "art-kdv-soliton",
@@ -44230,7 +44230,7 @@
       }
     ],
     "totalWordCount": 4300,
-    "lastIndexedAt": "2026-12-13T07:40:35.799Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.588Z"
   },
   {
     "id": "art-kimura-neutral-evolution",
@@ -45096,7 +45096,7 @@
       }
     ],
     "totalWordCount": 4314,
-    "lastIndexedAt": "2026-12-13T07:40:35.801Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.593Z"
   },
   {
     "id": "art-kpz-surface-growth",
@@ -45868,7 +45868,7 @@
       }
     ],
     "totalWordCount": 5510,
-    "lastIndexedAt": "2026-12-13T07:40:35.802Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.595Z"
   },
   {
     "id": "art-kuramoto-synchronization",
@@ -46591,7 +46591,7 @@
       }
     ],
     "totalWordCount": 4597,
-    "lastIndexedAt": "2026-12-13T07:40:35.804Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.598Z"
   },
   {
     "id": "art-lagrange-points-cr3bp",
@@ -47553,7 +47553,7 @@
       }
     ],
     "totalWordCount": 6839,
-    "lastIndexedAt": "2026-12-13T07:40:35.810Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.607Z"
   },
   {
     "id": "art-laser-doppler-cooling",
@@ -48208,7 +48208,7 @@
       }
     ],
     "totalWordCount": 4289,
-    "lastIndexedAt": "2026-12-13T07:40:35.813Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.610Z"
   },
   {
     "id": "art-levinthal-paradox-funnel",
@@ -49019,7 +49019,7 @@
       }
     ],
     "totalWordCount": 3540,
-    "lastIndexedAt": "2026-12-13T07:40:35.815Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.631Z"
   },
   {
     "id": "art-lotka-volterra-cycles",
@@ -50130,7 +50130,7 @@
       }
     ],
     "totalWordCount": 7093,
-    "lastIndexedAt": "2026-12-13T07:40:35.829Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.635Z"
   },
   {
     "id": "art-magic-angle-graphene",
@@ -50986,7 +50986,7 @@
       }
     ],
     "totalWordCount": 4149,
-    "lastIndexedAt": "2026-12-13T07:40:35.832Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.641Z"
   },
   {
     "id": "art-magnetic-reconnection",
@@ -51605,7 +51605,315 @@
       }
     ],
     "totalWordCount": 4044,
-    "lastIndexedAt": "2026-12-13T07:40:35.834Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.643Z"
+  },
+  {
+    "id": "art-malus-three-polarizer",
+    "slug": "malus-law-three-polarizer-optics",
+    "version": 1,
+    "publishedDate": "2026-12-13",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "polarization_projection_paradox",
+    "format": "depth",
+    "formatBadgeText": "波動光學與偏振物理",
+    "title": "把兩片全黑的正交偏振片中間再多插一片濾光片，光竟然變亮了？馬呂斯定律與三層偏振片奇蹟",
+    "subtitle": "從 Born & Wolf（1999）電磁波投影與 Collett（2005）偏振光學出發，精算 I = I₁ cos²θ 與三片偏振片 45° 最大透射（為第一片後 I₁ 之 25%、入射非偏振 I₀ 之 12.5%）",
+    "summary": "如果把兩片理想線性偏振片以互相垂直（90°）的方向疊在一起，光線會完全被擋住、呈現一片漆黑；直覺上，再多塞一片濾光片只會擋掉更多光吧？然而只要把第三片理想偏振片以 45° 夾角插進兩片正交偏振片中間，原本全黑的畫面竟然會立刻透出 25.0% 的線偏振光強（相當於初始非偏振光的 12.5%）！這項經典光學演示源於馬呂斯定律（Malus's Law）I = I₁ cos²θ：偏振片不只是被動「篩子」，而是將電場振幅向量投影到新偏振軸上。本文結合 Born & Wolf《Principles of Optics》與 Collett《Field Guide to Polarization》，推導三片理想偏振片透射公式 I₃/I₁ = (1/4)sin²(2α)，精算 0°（0.00%）、30°（18.75%）、45°（25.00%）與 90°（0.00%），並釐清真實二向色偏振膜吸收損耗與有限消光比之邊界。",
+    "topicIds": [
+      "topic-optics-photonics",
+      "topic-quantum-matter"
+    ],
+    "tags": [
+      "馬呂斯定律",
+      "偏振片",
+      "三層偏振片",
+      "波動光學",
+      "向量投影",
+      "液晶顯示器"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "MalusPolarizerSimulator",
+    "interactiveType": "malus_polarization_optics",
+    "estimatedReadTimeMinutes": 12,
+    "leadParagraph": "拿兩片太陽眼鏡的偏振鏡片，把其中一片轉 90 度疊在另一片前面，視野立刻變得一片漆黑——兩道互相垂直的閘門把光擋得死死的。現在，如果把第三片一模一樣的偏振片以 45 度角塞進這兩片「全黑」的鏡片中間，你猜會更黑還是變亮？答案徹底違反日常直覺：多加一層阻擋，光竟然反而穿過去了！",
+    "quoteLead": "理想偏振片不是只會扣掉光強的單純濾網，而是對電場向量執行正交投影——中間 45° 偏振片把原本垂直於終端軸的電場重新投影出非零分量，打開了原本封死的通道。",
+    "authors": [
+      {
+        "name": "MIRARI 波動光學與偏振物理組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-born-wolf-1999",
+        "citation": "Born, M., & Wolf, E. (1999). Principles of Optics: Electromagnetic Theory of Propagation, Interference and Diffraction of Light (7th expanded ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139644181"
+      },
+      {
+        "id": "ref-collett-2005",
+        "citation": "Collett, E. (2005). Field Guide to Polarization. SPIE Press.",
+        "doi": "10.1117/3.626141"
+      }
+    ],
+    "contentHash": "507b00935b6ae2e11c15ec34d4fec2229fd017c32e8e4b07483c5c1cc78328a8",
+    "sections": [
+      {
+        "id": "sec-1-445368",
+        "title": "一、電場投影與馬呂斯定律 $I = I_1 \\cos^2\\theta$",
+        "level": 2,
+        "paragraphs": [
+          "光是橫向電磁波，其電場向量 $\\mathbf{E}$ 垂直於傳播方向。當一束強度為 $I_1$、已沿 $0^\\circ$ 方向線性偏振的光波射向另一片穿透軸夾角為 $\\theta$ 的**理想無損耗線性偏振片**時，只有平行於穿透軸的電場分量 $E_\\parallel = E_1 \\cos\\theta$ 能通過（詳見 Born & Wolf, 1999；Collett, 2005）。",
+          "由於光強正比於電場振幅的平方（$I \\propto |\\mathbf{E}|^2$），穿透後的光強即滿足 1809 年法國物理學家馬呂斯發現的**馬呂斯定律（Malus's Law）**：",
+          "$$I = I_1 \\cos^2\\theta$$",
+          "請檢驗因次：$\\cos^2\\theta$ 為無因次純數，等式兩側光強 $I$ 與 $I_1$ 皆具輻照度因次 $[\\text{W/m}^2]$。若入射光原本為非偏振自然光（強度 $I_0$），通過第一片理想偏振片後因各方向平均 $\\langle \\cos^2\\phi \\rangle = 1/2$，強度變為 $I_1 = \\frac{1}{2}I_0$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-738058a1",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-1-445368",
+            "sectionTitle": "一、電場投影與馬呂斯定律 $I = I_1 \\cos^2\\theta$",
+            "paragraphIndex": 0,
+            "exactQuote": "光是橫向電磁波，其電場向量 $\\mathbf{E}$ 垂直於傳播方向。",
+            "charStart": 0,
+            "charEnd": 35,
+            "contentHash": "738058a1207c6c6a324741283b245ec17bdf5182a5b663077fb5da8ac6725e15",
+            "contextNote": "一、電場投影與馬呂斯定律 $I = I_1 \\cos^2\\theta$ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-5e039f62",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-1-445368",
+            "sectionTitle": "一、電場投影與馬呂斯定律 $I = I_1 \\cos^2\\theta$",
+            "paragraphIndex": 0,
+            "exactQuote": "當一束強度為 $I_1$、已沿 $0^\\circ$ 方向線性偏振的光波射向另一片穿透軸夾角為 $\\theta$ 的**理想無損耗線性偏振片**時，只有平行於穿透軸的電場分量 $E_\\parallel = E_1 \\cos\\theta$ 能通過（詳見 Born & Wolf, 1999；Collett, 2005）。",
+            "charStart": 36,
+            "charEnd": 194,
+            "contentHash": "5e039f62291447018a02a7ff73eb4d4a47f2d7a523aaca2b00cac1a25ccb1f10",
+            "contextNote": "一、電場投影與馬呂斯定律 $I = I_1 \\cos^2\\theta$ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-8e69d271",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-1-445368",
+            "sectionTitle": "一、電場投影與馬呂斯定律 $I = I_1 \\cos^2\\theta$",
+            "paragraphIndex": 1,
+            "exactQuote": "由於光強正比於電場振幅的平方（$I \\propto |\\mathbf{E}|^2$），穿透後的光強即滿足 1809 年法國物理學家馬呂斯發現的**馬呂斯定律（Malus's Law）**：",
+            "charStart": 390,
+            "charEnd": 484,
+            "contentHash": "8e69d2710d177636daa81b15e9add8bc2b755dc1470518231bad74ae33a591e8",
+            "contextNote": "一、電場投影與馬呂斯定律 $I = I_1 \\cos^2\\theta$ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-b9b57207",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-1-445368",
+            "sectionTitle": "一、電場投影與馬呂斯定律 $I = I_1 \\cos^2\\theta$",
+            "paragraphIndex": 3,
+            "exactQuote": "請檢驗因次：$\\cos^2\\theta$ 為無因次純數，等式兩側光強 $I$ 與 $I_1$ 皆具輻照度因次 $[\\text{W/m}^2]$。",
+            "charStart": 581,
+            "charEnd": 653,
+            "contentHash": "b9b57207f7132bc53abef7276dc3e98f97a545804064ab3ecccdb646d76e9298",
+            "contextNote": "一、電場投影與馬呂斯定律 $I = I_1 \\cos^2\\theta$ · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-0362cd28",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-1-445368",
+            "sectionTitle": "一、電場投影與馬呂斯定律 $I = I_1 \\cos^2\\theta$",
+            "paragraphIndex": 3,
+            "exactQuote": "若入射光原本為非偏振自然光（強度 $I_0$），通過第一片理想偏振片後因各方向平均 $\\langle \\cos^2\\phi \\rangle = 1/2$，強度變為 $I_1 = \\frac{1}{2}I_0$。",
+            "charStart": 654,
+            "charEnd": 759,
+            "contentHash": "0362cd284062ba6d3f4cfa85d885d36925d2f84bbb91545c62e9e91a3263a52c",
+            "contextNote": "一、電場投影與馬呂斯定律 $I = I_1 \\cos^2\\theta$ · 第 4 段"
+          }
+        ],
+        "formulas": [
+          "$$I = I_1 \\cos^2\\theta$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-18f8d1",
+        "title": "二、三片偏振片奇蹟：多加一片反而透光",
+        "level": 2,
+        "paragraphs": [
+          "當第一片（P1，$0^\\circ$）與第三片（P3，$90^\\circ$）正交放置時，$\\cos^2(90^\\circ) = 0$，穿透光強嚴格歸零。但若在兩者之間插入第二片理想偏振片（P2，穿透軸夾角 $\\alpha$），光線須依序經過兩次向量投影：\n1. 通過 P2（夾角 $\\alpha$）：強度變為 $I_2 = I_1 \\cos^2\\alpha$，且偏振方向轉為 $\\alpha$；\n2. 通過 P3（與 P2 夾角 $90^\\circ - \\alpha$）：強度變為 $I_3 = I_2 \\cos^2(90^\\circ - \\alpha) = I_2 \\sin^2\\alpha$。",
+          "合併兩步即得三片理想偏振片相對 $I_1$ 之透射率：",
+          "$$\\frac{I_3}{I_1} = \\cos^2\\alpha \\sin^2\\alpha = \\frac{1}{4}\\sin^2(2\\alpha)$$",
+          "以進入 P2 的線偏振光強 $I_1 = 100.0\\%$ 為基準精算四個代表角度：\n- **$\\alpha = 0^\\circ$ 或 $90^\\circ$**：$I_3 / I_1 = \\mathbf{0.00\\%}$（與兩片正交相同，完全消光）；\n- **$\\alpha = 30^\\circ$ 或 $60^\\circ$**：$I_3 / I_1 = \\frac{1}{4}\\sin^2(60^\\circ) = \\mathbf{18.75\\%}$；\n- **$\\alpha = 45^\\circ$**：$I_3 / I_1 = \\frac{1}{4}\\sin^2(90^\\circ) = \\mathbf{25.00\\%}$（最大值，相當於原始非偏振光 $I_0$ 的 $12.50\\%$）。",
+          "若改以單光子量子力學視角解讀，每片偏振片代表一次偏振基底量測投影，穿過 P2 的光子狀態被投影至 $|\\alpha\\rangle$，因而獲得 $\\sin^2\\alpha$ 的機率通過 P3。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-73fe9f6b",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-2-18f8d1",
+            "sectionTitle": "二、三片偏振片奇蹟：多加一片反而透光",
+            "paragraphIndex": 0,
+            "exactQuote": "當第一片（P1，$0^\\circ$）與第三片（P3，$90^\\circ$）正交放置時，$\\cos^2(90^\\circ) = 0$，穿透光強嚴格歸零。",
+            "charStart": 939,
+            "charEnd": 1014,
+            "contentHash": "73fe9f6bcbc17d6d6ef612dadfbd76d1ec58a17f5a9ee23bab1026875e855c6f",
+            "contextNote": "二、三片偏振片奇蹟：多加一片反而透光 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-12031d3d",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-2-18f8d1",
+            "sectionTitle": "二、三片偏振片奇蹟：多加一片反而透光",
+            "paragraphIndex": 0,
+            "exactQuote": "但若在兩者之間插入第二片理想偏振片（P2，穿透軸夾角 $\\alpha$），光線須依序經過兩次向量投影：\n1. 通過 P2（夾角 $\\alpha$）：強度變為 $I_2 = I_1 \\cos^2\\alpha$，且偏振方向轉為 $\\alpha$；\n2. 通過 P3（與 P2 夾角 $90^\\circ - \\alpha$）：強度變為 $I_3 = I_2 \\cos^2(90^\\circ - \\alpha) = I_2 \\sin^2\\alpha$。",
+            "charStart": 1015,
+            "charEnd": 1237,
+            "contentHash": "12031d3d89a444e9e102e6ea7f3d7aa552b7757a7147bd5c2c168108503e5a08",
+            "contextNote": "二、三片偏振片奇蹟：多加一片反而透光 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-e78b54fe",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-2-18f8d1",
+            "sectionTitle": "二、三片偏振片奇蹟：多加一片反而透光",
+            "paragraphIndex": 1,
+            "exactQuote": "合併兩步即得三片理想偏振片相對 $I_1$ 之透射率：",
+            "charStart": 1537,
+            "charEnd": 1564,
+            "contentHash": "e78b54fe5019d100b1369a77ac96b23ddb7686fe05f2941f9b17cbc7b0482f45",
+            "contextNote": "二、三片偏振片奇蹟：多加一片反而透光 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-8caaf366",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-2-18f8d1",
+            "sectionTitle": "二、三片偏振片奇蹟：多加一片反而透光",
+            "paragraphIndex": 3,
+            "exactQuote": "以進入 P2 的線偏振光強 $I_1 = 100.0\\%$ 為基準精算四個代表角度：\n- **$\\alpha = 0^\\circ$ 或 $90^\\circ$**：$I_3 / I_1 = \\mathbf{0.00\\%}$（與兩片正交相同，完全消光）；\n- **$\\alpha = 30^\\circ$ 或 $60^\\circ$**：$I_3 / I_1 = \\frac{1}{4}\\sin^2(60^\\circ) = \\mathbf{18.75\\%}$；\n- **$\\alpha = 45^\\circ$**：$I_3 / I_1 = \\frac{1}{4}\\sin^2(90^\\circ) = \\mathbf{25.00\\%}$（最大值，相當於原始非偏振光 $I_0$ 的 $12.50\\%$）。",
+            "charStart": 1594,
+            "charEnd": 1941,
+            "contentHash": "8caaf3663269cf388bc199106b039eef6929a392341dbf72fe7b1b8675e11b51",
+            "contextNote": "二、三片偏振片奇蹟：多加一片反而透光 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-abbdf95b",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-2-18f8d1",
+            "sectionTitle": "二、三片偏振片奇蹟：多加一片反而透光",
+            "paragraphIndex": 4,
+            "exactQuote": "若改以單光子量子力學視角解讀，每片偏振片代表一次偏振基底量測投影，穿過 P2 的光子狀態被投影至 $|\\alpha\\rangle$，因而獲得 $\\sin^2\\alpha$ 的機率通過 P3。",
+            "charStart": 2291,
+            "charEnd": 2386,
+            "contentHash": "abbdf95b930b16eb436e2d181ce2b41d3d73a8a2b84078bb83974510b1e3787c",
+            "contextNote": "二、三片偏振片奇蹟：多加一片反而透光 · 第 5 段"
+          }
+        ],
+        "formulas": [
+          "$$\\frac{I_3}{I_1} = \\cos^2\\alpha \\sin^2\\alpha = \\frac{1}{4}\\sin^2(2\\alpha)$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-e83e93",
+        "title": "三、動手驗證：調整中間偏振片夾角 $\\alpha$",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器以精確三片理想偏振片公式 $I_3/I_1 = \\frac{1}{4}\\sin^2(2\\alpha)$（固定 P1 為 $0^\\circ$、P3 為 $90^\\circ$，預設中間片 $\\alpha = 45^\\circ$）即時繪製透射率曲線：",
+          "1. **核對最大透射**：在預設 $\\alpha = 45^\\circ$ 下，確認通過 P2 剩 `50.00%`、通過 P3 達峰值 `25.00%`（相對於 $I_1$）。\n2. **驗證正交消光**：點擊「0° 完全消光」或「90° 完全消光」，確認 $I_3 / I_1$ 精準歸零為 `0.00%`。\n3. **核對 30° 算例**：點擊「30° 中間角」，確認通過 P2 為 `75.00%`、通過 P3 為 `18.75%`。",
+          "<InteractiveExperiment id=\"MalusPolarizerSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-8ca437fa",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-3-e83e93",
+            "sectionTitle": "三、動手驗證：調整中間偏振片夾角 $\\alpha$",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器以精確三片理想偏振片公式 $I_3/I_1 = \\frac{1}{4}\\sin^2(2\\alpha)$（固定 P1 為 $0^\\circ$、P3 為 $90^\\circ$，預設中間片 $\\alpha = 45^\\circ$）即時繪製透射率曲線：",
+            "charStart": 2484,
+            "charEnd": 2611,
+            "contentHash": "8ca437fa4066c6488587d7c0d12e8edf7c310c0521c818c237f4c08d96411582",
+            "contextNote": "三、動手驗證：調整中間偏振片夾角 $\\alpha$ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-d8ef9701",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-3-e83e93",
+            "sectionTitle": "三、動手驗證：調整中間偏振片夾角 $\\alpha$",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **核對最大透射**：在預設 $\\alpha = 45^\\circ$ 下，確認通過 P2 剩 `50.00%`、通過 P3 達峰值 `25.00%`（相對於 $I_1$）。",
+            "charStart": 2741,
+            "charEnd": 2830,
+            "contentHash": "d8ef9701434bce959df95ab509815d8d83b3cd69741cb89f3e7fc471d84438de",
+            "contextNote": "三、動手驗證：調整中間偏振片夾角 $\\alpha$ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-f8a16af5",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-3-e83e93",
+            "sectionTitle": "三、動手驗證：調整中間偏振片夾角 $\\alpha$",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **驗證正交消光**：點擊「0° 完全消光」或「90° 完全消光」，確認 $I_3 / I_1$ 精準歸零為 `0.00%`。",
+            "charStart": 2831,
+            "charEnd": 2897,
+            "contentHash": "f8a16af59ea1fe878e896698f28d1fd824fc235cf71c4ba57ce0d27a3b870220",
+            "contextNote": "三、動手驗證：調整中間偏振片夾角 $\\alpha$ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-d1e1d34b",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-3-e83e93",
+            "sectionTitle": "三、動手驗證：調整中間偏振片夾角 $\\alpha$",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **核對 30° 算例**：點擊「30° 中間角」，確認通過 P2 為 `75.00%`、通過 P3 為 `18.75%`。",
+            "charStart": 2898,
+            "charEnd": 2963,
+            "contentHash": "d1e1d34b8beec90bb13daa3e9db3b5fc5c2a38bdbd2fbc12bdc59d2edc0cdf8c",
+            "contextNote": "三、動手驗證：調整中間偏振片夾角 $\\alpha$ · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "MalusPolarizerSimulator"
+      },
+      {
+        "id": "sec-4-ef74d9",
+        "title": "四、理想無損耗偏振片模型的適用邊界",
+        "level": 2,
+        "paragraphs": [
+          "在真實光學實驗與液晶顯示器（LCD）中，須留意兩項實際偏離：\n- **二向色吸收與介面反射損耗**：商用高分子偏振膜（如碘染色 PVA）即使在平行偏振方向亦存在吸收與表面反射損耗，對非偏振光的單片實測透射率通常約 $35\\%\\text{–}42\\%$（而非理想 $50\\%$），因此三片疊加的實測峰值會顯著低於理想 $12.5\\%$。\n- **有限消光比與波長相依性**：真實偏振片在正交 $90^\\circ$ 時仍有極微量漏光（消光比約 $10^3\\text{–}10^5$），且對紫外或紅外波段的偏振效率會隨波長改變。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-78d6a34c",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-4-ef74d9",
+            "sectionTitle": "四、理想無損耗偏振片模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "在真實光學實驗與液晶顯示器（LCD）中，須留意兩項實際偏離：\n- **二向色吸收與介面反射損耗**：商用高分子偏振膜（如碘染色 PVA）即使在平行偏振方向亦存在吸收與表面反射損耗，對非偏振光的單片實測透射率通常約 $35\\%\\text{–}42\\%$（而非理想 $50\\%$），因此三片疊加的實測峰值會顯著低於理想 $12.5\\%$。",
+            "charStart": 3188,
+            "charEnd": 3355,
+            "contentHash": "78d6a34ce26a1192d37ea9afe8f4bc0d451456f01c447876380fa221f4bbfc90",
+            "contextNote": "四、理想無損耗偏振片模型的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-0c3439fa",
+            "articleId": "art-malus-three-polarizer",
+            "sectionId": "sec-4-ef74d9",
+            "sectionTitle": "四、理想無損耗偏振片模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "- **有限消光比與波長相依性**：真實偏振片在正交 $90^\\circ$ 時仍有極微量漏光（消光比約 $10^3\\text{–}10^5$），且對紫外或紅外波段的偏振效率會隨波長改變。",
+            "charStart": 3356,
+            "charEnd": 3449,
+            "contentHash": "0c3439fa71b48f7f71efb0a7dbead855299646497ddf6a2db431aebac16c7b7d",
+            "contextNote": "四、理想無損耗偏振片模型的適用邊界 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1913,
+    "lastIndexedAt": "2026-12-13T07:45:30.646Z"
   },
   {
     "id": "art-marangoni-tears-of-wine",
@@ -52145,7 +52453,7 @@
       }
     ],
     "totalWordCount": 4374,
-    "lastIndexedAt": "2026-12-13T07:40:35.837Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.648Z"
   },
   {
     "id": "art-marcus-inverted-region",
@@ -53426,7 +53734,7 @@
       }
     ],
     "totalWordCount": 10066,
-    "lastIndexedAt": "2026-12-13T07:40:35.840Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.651Z"
   },
   {
     "id": "art-maxwells-demon-entropy",
@@ -54062,7 +54370,7 @@
       }
     ],
     "totalWordCount": 2262,
-    "lastIndexedAt": "2026-12-13T07:40:35.843Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.658Z"
   },
   {
     "id": "art-mcmc-metropolis-hastings",
@@ -54714,7 +55022,7 @@
       }
     ],
     "totalWordCount": 4778,
-    "lastIndexedAt": "2026-12-13T07:40:35.844Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.664Z"
   },
   {
     "id": "art-cof-carbon-capture",
@@ -55378,7 +55686,7 @@
       }
     ],
     "totalWordCount": 4885,
-    "lastIndexedAt": "2026-12-13T07:40:35.846Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.668Z"
   },
   {
     "id": "art-michaelis-menten-hill",
@@ -56074,7 +56382,7 @@
       }
     ],
     "totalWordCount": 5522,
-    "lastIndexedAt": "2026-12-13T07:40:35.855Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.673Z"
   },
   {
     "id": "art-microrna-threshold-dynamics",
@@ -56692,7 +57000,7 @@
       }
     ],
     "totalWordCount": 4553,
-    "lastIndexedAt": "2026-12-13T07:40:35.867Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.676Z"
   },
   {
     "id": "art-milankovitch-ice-age-pacemaker",
@@ -57117,7 +57425,7 @@
       }
     ],
     "totalWordCount": 3202,
-    "lastIndexedAt": "2026-12-13T07:40:35.869Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.679Z"
   },
   {
     "id": "art-muon-g-2-discrepancy",
@@ -58346,7 +58654,7 @@
       }
     ],
     "totalWordCount": 8188,
-    "lastIndexedAt": "2026-12-13T07:40:35.871Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.682Z"
   },
   {
     "id": "art-muon-time-dilation-relativity",
@@ -58780,7 +59088,7 @@
       }
     ],
     "totalWordCount": 3156,
-    "lastIndexedAt": "2026-12-13T07:40:35.875Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.685Z"
   },
   {
     "id": "art-nernst-ghk-resting-potential",
@@ -59188,7 +59496,7 @@
       }
     ],
     "totalWordCount": 3820,
-    "lastIndexedAt": "2026-12-13T07:40:35.876Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.690Z"
   },
   {
     "id": "art-neutral-atom-logical-qubits",
@@ -59758,7 +60066,7 @@
       }
     ],
     "totalWordCount": 3921,
-    "lastIndexedAt": "2026-12-13T07:40:35.878Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.692Z"
   },
   {
     "id": "art-nif-inertial-ignition",
@@ -60476,7 +60784,7 @@
       }
     ],
     "totalWordCount": 5091,
-    "lastIndexedAt": "2026-12-13T07:40:35.880Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.696Z"
   },
   {
     "id": "art-optical-tweezers-dna",
@@ -61012,7 +61320,7 @@
       }
     ],
     "totalWordCount": 3839,
-    "lastIndexedAt": "2026-12-13T07:40:35.882Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.699Z"
   },
   {
     "id": "art-orbital-resonance-tidal-heating",
@@ -61663,7 +61971,7 @@
       }
     ],
     "totalWordCount": 4020,
-    "lastIndexedAt": "2026-12-13T07:40:35.884Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.701Z"
   },
   {
     "id": "art-parker-alfven-surface",
@@ -62274,7 +62582,7 @@
       }
     ],
     "totalWordCount": 4070,
-    "lastIndexedAt": "2026-12-13T07:40:35.885Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.705Z"
   },
   {
     "id": "art-percolation-phase-transition",
@@ -63415,7 +63723,7 @@
       }
     ],
     "totalWordCount": 5617,
-    "lastIndexedAt": "2026-12-13T07:40:35.887Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.709Z"
   },
   {
     "id": "art-photoelectric-einstein-photon",
@@ -63771,7 +64079,7 @@
       }
     ],
     "totalWordCount": 2706,
-    "lastIndexedAt": "2026-12-13T07:40:35.889Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.713Z"
   },
   {
     "id": "art-pta-gravitational-waves",
@@ -64524,7 +64832,7 @@
       }
     ],
     "totalWordCount": 5713,
-    "lastIndexedAt": "2026-12-13T07:40:35.890Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.715Z"
   },
   {
     "id": "art-purcell-scallop-stokes",
@@ -65353,7 +65661,7 @@
       }
     ],
     "totalWordCount": 5748,
-    "lastIndexedAt": "2026-12-13T07:40:35.893Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.721Z"
   },
   {
     "id": "art-quantum-surface-code",
@@ -65995,7 +66303,7 @@
       }
     ],
     "totalWordCount": 3633,
-    "lastIndexedAt": "2026-12-13T07:40:35.896Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.726Z"
   },
   {
     "id": "art-quantum-hall-anyons",
@@ -66868,7 +67176,7 @@
       }
     ],
     "totalWordCount": 4789,
-    "lastIndexedAt": "2026-12-13T07:40:35.899Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.731Z"
   },
   {
     "id": "art-quantum-mpemba-effect",
@@ -67609,7 +67917,7 @@
       }
     ],
     "totalWordCount": 5733,
-    "lastIndexedAt": "2026-12-13T07:40:35.903Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.735Z"
   },
   {
     "id": "art-quantum-tunneling-stm",
@@ -68437,7 +68745,7 @@
       }
     ],
     "totalWordCount": 4935,
-    "lastIndexedAt": "2026-12-13T07:40:35.907Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.738Z"
   },
   {
     "id": "art-quasicrystals-aperiodic",
@@ -69492,7 +69800,7 @@
       }
     ],
     "totalWordCount": 7567,
-    "lastIndexedAt": "2026-12-13T07:40:35.911Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.743Z"
   },
   {
     "id": "art-radiocarbon-dating-libby",
@@ -69813,7 +70121,288 @@
       }
     ],
     "totalWordCount": 2683,
-    "lastIndexedAt": "2026-12-13T07:40:35.915Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.751Z"
+  },
+  {
+    "id": "art-rc-circuit-time-constant",
+    "slug": "rc-circuit-time-constant-exponential",
+    "version": 1,
+    "publishedDate": "2026-12-13",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "exponential_relaxation_circuit",
+    "format": "depth",
+    "formatBadgeText": "電磁學與電路物理",
+    "title": "為何電容充電永遠差一點才滿，而 τ = RC 決定了 63.2% 的關鍵門檻？RC 電路指數充放電",
+    "subtitle": "從 Purcell & Morin（2013）電路微分方程與 Hodgkin & Rushton（1946）神經膜時間常數出發，精算 1τ 至 5τ 之充放電規律",
+    "summary": "相機閃光燈電容蓄能與神經元細胞膜對突觸電流的被動積分，都遵循一階指數弛豫規律——RC 電路充放電方程（常被拿來直觀類比手機充電尾段變慢，但實際鋰電池充電受恆流／恆壓 CC/CV 主動控制，並不等同理想 RC 指數曲線）。在理想串聯 RC 電路中，電容兩端電壓越接近電源電壓 V_s，電阻兩端剩餘壓差越小、充電電流就越小，導致充電曲線呈指數漸近 V_C(t) = V_s(1 − e^(−t/τ))，其特徵時間尺度由時間常數 τ = RC 唯一決定。本文結合 Purcell & Morin《Electricity and Magnetism》與 Hodgkin & Rushton（1946）神經纖維膜電常數經典論文，精算 1τ（充電 63.2% / 放電 36.8%）、2τ（86.5% / 13.5%）、3τ（95.0% / 5.0%）與 5τ（99.3% / 0.7%），並界定集總線性理想元件與高頻寄生電感／漏電流的適用邊界。",
+    "topicIds": [
+      "topic-nonlinear-chaos",
+      "topic-neuro-cognition"
+    ],
+    "tags": [
+      "RC電路",
+      "時間常數",
+      "電容充放電",
+      "指數弛豫",
+      "神經膜時間常數",
+      "電磁學"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "RcCircuitSimulator",
+    "interactiveType": "rc_exponential_relaxation",
+    "estimatedReadTimeMinutes": 12,
+    "leadParagraph": "接上直流電源替一顆空電容充電時，第一個時間常數 τ 就一口氣充進了 63.2% 的電壓；但接下來同樣長度的第二個 τ 只多充了 23.3%，第三個 τ 更只剩 8.5%。為什麼電容充得越滿、進度就越慢，而且只要記住一個神奇數字 τ = RC，就能預測任何電阻與電容組合的充放電節奏？",
+    "quoteLead": "電容電壓每上升一點，推著電荷流進電容的剩餘壓差就少一點——變化速率永遠正比於「距離終點還差多少」，這正是自然界指數弛豫的普遍數學特徵。",
+    "authors": [
+      {
+        "name": "MIRARI 電磁學與電路物理組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-purcell-morin-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973"
+      },
+      {
+        "id": "ref-hodgkin-rushton-1946",
+        "citation": "Hodgkin, A. L., & Rushton, W. A. H. (1946). \"The electrical constants of a crustacean nerve fibre.\" Proceedings of the Royal Society of London B, 133(873), 444–479.",
+        "doi": "10.1098/rspb.1946.0024"
+      }
+    ],
+    "contentHash": "0890c04a0751a0374359b073be7cefda386906caa74039ce02b096e89831a52d",
+    "sections": [
+      {
+        "id": "sec-1-0b35d9",
+        "title": "一、基爾霍夫迴路方程與時間常數 $\\tau = RC$",
+        "level": 2,
+        "paragraphs": [
+          "考慮一組由理想直流電源 $V_s$、線性電阻 $R$ 與初始未帶電電容 $C$（$V_C(0) = 0$）串聯而成的封閉迴路（詳見 Purcell & Morin, 2013）。由基爾霍夫電壓定律 $V_s = I(t) R + V_C(t)$ 與電容定義 $I(t) = C \\frac{\\mathrm{d}V_C}{\\mathrm{d}t}$，得一階線性常微分方程：",
+          "$$R C \\frac{\\mathrm{d}V_C}{\\mathrm{d}t} + V_C(t) = V_s$$",
+          "定義特徵**時間常數 $\\tau = R C$**，直接積分即得**理想 RC 充電曲線**與**從初始電壓 $V_0$ 開始的放電曲線**：",
+          "$$V_{\\text{充}}(t) = V_s \\left(1 - e^{-t/\\tau}\\right), \\qquad V_{\\text{放}}(t) = V_0 e^{-t/\\tau}$$",
+          "請檢驗因次：電阻 $R = V/I$ 單位為 $\\Omega = \\text{V}\\cdot\\text{s/C}$，電容 $C = Q/V$ 單位為 $\\text{F} = \\text{C/V}$，兩者相乘 $\\tau = RC$ 的單位精確為 $(\\text{V}\\cdot\\text{s/C})(\\text{C/V}) = \\text{s}$（時間因次），故指數內 $-t/\\tau$ 無因次。",
+          "以標準無因次時間 $t/\\tau$（例如 $R = 10\\,\\text{k}\\Omega$、$C = 100\\,\\mu\\text{F} \\implies \\tau = 1.00\\,\\text{s}$）對照四個工程關鍵里程碑：\n- **$t = 1\\tau$**：充電達 $1 - e^{-1} \\approx \\mathbf{63.2\\%}$，放電剩 $e^{-1} \\approx \\mathbf{36.8\\%}$；\n- **$t = 2\\tau$**：充電達 $\\mathbf{86.5\\%}$，放電剩 $\\mathbf{13.5\\%}$；\n- **$t = 3\\tau$**：充電達 $\\mathbf{95.0\\%}$，放電剩 $\\mathbf{5.0\\%}$；\n- **$t = 5\\tau$**：充電達 $\\mathbf{99.3\\%}$，放電剩 $\\mathbf{0.7\\%}$（工程上常視為實務穩態）。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-272bc22d",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-1-0b35d9",
+            "sectionTitle": "一、基爾霍夫迴路方程與時間常數 $\\tau = RC$",
+            "paragraphIndex": 0,
+            "exactQuote": "考慮一組由理想直流電源 $V_s$、線性電阻 $R$ 與初始未帶電電容 $C$（$V_C(0) = 0$）串聯而成的封閉迴路（詳見 Purcell & Morin, 2013）。",
+            "charStart": 0,
+            "charEnd": 89,
+            "contentHash": "272bc22de38cfbe663de40254ab3662a17150b6fad4b8c1a04087630f9eb466e",
+            "contextNote": "一、基爾霍夫迴路方程與時間常數 $\\tau = RC$ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-d7cda27f",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-1-0b35d9",
+            "sectionTitle": "一、基爾霍夫迴路方程與時間常數 $\\tau = RC$",
+            "paragraphIndex": 0,
+            "exactQuote": "由基爾霍夫電壓定律 $V_s = I(t) R + V_C(t)$ 與電容定義 $I(t) = C \\frac{\\mathrm{d}V_C}{\\mathrm{d}t}$，得一階線性常微分方程：",
+            "charStart": 90,
+            "charEnd": 186,
+            "contentHash": "d7cda27f1344e560747d229f8a9cd95059e656f8f72fb79529e6c9a9635c67e8",
+            "contextNote": "一、基爾霍夫迴路方程與時間常數 $\\tau = RC$ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-073a58c4",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-1-0b35d9",
+            "sectionTitle": "一、基爾霍夫迴路方程與時間常數 $\\tau = RC$",
+            "paragraphIndex": 2,
+            "exactQuote": "定義特徵**時間常數 $\\tau = R C$**，直接積分即得**理想 RC 充電曲線**與**從初始電壓 $V_0$ 開始的放電曲線**：",
+            "charStart": 374,
+            "charEnd": 445,
+            "contentHash": "073a58c413d104872515b56657e6a88022d69c5720adb975a326ea0f167f7949",
+            "contextNote": "一、基爾霍夫迴路方程與時間常數 $\\tau = RC$ · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-507d3412",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-1-0b35d9",
+            "sectionTitle": "一、基爾霍夫迴路方程與時間常數 $\\tau = RC$",
+            "paragraphIndex": 4,
+            "exactQuote": "請檢驗因次：電阻 $R = V/I$ 單位為 $\\Omega = \\text{V}\\cdot\\text{s/C}$，電容 $C = Q/V$ 單位為 $\\text{F} = \\text{C/V}$，兩者相乘 $\\tau = RC$ 的單位精確為 $(\\text{V}\\cdot\\text{s/C})(\\text{C/V}) = \\text{s}$（時間因次），故指數內 $-t/\\tau$ 無因次。",
+            "charStart": 519,
+            "charEnd": 718,
+            "contentHash": "507d34124817ac4154a461fc914b956cf68b1d0cb025a63636c79cd637e7d9bf",
+            "contextNote": "一、基爾霍夫迴路方程與時間常數 $\\tau = RC$ · 第 5 段"
+          },
+          {
+            "sentenceId": "sent-44ac19dd",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-1-0b35d9",
+            "sectionTitle": "一、基爾霍夫迴路方程與時間常數 $\\tau = RC$",
+            "paragraphIndex": 5,
+            "exactQuote": "以標準無因次時間 $t/\\tau$（例如 $R = 10\\,\\text{k}\\Omega$、$C = 100\\,\\mu\\text{F} \\implies \\tau = 1.00\\,\\text{s}$）對照四個工程關鍵里程碑：\n- **$t = 1\\tau$**：充電達 $1 - e^{-1} \\approx \\mathbf{63.2\\%}$，放電剩 $e^{-1} \\approx \\mathbf{36.8\\%}$；\n- **$t = 2\\tau$**：充電達 $\\mathbf{86.5\\%}$，放電剩 $\\mathbf{13.5\\%}$；\n- **$t = 3\\tau$**：充電達 $\\mathbf{95.0\\%}$，放電剩 $\\mathbf{5.0\\%}$；\n- **$t = 5\\tau$**：充電達 $\\mathbf{99.3\\%}$，放電剩 $\\mathbf{0.7\\%}$（工程上常視為實務穩態）。",
+            "charStart": 920,
+            "charEnd": 1328,
+            "contentHash": "44ac19dda0dda2b3bcdcc04003e9ccd2e8c9d07a8553b7519b7f483c9e23126b",
+            "contextNote": "一、基爾霍夫迴路方程與時間常數 $\\tau = RC$ · 第 6 段"
+          }
+        ],
+        "formulas": [
+          "$$R C \\frac{\\mathrm{d}V_C}{\\mathrm{d}t} + V_C(t) = V_s$$",
+          "$$V_{\\text{充}}(t) = V_s \\left(1 - e^{-t/\\tau}\\right), \\qquad V_{\\text{放}}(t) = V_0 e^{-t/\\tau}$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-30d499",
+        "title": "二、從電子濾波器到神經元細胞膜時間常數 $\\tau_m$",
+        "level": 2,
+        "paragraphs": [
+          "這套數學模型遠不只出現在電路板上。1946 年，Alan L. Hodgkin 與 W. A. H. Rushton 在《Proceedings of the Royal Society B》發表經典神經生物物理論文，將甲殼類神經纖維的雙層脂質細胞膜建模為並聯的膜電阻 $R_m$ 與膜電容 $C_m$，定義出**神經膜時間常數 $\\tau_m = R_m C_m$**（典型值約數毫秒至數十毫秒）。$\\tau_m$ 決定了神經元如何對前後抵達的突觸輸入訊號進行「時間總和（Temporal Summation）」——$\\tau_m$ 越長，細胞膜電壓衰減越慢，越容易整合時間上分散的微弱訊號。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-8618628c",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-2-30d499",
+            "sectionTitle": "二、從電子濾波器到神經元細胞膜時間常數 $\\tau_m$",
+            "paragraphIndex": 0,
+            "exactQuote": "這套數學模型遠不只出現在電路板上。",
+            "charStart": 1739,
+            "charEnd": 1756,
+            "contentHash": "8618628cea931f0d537a180bff16375d52bbc800340a0335a76e47f62091a59e",
+            "contextNote": "二、從電子濾波器到神經元細胞膜時間常數 $\\tau_m$ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-23d346c0",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-2-30d499",
+            "sectionTitle": "二、從電子濾波器到神經元細胞膜時間常數 $\\tau_m$",
+            "paragraphIndex": 0,
+            "exactQuote": "1946 年，Alan L. Hodgkin 與 W. A. H. Rushton 在《Proceedings of the Royal Society B》發表經典神經生物物理論文，將甲殼類神經纖維的雙層脂質細胞膜建模為並聯的膜電阻 $R_m$ 與膜電容 $C_m$，定義出**神經膜時間常數 $\\tau_m = R_m C_m$**（典型值約數毫秒至數十毫秒）。",
+            "charStart": 1757,
+            "charEnd": 1940,
+            "contentHash": "23d346c013b4d373f06defd41804e9b9b6d6e21f744fded1d474c09a3858563a",
+            "contextNote": "二、從電子濾波器到神經元細胞膜時間常數 $\\tau_m$ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-1f8e7060",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-2-30d499",
+            "sectionTitle": "二、從電子濾波器到神經元細胞膜時間常數 $\\tau_m$",
+            "paragraphIndex": 0,
+            "exactQuote": "$\\tau_m$ 決定了神經元如何對前後抵達的突觸輸入訊號進行「時間總和（Temporal Summation）」——$\\tau_m$ 越長，細胞膜電壓衰減越慢，越容易整合時間上分散的微弱訊號。",
+            "charStart": 1941,
+            "charEnd": 2038,
+            "contentHash": "1f8e7060d933abc26a1d51800f577fb8f88cecebf7e1285f396e0e4c424a90c4",
+            "contextNote": "二、從電子濾波器到神經元細胞膜時間常數 $\\tau_m$ · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-919168",
+        "title": "三、動手驗證：調整電阻 $R$、電容 $C$ 與時間倍率 $t/\\tau$",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器以精確理想 RC 充放電公式同步繪製 $0$ 至 $5\\tau$ 的充電與放電曲線（預設電源 $V_s = 10.0\\,\\text{V}$、$R = 10\\,\\text{k}\\Omega$、$C = 100\\,\\mu\\text{F} \\implies \\tau = 1.00\\,\\text{s}$、觀測時間 $t = 1.0\\tau$）：",
+          "1. **核對 $1\\tau$ 門檻**：在預設 $t = 1.0\\tau$ 下，確認充電比例為 `63.2%`（`6.32 V`）、放電剩餘 `36.8%`（`3.68 V`）。\n2. **驗證 $3\\tau$ 與 $5\\tau$ 穩態**：依序點擊「t = 3τ (95.0%)」與「t = 5τ (99.3%)」，確認充電電壓分別升至 `9.50 V` 與 `9.93 V`，放電電壓降至 `0.50 V` 與 `0.07 V`。\n3. **驗證 $\\tau = RC$ 縮放**：調高電阻 $R$ 或電容 $C$，觀察時間常數 $\\tau$ 線性增大，達到相同充電百分比所需的實際秒數等比例拉長。",
+          "<InteractiveExperiment id=\"RcCircuitSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-a9d0c93e",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-3-919168",
+            "sectionTitle": "三、動手驗證：調整電阻 $R$、電容 $C$ 與時間倍率 $t/\\tau$",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器以精確理想 RC 充放電公式同步繪製 $0$ 至 $5\\tau$ 的充電與放電曲線（預設電源 $V_s = 10.0\\,\\text{V}$、$R = 10\\,\\text{k}\\Omega$、$C = 100\\,\\mu\\text{F} \\implies \\tau = 1.00\\,\\text{s}$、觀測時間 $t = 1.0\\tau$）：",
+            "charStart": 2338,
+            "charEnd": 2512,
+            "contentHash": "a9d0c93ee09cd6172466681746adaa46cfd4437836fb972788ffd42bd6884dff",
+            "contextNote": "三、動手驗證：調整電阻 $R$、電容 $C$ 與時間倍率 $t/\\tau$ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-620e9ee7",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-3-919168",
+            "sectionTitle": "三、動手驗證：調整電阻 $R$、電容 $C$ 與時間倍率 $t/\\tau$",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **核對 $1\\tau$ 門檻**：在預設 $t = 1.0\\tau$ 下，確認充電比例為 `63.2%`（`6.32 V`）、放電剩餘 `36.8%`（`3.68 V`）。",
+            "charStart": 2689,
+            "charEnd": 2779,
+            "contentHash": "620e9ee7a549bc026180ee972c322e393b9f01c46323b341d709e81a8c825698",
+            "contextNote": "三、動手驗證：調整電阻 $R$、電容 $C$ 與時間倍率 $t/\\tau$ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-130e283c",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-3-919168",
+            "sectionTitle": "三、動手驗證：調整電阻 $R$、電容 $C$ 與時間倍率 $t/\\tau$",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **驗證 $3\\tau$ 與 $5\\tau$ 穩態**：依序點擊「t = 3τ (95.0%)」與「t = 5τ (99.3%)」，確認充電電壓分別升至 `9.50 V` 與 `9.93 V`，放電電壓降至 `0.50 V` 與 `0.07 V`。",
+            "charStart": 2780,
+            "charEnd": 2907,
+            "contentHash": "130e283c8a24e1e0932284960d85f085b352f0a9d558f0be25f4ea34a8a17b9a",
+            "contextNote": "三、動手驗證：調整電阻 $R$、電容 $C$ 與時間倍率 $t/\\tau$ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-b94d8de7",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-3-919168",
+            "sectionTitle": "三、動手驗證：調整電阻 $R$、電容 $C$ 與時間倍率 $t/\\tau$",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **驗證 $\\tau = RC$ 縮放**：調高電阻 $R$ 或電容 $C$，觀察時間常數 $\\tau$ 線性增大，達到相同充電百分比所需的實際秒數等比例拉長。",
+            "charStart": 2908,
+            "charEnd": 2991,
+            "contentHash": "b94d8de705cbb8e30a3cf6ef5f0158bfa4b2b84124223641a7b31a743af6730e",
+            "contextNote": "三、動手驗證：調整電阻 $R$、電容 $C$ 與時間倍率 $t/\\tau$ · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "RcCircuitSimulator"
+      },
+      {
+        "id": "sec-4-1256bb",
+        "title": "四、理想集總 RC 模型的適用邊界",
+        "level": 2,
+        "paragraphs": [
+          "在實際電路與生物膜應用中須留意兩項邊界：\n- **寄生電感與等效串聯電阻（ESR）**：真實電容存在內部 ESR 與導線寄生電感，在極高頻率（MHz 以上）或極快脈衝切換時，電路會轉為二階 RLC 響應而出現振鈴過衝。\n- **神經元主動離子通道**：Hodgkin–Rushton 被動 RC 膜模型僅適用於閾下微弱電位變化；一旦膜電位跨過閾值觸發電壓門控鈉鉀通道，細胞膜電導呈強烈非線性，須改用 Hodgkin–Huxley 方程描述動作電位。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-036ddc3e",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-4-1256bb",
+            "sectionTitle": "四、理想集總 RC 模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "在實際電路與生物膜應用中須留意兩項邊界：\n- **寄生電感與等效串聯電阻（ESR）**：真實電容存在內部 ESR 與導線寄生電感，在極高頻率（MHz 以上）或極快脈衝切換時，電路會轉為二階 RLC 響應而出現振鈴過衝。",
+            "charStart": 3296,
+            "charEnd": 3405,
+            "contentHash": "036ddc3e9fb5de4bb2ce755ab06a7aa2cd3c68a33eaa43082eb263a95d8eb402",
+            "contextNote": "四、理想集總 RC 模型的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-5c68d578",
+            "articleId": "art-rc-circuit-time-constant",
+            "sectionId": "sec-4-1256bb",
+            "sectionTitle": "四、理想集總 RC 模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "- **神經元主動離子通道**：Hodgkin–Rushton 被動 RC 膜模型僅適用於閾下微弱電位變化；一旦膜電位跨過閾值觸發電壓門控鈉鉀通道，細胞膜電導呈強烈非線性，須改用 Hodgkin–Huxley 方程描述動作電位。",
+            "charStart": 3406,
+            "charEnd": 3520,
+            "contentHash": "5c68d578a8a1c493eae58655009c8f0c0b445279ada6d1769d66ea36ebcac88d",
+            "contextNote": "四、理想集總 RC 模型的適用邊界 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1956,
+    "lastIndexedAt": "2026-12-13T07:45:30.752Z"
   },
   {
     "id": "art-rfdiffusion-protein-design",
@@ -70548,7 +71137,7 @@
       }
     ],
     "totalWordCount": 5187,
-    "lastIndexedAt": "2026-12-13T07:40:35.917Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.757Z"
   },
   {
     "id": "art-rna-world-ribozyme",
@@ -71197,7 +71786,7 @@
       }
     ],
     "totalWordCount": 3321,
-    "lastIndexedAt": "2026-12-13T07:40:35.919Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.761Z"
   },
   {
     "id": "art-rutherford-scattering",
@@ -71873,7 +72462,7 @@
       }
     ],
     "totalWordCount": 5207,
-    "lastIndexedAt": "2026-12-13T07:40:35.921Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.763Z"
   },
   {
     "id": "art-sandpile-soc",
@@ -72364,7 +72953,7 @@
       }
     ],
     "totalWordCount": 3590,
-    "lastIndexedAt": "2026-12-13T07:40:35.923Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.765Z"
   },
   {
     "id": "art-shannon-channel-capacity",
@@ -73015,7 +73604,7 @@
       }
     ],
     "totalWordCount": 4470,
-    "lastIndexedAt": "2026-12-13T07:40:35.926Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.767Z"
   },
   {
     "id": "art-shear-thickening-jamming",
@@ -73605,7 +74194,7 @@
       }
     ],
     "totalWordCount": 4621,
-    "lastIndexedAt": "2026-12-13T07:40:35.929Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.770Z"
   },
   {
     "id": "art-sonoluminescence-sbsl",
@@ -74627,7 +75216,7 @@
       }
     ],
     "totalWordCount": 7202,
-    "lastIndexedAt": "2026-12-13T07:40:35.932Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.774Z"
   },
   {
     "id": "art-sir-epidemic-herd-immunity",
@@ -75166,7 +75755,7 @@
       }
     ],
     "totalWordCount": 3939,
-    "lastIndexedAt": "2026-12-13T07:40:35.935Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.779Z"
   },
   {
     "id": "art-snell-total-internal-reflection",
@@ -75496,7 +76085,7 @@
       }
     ],
     "totalWordCount": 2373,
-    "lastIndexedAt": "2026-12-13T07:40:35.937Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.782Z"
   },
   {
     "id": "art-snn-neuromorphic-compute",
@@ -76116,7 +76705,348 @@
       }
     ],
     "totalWordCount": 3713,
-    "lastIndexedAt": "2026-12-13T07:40:35.939Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.785Z"
+  },
+  {
+    "id": "art-stefan-boltzmann-planetary-temp",
+    "slug": "stefan-boltzmann-planetary-equilibrium-temperature",
+    "version": 1,
+    "publishedDate": "2026-12-13",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "planetary_energy_balance",
+    "format": "depth",
+    "formatBadgeText": "行星氣候與熱輻射物理",
+    "title": "地球的有效輻射溫度為何只有 −18.6°C？史蒂芬－波茲曼定律與行星能量平衡",
+    "subtitle": "從 Kopp & Lean（2011）太陽總輻照度精測與 Pierrehumbert（2010）行星氣候物理出發，精算地球、火星與金星的有效輻射溫度 T_eq",
+    "summary": "一顆行星持續吸收恆星照射的短波能量，同時向深空發射紅外熱輻射。由史蒂芬－波茲曼定律 j* = σT⁴（σ ≈ 5.6704×10⁻⁸ W·m⁻²·K⁻⁴）建立全球平均輻射能量平衡，即可求得行星的有效輻射溫度 T_eq = [S₀(1 − A)/(4σ)]^(1/4)。本文結合 G. Kopp & J. L. Lean（2011）衛星精測太陽常數 S₀ = 1,361 W/m² 與 Raymond T. Pierrehumbert（2010）《Principles of Planetary Climate》，以現今實測邦德反照率（含地球與金星雲層反射）精算地球（A = 0.30 → 254.6 K / −18.6°C）、火星（S₀ = 589 W/m², A = 0.25 → 210.1 K / −63.1°C）與金星（S₀ = 2,601 W/m², A = 0.76 → 229.0 K / −44.1°C），釐清此為給定現今反照率下的有效發射溫度（非移除大氣的反事實預測），並說明幾何因子 1/4 與熱再分配均溫近似之區別。",
+    "topicIds": [
+      "topic-climate-earth",
+      "topic-thermodynamics-statmech"
+    ],
+    "tags": [
+      "史蒂芬波茲曼定律",
+      "行星平衡溫度",
+      "反照率",
+      "溫室效應",
+      "太陽常數",
+      "行星氣候"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "PlanetaryTempSimulator",
+    "interactiveType": "stefan_boltzmann_planet",
+    "estimatedReadTimeMinutes": 13,
+    "leadParagraph": "金星比地球更靠近太陽，接收到的太陽能幾乎是地球的兩倍；但如果只算「吸進來的陽光」和「發出去的紅外線」平衡，金星的理論平衡溫度竟然比地球還要冷上二十五度！更令人驚訝的是，照同一條公式算下來，地球的平衡溫度竟然只有零下 18.6°C——究竟是公式算錯了，還是少了什麼關鍵角色？",
+    "quoteLead": "行星有效輻射溫度 T_eq = [S₀(1 − A)/(4σ)]^(1/4) 描述的是從太空觀測到的等價黑體發射溫度；它採用現今反照率，並非「移除大氣後的反事實地表溫度」。",
+    "authors": [
+      {
+        "name": "MIRARI 行星氣候與熱輻射物理組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-pierrehumbert-2010",
+        "citation": "Pierrehumbert, R. T. (2010). Principles of Planetary Climate. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511780783"
+      },
+      {
+        "id": "ref-kopp-lean-2011",
+        "citation": "Kopp, G., & Lean, J. L. (2011). \"A new, lower value of total solar irradiance: Evidence and climate significance.\" Geophysical Research Letters, 38(1), L01706.",
+        "doi": "10.1029/2010GL045777"
+      }
+    ],
+    "contentHash": "9a468c7779b70b590a1eba0aef7ec6a93270d01e7ee6ef6c47bc1077c212a176",
+    "sections": [
+      {
+        "id": "sec-1-a76a21",
+        "title": "一、史蒂芬－波茲曼定律與行星能量平衡",
+        "level": 2,
+        "paragraphs": [
+          "任何處於熱平衡的理想黑體，其單位表面積向外發射的總電磁輻射功率（輻射通量密度）嚴格正比於絕對溫度的四次方，即**史蒂芬－波茲曼定律（Stefan–Boltzmann Law）**：",
+          "$$j^* = \\sigma T^4$$",
+          "其中史蒂芬－波茲曼常數 $\\sigma = 5.670374419 \\times 10^{-8}\\,\\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{K}^{-4}$。",
+          "考慮一顆半徑為 $R$、現今球面邦德反照率（Bond Albedo）為 $A$、處於恆星輻照度 $S_0$（單位 $\\text{W/m}^2$）下的行星（詳見 Pierrehumbert, 2010）。行星攔截陽光的截面積為圓盤面積 $\\pi R^2$，吸收總功率為 $P_{\\text{in}} = \\pi R^2 S_0 (1 - A)$；而整個球面面積為 $4\\pi R^2$，全球平均單位面積吸收通量即為 $S_0(1 - A)/4$（此幾何因子 $1/4$ 單純源自球體截面與表面積之比，不取決於自轉速度）。若進一步以單一等價黑體溫度 $T_{\\text{eq}}$ 代表全球平均紅外發射，即得**行星有效輻射溫度（Effective Radiating Temperature）**：",
+          "$$T_{\\text{eq}} = \\left[\\frac{S_0 (1 - A)}{4\\sigma}\\right]^{1/4}$$",
+          "請檢驗因次：$S_0$ 為 $\\text{W/m}^2$，$(1 - A)$ 與 $4$ 無因次，除以 $\\sigma$（$\\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{K}^{-4}$）精確得 $[\\text{K}^4]$，開四次方根得絕對溫度 $[\\text{K}]$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-aaedd901",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-1-a76a21",
+            "sectionTitle": "一、史蒂芬－波茲曼定律與行星能量平衡",
+            "paragraphIndex": 0,
+            "exactQuote": "任何處於熱平衡的理想黑體，其單位表面積向外發射的總電磁輻射功率（輻射通量密度）嚴格正比於絕對溫度的四次方，即**史蒂芬－波茲曼定律（Stefan–Boltzmann Law）**：",
+            "charStart": 0,
+            "charEnd": 90,
+            "contentHash": "aaedd90156e05f6448b71203b8927932bcdcba4bb3cd62ca41f118c179cf203b",
+            "contextNote": "一、史蒂芬－波茲曼定律與行星能量平衡 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-8663b818",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-1-a76a21",
+            "sectionTitle": "一、史蒂芬－波茲曼定律與行星能量平衡",
+            "paragraphIndex": 2,
+            "exactQuote": "其中史蒂芬－波茲曼常數 $\\sigma = 5.670374419 \\times 10^{-8}\\,\\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{K}^{-4}$。",
+            "charStart": 183,
+            "charEnd": 279,
+            "contentHash": "8663b818edb5d447c844a9a8e3f06e4496afc533b5768ab8070411a3f3e749d9",
+            "contextNote": "一、史蒂芬－波茲曼定律與行星能量平衡 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-ff4fc279",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-1-a76a21",
+            "sectionTitle": "一、史蒂芬－波茲曼定律與行星能量平衡",
+            "paragraphIndex": 3,
+            "exactQuote": "考慮一顆半徑為 $R$、現今球面邦德反照率（Bond Albedo）為 $A$、處於恆星輻照度 $S_0$（單位 $\\text{W/m}^2$）下的行星（詳見 Pierrehumbert, 2010）。",
+            "charStart": 378,
+            "charEnd": 479,
+            "contentHash": "ff4fc27924f951a6dfdf1cef5f77c32724f20bbf85d515b385fbe3b1deb77a9c",
+            "contextNote": "一、史蒂芬－波茲曼定律與行星能量平衡 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-ebc3fda9",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-1-a76a21",
+            "sectionTitle": "一、史蒂芬－波茲曼定律與行星能量平衡",
+            "paragraphIndex": 3,
+            "exactQuote": "行星攔截陽光的截面積為圓盤面積 $\\pi R^2$，吸收總功率為 $P_{\\text{in}} = \\pi R^2 S_0 (1 - A)$；而整個球面面積為 $4\\pi R^2$，全球平均單位面積吸收通量即為 $S_0(1 - A)/4$（此幾何因子 $1/4$ 單純源自球體截面與表面積之比，不取決於自轉速度）。",
+            "charStart": 480,
+            "charEnd": 638,
+            "contentHash": "ebc3fda9b0044675df120615ec31db28fb373e50fd12a33089a99b8232b1bc42",
+            "contextNote": "一、史蒂芬－波茲曼定律與行星能量平衡 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-bf39d058",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-1-a76a21",
+            "sectionTitle": "一、史蒂芬－波茲曼定律與行星能量平衡",
+            "paragraphIndex": 3,
+            "exactQuote": "若進一步以單一等價黑體溫度 $T_{\\text{eq}}$ 代表全球平均紅外發射，即得**行星有效輻射溫度（Effective Radiating Temperature）**：",
+            "charStart": 639,
+            "charEnd": 728,
+            "contentHash": "bf39d0582e7c501177d367a744fc6cdd106d3c8b4d0faf70240d84d60cf01311",
+            "contextNote": "一、史蒂芬－波茲曼定律與行星能量平衡 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-a8d18e36",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-1-a76a21",
+            "sectionTitle": "一、史蒂芬－波茲曼定律與行星能量平衡",
+            "paragraphIndex": 5,
+            "exactQuote": "請檢驗因次：$S_0$ 為 $\\text{W/m}^2$，$(1 - A)$ 與 $4$ 無因次，除以 $\\sigma$（$\\text{W}\\cdot\\text{m}^{-2}\\cdot\\text{K}^{-4}$）精確得 $[\\text{K}^4]$，開四次方根得絕對溫度 $[\\text{K}]$。",
+            "charStart": 1079,
+            "charEnd": 1230,
+            "contentHash": "a8d18e36ff0534aea47caad01f70b04b7c1896a0e39140629b19f7accd4ef067",
+            "contextNote": "一、史蒂芬－波茲曼定律與行星能量平衡 · 第 6 段"
+          }
+        ],
+        "formulas": [
+          "$$j^* = \\sigma T^4$$",
+          "$$T_{\\text{eq}} = \\left[\\frac{S_0 (1 - A)}{4\\sigma}\\right]^{1/4}$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-5c9a19",
+        "title": "二、地球、火星與金星的平衡溫度對照",
+        "level": 2,
+        "paragraphs": [
+          "採用 G. Kopp 與 J. L. Lean（2011）在《Geophysical Research Letters》確立的地球軌道太陽總輻照度 $S_0 = 1{,}361\\,\\text{W/m}^2$，對照太陽系三顆類地行星的代表參數：\n- **地球（$S_0 = 1{,}361\\,\\text{W/m}^2$，現今 $A = 0.30$）**：$T_{\\text{eq}} = \\mathbf{254.6\\,\\text{K}}$（$\\mathbf{-18.6^\\circ\\text{C}}$）。實際全球平均地表溫度約 $288\\,\\text{K}$（$+15^\\circ\\text{C}$），較 $T_{\\text{eq}}$ 高出約 $33\\,\\text{K}$。需強調的是，現今 $A = 0.30$ 已包含大氣雲層與冰雪的反射貢獻，因此 $254.6\\,\\text{K}$ 是「給定現今反照率下的有效輻射溫度」，**並非移除地球大氣後的反事實地表預測**，該差值亦不宜直接視為精確的溫室增溫量。\n- **火星（$S_0 = 589\\,\\text{W/m}^2$，$A = 0.25$）**：$T_{\\text{eq}} = \\mathbf{210.1\\,\\text{K}}$（$\\mathbf{-63.1^\\circ\\text{C}}$），因稀薄大氣的紅外不透明度低，實測平均地表溫與 $T_{\\text{eq}}$ 較為接近。\n- **金星（$S_0 = 2{,}601\\,\\text{W/m}^2$，現今 $A = 0.76$）**：高反照率濃密硫酸雲反射了超過四分之三的陽光，使金星在現今反照率下的有效輻射溫度僅 $\\mathbf{229.0\\,\\text{K}}$（$\\mathbf{-44.1^\\circ\\text{C}}$），反而低於地球；而其濃厚 $\\text{CO}_2$ 大氣下的真實地表溫度則高達約 $737\\,\\text{K}$（$+464^\\circ\\text{C}$）。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-a03e1d58",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-2-5c9a19",
+            "sectionTitle": "二、地球、火星與金星的平衡溫度對照",
+            "paragraphIndex": 0,
+            "exactQuote": "採用 G. Kopp 與 J. L. Lean（2011）在《Geophysical Research Letters》確立的地球軌道太陽總輻照度 $S_0 = 1{,}361\\,\\text{W/m}^2$，對照太陽系三顆類地行星的代表參數：\n- **地球（$S_0 = 1{,}361\\,\\text{W/m}^2$，現今 $A = 0.30$）**：$T_{\\text{eq}} = \\mathbf{254.6\\,\\text{K}}$（$\\mathbf{-18.6^\\circ\\text{C}}$）。",
+            "charStart": 1384,
+            "charEnd": 1635,
+            "contentHash": "a03e1d58ddfc1f8a373ffb19655db26ad7d12a44de75d5f0e4e6793325d2fce4",
+            "contextNote": "二、地球、火星與金星的平衡溫度對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-5d865274",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-2-5c9a19",
+            "sectionTitle": "二、地球、火星與金星的平衡溫度對照",
+            "paragraphIndex": 0,
+            "exactQuote": "實際全球平均地表溫度約 $288\\,\\text{K}$（$+15^\\circ\\text{C}$），較 $T_{\\text{eq}}$ 高出約 $33\\,\\text{K}$。",
+            "charStart": 1636,
+            "charEnd": 1722,
+            "contentHash": "5d8652740da4464b170f8b45012134cd7b759b931bb7069e4e364e8287134019",
+            "contextNote": "二、地球、火星與金星的平衡溫度對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-83d8e573",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-2-5c9a19",
+            "sectionTitle": "二、地球、火星與金星的平衡溫度對照",
+            "paragraphIndex": 0,
+            "exactQuote": "需強調的是，現今 $A = 0.30$ 已包含大氣雲層與冰雪的反射貢獻，因此 $254.6\\,\\text{K}$ 是「給定現今反照率下的有效輻射溫度」，**並非移除地球大氣後的反事實地表預測**，該差值亦不宜直接視為精確的溫室增溫量。",
+            "charStart": 1723,
+            "charEnd": 1840,
+            "contentHash": "83d8e5736400fcac92715182bd280eeb249f1556a9228f5744e157abc2b18204",
+            "contextNote": "二、地球、火星與金星的平衡溫度對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-8c1b1f7a",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-2-5c9a19",
+            "sectionTitle": "二、地球、火星與金星的平衡溫度對照",
+            "paragraphIndex": 0,
+            "exactQuote": "- **火星（$S_0 = 589\\,\\text{W/m}^2$，$A = 0.25$）**：$T_{\\text{eq}} = \\mathbf{210.1\\,\\text{K}}$（$\\mathbf{-63.1^\\circ\\text{C}}$），因稀薄大氣的紅外不透明度低，實測平均地表溫與 $T_{\\text{eq}}$ 較為接近。",
+            "charStart": 1841,
+            "charEnd": 2007,
+            "contentHash": "8c1b1f7afbaf60d3f93e7e6dcc5183d4487ca36f612e220e6cdad5c3974739b6",
+            "contextNote": "二、地球、火星與金星的平衡溫度對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-8e7bf80c",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-2-5c9a19",
+            "sectionTitle": "二、地球、火星與金星的平衡溫度對照",
+            "paragraphIndex": 0,
+            "exactQuote": "- **金星（$S_0 = 2{,}601\\,\\text{W/m}^2$，現今 $A = 0.76$）**：高反照率濃密硫酸雲反射了超過四分之三的陽光，使金星在現今反照率下的有效輻射溫度僅 $\\mathbf{229.0\\,\\text{K}}$（$\\mathbf{-44.1^\\circ\\text{C}}$），反而低於地球；而其濃厚 $\\text{CO}_2$ 大氣下的真實地表溫度則高達約 $737\\,\\text{K}$（$+464^\\circ\\text{C}$）。",
+            "charStart": 2008,
+            "charEnd": 2241,
+            "contentHash": "8e7bf80ccef86182a804019559e469eb11e8bd9a89a0ff7553ae995492db1792",
+            "contextNote": "二、地球、火星與金星的平衡溫度對照 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-d30aee",
+        "title": "三、動手驗證：太陽輻照度、反照率與有效輻射溫度 $T_{\\text{eq}}$",
+        "level": 2,
+        "paragraphs": [
+          "下方模擬器以精確史蒂芬－波茲曼能量平衡公式 $T_{\\text{eq}} = [S_0(1 - A)/(4\\sigma)]^{1/4}$ 繪製有效輻射溫度隨反照率 $A$ 之變化曲線（預設地球現今參數 $S_0 = 1{,}361\\,\\text{W/m}^2$、$A = 0.30$）：",
+          "1. **核對地球預設**：在預設 $S_0 = 1{,}361\\,\\text{W/m}^2$、$A = 0.30$ 下，確認有效輻射溫度 $T_{\\text{eq}} = 254.6\\,\\text{K}$（`-18.6°C`）。\n2. **切換火星與金星**：依序點擊「火星 (589 W/m², A=0.25)」與「金星 (2601 W/m², A=0.76)」，核對火星 `210.1 K (-63.1°C)` 與金星 `229.0 K (-44.1°C)`，驗證高雲層反照率如何大幅壓低有效輻射溫度。\n3. **測試冰雪反照率效應**：在地球輻照度下將反照率 $A$ 調高至 `0.60`，觀察 $T_{\\text{eq}}$ 進一步下降，體會高反照率對全球吸收通量的影響。",
+          "<InteractiveExperiment id=\"PlanetaryTempSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-4db9951b",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-3-d30aee",
+            "sectionTitle": "三、動手驗證：太陽輻照度、反照率與有效輻射溫度 $T_{\\text{eq}}$",
+            "paragraphIndex": 0,
+            "exactQuote": "下方模擬器以精確史蒂芬－波茲曼能量平衡公式 $T_{\\text{eq}} = [S_0(1 - A)/(4\\sigma)]^{1/4}$ 繪製有效輻射溫度隨反照率 $A$ 之變化曲線（預設地球現今參數 $S_0 = 1{,}361\\,\\text{W/m}^2$、$A = 0.30$）：",
+            "charStart": 3099,
+            "charEnd": 3242,
+            "contentHash": "4db9951b415e24b511d375d13cdc65fb2127a1eed31dd25be45cce466a7f6a32",
+            "contextNote": "三、動手驗證：太陽輻照度、反照率與有效輻射溫度 $T_{\\text{eq}}$ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-2244925e",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-3-d30aee",
+            "sectionTitle": "三、動手驗證：太陽輻照度、反照率與有效輻射溫度 $T_{\\text{eq}}$",
+            "paragraphIndex": 1,
+            "exactQuote": "1. **核對地球預設**：在預設 $S_0 = 1{,}361\\,\\text{W/m}^2$、$A = 0.30$ 下，確認有效輻射溫度 $T_{\\text{eq}} = 254.6\\,\\text{K}$（`-18.6°C`）。",
+            "charStart": 3388,
+            "charEnd": 3503,
+            "contentHash": "2244925e636063559716d42e3bff90807fe2a814d4334cf0731be15ff5c0d4dd",
+            "contextNote": "三、動手驗證：太陽輻照度、反照率與有效輻射溫度 $T_{\\text{eq}}$ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-88772d5c",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-3-d30aee",
+            "sectionTitle": "三、動手驗證：太陽輻照度、反照率與有效輻射溫度 $T_{\\text{eq}}$",
+            "paragraphIndex": 1,
+            "exactQuote": "2. **切換火星與金星**：依序點擊「火星 (589 W/m², A=0.25)」與「金星 (2601 W/m², A=0.76)」，核對火星 `210.1 K (-63.1°C)` 與金星 `229.0 K (-44.1°C)`，驗證高雲層反照率如何大幅壓低有效輻射溫度。",
+            "charStart": 3504,
+            "charEnd": 3642,
+            "contentHash": "88772d5ceb71a654f678b2393e48eaf20ec52b810e8411d10997ea2bf97cf021",
+            "contextNote": "三、動手驗證：太陽輻照度、反照率與有效輻射溫度 $T_{\\text{eq}}$ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-3f5e83b4",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-3-d30aee",
+            "sectionTitle": "三、動手驗證：太陽輻照度、反照率與有效輻射溫度 $T_{\\text{eq}}$",
+            "paragraphIndex": 1,
+            "exactQuote": "3. **測試冰雪反照率效應**：在地球輻照度下將反照率 $A$ 調高至 `0.60`，觀察 $T_{\\text{eq}}$ 進一步下降，體會高反照率對全球吸收通量的影響。",
+            "charStart": 3643,
+            "charEnd": 3729,
+            "contentHash": "3f5e83b4237150a76ca7fcc0d9c461800930058129322dcc7b91b473b02b22b0",
+            "contextNote": "三、動手驗證：太陽輻照度、反照率與有效輻射溫度 $T_{\\text{eq}}$ · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "PlanetaryTempSimulator"
+      },
+      {
+        "id": "sec-4-1970bd",
+        "title": "四、有效輻射溫度模型的適用邊界",
+        "level": 2,
+        "paragraphs": [
+          "套用 $T_{\\text{eq}}$ 公式時須留意三項物理邊界：\n- **有效發射溫度 vs 真實地表溫度**：$T_{\\text{eq}}$ 代表從太空觀測到的等價黑體發射溫度（且輸入的是含雲層貢獻的現今邦德反照率），不等同「移除大氣後的地表溫度」，亦不可將其與實測地表之差直接等同精確溫室增溫。\n- **幾何因子 $1/4$ 與熱再分配均溫近似**：分母的因子 $1/4$ 是球面幾何平均結果，與自轉無關；但以單一均溫 $T_{\\text{eq}}$ 近似全表面溫度分布，則依賴快速自轉或大氣／海洋熱再分配。若缺乏有效熱再分配（例如無大氣潮汐鎖定行星），向陽面局部溫度將顯著高於 $T_{\\text{eq}}$。\n- **行星內部熱源**：對木星、土星等氣態巨行星而言，引力收縮釋放的內部熱通量可與吸收的陽光相當，實際有效發射溫度會高於純日照平衡值。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-9d41f1be",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-4-1970bd",
+            "sectionTitle": "四、有效輻射溫度模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "套用 $T_{\\text{eq}}$ 公式時須留意三項物理邊界：\n- **有效發射溫度 vs 真實地表溫度**：$T_{\\text{eq}}$ 代表從太空觀測到的等價黑體發射溫度（且輸入的是含雲層貢獻的現今邦德反照率），不等同「移除大氣後的地表溫度」，亦不可將其與實測地表之差直接等同精確溫室增溫。",
+            "charStart": 4073,
+            "charEnd": 4222,
+            "contentHash": "9d41f1beebcffd5546b8a782d02e3dc9855188e6d7ad3aa08146c6d55103cf82",
+            "contextNote": "四、有效輻射溫度模型的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-2120e162",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-4-1970bd",
+            "sectionTitle": "四、有效輻射溫度模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "- **幾何因子 $1/4$ 與熱再分配均溫近似**：分母的因子 $1/4$ 是球面幾何平均結果，與自轉無關；但以單一均溫 $T_{\\text{eq}}$ 近似全表面溫度分布，則依賴快速自轉或大氣／海洋熱再分配。",
+            "charStart": 4223,
+            "charEnd": 4329,
+            "contentHash": "2120e1624f847033f606594ab483923ffcfd62cfbb552f758496df07c538a952",
+            "contextNote": "四、有效輻射溫度模型的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-b885b39e",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-4-1970bd",
+            "sectionTitle": "四、有效輻射溫度模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "若缺乏有效熱再分配（例如無大氣潮汐鎖定行星），向陽面局部溫度將顯著高於 $T_{\\text{eq}}$。",
+            "charStart": 4330,
+            "charEnd": 4382,
+            "contentHash": "b885b39e4d1a78fbcd0f509d41459ca7e4068a0a4e1687f73673eed3c7d278d8",
+            "contextNote": "四、有效輻射溫度模型的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-6ce64f12",
+            "articleId": "art-stefan-boltzmann-planetary-temp",
+            "sectionId": "sec-4-1970bd",
+            "sectionTitle": "四、有效輻射溫度模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "- **行星內部熱源**：對木星、土星等氣態巨行星而言，引力收縮釋放的內部熱通量可與吸收的陽光相當，實際有效發射溫度會高於純日照平衡值。",
+            "charStart": 4383,
+            "charEnd": 4451,
+            "contentHash": "6ce64f126e60b9df4084d10b622d6a5d2bab5af39cd1675af00d55c11d273058",
+            "contextNote": "四、有效輻射溫度模型的適用邊界 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 2468,
+    "lastIndexedAt": "2026-12-13T07:45:30.790Z"
   },
   {
     "id": "art-stochastic-resonance-kramers",
@@ -77076,7 +78006,7 @@
       }
     ],
     "totalWordCount": 6903,
-    "lastIndexedAt": "2026-12-13T07:40:35.946Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.793Z"
   },
   {
     "id": "art-supershear-earthquake-rupture",
@@ -77630,7 +78560,7 @@
       }
     ],
     "totalWordCount": 3511,
-    "lastIndexedAt": "2026-12-13T07:40:35.949Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.798Z"
   },
   {
     "id": "art-thermoelectric-zt",
@@ -78465,7 +79395,7 @@
       }
     ],
     "totalWordCount": 6005,
-    "lastIndexedAt": "2026-12-13T07:40:35.950Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.801Z"
   },
   {
     "id": "art-thorium-nuclear-clock",
@@ -79048,7 +79978,7 @@
       }
     ],
     "totalWordCount": 3193,
-    "lastIndexedAt": "2026-12-13T07:40:35.952Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.806Z"
   },
   {
     "id": "art-tokamak-elm-instability",
@@ -79885,7 +80815,7 @@
       }
     ],
     "totalWordCount": 2669,
-    "lastIndexedAt": "2026-12-13T07:40:35.954Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.808Z"
   },
   {
     "id": "art-topological-insulators-edge",
@@ -80592,7 +81522,7 @@
       }
     ],
     "totalWordCount": 4049,
-    "lastIndexedAt": "2026-12-13T07:40:35.955Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.811Z"
   },
   {
     "id": "art-turbulence-kolmogorov-cascade",
@@ -81426,7 +82356,7 @@
       }
     ],
     "totalWordCount": 4164,
-    "lastIndexedAt": "2026-12-13T07:40:35.957Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.817Z"
   },
   {
     "id": "art-turing-reaction-diffusion",
@@ -82333,7 +83263,7 @@
       }
     ],
     "totalWordCount": 3346,
-    "lastIndexedAt": "2026-12-13T07:40:35.959Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.824Z"
   },
   {
     "id": "art-exoplanet-transit",
@@ -82862,7 +83792,7 @@
       }
     ],
     "totalWordCount": 1679,
-    "lastIndexedAt": "2026-12-13T07:40:35.961Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.831Z"
   },
   {
     "id": "art-mammoth-chromoglass",
@@ -83664,7 +84594,7 @@
       }
     ],
     "totalWordCount": 5153,
-    "lastIndexedAt": "2026-12-13T07:40:35.965Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.833Z"
   },
   {
     "id": "art-young-laplace-bubble-pressure",
@@ -83715,7 +84645,7 @@
         "doi": "10.1007/978-0-387-21656-0"
       }
     ],
-    "contentHash": "90b51dc0513f012fd939afd0480dfc4e682ed92758b61578fe28e3da25b2382e",
+    "contentHash": "7f112400815de89c8f8260a1b5f837987bc5529d58e2b566c48da1f8944c0be7",
     "sections": [
       {
         "id": "sec-1-975bbc",
@@ -83996,6 +84926,6 @@
       }
     ],
     "totalWordCount": 2169,
-    "lastIndexedAt": "2026-12-13T07:40:35.969Z"
+    "lastIndexedAt": "2026-12-13T07:45:30.838Z"
   }
 ]
