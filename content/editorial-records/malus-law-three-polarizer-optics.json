@@ -1,0 +1,96 @@
+{
+  "articleId": "art-malus-three-polarizer",
+  "slug": "malus-law-three-polarizer-optics",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-13T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-born-wolf-1999",
+        "citation": "Born, M., & Wolf, E. (1999). Principles of Optics: Electromagnetic Theory of Propagation, Interference and Diffraction of Light (7th expanded ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139644181",
+        "peerReviewStatus": "已完成同行評審 (Cambridge University Press 波動光學權威專著)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Max Born & Emil Wolf",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (1999), DOI: 10.1017/CBO9781139644181：確認馬呂斯定律 I = I₁ cos²θ 與理想偏振片電場向量投影。"
+        },
+        "verifiedClaims": [
+          "三片理想偏振片（0°, α, 90°）相對 I₁ 透射率為 I₃/I₁ = (1/4)sin²(2α)，於 0°/30°/45°/90° 分別為 0.00%、18.75%、25.00%、0.00%"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "馬呂斯定律與三層正交偏振片插入 45° 偏振片之最大 25% 透射"
+          ],
+          "empiricalFindings": [
+            "商用二向色偏振膜單片對非偏振光實測透射率約 35–42%，低於理想 50%"
+          ],
+          "hypothesesAndModels": [
+            "理想無損耗偏振片模型忽略吸收、介面反射與有限消光比"
+          ]
+        }
+      },
+      {
+        "id": "ref-collett-2005",
+        "citation": "Collett, E. (2005). Field Guide to Polarization. SPIE Press.",
+        "doi": "10.1117/3.626141",
+        "peerReviewStatus": "已完成同行評審 (SPIE Press 偏振光學標準參考指南)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward Collett",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 SPIE Press (2005), DOI: 10.1117/3.626141：確認偏振片級聯琼斯矩陣投影與有限消光比邊界。"
+        },
+        "verifiedClaims": [
+          "多片偏振片級聯由連續投影決定，而非單純強度相減"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "電場向量正交投影與單光子偏振基底量測類比"
+          ],
+          "empiricalFindings": [
+            "真實偏振片於 90° 正交仍存在有限消光比漏光"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用理想無損耗線性偏振片公式"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{I_3}{I_1} = \\cos^2\\alpha \\sin^2\\alpha = \\frac{1}{4}\\sin^2(2\\alpha)",
+        "unitConsistency": "兩側皆為無因次光強比值，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 I₂/I₁ = cos²α、I₃/I₁ = cos²α sin²α 計算三片理想偏振片透射率",
+      "numericalMethod": "精確解析計算，於 0°/30°/45°/90° 輸出 0.00% / 18.75% / 25.00% / 0.00%",
+      "modelAssumptionsAndLimits": "理想無損耗線性偏振片，未計入二向色吸收、介面反射與有限消光比"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "正交全黑再插一片反變亮的直覺反轉 -> 馬呂斯定律電場投影 -> 三片級聯公式與 0°/30°/45°/90° 精算 -> 互動模擬器驗證 -> 商用偏振膜吸收與消光比邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "馬呂斯定律（Malus's Law）",
+        "intuitiveExplanation": "線偏振光通過夾角 θ 的理想偏振片時，電場振幅乘上 cosθ、光強乘上 cos²θ 的投影規律"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何在兩片全黑的正交偏振片之間多插一片 45° 偏振片，反而會透出 25% 的光？",
+    "interactiveRole": "MalusPolarizerSimulator 繪製 0°–90° 透射率曲線，讓讀者切換 0°/30°/45°/90° 即時核對 I₂/I₁ 與 I₃/I₁"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 0°/30°/45°/90° (0.00%/18.75%/25.00%/0.00%) 並明確區分相對線偏振光 I₁ 與相對非偏振光 I₀"
+  ],
+  "unconfirmedLimits": [
+    "未納入商用二向色偏振膜吸收損耗與有限消光比"
+  ]
+}

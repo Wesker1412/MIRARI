@@ -1,0 +1,96 @@
+{
+  "articleId": "art-rc-circuit-time-constant",
+  "slug": "rc-circuit-time-constant-exponential",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-13T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-morin-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "已完成同行評審 (Cambridge University Press 經典電磁學權威教材)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2013), DOI: 10.1017/CBO9781139012973：確認理想串聯 RC 迴路微分方程與時間常數 τ = RC。"
+        },
+        "verifiedClaims": [
+          "理想 RC 充電 V_C(t) = V_s(1 - e^(-t/τ)) 與放電 V_0 e^(-t/τ) 於 1τ/2τ/3τ/5τ 分別對應 63.2%/86.5%/95.0%/99.3% 與 36.8%/13.5%/5.0%/0.7%"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "一階 RC 指數充放電與時間常數 τ = RC 定義"
+          ],
+          "empiricalFindings": [
+            "工程實務常將 5τ (99.3%) 視為充放電穩態參考點"
+          ],
+          "hypothesesAndModels": [
+            "理想集總線性模型忽略導線寄生電感、電容 ESR 與高頻漏電"
+          ]
+        }
+      },
+      {
+        "id": "ref-hodgkin-rushton-1946",
+        "citation": "Hodgkin, A. L., & Rushton, W. A. H. (1946). \"The electrical constants of a crustacean nerve fibre.\" Proceedings of the Royal Society of London B, 133(873), 444–479.",
+        "doi": "10.1098/rspb.1946.0024",
+        "peerReviewStatus": "已完成同行評審 (Proceedings of the Royal Society B 神經生物物理經典原典)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Alan L. Hodgkin (University of Cambridge)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Proc. R. Soc. B Vol. 133, No. 873, pp. 444–479 (1946), DOI: 10.1098/rspb.1946.0024：確認神經細胞膜被動電纜模型與膜時間常數 τ_m = R_m C_m。"
+        },
+        "verifiedClaims": [
+          "神經元細胞膜在閾下電位變化可視為並聯 RC 元件，膜時間常數 τ_m = R_m C_m 決定突觸輸入的時間總和"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "神經膜被動時間常數 τ_m"
+          ],
+          "empiricalFindings": [
+            "甲殼類神經纖維被動電位指數弛豫實測"
+          ],
+          "hypothesesAndModels": [
+            "閾上動作電位涉及非線性電壓門控離子通道，不適用純線性被動 RC 模型"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "V_{\\text{充}}(t) = V_s \\left(1 - e^{-t/\\tau}\\right), \\quad \\tau = RC",
+        "unitConsistency": "R [V·s/C] × C [C/V] = [s]，故 t/τ 無因次",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 τ = RC、V_充 = V_s(1 - e^(-t/τ))、V_放 = V_s e^(-t/τ) 同步計算充放電曲線",
+      "numericalMethod": "精確解析計算，於 1τ/3τ/5τ 輸出 63.2%/95.0%/99.3% 與 36.8%/5.0%/0.7%",
+      "modelAssumptionsAndLimits": "理想線性集總 RC 元件，未納入寄生電感、ESR 與非線性離子通道"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "為何電容越充越慢 -> 基爾霍夫迴路方程與 τ = RC -> 1τ 至 5τ 精算 -> 神經膜時間常數生物物理應用 -> 互動模擬器驗證 -> 寄生電感與主動通道邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "時間常數（Time Constant, τ = RC）",
+        "intuitiveExplanation": "衡量一階 RC 電路充放電快慢的特徵秒數：每經過一個 τ，距離最終目標的剩餘差距就縮小為原來的 1/e（約 36.8%）"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何電容充電進度越接近尾聲越慢，而 τ = RC 總在 1τ 時精準對應 63.2%？",
+    "interactiveRole": "RcCircuitSimulator 繪製 0–5τ 充放電雙曲線，讓讀者調整 R、C 與 t/τ 即時對照時間常數縮放與里程碑電壓"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 1τ/2τ/3τ/5τ (63.2%/86.5%/95.0%/99.3%)，並清楚界定神經膜被動 RC 模型僅適用閾下電位"
+  ],
+  "unconfirmedLimits": [
+    "未納入高頻寄生電感 RLC 振鈴與非線性主動離子通道"
+  ]
+}

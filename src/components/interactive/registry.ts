@@ -123,6 +123,9 @@ import { SnellTirSimulator } from '../article/SnellTirSimulator';
 import { CarnotEfficiencySimulator } from '../article/CarnotEfficiencySimulator';
 import { ArrheniusKineticsSimulator } from '../article/ArrheniusKineticsSimulator';
 import { ComptonScatteringSimulator } from '../article/ComptonScatteringSimulator';
+import { MalusPolarizerSimulator } from '../article/MalusPolarizerSimulator';
+import { RcCircuitSimulator } from '../article/RcCircuitSimulator';
+import { PlanetaryTempSimulator } from '../article/PlanetaryTempSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1536,6 +1539,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['康普頓散射', '光子動量', '康普頓波長 λ_C', '相對論碰撞'],
     component: ComptonScatteringSimulator,
+  },
+  MalusPolarizerSimulator: {
+    id: 'MalusPolarizerSimulator',
+    nameZh: '馬呂斯定律與三片理想偏振片透射模擬器',
+    descriptionZh: '於 P1 = 0°、P3 = 90° 正交偏振片間插入角度 α 之 P2，即時繪製 I₃/I₁ = (1/4)sin²(2α) 曲線並驗證 45° 最大 25.00% 透射。',
+    parameters: [],
+    keyConcepts: ['馬呂斯定律', '三層偏振片', '電場投影', '偏振光學'],
+    component: MalusPolarizerSimulator,
+  },
+  RcCircuitSimulator: {
+    id: 'RcCircuitSimulator',
+    nameZh: '理想串聯 RC 電路充放電模擬器',
+    descriptionZh: '即時繪製 0–5τ 充放電曲線 V_充 = V_s(1 − e^(-t/τ)) 與 V_放 = V_0 e^(-t/τ)，驗證 1τ 達 63.2% 與 5τ 達 99.3% 之時間常數規律。',
+    parameters: [],
+    keyConcepts: ['RC 電路', '時間常數 τ', '指數弛豫', '神經膜時間常數'],
+    component: RcCircuitSimulator,
+  },
+  PlanetaryTempSimulator: {
+    id: 'PlanetaryTempSimulator',
+    nameZh: '史蒂芬－波茲曼行星輻射平衡溫度模擬器',
+    descriptionZh: '以 T_eq = [S₀(1 − A)/(4σ)]^(1/4) 計算無大氣黑體行星平衡溫度，對照地球（254.6 K）、火星（210.1 K）與金星（229.0 K）。',
+    parameters: [],
+    keyConcepts: ['史蒂芬－波茲曼定律', '行星平衡溫度', '邦德反照率', '溫室效應'],
+    component: PlanetaryTempSimulator,
   },
 };
 

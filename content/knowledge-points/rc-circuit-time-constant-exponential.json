@@ -1,0 +1,33 @@
+{
+  "articleId": "art-rc-circuit-time-constant",
+  "slug": "rc-circuit-time-constant-exponential",
+  "title": "為何電容充電永遠差一點才滿，而 τ = RC 決定了 63.2% 的關鍵門檻？RC 電路指數充放電",
+  "knowledgePoints": [
+    {
+      "id": "kp-rc-tau-milestones",
+      "label": "時間常數 τ = RC 與 1τ–5τ 充放電規律",
+      "suggestedQuestion": "RC 電路的時間常數 τ 代表什麼？充電 1τ、3τ、5τ 各達多少百分比？",
+      "keywords": [
+        "RC電路",
+        "時間常數",
+        "指數弛豫",
+        "電容充放電"
+      ],
+      "plainExplanation": "理想串聯 RC 電路滿足 V_充 = V_s(1 - e^(-t/τ)) 與 V_放 = V_0 e^(-t/τ)，其中 τ = RC 具秒數因次。1τ 充電達 63.2%（放電剩 36.8%），3τ 達 95.0%，5τ 達 99.3%。",
+      "anchorSentenceId": "sent-073a58c4"
+    },
+    {
+      "id": "kp-membrane-time-constant",
+      "label": "神經膜時間常數 τ_m 與主動通道邊界",
+      "suggestedQuestion": "RC 電路模型如何應用在神經元細胞膜？什麼時候會失效？",
+      "keywords": [
+        "神經膜時間常數",
+        "時間總和",
+        "寄生電感",
+        "動作電位"
+      ],
+      "plainExplanation": "Hodgkin & Rushton（1946）以並聯 RC 模型定義神經膜時間常數 τ_m = R_m C_m，決定閾下突觸輸入的時間總和；但跨越閾值觸發電壓門控離子通道時須改用非線性模型。",
+      "anchorSentenceId": "sent-a9d0c93e"
+    }
+  ]
+}
