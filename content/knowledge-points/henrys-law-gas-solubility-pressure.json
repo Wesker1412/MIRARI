@@ -1,0 +1,33 @@
+{
+  "articleId": "art-henrys-law-gas-solubility",
+  "slug": "henrys-law-gas-solubility-pressure",
+  "title": "汽水開瓶為何瞬間冒氣，潛水太快上浮又為何會得減壓病？亨利定律與氣體溶解平衡",
+  "knowledgePoints": [
+    {
+      "id": "kp-henrys-law-linear",
+      "label": "亨利定律與 CO₂／N₂ 平衡溶氣濃度",
+      "suggestedQuestion": "氣體在水中的平衡溶解濃度如何隨分壓變化？CO₂ 與 N₂ 相差多少？",
+      "keywords": [
+        "亨利定律",
+        "氣體溶解度",
+        "分壓",
+        "Sander常數"
+      ],
+      "plainExplanation": "在恆溫稀薄平衡下 c = Hᶜᵖ P_gas。依 Sander (2023) 25°C 純水常數，CO₂ 於 3.0 atm 達 100.3 mmol/L（1.0 atm 為 33.4 mmol/L），N₂ 於海面 0.78 atm 為 0.51 mmol/L、水深 30 m (3.12 atm) 升至 2.02 mmol/L。",
+      "anchorSentenceId": "sent-0358768a"
+    },
+    {
+      "id": "kp-henrys-law-limits",
+      "label": "減壓過飽和與化學解離／溫度邊界",
+      "suggestedQuestion": "亨利定律有哪些適用限制？為何鹼性水能吸收比公式預測更多的 CO₂？",
+      "keywords": [
+        "減壓病",
+        "碳酸解離",
+        "過飽和",
+        "逸度"
+      ],
+      "plainExplanation": "亨利定律僅描述未反應的物理溶解態；CO₂ 在水中會進一步解離為碳酸氫根使總無機碳增加，且升溫會降低溶解度、高壓須改用逸度，真實潛水減壓亦須計入組織灌流動力學。",
+      "anchorSentenceId": "sent-32fa1209"
+    }
+  ]
+}
