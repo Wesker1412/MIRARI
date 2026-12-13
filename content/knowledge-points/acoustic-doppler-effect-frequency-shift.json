@@ -1,0 +1,33 @@
+{
+  "articleId": "art-acoustic-doppler-shift",
+  "slug": "acoustic-doppler-effect-frequency-shift",
+  "title": "救護車呼嘯而過時警笛為何突然變低沉？聲波都卜勒效應與介質參考系",
+  "knowledgePoints": [
+    {
+      "id": "kp-acoustic-doppler-asymmetry",
+      "label": "次音速移動聲源公式與不對稱頻移",
+      "suggestedQuestion": "為什麼移動聲源接近與遠離時，頻率升幅與降幅並不對稱？",
+      "keywords": [
+        "都卜勒效應",
+        "波前壓縮",
+        "聲波頻移",
+        "次音速"
+      ],
+      "plainExplanation": "靜止觀察者聆聽移動聲源滿足 f_obs = f₀ c_s/(c_s ∓ v_s)。對 500.0 Hz 聲源在 c_s = 343.0 m/s 空氣中，30 m/s 得 547.9 / 459.8 Hz，100 m/s 得 705.8 / 387.1 Hz，接近升幅顯著大於遠離降幅。",
+      "anchorSentenceId": "sent-e104f659"
+    },
+    {
+      "id": "kp-doppler-medium-frame",
+      "label": "介質參考系不等價性與馬赫錐邊界",
+      "suggestedQuestion": "聲波都卜勒效應中「聲源動」和「觀察者動」結果一樣嗎？超音速時會怎樣？",
+      "keywords": [
+        "介質參考系",
+        "相對論都卜勒",
+        "馬赫錐",
+        "視線夾角"
+      ],
+      "plainExplanation": "聲波依賴空氣介質參考系，聲源移動會壓縮波長而觀察者移動不會，兩者公式不等價（與真空光波不同）；當 v_s ≥ c_s 時形成馬赫衝擊波錐，一維次音速公式不再適用。",
+      "anchorSentenceId": "sent-50ff723e"
+    }
+  ]
+}

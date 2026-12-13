@@ -77,6 +77,39 @@
     ]
   },
   {
+    "articleId": "art-acoustic-doppler-shift",
+    "slug": "acoustic-doppler-effect-frequency-shift",
+    "title": "救護車呼嘯而過時警笛為何突然變低沉？聲波都卜勒效應與介質參考系",
+    "knowledgePoints": [
+      {
+        "id": "kp-acoustic-doppler-asymmetry",
+        "label": "次音速移動聲源公式與不對稱頻移",
+        "suggestedQuestion": "為什麼移動聲源接近與遠離時，頻率升幅與降幅並不對稱？",
+        "keywords": [
+          "都卜勒效應",
+          "波前壓縮",
+          "聲波頻移",
+          "次音速"
+        ],
+        "plainExplanation": "靜止觀察者聆聽移動聲源滿足 f_obs = f₀ c_s/(c_s ∓ v_s)。對 500.0 Hz 聲源在 c_s = 343.0 m/s 空氣中，30 m/s 得 547.9 / 459.8 Hz，100 m/s 得 705.8 / 387.1 Hz，接近升幅顯著大於遠離降幅。",
+        "anchorSentenceId": "sent-e104f659"
+      },
+      {
+        "id": "kp-doppler-medium-frame",
+        "label": "介質參考系不等價性與馬赫錐邊界",
+        "suggestedQuestion": "聲波都卜勒效應中「聲源動」和「觀察者動」結果一樣嗎？超音速時會怎樣？",
+        "keywords": [
+          "介質參考系",
+          "相對論都卜勒",
+          "馬赫錐",
+          "視線夾角"
+        ],
+        "plainExplanation": "聲波依賴空氣介質參考系，聲源移動會壓縮波長而觀察者移動不會，兩者公式不等價（與真空光波不同）；當 v_s ≥ c_s 時形成馬赫衝擊波錐，一維次音速公式不再適用。",
+        "anchorSentenceId": "sent-50ff723e"
+      }
+    ]
+  },
+  {
     "articleId": "art-neuron-action-potential",
     "slug": "action-potential-hodgkin-huxley",
     "title": "神經元的數位之火：動作電位的全或無定律與離子閘門",
@@ -3597,6 +3630,39 @@
         ],
         "plainExplanation": "在受傷代價高於資源價值時，穩定點的族群平均收益是 V/2 乘以 (1 - V/C)，低於全員鴿派的 V/2。天擇找到的是沒有個體想單方面偏離的平衡，而不是對大家最有利的安排。",
         "anchorSentenceId": "sent-8cf3f2e7"
+      }
+    ]
+  },
+  {
+    "articleId": "art-henrys-law-gas-solubility",
+    "slug": "henrys-law-gas-solubility-pressure",
+    "title": "汽水開瓶為何瞬間冒氣，潛水太快上浮又為何會得減壓病？亨利定律與氣體溶解平衡",
+    "knowledgePoints": [
+      {
+        "id": "kp-henrys-law-linear",
+        "label": "亨利定律與 CO₂／N₂ 平衡溶氣濃度",
+        "suggestedQuestion": "氣體在水中的平衡溶解濃度如何隨分壓變化？CO₂ 與 N₂ 相差多少？",
+        "keywords": [
+          "亨利定律",
+          "氣體溶解度",
+          "分壓",
+          "Sander常數"
+        ],
+        "plainExplanation": "在恆溫稀薄平衡下 c = Hᶜᵖ P_gas。依 Sander (2023) 25°C 純水常數，CO₂ 於 3.0 atm 達 100.3 mmol/L（1.0 atm 為 33.4 mmol/L），N₂ 於海面 0.78 atm 為 0.51 mmol/L、水深 30 m (3.12 atm) 升至 2.02 mmol/L。",
+        "anchorSentenceId": "sent-0358768a"
+      },
+      {
+        "id": "kp-henrys-law-limits",
+        "label": "減壓過飽和與化學解離／溫度邊界",
+        "suggestedQuestion": "亨利定律有哪些適用限制？為何鹼性水能吸收比公式預測更多的 CO₂？",
+        "keywords": [
+          "減壓病",
+          "碳酸解離",
+          "過飽和",
+          "逸度"
+        ],
+        "plainExplanation": "亨利定律僅描述未反應的物理溶解態；CO₂ 在水中會進一步解離為碳酸氫根使總無機碳增加，且升溫會降低溶解度、高壓須改用逸度，真實潛水減壓亦須計入組織灌流動力學。",
+        "anchorSentenceId": "sent-32fa1209"
       }
     ]
   },
@@ -7694,6 +7760,39 @@
         ],
         "plainExplanation": "藉由辨識 A/B 區室配置，團隊能偵測猛獁象死前耳後皮膚中與毛髮生長及皮膚分化相關的區室活性特徵；然而這項物理封存高度依賴低溫乾燥不回潮，一旦發生常溫水合或反覆凍融跨過 Tg，三維接觸資訊就會隨碎片擴散不可逆地消融，且它無法修復化學斷裂或作為活體複製藍圖。",
         "anchorSentenceId": "sent-53f0c8c0"
+      }
+    ]
+  },
+  {
+    "articleId": "art-young-laplace-bubble-pressure",
+    "slug": "young-laplace-bubble-pressure-curvature",
+    "title": "把小肥皂泡和大肥皂泡接在一起，空氣竟然會從小泡流向大泡？楊－拉普拉斯壓力與曲率效應",
+    "knowledgePoints": [
+      {
+        "id": "kp-young-laplace-soap",
+        "label": "雙介面肥皂泡超壓 ΔP = 4γ/R",
+        "suggestedQuestion": "為什麼小肥皂泡的內部氣壓反而比大肥皂泡更高，連通時會把空氣壓進大泡？",
+        "keywords": [
+          "楊拉普拉斯方程",
+          "表面張力",
+          "肥皂泡",
+          "曲率壓力"
+        ],
+        "plainExplanation": "肥皂泡具內外兩層氣液介面，超壓為 ΔP = 4γ/R（單介面液滴為 2γ/R）。對 γ = 0.025 N/m 的肥皂膜，R = 1.0 cm 超壓達 10.0 Pa，高於 R = 2.0 cm 大泡的 5.0 Pa，因此連通時氣體從小泡流向大泡。",
+        "anchorSentenceId": "sent-862bd1c8"
+      },
+      {
+        "id": "kp-surfactant-alveoli",
+        "label": "肺泡表面張力素與毛細長度邊界",
+        "suggestedQuestion": "既然小泡泡壓力高於大泡泡，為什麼人類肺部數億個大小肺泡不會塌陷成一顆？",
+        "keywords": [
+          "肺泡表面張力素",
+          "馬朗戈尼效應",
+          "毛細長度",
+          "表面彈性"
+        ],
+        "plainExplanation": "肺泡表面張力素在肺泡縮小時濃度提高，使有效表面張力 γ(R) 下降，抵銷 1/R 壓力上升而穩定大小肺泡共存；此外尺寸遠大於毛細長度時重力變形不可忽略。",
+        "anchorSentenceId": "sent-3fd63e1e"
       }
     ]
   }
