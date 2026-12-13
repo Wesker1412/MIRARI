@@ -4825,7 +4825,7 @@
           "向量投影",
           "偏振光學"
         ],
-        "plainExplanation": "理想偏振片對電場執行向量投影，光強滿足 I = I₁ cos²θ。在 0° 與 90° 之間插入角度 α 的偏振片得 I₃/I₁ = (1/4)sin²(2α)，α = 45° 時達最大 25.00%（30° 為 18.75%）。",
+        "plainExplanation": "理想偏振片對電場執行向量投影，光強滿足 I = I₁ cos²θ。在 0° 與 90° 之間插入角度 α 的偏振片得 I₃/I₁ = (1/4)sin²(2α)，α = 45° 時達第一片後 I₁ 的 25.00%（即入射非偏振光 I₀ 的 12.50%）。",
         "anchorSentenceId": "sent-8e69d271"
       },
       {
@@ -7150,12 +7150,12 @@
   {
     "articleId": "art-stefan-boltzmann-planetary-temp",
     "slug": "stefan-boltzmann-planetary-equilibrium-temperature",
-    "title": "沒有大氣層的地球會凍成 −18.6°C？史蒂芬－波茲曼定律與行星輻射平衡溫度",
+    "title": "地球的有效輻射溫度為何只有 −18.6°C？史蒂芬－波茲曼定律與行星能量平衡",
     "knowledgePoints": [
       {
         "id": "kp-planetary-teq",
-        "label": "行星輻射平衡溫度 T_eq 與地球／火星／金星對照",
-        "suggestedQuestion": "如何用史蒂芬－波茲曼定律算出無大氣地球的平衡溫度？為何金星 T_eq 比地球低？",
+        "label": "行星有效輻射溫度 T_eq 與地球／火星／金星對照",
+        "suggestedQuestion": "如何用史蒂芬－波茲曼定律算出地球的有效輻射溫度？為何金星 T_eq 比地球低？",
         "keywords": [
           "史蒂芬波茲曼定律",
           "行星平衡溫度",
@@ -7163,7 +7163,7 @@
           "太陽常數"
         ],
         "plainExplanation": "由能量平衡得 T_eq = [S₀(1 - A)/(4σ)]^(1/4)。地球 (1361 W/m², A=0.30) 得 254.6 K (−18.6°C)，火星 (589, 0.25) 得 210.1 K，金星因高雲層反照率 (0.76) 僅 229.0 K。",
-        "anchorSentenceId": "sent-f2fd717e"
+        "anchorSentenceId": "sent-ff4fc279"
       },
       {
         "id": "kp-greenhouse-gap",
@@ -7175,8 +7175,8 @@
           "潮汐鎖定",
           "內部熱源"
         ],
-        "plainExplanation": "T_eq 是太空觀測之有效紅外發射溫度，不含大氣溫室效應（地球實測高出約 33 K，金星高出逾 500 K）；此外潮汐鎖定行星與具內部熱源之巨行星亦偏離均勻日照模型。",
-        "anchorSentenceId": "sent-90136da9"
+        "plainExplanation": "T_eq 採含雲層貢獻之現今邦德反照率，代表太空觀測之有效發射溫度（非移除大氣的反事實預測，與實測地表溫差亦不宜直接等同精確溫室增溫）；幾何 1/4 源自球面平均，均溫近似才依賴熱再分配。",
+        "anchorSentenceId": "sent-83d8e573"
       }
     ]
   },

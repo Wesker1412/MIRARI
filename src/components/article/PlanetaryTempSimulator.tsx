@@ -38,10 +38,10 @@ export const PlanetaryTempSimulator: React.FC = () => {
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
         <div>
           <h4 className="text-base font-semibold text-white">
-            史蒂芬－波茲曼行星輻射平衡溫度模擬器（無大氣黑體模型）
+            史蒂芬－波茲曼行星有效輻射溫度模擬器（給定反照率黑體平衡）
           </h4>
           <p className="text-xs text-slate-400">
-            T_eq = [S₀(1 − A) / (4σ)]^(1/4) · σ = 5.6704×10⁻⁸ W·m⁻²·K⁻⁴（不含大氣溫室效應）
+            T_eq = [S₀(1 − A) / (4σ)]^(1/4) · 採現今邦德反照率之有效發射溫度（非移除大氣之反事實地表溫度）
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -139,11 +139,11 @@ export const PlanetaryTempSimulator: React.FC = () => {
 
       <div className="mt-4 grid grid-cols-3 gap-2 text-center">
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
-          <div className="text-[11px] text-slate-400">平衡溫度 T_eq (K)</div>
+          <div className="text-[11px] text-slate-400">有效輻射溫度 T_eq (K)</div>
           <div className="font-mono text-sm font-semibold text-sky-300">{teqK.toFixed(1)} K</div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
-          <div className="text-[11px] text-slate-400">平衡溫度 (°C)</div>
+          <div className="text-[11px] text-slate-400">有效輻射溫度 (°C)</div>
           <div className="font-mono text-sm font-semibold text-amber-300">{teqC.toFixed(1)}°C</div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
