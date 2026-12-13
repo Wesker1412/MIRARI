@@ -41,7 +41,7 @@ export const HenrysLawSimulator: React.FC = () => {
             亨利定律氣體溶解平衡模擬器（25°C 純水物理溶解模型）
           </h4>
           <p className="text-xs text-slate-400">
-            c = Hᶜᵖ · P_gas · Sander (2023) 25°C 標準亨利常數（單位：mmol·L⁻¹·atm⁻¹）
+            c = Hᶜᵖ · P_gas · Sander (2023) 25°C 純水常數（僅供教學示意，不可用於潛水減壓規劃）
           </p>
         </div>
         <div className="flex flex-wrap gap-2">

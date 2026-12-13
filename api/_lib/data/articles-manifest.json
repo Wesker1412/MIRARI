@@ -658,7 +658,7 @@
       }
     ],
     "totalWordCount": 4967,
-    "lastIndexedAt": "2026-12-12T01:03:21.835Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.630Z"
   },
   {
     "id": "art-acoustic-doppler-shift",
@@ -701,7 +701,7 @@
       {
         "id": "ref-eden-1992",
         "citation": "Eden, A. (1992). The Search for Christian Doppler. Springer-Verlag Wien.",
-        "doi": "10.1007/978-3-7091-6900-1"
+        "doi": "10.1007/978-3-7091-6677-2"
       },
       {
         "id": "ref-nolte-2020",
@@ -709,7 +709,7 @@
         "doi": "10.1063/PT.3.4429"
       }
     ],
-    "contentHash": "fa458caa5205b2803d4ca0566d626f06df2ed6e463ec782dda9d9762a9814980",
+    "contentHash": "ff1eeccad93c9c5e47fade2475a35d0213b5f54ecc12656923e8db4a88b2295d",
     "sections": [
       {
         "id": "sec-1-2f4e59",
@@ -997,7 +997,7 @@
       }
     ],
     "totalWordCount": 2168,
-    "lastIndexedAt": "2026-12-12T01:03:21.837Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.635Z"
   },
   {
     "id": "art-neuron-action-potential",
@@ -1439,7 +1439,7 @@
       }
     ],
     "totalWordCount": 1930,
-    "lastIndexedAt": "2026-12-12T01:03:21.838Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.636Z"
   },
   {
     "id": "art-active-matter-vicsek",
@@ -2315,7 +2315,7 @@
       }
     ],
     "totalWordCount": 6268,
-    "lastIndexedAt": "2026-12-12T01:03:21.840Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.640Z"
   },
   {
     "id": "art-altermagnetism-spin-splitting",
@@ -3069,7 +3069,7 @@
       }
     ],
     "totalWordCount": 5790,
-    "lastIndexedAt": "2026-12-12T01:03:21.842Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.644Z"
   },
   {
     "id": "art-ambient-nickelate-superconductivity",
@@ -3732,7 +3732,7 @@
       }
     ],
     "totalWordCount": 5606,
-    "lastIndexedAt": "2026-12-12T01:03:21.847Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.649Z"
   },
   {
     "id": "art-amoc-tipping-fovs",
@@ -4475,7 +4475,7 @@
       }
     ],
     "totalWordCount": 4961,
-    "lastIndexedAt": "2026-12-12T01:03:21.848Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.652Z"
   },
   {
     "id": "art-amygdala-memory-encoding",
@@ -5011,7 +5011,7 @@
       }
     ],
     "totalWordCount": 2692,
-    "lastIndexedAt": "2026-12-12T01:03:21.850Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.655Z"
   },
   {
     "id": "art-anderson-localization",
@@ -5667,7 +5667,7 @@
       }
     ],
     "totalWordCount": 4276,
-    "lastIndexedAt": "2026-12-12T01:03:21.851Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.657Z"
   },
   {
     "id": "art-arrhenius-activation-energy",
@@ -5961,7 +5961,7 @@
       }
     ],
     "totalWordCount": 2506,
-    "lastIndexedAt": "2026-12-12T01:03:21.852Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.659Z"
   },
   {
     "id": "art-atp-synthase-rotary",
@@ -6643,7 +6643,7 @@
       }
     ],
     "totalWordCount": 3670,
-    "lastIndexedAt": "2026-12-12T01:03:21.853Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.661Z"
   },
   {
     "id": "art-attosecond-hhg",
@@ -7267,7 +7267,7 @@
       }
     ],
     "totalWordCount": 4727,
-    "lastIndexedAt": "2026-12-12T01:03:21.854Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.664Z"
   },
   {
     "id": "art-bacterial-chemotaxis",
@@ -8305,7 +8305,7 @@
       }
     ],
     "totalWordCount": 7882,
-    "lastIndexedAt": "2026-12-12T01:03:21.857Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.668Z"
   },
   {
     "id": "art-bb84-quantum-key-distribution",
@@ -8852,7 +8852,7 @@
       }
     ],
     "totalWordCount": 3704,
-    "lastIndexedAt": "2026-12-12T01:03:21.858Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.671Z"
   },
   {
     "id": "art-bcs-superconductivity",
@@ -9640,7 +9640,7 @@
       }
     ],
     "totalWordCount": 4019,
-    "lastIndexedAt": "2026-12-12T01:03:21.861Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.673Z"
   },
   {
     "id": "art-beer-lambert-spectrophotometry",
@@ -9959,7 +9959,7 @@
       }
     ],
     "totalWordCount": 2520,
-    "lastIndexedAt": "2026-12-12T01:03:21.863Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.675Z"
   },
   {
     "id": "art-bell-inequality-entanglement",
@@ -10699,7 +10699,7 @@
       }
     ],
     "totalWordCount": 4130,
-    "lastIndexedAt": "2026-12-12T01:03:21.864Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.677Z"
   },
   {
     "id": "art-bz-chemical-oscillator",
@@ -11220,7 +11220,7 @@
       }
     ],
     "totalWordCount": 3103,
-    "lastIndexedAt": "2026-12-12T01:03:21.865Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.679Z"
   },
   {
     "id": "art-bernoulli-venturi-pressure",
@@ -11568,7 +11568,7 @@
       }
     ],
     "totalWordCount": 2609,
-    "lastIndexedAt": "2026-12-12T01:03:21.866Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.681Z"
   },
   {
     "id": "art-biomolecular-condensates",
@@ -12370,7 +12370,7 @@
       }
     ],
     "totalWordCount": 5300,
-    "lastIndexedAt": "2026-12-12T01:03:21.868Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.685Z"
   },
   {
     "id": "art-biomolecular-diffusion-af3",
@@ -12843,7 +12843,7 @@
       }
     ],
     "totalWordCount": 3276,
-    "lastIndexedAt": "2026-12-12T01:03:21.869Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.687Z"
   },
   {
     "id": "art-bismuth-sulfide-photovoltaics",
@@ -13475,7 +13475,7 @@
       }
     ],
     "totalWordCount": 2919,
-    "lastIndexedAt": "2026-12-12T01:03:21.870Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.689Z"
   },
   {
     "id": "art-blackbody-planck-quantum",
@@ -14196,7 +14196,7 @@
       }
     ],
     "totalWordCount": 5352,
-    "lastIndexedAt": "2026-12-12T01:03:21.871Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.690Z"
   },
   {
     "id": "art-boson-sampling-quantum",
@@ -14912,7 +14912,7 @@
       }
     ],
     "totalWordCount": 3703,
-    "lastIndexedAt": "2026-12-12T01:03:21.872Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.692Z"
   },
   {
     "id": "art-brachistochrone-variational",
@@ -15663,7 +15663,7 @@
       }
     ],
     "totalWordCount": 4608,
-    "lastIndexedAt": "2026-12-12T01:03:21.873Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.695Z"
   },
   {
     "id": "art-bragg-diffraction-xray",
@@ -16107,7 +16107,7 @@
       }
     ],
     "totalWordCount": 3085,
-    "lastIndexedAt": "2026-12-12T01:03:21.874Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.697Z"
   },
   {
     "id": "art-brewster-angle-fresnel",
@@ -16502,7 +16502,7 @@
       }
     ],
     "totalWordCount": 2882,
-    "lastIndexedAt": "2026-12-12T01:03:21.878Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.700Z"
   },
   {
     "id": "art-bridge-rna-is110",
@@ -17364,7 +17364,7 @@
       }
     ],
     "totalWordCount": 6060,
-    "lastIndexedAt": "2026-12-12T01:03:21.880Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.702Z"
   },
   {
     "id": "art-brownian-ratchet-motors",
@@ -18069,7 +18069,7 @@
       }
     ],
     "totalWordCount": 3332,
-    "lastIndexedAt": "2026-12-12T01:03:21.882Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.704Z"
   },
   {
     "id": "art-car-t-immunology",
@@ -18645,7 +18645,7 @@
       }
     ],
     "totalWordCount": 3087,
-    "lastIndexedAt": "2026-12-12T01:03:21.882Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.705Z"
   },
   {
     "id": "art-carnot-cycle-efficiency",
@@ -18977,7 +18977,7 @@
       }
     ],
     "totalWordCount": 2258,
-    "lastIndexedAt": "2026-12-12T01:03:21.883Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.707Z"
   },
   {
     "id": "art-casimir-vacuum-force",
@@ -19550,7 +19550,7 @@
       }
     ],
     "totalWordCount": 3944,
-    "lastIndexedAt": "2026-12-12T01:03:21.884Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.708Z"
   },
   {
     "id": "art-cellular-automata-universality",
@@ -20190,7 +20190,7 @@
       }
     ],
     "totalWordCount": 4616,
-    "lastIndexedAt": "2026-12-12T01:03:21.885Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.709Z"
   },
   {
     "id": "art-central-limit-theorem-galton",
@@ -20617,7 +20617,7 @@
       }
     ],
     "totalWordCount": 2968,
-    "lastIndexedAt": "2026-12-12T01:03:21.888Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.714Z"
   },
   {
     "id": "art-chandrasekhar-limit",
@@ -21337,7 +21337,7 @@
       }
     ],
     "totalWordCount": 3556,
-    "lastIndexedAt": "2026-12-12T01:03:21.889Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.715Z"
   },
   {
     "id": "art-chaos-double-pendulum",
@@ -21860,7 +21860,7 @@
       }
     ],
     "totalWordCount": 2065,
-    "lastIndexedAt": "2026-12-12T01:03:21.890Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.717Z"
   },
   {
     "id": "art-cherenkov-radiation",
@@ -22541,7 +22541,7 @@
       }
     ],
     "totalWordCount": 4353,
-    "lastIndexedAt": "2026-12-12T01:03:21.890Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.718Z"
   },
   {
     "id": "art-chladni-vibrating-plate-modes",
@@ -22939,7 +22939,7 @@
       }
     ],
     "totalWordCount": 3252,
-    "lastIndexedAt": "2026-12-12T01:03:21.891Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.720Z"
   },
   {
     "id": "art-circadian-feedback-oscillator",
@@ -23474,7 +23474,7 @@
       }
     ],
     "totalWordCount": 3671,
-    "lastIndexedAt": "2026-12-12T01:03:21.892Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.721Z"
   },
   {
     "id": "art-clausius-clapeyron-phase-boiling",
@@ -23885,7 +23885,7 @@
       }
     ],
     "totalWordCount": 3841,
-    "lastIndexedAt": "2026-12-12T01:03:21.894Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.722Z"
   },
   {
     "id": "art-compressed-sensing-l1",
@@ -24812,7 +24812,7 @@
       }
     ],
     "totalWordCount": 6694,
-    "lastIndexedAt": "2026-12-12T01:03:21.896Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.724Z"
   },
   {
     "id": "art-compton-scattering-photon",
@@ -25118,7 +25118,7 @@
       }
     ],
     "totalWordCount": 2831,
-    "lastIndexedAt": "2026-12-12T01:03:21.898Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.727Z"
   },
   {
     "id": "art-coriolis-geostrophic",
@@ -25791,7 +25791,7 @@
       }
     ],
     "totalWordCount": 3371,
-    "lastIndexedAt": "2026-12-12T01:03:21.898Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.729Z"
   },
   {
     "id": "art-crispr-prime-editing",
@@ -26901,7 +26901,7 @@
       }
     ],
     "totalWordCount": 5882,
-    "lastIndexedAt": "2026-12-12T01:03:21.900Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.731Z"
   },
   {
     "id": "art-desi-bao-dark-energy",
@@ -27523,7 +27523,7 @@
       }
     ],
     "totalWordCount": 4769,
-    "lastIndexedAt": "2026-12-12T01:03:21.901Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.734Z"
   },
   {
     "id": "art-donnan-osmosis",
@@ -28179,7 +28179,7 @@
       }
     ],
     "totalWordCount": 4846,
-    "lastIndexedAt": "2026-12-12T01:03:21.902Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.736Z"
   },
   {
     "id": "art-drosophila-connectome-flywire",
@@ -28823,7 +28823,7 @@
       }
     ],
     "totalWordCount": 4740,
-    "lastIndexedAt": "2026-12-12T01:03:21.904Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.738Z"
   },
   {
     "id": "art-earth-inner-core-backtracking",
@@ -29695,7 +29695,7 @@
       }
     ],
     "totalWordCount": 6116,
-    "lastIndexedAt": "2026-12-12T01:03:21.905Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.740Z"
   },
   {
     "id": "art-entorhinal-grid-cells",
@@ -30203,7 +30203,7 @@
       }
     ],
     "totalWordCount": 2970,
-    "lastIndexedAt": "2026-12-12T01:03:21.908Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.746Z"
   },
   {
     "id": "art-eht-polarization-magnetic-fields",
@@ -31002,7 +31002,7 @@
       }
     ],
     "totalWordCount": 4301,
-    "lastIndexedAt": "2026-12-12T01:03:21.909Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.747Z"
   },
   {
     "id": "art-faraday-parametric-waves",
@@ -31692,7 +31692,7 @@
       }
     ],
     "totalWordCount": 4638,
-    "lastIndexedAt": "2026-12-12T01:03:21.912Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.749Z"
   },
   {
     "id": "art-feynman-path-integral",
@@ -32290,7 +32290,7 @@
       }
     ],
     "totalWordCount": 4351,
-    "lastIndexedAt": "2026-12-12T01:03:21.914Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.751Z"
   },
   {
     "id": "art-fput-recurrence",
@@ -32891,7 +32891,7 @@
       }
     ],
     "totalWordCount": 4128,
-    "lastIndexedAt": "2026-12-12T01:03:21.915Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.752Z"
   },
   {
     "id": "art-gencast-diffusion-weather",
@@ -33551,7 +33551,7 @@
       }
     ],
     "totalWordCount": 5405,
-    "lastIndexedAt": "2026-12-12T01:03:21.917Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.754Z"
   },
   {
     "id": "art-gibbs-fourier-overshoot",
@@ -34226,7 +34226,7 @@
       }
     ],
     "totalWordCount": 4390,
-    "lastIndexedAt": "2026-12-12T01:03:21.918Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.757Z"
   },
   {
     "id": "art-glymphatic-sleep-waves",
@@ -34857,7 +34857,7 @@
       }
     ],
     "totalWordCount": 4765,
-    "lastIndexedAt": "2026-12-12T01:03:21.920Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.759Z"
   },
   {
     "id": "art-gravitational-waves-kerr",
@@ -35470,7 +35470,7 @@
       }
     ],
     "totalWordCount": 3547,
-    "lastIndexedAt": "2026-12-12T01:03:21.921Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.762Z"
   },
   {
     "id": "art-gw230529-mass-gap",
@@ -36182,7 +36182,7 @@
       }
     ],
     "totalWordCount": 5188,
-    "lastIndexedAt": "2026-12-12T01:03:21.922Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.765Z"
   },
   {
     "id": "art-hagen-poiseuille-laminar-flow",
@@ -36477,7 +36477,7 @@
       }
     ],
     "totalWordCount": 2232,
-    "lastIndexedAt": "2026-12-12T01:03:21.923Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.767Z"
   },
   {
     "id": "art-hardy-weinberg-equilibrium",
@@ -36845,7 +36845,7 @@
       }
     ],
     "totalWordCount": 2344,
-    "lastIndexedAt": "2026-12-12T01:03:21.924Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.768Z"
   },
   {
     "id": "art-hawk-dove-ess",
@@ -37846,7 +37846,7 @@
       }
     ],
     "totalWordCount": 2689,
-    "lastIndexedAt": "2026-12-12T01:03:21.925Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.769Z"
   },
   {
     "id": "art-henrys-law-gas-solubility",
@@ -37897,7 +37897,7 @@
         "doi": "10.5194/acp-23-10901-2023"
       }
     ],
-    "contentHash": "bc4f7ea2766128827ac682ae92e8e80836f11fc5b864abdd9e9e24c09c6bc922",
+    "contentHash": "a89ab2c9cc8e70558e47f49612af115eb7ec6aaeae552194664506992bf99e27",
     "sections": [
       {
         "id": "sec-1-c0910c",
@@ -38005,7 +38005,7 @@
         "title": "二、從平衡溶解度到減壓病風險",
         "level": 2,
         "paragraphs": [
-          "潛水員在水下高壓環境呼吸壓縮空氣時，較高的氮氣分壓會驅使更多氮氣溶入血液與體組織。若上浮速度過快，環境壓力驟降使組織內氮氣處於高度過飽和狀態，便可能在血管與關節組織中析出微氣泡，引發**減壓病（Decompression Sickness）**。因此潛水須依減壓表分段停留，讓多餘氮氣透過肺部緩慢排出，避免體內成核冒泡。"
+          "潛水員在水下高壓環境呼吸壓縮空氣時，較高的氮氣分壓會驅使更多氮氣溶入血液與體組織。若上浮速度過快，環境壓力驟降使組織內氮氣處於高度過飽和狀態，便可能在血管與關節組織中析出微氣泡，引發**減壓病（Decompression Sickness）**。實務潛水須區分兩種停留概念（詳見 Divers Alert Network, DAN 減壓實務說明 [Deep Stops](https://dan.org/alert-diver/article/deep-stops/)）：在未超過無減壓限度（NDL）的一般休閒「無減壓潛水」中，通常建議於淺水處執行預防性的**安全停留（Safety Stop）**，並非每次下潛都必須進行多段減壓；唯有超過無減壓限度時，才必須依減壓計畫執行強制性的分段**減壓停留（Decompression Stop）**，讓多餘氮氣透過肺部緩慢排出。"
         ],
         "sentences": [
           {
@@ -38033,15 +38033,15 @@
             "contextNote": "二、從平衡溶解度到減壓病風險 · 第 1 段"
           },
           {
-            "sentenceId": "sent-e3ba4aff",
+            "sentenceId": "sent-a9a3a338",
             "articleId": "art-henrys-law-gas-solubility",
             "sectionId": "sec-2-c18777",
             "sectionTitle": "二、從平衡溶解度到減壓病風險",
             "paragraphIndex": 0,
-            "exactQuote": "因此潛水須依減壓表分段停留，讓多餘氮氣透過肺部緩慢排出，避免體內成核冒泡。",
+            "exactQuote": "實務潛水須區分兩種停留概念（詳見 Divers Alert Network, DAN 減壓實務說明 [Deep Stops](https://dan.org/alert-diver/article/deep-stops/)）：在未超過無減壓限度（NDL）的一般休閒「無減壓潛水」中，通常建議於淺水處執行預防性的**安全停留（Safety Stop）**，並非每次下潛都必須進行多段減壓；唯有超過無減壓限度時，才必須依減壓計畫執行強制性的分段**減壓停留（Decompression Stop）**，讓多餘氮氣透過肺部緩慢排出。",
             "charStart": 3043,
-            "charEnd": 3080,
-            "contentHash": "e3ba4aff6a29062b5140b7db7f22fcbb5148d87c8b38b42fbd946f83b8f6542b",
+            "charEnd": 3306,
+            "contentHash": "a9a3a338a01f2183ebe14dcd41c2a6334e3566d8f7d990c96749b8757578e199",
             "contextNote": "二、從平衡溶解度到減壓病風險 · 第 1 段"
           }
         ],
@@ -38053,21 +38053,21 @@
         "title": "三、動手驗證：氣體種類、分壓與平衡溶解濃度",
         "level": 2,
         "paragraphs": [
-          "下方模擬器採用 Sander（2023）$25^\\circ\\text{C}$ 純水標準亨利常數（$\\text{CO}_2$ $33.44$、$\\text{O}_2$ $1.32$、$\\text{N}_2$ $0.648\\,\\text{mmol}\\cdot\\text{L}^{-1}\\cdot\\text{atm}^{-1}$）即時計算平衡溶解濃度（預設 $\\text{CO}_2$、分壓 $P = 3.0\\,\\text{atm}$）：",
+          "下方模擬器採用 Sander（2023）$25^\\circ\\text{C}$ 純水標準亨利常數（$\\text{CO}_2$ $33.44$、$\\text{O}_2$ $1.32$、$\\text{N}_2$ $0.648\\,\\text{mmol}\\cdot\\text{L}^{-1}\\cdot\\text{atm}^{-1}$）即時計算純水物理平衡溶解濃度（預設 $\\text{CO}_2$、分壓 $P = 3.0\\,\\text{atm}$；**僅供物理化學教學示意，不可用於規劃實際潛水或減壓行程**）：",
           "1. **核對碳酸飲料預設**：在預設 $\\text{CO}_2$、$P = 3.0\\,\\text{atm}$ 下，確認平衡溶解濃度為 `100.3 mmol/L`，為 `1.0 atm` 時（`33.4 mmol/L`）的三倍。\n2. **切換海面與深潛氮氣**：依序點擊「N₂ 海面空氣 (0.78 atm)」與「N₂ 水深 30 m (3.12 atm)」，確認純水平衡溶氮由 `0.51 mmol/L` 倍增四倍至 `2.02 mmol/L`。\n3. **對照線性斜率**：拖動分壓滑桿觀察 $c$ 對 $P$ 呈嚴格過原點直線，斜率即為該氣體在 $25^\\circ\\text{C}$ 之亨利常數 $H^{cp}$。",
           "<InteractiveExperiment id=\"HenrysLawSimulator\" />"
         ],
         "sentences": [
           {
-            "sentenceId": "sent-7220af55",
+            "sentenceId": "sent-b5f97719",
             "articleId": "art-henrys-law-gas-solubility",
             "sectionId": "sec-3-7c38f0",
             "sectionTitle": "三、動手驗證：氣體種類、分壓與平衡溶解濃度",
             "paragraphIndex": 0,
-            "exactQuote": "下方模擬器採用 Sander（2023）$25^\\circ\\text{C}$ 純水標準亨利常數（$\\text{CO}_2$ $33.44$、$\\text{O}_2$ $1.32$、$\\text{N}_2$ $0.648\\,\\text{mmol}\\cdot\\text{L}^{-1}\\cdot\\text{atm}^{-1}$）即時計算平衡溶解濃度（預設 $\\text{CO}_2$、分壓 $P = 3.0\\,\\text{atm}$）：",
-            "charStart": 3243,
-            "charEnd": 3459,
-            "contentHash": "7220af55b46ad8a2b0bb6ef73eb3a95e9c6da6f9f42df16fcebefb3a317b6121",
+            "exactQuote": "下方模擬器採用 Sander（2023）$25^\\circ\\text{C}$ 純水標準亨利常數（$\\text{CO}_2$ $33.44$、$\\text{O}_2$ $1.32$、$\\text{N}_2$ $0.648\\,\\text{mmol}\\cdot\\text{L}^{-1}\\cdot\\text{atm}^{-1}$）即時計算純水物理平衡溶解濃度（預設 $\\text{CO}_2$、分壓 $P = 3.0\\,\\text{atm}$；**僅供物理化學教學示意，不可用於規劃實際潛水或減壓行程**）：",
+            "charStart": 3695,
+            "charEnd": 3946,
+            "contentHash": "b5f97719890abdeab61862a75d47c2420789178455e16176e7ffe7ee1878d06a",
             "contextNote": "三、動手驗證：氣體種類、分壓與平衡溶解濃度 · 第 1 段"
           },
           {
@@ -38077,8 +38077,8 @@
             "sectionTitle": "三、動手驗證：氣體種類、分壓與平衡溶解濃度",
             "paragraphIndex": 1,
             "exactQuote": "1. **核對碳酸飲料預設**：在預設 $\\text{CO}_2$、$P = 3.0\\,\\text{atm}$ 下，確認平衡溶解濃度為 `100.3 mmol/L`，為 `1.0 atm` 時（`33.4 mmol/L`）的三倍。",
-            "charStart": 3678,
-            "charEnd": 3793,
+            "charStart": 4200,
+            "charEnd": 4315,
             "contentHash": "585e64a63aa5c5d1ed67043c8aaa7a511905cbebc8cb9a2a8f5ac7af7951eb92",
             "contextNote": "三、動手驗證：氣體種類、分壓與平衡溶解濃度 · 第 2 段"
           },
@@ -38089,8 +38089,8 @@
             "sectionTitle": "三、動手驗證：氣體種類、分壓與平衡溶解濃度",
             "paragraphIndex": 1,
             "exactQuote": "2. **切換海面與深潛氮氣**：依序點擊「N₂ 海面空氣 (0.78 atm)」與「N₂ 水深 30 m (3.12 atm)」，確認純水平衡溶氮由 `0.51 mmol/L` 倍增四倍至 `2.02 mmol/L`。",
-            "charStart": 3794,
-            "charEnd": 3904,
+            "charStart": 4316,
+            "charEnd": 4426,
             "contentHash": "bf81dcd98a59a1fbbd339b29428d4f8810ca35674c0eb65948ec6aa5b6dbebc0",
             "contextNote": "三、動手驗證：氣體種類、分壓與平衡溶解濃度 · 第 2 段"
           },
@@ -38101,8 +38101,8 @@
             "sectionTitle": "三、動手驗證：氣體種類、分壓與平衡溶解濃度",
             "paragraphIndex": 1,
             "exactQuote": "3. **對照線性斜率**：拖動分壓滑桿觀察 $c$ 對 $P$ 呈嚴格過原點直線，斜率即為該氣體在 $25^\\circ\\text{C}$ 之亨利常數 $H^{cp}$。",
-            "charStart": 3905,
-            "charEnd": 3990,
+            "charStart": 4427,
+            "charEnd": 4512,
             "contentHash": "c408bc5bba516d376613c49ff29d47ad9ce641174e88cdbb3a56ef70646b7b0a",
             "contextNote": "三、動手驗證：氣體種類、分壓與平衡溶解濃度 · 第 2 段"
           }
@@ -38125,8 +38125,8 @@
             "sectionTitle": "四、亨利定律的適用邊界",
             "paragraphIndex": 0,
             "exactQuote": "將 $c = H^{cp} P_{\\text{gas}}$ 套用於真實系統時須留意三項邊界：\n- **化學反應與解離**：亨利定律僅描述**物理溶解態**的未反應氣體分子（如 $\\text{CO}_2(\\text{aq})$）；實際上溶於水的 $\\text{CO}_2$ 還會部分水合並解離為 $\\text{H}_2\\text{CO}_3$、$\\text{HCO}_3^-$ 與 $\\text{CO}_3^{2-}$，因此鹼性溶液的「總無機碳」溶解量會遠高於純物理亨利預測。",
-            "charStart": 4305,
-            "charEnd": 4542,
+            "charStart": 4827,
+            "charEnd": 5064,
             "contentHash": "ad4b3b23a724001cf2e0c56ef9f99af32610239e9778ac41af5a4a497818f5ac",
             "contextNote": "四、亨利定律的適用邊界 · 第 1 段"
           },
@@ -38137,8 +38137,8 @@
             "sectionTitle": "四、亨利定律的適用邊界",
             "paragraphIndex": 0,
             "exactQuote": "- **溫度與高壓非理想性**：多數氣體在水中溶解為放熱過程，溫度升高會使 $H^{cp}$ 顯著下降（熱汽水更容易跑氣）；極高壓（數十至數百大氣壓）下氣體偏離理想氣體，須以**逸度（Fugacity）**取代分壓。",
-            "charStart": 4543,
-            "charEnd": 4651,
+            "charStart": 5065,
+            "charEnd": 5173,
             "contentHash": "dde9c6a133f4c6920c96e29ee2ace1297618e5e5a309b6538bb017715679d5a4",
             "contextNote": "四、亨利定律的適用邊界 · 第 1 段"
           },
@@ -38149,8 +38149,8 @@
             "sectionTitle": "四、亨利定律的適用邊界",
             "paragraphIndex": 0,
             "exactQuote": "- **生物動力學差異**：真實潛水減壓模型除平衡溶解度外，還須計入不同人體組織（血液、肌肉、脂肪）的氮氣灌流速率與半飽和時間。",
-            "charStart": 4652,
-            "charEnd": 4716,
+            "charStart": 5174,
+            "charEnd": 5238,
             "contentHash": "f57857b5573a8993d371fac5d581b9d384da6994df926244febdd50bfe4695f1",
             "contextNote": "四、亨利定律的適用邊界 · 第 1 段"
           }
@@ -38159,8 +38159,8 @@
         "interactiveComponentId": null
       }
     ],
-    "totalWordCount": 2545,
-    "lastIndexedAt": "2026-12-12T01:03:21.930Z"
+    "totalWordCount": 2797,
+    "lastIndexedAt": "2026-12-13T07:40:35.774Z"
   },
   {
     "id": "art-hofstadter-butterfly",
@@ -38835,7 +38835,7 @@
       }
     ],
     "totalWordCount": 4279,
-    "lastIndexedAt": "2026-12-12T01:03:21.931Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.775Z"
   },
   {
     "id": "art-hohmann-transfer-orbit",
@@ -39170,7 +39170,7 @@
       }
     ],
     "totalWordCount": 2963,
-    "lastIndexedAt": "2026-12-12T01:03:21.932Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.778Z"
   },
   {
     "id": "art-insect-flight-lev",
@@ -40270,7 +40270,7 @@
       }
     ],
     "totalWordCount": 6968,
-    "lastIndexedAt": "2026-12-12T01:03:21.933Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.779Z"
   },
   {
     "id": "art-ising-2d-criticality",
@@ -40954,7 +40954,7 @@
       }
     ],
     "totalWordCount": 4728,
-    "lastIndexedAt": "2026-12-12T01:03:21.934Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.782Z"
   },
   {
     "id": "art-jwst-cosmos-web-lensing",
@@ -41606,7 +41606,7 @@
       }
     ],
     "totalWordCount": 3591,
-    "lastIndexedAt": "2026-12-12T01:03:21.935Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.788Z"
   },
   {
     "id": "art-jwst-jades-gs-z14",
@@ -42275,7 +42275,7 @@
       }
     ],
     "totalWordCount": 5781,
-    "lastIndexedAt": "2026-12-12T01:03:21.936Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.790Z"
   },
   {
     "id": "art-karman-vortex-street",
@@ -42904,7 +42904,7 @@
       }
     ],
     "totalWordCount": 4293,
-    "lastIndexedAt": "2026-12-12T01:03:21.938Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.794Z"
   },
   {
     "id": "art-katrin-neutrino-mass",
@@ -43573,7 +43573,7 @@
       }
     ],
     "totalWordCount": 4910,
-    "lastIndexedAt": "2026-12-12T01:03:21.939Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.797Z"
   },
   {
     "id": "art-kdv-soliton",
@@ -44230,7 +44230,7 @@
       }
     ],
     "totalWordCount": 4300,
-    "lastIndexedAt": "2026-12-12T01:03:21.940Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.799Z"
   },
   {
     "id": "art-kimura-neutral-evolution",
@@ -45096,7 +45096,7 @@
       }
     ],
     "totalWordCount": 4314,
-    "lastIndexedAt": "2026-12-12T01:03:21.941Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.801Z"
   },
   {
     "id": "art-kpz-surface-growth",
@@ -45868,7 +45868,7 @@
       }
     ],
     "totalWordCount": 5510,
-    "lastIndexedAt": "2026-12-12T01:03:21.942Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.802Z"
   },
   {
     "id": "art-kuramoto-synchronization",
@@ -46591,7 +46591,7 @@
       }
     ],
     "totalWordCount": 4597,
-    "lastIndexedAt": "2026-12-12T01:03:21.944Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.804Z"
   },
   {
     "id": "art-lagrange-points-cr3bp",
@@ -47553,7 +47553,7 @@
       }
     ],
     "totalWordCount": 6839,
-    "lastIndexedAt": "2026-12-12T01:03:21.949Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.810Z"
   },
   {
     "id": "art-laser-doppler-cooling",
@@ -48208,7 +48208,7 @@
       }
     ],
     "totalWordCount": 4289,
-    "lastIndexedAt": "2026-12-12T01:03:21.950Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.813Z"
   },
   {
     "id": "art-levinthal-paradox-funnel",
@@ -49019,7 +49019,7 @@
       }
     ],
     "totalWordCount": 3540,
-    "lastIndexedAt": "2026-12-12T01:03:21.951Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.815Z"
   },
   {
     "id": "art-lotka-volterra-cycles",
@@ -50130,7 +50130,7 @@
       }
     ],
     "totalWordCount": 7093,
-    "lastIndexedAt": "2026-12-12T01:03:21.952Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.829Z"
   },
   {
     "id": "art-magic-angle-graphene",
@@ -50986,7 +50986,7 @@
       }
     ],
     "totalWordCount": 4149,
-    "lastIndexedAt": "2026-12-12T01:03:21.953Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.832Z"
   },
   {
     "id": "art-magnetic-reconnection",
@@ -51605,7 +51605,7 @@
       }
     ],
     "totalWordCount": 4044,
-    "lastIndexedAt": "2026-12-12T01:03:21.954Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.834Z"
   },
   {
     "id": "art-marangoni-tears-of-wine",
@@ -52145,7 +52145,7 @@
       }
     ],
     "totalWordCount": 4374,
-    "lastIndexedAt": "2026-12-12T01:03:21.956Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.837Z"
   },
   {
     "id": "art-marcus-inverted-region",
@@ -53426,7 +53426,7 @@
       }
     ],
     "totalWordCount": 10066,
-    "lastIndexedAt": "2026-12-12T01:03:21.957Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.840Z"
   },
   {
     "id": "art-maxwells-demon-entropy",
@@ -54062,7 +54062,7 @@
       }
     ],
     "totalWordCount": 2262,
-    "lastIndexedAt": "2026-12-12T01:03:21.959Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.843Z"
   },
   {
     "id": "art-mcmc-metropolis-hastings",
@@ -54714,7 +54714,7 @@
       }
     ],
     "totalWordCount": 4778,
-    "lastIndexedAt": "2026-12-12T01:03:21.959Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.844Z"
   },
   {
     "id": "art-cof-carbon-capture",
@@ -55378,7 +55378,7 @@
       }
     ],
     "totalWordCount": 4885,
-    "lastIndexedAt": "2026-12-12T01:03:21.962Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.846Z"
   },
   {
     "id": "art-michaelis-menten-hill",
@@ -56074,7 +56074,7 @@
       }
     ],
     "totalWordCount": 5522,
-    "lastIndexedAt": "2026-12-12T01:03:21.966Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.855Z"
   },
   {
     "id": "art-microrna-threshold-dynamics",
@@ -56692,7 +56692,7 @@
       }
     ],
     "totalWordCount": 4553,
-    "lastIndexedAt": "2026-12-12T01:03:21.975Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.867Z"
   },
   {
     "id": "art-milankovitch-ice-age-pacemaker",
@@ -57117,7 +57117,7 @@
       }
     ],
     "totalWordCount": 3202,
-    "lastIndexedAt": "2026-12-12T01:03:21.978Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.869Z"
   },
   {
     "id": "art-muon-g-2-discrepancy",
@@ -58346,7 +58346,7 @@
       }
     ],
     "totalWordCount": 8188,
-    "lastIndexedAt": "2026-12-12T01:03:21.979Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.871Z"
   },
   {
     "id": "art-muon-time-dilation-relativity",
@@ -58780,7 +58780,7 @@
       }
     ],
     "totalWordCount": 3156,
-    "lastIndexedAt": "2026-12-12T01:03:21.980Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.875Z"
   },
   {
     "id": "art-nernst-ghk-resting-potential",
@@ -59188,7 +59188,7 @@
       }
     ],
     "totalWordCount": 3820,
-    "lastIndexedAt": "2026-12-12T01:03:21.981Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.876Z"
   },
   {
     "id": "art-neutral-atom-logical-qubits",
@@ -59758,7 +59758,7 @@
       }
     ],
     "totalWordCount": 3921,
-    "lastIndexedAt": "2026-12-12T01:03:21.982Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.878Z"
   },
   {
     "id": "art-nif-inertial-ignition",
@@ -60476,7 +60476,7 @@
       }
     ],
     "totalWordCount": 5091,
-    "lastIndexedAt": "2026-12-12T01:03:21.983Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.880Z"
   },
   {
     "id": "art-optical-tweezers-dna",
@@ -61012,7 +61012,7 @@
       }
     ],
     "totalWordCount": 3839,
-    "lastIndexedAt": "2026-12-12T01:03:21.984Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.882Z"
   },
   {
     "id": "art-orbital-resonance-tidal-heating",
@@ -61663,7 +61663,7 @@
       }
     ],
     "totalWordCount": 4020,
-    "lastIndexedAt": "2026-12-12T01:03:21.985Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.884Z"
   },
   {
     "id": "art-parker-alfven-surface",
@@ -62274,7 +62274,7 @@
       }
     ],
     "totalWordCount": 4070,
-    "lastIndexedAt": "2026-12-12T01:03:21.986Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.885Z"
   },
   {
     "id": "art-percolation-phase-transition",
@@ -63415,7 +63415,7 @@
       }
     ],
     "totalWordCount": 5617,
-    "lastIndexedAt": "2026-12-12T01:03:21.987Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.887Z"
   },
   {
     "id": "art-photoelectric-einstein-photon",
@@ -63771,7 +63771,7 @@
       }
     ],
     "totalWordCount": 2706,
-    "lastIndexedAt": "2026-12-12T01:03:21.988Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.889Z"
   },
   {
     "id": "art-pta-gravitational-waves",
@@ -64524,7 +64524,7 @@
       }
     ],
     "totalWordCount": 5713,
-    "lastIndexedAt": "2026-12-12T01:03:21.989Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.890Z"
   },
   {
     "id": "art-purcell-scallop-stokes",
@@ -65353,7 +65353,7 @@
       }
     ],
     "totalWordCount": 5748,
-    "lastIndexedAt": "2026-12-12T01:03:21.990Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.893Z"
   },
   {
     "id": "art-quantum-surface-code",
@@ -65995,7 +65995,7 @@
       }
     ],
     "totalWordCount": 3633,
-    "lastIndexedAt": "2026-12-12T01:03:21.991Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.896Z"
   },
   {
     "id": "art-quantum-hall-anyons",
@@ -66868,7 +66868,7 @@
       }
     ],
     "totalWordCount": 4789,
-    "lastIndexedAt": "2026-12-12T01:03:21.992Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.899Z"
   },
   {
     "id": "art-quantum-mpemba-effect",
@@ -67609,7 +67609,7 @@
       }
     ],
     "totalWordCount": 5733,
-    "lastIndexedAt": "2026-12-12T01:03:21.995Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.903Z"
   },
   {
     "id": "art-quantum-tunneling-stm",
@@ -68437,7 +68437,7 @@
       }
     ],
     "totalWordCount": 4935,
-    "lastIndexedAt": "2026-12-12T01:03:21.996Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.907Z"
   },
   {
     "id": "art-quasicrystals-aperiodic",
@@ -69492,7 +69492,7 @@
       }
     ],
     "totalWordCount": 7567,
-    "lastIndexedAt": "2026-12-12T01:03:21.998Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.911Z"
   },
   {
     "id": "art-radiocarbon-dating-libby",
@@ -69813,7 +69813,7 @@
       }
     ],
     "totalWordCount": 2683,
-    "lastIndexedAt": "2026-12-12T01:03:22.000Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.915Z"
   },
   {
     "id": "art-rfdiffusion-protein-design",
@@ -70548,7 +70548,7 @@
       }
     ],
     "totalWordCount": 5187,
-    "lastIndexedAt": "2026-12-12T01:03:22.001Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.917Z"
   },
   {
     "id": "art-rna-world-ribozyme",
@@ -71197,7 +71197,7 @@
       }
     ],
     "totalWordCount": 3321,
-    "lastIndexedAt": "2026-12-12T01:03:22.002Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.919Z"
   },
   {
     "id": "art-rutherford-scattering",
@@ -71873,7 +71873,7 @@
       }
     ],
     "totalWordCount": 5207,
-    "lastIndexedAt": "2026-12-12T01:03:22.004Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.921Z"
   },
   {
     "id": "art-sandpile-soc",
@@ -72364,7 +72364,7 @@
       }
     ],
     "totalWordCount": 3590,
-    "lastIndexedAt": "2026-12-12T01:03:22.005Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.923Z"
   },
   {
     "id": "art-shannon-channel-capacity",
@@ -73015,7 +73015,7 @@
       }
     ],
     "totalWordCount": 4470,
-    "lastIndexedAt": "2026-12-12T01:03:22.006Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.926Z"
   },
   {
     "id": "art-shear-thickening-jamming",
@@ -73605,7 +73605,7 @@
       }
     ],
     "totalWordCount": 4621,
-    "lastIndexedAt": "2026-12-12T01:03:22.008Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.929Z"
   },
   {
     "id": "art-sonoluminescence-sbsl",
@@ -74627,7 +74627,7 @@
       }
     ],
     "totalWordCount": 7202,
-    "lastIndexedAt": "2026-12-12T01:03:22.009Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.932Z"
   },
   {
     "id": "art-sir-epidemic-herd-immunity",
@@ -75166,7 +75166,7 @@
       }
     ],
     "totalWordCount": 3939,
-    "lastIndexedAt": "2026-12-12T01:03:22.014Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.935Z"
   },
   {
     "id": "art-snell-total-internal-reflection",
@@ -75496,7 +75496,7 @@
       }
     ],
     "totalWordCount": 2373,
-    "lastIndexedAt": "2026-12-12T01:03:22.015Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.937Z"
   },
   {
     "id": "art-snn-neuromorphic-compute",
@@ -76116,7 +76116,7 @@
       }
     ],
     "totalWordCount": 3713,
-    "lastIndexedAt": "2026-12-12T01:03:22.015Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.939Z"
   },
   {
     "id": "art-stochastic-resonance-kramers",
@@ -77076,7 +77076,7 @@
       }
     ],
     "totalWordCount": 6903,
-    "lastIndexedAt": "2026-12-12T01:03:22.017Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.946Z"
   },
   {
     "id": "art-supershear-earthquake-rupture",
@@ -77630,7 +77630,7 @@
       }
     ],
     "totalWordCount": 3511,
-    "lastIndexedAt": "2026-12-12T01:03:22.022Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.949Z"
   },
   {
     "id": "art-thermoelectric-zt",
@@ -78465,7 +78465,7 @@
       }
     ],
     "totalWordCount": 6005,
-    "lastIndexedAt": "2026-12-12T01:03:22.023Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.950Z"
   },
   {
     "id": "art-thorium-nuclear-clock",
@@ -79048,7 +79048,7 @@
       }
     ],
     "totalWordCount": 3193,
-    "lastIndexedAt": "2026-12-12T01:03:22.024Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.952Z"
   },
   {
     "id": "art-tokamak-elm-instability",
@@ -79885,7 +79885,7 @@
       }
     ],
     "totalWordCount": 2669,
-    "lastIndexedAt": "2026-12-12T01:03:22.025Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.954Z"
   },
   {
     "id": "art-topological-insulators-edge",
@@ -80592,7 +80592,7 @@
       }
     ],
     "totalWordCount": 4049,
-    "lastIndexedAt": "2026-12-12T01:03:22.025Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.955Z"
   },
   {
     "id": "art-turbulence-kolmogorov-cascade",
@@ -81426,7 +81426,7 @@
       }
     ],
     "totalWordCount": 4164,
-    "lastIndexedAt": "2026-12-12T01:03:22.027Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.957Z"
   },
   {
     "id": "art-turing-reaction-diffusion",
@@ -82333,7 +82333,7 @@
       }
     ],
     "totalWordCount": 3346,
-    "lastIndexedAt": "2026-12-12T01:03:22.029Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.959Z"
   },
   {
     "id": "art-exoplanet-transit",
@@ -82862,7 +82862,7 @@
       }
     ],
     "totalWordCount": 1679,
-    "lastIndexedAt": "2026-12-12T01:03:22.030Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.961Z"
   },
   {
     "id": "art-mammoth-chromoglass",
@@ -83664,7 +83664,7 @@
       }
     ],
     "totalWordCount": 5153,
-    "lastIndexedAt": "2026-12-12T01:03:22.031Z"
+    "lastIndexedAt": "2026-12-13T07:40:35.965Z"
   },
   {
     "id": "art-young-laplace-bubble-pressure",
@@ -83715,7 +83715,7 @@
         "doi": "10.1007/978-0-387-21656-0"
       }
     ],
-    "contentHash": "c74759b8d3215f12333dfd6719e1c2101f4c786df0dfa11c98ffb6bc6e5fabbe",
+    "contentHash": "90b51dc0513f012fd939afd0480dfc4e682ed92758b61578fe28e3da25b2382e",
     "sections": [
       {
         "id": "sec-1-975bbc",
@@ -83951,7 +83951,7 @@
         "title": "四、理想恆定 $\\gamma$ 模型的適用邊界",
         "level": 2,
         "paragraphs": [
-          "套用 $\\Delta P = 4\\gamma / R$ 時須留意兩項現實邊界：\n- **表面活性劑濃度梯度（馬朗戈尼效應）**：真實肥皂泡收縮或拉伸時，介面活性劑密度會改變局部 $\\gamma$，產生抵抗變形的表面彈性（吉布斯彈性），並非嚴格常數 $\\gamma$。\n- **重力變形與毛細長度**：當液滴或泡泡尺寸遠大於毛細長度 $\\ell_c = \\sqrt{\\gamma / (\\rho g)}$（純水約 $2.7\\,\\text{mm}$）時，重力會使其偏離完美球形，須改用一般雙主曲率形式 $\\Delta P = \\gamma(1/R_1 + 1/R_2)$。"
+          "套用 $\\Delta P = 4\\gamma / R$ 時須留意兩項現實邊界：\n- **表面活性劑濃度梯度（馬朗戈尼效應）**：真實肥皂泡收縮或拉伸時，介面活性劑密度會改變局部 $\\gamma$，產生抵抗變形的表面彈性（吉布斯彈性），並非嚴格常數 $\\gamma$。\n- **重力變形與毛細長度**：當液滴或泡泡尺寸遠大於毛細長度 $\\ell_c = \\sqrt{\\gamma / (\\rho g)}$（純水約 $2.7\\,\\text{mm}$）時，重力會使其偏離完美球形。需注意一般雙主曲率公式 $\\Delta P_{\\text{單介面}} = \\gamma(1/R_1 + 1/R_2)$ 描述的是**單一氣液介面**的壓差；對變形的雙介面肥皂泡而言，必須分別計算內、外兩個液面的曲率壓差後相加，不能直接以單介面公式表示整體壓差。"
         ],
         "sentences": [
           {
@@ -83967,15 +83967,27 @@
             "contextNote": "四、理想恆定 $\\gamma$ 模型的適用邊界 · 第 1 段"
           },
           {
-            "sentenceId": "sent-e8f6bad2",
+            "sentenceId": "sent-e60ba2ef",
             "articleId": "art-young-laplace-bubble-pressure",
             "sectionId": "sec-4-121cc4",
             "sectionTitle": "四、理想恆定 $\\gamma$ 模型的適用邊界",
             "paragraphIndex": 0,
-            "exactQuote": "- **重力變形與毛細長度**：當液滴或泡泡尺寸遠大於毛細長度 $\\ell_c = \\sqrt{\\gamma / (\\rho g)}$（純水約 $2.7\\,\\text{mm}$）時，重力會使其偏離完美球形，須改用一般雙主曲率形式 $\\Delta P = \\gamma(1/R_1 + 1/R_2)$。",
+            "exactQuote": "- **重力變形與毛細長度**：當液滴或泡泡尺寸遠大於毛細長度 $\\ell_c = \\sqrt{\\gamma / (\\rho g)}$（純水約 $2.7\\,\\text{mm}$）時，重力會使其偏離完美球形。",
             "charStart": 3643,
-            "charEnd": 3793,
-            "contentHash": "e8f6bad283104a3079cc695ab0fea779fcaed1d9f2323a15060397ee6f5457ce",
+            "charEnd": 3746,
+            "contentHash": "e60ba2ef4874d428738b4f17a9946547bb0b5b59c12e09892d7d22d23d2c5900",
+            "contextNote": "四、理想恆定 $\\gamma$ 模型的適用邊界 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-527e7947",
+            "articleId": "art-young-laplace-bubble-pressure",
+            "sectionId": "sec-4-121cc4",
+            "sectionTitle": "四、理想恆定 $\\gamma$ 模型的適用邊界",
+            "paragraphIndex": 0,
+            "exactQuote": "需注意一般雙主曲率公式 $\\Delta P_{\\text{單介面}} = \\gamma(1/R_1 + 1/R_2)$ 描述的是**單一氣液介面**的壓差；對變形的雙介面肥皂泡而言，必須分別計算內、外兩個液面的曲率壓差後相加，不能直接以單介面公式表示整體壓差。",
+            "charStart": 3747,
+            "charEnd": 3877,
+            "contentHash": "527e79471ad7b5ef0e2ff92a35f05df0faf9a37a8ec2cbec47530c7022d9ebd2",
             "contextNote": "四、理想恆定 $\\gamma$ 模型的適用邊界 · 第 1 段"
           }
         ],
@@ -83983,7 +83995,7 @@
         "interactiveComponentId": null
       }
     ],
-    "totalWordCount": 2087,
-    "lastIndexedAt": "2026-12-12T01:03:22.032Z"
+    "totalWordCount": 2169,
+    "lastIndexedAt": "2026-12-13T07:40:35.969Z"
   }
 ]

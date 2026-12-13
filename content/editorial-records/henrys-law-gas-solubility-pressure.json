@@ -88,7 +88,8 @@
     "interactiveRole": "HenrysLawSimulator 以 25°C 標準常數繪製 c(P) 直線，讓讀者切換 CO₂/O₂/N₂ 與分壓對照碳酸飲料與水深 30 m 溶氮濃度"
   },
   "issuesIdentifiedAndCorrected": [
-    "預先以 Node 依 Sander (2023) 精算 CO₂ (33.4 / 100.3 mmol/L) 與 N₂ (0.51 / 2.02 mmol/L)，並明示物理溶解態與碳酸解離及人體灌流動力學之區別"
+    "預先以 Node 依 Sander (2023) 精算 CO₂ (33.4 / 100.3 mmol/L) 與 N₂ (0.51 / 2.02 mmol/L)，並明示物理溶解態與碳酸解離及人體灌流動力學之區別",
+    "區分無減壓潛水建議之安全停留與超過無減壓限度必要之減壓停留（參考 DAN），並於正文與模擬器明示純水平衡模型不可用於潛水規劃"
   ],
   "unconfirmedLimits": [
     "未納入溫度相依性 van 't Hoff 修正、CO₂ 酸鹼解離與多隔室減壓動力學"

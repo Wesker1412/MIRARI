@@ -29355,27 +29355,27 @@
       "contextNote": "二、從平衡溶解度到減壓病風險 · 第 1 段"
     },
     {
-      "sentenceId": "sent-e3ba4aff",
+      "sentenceId": "sent-a9a3a338",
       "articleId": "art-henrys-law-gas-solubility",
       "sectionId": "sec-2-c18777",
       "sectionTitle": "二、從平衡溶解度到減壓病風險",
       "paragraphIndex": 0,
-      "exactQuote": "因此潛水須依減壓表分段停留，讓多餘氮氣透過肺部緩慢排出，避免體內成核冒泡。",
+      "exactQuote": "實務潛水須區分兩種停留概念（詳見 Divers Alert Network, DAN 減壓實務說明 [Deep Stops](https://dan.org/alert-diver/article/deep-stops/)）：在未超過無減壓限度（NDL）的一般休閒「無減壓潛水」中，通常建議於淺水處執行預防性的**安全停留（Safety Stop）**，並非每次下潛都必須進行多段減壓；唯有超過無減壓限度時，才必須依減壓計畫執行強制性的分段**減壓停留（Decompression Stop）**，讓多餘氮氣透過肺部緩慢排出。",
       "charStart": 3043,
-      "charEnd": 3080,
-      "contentHash": "e3ba4aff6a29062b5140b7db7f22fcbb5148d87c8b38b42fbd946f83b8f6542b",
+      "charEnd": 3306,
+      "contentHash": "a9a3a338a01f2183ebe14dcd41c2a6334e3566d8f7d990c96749b8757578e199",
       "contextNote": "二、從平衡溶解度到減壓病風險 · 第 1 段"
     },
     {
-      "sentenceId": "sent-7220af55",
+      "sentenceId": "sent-b5f97719",
       "articleId": "art-henrys-law-gas-solubility",
       "sectionId": "sec-3-7c38f0",
       "sectionTitle": "三、動手驗證：氣體種類、分壓與平衡溶解濃度",
       "paragraphIndex": 0,
-      "exactQuote": "下方模擬器採用 Sander（2023）$25^\\circ\\text{C}$ 純水標準亨利常數（$\\text{CO}_2$ $33.44$、$\\text{O}_2$ $1.32$、$\\text{N}_2$ $0.648\\,\\text{mmol}\\cdot\\text{L}^{-1}\\cdot\\text{atm}^{-1}$）即時計算平衡溶解濃度（預設 $\\text{CO}_2$、分壓 $P = 3.0\\,\\text{atm}$）：",
-      "charStart": 3243,
-      "charEnd": 3459,
-      "contentHash": "7220af55b46ad8a2b0bb6ef73eb3a95e9c6da6f9f42df16fcebefb3a317b6121",
+      "exactQuote": "下方模擬器採用 Sander（2023）$25^\\circ\\text{C}$ 純水標準亨利常數（$\\text{CO}_2$ $33.44$、$\\text{O}_2$ $1.32$、$\\text{N}_2$ $0.648\\,\\text{mmol}\\cdot\\text{L}^{-1}\\cdot\\text{atm}^{-1}$）即時計算純水物理平衡溶解濃度（預設 $\\text{CO}_2$、分壓 $P = 3.0\\,\\text{atm}$；**僅供物理化學教學示意，不可用於規劃實際潛水或減壓行程**）：",
+      "charStart": 3695,
+      "charEnd": 3946,
+      "contentHash": "b5f97719890abdeab61862a75d47c2420789178455e16176e7ffe7ee1878d06a",
       "contextNote": "三、動手驗證：氣體種類、分壓與平衡溶解濃度 · 第 1 段"
     },
     {
@@ -29385,8 +29385,8 @@
       "sectionTitle": "三、動手驗證：氣體種類、分壓與平衡溶解濃度",
       "paragraphIndex": 1,
       "exactQuote": "1. **核對碳酸飲料預設**：在預設 $\\text{CO}_2$、$P = 3.0\\,\\text{atm}$ 下，確認平衡溶解濃度為 `100.3 mmol/L`，為 `1.0 atm` 時（`33.4 mmol/L`）的三倍。",
-      "charStart": 3678,
-      "charEnd": 3793,
+      "charStart": 4200,
+      "charEnd": 4315,
       "contentHash": "585e64a63aa5c5d1ed67043c8aaa7a511905cbebc8cb9a2a8f5ac7af7951eb92",
       "contextNote": "三、動手驗證：氣體種類、分壓與平衡溶解濃度 · 第 2 段"
     },
@@ -29397,8 +29397,8 @@
       "sectionTitle": "三、動手驗證：氣體種類、分壓與平衡溶解濃度",
       "paragraphIndex": 1,
       "exactQuote": "2. **切換海面與深潛氮氣**：依序點擊「N₂ 海面空氣 (0.78 atm)」與「N₂ 水深 30 m (3.12 atm)」，確認純水平衡溶氮由 `0.51 mmol/L` 倍增四倍至 `2.02 mmol/L`。",
-      "charStart": 3794,
-      "charEnd": 3904,
+      "charStart": 4316,
+      "charEnd": 4426,
       "contentHash": "bf81dcd98a59a1fbbd339b29428d4f8810ca35674c0eb65948ec6aa5b6dbebc0",
       "contextNote": "三、動手驗證：氣體種類、分壓與平衡溶解濃度 · 第 2 段"
     },
@@ -29409,8 +29409,8 @@
       "sectionTitle": "三、動手驗證：氣體種類、分壓與平衡溶解濃度",
       "paragraphIndex": 1,
       "exactQuote": "3. **對照線性斜率**：拖動分壓滑桿觀察 $c$ 對 $P$ 呈嚴格過原點直線，斜率即為該氣體在 $25^\\circ\\text{C}$ 之亨利常數 $H^{cp}$。",
-      "charStart": 3905,
-      "charEnd": 3990,
+      "charStart": 4427,
+      "charEnd": 4512,
       "contentHash": "c408bc5bba516d376613c49ff29d47ad9ce641174e88cdbb3a56ef70646b7b0a",
       "contextNote": "三、動手驗證：氣體種類、分壓與平衡溶解濃度 · 第 2 段"
     },
@@ -29421,8 +29421,8 @@
       "sectionTitle": "四、亨利定律的適用邊界",
       "paragraphIndex": 0,
       "exactQuote": "將 $c = H^{cp} P_{\\text{gas}}$ 套用於真實系統時須留意三項邊界：\n- **化學反應與解離**：亨利定律僅描述**物理溶解態**的未反應氣體分子（如 $\\text{CO}_2(\\text{aq})$）；實際上溶於水的 $\\text{CO}_2$ 還會部分水合並解離為 $\\text{H}_2\\text{CO}_3$、$\\text{HCO}_3^-$ 與 $\\text{CO}_3^{2-}$，因此鹼性溶液的「總無機碳」溶解量會遠高於純物理亨利預測。",
-      "charStart": 4305,
-      "charEnd": 4542,
+      "charStart": 4827,
+      "charEnd": 5064,
       "contentHash": "ad4b3b23a724001cf2e0c56ef9f99af32610239e9778ac41af5a4a497818f5ac",
       "contextNote": "四、亨利定律的適用邊界 · 第 1 段"
     },
@@ -29433,8 +29433,8 @@
       "sectionTitle": "四、亨利定律的適用邊界",
       "paragraphIndex": 0,
       "exactQuote": "- **溫度與高壓非理想性**：多數氣體在水中溶解為放熱過程，溫度升高會使 $H^{cp}$ 顯著下降（熱汽水更容易跑氣）；極高壓（數十至數百大氣壓）下氣體偏離理想氣體，須以**逸度（Fugacity）**取代分壓。",
-      "charStart": 4543,
-      "charEnd": 4651,
+      "charStart": 5065,
+      "charEnd": 5173,
       "contentHash": "dde9c6a133f4c6920c96e29ee2ace1297618e5e5a309b6538bb017715679d5a4",
       "contextNote": "四、亨利定律的適用邊界 · 第 1 段"
     },
@@ -29445,8 +29445,8 @@
       "sectionTitle": "四、亨利定律的適用邊界",
       "paragraphIndex": 0,
       "exactQuote": "- **生物動力學差異**：真實潛水減壓模型除平衡溶解度外，還須計入不同人體組織（血液、肌肉、脂肪）的氮氣灌流速率與半飽和時間。",
-      "charStart": 4652,
-      "charEnd": 4716,
+      "charStart": 5174,
+      "charEnd": 5238,
       "contentHash": "f57857b5573a8993d371fac5d581b9d384da6994df926244febdd50bfe4695f1",
       "contextNote": "四、亨利定律的適用邊界 · 第 1 段"
     }
@@ -65557,15 +65557,27 @@
       "contextNote": "四、理想恆定 $\\gamma$ 模型的適用邊界 · 第 1 段"
     },
     {
-      "sentenceId": "sent-e8f6bad2",
+      "sentenceId": "sent-e60ba2ef",
       "articleId": "art-young-laplace-bubble-pressure",
       "sectionId": "sec-4-121cc4",
       "sectionTitle": "四、理想恆定 $\\gamma$ 模型的適用邊界",
       "paragraphIndex": 0,
-      "exactQuote": "- **重力變形與毛細長度**：當液滴或泡泡尺寸遠大於毛細長度 $\\ell_c = \\sqrt{\\gamma / (\\rho g)}$（純水約 $2.7\\,\\text{mm}$）時，重力會使其偏離完美球形，須改用一般雙主曲率形式 $\\Delta P = \\gamma(1/R_1 + 1/R_2)$。",
+      "exactQuote": "- **重力變形與毛細長度**：當液滴或泡泡尺寸遠大於毛細長度 $\\ell_c = \\sqrt{\\gamma / (\\rho g)}$（純水約 $2.7\\,\\text{mm}$）時，重力會使其偏離完美球形。",
       "charStart": 3643,
-      "charEnd": 3793,
-      "contentHash": "e8f6bad283104a3079cc695ab0fea779fcaed1d9f2323a15060397ee6f5457ce",
+      "charEnd": 3746,
+      "contentHash": "e60ba2ef4874d428738b4f17a9946547bb0b5b59c12e09892d7d22d23d2c5900",
+      "contextNote": "四、理想恆定 $\\gamma$ 模型的適用邊界 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-527e7947",
+      "articleId": "art-young-laplace-bubble-pressure",
+      "sectionId": "sec-4-121cc4",
+      "sectionTitle": "四、理想恆定 $\\gamma$ 模型的適用邊界",
+      "paragraphIndex": 0,
+      "exactQuote": "需注意一般雙主曲率公式 $\\Delta P_{\\text{單介面}} = \\gamma(1/R_1 + 1/R_2)$ 描述的是**單一氣液介面**的壓差；對變形的雙介面肥皂泡而言，必須分別計算內、外兩個液面的曲率壓差後相加，不能直接以單介面公式表示整體壓差。",
+      "charStart": 3747,
+      "charEnd": 3877,
+      "contentHash": "527e79471ad7b5ef0e2ff92a35f05df0faf9a37a8ec2cbec47530c7022d9ebd2",
       "contextNote": "四、理想恆定 $\\gamma$ 模型的適用邊界 · 第 1 段"
     }
   ]

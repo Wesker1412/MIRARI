@@ -10,12 +10,12 @@
       {
         "id": "ref-eden-1992",
         "citation": "Eden, A. (1992). The Search for Christian Doppler. Springer-Verlag Wien.",
-        "doi": "10.1007/978-3-7091-6900-1",
+        "doi": "10.1007/978-3-7091-6677-2",
         "peerReviewStatus": "已完成同行評審 (Springer 科學史與都卜勒原典考證專著)",
         "citationAudit": {
           "verifiedFirstAuthor": "Alec Eden",
           "originalPublicationPageVerified": true,
-          "auditNotes": "核實 Springer (1992), DOI: 10.1007/978-3-7091-6900-1：確認 1842 年都卜勒效應提出背景與聲波波前壓縮機制。"
+          "auditNotes": "核實 Springer (1992), DOI: 10.1007/978-3-7091-6677-2：確認 1842 年都卜勒效應提出背景與聲波波前壓縮機制。"
         },
         "verifiedClaims": [
           "於 c_s = 343.0 m/s、f₀ = 500.0 Hz 下，v_s = 30.0 m/s 對應接近 547.9 Hz / 遠離 459.8 Hz；v_s = 100.0 m/s 對應 705.8 Hz / 387.1 Hz"
