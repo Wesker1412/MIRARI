@@ -1,0 +1,33 @@
+{
+  "articleId": "art-ficks-law-diffusion-msd",
+  "slug": "ficks-law-diffusion-mean-squared-displacement",
+  "title": "為何細菌靠擴散半毫秒就夠，人類卻非演化出心臟血管不可？菲克擴散與距離平方律",
+  "knowledgePoints": [
+    {
+      "id": "kp-fick-distance-squared",
+      "label": "愛因斯坦均方位移與 t = L²/(2D) 距離平方律",
+      "suggestedQuestion": "為什麼擴散距離放大一萬倍時，擴散所需時間會暴增為一億倍？",
+      "keywords": [
+        "菲克擴散定律",
+        "均方位移",
+        "布朗運動",
+        "距離平方律"
+      ],
+      "plainExplanation": "1D 純擴散滿足 ⟨x²⟩ = 2Dt，特徵擴散時間 t = L²/(2D)。對水中典型小分子 D = 1,000 μm²/s，1 μm 僅需 0.50 ms、10 μm 需 50.0 ms，但 1 mm 要 500 s、1 cm 暴增至 50,000 s (13.89 hr)。",
+      "anchorSentenceId": "sent-334f80e8"
+    },
+    {
+      "id": "kp-diffusion-advection-limits",
+      "label": "血管對流輸運與細胞質次擴散邊界",
+      "suggestedQuestion": "多細胞生物如何克服公分尺度的擴散瓶頸？真實細胞內擴散有哪些偏離？",
+      "keywords": [
+        "佩克萊數",
+        "血管對流",
+        "次擴散",
+        "主動運輸"
+      ],
+      "plainExplanation": "大型生物演化出「長距離靠血管對流、最後數十微米靠擴散」的雙層策略；真實活細胞內因大分子擁擠常呈現次擴散 ⟨x²⟩ ∝ t^α (α < 1)，長軸突則依賴分子馬達主動運輸。",
+      "anchorSentenceId": "sent-a201316c"
+    }
+  ]
+}

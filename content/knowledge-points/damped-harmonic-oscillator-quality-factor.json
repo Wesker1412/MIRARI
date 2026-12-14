@@ -1,0 +1,33 @@
+{
+  "articleId": "art-damped-harmonic-oscillator",
+  "slug": "damped-harmonic-oscillator-quality-factor",
+  "title": "為何汽車避震器不是阻尼越硬越好？欠阻尼、臨界阻尼與品質因子 Q",
+  "knowledgePoints": [
+    {
+      "id": "kp-damping-regimes",
+      "label": "阻尼比 ζ、品質因子 Q 與三種衰減流態",
+      "suggestedQuestion": "欠阻尼、臨界阻尼與過阻尼的差別是什麼？為什麼阻尼太硬反而回正更慢？",
+      "keywords": [
+        "阻尼比",
+        "臨界阻尼",
+        "品質因子Q",
+        "欠阻尼"
+      ],
+      "plainExplanation": "由 ζ = c/(2√(mk)) 與 Q = 1/(2ζ) 決定：ζ < 1 為欠阻尼振盪（ζ = 0.10 得 Q = 5.00, f_d = 0.995 Hz），ζ = 1 (Q = 0.50) 為靜止釋放無過衝最快回正之臨界阻尼，ζ > 1 過阻尼則拖尾變慢。",
+      "anchorSentenceId": "sent-cff7e6c8"
+    },
+    {
+      "id": "kp-damping-limits",
+      "label": "高 Q 共振腔與非線性阻尼／非零初速邊界",
+      "suggestedQuestion": "臨界阻尼 ζ = 1 在任何初始條件下都保證不會過衝嗎？",
+      "keywords": [
+        "光力學共振腔",
+        "庫侖乾摩擦",
+        "非線性阻尼",
+        "過衝條件"
+      ],
+      "plainExplanation": "臨界阻尼僅保證由靜止釋放 (v(0) = 0) 時無過衝，若帶足夠大朝向平衡點初速仍可能單次過衝；真實液壓避震具非線性不對稱阻尼，而庫侖乾摩擦會使振盪在有限時間內停死。",
+      "anchorSentenceId": "sent-e0996125"
+    }
+  ]
+}

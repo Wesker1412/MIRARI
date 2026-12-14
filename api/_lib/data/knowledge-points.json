@@ -2506,6 +2506,39 @@
     ]
   },
   {
+    "articleId": "art-damped-harmonic-oscillator",
+    "slug": "damped-harmonic-oscillator-quality-factor",
+    "title": "為何汽車避震器不是阻尼越硬越好？欠阻尼、臨界阻尼與品質因子 Q",
+    "knowledgePoints": [
+      {
+        "id": "kp-damping-regimes",
+        "label": "阻尼比 ζ、品質因子 Q 與三種衰減流態",
+        "suggestedQuestion": "欠阻尼、臨界阻尼與過阻尼的差別是什麼？為什麼阻尼太硬反而回正更慢？",
+        "keywords": [
+          "阻尼比",
+          "臨界阻尼",
+          "品質因子Q",
+          "欠阻尼"
+        ],
+        "plainExplanation": "由 ζ = c/(2√(mk)) 與 Q = 1/(2ζ) 決定：ζ < 1 為欠阻尼振盪（ζ = 0.10 得 Q = 5.00, f_d = 0.995 Hz），ζ = 1 (Q = 0.50) 為靜止釋放無過衝最快回正之臨界阻尼，ζ > 1 過阻尼則拖尾變慢。",
+        "anchorSentenceId": "sent-cff7e6c8"
+      },
+      {
+        "id": "kp-damping-limits",
+        "label": "高 Q 共振腔與非線性阻尼／非零初速邊界",
+        "suggestedQuestion": "臨界阻尼 ζ = 1 在任何初始條件下都保證不會過衝嗎？",
+        "keywords": [
+          "光力學共振腔",
+          "庫侖乾摩擦",
+          "非線性阻尼",
+          "過衝條件"
+        ],
+        "plainExplanation": "臨界阻尼僅保證由靜止釋放 (v(0) = 0) 時無過衝，若帶足夠大朝向平衡點初速仍可能單次過衝；真實液壓避震具非線性不對稱阻尼，而庫侖乾摩擦會使振盪在有限時間內停死。",
+        "anchorSentenceId": "sent-e0996125"
+      }
+    ]
+  },
+  {
     "articleId": "art-desi-bao-dark-energy",
     "slug": "desi-bao-dynamic-dark-energy-test",
     "title": "宇宙膨脹正在踩煞車嗎？DESI 重子聲學振盪測量對動態暗能量的試煉",
@@ -3075,6 +3108,39 @@
         ],
         "plainExplanation": "量子行為與古典行為的差別不是定律不同，而是作用量 S 與 ħ 的比值不同。電子在奈米尺度下的作用量變化與 ħ 相近，寬廣路徑皆能同相干涉展現波動性；宏觀棒球的 S 比 ħ 大上三十多個數量級，同相隧道窄到極限，因此看起來只有唯一的古典軌道存活。",
         "anchorSentenceId": "sent-8321fb49"
+      }
+    ]
+  },
+  {
+    "articleId": "art-ficks-law-diffusion-msd",
+    "slug": "ficks-law-diffusion-mean-squared-displacement",
+    "title": "為何細菌靠擴散半毫秒就夠，人類卻非演化出心臟血管不可？菲克擴散與距離平方律",
+    "knowledgePoints": [
+      {
+        "id": "kp-fick-distance-squared",
+        "label": "愛因斯坦均方位移與 t = L²/(2D) 距離平方律",
+        "suggestedQuestion": "為什麼擴散距離放大一萬倍時，擴散所需時間會暴增為一億倍？",
+        "keywords": [
+          "菲克擴散定律",
+          "均方位移",
+          "布朗運動",
+          "距離平方律"
+        ],
+        "plainExplanation": "1D 純擴散滿足 ⟨x²⟩ = 2Dt，特徵擴散時間 t = L²/(2D)。對水中典型小分子 D = 1,000 μm²/s，1 μm 僅需 0.50 ms、10 μm 需 50.0 ms，但 1 mm 要 500 s、1 cm 暴增至 50,000 s (13.89 hr)。",
+        "anchorSentenceId": "sent-334f80e8"
+      },
+      {
+        "id": "kp-diffusion-advection-limits",
+        "label": "血管對流輸運與細胞質次擴散邊界",
+        "suggestedQuestion": "多細胞生物如何克服公分尺度的擴散瓶頸？真實細胞內擴散有哪些偏離？",
+        "keywords": [
+          "佩克萊數",
+          "血管對流",
+          "次擴散",
+          "主動運輸"
+        ],
+        "plainExplanation": "大型生物演化出「長距離靠血管對流、最後數十微米靠擴散」的雙層策略；真實活細胞內因大分子擁擠常呈現次擴散 ⟨x²⟩ ∝ t^α (α < 1)，長軸突則依賴分子馬達主動運輸。",
+        "anchorSentenceId": "sent-a201316c"
       }
     ]
   },
@@ -4278,6 +4344,39 @@
         ],
         "plainExplanation": "一維 KdV 方程式是罕見的「完全可積系統」，同時擁有無窮多個彼此獨立的守恆積分（質量、動量、能量以及無窮高階幾何不變量）。這些守恆律像無形鋼軌般鎖死了碰撞後的波形自由度，不允許能量散射成雜波，迫使孤立子原封不動地重現。",
         "anchorSentenceId": "sent-ebbe143e"
+      }
+    ]
+  },
+  {
+    "articleId": "art-keplers-third-law-period",
+    "slug": "keplers-third-law-orbital-period",
+    "title": "為何木星繞太陽一圈要近十二年，熱木星卻只需四天？克卜勒第三定律與軌道週期標度",
+    "knowledgePoints": [
+      {
+        "id": "kp-kepler-third-law",
+        "label": "牛頓二體克卜勒第三定律與 a^(3/2) 標度",
+        "suggestedQuestion": "行星軌道半長軸與公轉週期有什麼精確數學關係？木星與熱木星各需多久？",
+        "keywords": [
+          "克卜勒第三定律",
+          "軌道週期",
+          "半長軸",
+          "熱木星"
+        ],
+        "plainExplanation": "在 M ≫ m 二體近似下 P_yr = √(a_AU³ / (M/M☉))。對 1.0 M☉ 恆星，地球 (1.000 AU) 為 1.000 yr、火星 (1.524 AU) 為 1.881 yr (687.2 d)、木星 (5.203 AU) 為 11.868 yr，0.052 AU 熱木星模型僅 4.3 d。",
+        "anchorSentenceId": "sent-d691fd19"
+      },
+      {
+        "id": "kp-kepler-limits",
+        "label": "雙星總質量 M+m 與多體攝動／相對論邊界",
+        "suggestedQuestion": "什麼時候不能省略伴星質量 m？真實行星軌道還有哪些修正？",
+        "keywords": [
+          "雙星總質量",
+          "多體攝動",
+          "飛馬座51b",
+          "廣義相對論"
+        ],
+        "plainExplanation": "完整牛頓形式為 P² = 4π²a³/[G(M+m)]，雙星系統不可省略伴星質量 m；此外行星間多體攝動、扁率 J₂ 與緻密雙星的廣義相對論重力波輻射皆會微調理想二體週期。",
+        "anchorSentenceId": "sent-3944ef82"
       }
     ]
   },

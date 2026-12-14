@@ -1,0 +1,79 @@
+---
+id: "art-keplers-third-law-period"
+slug: "keplers-third-law-orbital-period"
+version: 1
+publishedDate: "2026-12-14"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "celestial_mechanics_scaling"
+format: "depth"
+formatBadgeText: "天體力學與系外行星"
+title: "為何木星繞太陽一圈要近十二年，熱木星卻只需四天？克卜勒第三定律與軌道週期標度"
+subtitle: "從 Murray & Dermott（1999）二體力學與 Mayor & Queloz（1995）飛馬座 51b 發現論文出發，精算 P² = a³ / (M/M☉)"
+summary: "地球距離太陽 1 天文單位（AU），公轉一圈剛好 1 年；木星距離太陽約 5.203 AU，但公轉一圈並不是 5.2 年，而是長達 11.868 年！這項跨越太陽系與系外行星系統的普適規律，正是克卜勒第三定律（Kepler's Third Law）：在牛頓萬有引力二體近似（M ≫ m）下，行星公轉週期平方與軌道半長軸立方成正比、與中心恆星質量成反比（P_yr² = a_AU³ / (M/M☉)）。本文結合 Murray & Dermott《Solar System Dynamics》與 Michel Mayor & Didier Queloz（1995）發現首顆類太陽恆星系外行星 51 Pegasi b 的諾貝爾獎論文，精算地球（1.000 yr）、火星（1.881 yr / 687.2 d）、木星（11.868 yr）與 0.052 AU 熱木星模型（4.3 d），並釐清雙星總質量 M+m、多體攝動與廣義相對論進動邊界。"
+topicIds:
+  - "topic-astro-cosmology"
+  - "topic-nonlinear-chaos"
+tags:
+  - "克卜勒第三定律"
+  - "軌道週期"
+  - "天體力學"
+  - "系外行星"
+  - "熱木星"
+  - "萬有引力"
+difficultyLevel: "intermediate"
+interactiveComponent: "KeplerThirdLawSimulator"
+interactiveType: "kepler_orbital_period"
+estimatedReadTimeMinutes: 12
+leadParagraph: "木星離太陽的距離大約是地球的五倍出頭，但木星上過「一年」卻相當於地球的將近十二年；反過來，1995 年天文學家在飛馬座 51 發現的第一顆類太陽恆星系外行星，質量堪比木星，卻只花短短四天多就繞母恆星跑完一圈！究竟是什麼引力規律，把軌道距離與公轉時間緊緊鎖在 3/2 次方的關係裡？"
+quoteLead: "越遠離恆星的行星不只跑道更長，連引力拉住它所需的軌道速度也更慢（v ∝ a⁻¹/²）——兩項效應相乘，讓公轉週期精準隨半長軸的 3/2 次方成長。"
+authors:
+  - name: "MIRARI 天體力學與系外行星組"
+    role: "科學撰稿"
+references:
+  - id: "ref-murray-dermott-1999"
+    citation: "Murray, C. D., & Dermott, S. F. (1999). Solar System Dynamics. Cambridge University Press."
+    doi: "10.1017/CBO9781139174817"
+  - id: "ref-mayor-queloz-1995"
+    citation: "Mayor, M., & Queloz, D. (1995). \"A Jupiter-mass companion to a solar-type star.\" Nature, 378(6555), 355–359."
+    doi: "10.1038/378355a0"
+---
+
+## 一、牛頓萬有引力推導克卜勒第三定律
+
+在理想牛頓二體問題中，質量為 $m$ 的行星繞質量為 $M$ 的恆星做橢圓軌道運動（軌道半長軸為 $a$、公轉週期為 $P$），由萬有引力與角動量守恆可得完整牛頓形式之**克卜勒第三定律（Kepler's Third Law）**（詳見 Murray & Dermott, 1999）：
+
+$$P^2 = \frac{4\pi^2}{G (M + m)}\, a^3$$
+
+請檢驗因次：萬有引力常數 $G$ 單位為 $\text{m}^3\cdot\text{kg}^{-1}\cdot\text{s}^{-2}$，乘以質量 $(M+m)$（$\text{kg}$）得 $\text{m}^3/\text{s}^2$；半長軸立方 $a^3$（$\text{m}^3$）除以 $G(M+m)$ 精確得 $[\text{s}^2]$，與 $P^2$ 因次一致。
+
+當中心恆星質量遠大於行星（$M \gg m$）時，若以天文單位（$\text{AU}$）、儒略年（$\text{yr} = 365.25\,\text{天}$）與太陽質量（$M_\odot$）表示，比例常數 $4\pi^2 / G$ 恰好歸一為 $1$：
+
+$$P_{\text{yr}} = \sqrt{\frac{a_{\text{AU}}^3}{M / M_\odot}}$$
+
+## 二、從太陽系行星到飛馬座 51b 熱木星
+
+以 $M = 1.0\,M_\odot$ 的類太陽恆星理想二體模型對照四個代表軌道：
+- **地球（$a = 1.000\,\text{AU}$）**：$P = \mathbf{1.000\,\text{yr}}$（**$365.3\,\text{天}$**）；
+- **火星（$a = 1.524\,\text{AU}$）**：$P = 1.524^{3/2} \approx \mathbf{1.881\,\text{yr}}$（**$687.2\,\text{天}$**）；
+- **木星（$a = 5.203\,\text{AU}$）**：$P = 5.203^{3/2} \approx \mathbf{11.868\,\text{yr}}$（**$4{,}334.8\,\text{天}$**）；
+- **熱木星模型（$a = 0.052\,\text{AU}$、$M = 1.0\,M_\odot$）**：$P \approx \mathbf{0.012\,\text{yr}}$（**$4.3\,\text{天}$**）。
+
+1995 年，Michel Mayor 與 Didier Queloz（2019 年諾貝爾物理學獎得主）在《Nature》透過徑向速度法發現環繞飛馬座 51（質量約 $1.11\,M_\odot$）的系外行星 **51 Pegasi b**，其實測週期僅 $4.23\,\text{天}$，正對應距離母恆星僅約 $0.052\,\text{AU}$ 的極近軌道，徹底顛覆了傳統行星形成理論。
+
+## 三、動手驗證：軌道半長軸 $a$、恆星質量 $M$ 與 $a^{3/2}$ 曲線
+
+下方模擬器以精確牛頓二體近似公式 $P_{\text{yr}} = \sqrt{a_{\text{AU}}^3 / (M/M_\odot)}$ 繪製週期對半長軸之 $3/2$ 次方曲線（預設 $M = 1.0\,M_\odot$、$a = 1.00\,\text{AU}$）：
+
+1. **核對地球基準**：在預設 $a = 1.00\,\text{AU}$、$M = 1.00\,M_\odot$ 下，確認週期為 `1.000 yr`（`365.3 d`）。
+2. **切換火星與木星**：依序點擊「火星 (1.524 AU)」與「木星 (5.203 AU)」，核對公轉週期分別為 `1.881 yr (687.2 d)` 與 `11.868 yr (4,334.8 d)`。
+3. **測試熱木星與大質量恆星**：點擊「熱木星模型 (0.052 AU)」，確認週期驟縮至 `4.3 d`；再調高恆星質量 $M$，觀察更強引力使同半徑軌道週期縮短（$P \propto M^{-1/2}$）。
+
+<InteractiveExperiment id="KeplerThirdLawSimulator" />
+
+## 四、理想二體克卜勒定律的適用邊界
+
+套用 $P_{\text{yr}}^2 = a_{\text{AU}}^3 / (M/M_\odot)$ 時須留意三項天體力學邊界：
+- **雙星總質量 $M + m$**：當伴星質量不可忽略（例如雙星系統或冥王星－凱倫系統）時，分母必須保留總質量 $(M + m)$，不可省略 $m$。
+- **多體攝動與非球形引力場**：行星間的長期引力攝動與中心天體扁率（$J_2$ 項）會使真實軌道產生緩慢進動與週期微擾。
+- **廣義相對論修正**：在極強重力場或極近軌道的緻密雙星（如脈衝星雙星）中，時空曲率與重力波能量輻射會導致軌道週期隨時間緩慢衰減。
