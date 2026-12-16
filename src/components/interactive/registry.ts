@@ -132,6 +132,9 @@ import { PlanetaryTempSimulator } from '../article/PlanetaryTempSimulator';
 import { FickDiffusionSimulator } from '../article/FickDiffusionSimulator';
 import { KeplerThirdLawSimulator } from '../article/KeplerThirdLawSimulator';
 import { DampedOscillatorSimulator } from '../article/DampedOscillatorSimulator';
+import { HendersonHasselbalchSimulator } from '../article/HendersonHasselbalchSimulator';
+import { DeBroglieWaveSimulator } from '../article/DeBroglieWaveSimulator';
+import { StokesSettlingSimulator } from '../article/StokesSettlingSimulator';
 import { HighVoltageLossSimulator } from '../article/HighVoltageLossSimulator';
 import { SingleSlitDiffractionSimulator } from '../article/SingleSlitDiffractionSimulator';
 import { FaradayElectrolysisSimulator } from '../article/FaradayElectrolysisSimulator';
@@ -1620,6 +1623,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['阻尼簡諧振盪', '阻尼比 ζ', '臨界阻尼', '品質因子 Q'],
     component: DampedOscillatorSimulator,
+  },
+  HendersonHasselbalchSimulator: {
+    id: 'HendersonHasselbalchSimulator',
+    nameZh: '亨德森－哈塞爾巴爾赫緩衝溶液模擬器',
+    descriptionZh: '以 pH = pK_a + log₁₀([A⁻]/[HA]) 繪製緩衝 S 形曲線，對照醋酸（pK_a = 4.76）與血液碳酸氫鹽開放緩衝系統（pK_a′ = 6.10, 20:1 → pH 7.40）。',
+    parameters: [],
+    keyConcepts: ['亨德森－哈塞爾巴爾赫方程', '緩衝溶液', 'pK_a', '血液緩衝'],
+    component: HendersonHasselbalchSimulator,
+  },
+  DeBroglieWaveSimulator: {
+    id: 'DeBroglieWaveSimulator',
+    nameZh: '德布羅意電子物質波與相對論波長模擬器',
+    descriptionZh: '同步計算非相對論與相對論德布羅意電子波長，對照 54 V 戴維森－革末實驗（166.89 pm）、10 kV SEM（12.20 pm）與 200 kV TEM（2.51 pm）。',
+    parameters: [],
+    keyConcepts: ['德布羅意波長', '物質波', '電子顯微鏡', '相對論修正'],
+    component: DeBroglieWaveSimulator,
+  },
+  StokesSettlingSimulator: {
+    id: 'StokesSettlingSimulator',
+    nameZh: '史托克斯雲滴終端沉降速度模擬器',
+    descriptionZh: '於 20°C 靜止空氣中以 v_t = 2(ρ_p − ρ_f)gr²/(9η) 計算水滴終端速度與雷諾數 Re，驗證 10 μm 雲滴僅 12.03 mm/s 並標示 Re < 0.1 邊界。',
+    parameters: [],
+    keyConcepts: ['史托克斯定律', '終端速度', '低雷諾數', '雲滴沉降'],
+    component: StokesSettlingSimulator,
   },
   HighVoltageLossSimulator: {
     id: 'HighVoltageLossSimulator',

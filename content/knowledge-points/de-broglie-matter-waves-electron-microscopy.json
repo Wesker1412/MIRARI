@@ -1,0 +1,33 @@
+{
+  "articleId": "art-de-broglie-electron-microscopy",
+  "slug": "de-broglie-matter-waves-electron-microscopy",
+  "title": "電子顯微鏡為何能看清單顆原子？德布羅意物質波與相對論波長修正",
+  "knowledgePoints": [
+    {
+      "id": "kp-de-broglie-rel",
+      "label": "德布羅意電子波長與高壓相對論修正",
+      "suggestedQuestion": "54 V、10 kV 與 200 kV 加速電子的德布羅意波長各是多少？為何 TEM 需要相對論修正？",
+      "keywords": [
+        "德布羅意波長",
+        "物質波",
+        "相對論修正",
+        "戴維森革末實驗"
+      ],
+      "plainExplanation": "加速電子波長 λ = h/p：54 V 戴維森－革末實驗為 166.89 pm (1.67 Å)，10 kV SEM 為 12.20 pm，200 kV TEM 相對論波長為 2.51 pm（較非相對論 2.74 pm 短約 9%）。",
+      "anchorSentenceId": "sent-c579c997"
+    },
+    {
+      "id": "kp-tem-aberration-limits",
+      "label": "磁透鏡球差與電子束輻射損傷邊界",
+      "suggestedQuestion": "既然 200 kV 電子波長只有 2.51 pm，為何透射電鏡實際解析度仍在 50–100 pm 左右？",
+      "keywords": [
+        "透射電鏡",
+        "球面像差",
+        "輻射損傷",
+        "冷凍電鏡"
+      ],
+      "plainExplanation": "實際電子顯微鏡解析度主要受限於磁透鏡球差 C_s 與色差 C_c，以及高能電子對樣本造成的輻射損傷（冷凍電鏡須嚴格限縮劑量），無法直接達到單純波長極限。",
+      "anchorSentenceId": "sent-1466c594"
+    }
+  ]
+}

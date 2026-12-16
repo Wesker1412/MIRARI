@@ -1,0 +1,96 @@
+{
+  "articleId": "art-de-broglie-electron-microscopy",
+  "slug": "de-broglie-matter-waves-electron-microscopy",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-16T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-davisson-germer-1927",
+        "citation": "Davisson, C., & Germer, L. H. (1927). \"Diffraction of Electrons by a Crystal of Nickel.\" Physical Review, 30(6), 705–740.",
+        "doi": "10.1103/PhysRev.30.705",
+        "peerReviewStatus": "已完成同行評審 (Physical Review 1927 年諾貝爾物理學獎奠基實驗)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Clinton Davisson (Bell Telephone Laboratories)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Physical Review Vol. 30, No. 6, pp. 705–740 (1927), DOI: 10.1103/PhysRev.30.705：確認 54 V 電子束於鎳單晶之繞射峰驗證 λ = h/p。"
+        },
+        "verifiedClaims": [
+          "54 V 加速電子對應德布羅意波長約 166.89 pm (1.67 Å)，與鎳晶格間距同量級"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "德布羅意物質波 λ = h/p 與相對論動量修正"
+          ],
+          "empiricalFindings": [
+            "Davisson–Germer (1927) 54 V 鎳單晶電子繞射實證"
+          ],
+          "hypothesesAndModels": [
+            "實際電鏡解析度受磁透鏡球差、色差與輻射損傷限制，遠大於單純德布羅意波長"
+          ]
+        }
+      },
+      {
+        "id": "ref-williams-carter-2009",
+        "citation": "Williams, D. B., & Carter, C. B. (2009). Transmission Electron Microscopy: A Textbook for Materials Science (2nd ed.). Springer.",
+        "doi": "10.1007/978-0-387-76501-3",
+        "peerReviewStatus": "已完成同行評審 (Springer 透射電子顯微術權威教材)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David B. Williams",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Springer (2009), DOI: 10.1007/978-0-387-76501-3：確認 200 kV TEM 相對論波長 2.51 pm（非相對論 2.74 pm）與球差／輻射損傷限制。"
+        },
+        "verifiedClaims": [
+          "10 kV 對應相對論 12.20 pm / 非相對論 12.26 pm；200 kV 對應相對論 2.51 pm / 非相對論 2.74 pm"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "高壓 TEM 必須計入狹義相對論波長修正"
+          ],
+          "empiricalFindings": [
+            "像差校正 TEM 實測空間解析度約 50–100 pm"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用 CODATA 精確常數計算真空加速電子波長"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\lambda_{\\text{相對論}} = \\frac{h}{\\sqrt{2 m_e e V (1 + eV / (2 m_e c^2))}}",
+        "unitConsistency": "h [kg·m²/s] 除以動量 [kg·m/s] 得長度 [m]",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 CODATA 常數同步計算非相對論與相對論德布羅意電子波長",
+      "numericalMethod": "精確解析計算，54 V 輸出 166.89 pm，10 kV 輸出 12.20 / 12.26 pm，200 kV 輸出 2.51 / 2.74 pm",
+      "modelAssumptionsAndLimits": "真空靜止加速電子束，未納入磁透鏡球差 C_s、色差 C_c 與樣本輻射損傷"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "可見光繞射極限 -> 德布羅意物質波與相對論公式 -> 54 V / 10 kV / 200 kV 精算 -> 互動模擬器對照相對論收縮 -> 磁透鏡像差與輻射損傷邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "德布羅意物質波（de Broglie Matter Wave）",
+        "intuitiveExplanation": "任何具動量的微觀粒子都伴隨波動性，其波長與動量成反比 λ = h/p"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何電子顯微鏡能看清原子，且 200 kV 透射電鏡必須計入相對論波長修正？",
+    "interactiveRole": "DeBroglieWaveSimulator 同步繪製 10–300 kV 相對論與非相對論電子波長曲線，並提供 54 V 戴維森－革末實驗預設"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 54 V (166.89 pm)、10 kV (12.20 pm) 與 200 kV (2.51 pm vs 2.74 pm)，並明示實際電鏡解析度受像差與劑量限制"
+  ],
+  "unconfirmedLimits": [
+    "未模擬磁透鏡對比傳遞函數 (CTF) 與球差校正光路"
+  ]
+}
