@@ -129,6 +129,9 @@ import { AcousticDopplerSimulator } from '../article/AcousticDopplerSimulator';
 import { MalusPolarizerSimulator } from '../article/MalusPolarizerSimulator';
 import { RcCircuitSimulator } from '../article/RcCircuitSimulator';
 import { PlanetaryTempSimulator } from '../article/PlanetaryTempSimulator';
+import { FickDiffusionSimulator } from '../article/FickDiffusionSimulator';
+import { KeplerThirdLawSimulator } from '../article/KeplerThirdLawSimulator';
+import { DampedOscillatorSimulator } from '../article/DampedOscillatorSimulator';
 import { HighVoltageLossSimulator } from '../article/HighVoltageLossSimulator';
 import { SingleSlitDiffractionSimulator } from '../article/SingleSlitDiffractionSimulator';
 import { FaradayElectrolysisSimulator } from '../article/FaradayElectrolysisSimulator';
@@ -1593,6 +1596,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['史蒂芬－波茲曼定律', '有效輻射溫度', '邦德反照率', '溫室效應'],
     component: PlanetaryTempSimulator,
+  },
+  FickDiffusionSimulator: {
+    id: 'FickDiffusionSimulator',
+    nameZh: '菲克擴散特徵時間 t = L²/(2D) 雙對數模擬器',
+    descriptionZh: '以一維均方位移 ⟨x²⟩ = 2Dt 在雙對數座標呈現特徵擴散時間隨距離平方暴漲，對照細菌 1 μm（0.50 ms）至 1 cm（13.89 hr）。',
+    parameters: [],
+    keyConcepts: ['菲克擴散定律', '布朗運動', '均方位移', '距離平方律'],
+    component: FickDiffusionSimulator,
+  },
+  KeplerThirdLawSimulator: {
+    id: 'KeplerThirdLawSimulator',
+    nameZh: '克卜勒第三定律軌道週期模擬器',
+    descriptionZh: '於牛頓二體近似 P_yr = √(a_AU³ / (M/M☉)) 繪製週期 3/2 次方曲線，對照地球、火星、木星與 0.052 AU 熱木星模型。',
+    parameters: [],
+    keyConcepts: ['克卜勒第三定律', '軌道週期', '半長軸', '熱木星'],
+    component: KeplerThirdLawSimulator,
+  },
+  DampedOscillatorSimulator: {
+    id: 'DampedOscillatorSimulator',
+    nameZh: '阻尼簡諧振盪與品質因子 Q 模擬器',
+    descriptionZh: '精確求解 f₀ = 1.00 Hz 靜止釋放之欠阻尼、臨界阻尼（ζ = 1, Q = 0.5）與過阻尼解析曲線，對照無過衝最快回正條件。',
+    parameters: [],
+    keyConcepts: ['阻尼簡諧振盪', '阻尼比 ζ', '臨界阻尼', '品質因子 Q'],
+    component: DampedOscillatorSimulator,
   },
   HighVoltageLossSimulator: {
     id: 'HighVoltageLossSimulator',
