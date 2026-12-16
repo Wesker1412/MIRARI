@@ -116,7 +116,9 @@ export const StokesSettlingSimulator: React.FC = () => {
 
       <div className="mt-4 grid grid-cols-3 gap-2 text-center">
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
-          <div className="text-[11px] text-slate-400">史托克斯終端速度 v_t</div>
+          <div className="text-[11px] text-slate-400">
+            {inStokes ? '史托克斯終端速度 v_t' : '史托克斯模型估計 v_t'}
+          </div>
           <div className="font-mono text-sm font-semibold text-sky-300">{vtMmS.toFixed(2)} mm/s</div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">

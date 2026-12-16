@@ -88,7 +88,8 @@
     "interactiveRole": "StokesSettlingSimulator 繪製 1–35 μm 水滴終端速度拋物線並即時計算雷諾數 Re，標示 Re < 0.1 嚴格史托克斯區"
   },
   "issuesIdentifiedAndCorrected": [
-    "預先以 Node 精算 1/10/30 μm (0.12/12.03/108.23 mm/s, Re = 0.000/0.016/0.431)，並明示 Re ≥ 0.1 偏離與次微米坎寧安滑移邊界"
+    "預先以 Node 精算 1/10/30 μm (0.12/12.03/108.23 mm/s, Re = 0.000/0.016/0.431)，並明示 Re ≥ 0.1 偏離與次微米坎寧安滑移邊界",
+    "明示同量級上升氣流僅抵銷特定雲滴相對空氣沉降（非全雲穩定）；將慣性阻力偏離與大水滴變形分開（50–100 μm 仍近球形，參考 Beard 1976 與 Pruppacher & Pitter 1971）；30 μm 之 108.23 mm/s 標為模型估計"
   ],
   "unconfirmedLimits": [
     "未納入坎寧安滑移係數與高雷諾數 Schiller–Naumann 慣性阻力修正"

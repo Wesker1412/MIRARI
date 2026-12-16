@@ -14,7 +14,7 @@
         "酸鹼平衡"
       ],
       "plainExplanation": "由 pH = pK_a + log₁₀([A⁻]/[HA]) 可知，醋酸 (pK_a = 4.76) 在比值 0.1/1.0/10.0 對應 pH 3.76/4.76/5.76；人體動脈血 (37°C pK_a′ = 6.10) 在比值 20.0 下對應 pH 7.40。",
-      "anchorSentenceId": "sent-fea3c55e"
+      "anchorSentenceId": "sent-183a3a76"
     },
     {
       "id": "kp-hh-open-limits",
@@ -26,8 +26,8 @@
         "水自解離",
         "血液緩衝"
       ],
-      "plainExplanation": "血液透過肺部呼吸即時排出多餘 CO₂ 與腎臟調控 HCO₃⁻ 而成為開放緩衝系統；此外理想方程假設活度係數 ≈ 1，於高離子強度或極稀 (< 10⁻⁵ M) 溶液須修正。",
-      "anchorSentenceId": "sent-eb6b173a"
+      "plainExplanation": "血液酸鹼穩態分三層：即時化學緩衝（秒級）、肺部呼吸排 CO₂ 調節（分鐘級）與腎臟調控 HCO₃⁻（小時至天級）。正式 pH 定義採氫離子活度，濃度為稀溶液近似，高離子強度或極稀 (< 10⁻⁵ M) 須修正。",
+      "anchorSentenceId": "sent-a304f129"
     }
   ]
 }
