@@ -1,0 +1,96 @@
+{
+  "articleId": "art-faraday-electrolysis-stoichiometry",
+  "slug": "faradays-laws-electrolysis-stoichiometry",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-16T10:50:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-faraday-1834",
+        "citation": "Faraday, M. (1834). \"Experimental Researches in Electricity.—Seventh Series.\" Philosophical Transactions of the Royal Society of London, 124, 77–122.",
+        "doi": "10.1098/rstl.1834.0008",
+        "peerReviewStatus": "已完成同行評審 (Philosophical Transactions 1834 年法拉第電解定律原典)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Michael Faraday (Royal Institution)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Philosophical Transactions Vol. 124, pp. 77–122 (1834), DOI: 10.1098/rstl.1834.0008：確認電解質量與電荷量及化學當量之正比關係。"
+        },
+        "verifiedClaims": [
+          "以 F = 96,485.33212 C/mol、理想 100% 法拉第效率計算 Q = 7,200 C (2.00 A, 1 hr)：Cu (z=2) 得 2.371 g、Ag (z=1) 得 8.049 g、Al (z=3) 得 0.671 g"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "法拉第電解定律 m = ItM/(zF) 與法拉第常數 F = N_A e"
+          ],
+          "empiricalFindings": [
+            "工業電鍍與煉鋁耗電計量基準"
+          ],
+          "hypothesesAndModels": [
+            "理想 100% 法拉第效率忽略水溶液析氫副反應與雜質消耗"
+          ]
+        }
+      },
+      {
+        "id": "ref-ehl-ihde-1954",
+        "citation": "Ehl, R. G., & Ihde, A. J. (1954). \"Faraday's Electrochemical Laws and the Determination of Equivalent Weights.\" Journal of Chemical Education, 31(5), 226–232.",
+        "doi": "10.1021/ed031p226",
+        "peerReviewStatus": "已完成同行評審 (Journal of Chemical Education 電化學史回顧論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Rosemary Gene Ehl (University of Wisconsin)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 J. Chem. Educ. Vol. 31, No. 5, pp. 226–232 (1954), DOI: 10.1021/ed031p226：確認法拉第定律與化學當量歷史發展。"
+        },
+        "verifiedClaims": [
+          "法拉第定律為電荷離散性與化學當量提供最早的定量實驗證據"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "化學當量 M/z 與電荷計量"
+          ],
+          "empiricalFindings": [
+            "實際電解槽須額外克服過電位與歐姆壓降"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用理想 100% 法拉第效率公式"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "m = \\frac{I t M}{z F}",
+        "unitConsistency": "(C/s)(s)(g/mol) / (C/mol) = g，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 F = 96,485.33212 C/mol 計算 m = ItM/(zF)",
+      "numericalMethod": "精確解析計算，於 2.00 A, 60 min (7,200 C) 輸出 Cu 2.371 g / Ag 8.049 g / Al 0.671 g",
+      "modelAssumptionsAndLimits": "理想 100% 法拉第效率，未納入析氫副反應與過電位（2026-12-15 排程補發，實際發布日 2026-12-16）"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "相同電量析出銅銀鋁差十二倍 -> 法拉第定律與法拉第常數 -> 7,200 C 三金屬精算 -> 互動模擬器驗證 -> 副反應法拉第效率與過電位邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "法拉第常數（Faraday Constant, F）",
+        "intuitiveExplanation": "一莫耳電子所攜帶的總電荷量，約 96,485.33 庫侖／莫耳"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何相同 7,200 庫侖電量鍍出的銀高達 8.049 克，煉出的鋁卻只有 0.671 克？",
+    "interactiveRole": "FaradayElectrolysisSimulator 繪製析出質量時間累積直線，讓讀者切換銅／銀／鋁核對價數 z 與莫耳質量影響"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "2026-12-15 排程補發（實際發布日 2026-12-16）；預先以 Node 精算 Cu 2.371 g / Ag 8.049 g / Al 0.671 g"
+  ],
+  "unconfirmedLimits": [
+    "未納入副反應法拉第效率損耗與電極過電位動力學"
+  ]
+}

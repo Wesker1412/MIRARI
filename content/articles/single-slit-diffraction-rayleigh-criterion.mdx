@@ -1,0 +1,77 @@
+---
+id: "art-single-slit-diffraction"
+slug: "single-slit-diffraction-rayleigh-criterion"
+version: 1
+publishedDate: "2026-12-16"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "wave_diffraction_optics"
+format: "depth"
+formatBadgeText: "波動光學與成像極限"
+title: "把狹縫越縮越窄，螢幕上的亮紋為何反而越擴越寬？單縫繞射與瑞利解析極限"
+subtitle: "從 Born & Wolf（1999）夫朗和斐繞射與 Rayleigh（1879）光學解析度判據出發，精算 sinc² 強度分佈與 θ₁ = arcsin(λ/a)"
+summary: "（2026-12-15 排程補發，實際發布日 2026-12-16）若把光想像成直線前進的微小粒子，把狹縫越縮越窄，穿過狹縫打在後方螢幕上的光斑理應越變越細；但實際用單色雷射照過微米級狹縫，狹縫越窄，中央亮紋竟然向兩側劇烈散開、越變越寬！這是波動光學最核心的證據之一：遠場單縫夫朗和斐繞射（Fraunhofer Diffraction）滿足 I(θ) = I₀ (sinβ/β)²，第一暗紋出現在 a sinθ₁ = λ。本文結合 Born & Wolf《Principles of Optics》與 Lord Rayleigh（1879）奠定光學解析度理論的原典，以 λ = 500 nm 綠光與屏距 D = 1.00 m 精算縫寬 a = 25 μm（θ₁ = 1.146°、中央亮紋寬 40.0 mm）、50 μm（0.573°、20.0 mm）與 100 μm（0.286°、10.0 mm），並釐清遠場菲涅耳數條件與圓孔艾里斑 1.22 λ/D 係數差異。"
+topicIds:
+  - "topic-optics-photonics"
+  - "topic-quantum-matter"
+tags:
+  - "單縫繞射"
+  - "夫朗和斐繞射"
+  - "瑞利判據"
+  - "波動光學"
+  - "繞射極限"
+  - "艾里斑"
+difficultyLevel: "intermediate"
+interactiveComponent: "SingleSlitDiffractionSimulator"
+interactiveType: "single_slit_diffraction"
+estimatedReadTimeMinutes: 12
+leadParagraph: "拿一束細細的綠色雷射光垂直穿過一道寬度只有 50 微米的單一狹縫，後方一公尺遠的牆面上竟然出現了一條寬達 2 公分的明亮光帶，兩側還排著一格格明暗交替的條紋；更反直覺的是，當你把狹縫再縮窄一半到 25 微米時，牆上的中央光帶非但沒變細，反而一口氣暴漲成 4 公分寬！"
+quoteLead: "光波穿過狹縫時，縫內不同位置的次波彼此干涉：狹縫越窄，產生相消干涉所需的偏折角 θ₁ ≈ λ/a 反而越大，這正是所有望遠鏡與顯微鏡繞射極限的根源。"
+authors:
+  - name: "MIRARI 波動光學與成像極限組"
+    role: "科學撰稿"
+references:
+  - id: "ref-born-wolf-1999"
+    citation: "Born, M., & Wolf, E. (1999). Principles of Optics: Electromagnetic Theory of Propagation, Interference and Diffraction of Light (7th expanded ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139644181"
+  - id: "ref-rayleigh-1879"
+    citation: "Rayleigh, Lord (1879). \"Investigations in Optics, with special reference to the Spectroscope.\" Philosophical Magazine, 8(49), 261–274."
+    doi: "10.1080/14786447908639684"
+---
+
+## 一、夫朗和斐單縫繞射公式與第一暗紋條件
+
+依據惠更斯－菲涅耳原理，波長為 $\lambda$ 的單色平面波垂直照射寬度為 $a$ 的理想長直單縫時，縫面上每一微元都可視為同相次波源。在**遠場（夫朗和斐近似，螢幕距離 $D \gg a^2 / \lambda$）**下，將所有次波於偏折角 $\theta$ 處的複振幅積分，可得相對光強分佈（詳見 Born & Wolf, 1999）：
+
+$$I(\theta) = I_0 \left(\frac{\sin\beta}{\beta}\right)^2, \qquad \beta = \frac{\pi a \sin\theta}{\lambda}$$
+
+請檢驗因次：縫寬 $a$ 與波長 $\lambda$ 皆具長度因次 $[\text{m}]$，故相位參數 $\beta$ 與 $\sin\beta/\beta$ 皆為無因次量。
+
+當 $\beta = \pm m\pi$（$m = 1, 2, 3, \dots$）時光強歸零，產生暗紋；其中決定**中央亮紋半角寬度**的第一暗紋位置滿足：
+
+$$a \sin\theta_1 = \lambda \quad \Longrightarrow \quad \theta_1 = \arcsin\!\left(\frac{\lambda}{a}\right)$$
+
+以 $\lambda = 500\,\text{nm}$（$0.50\,\mu\text{m}$）綠光與螢幕距離 $D = 1.00\,\text{m}$ 為例，中央亮紋全寬 $W = 2 D \tan\theta_1$：
+- **$a = 25\,\mu\text{m}$**：$\theta_1 \approx \mathbf{1.146^\circ}$，中央亮紋寬 $W = \mathbf{40.0\,\text{mm}}$；
+- **$a = 50\,\mu\text{m}$**：$\theta_1 \approx \mathbf{0.573^\circ}$，中央亮紋寬 $W = \mathbf{20.0\,\text{mm}}$；
+- **$a = 100\,\mu\text{m}$**：$\theta_1 \approx \mathbf{0.286^\circ}$，中央亮紋寬 $W = \mathbf{10.0\,\text{mm}}$。
+
+## 二、從單縫繞射到瑞利解析極限
+
+1879 年，瑞利勳爵（Lord Rayleigh）在《Philosophical Magazine》提出實用的**瑞利判據（Rayleigh Criterion）**：當兩個相鄰非相干點光源的繞射圖樣中，一個光源的中央主極大恰好落在另一個光源的第一暗紋上時，即達光學系統的剛好可分辨極限。對寬度 $a$ 的一維狹縫而言，該最小分辨角為 $\theta_{\min} \approx \lambda / a$；而對直徑為 $D$ 的圓形望遠鏡或顯微鏡物鏡孔徑，二維圓孔積分（貝索函數第一零點）會多出幾何係數 $1.22$，即著名的艾里斑判據 $\theta_{\min} \approx 1.22\,\lambda / D$。
+
+## 三、動手驗證：狹縫寬度 $a$、波長 $\lambda$ 與 $\text{sinc}^2$ 繞射條紋
+
+下方模擬器以精確遠場夫朗和斐公式 $I(\theta)/I_0 = (\sin\beta/\beta)^2$ 繪製螢幕上 $-35\,\text{mm}$ 至 $+35\,\text{mm}$ 之強度分佈（固定屏距 $D = 1.00\,\text{m}$，預設 $\lambda = 500\,\text{nm}$、縫寬 $a = 50\,\mu\text{m}$）：
+
+1. **核對預設基準**：在預設 $a = 50\,\mu\text{m}$、$\lambda = 500\,\text{nm}$ 下，確認第一暗紋角 $\theta_1 = 0.573^\circ$、中央亮紋全寬 `20.0 mm`。
+2. **驗證「越窄越寬」反比律**：點擊「窄縫 (25 μm)」，觀察中央亮紋寬度倍增至 `40.0 mm`（$\theta_1 = 1.146^\circ$）；再點擊「寬縫 (100 μm)」，確認寬度收窄至 `10.0 mm`。
+3. **調整入射波長**：拖動波長滑桿由藍光（`400 nm`）拉向紅光（`650 nm`），觀察長波長紅光繞射發散角明顯大於短波長藍光。
+
+<InteractiveExperiment id="SingleSlitDiffractionSimulator" />
+
+## 四、遠場純量繞射模型的適用邊界
+
+套用夫朗和斐公式時須留意兩項波動光學邊界：
+- **近場菲涅耳繞射**：當螢幕距離不夠遠、菲涅耳數 $F = a^2 / (\lambda D) \gtrsim 1$ 時，球面波前曲率不可忽略，繞射圖樣會出現複雜的近場菲涅耳條紋，不再呈單純 $\text{sinc}^2$ 形態。
+- **次波長狹縫向量效應**：當縫寬 $a$ 接近甚至小於入射波長 $\lambda$ 時，純量惠更斯近似失效，必須求解完整麥克斯韋電磁場邊界條件並計入偏振方向影響。

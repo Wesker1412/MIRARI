@@ -1,0 +1,33 @@
+{
+  "articleId": "art-single-slit-diffraction",
+  "slug": "single-slit-diffraction-rayleigh-criterion",
+  "title": "把狹縫縮得更窄，光斑為什麼反而變得更寬？單狹縫繞射與瑞利解析度極限",
+  "knowledgePoints": [
+    {
+      "id": "kp-single-slit-1",
+      "label": "單狹縫夫朗和斐繞射與反比縮放",
+      "suggestedQuestion": "為什麼把狹縫寬度縮減一半，遠處螢幕上的中央亮帶寬度反而會加倍？",
+      "keywords": [
+        "單狹縫繞射",
+        "夫朗和斐繞射",
+        "中央亮帶",
+        "第一暗紋"
+      ],
+      "plainExplanation": "遠場繞射強度遵循 I(θ) = I₀ (sin β / β)²，第一暗紋位於 a sin θ = ±λ。以 500 nm 雷射照射距螢幕 1.00 m 的單狹縫時，縫寬 100 μm、50 μm、25 μm 對應的中央亮帶寬度依序為 10.0 mm、20.0 mm 與 40.0 mm。",
+      "anchorSentenceId": "sent-70c43ce1"
+    },
+    {
+      "id": "kp-single-slit-2",
+      "label": "圓孔艾里斑與瑞利解析度準則",
+      "suggestedQuestion": "繞射現象如何限制天文望遠鏡與顯微鏡看清相鄰細節的能力？",
+      "keywords": [
+        "瑞利準則",
+        "艾里斑",
+        "角解析度",
+        "繞射極限"
+      ],
+      "plainExplanation": "光通過直徑 D 的圓形孔徑會形成艾里斑，依瑞利準則，兩點源可分辨的最小角距約為 θ_min ≈ 1.22 λ/D；因此提升解析度必須增大口徑 D 或縮短波長 λ。",
+      "anchorSentenceId": "sent-08ef16a1"
+    }
+  ]
+}

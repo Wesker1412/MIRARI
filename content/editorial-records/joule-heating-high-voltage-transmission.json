@@ -1,0 +1,96 @@
+{
+  "articleId": "art-joule-high-voltage-transmission",
+  "slug": "joule-heating-high-voltage-transmission",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-16T10:50:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-morin-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "已完成同行評審 (Cambridge University Press 經典電磁學教材)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2013), DOI: 10.1017/CBO9781139012973：確認焦耳加熱 P = I²R 與高壓輸電 1/V² 損耗標度。"
+        },
+        "verifiedClaims": [
+          "於 P = 100 MW、R = 10.0 Ω 理想純阻性模型下，100/200/500 kV 分別對應電流 1000/500/200 A 與線損 10.00/2.50/0.40 MW (10.00%/2.50%/0.40%)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "焦耳加熱 P_loss = I²R 與高壓降流減損機制"
+          ],
+          "empiricalFindings": [
+            "現代電網採特高壓交流與 HVDC 壓低長途傳輸線損"
+          ],
+          "hypothesesAndModels": [
+            "理想純阻性／單位功率因數模型忽略電暈放電、集膚效應與無功功率"
+          ]
+        }
+      },
+      {
+        "id": "ref-kassakian-jahns-2013",
+        "citation": "Kassakian, J. G., & Jahns, T. M. (2013). \"Evolving and Emerging Applications of Power Electronics in Systems.\" IEEE Journal of Emerging and Selected Topics in Power Electronics, 1(2), 47–58.",
+        "doi": "10.1109/JESTPE.2013.2271111",
+        "peerReviewStatus": "已完成同行評審 (IEEE 電力電子權威綜述)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "John G. Kassakian (MIT)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 IEEE JESTPE Vol. 1, No. 2, pp. 47–58 (2013), DOI: 10.1109/JESTPE.2013.2271111：確認現代高壓直流 HVDC 電力電子輸電應用。"
+        },
+        "verifiedClaims": [
+          "高壓直流與電力電子換流技術廣泛用於現代長途低損耗跨區輸電"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "電暈放電與集膚效應為特高壓線路關鍵物理邊界"
+          ],
+          "empiricalFindings": [
+            "分裂導線設計降低特高壓導線表面電場以抑制電暈"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採 P_loss = (P/V)² R_line 理想公式"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "P_{\\text{loss}} = \\left(\\frac{P}{V}\\right)^2 R_{\\text{line}}",
+        "unitConsistency": "(W/V)² × Ω = A² × (V/A) = W，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 P = 100 MW、P_loss = (P/V)² R_line 計算電流與線損百分比",
+      "numericalMethod": "精確解析計算，於 100/200/500 kV 輸出 10.00/2.50/0.40 MW (10.00%/2.50%/0.40%)",
+      "modelAssumptionsAndLimits": "理想純阻性單位功率因數模型，不含電暈放電、集膚效應與無功功率（2026-12-15 排程補發，實際發布日 2026-12-16）"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "為何長途輸電要升壓 -> 焦耳加熱與 1/V² 推導 -> 100/200/500 kV 精算 -> 互動模擬器驗證 -> 電暈、集膚效應與無功邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "焦耳加熱（Joule Heating）",
+        "intuitiveExplanation": "電流流過電阻導線時將電能轉為熱能的效應，功率與電流平方成正比 P = I²R"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何家戶只用 110 V，長途輸電卻要先升到數十萬伏特？",
+    "interactiveRole": "HighVoltageLossSimulator 繪製 100–500 kV 線損 1/V² 曲線，讓讀者切換電壓與電阻直觀對照損耗驟降"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "2026-12-15 排程補發（實際發布日 2026-12-16）；預先以 Node 精算 100/200/500 kV 線損 (10.00%/2.50%/0.40%)"
+  ],
+  "unconfirmedLimits": [
+    "未納入電暈放電、交流集膚效應與線路無功功率"
+  ]
+}

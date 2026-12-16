@@ -3068,6 +3068,39 @@
     ]
   },
   {
+    "articleId": "art-faraday-electrolysis-stoichiometry",
+    "slug": "faradays-laws-electrolysis-stoichiometry",
+    "title": "通入同樣的電流與時間，為什麼析出的銀比鋁重超過十二倍？法拉第電解定律與化學計量",
+    "knowledgePoints": [
+      {
+        "id": "kp-faraday-electrolysis-1",
+        "label": "法拉第電解定律與當量質量 M/z",
+        "suggestedQuestion": "在相同電流與時間下，決定不同金屬電極析出質量的關鍵參數是什麼？",
+        "keywords": [
+          "法拉第電解定律",
+          "法拉第常數",
+          "當量質量",
+          "電子轉移數"
+        ],
+        "plainExplanation": "在 100% 法拉第效率的理想模型下，m = (Q/F)·(M/z)。通入 2.00 A 電流 60 分鐘（Q = 7,200 C）時，理想析出質量為銀（z=1）8.049 g、銅（z=2）2.371 g、鋁（z=3）0.671 g，銀約為鋁的 12.0 倍。",
+        "anchorSentenceId": "sent-0630ef45"
+      },
+      {
+        "id": "kp-faraday-electrolysis-2",
+        "label": "法拉第效率、副反應與熔鹽電解",
+        "suggestedQuestion": "真實電解槽為什麼常低於法拉第定律的理想產量，且煉鋁不能用水溶液？",
+        "keywords": [
+          "法拉第效率",
+          "副反應",
+          "霍爾-埃魯法",
+          "熔鹽電解"
+        ],
+        "plainExplanation": "真實電解常因析氫或析氧等副反應消耗部分電量而使法拉第效率低於 100%；活性極高的鋁在水溶液中會優先發生水還原產氫，工業上必須改用熔融冰晶石－氧化鋁系統。",
+        "anchorSentenceId": "sent-01a5ff6d"
+      }
+    ]
+  },
+  {
     "articleId": "art-feynman-path-integral",
     "slug": "feynman-path-integral-stationary-phase",
     "title": "費曼路徑積分：為何量子粒子「把所有可能路徑都走過一遍」卻恰好導出古典最小作用量？",
@@ -4058,6 +4091,39 @@
         ],
         "plainExplanation": "臨界點處關聯長度 ξ 遠大於微觀粒子間距，系統會「忘記」原子種類與鍵結細節；決定臨界指數的只剩下空間維度與序參量對稱性，這使二維伊辛模型與眾多看似無關的物理化學系統共享同一套普適標度律。",
         "anchorSentenceId": "sent-c464b663"
+      }
+    ]
+  },
+  {
+    "articleId": "art-joule-high-voltage-transmission",
+    "slug": "joule-heating-high-voltage-transmission",
+    "title": "長途輸電為何要把電壓拉高到數十萬伏特？焦耳熱損耗與電壓平方律",
+    "knowledgePoints": [
+      {
+        "id": "kp-joule-transmission-1",
+        "label": "焦耳熱與輸電線 I²R 電壓平方律",
+        "suggestedQuestion": "在輸送相同功率的情況下，為什麼把輸電電壓提高兩倍就能把線路熱損耗降為四分之一？",
+        "keywords": [
+          "焦耳熱",
+          "高壓輸電",
+          "電壓平方律",
+          "I²R損耗"
+        ],
+        "plainExplanation": "在固定輸送功率 P 與線路電阻 R 的理想純電阻模型下，電流 I = P/V，故線損功率 P_loss = I²R = P²R/V²。以 100 MW 經 10 Ω 線路為例，100 kV 損耗 10.00 MW（10.00%），200 kV 降至 2.50 MW（2.50%），500 kV 降至 0.40 MW（0.40%）。",
+        "anchorSentenceId": "sent-55d25890"
+      },
+      {
+        "id": "kp-joule-transmission-2",
+        "label": "特高壓輸電的絕緣、電暈與交流權衡",
+        "suggestedQuestion": "既然升壓可以大幅減少熱損耗，為什麼電網不把電壓無限拉高？",
+        "keywords": [
+          "電暈放電",
+          "絕緣間距",
+          "交流電抗",
+          "特高壓輸電"
+        ],
+        "plainExplanation": "電壓越高，空氣擊穿與電暈放電風險、鐵塔絕緣間距及變壓器絕緣成本也急劇上升；真實交流電網還須考量功率因數、線路電抗與超長距離時的 HVDC 經濟性。",
+        "anchorSentenceId": "sent-ed1f05a5"
       }
     ]
   },
@@ -7239,6 +7305,39 @@
         ],
         "plainExplanation": "單氣泡聲致發光僅存活於極窄的聲壓振幅 Pa 與平衡半徑 R0 穩定島內：下方受限於整流擴散溶解極限，聲壓過低時氣泡會逐步溶入水中或只做微弱振盪；上方則遭遇參數共振與瑞利－泰勒形狀不穩定性，過強驅動或過大半徑會使重水殼在急剎反彈時撕裂球面氣泡，導致碎裂熄滅。",
         "anchorSentenceId": "sent-43cbdcfc"
+      }
+    ]
+  },
+  {
+    "articleId": "art-single-slit-diffraction",
+    "slug": "single-slit-diffraction-rayleigh-criterion",
+    "title": "把狹縫縮得更窄，光斑為什麼反而變得更寬？單狹縫繞射與瑞利解析度極限",
+    "knowledgePoints": [
+      {
+        "id": "kp-single-slit-1",
+        "label": "單狹縫夫朗和斐繞射與反比縮放",
+        "suggestedQuestion": "為什麼把狹縫寬度縮減一半，遠處螢幕上的中央亮帶寬度反而會加倍？",
+        "keywords": [
+          "單狹縫繞射",
+          "夫朗和斐繞射",
+          "中央亮帶",
+          "第一暗紋"
+        ],
+        "plainExplanation": "遠場繞射強度遵循 I(θ) = I₀ (sin β / β)²，第一暗紋位於 a sin θ = ±λ。以 500 nm 雷射照射距螢幕 1.00 m 的單狹縫時，縫寬 100 μm、50 μm、25 μm 對應的中央亮帶寬度依序為 10.0 mm、20.0 mm 與 40.0 mm。",
+        "anchorSentenceId": "sent-70c43ce1"
+      },
+      {
+        "id": "kp-single-slit-2",
+        "label": "圓孔艾里斑與瑞利解析度準則",
+        "suggestedQuestion": "繞射現象如何限制天文望遠鏡與顯微鏡看清相鄰細節的能力？",
+        "keywords": [
+          "瑞利準則",
+          "艾里斑",
+          "角解析度",
+          "繞射極限"
+        ],
+        "plainExplanation": "光通過直徑 D 的圓形孔徑會形成艾里斑，依瑞利準則，兩點源可分辨的最小角距約為 θ_min ≈ 1.22 λ/D；因此提升解析度必須增大口徑 D 或縮短波長 λ。",
+        "anchorSentenceId": "sent-08ef16a1"
       }
     ]
   },

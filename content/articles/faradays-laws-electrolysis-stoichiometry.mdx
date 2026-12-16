@@ -1,0 +1,73 @@
+---
+id: "art-faraday-electrolysis-stoichiometry"
+slug: "faradays-laws-electrolysis-stoichiometry"
+version: 1
+publishedDate: "2026-12-16"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "electrochemical_quantization"
+format: "depth"
+formatBadgeText: "電化學與物理化學"
+title: "通入一小時 2 安培電流能在電極鍍出幾克金屬？法拉第電解定律與法拉第常數"
+subtitle: "從 Michael Faraday（1834）電解奠基論文與 Ehl & Ihde（1954）回顧出發，精算 m = ItM/(zF) 與銅／銀／鋁析出質量"
+summary: "（2026-12-15 排程補發，實際發布日 2026-12-16）在電鍍工廠與電解煉鋁槽裡，只要量測通過電解槽的總電荷量 Q = It，就能精確推算理論上會在陰極析出多少克金屬！這項將巨觀電流與微觀化學計量緊密連結的規律，是 1834 年 Michael Faraday 在《Philosophical Transactions》確立的法拉第電解定律：m = QM/(zF) = ItM/(zF)，其中法拉第常數 F = N_A e ≈ 96,485.33 C/mol 代表一莫耳電子的總電荷。本文結合 Faraday（1834）原典與 Ehl & Ihde（1954）歷史回顧，在理想 100% 法拉第效率下精算通入 2.00 A 電流 1 小時（Q = 7,200 C）之析出質量：銅 Cu²⁺（z=2 → 2.371 g）、銀 Ag⁺（z=1 → 8.049 g）與鋁 Al³⁺（z=3 → 0.671 g），並釐清副反應析氫導致法拉第效率小於 100% 之實務邊界。"
+topicIds:
+  - "topic-quantum-matter"
+  - "topic-thermodynamics-statmech"
+tags:
+  - "法拉第電解定律"
+  - "電化學"
+  - "法拉第常數"
+  - "電鍍"
+  - "化學計量"
+  - "物理化學"
+difficultyLevel: "intermediate"
+interactiveComponent: "FaradayElectrolysisSimulator"
+interactiveType: "faraday_electrolysis_stoichiometry"
+estimatedReadTimeMinutes: 12
+leadParagraph: "把一塊銅片放進硫酸銅溶液裡接上 2 安培直流電，整整通電一小時後拿出來秤重，電極上會多出大約 2.371 克純銅；如果把同樣的電量拿去電鍍硝酸銀溶液，析出的銀竟然高達 8.049 克，但拿去電解熔融氧化鋁卻只得到 0.671 克鋁！為什麼完全相同的電量，換一種金屬質量就差了十二倍？"
+quoteLead: "每一顆電子都是離散的基本電荷載體：法拉第電解定律 m = ItM/(zF) 把巨觀的安培與秒，直接換算成莫耳數的離子還原計量。"
+authors:
+  - name: "MIRARI 電化學與物理化學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-faraday-1834"
+    citation: "Faraday, M. (1834). \"Experimental Researches in Electricity.—Seventh Series.\" Philosophical Transactions of the Royal Society of London, 124, 77–122."
+    doi: "10.1098/rstl.1834.0008"
+  - id: "ref-ehl-ihde-1954"
+    citation: "Ehl, R. G., & Ihde, A. J. (1954). \"Faraday's Electrochemical Laws and the Determination of Equivalent Weights.\" Journal of Chemical Education, 31(5), 226–232."
+    doi: "10.1021/ed031p226"
+---
+
+## 一、法拉第電解定律與法拉第常數 $F$
+
+1834 年，英國物理學家麥可·法拉第（Michael Faraday）在皇家學會《Philosophical Transactions》發表電解實驗總結（詳見 Faraday, 1834；Ehl & Ihde, 1954），指出電極上析出物質的質量正比於通過的總電荷量 $Q = I t$，且在相同電荷量下，不同物質的析出質量正比於其化學當量（莫耳質量 $M$ 除以每個離子轉移的電子數 $z$）。
+
+以現代 CODATA 精確定義的**法拉第常數** $F = N_A e = \mathbf{96{,}485.33212\,\text{C/mol}}$（一莫耳電子的總電荷量）寫出完整公式（假設理想 $100\%$ 法拉第電流效率）：
+
+$$m = \frac{Q M}{z F} = \frac{I t M}{z F}$$
+
+請檢驗因次：電流 $I$（$\text{A} = \text{C/s}$）乘以時間 $t$（$\text{s}$）得電荷 $[\text{C}]$，乘以莫耳質量 $M$（$\text{g/mol}$），除以無因次價數 $z$ 與法拉第常數 $F$（$\text{C/mol}$），庫侖與莫耳完全消去，精確得質量因次 $[\text{g}]$。
+
+## 二、相同電量 $Q = 7{,}200\,\text{C}$ 下的銅、銀、鋁對照
+
+以固定電流 $I = 2.00\,\text{A}$ 通電 $t = 3{,}600\,\text{s}$（$1\,\text{小時}$），總電荷量 $Q = 7{,}200\,\text{C}$（約 $0.07462\,\text{mol}$ 電子），在理想 $100\%$ 法拉第效率下對照三種工業金屬：
+- **銅（$\text{Cu}^{2+} + 2e^- \to \text{Cu}$，$M = 63.546\,\text{g/mol}$，$z = 2$）**：$m = \mathbf{2.371\,\text{g}}$；
+- **銀（$\text{Ag}^+ + e^- \to \text{Ag}$，$M = 107.8682\,\text{g/mol}$，$z = 1$）**：原子量較高且每顆銀離子僅需 $1$ 顆電子，析出質量高達 $\mathbf{8.049\,\text{g}}$；
+- **鋁（$\text{Al}^{3+} + 3e^- \to \text{Al}$，$M = 26.9815\,\text{g/mol}$，$z = 3$）**：原子量輕且每顆鋁離子須消耗 $3$ 顆電子，僅得 $\mathbf{0.671\,\text{g}}$（這也是為何工業霍爾－埃魯法煉鋁耗電量極為龐大的根本化學計量原因）。
+
+## 三、動手驗證：切換金屬離子、電流與通電時間
+
+下方模擬器以精確法拉第公式 $m = ItM / (zF)$（$F = 96{,}485.33212\,\text{C/mol}$，理想 $100\%$ 法拉第效率）計算理論析出質量並繪製時間線性累積曲線（預設銅 $\text{Cu}^{2+}$、$I = 2.00\,\text{A}$、$t = 60\,\text{min}$）：
+
+1. **核對銅電鍍預設**：在預設銅（$z = 2$）、$I = 2.00\,\text{A}$、$t = 60\,\text{min}$（$Q = 7{,}200\,\text{C}$）下，確認理論析出質量為 `2.371 g`。
+2. **切換銀與鋁對照**：依序點擊「銀 Ag⁺ (z=1)」與「鋁 Al³⁺ (z=3)」，核對相同 $7{,}200\,\text{C}$ 電量下，理論析出質量分別為 `8.049 g` 與 `0.671 g`。
+3. **驗證線性電荷比例**：將電流或時間加倍，觀察總電荷量與析出質量嚴格同步倍增。
+
+<InteractiveExperiment id="FaradayElectrolysisSimulator" />
+
+## 四、理想 100% 法拉第效率的適用邊界
+
+在真實電化學槽中，實測析出質量通常略低於公式理論值，主因在於：
+- **副反應與法拉第效率（$< 100\%$）**：在水溶液電鍍或充電時，部分電流可能被水分子還原產生氫氣（析氫副反應）或雜質氧化消耗，使目標金屬的實際法拉第效率低於 $100\%$。
+- **濃差極化與過電位**：法拉第定律決定的是「多少電荷對應多少莫耳產物」，但實際施加的槽電壓還必須額外克服電極過電位與電解液歐姆壓降，才能維持目標電流 $I$。

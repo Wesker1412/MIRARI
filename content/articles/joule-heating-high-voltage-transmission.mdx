@@ -1,0 +1,76 @@
+---
+id: "art-joule-high-voltage-transmission"
+slug: "joule-heating-high-voltage-transmission"
+version: 1
+publishedDate: "2026-12-16"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "electrical_power_efficiency"
+format: "depth"
+formatBadgeText: "電磁學與電力工程"
+title: "為何長途輸電非得把電壓升到數十萬伏特？焦耳加熱與 I²R 損耗平方律"
+subtitle: "從 Purcell & Morin（2013）電磁學與 Kassakian & Jahns（2013）電力系統回顧出發，精算 P_loss = (P/V)² R_line"
+summary: "（2026-12-15 排程補發，實際發布日 2026-12-16）發電廠明明只需要把 110 V 或 220 V 送到家戶插座，為何還得大費周章蓋特高壓變電所，先把電壓升到 345 kV 甚至 500 kV 才送上高壓電塔？關鍵在於導線焦耳熱損耗 P_loss = I²R 與電流平方成正比：在輸送相同負載功率 P（理想純阻性或單位功率因數）下，電壓提高為 k 倍可將電流壓低為 1/k，使導線發熱損耗暴跌為 1/k²。本文結合 Purcell & Morin《Electricity and Magnetism》與 Kassakian & Jahns（2013）電力電子回顧，以輸送 100 MW、導線電阻 10.0 Ω 為例，精算 100 kV（1,000 A → 損耗 10.00 MW / 10.00%）、200 kV（500 A → 2.50 MW / 2.50%）與 500 kV（200 A → 0.40 MW / 0.40%），並釐清電暈放電、集膚效應與無功功率等超高壓交流邊界。"
+topicIds:
+  - "topic-nonlinear-chaos"
+  - "topic-thermodynamics-statmech"
+tags:
+  - "焦耳加熱"
+  - "高壓輸電"
+  - "歐姆定律"
+  - "電力系統"
+  - "線路損耗"
+  - "電磁學"
+difficultyLevel: "intermediate"
+interactiveComponent: "HighVoltageLossSimulator"
+interactiveType: "joule_power_transmission"
+estimatedReadTimeMinutes: 12
+leadParagraph: "家用插座只需要 110 伏特，但跨縣市的高壓電塔卻頂著高達 345,000 伏特的超高電壓，還得在兩端建造龐大的升壓與降壓變電所。繞這麼大一圈「先升壓、再降壓」究竟圖什麼？只要算一筆 I²R 的帳，你就會發現把電壓拉高五倍，線路發熱浪費掉的電費竟然直接砍成二十五分之一！"
+quoteLead: "輸送固定功率 P 時，電流與電壓成反比（I = P/V），而導線焦耳熱與電流平方成正比（P_loss = I²R）——因此提高輸電電壓是壓低長途線損最致命的物理槓桿。"
+authors:
+  - name: "MIRARI 電磁學與電力工程組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-morin-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+  - id: "ref-kassakian-jahns-2013"
+    citation: "Kassakian, J. G., & Jahns, T. M. (2013). \"Evolving and Emerging Applications of Power Electronics in Systems.\" IEEE Journal of Emerging and Selected Topics in Power Electronics, 1(2), 47–58."
+    doi: "10.1109/JESTPE.2013.2271111"
+---
+
+## 一、從焦耳加熱推導輸電線損 $1/V^2$ 標度律
+
+當電流 $I$ 流經總電阻為 $R_{\text{line}}$ 的長途輸電導線時，傳導電子與金屬晶格不斷碰撞，將電能轉化為不可逆熱能（詳見 Purcell & Morin, 2013），單位時間發熱功率即為**焦耳加熱（Joule Heating）** $P_{\text{loss}} = I^2 R_{\text{line}}$。
+
+假設系統以直流或單位功率因數（$\cos\phi = 1$）交流輸送固定功率 $P$，輸電線電壓為 $V$，則導線電流為 $I = P / V$。代入焦耳公式即得理想純阻性線路損耗：
+
+$$P_{\text{loss}} = I^2 R_{\text{line}} = \left(\frac{P}{V}\right)^2 R_{\text{line}}$$
+
+請檢驗因次：功率 $P$ 單位為 $\text{W} = \text{V}\cdot\text{A}$，除以電壓 $V$（$\text{V}$）得電流 $[\text{A}]$；平方後乘以電阻 $R_{\text{line}}$（$\Omega = \text{V/A}$）精確得功率因次 $[\text{W}]$。
+
+## 二、100 kV、200 kV 與 500 kV 輸電損耗對照
+
+以輸送功率 $P = 100\,\text{MW}$、往返導線等效電阻 $R_{\text{line}} = 10.0\,\Omega$ 的理想純阻性模型為例：
+- **$V = 100\,\text{kV}$**：電流 $I = 1{,}000\,\text{A}$，線損 $P_{\text{loss}} = \mathbf{10.00\,\text{MW}}$（占輸送功率 **$\mathbf{10.00\%}$**）；
+- **$V = 200\,\text{kV}$（電壓加倍）**：電流減半至 $500\,\text{A}$，線損驟降為四分之一、僅 $\mathbf{2.50\,\text{MW}}$（**$\mathbf{2.50\%}$**）；
+- **$V = 500\,\text{kV}$（電壓增為五倍）**：電流降至 $200\,\text{A}$，線損暴跌為二十五分之一、僅 $\mathbf{0.40\,\text{MW}}$（**$\mathbf{0.40\%}$**）。
+
+這也解釋了歷史上「電流戰爭」中交流電能透過變壓器輕易升降壓的決定性優勢；而現代跨洲超高壓輸電亦廣泛結合高壓直流（HVDC）電力電子換流技術（Kassakian & Jahns, 2013）。
+
+## 三、動手驗證：輸電電壓、線路電阻與 $1/V^2$ 損耗曲線
+
+下方模擬器以理想純阻性模型 $P_{\text{loss}} = (P/V)^2 R_{\text{line}}$（固定輸送功率 $P = 100\,\text{MW}$、預設 $V = 200\,\text{kV}$、$R_{\text{line}} = 10.0\,\Omega$）繪製損耗比例隨電壓變化曲線：
+
+1. **核對 200 kV 預設**：在預設 $V = 200\,\text{kV}$、$R_{\text{line}} = 10.0\,\Omega$ 下，確認電流 `500 A`、線損 `2.50 MW`（`2.50%`）。
+2. **對照 100 kV 與 500 kV**：依序點擊「100 kV 區域輸電」確認線損躍升至 `10.00 MW (10.00%)`；再點擊「500 kV 特高壓」確認線損驟降至 `0.40 MW (0.40%)`。
+3. **驗證電阻線性影響**：調高線路電阻 $R_{\text{line}}$，確認損耗與電阻呈正比，遠不如提高電壓的平方效果顯著。
+
+<InteractiveExperiment id="HighVoltageLossSimulator" />
+
+## 四、理想純阻性模型的適用邊界
+
+在真實特高壓電網中，電壓並不能無止境拉高，須權衡三項物理與工程邊界：
+- **電暈放電（Corona Discharge）**：當導線表面電場強度超過空氣絕緣擊穿閾值時，周圍空氣發生局部游離放電，產生額外功率損耗與電磁雜訊，因此特高壓線須採分裂導線（Bundled Conductors）以降低表面電場。
+- **集膚效應（Skin Effect）**：交流電流在導體內傾向集中於表層流動，使有效交流電阻高於直流電阻。
+- **絕緣成本與無功功率**：更高電壓大幅推升鐵塔高度與絕緣子造價，且長距離交流線路之分布電容與電感會引入無功功率（功率因數 $\cos\phi < 1$）。

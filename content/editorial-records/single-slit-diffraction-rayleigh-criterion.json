@@ -1,0 +1,96 @@
+{
+  "articleId": "art-single-slit-diffraction",
+  "slug": "single-slit-diffraction-rayleigh-criterion",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-16T10:50:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-born-wolf-1999",
+        "citation": "Born, M., & Wolf, E. (1999). Principles of Optics: Electromagnetic Theory of Propagation, Interference and Diffraction of Light (7th expanded ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139644181",
+        "peerReviewStatus": "已完成同行評審 (Cambridge University Press 波動光學權威專著)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Max Born & Emil Wolf",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (1999), DOI: 10.1017/CBO9781139644181：確認遠場單縫夫朗和斐繞射 I(θ) = I₀ (sinβ/β)² 與菲涅耳數遠場條件。"
+        },
+        "verifiedClaims": [
+          "於 λ = 500 nm、D = 1.00 m 下，縫寬 25/50/100 μm 分別對應 θ₁ = 1.146°/0.573°/0.286° 與中央亮紋全寬 40.0/20.0/10.0 mm"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "夫朗和斐單縫繞射 sinc² 分佈與縫寬越窄亮紋越寬之反比律"
+          ],
+          "empiricalFindings": [
+            "雷射單縫實驗觀測中央主極大與對稱暗紋"
+          ],
+          "hypothesesAndModels": [
+            "遠場純量近似忽略近場菲涅耳條紋與次波長狹縫向量偏振效應"
+          ]
+        }
+      },
+      {
+        "id": "ref-rayleigh-1879",
+        "citation": "Rayleigh, Lord (1879). \"Investigations in Optics, with special reference to the Spectroscope.\" Philosophical Magazine, 8(49), 261–274.",
+        "doi": "10.1080/14786447908639684",
+        "peerReviewStatus": "已完成同行評審 (Philosophical Magazine 1879 年瑞利判據原典)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Lord Rayleigh (John William Strutt)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Philosophical Magazine Vol. 8, No. 49, pp. 261–274 (1879), DOI: 10.1080/14786447908639684：確認瑞利解析判據與圓孔 1.22 λ/D 係數。"
+        },
+        "verifiedClaims": [
+          "單縫最小分辨角約 λ/a，圓孔艾里斑因貝索函數第一零點多出係數 1.22"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "瑞利解析極限判據"
+          ],
+          "empiricalFindings": [
+            "望遠鏡與顯微鏡孔徑直徑決定光學繞射解析極限"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用遠場純量夫朗和斐公式"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "I(\\theta) = I_0 \\left(\\frac{\\sin\\beta}{\\beta}\\right)^2, \\quad \\beta = \\frac{\\pi a \\sin\\theta}{\\lambda}",
+        "unitConsistency": "a [m] / λ [m] 無因次，β 與 I/I₀ 皆無因次",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 I(θ)/I₀ = (sinβ/β)² 與 a sinθ₁ = λ 繪製遠場強度分佈",
+      "numericalMethod": "精確解析計算，於 λ = 500 nm、a = 25/50/100 μm 輸出 W = 40.0/20.0/10.0 mm",
+      "modelAssumptionsAndLimits": "遠場純量近似，未計入近場菲涅耳數 F ≳ 1 與次波長向量繞射（2026-12-15 排程補發，實際發布日 2026-12-16）"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "狹縫越窄亮紋越寬的直覺反轉 -> 夫朗和斐公式與第一暗紋 -> 25/50/100 μm 精算 -> 瑞利判據與圓孔 1.22 -> 互動模擬器驗證 -> 近場菲涅耳與次波長邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "瑞利判據（Rayleigh Criterion）",
+        "intuitiveExplanation": "兩個相鄰點光源的繞射圖樣中，一個中央主極大剛好落在另一個第一暗紋時的分辨極限"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何把單縫縮窄一半，遠處螢幕上的中央亮紋反而加寬一倍？",
+    "interactiveRole": "SingleSlitDiffractionSimulator 繪製 sinc² 強度曲線，讓讀者切換 25/50/100 μm 與波長核對中央亮紋寬度"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "2026-12-15 排程補發（實際發布日 2026-12-16）；預先以 Node 精算 25/50/100 μm (40.0/20.0/10.0 mm)"
+  ],
+  "unconfirmedLimits": [
+    "未模擬近場菲涅耳繞射與次波長向量電磁場求解"
+  ]
+}
