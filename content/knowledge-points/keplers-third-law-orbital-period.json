@@ -1,0 +1,33 @@
+{
+  "articleId": "art-keplers-third-law-period",
+  "slug": "keplers-third-law-orbital-period",
+  "title": "為何木星繞太陽一圈要近十二年，熱木星卻只需四天？克卜勒第三定律與軌道週期標度",
+  "knowledgePoints": [
+    {
+      "id": "kp-kepler-third-law",
+      "label": "牛頓二體克卜勒第三定律與 a^(3/2) 標度",
+      "suggestedQuestion": "行星軌道半長軸與公轉週期有什麼精確數學關係？木星與熱木星各需多久？",
+      "keywords": [
+        "克卜勒第三定律",
+        "軌道週期",
+        "半長軸",
+        "熱木星"
+      ],
+      "plainExplanation": "在 M ≫ m 二體近似下 P_yr = √(a_AU³ / (M/M☉))。對 1.0 M☉ 恆星，地球 (1.000 AU) 為 1.000 yr、火星 (1.524 AU) 為 1.881 yr (687.2 d)、木星 (5.203 AU) 為 11.868 yr，0.052 AU 熱木星模型僅 4.3 d。",
+      "anchorSentenceId": "sent-fac3d0b5"
+    },
+    {
+      "id": "kp-kepler-limits",
+      "label": "雙星總質量 M+m 與多體攝動／相對論邊界",
+      "suggestedQuestion": "什麼時候不能省略伴星質量 m？真實行星軌道還有哪些修正？",
+      "keywords": [
+        "雙星總質量",
+        "多體攝動",
+        "飛馬座51b",
+        "廣義相對論"
+      ],
+      "plainExplanation": "完整牛頓形式為 P² = 4π²a³/[G(M+m)]，雙星系統不可省略伴星質量 m；此外行星間多體攝動、扁率 J₂ 與緻密雙星的廣義相對論重力波輻射皆會微調理想二體週期。",
+      "anchorSentenceId": "sent-3944ef82"
+    }
+  ]
+}
