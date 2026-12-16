@@ -1,0 +1,33 @@
+{
+  "articleId": "art-faraday-electrolysis-stoichiometry",
+  "slug": "faradays-laws-electrolysis-stoichiometry",
+  "title": "通入同樣的電流與時間，為什麼析出的銀比鋁重超過十二倍？法拉第電解定律與化學計量",
+  "knowledgePoints": [
+    {
+      "id": "kp-faraday-electrolysis-1",
+      "label": "法拉第電解定律與當量質量 M/z",
+      "suggestedQuestion": "在相同電流與時間下，決定不同金屬電極析出質量的關鍵參數是什麼？",
+      "keywords": [
+        "法拉第電解定律",
+        "法拉第常數",
+        "當量質量",
+        "電子轉移數"
+      ],
+      "plainExplanation": "在 100% 法拉第效率的理想模型下，m = (Q/F)·(M/z)。通入 2.00 A 電流 60 分鐘（Q = 7,200 C）時，理想析出質量為銀（z=1）8.049 g、銅（z=2）2.371 g、鋁（z=3）0.671 g，銀約為鋁的 12.0 倍。",
+      "anchorSentenceId": "sent-0630ef45"
+    },
+    {
+      "id": "kp-faraday-electrolysis-2",
+      "label": "法拉第效率、副反應與熔鹽電解",
+      "suggestedQuestion": "真實電解槽為什麼常低於法拉第定律的理想產量，且煉鋁不能用水溶液？",
+      "keywords": [
+        "法拉第效率",
+        "副反應",
+        "霍爾-埃魯法",
+        "熔鹽電解"
+      ],
+      "plainExplanation": "真實電解常因析氫或析氧等副反應消耗部分電量而使法拉第效率低於 100%；活性極高的鋁在水溶液中會優先發生水還原產氫，工業上必須改用熔融冰晶石－氧化鋁系統。",
+      "anchorSentenceId": "sent-01a5ff6d"
+    }
+  ]
+}

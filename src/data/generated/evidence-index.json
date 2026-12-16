@@ -24509,6 +24509,128 @@
       "contextNote": "五、為什麼有時長正方形，有時卻長出十二重準晶？ · 第 4 段"
     }
   ],
+  "art-faraday-electrolysis-stoichiometry": [
+    {
+      "sentenceId": "sent-0630ef45",
+      "articleId": "art-faraday-electrolysis-stoichiometry",
+      "sectionId": "sec-1-2298d7",
+      "sectionTitle": "一、法拉第電解定律與法拉第常數 $F$",
+      "paragraphIndex": 0,
+      "exactQuote": "1834 年，英國物理學家麥可·法拉第（Michael Faraday）在皇家學會《Philosophical Transactions》發表電解實驗總結（詳見 Faraday, 1834；Ehl & Ihde, 1954），指出電極上析出物質的質量正比於通過的總電荷量 $Q = I t$，且在相同電荷量下，不同物質的析出質量正比於其化學當量（莫耳質量 $M$ 除以每個離子轉移的電子數 $z$）。",
+      "charStart": 0,
+      "charEnd": 200,
+      "contentHash": "0630ef458425f5b6aa8309be89f500c94be417c03c60eabc33e6f376bdb3f519",
+      "contextNote": "一、法拉第電解定律與法拉第常數 $F$ · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-1fe078c4",
+      "articleId": "art-faraday-electrolysis-stoichiometry",
+      "sectionId": "sec-1-2298d7",
+      "sectionTitle": "一、法拉第電解定律與法拉第常數 $F$",
+      "paragraphIndex": 1,
+      "exactQuote": "以現代 CODATA 精確定義的**法拉第常數** $F = N_A e = \\mathbf{96{,}485.33212\\,\\text{C/mol}}$（一莫耳電子的總電荷量）寫出完整公式（假設理想 $100\\%$ 法拉第電流效率）：",
+      "charStart": 403,
+      "charEnd": 521,
+      "contentHash": "1fe078c4b7ba736ee3677c456725f06c27d48c68d7b5b1266cf2c3b84d129f63",
+      "contextNote": "一、法拉第電解定律與法拉第常數 $F$ · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-efa6c5f9",
+      "articleId": "art-faraday-electrolysis-stoichiometry",
+      "sectionId": "sec-1-2298d7",
+      "sectionTitle": "一、法拉第電解定律與法拉第常數 $F$",
+      "paragraphIndex": 3,
+      "exactQuote": "請檢驗因次：電流 $I$（$\\text{A} = \\text{C/s}$）乘以時間 $t$（$\\text{s}$）得電荷 $[\\text{C}]$，乘以莫耳質量 $M$（$\\text{g/mol}$），除以無因次價數 $z$ 與法拉第常數 $F$（$\\text{C/mol}$），庫侖與莫耳完全消去，精確得質量因次 $[\\text{g}]$。",
+      "charStart": 642,
+      "charEnd": 813,
+      "contentHash": "efa6c5f924da1a07b7c6f453fc632a4024d5a16ba68b87896c9061f751a31cf7",
+      "contextNote": "一、法拉第電解定律與法拉第常數 $F$ · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-a402b2a6",
+      "articleId": "art-faraday-electrolysis-stoichiometry",
+      "sectionId": "sec-2-71d19e",
+      "sectionTitle": "二、相同電量 $Q = 7{,}200\\,\\text{C}$ 下的銅、銀、鋁對照",
+      "paragraphIndex": 0,
+      "exactQuote": "以固定電流 $I = 2.00\\,\\text{A}$ 通電 $t = 3{,}600\\,\\text{s}$（$1\\,\\text{小時}$），總電荷量 $Q = 7{,}200\\,\\text{C}$（約 $0.07462\\,\\text{mol}$ 電子），在理想 $100\\%$ 法拉第效率下對照三種工業金屬：\n- **銅（$\\text{Cu}^{2+} + 2e^- \\to \\text{Cu}$，$M = 63.546\\,\\text{g/mol}$，$z = 2$）**：$m = \\mathbf{2.371\\,\\text{g}}$；\n- **銀（$\\text{Ag}^+ + e^- \\to \\text{Ag}$，$M = 107.8682\\,\\text{g/mol}$，$z = 1$）**：原子量較高且每顆銀離子僅需 $1$ 顆電子，析出質量高達 $\\mathbf{8.049\\,\\text{g}}$；\n- **鋁（$\\text{Al}^{3+} + 3e^- \\to \\text{Al}$，$M = 26.9815\\,\\text{g/mol}$，$z = 3$）**：原子量輕且每顆鋁離子須消耗 $3$ 顆電子，僅得 $\\mathbf{0.671\\,\\text{g}}$（這也是為何工業霍爾－埃魯法煉鋁耗電量極為龐大的根本化學計量原因）。",
+      "charStart": 987,
+      "charEnd": 1561,
+      "contentHash": "a402b2a63d0fe975868ff6a346f1f8052ebc32da9c931d15092efa7896c2c757",
+      "contextNote": "二、相同電量 $Q = 7{,}200\\,\\text{C}$ 下的銅、銀、鋁對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-01a5ff6d",
+      "articleId": "art-faraday-electrolysis-stoichiometry",
+      "sectionId": "sec-3-5cb9fc",
+      "sectionTitle": "三、動手驗證：切換金屬離子、電流與通電時間",
+      "paragraphIndex": 0,
+      "exactQuote": "下方模擬器以精確法拉第公式 $m = ItM / (zF)$（$F = 96{,}485.33212\\,\\text{C/mol}$，理想 $100\\%$ 法拉第效率）計算理論析出質量並繪製時間線性累積曲線（預設銅 $\\text{Cu}^{2+}$、$I = 2.00\\,\\text{A}$、$t = 60\\,\\text{min}$）：",
+      "charStart": 2138,
+      "charEnd": 2305,
+      "contentHash": "01a5ff6d80096dfe96e7b0f5b1e7d94e8c3178a5856636e5e9a9c4041b8b6965",
+      "contextNote": "三、動手驗證：切換金屬離子、電流與通電時間 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-6d3e37f9",
+      "articleId": "art-faraday-electrolysis-stoichiometry",
+      "sectionId": "sec-3-5cb9fc",
+      "sectionTitle": "三、動手驗證：切換金屬離子、電流與通電時間",
+      "paragraphIndex": 1,
+      "exactQuote": "1. **核對銅電鍍預設**：在預設銅（$z = 2$）、$I = 2.00\\,\\text{A}$、$t = 60\\,\\text{min}$（$Q = 7{,}200\\,\\text{C}$）下，確認理論析出質量為 `2.371 g`。",
+      "charStart": 2475,
+      "charEnd": 2592,
+      "contentHash": "6d3e37f9feb2012400eb48e82ed11b43a7dfe8fc892f86b2cb1bbda611706a4d",
+      "contextNote": "三、動手驗證：切換金屬離子、電流與通電時間 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-958c71ff",
+      "articleId": "art-faraday-electrolysis-stoichiometry",
+      "sectionId": "sec-3-5cb9fc",
+      "sectionTitle": "三、動手驗證：切換金屬離子、電流與通電時間",
+      "paragraphIndex": 1,
+      "exactQuote": "2. **切換銀與鋁對照**：依序點擊「銀 Ag⁺ (z=1)」與「鋁 Al³⁺ (z=3)」，核對相同 $7{,}200\\,\\text{C}$ 電量下，理論析出質量分別為 `8.049 g` 與 `0.671 g`。",
+      "charStart": 2593,
+      "charEnd": 2702,
+      "contentHash": "958c71ffecdf136e85f9d5e6748e4ffdca42f34f0a8816758c869384acddcbe1",
+      "contextNote": "三、動手驗證：切換金屬離子、電流與通電時間 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-0ea9206c",
+      "articleId": "art-faraday-electrolysis-stoichiometry",
+      "sectionId": "sec-3-5cb9fc",
+      "sectionTitle": "三、動手驗證：切換金屬離子、電流與通電時間",
+      "paragraphIndex": 1,
+      "exactQuote": "3. **驗證線性電荷比例**：將電流或時間加倍，觀察總電荷量與析出質量嚴格同步倍增。",
+      "charStart": 2703,
+      "charEnd": 2746,
+      "contentHash": "0ea9206ce3e92a81749030b7baf76f5447296a556726b0d7c4ab81629d7cf88b",
+      "contextNote": "三、動手驗證：切換金屬離子、電流與通電時間 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-8064c8c7",
+      "articleId": "art-faraday-electrolysis-stoichiometry",
+      "sectionId": "sec-4-b09e8d",
+      "sectionTitle": "四、理想 100% 法拉第效率的適用邊界",
+      "paragraphIndex": 0,
+      "exactQuote": "在真實電化學槽中，實測析出質量通常略低於公式理論值，主因在於：\n- **副反應與法拉第效率（$< 100\\%$）**：在水溶液電鍍或充電時，部分電流可能被水分子還原產生氫氣（析氫副反應）或雜質氧化消耗，使目標金屬的實際法拉第效率低於 $100\\%$。",
+      "charStart": 3020,
+      "charEnd": 3145,
+      "contentHash": "8064c8c738f71a64692753957758d4dae12ec166bdad87bac4b913646b9b3285",
+      "contextNote": "四、理想 100% 法拉第效率的適用邊界 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-8775c9c4",
+      "articleId": "art-faraday-electrolysis-stoichiometry",
+      "sectionId": "sec-4-b09e8d",
+      "sectionTitle": "四、理想 100% 法拉第效率的適用邊界",
+      "paragraphIndex": 0,
+      "exactQuote": "- **濃差極化與過電位**：法拉第定律決定的是「多少電荷對應多少莫耳產物」，但實際施加的槽電壓還必須額外克服電極過電位與電解液歐姆壓降，才能維持目標電流 $I$。",
+      "charStart": 3146,
+      "charEnd": 3228,
+      "contentHash": "8775c9c4dbf3adbd63152479d3e4eb9081c437da152bcc037bd83d0933a3efa4",
+      "contextNote": "四、理想 100% 法拉第效率的適用邊界 · 第 1 段"
+    }
+  ],
   "art-feynman-path-integral": [
     {
       "sentenceId": "sent-e7a4e901",
@@ -31653,6 +31775,164 @@
       "charEnd": 9072,
       "contentHash": "6d4d00195fa5af3da8b2aa5165e0b4da985b82723131c3b826c522c6f508ef5c",
       "contextNote": "五、超越磁鐵：從晶格自旋到普適性與複雜系統 · 第 3 段"
+    }
+  ],
+  "art-joule-high-voltage-transmission": [
+    {
+      "sentenceId": "sent-55d25890",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-1-608b88",
+      "sectionTitle": "一、從焦耳加熱推導輸電線損 $1/V^2$ 標度律",
+      "paragraphIndex": 0,
+      "exactQuote": "當電流 $I$ 流經總電阻為 $R_{\\text{line}}$ 的長途輸電導線時，傳導電子與金屬晶格不斷碰撞，將電能轉化為不可逆熱能（詳見 Purcell & Morin, 2013），單位時間發熱功率即為**焦耳加熱（Joule Heating）** $P_{\\text{loss}} = I^2 R_{\\text{line}}$。",
+      "charStart": 0,
+      "charEnd": 168,
+      "contentHash": "55d2589013ea0282d4c493a5f891cafe364812e6a32ddbe1c20e0bdd7df8a6cf",
+      "contextNote": "一、從焦耳加熱推導輸電線損 $1/V^2$ 標度律 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-b6745cb5",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-1-608b88",
+      "sectionTitle": "一、從焦耳加熱推導輸電線損 $1/V^2$ 標度律",
+      "paragraphIndex": 1,
+      "exactQuote": "假設系統以直流或單位功率因數（$\\cos\\phi = 1$）交流輸送固定功率 $P$，輸電線電壓為 $V$，則導線電流為 $I = P / V$。",
+      "charStart": 339,
+      "charEnd": 412,
+      "contentHash": "b6745cb51d901bfbf718310b7e5596c3529058301516dd3f078b1e04ca4291c1",
+      "contextNote": "一、從焦耳加熱推導輸電線損 $1/V^2$ 標度律 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-28358a69",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-1-608b88",
+      "sectionTitle": "一、從焦耳加熱推導輸電線損 $1/V^2$ 標度律",
+      "paragraphIndex": 1,
+      "exactQuote": "代入焦耳公式即得理想純阻性線路損耗：",
+      "charStart": 413,
+      "charEnd": 431,
+      "contentHash": "28358a69052fcf4c912c3fcbc4717f33e63a0ab95baaacb58a2cf7004a9f2418",
+      "contextNote": "一、從焦耳加熱推導輸電線損 $1/V^2$ 標度律 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-c9ce793a",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-1-608b88",
+      "sectionTitle": "一、從焦耳加熱推導輸電線損 $1/V^2$ 標度律",
+      "paragraphIndex": 3,
+      "exactQuote": "請檢驗因次：功率 $P$ 單位為 $\\text{W} = \\text{V}\\cdot\\text{A}$，除以電壓 $V$（$\\text{V}$）得電流 $[\\text{A}]$；平方後乘以電阻 $R_{\\text{line}}$（$\\Omega = \\text{V/A}$）精確得功率因次 $[\\text{W}]$。",
+      "charStart": 525,
+      "charEnd": 683,
+      "contentHash": "c9ce793ae28c0002c8e420c3473fea5af7b081f13742a4fd287951fd7900a2b7",
+      "contextNote": "一、從焦耳加熱推導輸電線損 $1/V^2$ 標度律 · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-ed1f05a5",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-2-c04262",
+      "sectionTitle": "二、100 kV、200 kV 與 500 kV 輸電損耗對照",
+      "paragraphIndex": 0,
+      "exactQuote": "以輸送功率 $P = 100\\,\\text{MW}$、往返導線等效電阻 $R_{\\text{line}} = 10.0\\,\\Omega$ 的理想純阻性模型為例：\n- **$V = 100\\,\\text{kV}$**：電流 $I = 1{,}000\\,\\text{A}$，線損 $P_{\\text{loss}} = \\mathbf{10.00\\,\\text{MW}}$（占輸送功率 **$\\mathbf{10.00\\%}$**）；\n- **$V = 200\\,\\text{kV}$（電壓加倍）**：電流減半至 $500\\,\\text{A}$，線損驟降為四分之一、僅 $\\mathbf{2.50\\,\\text{MW}}$（**$\\mathbf{2.50\\%}$**）；\n- **$V = 500\\,\\text{kV}$（電壓增為五倍）**：電流降至 $200\\,\\text{A}$，線損暴跌為二十五分之一、僅 $\\mathbf{0.40\\,\\text{MW}}$（**$\\mathbf{0.40\\%}$**）。",
+      "charStart": 844,
+      "charEnd": 1297,
+      "contentHash": "ed1f05a5355b98e34f1c30aceb7f57dc8b9afefe4b78b0889e076e9adc86419b",
+      "contextNote": "二、100 kV、200 kV 與 500 kV 輸電損耗對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-b29e0948",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-2-c04262",
+      "sectionTitle": "二、100 kV、200 kV 與 500 kV 輸電損耗對照",
+      "paragraphIndex": 1,
+      "exactQuote": "這也解釋了歷史上「電流戰爭」中交流電能透過變壓器輕易升降壓的決定性優勢；而現代跨洲超高壓輸電亦廣泛結合高壓直流（HVDC）電力電子換流技術（Kassakian & Jahns, 2013）。",
+      "charStart": 1753,
+      "charEnd": 1848,
+      "contentHash": "b29e0948477d792d900f5950a26a6db7ef3a0c189f7569629bfe05e37113b073",
+      "contextNote": "二、100 kV、200 kV 與 500 kV 輸電損耗對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-01c7895f",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-3-ebc854",
+      "sectionTitle": "三、動手驗證：輸電電壓、線路電阻與 $1/V^2$ 損耗曲線",
+      "paragraphIndex": 0,
+      "exactQuote": "下方模擬器以理想純阻性模型 $P_{\\text{loss}} = (P/V)^2 R_{\\text{line}}$（固定輸送功率 $P = 100\\,\\text{MW}$、預設 $V = 200\\,\\text{kV}$、$R_{\\text{line}} = 10.0\\,\\Omega$）繪製損耗比例隨電壓變化曲線：",
+      "charStart": 1946,
+      "charEnd": 2103,
+      "contentHash": "01c7895f7a277eeb85541d9136356d17ed46f3e302970b9ae25fbdf6669e1a42",
+      "contextNote": "三、動手驗證：輸電電壓、線路電阻與 $1/V^2$ 損耗曲線 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-24b11eca",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-3-ebc854",
+      "sectionTitle": "三、動手驗證：輸電電壓、線路電阻與 $1/V^2$ 損耗曲線",
+      "paragraphIndex": 1,
+      "exactQuote": "1. **核對 200 kV 預設**：在預設 $V = 200\\,\\text{kV}$、$R_{\\text{line}} = 10.0\\,\\Omega$ 下，確認電流 `500 A`、線損 `2.50 MW`（`2.50%`）。",
+      "charStart": 2263,
+      "charEnd": 2378,
+      "contentHash": "24b11eca285dda8b8a1f732adcd7282cd6e2970c0c291a98c0c104a74a676867",
+      "contextNote": "三、動手驗證：輸電電壓、線路電阻與 $1/V^2$ 損耗曲線 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-3a299bfa",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-3-ebc854",
+      "sectionTitle": "三、動手驗證：輸電電壓、線路電阻與 $1/V^2$ 損耗曲線",
+      "paragraphIndex": 1,
+      "exactQuote": "2. **對照 100 kV 與 500 kV**：依序點擊「100 kV 區域輸電」確認線損躍升至 `10.00 MW (10.00%)`；再點擊「500 kV 特高壓」確認線損驟降至 `0.40 MW (0.40%)`。",
+      "charStart": 2379,
+      "charEnd": 2491,
+      "contentHash": "3a299bfab054e962790bc5c6153049c397ca2ae0cdd8e4b9af90d23ba094ce93",
+      "contextNote": "三、動手驗證：輸電電壓、線路電阻與 $1/V^2$ 損耗曲線 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-a99f88cf",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-3-ebc854",
+      "sectionTitle": "三、動手驗證：輸電電壓、線路電阻與 $1/V^2$ 損耗曲線",
+      "paragraphIndex": 1,
+      "exactQuote": "3. **驗證電阻線性影響**：調高線路電阻 $R_{\\text{line}}$，確認損耗與電阻呈正比，遠不如提高電壓的平方效果顯著。",
+      "charStart": 2492,
+      "charEnd": 2559,
+      "contentHash": "a99f88cfbdc30a2e8aa84e08f774516d6884b592a5552fb641e2c9913e7c2fef",
+      "contextNote": "三、動手驗證：輸電電壓、線路電阻與 $1/V^2$ 損耗曲線 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-bc25ba5b",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-4-b62ffb",
+      "sectionTitle": "四、理想純阻性模型的適用邊界",
+      "paragraphIndex": 0,
+      "exactQuote": "在真實特高壓電網中，電壓並不能無止境拉高，須權衡三項物理與工程邊界：\n- **電暈放電（Corona Discharge）**：當導線表面電場強度超過空氣絕緣擊穿閾值時，周圍空氣發生局部游離放電，產生額外功率損耗與電磁雜訊，因此特高壓線須採分裂導線（Bundled Conductors）以降低表面電場。",
+      "charStart": 2858,
+      "charEnd": 3010,
+      "contentHash": "bc25ba5b6a6c092b3e0fc2dad38cd45021bb759cecdb9d47c63dc317b2d509ce",
+      "contextNote": "四、理想純阻性模型的適用邊界 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-20aacfdb",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-4-b62ffb",
+      "sectionTitle": "四、理想純阻性模型的適用邊界",
+      "paragraphIndex": 0,
+      "exactQuote": "- **集膚效應（Skin Effect）**：交流電流在導體內傾向集中於表層流動，使有效交流電阻高於直流電阻。",
+      "charStart": 3011,
+      "charEnd": 3067,
+      "contentHash": "20aacfdb8641d62c0a04c7fcffe9d26d51fd5fcb14689bd9ceb5b3870cb129d8",
+      "contextNote": "四、理想純阻性模型的適用邊界 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-2bdd1923",
+      "articleId": "art-joule-high-voltage-transmission",
+      "sectionId": "sec-4-b62ffb",
+      "sectionTitle": "四、理想純阻性模型的適用邊界",
+      "paragraphIndex": 0,
+      "exactQuote": "- **絕緣成本與無功功率**：更高電壓大幅推升鐵塔高度與絕緣子造價，且長距離交流線路之分布電容與電感會引入無功功率（功率因數 $\\cos\\phi < 1$）。",
+      "charStart": 3068,
+      "charEnd": 3148,
+      "contentHash": "2bdd1923174132d7b054d3c13b161c15902ac242726edb4be125afa9b03aa155",
+      "contextNote": "四、理想純阻性模型的適用邊界 · 第 1 段"
     }
   ],
   "art-jwst-cosmos-web-lensing": [
@@ -58595,6 +58875,164 @@
       "charEnd": 13931,
       "contentHash": "8f72ec1445db7e842ab33c7f39c305dcf88edab82dea3f1bae9d95ba7336d061",
       "contextNote": "六、物理邊界與模型極限：從一維球對稱近似到真實三維空化流體 · 第 3 段"
+    }
+  ],
+  "art-single-slit-diffraction": [
+    {
+      "sentenceId": "sent-70c43ce1",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-1-ce110a",
+      "sectionTitle": "一、夫朗和斐單縫繞射公式與第一暗紋條件",
+      "paragraphIndex": 0,
+      "exactQuote": "依據惠更斯－菲涅耳原理，波長為 $\\lambda$ 的單色平面波垂直照射寬度為 $a$ 的理想長直單縫時，縫面上每一微元都可視為同相次波源。",
+      "charStart": 0,
+      "charEnd": 70,
+      "contentHash": "70c43ce18bc952e290856cb001d7fa6572c2c8eb0c9b39c5a18d98f919c265c1",
+      "contextNote": "一、夫朗和斐單縫繞射公式與第一暗紋條件 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-02a819d1",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-1-ce110a",
+      "sectionTitle": "一、夫朗和斐單縫繞射公式與第一暗紋條件",
+      "paragraphIndex": 0,
+      "exactQuote": "在**遠場（夫朗和斐近似，螢幕距離 $D \\gg a^2 / \\lambda$）**下，將所有次波於偏折角 $\\theta$ 處的複振幅積分，可得相對光強分佈（詳見 Born & Wolf, 1999）：",
+      "charStart": 71,
+      "charEnd": 173,
+      "contentHash": "02a819d1656aab0d6f1ce77e69f6205dbb55ee262dc29eda7b61a14b0b3841bf",
+      "contextNote": "一、夫朗和斐單縫繞射公式與第一暗紋條件 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-7a62e7ca",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-1-ce110a",
+      "sectionTitle": "一、夫朗和斐單縫繞射公式與第一暗紋條件",
+      "paragraphIndex": 2,
+      "exactQuote": "請檢驗因次：縫寬 $a$ 與波長 $\\lambda$ 皆具長度因次 $[\\text{m}]$，故相位參數 $\\beta$ 與 $\\sin\\beta/\\beta$ 皆為無因次量。",
+      "charStart": 348,
+      "charEnd": 436,
+      "contentHash": "7a62e7ca0d291a2111a4f7833588af921766fdb8b67851059975cfde6494a52c",
+      "contextNote": "一、夫朗和斐單縫繞射公式與第一暗紋條件 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-a02dfc26",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-1-ce110a",
+      "sectionTitle": "一、夫朗和斐單縫繞射公式與第一暗紋條件",
+      "paragraphIndex": 3,
+      "exactQuote": "當 $\\beta = \\pm m\\pi$（$m = 1, 2, 3, \\dots$）時光強歸零，產生暗紋；其中決定**中央亮紋半角寬度**的第一暗紋位置滿足：",
+      "charStart": 527,
+      "charEnd": 606,
+      "contentHash": "a02dfc262f2d9d90244649069a50683296a306d66db2c031d6033e200a13f45f",
+      "contextNote": "一、夫朗和斐單縫繞射公式與第一暗紋條件 · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-08ef16a1",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-1-ce110a",
+      "sectionTitle": "一、夫朗和斐單縫繞射公式與第一暗紋條件",
+      "paragraphIndex": 5,
+      "exactQuote": "以 $\\lambda = 500\\,\\text{nm}$（$0.50\\,\\mu\\text{m}$）綠光與螢幕距離 $D = 1.00\\,\\text{m}$ 為例，中央亮紋全寬 $W = 2 D \\tan\\theta_1$：\n- **$a = 25\\,\\mu\\text{m}$**：$\\theta_1 \\approx \\mathbf{1.146^\\circ}$，中央亮紋寬 $W = \\mathbf{40.0\\,\\text{mm}}$；\n- **$a = 50\\,\\mu\\text{m}$**：$\\theta_1 \\approx \\mathbf{0.573^\\circ}$，中央亮紋寬 $W = \\mathbf{20.0\\,\\text{mm}}$；\n- **$a = 100\\,\\mu\\text{m}$**：$\\theta_1 \\approx \\mathbf{0.286^\\circ}$，中央亮紋寬 $W = \\mathbf{10.0\\,\\text{mm}}$。",
+      "charStart": 688,
+      "charEnd": 1118,
+      "contentHash": "08ef16a117c8b6747392409299bbcd1efc93e974d587beae96dac1b443e3e896",
+      "contextNote": "一、夫朗和斐單縫繞射公式與第一暗紋條件 · 第 6 段"
+    },
+    {
+      "sentenceId": "sent-15143fef",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-2-034f37",
+      "sectionTitle": "二、從單縫繞射到瑞利解析極限",
+      "paragraphIndex": 0,
+      "exactQuote": "1879 年，瑞利勳爵（Lord Rayleigh）在《Philosophical Magazine》提出實用的**瑞利判據（Rayleigh Criterion）**：當兩個相鄰非相干點光源的繞射圖樣中，一個光源的中央主極大恰好落在另一個光源的第一暗紋上時，即達光學系統的剛好可分辨極限。",
+      "charStart": 1551,
+      "charEnd": 1696,
+      "contentHash": "15143fef4f35043239db640948d7932043e50d923e4b30fc4a172f9613e199b2",
+      "contextNote": "二、從單縫繞射到瑞利解析極限 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-718b1d8c",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-2-034f37",
+      "sectionTitle": "二、從單縫繞射到瑞利解析極限",
+      "paragraphIndex": 0,
+      "exactQuote": "對寬度 $a$ 的一維狹縫而言，該最小分辨角為 $\\theta_{\\min} \\approx \\lambda / a$；而對直徑為 $D$ 的圓形望遠鏡或顯微鏡物鏡孔徑，二維圓孔積分（貝索函數第一零點）會多出幾何係數 $1.22$，即著名的艾里斑判據 $\\theta_{\\min} \\approx 1.22\\,\\lambda / D$。",
+      "charStart": 1697,
+      "charEnd": 1865,
+      "contentHash": "718b1d8cf02723783797a9cbccec1671a6b559ec33f4786244faca745fdaf19f",
+      "contextNote": "二、從單縫繞射到瑞利解析極限 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-12d7f3fc",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-3-67821f",
+      "sectionTitle": "三、動手驗證：狹縫寬度 $a$、波長 $\\lambda$ 與 $\\text{sinc}^2$ 繞射條紋",
+      "paragraphIndex": 0,
+      "exactQuote": "下方模擬器以精確遠場夫朗和斐公式 $I(\\theta)/I_0 = (\\sin\\beta/\\beta)^2$ 繪製螢幕上 $-35\\,\\text{mm}$ 至 $+35\\,\\text{mm}$ 之強度分佈（固定屏距 $D = 1.00\\,\\text{m}$，預設 $\\lambda = 500\\,\\text{nm}$、縫寬 $a = 50\\,\\mu\\text{m}$）：",
+      "charStart": 2181,
+      "charEnd": 2366,
+      "contentHash": "12d7f3fc659eb653fc55159749b5c2c1c22682318a7c7fb9cc5c62c24b2422f4",
+      "contextNote": "三、動手驗證：狹縫寬度 $a$、波長 $\\lambda$ 與 $\\text{sinc}^2$ 繞射條紋 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-76f0b913",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-3-67821f",
+      "sectionTitle": "三、動手驗證：狹縫寬度 $a$、波長 $\\lambda$ 與 $\\text{sinc}^2$ 繞射條紋",
+      "paragraphIndex": 1,
+      "exactQuote": "1. **核對預設基準**：在預設 $a = 50\\,\\mu\\text{m}$、$\\lambda = 500\\,\\text{nm}$ 下，確認第一暗紋角 $\\theta_1 = 0.573^\\circ$、中央亮紋全寬 `20.0 mm`。",
+      "charStart": 2554,
+      "charEnd": 2673,
+      "contentHash": "76f0b9136ec4f8c688c3f54a414c81b94032713fdaa1c0cc8bee288a05413c9d",
+      "contextNote": "三、動手驗證：狹縫寬度 $a$、波長 $\\lambda$ 與 $\\text{sinc}^2$ 繞射條紋 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-7b9c9e4b",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-3-67821f",
+      "sectionTitle": "三、動手驗證：狹縫寬度 $a$、波長 $\\lambda$ 與 $\\text{sinc}^2$ 繞射條紋",
+      "paragraphIndex": 1,
+      "exactQuote": "2. **驗證「越窄越寬」反比律**：點擊「窄縫 (25 μm)」，觀察中央亮紋寬度倍增至 `40.0 mm`（$\\theta_1 = 1.146^\\circ$）；再點擊「寬縫 (100 μm)」，確認寬度收窄至 `10.0 mm`。",
+      "charStart": 2674,
+      "charEnd": 2791,
+      "contentHash": "7b9c9e4bddc7151aaf87bd838453fdc792826309e2cdf5fea56f7e9ce69db261",
+      "contextNote": "三、動手驗證：狹縫寬度 $a$、波長 $\\lambda$ 與 $\\text{sinc}^2$ 繞射條紋 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-14ba28e1",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-3-67821f",
+      "sectionTitle": "三、動手驗證：狹縫寬度 $a$、波長 $\\lambda$ 與 $\\text{sinc}^2$ 繞射條紋",
+      "paragraphIndex": 1,
+      "exactQuote": "3. **調整入射波長**：拖動波長滑桿由藍光（`400 nm`）拉向紅光（`650 nm`），觀察長波長紅光繞射發散角明顯大於短波長藍光。",
+      "charStart": 2792,
+      "charEnd": 2862,
+      "contentHash": "14ba28e1b37fb89b3b9d013790c8037da9a393c4ccd08dd9ef7afadac1911db4",
+      "contextNote": "三、動手驗證：狹縫寬度 $a$、波長 $\\lambda$ 與 $\\text{sinc}^2$ 繞射條紋 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-d86baaa1",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-4-d1cd93",
+      "sectionTitle": "四、遠場純量繞射模型的適用邊界",
+      "paragraphIndex": 0,
+      "exactQuote": "套用夫朗和斐公式時須留意兩項波動光學邊界：\n- **近場菲涅耳繞射**：當螢幕距離不夠遠、菲涅耳數 $F = a^2 / (\\lambda D) \\gtrsim 1$ 時，球面波前曲率不可忽略，繞射圖樣會出現複雜的近場菲涅耳條紋，不再呈單純 $\\text{sinc}^2$ 形態。",
+      "charStart": 3173,
+      "charEnd": 3313,
+      "contentHash": "d86baaa16571dc25f99d514af5535a52f48efa08ffac316109a5137134d6ca00",
+      "contextNote": "四、遠場純量繞射模型的適用邊界 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-ba080310",
+      "articleId": "art-single-slit-diffraction",
+      "sectionId": "sec-4-d1cd93",
+      "sectionTitle": "四、遠場純量繞射模型的適用邊界",
+      "paragraphIndex": 0,
+      "exactQuote": "- **次波長狹縫向量效應**：當縫寬 $a$ 接近甚至小於入射波長 $\\lambda$ 時，純量惠更斯近似失效，必須求解完整麥克斯韋電磁場邊界條件並計入偏振方向影響。",
+      "charStart": 3314,
+      "charEnd": 3398,
+      "contentHash": "ba0803105462d38e44020697141677073e1ed7a603ca3784a7ab35fbbbc09f4f",
+      "contextNote": "四、遠場純量繞射模型的適用邊界 · 第 1 段"
     }
   ],
   "art-sir-epidemic-herd-immunity": [

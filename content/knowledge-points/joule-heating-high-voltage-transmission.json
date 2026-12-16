@@ -1,0 +1,33 @@
+{
+  "articleId": "art-joule-high-voltage-transmission",
+  "slug": "joule-heating-high-voltage-transmission",
+  "title": "長途輸電為何要把電壓拉高到數十萬伏特？焦耳熱損耗與電壓平方律",
+  "knowledgePoints": [
+    {
+      "id": "kp-joule-transmission-1",
+      "label": "焦耳熱與輸電線 I²R 電壓平方律",
+      "suggestedQuestion": "在輸送相同功率的情況下，為什麼把輸電電壓提高兩倍就能把線路熱損耗降為四分之一？",
+      "keywords": [
+        "焦耳熱",
+        "高壓輸電",
+        "電壓平方律",
+        "I²R損耗"
+      ],
+      "plainExplanation": "在固定輸送功率 P 與線路電阻 R 的理想純電阻模型下，電流 I = P/V，故線損功率 P_loss = I²R = P²R/V²。以 100 MW 經 10 Ω 線路為例，100 kV 損耗 10.00 MW（10.00%），200 kV 降至 2.50 MW（2.50%），500 kV 降至 0.40 MW（0.40%）。",
+      "anchorSentenceId": "sent-55d25890"
+    },
+    {
+      "id": "kp-joule-transmission-2",
+      "label": "特高壓輸電的絕緣、電暈與交流權衡",
+      "suggestedQuestion": "既然升壓可以大幅減少熱損耗，為什麼電網不把電壓無限拉高？",
+      "keywords": [
+        "電暈放電",
+        "絕緣間距",
+        "交流電抗",
+        "特高壓輸電"
+      ],
+      "plainExplanation": "電壓越高，空氣擊穿與電暈放電風險、鐵塔絕緣間距及變壓器絕緣成本也急劇上升；真實交流電網還須考量功率因數、線路電抗與超長距離時的 HVDC 經濟性。",
+      "anchorSentenceId": "sent-ed1f05a5"
+    }
+  ]
+}

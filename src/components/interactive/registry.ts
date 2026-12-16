@@ -129,6 +129,9 @@ import { AcousticDopplerSimulator } from '../article/AcousticDopplerSimulator';
 import { MalusPolarizerSimulator } from '../article/MalusPolarizerSimulator';
 import { RcCircuitSimulator } from '../article/RcCircuitSimulator';
 import { PlanetaryTempSimulator } from '../article/PlanetaryTempSimulator';
+import { HighVoltageLossSimulator } from '../article/HighVoltageLossSimulator';
+import { SingleSlitDiffractionSimulator } from '../article/SingleSlitDiffractionSimulator';
+import { FaradayElectrolysisSimulator } from '../article/FaradayElectrolysisSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1590,6 +1593,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['史蒂芬－波茲曼定律', '有效輻射溫度', '邦德反照率', '溫室效應'],
     component: PlanetaryTempSimulator,
+  },
+  HighVoltageLossSimulator: {
+    id: 'HighVoltageLossSimulator',
+    nameZh: '高壓輸電 I²R 線路損耗模擬器',
+    descriptionZh: '於理想純阻性／單位功率因數模型計算 P_loss = (P/V)² R_line，對照 100/200/500 kV 輸電損耗比例（10.00% / 2.50% / 0.40%）。',
+    parameters: [],
+    keyConcepts: ['焦耳加熱', '高壓輸電', '線路損耗', '電暈放電'],
+    component: HighVoltageLossSimulator,
+  },
+  SingleSlitDiffractionSimulator: {
+    id: 'SingleSlitDiffractionSimulator',
+    nameZh: '遠場單縫夫朗和斐繞射模擬器',
+    descriptionZh: '以 I(θ)/I₀ = (sinβ/β)² 繪製遠場繞射條紋，驗證縫寬縮窄至 25 μm 時中央亮紋反倍增至 40.0 mm 之反比規律。',
+    parameters: [],
+    keyConcepts: ['單縫繞射', '夫朗和斐繞射', '瑞利判據', '繞射極限'],
+    component: SingleSlitDiffractionSimulator,
+  },
+  FaradayElectrolysisSimulator: {
+    id: 'FaradayElectrolysisSimulator',
+    nameZh: '法拉第電解定量析出模擬器',
+    descriptionZh: '以 m = ItM/(zF) 與理想 100% 法拉第效率計算銅、銀、鋁在 7,200 C 電量下的理論析出質量（2.371 / 8.049 / 0.671 g）。',
+    parameters: [],
+    keyConcepts: ['法拉第電解定律', '法拉第常數', '電鍍', '化學計量'],
+    component: FaradayElectrolysisSimulator,
   },
 };
 
