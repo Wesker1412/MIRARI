@@ -1,0 +1,33 @@
+{
+  "articleId": "art-stokes-terminal-settling",
+  "slug": "stokes-law-terminal-settling-velocity",
+  "title": "白雲重達數百噸為何不會整團砸下來？史托克斯沉降定律與終端速度 r² 效應",
+  "knowledgePoints": [
+    {
+      "id": "kp-stokes-r2",
+      "label": "史托克斯終端沉降速度與 r² 標度",
+      "suggestedQuestion": "為什麼 10 微米雲滴在空氣中下落得那麼慢，能被微弱上升氣流托住？",
+      "keywords": [
+        "史托克斯定律",
+        "終端速度",
+        "低雷諾數",
+        "雲滴沉降"
+      ],
+      "plainExplanation": "在低雷諾數蠕動流 (Re ≪ 1) 中，v_t = 2(ρ_p - ρ_f)gr²/(9η)。20°C 空氣中 1 μm 水滴僅 0.12 mm/s，10 μm 雲滴相對空氣以 12.03 mm/s (Re = 0.016) 下沉，同量級上升氣流可抵銷其對地垂直下沉速度。",
+      "anchorSentenceId": "sent-428c38f2"
+    },
+    {
+      "id": "kp-stokes-limits",
+      "label": "雷諾數 Re < 0.1 邊界與坎寧安滑移修正",
+      "suggestedQuestion": "史托克斯公式在雨滴太大或微粒太小時分別會發生什麼偏離？",
+      "keywords": [
+        "雷諾數",
+        "密立根油滴實驗",
+        "坎寧安滑移",
+        "慣性阻力"
+      ],
+      "plainExplanation": "當水滴達 30 μm 以上 (Re ≥ 0.1) 時須計入慣性阻力修正（108.23 mm/s 僅為史托克斯模型估計），但 50–100 μm 仍可視為近球形，毫米級大雨滴才明顯變形；次微米粒子則須加入坎寧安氣體滑移修正。",
+      "anchorSentenceId": "sent-83462f81"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+---
+id: "art-de-broglie-electron-microscopy"
+slug: "de-broglie-matter-waves-electron-microscopy"
+version: 1
+publishedDate: "2026-12-16"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "quantum_wave_duality"
+format: "depth"
+formatBadgeText: "量子物理與電子顯微術"
+title: "電子顯微鏡為何能看清單顆原子？德布羅意物質波與相對論波長修正"
+subtitle: "從 Davisson & Germer（1927）鎳晶體電子繞射實驗與 Williams & Carter（2009）透射電鏡物理出發，精算 54 V 至 200 kV 之電子波長"
+summary: "可見光顯微鏡受繞射極限約束，波長約 400–700 nm 的光波根本無法分辨僅 0.2 nm 大小的原子；要突破這道牆，物理學家改用加速電子束——因為依據 Louis de Broglie 的物質波假說，任何具動量 p 的粒子都伴隨波長 λ = h/p。本文結合 C. Davisson & L. H. Germer（1927）《Physical Review》鎳單晶電子繞射奠基論文與 D. B. Williams & C. B. Carter（2009）《Transmission Electron Microscopy》，精算 54 V（Davisson–Germer 實驗：166.90 pm ≈ 1.67 Å）、10 kV 掃描電鏡（非相對論 12.26 pm vs 相對論 12.20 pm）與 200 kV 透射電鏡（非相對論 2.74 pm vs 相對論 2.51 pm，相差達 9%），並釐清磁透鏡球差、色差與輻射損傷才是實際電鏡解析度的主要瓶頸。"
+topicIds:
+  - "topic-quantum-matter"
+  - "topic-optics-photonics"
+tags:
+  - "德布羅意波長"
+  - "物質波"
+  - "電子顯微鏡"
+  - "戴維森革末實驗"
+  - "相對論修正"
+  - "量子力學"
+difficultyLevel: "intermediate"
+interactiveComponent: "DeBroglieWaveSimulator"
+interactiveType: "de_broglie_matter_wave"
+estimatedReadTimeMinutes: 13
+leadParagraph: "光學顯微鏡無論把鏡片磨得多完美，都永遠看不清直徑只有 0.2 奈米的原子——因為可見光波長比原子大了整整兩千倍，就像想用粗籃球去摸出盲文點字一樣不可能。然而把電子放進 200 千伏特的高壓電場裡加速，它的量子物質波波長竟然會縮短到僅 2.51 皮米（比原子還小將近一百倍）！"
+quoteLead: "加速電壓越高、電子動量越大，德布羅意波長 λ = h/p 就越短；但在數百千伏特的透射電子顯微鏡裡，電子速度已接近光速的七成，必須計入狹義相對論修正。"
+authors:
+  - name: "MIRARI 量子物理與電子顯微術組"
+    role: "科學撰稿"
+references:
+  - id: "ref-davisson-germer-1927"
+    citation: "Davisson, C., & Germer, L. H. (1927). \"Diffraction of Electrons by a Crystal of Nickel.\" Physical Review, 30(6), 705–740."
+    doi: "10.1103/PhysRev.30.705"
+  - id: "ref-williams-carter-2009"
+    citation: "Williams, D. B., & Carter, C. B. (2009). Transmission Electron Microscopy: A Textbook for Materials Science (2nd ed.). Springer."
+    doi: "10.1007/978-0-387-76501-3"
+---
+
+## 一、德布羅意物質波與相對論電子波長公式
+
+1924 年，Louis de Broglie 提出大膽假說：不只光子兼具波動與粒子性，所有具動量 $p$ 的物質粒子皆對應波長 $\lambda = h / p$。1927 年，Clinton Davisson 與 Lester H. Germer 在《Physical Review》發表經典實驗，將經 **$54\,\text{V}$** 加速的低能電子束射向鎳單晶表面，在特定散射角觀測到清晰的布拉格繞射峰，直接證實電子的波動性！
+
+若電子由靜止經加速電壓 $V$ 加速獲得動能 $eV$，在低壓非相對論極限（$eV \ll m_e c^2 \approx 511\,\text{keV}$）下，動量 $p = \sqrt{2 m_e e V}$，得非相對論波長：
+
+$$\lambda_{\text{非相對論}} = \frac{h}{\sqrt{2 m_e e V}}$$
+
+但在現代透射電子顯微鏡（TEM，常見 $100\text{–}300\,\text{kV}$）中，電子動能已達靜止能量的數十百分比，須採用完整的狹義相對論能量－動量關係 $p = \sqrt{2 m_e e V \left(1 + \frac{eV}{2 m_e c^2}\right)}$（詳見 Williams & Carter, 2009）：
+
+$$\lambda_{\text{相對論}} = \frac{h}{\sqrt{2 m_e e V \left(1 + \frac{eV}{2 m_e c^2}\right)}}$$
+
+請檢驗因次：分母根號內 $m_e e V$ 單位為 $\text{kg}\cdot\text{J} = \text{kg}^2\cdot\text{m}^2/\text{s}^2$，開根號得動量 $[\text{kg}\cdot\text{m/s}]$；普朗克常數 $h$（$\text{kg}\cdot\text{m}^2/\text{s}$）除以動量精確得長度因次 $[\text{m}]$。
+
+## 二、從 54 V 繞射實驗到 200 kV 透射電鏡
+
+以 CODATA 精確常數對照三個關鍵加速電壓：
+- **$V = 54\,\text{V}$（Davisson–Germer 1927 實驗）**：非相對論 $\mathbf{166.90\,\text{pm}}$ vs 相對論 $\mathbf{166.89\,\text{pm}}$（$1.67\,\text{Å}$，與鎳晶體原子間距同量級，幾乎無相對論差異）；
+- **$V = 10\,\text{kV}$（常見掃描電鏡 SEM）**：非相對論 $\mathbf{12.26\,\text{pm}}$ vs 相對論 $\mathbf{12.20\,\text{pm}}$（僅差 $0.5\%$）；
+- **$V = 200\,\text{kV}$（現代透射電鏡 TEM）**：非相對論 $\mathbf{2.74\,\text{pm}}$ vs 相對論 $\mathbf{2.51\,\text{pm}}$（相差約 $9\%$，若不作相對論修正，晶體繞射指標化將嚴重失準！）。
+
+## 三、動手驗證：加速電壓與相對論波長偏差曲線
+
+下方模擬器以精確 CODATA 常數同步計算並繪製非相對論與相對論德布羅意電子波長（預設 $200\,\text{kV}$ 透射電鏡）：
+
+1. **核對 200 kV TEM 預設**：在預設 $V = 200\,\text{kV}$ 下，確認相對論波長為 `2.51 pm`、非相對論為 `2.74 pm`，清晰看出高壓下的相對論收縮。
+2. **切換 10 kV SEM**：點擊「10 kV 掃描電鏡」，確認相對論波長 `12.20 pm` 與非相對論 `12.26 pm` 高度接近。
+3. **驗證 Davisson–Germer 實驗**：點擊「54 V 戴維森－革末實驗」，確認波長為 `166.89 pm`（約 `1.67 Å`），正好落在金屬晶格繞射視窗內。
+
+<InteractiveExperiment id="DeBroglieWaveSimulator" />
+
+## 四、電子顯微鏡真實解析度的物理邊界
+
+雖然 $200\,\text{kV}$ 電子的德布羅意波長僅 $2.51\,\text{pm}$，但真實電鏡並無法直接達到 $2.5\,\text{pm}$ 的空間解析度（實際高階像差校正 TEM 約在 $50\text{–}100\,\text{pm}$ 量級），原因在於：
+- **磁透鏡像差（球差 $C_s$ 與色差 $C_c$）**：電子束依靠電磁透鏡聚焦，但磁透鏡的球面像差遠比光學玻璃透鏡嚴重，必須大幅縮小孔徑角並仰賴多極球差校正器。
+- **電子束輻射損傷（Knock-on & Radiolysis）**：高能電子會撞飛輕原子或打斷生物分子化學鍵，因此冷凍電鏡（Cryo-EM）必須嚴格限制電子劑量，解析度受訊噪比而非單純波長限制。
