@@ -50,10 +50,10 @@ export const FickDiffusionSimulator: React.FC = () => {
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
         <div>
           <h4 className="text-base font-semibold text-white">
-            菲克擴散特徵時間 t = L² / (2D) 雙對數模擬器（1D 自由擴散）
+            菲克擴散一維理想 RMS 特徵時間 t = L² / (2D) 雙對數模擬器
           </h4>
           <p className="text-xs text-slate-400">
-            預設水中典型小分子 D = 1,000 μm²/s (1.0×10⁻⁹ m²/s) · 雙對數圖斜率恆為 2
+            預設 D = 1,000 μm²/s · 輸出為 1D 理想均方根特徵時間（非養分到達／均勻實測時間）
           </p>
         </div>
         <div className="flex flex-wrap gap-2">

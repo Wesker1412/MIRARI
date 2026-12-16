@@ -88,7 +88,8 @@
     "interactiveRole": "KeplerThirdLawSimulator 繪製 P ∝ a^(3/2) 曲線，讓讀者切換地球／火星／木星／熱木星並調整母恆星質量"
   },
   "issuesIdentifiedAndCorrected": [
-    "預先以 Node 精算地球 (1.000 yr)、火星 (1.881 yr / 687.2 d)、木星 (11.868 yr) 與 0.052 AU 模型 (4.3 d)，並明示與 51 Pegasi (1.11 M☉, 4.23 d) 之質量差異"
+    "預先以 Node 精算地球 (1.000 yr)、火星 (1.881 yr / 687.2 d)、木星 (11.868 yr) 與 0.052 AU 模型 (4.3 d)，並明示與 51 Pegasi (1.11 M☉, 4.23 d) 之質量差異",
+    "AU/Julian yr/M☉ 比例常數改寫為約 1（非恰 1），並將 v ∝ a^(-1/2) 限定於圓軌道"
   ],
   "unconfirmedLimits": [
     "未納入伴星質量 m、多體引力攝動與廣義相對論進動"

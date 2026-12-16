@@ -141,7 +141,7 @@ export const DampedOscillatorSimulator: React.FC = () => {
 
       <div className="mt-4 grid grid-cols-3 gap-2 text-center">
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">
-          <div className="text-[11px] text-slate-400">品質因子 Q = 1/(2ζ)</div>
+          <div className="text-[11px] text-slate-400">模型參數 Q = 1/(2ζ)</div>
           <div className="font-mono text-sm font-semibold text-amber-300">{qFactor.toFixed(2)}</div>
         </div>
         <div className="rounded-lg border border-slate-800 bg-slate-900/70 p-2">

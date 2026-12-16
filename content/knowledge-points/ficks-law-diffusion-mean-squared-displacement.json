@@ -13,7 +13,7 @@
         "布朗運動",
         "距離平方律"
       ],
-      "plainExplanation": "1D 純擴散滿足 ⟨x²⟩ = 2Dt，特徵擴散時間 t = L²/(2D)。對水中典型小分子 D = 1,000 μm²/s，1 μm 僅需 0.50 ms、10 μm 需 50.0 ms，但 1 mm 要 500 s、1 cm 暴增至 50,000 s (13.89 hr)。",
+      "plainExplanation": "1D 純擴散滿足 ⟨x²⟩ = 2Dt，t = L²/(2D) 為一維理想均方根 (RMS) 特徵時間（非養分到達或均勻實測時間）。對 D = 1,000 μm²/s，1 μm 為 0.50 ms、10 μm 為 50.0 ms，1 mm 為 500 s、1 cm 達 50,000 s (13.89 hr)。",
       "anchorSentenceId": "sent-334f80e8"
     },
     {

@@ -89,7 +89,8 @@
     "interactiveRole": "FickDiffusionSimulator 在雙對數座標繪製 t = L²/(2D) 直線，讓讀者切換 1 μm 至 1 cm 親眼驗證距離平方律"
   },
   "issuesIdentifiedAndCorrected": [
-    "預先以 Node 精算 1/10/1000/10000 μm (0.50 ms / 50.0 ms / 500 s / 50,000 s) 並以雙對數縱軸避免跨十個數量級截平"
+    "預先以 Node 精算 1/10/1000/10000 μm (0.50 ms / 50.0 ms / 500 s / 50,000 s) 並以雙對數縱軸避免跨十個數量級截平",
+    "將 0.50 ms 與 t = L²/(2D) 全部明確標為一維理想 RMS 特徵時間（非養分到達／均勻實測時間）"
   ],
   "unconfirmedLimits": [
     "未納入 3D 幾何係數 6Dt、細胞擁擠次擴散指數與流體對流場"
