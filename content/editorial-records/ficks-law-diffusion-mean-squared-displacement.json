@@ -1,0 +1,98 @@
+{
+  "articleId": "art-ficks-law-diffusion-msd",
+  "slug": "ficks-law-diffusion-mean-squared-displacement",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-14T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-einstein-1905-brownian",
+        "citation": "Einstein, A. (1905). \"Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen.\" Annalen der Physik, 322(8), 549–560.",
+        "doi": "10.1002/andp.19053220806",
+        "peerReviewStatus": "已完成同行評審 (Annalen der Physik 1905 年布朗運動奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Albert Einstein",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Annalen der Physik Vol. 322, No. 8, pp. 549–560 (1905), DOI: 10.1002/andp.19053220806：確認一維均方位移 ⟨x²⟩ = 2Dt 與擴散方程。"
+        },
+        "verifiedClaims": [
+          "一維純擴散滿足 ⟨x²⟩ = 2Dt，特徵擴散時間 t = L²/(2D)",
+          "對 D = 1,000 μm²/s：1 μm 需 0.50 ms，10 μm 需 50.0 ms，1 mm 需 500 s (8.33 min)，1 cm 需 50,000 s (13.89 hr)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "菲克擴散定律與愛因斯坦均方位移公式"
+          ],
+          "empiricalFindings": [
+            "多細胞生物演化循環系統以克服公分尺度擴散瓶頸"
+          ],
+          "hypothesesAndModels": [
+            "理想自由擴散模型不含宏觀流體對流、細胞質次擴散與分子馬達主動運輸"
+          ]
+        }
+      },
+      {
+        "id": "ref-berg-1993",
+        "citation": "Berg, H. C. (1993). Random Walks in Biology (Expanded ed.). Princeton University Press.",
+        "doi": "10.1515/9781400820023",
+        "peerReviewStatus": "已完成同行評審 (Princeton University Press 生物隨機漫步權威專著)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Howard C. Berg (Harvard University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Princeton University Press (1993), DOI: 10.1515/9781400820023：確認水中典型小分子擴散係數量級 ~10⁻⁹ m²/s 與細菌／多細胞尺度對照。"
+        },
+        "verifiedClaims": [
+          "細菌尺度靠擴散在毫秒內完成物質交換，但公分尺度須靠對流輸運"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "佩克萊數 Pe = vL/D 界定對流與擴散主導區間"
+          ],
+          "empiricalFindings": [
+            "細胞質擁擠環境下大分子常呈現次擴散行為"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採 1D 自由擴散公式 t = L²/(2D) 於雙對數座標繪製"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\langle x^2 \\rangle = 2 D t",
+        "unitConsistency": "D [m²/s] × t [s] = [m²]，與均方位移因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 t = L²/(2D) 計算 1D 自由擴散特徵時間",
+      "numericalMethod": "精確解析計算，於 D = 1,000 μm²/s 輸出 1/10/1000/10000 μm 對應 0.50 ms / 50.0 ms / 500 s / 50,000 s",
+      "modelAssumptionsAndLimits": "1D 靜止均勻介質自由擴散，未納入對流、次擴散與主動運輸"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "為何細菌不需心臟 -> 菲克方程與 ⟨x²⟩ = 2Dt -> 微米到公分四個尺度精算 -> 血管對流與微血管距離 -> 互動雙對數模擬器 -> 佩克萊數與次擴散邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "均方位移（Mean-Squared Displacement, MSD）",
+        "intuitiveExplanation": "隨機漫步粒子距離起點平方的平均值：純擴散中它與時間成正比，代表移動距離只隨時間平方根成長"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何擴散在微米級細菌體內不到一毫秒就完成，放大到一公分卻要耗費近十四小時？",
+    "interactiveRole": "FickDiffusionSimulator 在雙對數座標繪製 t = L²/(2D) 直線，讓讀者切換 1 μm 至 1 cm 親眼驗證距離平方律"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 1/10/1000/10000 μm (0.50 ms / 50.0 ms / 500 s / 50,000 s) 並以雙對數縱軸避免跨十個數量級截平",
+    "將 0.50 ms 與 t = L²/(2D) 全部明確標為一維理想 RMS 特徵時間（非養分到達／均勻實測時間）"
+  ],
+  "unconfirmedLimits": [
+    "未納入 3D 幾何係數 6Dt、細胞擁擠次擴散指數與流體對流場"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "articleId": "art-damped-harmonic-oscillator",
+  "slug": "damped-harmonic-oscillator-quality-factor",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-14T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-pain-2005",
+        "citation": "Pain, H. J. (2005). The Physics of Vibrations and Waves (6th ed.). John Wiley & Sons.",
+        "doi": "10.1002/0470016957",
+        "peerReviewStatus": "已完成同行評審 (Wiley 振動與波動物理經典權威教材)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "H. J. Pain (Imperial College London)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Wiley (2005), DOI: 10.1002/0470016957：確認線性阻尼振盪方程、欠阻尼／臨界阻尼／過阻尼解析解與品質因子 Q = 1/(2ζ)。"
+        },
+        "verifiedClaims": [
+          "對 f₀ = 1.00 Hz、靜止釋放：ζ = 0.10 得 Q = 5.00, f_d = 0.995 Hz；ζ = 0.50 得 Q = 1.00, f_d = 0.866 Hz；ζ = 1.00 得 Q = 0.50（臨界阻尼）；ζ = 2.00 得 Q = 0.25（過阻尼）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "線性黏性阻尼三種流態與臨界阻尼 ζ = 1 之無過衝最快收斂條件（於初速為零時）"
+          ],
+          "empiricalFindings": [
+            "避震器與指針儀表追求接近臨界阻尼以兼顧穩定與響應速度"
+          ],
+          "hypothesesAndModels": [
+            "線性黏性阻尼忽略液壓閥非線性不對稱阻尼與庫侖乾摩擦"
+          ]
+        }
+      },
+      {
+        "id": "ref-aspelmeyer-2014",
+        "citation": "Aspelmeyer, M., Kippenberg, T. J., & Marquardt, F. (2014). \"Cavity optomechanics.\" Reviews of Modern Physics, 86(4), 1391–1452.",
+        "doi": "10.1103/RevModPhys.86.1391",
+        "peerReviewStatus": "已完成同行評審 (Reviews of Modern Physics 權威綜述論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Markus Aspelmeyer (University of Vienna)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Rev. Mod. Phys. Vol. 86, No. 4, pp. 1391–1452 (2014), DOI: 10.1103/RevModPhys.86.1391：確認高 Q 機械共振子之品質因子定義與低耗散應用。"
+        },
+        "verifiedClaims": [
+          "光力學微機械共振腔透過極低阻尼實現 Q ~ 10⁵–10⁸ 以延長相干振動壽命"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "品質因子 Q 衡量儲能與耗散比值"
+          ],
+          "empiricalFindings": [
+            "現代微納米機械共振腔可達極高 Q 值"
+          ],
+          "hypothesesAndModels": [
+            "模擬器限定 f₀ = 1.00 Hz、x(0) = 1, v(0) = 0 之線性自由阻尼響應"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\ddot{x} + 2\\zeta\\omega_0\\dot{x} + \\omega_0^2 x = 0",
+        "unitConsistency": "三項皆具加速度因次 [m/s²]，ζ 與 Q 為無因次量",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以欠阻尼、臨界阻尼與過阻尼精確解析解繪製 x(t) 曲線並疊加 ζ = 1 臨界參考線",
+      "numericalMethod": "精確解析計算，於 ζ = 0.10/0.50/1.00/2.00 輸出 Q = 5.00/1.00/0.50/0.25 與對應 f_d",
+      "modelAssumptionsAndLimits": "線性黏性阻尼且初速為零；非零初速下 ζ = 1 仍可能單次過衝，且不含庫侖乾摩擦"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "自動關門器太鬆與太緊的對比 -> 線性阻尼方程與三種流態 -> Q 值與阻尼頻率精算 -> 避震器 vs 高 Q 共振腔 -> 互動模擬器驗證 -> 非線性阻尼與非零初速邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "臨界阻尼（Critical Damping, ζ = 1）",
+        "intuitiveExplanation": "由靜止釋放時，剛好不發生來回反彈過衝、又能最快回到平衡點的黃金阻尼門檻"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何阻尼過強反而讓系統回正變慢，而 ζ = 1（Q = 0.5）是靜止釋放無過衝的最快收斂點？",
+    "interactiveRole": "DampedOscillatorSimulator 同步疊加當前 ζ 與臨界阻尼參考虛線，讓讀者切換 0.10/0.50/1.00/2.00 直觀對照振盪與拖尾"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 ζ = 0.10/0.50/1.00/2.00 之 Q 與 f_d，並明確限定臨界阻尼無過衝條件需初速為零",
+    "釐清 Q = 1/(2ζ) 可作為一般二階模型參數，能量／振盪比值解釋僅限低阻尼欠阻尼適用情形，臨界與過阻尼不振盪"
+  ],
+  "unconfirmedLimits": [
+    "未納入外力受迫共振掃頻、非線性液壓阻尼與庫侖乾摩擦"
+  ]
+}

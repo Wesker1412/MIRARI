@@ -1,0 +1,97 @@
+{
+  "articleId": "art-keplers-third-law-period",
+  "slug": "keplers-third-law-orbital-period",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-14T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-murray-dermott-1999",
+        "citation": "Murray, C. D., & Dermott, S. F. (1999). Solar System Dynamics. Cambridge University Press.",
+        "doi": "10.1017/CBO9781139174817",
+        "peerReviewStatus": "已完成同行評審 (Cambridge University Press 天體力學權威專著)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Carl D. Murray (Queen Mary University of London)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (1999), DOI: 10.1017/CBO9781139174817：確認牛頓二體克卜勒第三定律 P² = 4π²a³/[G(M+m)]。"
+        },
+        "verifiedClaims": [
+          "在 M = 1.0 M☉ 且 M ≫ m 近似下，地球 (1.000 AU) 1.000 yr、火星 (1.524 AU) 1.881 yr (687.2 d)、木星 (5.203 AU) 11.868 yr、0.052 AU 熱木星模型 4.3 d"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "牛頓二體克卜勒第三定律與 a^(3/2) 週期標度"
+          ],
+          "empiricalFindings": [
+            "太陽系各大行星與系外行星軌道週期觀測"
+          ],
+          "hypothesesAndModels": [
+            "忽略伴星質量 m、多體攝動、中心天體扁率 J₂ 與廣義相對論修正"
+          ]
+        }
+      },
+      {
+        "id": "ref-mayor-queloz-1995",
+        "citation": "Mayor, M., & Queloz, D. (1995). \"A Jupiter-mass companion to a solar-type star.\" Nature, 378(6555), 355–359.",
+        "doi": "10.1038/378355a0",
+        "peerReviewStatus": "已完成同行評審 (Nature 1995 年諾貝爾物理學獎奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Michel Mayor (Geneva Observatory)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Nature Vol. 378, pp. 355–359 (1995), DOI: 10.1038/378355a0：確認首顆類太陽恆星系外行星 51 Pegasi b（週期 4.23 天，約 0.052 AU）發現。"
+        },
+        "verifiedClaims": [
+          "51 Pegasi b 環繞約 1.11 M☉ 母恆星，實測週期 4.23 天對應約 0.052 AU 極近軌道"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "徑向速度法與短週期熱木星軌道特性"
+          ],
+          "empiricalFindings": [
+            "51 Pegasi b 4.23 天公轉週期實測"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 M = 1.0 M☉、a = 0.052 AU 作為教學算例（4.3 d），與 51 Pegasi 實際 1.11 M☉ 略有差異"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "P^2 = \\frac{4\\pi^2}{G (M + m)}\\, a^3",
+        "unitConsistency": "a³ [m³] / (G(M+m) [m³/s²]) = [s²]，與 P² 因次一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 P_yr = √(a_AU³ / (M/M☉)) 計算公轉週期（年／天）",
+      "numericalMethod": "精確解析計算，於 M = 1.0 M☉ 輸出 1.000/1.881/11.868 yr 與 4.3 d，縱軸動態縮放避免截平",
+      "modelAssumptionsAndLimits": "M ≫ m 理想牛頓二體近似，不含雙星總質量 M+m、多體攝動與廣義相對論效應"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "木星十二年 vs 熱木星四天 -> 牛頓二體推導克卜勒第三定律 -> 太陽系與 51 Pegasi b 精算 -> 互動模擬器驗證 -> 雙星總質量與相對論邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "天文單位（AU）",
+        "intuitiveExplanation": "地球到太陽的平均距離（約 1.496 億公里），用於衡量行星軌道尺度的標準長度單位"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何軌道半長軸增加五倍時，公轉週期會拉長近十二倍，而貼近恆星的熱木星卻只需四天公轉一圈？",
+    "interactiveRole": "KeplerThirdLawSimulator 繪製 P ∝ a^(3/2) 曲線，讓讀者切換地球／火星／木星／熱木星並調整母恆星質量"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算地球 (1.000 yr)、火星 (1.881 yr / 687.2 d)、木星 (11.868 yr) 與 0.052 AU 模型 (4.3 d)，並明示與 51 Pegasi (1.11 M☉, 4.23 d) 之質量差異",
+    "AU/Julian yr/M☉ 比例常數改寫為約 1（非恰 1），並將 v ∝ a^(-1/2) 限定於圓軌道"
+  ],
+  "unconfirmedLimits": [
+    "未納入伴星質量 m、多體引力攝動與廣義相對論進動"
+  ]
+}
