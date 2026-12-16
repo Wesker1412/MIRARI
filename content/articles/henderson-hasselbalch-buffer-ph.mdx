@@ -1,0 +1,79 @@
+---
+id: "art-henderson-hasselbalch-buffer"
+slug: "henderson-hasselbalch-buffer-ph"
+version: 1
+publishedDate: "2026-12-16"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "chemical_equilibrium_buffering"
+format: "depth"
+formatBadgeText: "物理化學與生理緩衝"
+title: "為何滴進一滴強酸會讓純水 pH 暴跌，血液卻穩如泰山？亨德森－哈塞爾巴爾赫方程"
+subtitle: "從 Lawrence J. Henderson（1908）與 Po & Senozan（2001）回顧出發，精算 pH = pK_a + log₁₀([A⁻]/[HA]) 與緩衝容量極限"
+summary: "往一公升純水裡滴入微量的鹽酸，pH 值會瞬間從 7 掉到 3 以下；但人體動脈血每天承接大量代謝產生的酸性物質，pH 卻能穩定鎖在 7.40 附近。這項抗酸鹼震盪能力的核心定量關係，是 1908 年 Lawrence J. Henderson 奠基、後經 Karl Hasselbalch 改寫為對數形式的亨德森－哈塞爾巴爾赫方程：pH = pK_a + log₁₀([A⁻]/[HA])。本文結合 Henderson（1908）原典與 Henry N. Po & N. M. Senozan（2001）《Journal of Chemical Education》對該方程適用限制的系統回顧，精算醋酸緩衝液（pK_a = 4.76；比值 0.1/1.0/10.0 對應 pH 3.76/4.76/5.76）與人體碳酸氫鹽開放緩衝系統（37°C 表觀 pK_a' = 6.10，比值 20.0 對應 pH 7.40），並釐清活度係數、水自解離與肺部開放排氣調控的適用邊界。"
+topicIds:
+  - "topic-thermodynamics-statmech"
+  - "topic-nonlinear-chaos"
+tags:
+  - "亨德森哈塞爾巴爾赫方程"
+  - "緩衝溶液"
+  - "pH值"
+  - "酸鹼平衡"
+  - "血液緩衝"
+  - "物理化學"
+difficultyLevel: "intermediate"
+interactiveComponent: "HendersonHasselbalchSimulator"
+interactiveType: "henderson_hasselbalch_buffer"
+estimatedReadTimeMinutes: 12
+leadParagraph: "往一杯純水裡滴進一滴稀鹽酸，pH 計數字立刻劇烈下墜；但如果把同樣一滴酸滴進等量的醋酸／醋酸鈉緩衝液或人體血漿裡，pH 幾乎紋風不動！弱酸與共軛鹼並存的溶液，究竟靠什麼數學結構把外來氫離子「吞掉」而穩住酸鹼度？"
+quoteLead: "緩衝溶液的秘密在於對數壓縮：只要共軛鹼與弱酸濃度維持在相近量級，外加少量強酸強鹼只會微調兩者比值 [A⁻]/[HA]，取 log₁₀ 後對 pH 的擾動便被大幅壓抑。"
+authors:
+  - name: "MIRARI 物理化學與生理緩衝組"
+    role: "科學撰稿"
+references:
+  - id: "ref-henderson-1908"
+    citation: "Henderson, L. J. (1908). \"Concerning the relationship between the strength of acids and their capacity to preserve neutrality.\" American Journal of Physiology, 21(2), 173–179."
+    doi: "10.1152/ajplegacy.1908.21.2.173"
+  - id: "ref-po-senozan-2001"
+    citation: "Po, H. N., & Senozan, N. M. (2001). \"The Henderson–Hasselbalch Equation: Its History and Limitations.\" Journal of Chemical Education, 78(11), 1499–1503."
+    doi: "10.1021/ed078p1499"
+---
+
+## 一、從酸解離平衡推導亨德森－哈塞爾巴爾赫方程
+
+考慮弱酸 $\text{HA}$ 在水溶液中的解離平衡 $\text{HA} \rightleftharpoons \text{H}^+ + \text{A}^-$。在稀薄理想溶液近似（活度係數 $\gamma \approx 1$）下，酸解離常數寫為 $K_a = \frac{[\text{H}^+][\text{A}^-]}{[\text{HA}]}$（詳見 Henderson, 1908；Po & Senozan, 2001）。兩側取以 $10$ 為底的負對數（定義 $\text{pH} = -\log_{10}[\text{H}^+]$ 與 $\text{p}K_a = -\log_{10} K_a$），即得**亨德森－哈塞爾巴爾赫方程（Henderson–Hasselbalch Equation）**：
+
+$$\text{pH} = \text{p}K_a + \log_{10}\!\left(\frac{[\text{A}^-]}{[\text{HA}]}\right)$$
+
+請檢驗因次：分子 $[\text{A}^-]$ 與分母 $[\text{HA}]$ 同為莫耳濃度 $[\text{mol/L}]$，比值無因次，對數與 $\text{p}K_a$、$\text{pH}$ 皆為無因次純數。
+
+以 $25^\circ\text{C}$ 經典醋酸／醋酸鹽緩衝液（$\text{p}K_a = 4.76$）為例：
+- **$[\text{A}^-]/[\text{HA}] = 1.0$**：$\text{pH} = \mathbf{4.76}$（恰好等於 $\text{p}K_a$，此處緩衝容量最大）；
+- **$[\text{A}^-]/[\text{HA}] = 10.0$**：$\text{pH} = 4.76 + 1 = \mathbf{5.76}$；
+- **$[\text{A}^-]/[\text{HA}] = 0.1$**：$\text{pH} = 4.76 - 1 = \mathbf{3.76}$。
+
+因此，一般封閉緩衝液的有效緩衝區間通常落在 $\text{p}K_a \pm 1$（比值 $0.1$ 至 $10$ 之間）。
+
+## 二、人體血液的開放緩衝奇蹟：$\text{p}K_a' = 6.10$ 如何穩住 $\text{pH} = 7.40$？
+
+人體動脈血最重要的緩衝對是碳酸氫根／溶解二氧化碳系統（$37^\circ\text{C}$ 表觀 $\text{p}K_a' = 6.10$）。在正常生理狀態下，$[\text{HCO}_3^-] / [\text{CO}_2(\text{aq})] \approx 20.0$，代入方程得：
+
+$$\text{pH} = 6.10 + \log_{10}(20.0) \approx \mathbf{7.40}$$
+
+按封閉燒杯邏輯，$\text{pH} = 7.40$ 已偏離 $\text{p}K_a' = 6.10$ 超過 $1$ 個單位，照理說抗酸能力應該變弱；但人體血液是**開放系統**——當外來酸將 $\text{HCO}_3^-$ 轉為 $\text{CO}_2$ 時，肺部呼吸會迅速將多餘 $\text{CO}_2$ 排出體外，腎臟則持續調控 $\text{HCO}_3^-$ 回收，使這套系統具備遠超封閉燒杯的生理穩態能力。
+
+## 三、動手驗證：調整 $\text{p}K_a$ 與共軛鹼／弱酸比值
+
+下方模擬器以精確理想亨德森－哈塞爾巴爾赫公式 $\text{pH} = \text{p}K_a + \log_{10}([\text{A}^-]/[\text{HA}])$ 繪製滴定 S 形曲線（預設醋酸緩衝液 $\text{p}K_a = 4.76$、比值 $1.00$）：
+
+1. **核對最大緩衝點**：在預設醋酸 $\text{p}K_a = 4.76$、比值 `1.00` 下，確認 $\text{pH} = 4.76$，位於曲線斜率最平緩的緩衝中心。
+2. **驗證十倍與十分之一比值**：依序點擊「醋酸 10:1 (pH 5.76)」與「醋酸 1:10 (pH 3.76)」，確認比值每變動十倍，pH 精準移動 $\pm 1.00$ 單位。
+3. **切換生理碳酸氫鹽系統**：點擊「血液緩衝 (pK_a′=6.10, 20:1)」，確認精準給出 $\text{pH} = 7.40$。
+
+<InteractiveExperiment id="HendersonHasselbalchSimulator" />
+
+## 四、理想方程的適用邊界
+
+正如 Po & Senozan（2001）在《Journal of Chemical Education》所詳述，套用亨德森－哈塞爾巴爾赫方程須留意兩項常見失效邊界：
+- **活度係數與高離子強度**：高濃度電解質溶液中離子間靜電交互作用顯著，須以活度 $a = \gamma c$ 取代濃度 $c$（德拜－休克爾修正），否則實測 pH 會偏離公式值。
+- **極稀溶液與水自解離**：當總緩衝濃度極低（$< 10^{-5}\,\text{M}$）或弱酸本身過強（$\text{p}K_a < 2$）時，水的自解離與弱酸自身解離量不可忽略，直接代入初始配製比值會產生顯著誤差。

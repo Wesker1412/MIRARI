@@ -1,0 +1,77 @@
+---
+id: "art-stokes-terminal-settling"
+slug: "stokes-law-terminal-settling-velocity"
+version: 1
+publishedDate: "2026-12-16"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "viscous_drag_sedimentation"
+format: "depth"
+formatBadgeText: "流體力學與大氣微物理"
+title: "白雲重達數百噸為何不會整團砸下來？史托克斯沉降定律與終端速度 r² 效應"
+subtitle: "從 Happel & Brenner（1983）低雷諾數流體力學與 Millikan（1913）油滴實驗出發，精算雲滴 v_t = 2(ρ_p−ρ_f)gr²/(9η)"
+summary: "天上一朵看起來輕飄飄的積雲，裡頭懸浮的液態小水滴總重往往高達數百噸；為什麼這些比空氣重將近一千倍的水珠不會像石頭一樣直接砸向地面？關鍵在於微米尺度下黏滯阻力壓倒慣性：在低雷諾數蠕動流（Re ≪ 1）中，剛性球體所受阻力服從史托克斯定律 F_d = 6πηrv，與重力及浮力平衡後給出終端沉降速度 v_t = 2(ρ_p − ρ_f)gr²/(9η)。本文結合 Happel & Brenner《Low Reynolds Number Hydrodynamics》與 Robert A. Millikan（1913）經典油滴實驗論文，以 20°C 空氣（η = 1.81×10⁻⁵ Pa·s）中的水滴為例，精算 1 μm 氣膠（0.12 mm/s）、10 μm 典型雲滴（12.03 mm/s，Re = 0.016）與 30 μm 大雲滴（108.23 mm/s，Re = 0.431，已開始偏離嚴格史托克斯區），並釐清次微米坎寧安滑移修正與大雨滴慣性變形邊界。"
+topicIds:
+  - "topic-climate-earth"
+  - "topic-nonlinear-chaos"
+tags:
+  - "史托克斯定律"
+  - "終端速度"
+  - "低雷諾數"
+  - "雲滴沉降"
+  - "密立根油滴實驗"
+  - "流體力學"
+difficultyLevel: "intermediate"
+interactiveComponent: "StokesSettlingSimulator"
+interactiveType: "stokes_terminal_settling"
+estimatedReadTimeMinutes: 12
+leadParagraph: "一朵普通積雲裡漂浮著數百噸液態水，但我們卻從沒看過整朵雲像瀑布一樣整團砸下來。水明明比空氣重了八百多倍，為什麼把水打散成半徑 10 微米的小雲滴後，它們在下落時竟然慢得像靜止不動，每秒只掉約 1.2 公分？"
+quoteLead: "球體體積（重力）隨半徑三次方縮小，但低雷諾數黏滯阻力只隨半徑一次方縮小——兩者相除，使終端沉降速度與半徑平方 r² 成正比，微米雲滴因而輕易被微弱上升氣流托住。"
+authors:
+  - name: "MIRARI 流體力學與大氣微物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-happel-brenner-1983"
+    citation: "Happel, J., & Brenner, H. (1983). Low Reynolds Number Hydrodynamics. Springer."
+    doi: "10.1007/978-94-009-8352-6"
+  - id: "ref-millikan-1913"
+    citation: "Millikan, R. A. (1913). \"On the Elementary Electrical Charge and the Avogadro Constant.\" Physical Review, 2(2), 109–143."
+    doi: "10.1103/PhysRev.2.109"
+---
+
+## 一、低雷諾數史托克斯阻力與終端速度 $v_t$
+
+當半徑為 $r$、密度為 $\rho_p$ 的剛性微球在動力黏度為 $\eta$、密度為 $\rho_f$ 的靜止流體中以極慢速度 $v$ 沉降（雷諾數 $\mathrm{Re} = \frac{\rho_f v (2r)}{\eta} \ll 1$）時，慣性項可忽略，流體對球體施加的黏滯阻力服從 1851 年 George Gabriel Stokes 推導的**史托克斯定律（Stokes' Law）**（詳見 Happel & Brenner, 1983）：
+
+$$F_d = 6 \pi \eta r v$$
+
+當向下的重力 $\frac{4}{3}\pi r^3 \rho_p g$ 與向上的浮力 $\frac{4}{3}\pi r^3 \rho_f g$ 及黏滯阻力 $F_d$ 達成力平衡時，微球即達恆定的**終端沉降速度（Terminal Settling Velocity）**：
+
+$$v_t = \frac{2 (\rho_p - \rho_f) g r^2}{9 \eta}$$
+
+請檢驗因次：分子 $(\rho_p - \rho_f) g r^2$ 單位為 $(\text{kg/m}^3)(\text{m/s}^2)(\text{m}^2) = \text{kg/s}^2$，分母 $\eta$ 為 $\text{Pa}\cdot\text{s} = \text{kg/(m}\cdot\text{s)}$，兩者相除精確得速度因次 $[\text{m/s}]$。
+
+## 二、雲滴懸浮與密立根油滴實驗
+
+以 $20^\circ\text{C}$ 乾燥空氣（$\rho_f = 1.2\,\text{kg/m}^3$、$\eta = 1.81 \times 10^{-5}\,\text{Pa}\cdot\text{s}$）中的純水微滴（$\rho_p = 1{,}000\,\text{kg/m}^3$、$g = 9.80665\,\text{m/s}^2$）為例，對照三個代表半徑：
+- **$r = 1\,\mu\text{m}$（細懸浮微粒尺度）**：$v_t \approx \mathbf{0.12\,\text{mm/s}}$（$\mathrm{Re} \approx 0.000$），幾乎完全隨氣流飄散；
+- **$r = 10\,\mu\text{m}$（典型雲滴尺度）**：$v_t \approx \mathbf{12.03\,\text{mm/s}}$（約 $1.2\,\text{cm/s}$，$\mathrm{Re} \approx 0.016 \ll 1$），只要大氣有每秒幾公分的微弱上升氣流，整朵雲就能穩穩懸在半空！
+- **$r = 30\,\mu\text{m}$（成長中大雲滴）**：理想史托克斯公式給出 $v_t \approx \mathbf{108.23\,\text{mm/s}}$，此時雷諾數已升至 $\mathrm{Re} \approx \mathbf{0.431}$，開始明顯偏離嚴格 $\mathrm{Re} \ll 1$ 假設。
+
+1913 年，Robert A. Millikan 在《Physical Review》發表著名的油滴實驗，正是透過量測微米油滴在無電場下的史托克斯終端沉降速度反推油滴半徑與質量，進而精準測出基本電荷 $e$（同時發現對次微米油滴須引入氣體分子平均自由徑的坎寧安滑移修正）。
+
+## 三、動手驗證：微滴半徑、終端速度與雷諾數邊界
+
+下方模擬器以精確史托克斯終端速度公式 $v_t = 2(\rho_p - \rho_f)gr^2/(9\eta)$（$20^\circ\text{C}$ 空氣中之水滴）繪製 $v_t(r)$ 拋物線並即時計算雷諾數 $\mathrm{Re}$（預設典型雲滴 $r = 10\,\mu\text{m}$）：
+
+1. **核對典型雲滴**：在預設 $r = 10\,\mu\text{m}$ 下，確認終端速度僅 `12.03 mm/s`、雷諾數 `Re = 0.016`（嚴格位於史托克斯區）。
+2. **切換 1 μm 細氣膠**：點擊「1 μm 細氣膠」，確認終端速度驟降至 `0.12 mm/s`（半徑縮小十倍，速度縮小一百倍）。
+3. **觀察雷諾數邊界**：點擊「30 μm 大雲滴」，確認模型給出 `108.23 mm/s`，但雷諾數升至 `Re = 0.431`，介面提示已開始偏離嚴格史托克斯區（$\mathrm{Re} < 0.1$）。
+
+<InteractiveExperiment id="StokesSettlingSimulator" />
+
+## 四、史托克斯定律的適用邊界
+
+套用 $v_t = 2(\rho_p - \rho_f)gr^2/(9\eta)$ 時須留意兩端邊界：
+- **大粒子慣性與變形（$\mathrm{Re} \gtrsim 0.1$）**：當水滴成長至毛毛雨或雨滴尺度（$r \gtrsim 50\text{–}100\,\mu\text{m}$）時，尾流慣性阻力顯著增強、且大雨滴會受氣流壓扁成漢堡狀，實際終端速度遠低於史托克斯 $r^2$ 外推。
+- **次微米氣體滑移（坎寧安修正）**：當粒子半徑接近或小於空氣分子平均自由徑（約 $68\,\text{nm}$）時，無滑移邊界條件不再成立，空氣不再像連續介質，實際沉降速度會略高於古典史托克斯公式（Millikan 1913 即以此修正精測電子電荷）。

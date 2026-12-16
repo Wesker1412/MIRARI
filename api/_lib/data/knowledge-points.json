@@ -2506,6 +2506,39 @@
     ]
   },
   {
+    "articleId": "art-de-broglie-electron-microscopy",
+    "slug": "de-broglie-matter-waves-electron-microscopy",
+    "title": "電子顯微鏡為何能看清單顆原子？德布羅意物質波與相對論波長修正",
+    "knowledgePoints": [
+      {
+        "id": "kp-de-broglie-rel",
+        "label": "德布羅意電子波長與高壓相對論修正",
+        "suggestedQuestion": "54 V、10 kV 與 200 kV 加速電子的德布羅意波長各是多少？為何 TEM 需要相對論修正？",
+        "keywords": [
+          "德布羅意波長",
+          "物質波",
+          "相對論修正",
+          "戴維森革末實驗"
+        ],
+        "plainExplanation": "加速電子波長 λ = h/p：54 V 戴維森－革末實驗為 166.89 pm (1.67 Å)，10 kV SEM 為 12.20 pm，200 kV TEM 相對論波長為 2.51 pm（較非相對論 2.74 pm 短約 9%）。",
+        "anchorSentenceId": "sent-c579c997"
+      },
+      {
+        "id": "kp-tem-aberration-limits",
+        "label": "磁透鏡球差與電子束輻射損傷邊界",
+        "suggestedQuestion": "既然 200 kV 電子波長只有 2.51 pm，為何透射電鏡實際解析度仍在 50–100 pm 左右？",
+        "keywords": [
+          "透射電鏡",
+          "球面像差",
+          "輻射損傷",
+          "冷凍電鏡"
+        ],
+        "plainExplanation": "實際電子顯微鏡解析度主要受限於磁透鏡球差 C_s 與色差 C_c，以及高能電子對樣本造成的輻射損傷（冷凍電鏡須嚴格限縮劑量），無法直接達到單純波長極限。",
+        "anchorSentenceId": "sent-1466c594"
+      }
+    ]
+  },
+  {
     "articleId": "art-desi-bao-dark-energy",
     "slug": "desi-bao-dynamic-dark-energy-test",
     "title": "宇宙膨脹正在踩煞車嗎？DESI 重子聲學振盪測量對動態暗能量的試煉",
@@ -3630,6 +3663,39 @@
         ],
         "plainExplanation": "在受傷代價高於資源價值時，穩定點的族群平均收益是 V/2 乘以 (1 - V/C)，低於全員鴿派的 V/2。天擇找到的是沒有個體想單方面偏離的平衡，而不是對大家最有利的安排。",
         "anchorSentenceId": "sent-8cf3f2e7"
+      }
+    ]
+  },
+  {
+    "articleId": "art-henderson-hasselbalch-buffer",
+    "slug": "henderson-hasselbalch-buffer-ph",
+    "title": "為何滴進一滴強酸會讓純水 pH 暴跌，血液卻穩如泰山？亨德森－哈塞爾巴爾赫方程",
+    "knowledgePoints": [
+      {
+        "id": "kp-hh-equation",
+        "label": "亨德森－哈塞爾巴爾赫方程與 pK_a ± 1 緩衝區",
+        "suggestedQuestion": "緩衝溶液如何抗拒酸鹼變化？醋酸緩衝液與人體血液 pH 怎麼算？",
+        "keywords": [
+          "亨德森哈塞爾巴爾赫方程",
+          "緩衝溶液",
+          "pK_a",
+          "酸鹼平衡"
+        ],
+        "plainExplanation": "由 pH = pK_a + log₁₀([A⁻]/[HA]) 可知，醋酸 (pK_a = 4.76) 在比值 0.1/1.0/10.0 對應 pH 3.76/4.76/5.76；人體動脈血 (37°C pK_a′ = 6.10) 在比值 20.0 下對應 pH 7.40。",
+        "anchorSentenceId": "sent-fea3c55e"
+      },
+      {
+        "id": "kp-hh-open-limits",
+        "label": "肺部開放緩衝與活度／極稀失效邊界",
+        "suggestedQuestion": "血液 pH 7.40 偏離 pK_a′ = 6.10 超過 1 單位為何仍能穩住？公式有哪些限制？",
+        "keywords": [
+          "開放緩衝系統",
+          "活度係數",
+          "水自解離",
+          "血液緩衝"
+        ],
+        "plainExplanation": "血液透過肺部呼吸即時排出多餘 CO₂ 與腎臟調控 HCO₃⁻ 而成為開放緩衝系統；此外理想方程假設活度係數 ≈ 1，於高離子強度或極稀 (< 10⁻⁵ M) 溶液須修正。",
+        "anchorSentenceId": "sent-eb6b173a"
       }
     ]
   },
@@ -7320,6 +7386,39 @@
         ],
         "plainExplanation": "雖然 1981 年的隨機共振理論開啟了整個非線性物理新領域，但真實地球第四紀十萬年冰期循環的成因在古氣候學界仍是持續研究中的開放問題。真實氣候系統還涉及大型大陸冰蓋自身的黏彈性滯後與崩解動力學、深海碳庫與大氣 CO2 濃度回饋，以及傾角與歲差週期的非線性耦合，因此隨機共振被視為重要物理機制假說之一，而非唯一的完整解釋。",
         "anchorSentenceId": "sent-bf3a765a"
+      }
+    ]
+  },
+  {
+    "articleId": "art-stokes-terminal-settling",
+    "slug": "stokes-law-terminal-settling-velocity",
+    "title": "白雲重達數百噸為何不會整團砸下來？史托克斯沉降定律與終端速度 r² 效應",
+    "knowledgePoints": [
+      {
+        "id": "kp-stokes-r2",
+        "label": "史托克斯終端沉降速度與 r² 標度",
+        "suggestedQuestion": "為什麼 10 微米雲滴在空氣中下落得那麼慢，能被微弱上升氣流托住？",
+        "keywords": [
+          "史托克斯定律",
+          "終端速度",
+          "低雷諾數",
+          "雲滴沉降"
+        ],
+        "plainExplanation": "在低雷諾數蠕動流 (Re ≪ 1) 中，v_t = 2(ρ_p - ρ_f)gr²/(9η)。20°C 空氣中 1 μm 水滴僅 0.12 mm/s，10 μm 雲滴僅 12.03 mm/s (Re = 0.016)，輕易懸浮於上升氣流中。",
+        "anchorSentenceId": "sent-428c38f2"
+      },
+      {
+        "id": "kp-stokes-limits",
+        "label": "雷諾數 Re < 0.1 邊界與坎寧安滑移修正",
+        "suggestedQuestion": "史托克斯公式在雨滴太大或微粒太小時分別會發生什麼偏離？",
+        "keywords": [
+          "雷諾數",
+          "密立根油滴實驗",
+          "坎寧安滑移",
+          "慣性阻力"
+        ],
+        "plainExplanation": "當水滴達 30 μm 以上 (Re ≥ 0.1) 時慣性阻力與變形顯著，實際速度低於史托克斯外推；當粒子小至次微米接近空氣平均自由徑時，則須加入坎寧安氣體滑移修正（如 Millikan 1913）。",
+        "anchorSentenceId": "sent-83462f81"
       }
     ]
   },

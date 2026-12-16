@@ -1,0 +1,96 @@
+{
+  "articleId": "art-henderson-hasselbalch-buffer",
+  "slug": "henderson-hasselbalch-buffer-ph",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-16T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-henderson-1908",
+        "citation": "Henderson, L. J. (1908). \"Concerning the relationship between the strength of acids and their capacity to preserve neutrality.\" American Journal of Physiology, 21(2), 173–179.",
+        "doi": "10.1152/ajplegacy.1908.21.2.173",
+        "peerReviewStatus": "已完成同行評審 (American Journal of Physiology 1908 年緩衝理論原典)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Lawrence J. Henderson (Harvard University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 American Journal of Physiology Vol. 21, No. 2, pp. 173–179 (1908), DOI: 10.1152/ajplegacy.1908.21.2.173：確認弱酸－共軛鹼緩衝平衡關係。"
+        },
+        "verifiedClaims": [
+          "對醋酸 pK_a = 4.76，比值 0.1/1.0/10.0 對應 pH 3.76/4.76/5.76；對 37°C 血液碳酸氫鹽 pK_a' = 6.10，比值 20.0 對應 pH 7.40"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "亨德森－哈塞爾巴爾赫方程 pH = pK_a + log₁₀([A⁻]/[HA])"
+          ],
+          "empiricalFindings": [
+            "人體動脈血透過肺部排 CO₂ 與腎臟調控 HCO₃⁻ 維持開放系統 pH 7.40 穩態"
+          ],
+          "hypothesesAndModels": [
+            "理想方程假設活度係數 γ ≈ 1 且忽略水自解離與弱酸自身解離"
+          ]
+        }
+      },
+      {
+        "id": "ref-po-senozan-2001",
+        "citation": "Po, H. N., & Senozan, N. M. (2001). \"The Henderson–Hasselbalch Equation: Its History and Limitations.\" Journal of Chemical Education, 78(11), 1499–1503.",
+        "doi": "10.1021/ed078p1499",
+        "peerReviewStatus": "已完成同行評審 (Journal of Chemical Education 系統回顧論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Henry N. Po (California State University, Long Beach)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 J. Chem. Educ. Vol. 78, No. 11, pp. 1499–1503 (2001), DOI: 10.1021/ed078p1499：確認活度係數與極稀溶液水自解離之失效邊界。"
+        },
+        "verifiedClaims": [
+          "高離子強度須引入活度修正，極稀溶液 (< 10⁻⁵ M) 或強酸區水自解離不可忽略"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "活度修正與極稀溶液適用邊界"
+          ],
+          "empiricalFindings": [
+            "一般封閉緩衝液有效區間約為 pK_a ± 1"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用理想濃度比值公式"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\text{pH} = \\text{p}K_a + \\log_{10}\\!\\left(\\frac{[\\text{A}^-]}{[\\text{HA}]}\\right)",
+        "unitConsistency": "[A⁻]/[HA] 無因次，pK_a 與 pH 皆為無因次量",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 pH = pK_a + log₁₀([A⁻]/[HA]) 繪製 S 形緩衝曲線",
+      "numericalMethod": "精確解析計算，醋酸 0.1/1.0/10.0 輸出 3.76/4.76/5.76，血液 20:1 輸出 7.40",
+      "modelAssumptionsAndLimits": "理想稀薄溶液近似，不含活度係數與極稀水自解離修正"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "純水 vs 緩衝液抗酸對比 -> 酸解離推導對數方程 -> 醋酸與血液 7.40 精算 -> 開放系統肺部排氣機制 -> 互動模擬器驗證 -> 活度與極稀邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "緩衝容量（Buffer Capacity）",
+        "intuitiveExplanation": "溶液抵抗外加少量強酸或強鹼而不劇烈改變 pH 的能力，在 pH = pK_a 處最大"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為何往緩衝液或血液滴入少量強酸時，pH 幾乎紋風不動？",
+    "interactiveRole": "HendersonHasselbalchSimulator 繪製共軛鹼占比對 pH 的 S 形曲線，讓讀者切換醋酸與血液緩衝對照"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算醋酸 (3.76/4.76/5.76) 與血液 20:1 (7.40)，並明示血液為肺部排氣開放系統而非封閉燒杯"
+  ],
+  "unconfirmedLimits": [
+    "未納入德拜－休克爾活度係數與多元酸多階解離平衡"
+  ]
+}

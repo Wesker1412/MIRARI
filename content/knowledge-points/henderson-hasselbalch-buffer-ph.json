@@ -1,0 +1,33 @@
+{
+  "articleId": "art-henderson-hasselbalch-buffer",
+  "slug": "henderson-hasselbalch-buffer-ph",
+  "title": "為何滴進一滴強酸會讓純水 pH 暴跌，血液卻穩如泰山？亨德森－哈塞爾巴爾赫方程",
+  "knowledgePoints": [
+    {
+      "id": "kp-hh-equation",
+      "label": "亨德森－哈塞爾巴爾赫方程與 pK_a ± 1 緩衝區",
+      "suggestedQuestion": "緩衝溶液如何抗拒酸鹼變化？醋酸緩衝液與人體血液 pH 怎麼算？",
+      "keywords": [
+        "亨德森哈塞爾巴爾赫方程",
+        "緩衝溶液",
+        "pK_a",
+        "酸鹼平衡"
+      ],
+      "plainExplanation": "由 pH = pK_a + log₁₀([A⁻]/[HA]) 可知，醋酸 (pK_a = 4.76) 在比值 0.1/1.0/10.0 對應 pH 3.76/4.76/5.76；人體動脈血 (37°C pK_a′ = 6.10) 在比值 20.0 下對應 pH 7.40。",
+      "anchorSentenceId": "sent-fea3c55e"
+    },
+    {
+      "id": "kp-hh-open-limits",
+      "label": "肺部開放緩衝與活度／極稀失效邊界",
+      "suggestedQuestion": "血液 pH 7.40 偏離 pK_a′ = 6.10 超過 1 單位為何仍能穩住？公式有哪些限制？",
+      "keywords": [
+        "開放緩衝系統",
+        "活度係數",
+        "水自解離",
+        "血液緩衝"
+      ],
+      "plainExplanation": "血液透過肺部呼吸即時排出多餘 CO₂ 與腎臟調控 HCO₃⁻ 而成為開放緩衝系統；此外理想方程假設活度係數 ≈ 1，於高離子強度或極稀 (< 10⁻⁵ M) 溶液須修正。",
+      "anchorSentenceId": "sent-eb6b173a"
+    }
+  ]
+}
