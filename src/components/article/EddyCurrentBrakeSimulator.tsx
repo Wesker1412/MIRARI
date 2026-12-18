@@ -13,6 +13,8 @@ export const EddyCurrentBrakeSimulator: React.FC = () => {
   const t1m = 1.0 / vt + tau;
   const tFree = Math.sqrt((2 * 1.0) / G);
 
+  const yMax = Math.max(0.6, Math.ceil(vt * 1.15 * 10) / 10);
+
   const curvePath = useMemo(() => {
     const pts: string[] = [];
     const tMax = 0.25;
@@ -20,13 +22,13 @@ export const EddyCurrentBrakeSimulator: React.FC = () => {
       const t = (i / 60) * tMax;
       const v = vt * (1 - Math.exp(-t / tau));
       const x = 48 + (t / tMax) * 310;
-      const y = 175 - (Math.min(0.6, v) / 0.6) * 145;
+      const y = 175 - (v / yMax) * 145;
       pts.push(`${i === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`);
     }
     return pts.join(' ');
-  }, [vt, tau]);
+  }, [vt, tau, yMax]);
 
-  const vtY = 175 - (Math.min(0.6, vt) / 0.6) * 145;
+  const vtY = 175 - (vt / yMax) * 145;
 
   return (
     <div className="my-6 rounded-xl border border-slate-200 bg-slate-50/80 p-4 sm:p-5 text-slate-800">
@@ -116,7 +118,8 @@ export const EddyCurrentBrakeSimulator: React.FC = () => {
         <text x="203" y="188" textAnchor="middle" fontSize="10" fill="#64748b">0.125</text>
         <text x="358" y="188" textAnchor="middle" fontSize="10" fill="#64748b">0.25</text>
         <text x="42" y="178" textAnchor="end" fontSize="10" fill="#64748b">0</text>
-        <text x="42" y="34" textAnchor="end" fontSize="10" fill="#64748b">0.60</text>
+        <text x="42" y="106" textAnchor="end" fontSize="10" fill="#64748b">{(yMax / 2).toFixed(2)}</text>
+        <text x="42" y="34" textAnchor="end" fontSize="10" fill="#64748b">{yMax.toFixed(2)}</text>
       </svg>
 
       <p className="mt-2.5 text-xs text-slate-500">

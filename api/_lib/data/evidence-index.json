@@ -24465,26 +24465,14 @@
       "contextNote": "3. 互動實驗：調整電導率與磁場倍率 · 第 1 段"
     },
     {
-      "sentenceId": "sent-21858792",
-      "articleId": "art-faraday-eddy-current",
-      "sectionId": "sec-3-229f54",
-      "sectionTitle": "3. 互動實驗：調整電導率與磁場倍率",
-      "paragraphIndex": 1,
-      "exactQuote": "<InteractiveComponent id=\"EddyCurrentBrakeSimulator\" />",
-      "charStart": 2217,
-      "charEnd": 2272,
-      "contentHash": "218587921a28851bf1309eaa5a69c41fdaebb92f75da562743ed94ff33bec262",
-      "contextNote": "3. 互動實驗：調整電導率與磁場倍率 · 第 2 段"
-    },
-    {
       "sentenceId": "sent-b4727001",
       "articleId": "art-faraday-eddy-current",
       "sectionId": "sec-4-6aa18c",
       "sectionTitle": "4. 工程應用與模型邊界：為何不能靠渦電流「完全停死」？",
       "paragraphIndex": 0,
       "exactQuote": "渦電流煞車沒有機械接觸、零磨耗、也不受雨雪打滑影響，因此廣泛應用於高速鐵路、自由落體遊樂設施與雲霄飛車的末段減速。",
-      "charStart": 2330,
-      "charEnd": 2387,
+      "charStart": 2217,
+      "charEnd": 2274,
       "contentHash": "b47270017a0b0e7da648bae58f7c235c959ccc5d27c33d618766afad53997e73",
       "contextNote": "4. 工程應用與模型邊界：為何不能靠渦電流「完全停死」？ · 第 1 段"
     },
@@ -24495,8 +24483,8 @@
       "sectionTitle": "4. 工程應用與模型邊界：為何不能靠渦電流「完全停死」？",
       "paragraphIndex": 0,
       "exactQuote": "但從 $F_{\\mathrm{drag}} = -kv$ 可以立刻看出它的根本限制：**當速度 $v \\to 0$ 時，磁阻尼力也會跟著歸零**。",
-      "charStart": 2388,
-      "charEnd": 2461,
+      "charStart": 2275,
+      "charEnd": 2348,
       "contentHash": "6d6b903dc66c6178b01dfd57a87d7d447edc6eb22eacac190f3f0235ab5bcbc4",
       "contextNote": "4. 工程應用與模型邊界：為何不能靠渦電流「完全停死」？ · 第 1 段"
     },
@@ -24507,8 +24495,8 @@
       "sectionTitle": "4. 工程應用與模型邊界：為何不能靠渦電流「完全停死」？",
       "paragraphIndex": 0,
       "exactQuote": "因此，渦電流煞車只能負責平順且高可靠度的減速，若要把列車或車廂鎖定在完全靜止狀態，仍必須搭配傳統機械摩擦煞車。",
-      "charStart": 2462,
-      "charEnd": 2517,
+      "charStart": 2349,
+      "charEnd": 2404,
       "contentHash": "5806a182870bd45f08d93f2b4fca8787046173b0c3576a6cb310f531f3399bac",
       "contextNote": "4. 工程應用與模型邊界：為何不能靠渦電流「完全停死」？ · 第 1 段"
     },
@@ -24519,8 +24507,8 @@
       "sectionTitle": "4. 工程應用與模型邊界：為何不能靠渦電流「完全停死」？",
       "paragraphIndex": 1,
       "exactQuote": "此外，上述線性關係僅適用於低磁雷諾數的準靜態區間；當導體相對磁場以極高速度運動時，渦電流自身產生的反磁場（自感效應）會開始限制感生電流，使煞車力在達到峰值後反而隨速度進一步升高而下降。",
-      "charStart": 2705,
-      "charEnd": 2797,
+      "charStart": 2592,
+      "charEnd": 2684,
       "contentHash": "d70a1ec917dacd071de4a05febf8fff67a1894153beafe6654828b3cdb4e8fdc",
       "contextNote": "4. 工程應用與模型邊界：為何不能靠渦電流「完全停死」？ · 第 2 段"
     }
@@ -63685,26 +63673,14 @@
       "contextNote": "3. 互動實驗：掃描可見光反射光譜 · 第 1 段"
     },
     {
-      "sentenceId": "sent-5725cdab",
-      "articleId": "art-thin-film-antireflective",
-      "sectionId": "sec-3-0343fa",
-      "sectionTitle": "3. 互動實驗：掃描可見光反射光譜",
-      "paragraphIndex": 1,
-      "exactQuote": "<InteractiveComponent id=\"ThinFilmInterferenceSimulator\" />",
-      "charStart": 2440,
-      "charEnd": 2499,
-      "contentHash": "5725cdab9c0cbebe92e6db8df6d75199b64c9fe861d55cf63cf3898082af2b2d",
-      "contextNote": "3. 互動實驗：掃描可見光反射光譜 · 第 2 段"
-    },
-    {
       "sentenceId": "sent-22e6ce33",
       "articleId": "art-thin-film-antireflective",
       "sectionId": "sec-4-586a1f",
       "sectionTitle": "4. 模型邊界與多層寬頻鍍膜",
       "paragraphIndex": 0,
       "exactQuote": "本頁採用正入射、無色散（折射率不隨波長變化）與無吸收的單層薄膜 Airy 多重反射模型。",
-      "charStart": 2561,
-      "charEnd": 2605,
+      "charStart": 2440,
+      "charEnd": 2484,
       "contentHash": "22e6ce3361ee366c044b444ca192c8448094b825d3fbe470829a706c5adaf106",
       "contextNote": "4. 模型邊界與多層寬頻鍍膜 · 第 1 段"
     },
@@ -63715,8 +63691,8 @@
       "sectionTitle": "4. 模型邊界與多層寬頻鍍膜",
       "paragraphIndex": 0,
       "exactQuote": "真實光學鏡片常面臨斜入射角（有效光程縮短為 $2 n_1 d \\cos\\theta_1$，使最低反射波長藍移）以及寬頻消反射需求，因此現代高階鏡頭與眼鏡多採用四層至十餘層高低折射率交替的多層鍍膜，將整個可見光區的單面反射率壓低至 $0.5\\%$ 以下。",
-      "charStart": 2606,
-      "charEnd": 2732,
+      "charStart": 2485,
+      "charEnd": 2611,
       "contentHash": "544aaa6bd90711a087d782d9fc6e06c82e8b8466ffaa8aa53a2520fb81a25d2a",
       "contextNote": "4. 模型邊界與多層寬頻鍍膜 · 第 1 段"
     }
@@ -65529,15 +65505,15 @@
       "contextNote": "2. 指數暴漲的量化對照：300 s 與 450 s 比衝的巨大落差 · 第 2 段"
     },
     {
-      "sentenceId": "sent-1fcea659",
+      "sentenceId": "sent-83ff4b0f",
       "articleId": "art-tsiolkovsky-rocket-equation",
       "sectionId": "sec-2-5149e4",
       "sectionTitle": "2. 指數暴漲的量化對照：300 s 與 450 s 比衝的巨大落差",
       "paragraphIndex": 1,
-      "exactQuote": "- 若目標為近地軌道常用的參考總 $\\Delta v$ 預算 $9.4\\ \\mathrm{km/s}$（已將軌道速度約 $7.8\\ \\mathrm{km/s}$ 與典型重力、大氣阻力損耗合併估算），理想單級質量比會暴增至 $24.413$，推進劑占比高達 $95.9\\%$，留給箭體結構、發動機與衛星酬載的空間合計只剩 $4.1\\%$。",
+      "exactQuote": "- 若以教學示例取近地軌道常用的參考總 $\\Delta v = 9.4\\ \\mathrm{km/s}$（將軌道速度約 $7.8\\ \\mathrm{km/s}$ 與典型重力、大氣阻力損耗合併作教學假設，非所有任務固定需求），此理想單級模型的質量比會暴增至 $24.413$，推進劑占比高達 $95.9\\%$，留給燃盡後最終質量 $m_f$（箭體結構乾重、發動機與衛星酬載合計，並非單指衛星本身）的額度只剩 $4.1\\%$。",
       "charStart": 1121,
-      "charEnd": 1289,
-      "contentHash": "1fcea659111470ca1b51bdd2e447e41aa0c076c10d8081bc6ba98c26e3ba8f67",
+      "charEnd": 1331,
+      "contentHash": "83ff4b0f4280424e316d792f07475bd53e8c7b3aef2e5f3f025ae6bfccd78781",
       "contextNote": "2. 指數暴漲的量化對照：300 s 與 450 s 比衝的巨大落差 · 第 2 段"
     },
     {
@@ -65547,8 +65523,8 @@
       "sectionTitle": "2. 指數暴漲的量化對照：300 s 與 450 s 比衝的巨大落差",
       "paragraphIndex": 2,
       "exactQuote": "反之，若改用排氣速度更高的液氫／液氧推進劑（參考比衝 $I_{\\mathrm{sp}} = 450\\ \\mathrm{s}$，$v_e = 4,413.0\\ \\mathrm{m/s}$），在同樣 $\\Delta v = 9.4\\ \\mathrm{km/s}$ 下，質量比會大幅降至 $8.415$（推進劑占 $88.1\\%$）。",
-      "charStart": 1623,
-      "charEnd": 1787,
+      "charStart": 1707,
+      "charEnd": 1871,
       "contentHash": "ada64dec67c64f15f38d2ce7826b0da4285ff7c8a731e7049383f1fa1fb16ffa",
       "contextNote": "2. 指數暴漲的量化對照：300 s 與 450 s 比衝的巨大落差 · 第 3 段"
     },
@@ -65559,8 +65535,8 @@
       "sectionTitle": "2. 指數暴漲的量化對照：300 s 與 450 s 比衝的巨大落差",
       "paragraphIndex": 2,
       "exactQuote": "這正是提高比衝在深空任務中價值連城的原因。",
-      "charStart": 1788,
-      "charEnd": 1809,
+      "charStart": 1872,
+      "charEnd": 1893,
       "contentHash": "8de3b53fb9151fb6f726810be1d9d2d0bdc2ff8d1bcfcda967eb699f713efd9d",
       "contextNote": "2. 指數暴漲的量化對照：300 s 與 450 s 比衝的巨大落差 · 第 3 段"
     },
@@ -65571,45 +65547,33 @@
       "sectionTitle": "3. 互動實驗：調整比衝與目標速度增量",
       "paragraphIndex": 0,
       "exactQuote": "在下方模擬器中，你可以滑動目標速度增量 $\\Delta v$ 與比衝 $I_{\\mathrm{sp}}$，即時觀察理想單級質量比 $m_0/m_f$ 與推進劑占比曲線如何隨指數函數陡升。",
-      "charStart": 1997,
-      "charEnd": 2090,
+      "charStart": 2081,
+      "charEnd": 2174,
       "contentHash": "a44164178467ee92411821ae98bc7c999017deeeda1058c13988424fe29c1e30",
       "contextNote": "3. 互動實驗：調整比衝與目標速度增量 · 第 1 段"
     },
     {
-      "sentenceId": "sent-207f6b13",
-      "articleId": "art-tsiolkovsky-rocket-equation",
-      "sectionId": "sec-3-d61825",
-      "sectionTitle": "3. 互動實驗：調整比衝與目標速度增量",
-      "paragraphIndex": 1,
-      "exactQuote": "<InteractiveComponent id=\"RocketEquationSimulator\" />",
-      "charStart": 2186,
-      "charEnd": 2239,
-      "contentHash": "207f6b13c792607918e162d82f874e5ebc3f5d51fca65f73eafe9d8248aa98e6",
-      "contextNote": "3. 互動實驗：調整比衝與目標速度增量 · 第 2 段"
-    },
-    {
-      "sentenceId": "sent-a611898d",
+      "sentenceId": "sent-bb9cc539",
       "articleId": "art-tsiolkovsky-rocket-equation",
       "sectionId": "sec-4-8c2b26",
       "sectionTitle": "4. 為什麼真實火箭必須分級？以及模型邊界",
       "paragraphIndex": 0,
-      "exactQuote": "既然單級火箭要達成 $9.4\\ \\mathrm{km/s}$ 時，結構與酬載合計只剩約 $4.1\\%$ 的質量額度，任何稍微厚重一點的燃料槽都會把酬載擠壓到零。",
-      "charStart": 2295,
-      "charEnd": 2375,
-      "contentHash": "a611898dcc757a7a561784195483f97975e833a56450965d7093f52b819bbbae",
+      "exactQuote": "既然在理想單級教學算例中，要達成 $\\Delta v = 9.4\\ \\mathrm{km/s}$ 時，結構乾重與酬載合計的最終質量 $m_f$ 只剩約 $4.1\\%$ 的額度，任何稍微厚重一點的推進劑儲槽都會把酬載空間擠壓殆盡。",
+      "charStart": 2270,
+      "charEnd": 2384,
+      "contentHash": "bb9cc5392b3e28ef2345994dd889d72463d3ac411991c9bff0cb996dde80ce3a",
       "contextNote": "4. 為什麼真實火箭必須分級？以及模型邊界 · 第 1 段"
     },
     {
-      "sentenceId": "sent-662b765e",
+      "sentenceId": "sent-cfb28c6d",
       "articleId": "art-tsiolkovsky-rocket-equation",
       "sectionId": "sec-4-8c2b26",
       "sectionTitle": "4. 為什麼真實火箭必須分級？以及模型邊界",
       "paragraphIndex": 0,
-      "exactQuote": "工程上的解方是**多級火箭（staging）**：在低層燃料燒完後，直接拋棄已經空掉的巨型燃料槽與第一級發動機，讓後續級數不必繼續白白加速無用的空殼，將總 $\\Delta v$ 拆成數個較小質量比的總和。",
-      "charStart": 2376,
-      "charEnd": 2478,
-      "contentHash": "662b765e25e72007fe18934944fcd3abbce535df00d1569c7c0ea2a47f40d292",
+      "exactQuote": "工程上的解方是**多級火箭（staging）**：在低層推進劑燒完後，直接拋棄已經空掉的巨型儲槽與第一級發動機，讓後續級數不必繼續白白加速無用的空殼，將總 $\\Delta v$ 拆成數個較小質量比的總和。",
+      "charStart": 2385,
+      "charEnd": 2487,
+      "contentHash": "cfb28c6d9af4b38cfc6a59e1d1d2c6eb2838318cf3de6092be63f601262b0313",
       "contextNote": "4. 為什麼真實火箭必須分級？以及模型邊界 · 第 1 段"
     },
     {
@@ -65619,8 +65583,8 @@
       "sectionTitle": "4. 為什麼真實火箭必須分級？以及模型邊界",
       "paragraphIndex": 1,
       "exactQuote": "必須強調的是，上述公式為忽略重力損耗、大氣阻力與排氣壓力隨高度變化的理想單級模型；真實發射軌跡需透過分段數值積分求解，且液氫雖然比衝高，但密度極低、儲槽體積龐大，因此現代運載火箭常在第一級選用推力大、密度高的煤油或甲烷，上面級才採用高比衝的液氫或真空最佳化噴嘴。",
-      "charStart": 2663,
-      "charEnd": 2794,
+      "charStart": 2706,
+      "charEnd": 2837,
       "contentHash": "7c6751937445f96a1af8cd71db09c41b4ded1dc12020f348adfb28137568fc58",
       "contextNote": "4. 為什麼真實火箭必須分級？以及模型邊界 · 第 2 段"
     }

@@ -75,7 +75,7 @@
   },
   "readability": {
     "language": "繁體中文",
-    "pedagogyProgression": "一公噸衛星需二十多公噸燃料 -> 動量守恆推導火箭方程 -> 300 s 與 450 s 指數對照 -> 互動模擬器 -> 多級火箭與推進劑密度權衡",
+    "pedagogyProgression": "入軌火箭絕大部分質量都是推進劑 -> 動量守恆推導火箭方程 -> 300 s 與 450 s 理想單級指數對照 -> 互動模擬器 -> 多級火箭與推進劑密度權衡",
     "technicalTermsDemystified": [
       {
         "term": "比衝（Specific Impulse, I_sp）",
@@ -84,7 +84,7 @@
     ]
   },
   "aestheticsAndNarrative": {
-    "coreQuestion": "為什麼要把一公噸衛星送進近地軌道，發射台上的火箭往往要裝超過二十公噸燃料？",
+    "coreQuestion": "為什麼入軌火箭絕大部分質量都是推進劑，而結構乾重與衛星酬載合計只占極小比例？",
     "interactiveRole": "RocketEquationSimulator 即時繪製質量比指數曲線並顯示推進劑與乾重占比"
   },
   "issuesIdentifiedAndCorrected": [
