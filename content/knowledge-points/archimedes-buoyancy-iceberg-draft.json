@@ -1,0 +1,33 @@
+{
+  "articleId": "art-archimedes-iceberg-buoyancy",
+  "slug": "archimedes-buoyancy-iceberg-draft",
+  "title": "海面上的冰山為何約有九成體積藏在水下？阿基米德浮力原理與密度比",
+  "knowledgePoints": [
+    {
+      "id": "kp-archimedes-1",
+      "label": "阿基米德浮力與漂浮浸沒體積比例",
+      "suggestedQuestion": "漂浮物體浸在水面下的體積比例是由哪些物理量決定的？",
+      "keywords": [
+        "阿基米德原理",
+        "浮力",
+        "密度比",
+        "冰山"
+      ],
+      "plainExplanation": "靜止漂浮時重力與浮力平衡，浸沒體積比例僅取決於密度比 V_sub/V = ρ_o/ρ_f。純冰 (917 kg/m³) 在海水 (1,025 kg/m³) 中浸沒 89.46%，在淡水 (1,000 kg/m³) 中浸沒 91.70%。",
+      "anchorSentenceId": "sent-7619e161"
+    },
+    {
+      "id": "kp-archimedes-2",
+      "label": "浸沒體積比例與水下深度的區別",
+      "suggestedQuestion": "為什麼說冰山約九成「體積」在水下，不等於水下「深度」一定占九成？",
+      "keywords": [
+        "吃水深度",
+        "冰川冰",
+        "流體靜力學",
+        "表面張力"
+      ],
+      "plainExplanation": "唯有上下截面積相同的柱體，吃水深度比例才等於體積比例；真實冰山幾何不規則且含氣泡使平均密度低於純冰。",
+      "anchorSentenceId": "sent-8698109d"
+    }
+  ]
+}

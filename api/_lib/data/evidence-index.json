@@ -747,6 +747,140 @@
       "contextNote": "四、古典一維次音速模型的適用邊界 · 第 1 段"
     }
   ],
+  "art-acoustic-pipe-resonance": [
+    {
+      "sentenceId": "sent-ca640c77",
+      "articleId": "art-acoustic-pipe-resonance",
+      "sectionId": "sec-1-58970a",
+      "sectionTitle": "1. 兩端開管與一端閉管的邊界條件",
+      "paragraphIndex": 0,
+      "exactQuote": "在忽略管口端校正與黏滯熱損耗的一維理想圓柱空氣柱模型中，聲波在管內來回反射並干涉形成駐波。",
+      "charStart": 0,
+      "charEnd": 45,
+      "contentHash": "ca640c77309c6bb485ab09c54bb1d5d18bcacb08253f2c92e14ac610944934cd",
+      "contextNote": "1. 兩端開管與一端閉管的邊界條件 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-8402ff3f",
+      "articleId": "art-acoustic-pipe-resonance",
+      "sectionId": "sec-1-58970a",
+      "sectionTitle": "1. 兩端開管與一端閉管的邊界條件",
+      "paragraphIndex": 0,
+      "exactQuote": "開口端與外界大氣連通，近似為位移波腹（壓力波節）；封閉端有剛性管壁阻擋，空氣分子位移必須為零，為位移波節（壓力波腹）。",
+      "charStart": 46,
+      "charEnd": 105,
+      "contentHash": "8402ff3f4b79f5ef0b10c4e1e974c8304f4748a06ff9d670c216598a34c726a8",
+      "contextNote": "1. 兩端開管與一端閉管的邊界條件 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c47ee74e",
+      "articleId": "art-acoustic-pipe-resonance",
+      "sectionId": "sec-1-58970a",
+      "sectionTitle": "1. 兩端開管與一端閉管的邊界條件",
+      "paragraphIndex": 1,
+      "exactQuote": "- **兩端開管（Open–Open）**：兩端皆為位移波腹，管長 $L$ 必須容納整數個半波長（$L = n \\lambda_n / 2$），因此允許所有正整數諧波：",
+      "charStart": 212,
+      "charEnd": 296,
+      "contentHash": "c47ee74ea5aed6e3a6a7b7cedd899eceafa671f8a8eccc5659d48b1f29071de9",
+      "contextNote": "1. 兩端開管與一端閉管的邊界條件 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-ebf00a5e",
+      "articleId": "art-acoustic-pipe-resonance",
+      "sectionId": "sec-1-58970a",
+      "sectionTitle": "1. 兩端開管與一端閉管的邊界條件",
+      "paragraphIndex": 3,
+      "exactQuote": "- **一端閉管（Closed–Open）**：一端為波節、一端為波腹，管長 $L$ 只能容納奇數個四分之一波長（$L = n \\lambda_n / 4$），因此僅允許奇數諧波：",
+      "charStart": 383,
+      "charEnd": 473,
+      "contentHash": "ebf00a5e83177aeb48ba645a3418cfe71a284eeececd81f75da9d0a5cc33ef75",
+      "contextNote": "1. 兩端開管與一端閉管的邊界條件 · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-f9e09569",
+      "articleId": "art-acoustic-pipe-resonance",
+      "sectionId": "sec-2-b4449a",
+      "sectionTitle": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音",
+      "paragraphIndex": 0,
+      "exactQuote": "取室溫約 $20^\\circ\\mathrm{C}$ 乾燥空氣聲速 $c = 343.0\\ \\mathrm{m/s}$、管長 $L = 0.500\\ \\mathrm{m}$ 代入上述理想模型：",
+      "charStart": 566,
+      "charEnd": 661,
+      "contentHash": "f9e09569fdef3de106808e1f30905524401bd47fd99bdd4f0e9729c94d408f91",
+      "contextNote": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-ed11952e",
+      "articleId": "art-acoustic-pipe-resonance",
+      "sectionId": "sec-2-b4449a",
+      "sectionTitle": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音",
+      "paragraphIndex": 1,
+      "exactQuote": "- **兩端開管**：基頻 $f_1 = 343.0\\ \\mathrm{Hz}$，第二諧波 $f_2 = 686.0\\ \\mathrm{Hz}$，第三諧波 $f_3 = 1,029.0\\ \\mathrm{Hz}$。",
+      "charStart": 759,
+      "charEnd": 866,
+      "contentHash": "ed11952e341f78a4d67bd03007c85fc5e7ffe1cfa5979ecaa79bc3fb8cc2368b",
+      "contextNote": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-9367db88",
+      "articleId": "art-acoustic-pipe-resonance",
+      "sectionId": "sec-2-b4449a",
+      "sectionTitle": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音",
+      "paragraphIndex": 1,
+      "exactQuote": "- **一端閉管**：基頻 $f_1 = 171.5\\ \\mathrm{Hz}$，恰好是開管基頻的一半——在音樂上即為**低一個八度**；下一個共振模態跳至第三諧波 $f_3 = 514.5\\ \\mathrm{Hz}$（高出十二度），再其次為第五諧波 $f_5 = 857.5\\ \\mathrm{Hz}$，所有偶數諧波皆被邊界條件禁止。",
+      "charStart": 867,
+      "charEnd": 1035,
+      "contentHash": "9367db88f4ba4c53ce99c7f28182ad70e11e62c3c99329b9100f6871cc6e5fa1",
+      "contextNote": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-803c02ab",
+      "articleId": "art-acoustic-pipe-resonance",
+      "sectionId": "sec-2-b4449a",
+      "sectionTitle": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音",
+      "paragraphIndex": 2,
+      "exactQuote": "這也是為何近似兩端開管的長笛擁有完整整數諧波，而近似一端閉管圓柱的單簧管在低音區特別強調奇數諧波，呈現出獨特的木質空靈音色。",
+      "charStart": 1314,
+      "charEnd": 1376,
+      "contentHash": "803c02ab64e175446e44fd40536224ca11483fa2769af4a3f6c63c1a22834139",
+      "contextNote": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-6af9e3ce",
+      "articleId": "art-acoustic-pipe-resonance",
+      "sectionId": "sec-3-53ab7d",
+      "sectionTitle": "3. 互動實驗：切換開管／閉管與共振模態",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換兩端開管與一端閉管、調整管長 $L$ 與共振模態，即時觀察管內空氣位移駐波波形與前三個允許共振頻率。",
+      "charStart": 1441,
+      "charEnd": 1504,
+      "contentHash": "6af9e3ce59ab9c755938828334f3816860628b1736741198a4b4e3d5944282cf",
+      "contextNote": "3. 互動實驗：切換開管／閉管與共振模態 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c786c144",
+      "articleId": "art-acoustic-pipe-resonance",
+      "sectionId": "sec-4-8f6549",
+      "sectionTitle": "4. 模型邊界：管口端校正與非圓柱管形",
+      "paragraphIndex": 0,
+      "exactQuote": "真實圓管開口處的聲波不會在幾何管口瞬間變成平面波，而是會稍微向外輻射延伸，使等效聲學長度略大於幾何管長（對無凸緣圓管，每個開口端的低頻端校正約為 $0.61 a$，$a$ 為管半徑，詳見 Levine & Schwinger 1948），因此實測共振頻率會略低於理想公式值。",
+      "charStart": 1570,
+      "charEnd": 1707,
+      "contentHash": "c786c1442c91f69f2c8d2fc06ce12612bc74475056ae159a58bcfe872bba58fa",
+      "contextNote": "4. 模型邊界：管口端校正與非圓柱管形 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-e4744cf1",
+      "articleId": "art-acoustic-pipe-resonance",
+      "sectionId": "sec-4-8f6549",
+      "sectionTitle": "4. 模型邊界：管口端校正與非圓柱管形",
+      "paragraphIndex": 0,
+      "exactQuote": "此外，圓錐管（如薩克斯風與雙簧管）雖然一端閉合，但因球面波幾何特性仍能產生完整的整數諧波序列。",
+      "charStart": 1708,
+      "charEnd": 1755,
+      "contentHash": "e4744cf1b6110abbe3b8511a1470cc4cdb16200840cde57ac4cfabbbbd8d5709",
+      "contextNote": "4. 模型邊界：管口端校正與非圓柱管形 · 第 1 段"
+    }
+  ],
   "art-neuron-action-potential": [
     {
       "sentenceId": "sent-31478560",
@@ -4431,6 +4565,152 @@
       "charEnd": 7921,
       "contentHash": "6932fdf390a9a74ceb969f53115ce2412595e5492cd5952438f0b18d9889ab53",
       "contextNote": "五、從絕緣體到光學與聲學：一切波的共同宿命 · 第 3 段"
+    }
+  ],
+  "art-archimedes-iceberg-buoyancy": [
+    {
+      "sentenceId": "sent-7619e161",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-1-3e9da9",
+      "sectionTitle": "1. 靜水壓力差如何產生阿基米德浮力？",
+      "paragraphIndex": 0,
+      "exactQuote": "靜止流體中的壓力隨深度增加（$P = P_0 + \\rho_f g h$），因此浸在流體中的物體底部所受向上的壓力總是大於頂部向下的壓力。",
+      "charStart": 0,
+      "charEnd": 69,
+      "contentHash": "7619e1619c2c71662af3942ec63345d7dd5e68b05d96292bae156ed141ddbf5b",
+      "contextNote": "1. 靜水壓力差如何產生阿基米德浮力？ · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-e1ef1e23",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-1-3e9da9",
+      "sectionTitle": "1. 靜水壓力差如何產生阿基米德浮力？",
+      "paragraphIndex": 0,
+      "exactQuote": "將整個浸沒表面的靜水壓力做面積分，淨向上合力即為阿基米德浮力，大小等於排開流體的重量 $F_B = \\rho_f V_{\\mathrm{sub}} g$。",
+      "charStart": 70,
+      "charEnd": 147,
+      "contentHash": "e1ef1e23b32b56171ab8ca7b183ad4695268dc74ae5b59a77243778e39ac98f6",
+      "contextNote": "1. 靜水壓力差如何產生阿基米德浮力？ · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c47bc27e",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-1-3e9da9",
+      "sectionTitle": "1. 靜水壓力差如何產生阿基米德浮力？",
+      "paragraphIndex": 1,
+      "exactQuote": "當平均密度為 $\\rho_o$、總體積為 $V$ 的剛體靜止漂浮於密度為 $\\rho_f$ 的流體表面（$\\rho_o < \\rho_f$）時，向下的重力 $\\rho_o V g$ 與向上的浮力 $\\rho_f V_{\\mathrm{sub}} g$ 平衡，兩邊的 $g$ 恰好消去：",
+      "charStart": 296,
+      "charEnd": 438,
+      "contentHash": "c47bc27ee3072e9b7035726e81044f9ba2597ed81d95cd007c6ec5635163c50b",
+      "contextNote": "1. 靜水壓力差如何產生阿基米德浮力？ · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-7115d37a",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-1-3e9da9",
+      "sectionTitle": "1. 靜水壓力差如何產生阿基米德浮力？",
+      "paragraphIndex": 3,
+      "exactQuote": "露出水面的體積比例則為 $1 - \\rho_o/\\rho_f$。",
+      "charStart": 583,
+      "charEnd": 615,
+      "contentHash": "7115d37a5210a352e9e109395a12f59fce4af7fe9458b3b77ad613326725f1dc",
+      "contextNote": "1. 靜水壓力差如何產生阿基米德浮力？ · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-8698109d",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-2-c6eafa",
+      "sectionTitle": "2. 海水、淡水與不同材質的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "代入上述均勻密度理想模型，可以清楚看到流體與物體密度如何決定吃水比例：",
+      "charStart": 650,
+      "charEnd": 685,
+      "contentHash": "8698109d5ee6a44e1a551c132fdbd5a0e46344ca40bb3134681eaafcca0fb7b3",
+      "contextNote": "2. 海水、淡水與不同材質的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-f9aeda97",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-2-c6eafa",
+      "sectionTitle": "2. 海水、淡水與不同材質的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **純冰（$\\rho_o = 917\\ \\mathrm{kg/m^3}$）漂浮於標準海水（$\\rho_f = 1,025\\ \\mathrm{kg/m^3}$）**：浸沒體積比例為 $917 / 1025 = 89.46\\%$，露出海面僅 $10.54\\%$。",
+      "charStart": 723,
+      "charEnd": 854,
+      "contentHash": "f9aeda97a3e8690b76d1466e29de9a3804ab048b7fabafd59cd94ee75163c764",
+      "contextNote": "2. 海水、淡水與不同材質的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-6dee9e5a",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-2-c6eafa",
+      "sectionTitle": "2. 海水、淡水與不同材質的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **純冰漂浮於淡水（$\\rho_f = 1,000\\ \\mathrm{kg/m^3}$）**：因淡水密度略低於海水，冰塊必須沉得更深才能排開等重的水，浸沒比例升至 $91.70\\%$（露出 $8.30\\%$）。",
+      "charStart": 855,
+      "charEnd": 962,
+      "contentHash": "6dee9e5ac6f6e2a8ea2dcfb5341e7bb2ec97fa5dfb814f16be109693e2688f88",
+      "contextNote": "2. 海水、淡水與不同材質的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-cdcd94b5",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-2-c6eafa",
+      "sectionTitle": "2. 海水、淡水與不同材質的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **橡木（$\\rho_o = 700\\ \\mathrm{kg/m^3}$）漂浮於淡水**：浸沒比例為 $70.00\\%$，露出水面 $30.00\\%$。",
+      "charStart": 963,
+      "charEnd": 1041,
+      "contentHash": "cdcd94b5a907030e09c21d895ed2f52ad3af9f017378cdf94bb0764a5df5bfb3",
+      "contextNote": "2. 海水、淡水與不同材質的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-9feb22db",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-2-c6eafa",
+      "sectionTitle": "2. 海水、淡水與不同材質的定量對照",
+      "paragraphIndex": 2,
+      "exactQuote": "若物體密度大於流體密度（$\\rho_o > \\rho_f$），即使完全浸沒（$V_{\\mathrm{sub}} = V$）浮力仍小於重力，物體便會下沉至底部。",
+      "charStart": 1362,
+      "charEnd": 1441,
+      "contentHash": "9feb22dbb0663ffda3f38da4a0672eff16d7c2db4b53bddb2506b957a3b7b04f",
+      "contextNote": "2. 海水、淡水與不同材質的定量對照 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-10711867",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-3-c38d4a",
+      "sectionTitle": "3. 互動實驗：調整物體與流體密度",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換純冰／海水、純冰／淡水與橡木／淡水預設，或自行滑動物體密度 $\\rho_o$ 與流體密度 $\\rho_f$，觀察浸沒比例與吃水線的即時變化。",
+      "charStart": 1523,
+      "charEnd": 1606,
+      "contentHash": "107118676bcd2ff2d7d3aeb44c9faef3d714ce20ed48309e4c149f1a948058af",
+      "contextNote": "3. 互動實驗：調整物體與流體密度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-cdaf36e9",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-4-7c267f",
+      "sectionTitle": "4. 模型邊界：體積比例不等於水下深度比例",
+      "paragraphIndex": 0,
+      "exactQuote": "必須特別區分「浸沒**體積**比例」與「水下**深度**比例」：只有當物體為上下截面積完全相同的柱體（例如理想方塊或平板狀冰山）時，吃水深度比例才等於 $89.46\\%$。",
+      "charStart": 1692,
+      "charEnd": 1778,
+      "contentHash": "cdaf36e94f8ffa7c8717f1872c2812174cec53ffd000d175d4f0b1d8e53a2711",
+      "contextNote": "4. 模型邊界：體積比例不等於水下深度比例 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-37463b15",
+      "articleId": "art-archimedes-iceberg-buoyancy",
+      "sectionId": "sec-4-7c267f",
+      "sectionTitle": "4. 模型邊界：體積比例不等於水下深度比例",
+      "paragraphIndex": 0,
+      "exactQuote": "真實冰山往往呈上窄下寬或鋸齒狀不規則幾何，且由積雪壓實形成的冰川冰內部含有大量氣泡，平均密度常低於純冰的 $917\\ \\mathrm{kg/m^3}$；此外，微尺度物體還須額外考量表面張力的貢獻。",
+      "charStart": 1779,
+      "charEnd": 1877,
+      "contentHash": "37463b15ceb8236e8ca5e777a8c94703752473c0b24e9af295bd09c2887d995f",
+      "contextNote": "4. 模型邊界：體積比例不等於水下深度比例 · 第 1 段"
     }
   ],
   "art-arrhenius-activation-energy": [
@@ -31205,6 +31485,164 @@
       "charEnd": 5235,
       "contentHash": "961942bb608726c492279846423ce54c09eba68724fc86e6b440afd105fae6f8",
       "contextNote": "四、真實星際任務的修正因子 · 第 1 段"
+    }
+  ],
+  "art-hookes-law-springs": [
+    {
+      "sentenceId": "sent-be34e7cf",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-1-5900dc",
+      "sectionTitle": "1. 胡克定律與串並聯的等效勁度",
+      "paragraphIndex": 0,
+      "exactQuote": "在線性彈性極限內，理想無質量彈簧的回復力大小與伸長量 $x$ 成正比，即 $F = kx$，其中 $k$ 為勁度係數（單位 $\\mathrm{N/m}$）。",
+      "charStart": 0,
+      "charEnd": 78,
+      "contentHash": "be34e7cf1c5b40aefae816abca115ef91c2b27a0b99beae6cffb3aa8419324c6",
+      "contextNote": "1. 胡克定律與串並聯的等效勁度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-0a8bdfba",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-1-5900dc",
+      "sectionTitle": "1. 胡克定律與串並聯的等效勁度",
+      "paragraphIndex": 0,
+      "exactQuote": "若將兩條勁度分別為 $k_1$、$k_2$ 的彈簧組合：",
+      "charStart": 79,
+      "charEnd": 107,
+      "contentHash": "0a8bdfbad28558798b552dca74dfaf653af50bd1db8aa5f51642160ab494f37c",
+      "contextNote": "1. 胡克定律與串並聯的等效勁度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-345fe146",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-1-5900dc",
+      "sectionTitle": "1. 胡克定律與串並聯的等效勁度",
+      "paragraphIndex": 1,
+      "exactQuote": "- **並聯（Parallel）**：兩條彈簧的伸長量相同（$x_1 = x_2 = x$），共同分擔外力 $F = F_1 + F_2 = (k_1 + k_2)x$，故等效勁度直接相加：",
+      "charStart": 216,
+      "charEnd": 311,
+      "contentHash": "345fe1467ac191d2e10e1330a8515eca566d19492f70628304498011218277ee",
+      "contextNote": "1. 胡克定律與串並聯的等效勁度 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-af7f733e",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-1-5900dc",
+      "sectionTitle": "1. 胡克定律與串並聯的等效勁度",
+      "paragraphIndex": 3,
+      "exactQuote": "- **串聯（Series）**：兩條彈簧承受相同的內部張力（$F_1 = F_2 = F$），總伸長量為兩者之和 $x = x_1 + x_2 = F/k_1 + F/k_2$，故等效勁度的倒數相加：",
+      "charStart": 409,
+      "charEnd": 510,
+      "contentHash": "af7f733eba4f433e64eb75c3055b5db4a053cb8e042ad8f20fc306adb5715190",
+      "contextNote": "1. 胡克定律與串並聯的等效勁度 · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-2d7dd7ab",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-2-f7dd9e",
+      "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+      "paragraphIndex": 0,
+      "exactQuote": "由功與能量定理，將等效勁度為 $k_{\\mathrm{eq}}$ 的彈簧拉長至平衡位置 $x = F/k_{\\mathrm{eq}}$ 所儲存的彈性位能為：",
+      "charStart": 614,
+      "charEnd": 692,
+      "contentHash": "2d7dd7ab9d0052546cdf19c5821944b85f144e7fca44684db2023425a1cf5907",
+      "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-8b2bc925",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-2-f7dd9e",
+      "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+      "paragraphIndex": 2,
+      "exactQuote": "以兩條相同彈簧（$k_1 = k_2 = 100\\ \\mathrm{N/m}$）承受靜載重 $F = 20.0\\ \\mathrm{N}$ 為例：",
+      "charStart": 773,
+      "charEnd": 845,
+      "contentHash": "8b2bc9250fc5f0e54ac25182e3efd9c942a6dd22828b35febf7054b25b143b48",
+      "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-6a5f748b",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-2-f7dd9e",
+      "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+      "paragraphIndex": 3,
+      "exactQuote": "- **單條基準**：$k_{\\mathrm{eq}} = 100.0\\ \\mathrm{N/m}$，伸長 $x = 20.0\\ \\mathrm{cm}$，儲能 $U = 2.00\\ \\mathrm{J}$。",
+      "charStart": 920,
+      "charEnd": 1024,
+      "contentHash": "6a5f748bceea196bb8b63d8f5ecb55cf9f23a19e69a89a3e1909f9a7fbd06967",
+      "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-3a751adc",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-2-f7dd9e",
+      "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+      "paragraphIndex": 3,
+      "exactQuote": "- **並聯兩條**：$k_{\\mathrm{eq}} = 200.0\\ \\mathrm{N/m}$，伸長縮半為 $x = 10.0\\ \\mathrm{cm}$，儲能減半為 $U = 1.00\\ \\mathrm{J}$。",
+      "charStart": 1025,
+      "charEnd": 1135,
+      "contentHash": "3a751adc4e5c89482e8396d7be1b7f77686c004ff7e4c4f3c812d2016f040e42",
+      "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-cdbeea71",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-2-f7dd9e",
+      "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+      "paragraphIndex": 3,
+      "exactQuote": "- **串聯兩條**：$k_{\\mathrm{eq}} = 50.0\\ \\mathrm{N/m}$，總伸長增至 $x = 40.0\\ \\mathrm{cm}$，儲能增至 $U = 4.00\\ \\mathrm{J}$，恰為並聯的四倍。",
+      "charStart": 1136,
+      "charEnd": 1252,
+      "contentHash": "cdbeea71886499ef2f26aa3f34af23c12e0abc14453f9b5ac7ef6657b8ab3c81",
+      "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-64ee8ba4",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-2-f7dd9e",
+      "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+      "paragraphIndex": 4,
+      "exactQuote": "這提醒我們比較儲能時必須區分「固定外力 $F$」與「固定位移 $x$」：固定位移時較硬的並聯儲能較多（$U \\propto k_{\\mathrm{eq}}$），但固定外力時較軟的串聯拉得更長，因此儲能反而更多（$U \\propto 1/k_{\\mathrm{eq}}$）。",
+      "charStart": 1587,
+      "charEnd": 1723,
+      "contentHash": "64ee8ba43331940e042aea9322a8f5a3f569eaaf84def257d89f824b0ea087c4",
+      "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 5 段"
+    },
+    {
+      "sentenceId": "sent-a906e01f",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-3-f2d3db",
+      "sectionTitle": "3. 互動實驗：切換單條、並聯與串聯彈簧",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以調整 $k_1$、$k_2$ 與外力 $F$，並切換單條、並聯與串聯模式，即時對照等效勁度、平衡伸長量與彈性位能。",
+      "charStart": 1862,
+      "charEnd": 1930,
+      "contentHash": "a906e01f6698cc42c12bd1cc8bbe2f7a9f816483d4136406d2e86c2c9a4ff243",
+      "contextNote": "3. 互動實驗：切換單條、並聯與串聯彈簧 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-a2288581",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-4-542e93",
+      "sectionTitle": "4. 模型邊界：非線性、彈簧自重與塑性降伏",
+      "paragraphIndex": 0,
+      "exactQuote": "上述公式建立在無質量、小變形且完全線性彈性的理想模型上。",
+      "charStart": 2001,
+      "charEnd": 2029,
+      "contentHash": "a2288581c7f94aa36325a1ef06021523815e8e2409968f7c359b8fb65fece96b",
+      "contextNote": "4. 模型邊界：非線性、彈簧自重與塑性降伏 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-d9186480",
+      "articleId": "art-hookes-law-springs",
+      "sectionId": "sec-4-542e93",
+      "sectionTitle": "4. 模型邊界：非線性、彈簧自重與塑性降伏",
+      "paragraphIndex": 0,
+      "exactQuote": "真實金屬螺旋彈簧若拉伸超過彈性極限會發生不可逆的塑性變形，壓縮到底則會線圈密合而剛度驟增；在高速振動情境下，彈簧自身質量也會影響自然頻率，不能再完全忽略。",
+      "charStart": 2030,
+      "charEnd": 2107,
+      "contentHash": "d9186480797f96b17628ddd7f67b9025d7469966aad14efcff167aa24e3a046a",
+      "contextNote": "4. 模型邊界：非線性、彈簧自重與塑性降伏 · 第 1 段"
     }
   ],
   "art-insect-flight-lev": [

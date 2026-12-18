@@ -1,0 +1,96 @@
+{
+  "articleId": "art-hookes-law-springs",
+  "slug": "hookes-law-series-parallel-springs",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-18T18:20:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-moyer-1977",
+        "citation": "Moyer, A. E. (1977). \"Robert Hooke's Ambiguous Presentation of 'Hooke's Law'.\" Isis, 68(2), 266–275.",
+        "doi": "10.1086/351771",
+        "peerReviewStatus": "已完成同行評審 (Isis 科學史期刊)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Albert E. Moyer",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Isis Vol. 68, No. 2, pp. 266–275 (1977), DOI: 10.1086/351771：確認胡克定律歷史文獻與線性彈性表述。"
+        },
+        "verifiedClaims": [
+          "在線性彈性極限內，理想無質量彈簧遵循 F = kx"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "胡克定律與線性彈性回復力"
+          ],
+          "empiricalFindings": [
+            "金屬彈簧於彈性限度內呈近似線性伸長"
+          ],
+          "hypothesesAndModels": [
+            "忽略彈簧自重、塑性降伏與線圈密合之理想模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "peerReviewStatus": "權威大學力學教科書（Cambridge University Press 第二版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Daniel Kleppner (MIT)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press DOI 10.1017/CBO9781139013963：確認串並聯彈簧等效勁度與彈性位能推導。"
+        },
+        "verifiedClaims": [
+          "k₁ = k₂ = 100 N/m 承受 20.0 N 時，並聯 k_eq = 200.0 N/m (10.0 cm / 1.00 J)，串聯 k_eq = 50.0 N/m (40.0 cm / 4.00 J)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "並聯勁度相加、串聯倒數相加與位能 U = F²/(2k_eq)"
+          ],
+          "empiricalFindings": [
+            "固定外力下較軟串聯系統儲能較高"
+          ],
+          "hypothesesAndModels": [
+            "靜力平衡一維理想線性網路模型"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "k_{\\mathrm{eq,p}} = k_1 + k_2, \\quad k_{\\mathrm{eq,s}} = \\frac{k_1 k_2}{k_1 + k_2}, \\quad U = \\frac{F^2}{2 k_{\\mathrm{eq}}}",
+        "unitConsistency": "N² / (N/m) = N·m = J，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 F = k_eq x 與 U = F²/(2k_eq) 計算單條、並聯與串聯平衡伸長量與儲能",
+      "numericalMethod": "精確解析計算，k₁=k₂=100 N/m, F=20 N 輸出並聯 10.0 cm / 1.00 J、單條 20.0 cm / 2.00 J、串聯 40.0 cm / 4.00 J",
+      "modelAssumptionsAndLimits": "理想無質量線性彈簧模型（2026-12-17 排程補發，實際生成與提交於 2026-12-18）"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "串並聯四倍伸長落差 -> 力平衡與幾何相加推導 -> 固定外力下儲能比較 -> 互動模擬器 -> 塑性降伏與自重邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "等效勁度（Equivalent Stiffness, k_eq）",
+        "intuitiveExplanation": "把多條彈簧組成的網路視為單一條虛擬彈簧時，每拉長一公尺所需的等效外力"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "把兩條相同彈簧並聯與串聯掛上同一個重物，伸長量與儲能為何差了四倍？",
+    "interactiveRole": "SpringNetworkSimulator 讓讀者即時切換單條／並聯／串聯並調整 k₁、k₂ 與載重 F"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "2026-12-17 排程補發（實際生成與提交於 2026-12-18，編輯期別歸 2026-12-17）；明確區分固定外力與固定位移下的儲能比較"
+  ],
+  "unconfirmedLimits": [
+    "未納入大變形幾何非線性、塑性降伏與高速振動彈簧自重效應"
+  ]
+}

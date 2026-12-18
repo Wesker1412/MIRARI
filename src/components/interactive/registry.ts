@@ -141,6 +141,9 @@ import { FaradayElectrolysisSimulator } from '../article/FaradayElectrolysisSimu
 import { RocketEquationSimulator } from '../article/RocketEquationSimulator';
 import { ThinFilmInterferenceSimulator } from '../article/ThinFilmInterferenceSimulator';
 import { EddyCurrentBrakeSimulator } from '../article/EddyCurrentBrakeSimulator';
+import { SpringNetworkSimulator } from '../article/SpringNetworkSimulator';
+import { ArchimedesBuoyancySimulator } from '../article/ArchimedesBuoyancySimulator';
+import { AcousticPipeSimulator } from '../article/AcousticPipeSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1698,6 +1701,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['法拉第電磁感應', '冷次定律', '渦電流', '終端速度'],
     component: EddyCurrentBrakeSimulator,
+  },
+  SpringNetworkSimulator: {
+    id: 'SpringNetworkSimulator',
+    nameZh: '胡克定律與串並聯彈簧模擬器',
+    descriptionZh: '於理想無質量線性彈簧模型對照 k₁ = k₂ = 100 N/m 承受 20.0 N 載重時，並聯（10.0 cm / 1.00 J）與串聯（40.0 cm / 4.00 J）的四倍落差。',
+    parameters: [],
+    keyConcepts: ['胡克定律', '彈簧串並聯', '等效勁度', '彈性位能'],
+    component: SpringNetworkSimulator,
+  },
+  ArchimedesBuoyancySimulator: {
+    id: 'ArchimedesBuoyancySimulator',
+    nameZh: '阿基米德浮力與浸沒體積比例模擬器',
+    descriptionZh: '以 V_sub/V = ρ_o/ρ_f 對照純冰於海水（89.46%）、純冰於淡水（91.70%）與橡木於淡水（70.00%）之理想均勻柱體浸沒比例。',
+    parameters: [],
+    keyConcepts: ['阿基米德原理', '浮力', '密度比', '流體靜力學'],
+    component: ArchimedesBuoyancySimulator,
+  },
+  AcousticPipeSimulator: {
+    id: 'AcousticPipeSimulator',
+    nameZh: '開管／閉管空氣柱駐波模擬器',
+    descriptionZh: '於一維理想空氣柱模型（c = 343.0 m/s, L = 0.500 m）對照兩端開管（343.0/686.0/1,029.0 Hz）與一端閉管（171.5/514.5/857.5 Hz）駐波與諧波序列。',
+    parameters: [],
+    keyConcepts: ['駐波', '聲學共振', '開管與閉管', '奇次諧波'],
+    component: AcousticPipeSimulator,
   },
 };
 

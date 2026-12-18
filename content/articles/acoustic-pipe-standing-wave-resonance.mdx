@@ -1,0 +1,76 @@
+---
+id: "art-acoustic-pipe-resonance"
+slug: "acoustic-pipe-standing-wave-resonance"
+version: 1
+publishedDate: "2026-12-17"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "boundary_condition_harmonics"
+format: "depth"
+formatBadgeText: "聲學與波動"
+title: "把吹奏中的開管尾端封住，音高為何瞬間掉一個八度？空氣柱駐波與奇次諧波"
+subtitle: "從管口邊界條件推導開管與閉管的共振頻率序列，聽懂長笛與單簧管音色差異的物理根源"
+summary: "（2026-12-17 排程補發，實際生成與提交於 2026-12-18）在忽略管口端校正的一維理想空氣柱模型（聲速 c = 343.0 m/s）下，長度 L = 0.500 m 的兩端開管基頻為 f₁ = c/(2L) = 343.0 Hz 並包含所有整數諧波（343.0、686.0、1,029.0 Hz）；若將一端封閉，基頻降至 f₁ = c/(4L) = 171.5 Hz（恰低一個八度），且僅允許奇數諧波（171.5、514.5、857.5 Hz）。"
+topicIds:
+  - "topic-classical-mechanics"
+  - "topic-optics-photonics"
+tags:
+  - "駐波"
+  - "聲學共振"
+  - "開管與閉管"
+  - "諧波序列"
+  - "管樂器物理"
+difficultyLevel: "intro"
+interactiveComponent: "AcousticPipeSimulator"
+interactiveType: "acoustic_pipe_resonance"
+estimatedReadTimeMinutes: 9
+leadParagraph: "如果你把一根兩端開口的圓管吹響，接著用手掌把尾端封住再吹一次，音高不只會立刻往下掉整整一個八度，連音色都會變得更空靈低沉。這不是因為管子變長了，而是封住尾端瞬間改寫了空氣分子的邊界條件，把原本能容納的半波長變成了四分之一波長。"
+quoteLead: "開口處壓力貼近大氣壓、閉口處空氣無法移動——這兩個看似樸素的邊界條件，直接決定了管樂器能唱出哪些泛音。"
+authors:
+  - name: "MIRARI 聲學與波動組"
+    role: "科學撰稿"
+references:
+  - id: "ref-fletcher-1998"
+    citation: "Fletcher, N. H., & Rossing, T. D. (1998). The Physics of Musical Instruments (2nd ed.). Springer."
+    doi: "10.1007/978-0-387-21603-4"
+    url: "https://doi.org/10.1007/978-0-387-21603-4"
+  - id: "ref-levine-1948"
+    citation: "Levine, H., & Schwinger, J. (1948). \"On the Radiation of Sound from an Unflanged Circular Pipe.\" Physical Review, 73(4), 383–406."
+    doi: "10.1103/PhysRev.73.383"
+    url: "https://doi.org/10.1103/PhysRev.73.383"
+---
+
+## 1. 兩端開管與一端閉管的邊界條件
+
+在忽略管口端校正與黏滯熱損耗的一維理想圓柱空氣柱模型中，聲波在管內來回反射並干涉形成駐波。開口端與外界大氣連通，近似為位移波腹（壓力波節）；封閉端有剛性管壁阻擋，空氣分子位移必須為零，為位移波節（壓力波腹）。
+
+- **兩端開管（Open–Open）**：兩端皆為位移波腹，管長 $L$ 必須容納整數個半波長（$L = n \lambda_n / 2$），因此允許所有正整數諧波：
+
+$$
+f_n = n \frac{c}{2L}, \qquad n = 1, 2, 3, \dots
+$$
+
+- **一端閉管（Closed–Open）**：一端為波節、一端為波腹，管長 $L$ 只能容納奇數個四分之一波長（$L = n \lambda_n / 4$），因此僅允許奇數諧波：
+
+$$
+f_n = n \frac{c}{4L}, \qquad n = 1, 3, 5, \dots
+$$
+
+## 2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音
+
+取室溫約 $20^\circ\mathrm{C}$ 乾燥空氣聲速 $c = 343.0\ \mathrm{m/s}$、管長 $L = 0.500\ \mathrm{m}$ 代入上述理想模型：
+
+- **兩端開管**：基頻 $f_1 = 343.0\ \mathrm{Hz}$，第二諧波 $f_2 = 686.0\ \mathrm{Hz}$，第三諧波 $f_3 = 1,029.0\ \mathrm{Hz}$。
+- **一端閉管**：基頻 $f_1 = 171.5\ \mathrm{Hz}$，恰好是開管基頻的一半——在音樂上即為**低一個八度**；下一個共振模態跳至第三諧波 $f_3 = 514.5\ \mathrm{Hz}$（高出十二度），再其次為第五諧波 $f_5 = 857.5\ \mathrm{Hz}$，所有偶數諧波皆被邊界條件禁止。
+
+這也是為何近似兩端開管的長笛擁有完整整數諧波，而近似一端閉管圓柱的單簧管在低音區特別強調奇數諧波，呈現出獨特的木質空靈音色。
+
+## 3. 互動實驗：切換開管／閉管與共振模態
+
+在下方模擬器中，你可以切換兩端開管與一端閉管、調整管長 $L$ 與共振模態，即時觀察管內空氣位移駐波波形與前三個允許共振頻率。
+
+<InteractiveExperiment id="AcousticPipeSimulator" />
+
+## 4. 模型邊界：管口端校正與非圓柱管形
+
+真實圓管開口處的聲波不會在幾何管口瞬間變成平面波，而是會稍微向外輻射延伸，使等效聲學長度略大於幾何管長（對無凸緣圓管，每個開口端的低頻端校正約為 $0.61 a$，$a$ 為管半徑，詳見 Levine & Schwinger 1948），因此實測共振頻率會略低於理想公式值。此外，圓錐管（如薩克斯風與雙簧管）雖然一端閉合，但因球面波幾何特性仍能產生完整的整數諧波序列。

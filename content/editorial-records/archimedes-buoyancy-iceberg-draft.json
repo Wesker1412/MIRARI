@@ -1,0 +1,96 @@
+{
+  "articleId": "art-archimedes-iceberg-buoyancy",
+  "slug": "archimedes-buoyancy-iceberg-draft",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-18T18:20:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-lima-2012",
+        "citation": "Lima, F. M. S. (2012). \"Using surface integrals for checking Archimedes' law of buoyancy.\" European Journal of Physics, 33(1), 101–113.",
+        "doi": "10.1088/0143-0807/33/1/009",
+        "peerReviewStatus": "已完成同行評審 (European Journal of Physics)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Fábio M. S. Lima (University of Brasília)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Eur. J. Phys. Vol. 33, No. 1, pp. 101–113 (2012), DOI: 10.1088/0143-0807/33/1/009：確認由靜水壓力面積分推導阿基米德浮力。"
+        },
+        "verifiedClaims": [
+          "靜止均勻流體中浸沒表面之靜水壓力面積分等於排開流體重量"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "阿基米德浮力定律與漂浮平衡 V_sub/V = ρ_o/ρ_f"
+          ],
+          "empiricalFindings": [
+            "純冰 (917 kg/m³) 於海水 (1,025 kg/m³) 浸沒比例 89.46%，於淡水 (1,000 kg/m³) 91.70%"
+          ],
+          "hypothesesAndModels": [
+            "均勻密度剛體與靜止不可壓縮流體模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-kundu-2015",
+        "citation": "Kundu, P. K., Cohen, I. M., & Dowling, D. R. (2015). Fluid Mechanics (6th ed.). Academic Press.",
+        "doi": "10.1016/C2012-0-00611-4",
+        "peerReviewStatus": "權威流體力學教科書（Academic Press 第六版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Pijush K. Kundu",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Academic Press DOI 10.1016/C2012-0-00611-4：確認流體靜力學壓力分布與浮體平衡。"
+        },
+        "verifiedClaims": [
+          "不規則幾何浮體的水下深度比例不一定等於浸沒體積比例"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "流體靜力學壓力梯度與浮力中心"
+          ],
+          "empiricalFindings": [
+            "真實冰川冰因氣泡平均密度可低於純冰"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以等截面均勻柱體呈現浸沒體積比例"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{V_{\\mathrm{sub}}}{V} = \\frac{\\rho_o}{\\rho_f}",
+        "unitConsistency": "(kg/m³)/(kg/m³) = 無因次體積比，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 V_sub/V = min(1, ρ_o/ρ_f) 計算理想漂浮浸沒體積比例",
+      "numericalMethod": "精確解析計算，純冰/海水 89.46%、純冰/淡水 91.70%、橡木/淡水 70.00%",
+      "modelAssumptionsAndLimits": "等截面均勻密度剛體模型，未含表面張力與不規則幾何（2026-12-17 排程補發，實際生成與提交於 2026-12-18）"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "冰山九成在水下 -> 靜水壓力與浮力平衡 -> 海水/淡水/橡木對照 -> 互動模擬器 -> 體積比例不等於水下深度邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "阿基米德浮力（Archimedes' Buoyancy）",
+        "intuitiveExplanation": "流體深度越深壓力越大，對浸沒物體表面產生的淨向上壓力合力，大小等於排開流體的重量"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼海面上的冰山大約有九成體積都藏在水面以下？",
+    "interactiveRole": "ArchimedesBuoyancySimulator 讓讀者調整物體與流體密度，直觀觀察吃水線與浸沒體積比例"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "2026-12-17 排程補發（實際生成與提交於 2026-12-18，編輯期別歸 2026-12-17）；明確區分浸沒體積比例與不規則冰山水下深度比例"
+  ],
+  "unconfirmedLimits": [
+    "未納入冰山傾覆穩度力矩、氣泡密度梯度與微尺度表面張力"
+  ]
+}
