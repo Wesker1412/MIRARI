@@ -65555,38 +65555,38 @@
     {
       "sentenceId": "sent-bb9cc539",
       "articleId": "art-tsiolkovsky-rocket-equation",
-      "sectionId": "sec-4-8c2b26",
-      "sectionTitle": "4. 為什麼真實火箭必須分級？以及模型邊界",
+      "sectionId": "sec-4-a03826",
+      "sectionTitle": "4. 為什麼入軌火箭通常採用分級？以及模型邊界",
       "paragraphIndex": 0,
       "exactQuote": "既然在理想單級教學算例中，要達成 $\\Delta v = 9.4\\ \\mathrm{km/s}$ 時，結構乾重與酬載合計的最終質量 $m_f$ 只剩約 $4.1\\%$ 的額度，任何稍微厚重一點的推進劑儲槽都會把酬載空間擠壓殆盡。",
       "charStart": 2270,
       "charEnd": 2384,
       "contentHash": "bb9cc5392b3e28ef2345994dd889d72463d3ac411991c9bff0cb996dde80ce3a",
-      "contextNote": "4. 為什麼真實火箭必須分級？以及模型邊界 · 第 1 段"
+      "contextNote": "4. 為什麼入軌火箭通常採用分級？以及模型邊界 · 第 1 段"
     },
     {
-      "sentenceId": "sent-cfb28c6d",
+      "sentenceId": "sent-91820279",
       "articleId": "art-tsiolkovsky-rocket-equation",
-      "sectionId": "sec-4-8c2b26",
-      "sectionTitle": "4. 為什麼真實火箭必須分級？以及模型邊界",
+      "sectionId": "sec-4-a03826",
+      "sectionTitle": "4. 為什麼入軌火箭通常採用分級？以及模型邊界",
       "paragraphIndex": 0,
-      "exactQuote": "工程上的解方是**多級火箭（staging）**：在低層推進劑燒完後，直接拋棄已經空掉的巨型儲槽與第一級發動機，讓後續級數不必繼續白白加速無用的空殼，將總 $\\Delta v$ 拆成數個較小質量比的總和。",
+      "exactQuote": "工程上的常見做法是**多級火箭（staging）**：在低層推進劑燒完後，直接拋棄已經空掉的巨型儲槽與第一級發動機，讓後續級數不必繼續白白加速無用的空殼，總速度增量是各級提供的速度增量之和。",
       "charStart": 2385,
-      "charEnd": 2487,
-      "contentHash": "cfb28c6d9af4b38cfc6a59e1d1d2c6eb2838318cf3de6092be63f601262b0313",
-      "contextNote": "4. 為什麼真實火箭必須分級？以及模型邊界 · 第 1 段"
+      "charEnd": 2480,
+      "contentHash": "91820279e84f00f6d0a605b5df9aa8635a96d76b4988ce354f6addd31463d05f",
+      "contextNote": "4. 為什麼入軌火箭通常採用分級？以及模型邊界 · 第 1 段"
     },
     {
       "sentenceId": "sent-7c675193",
       "articleId": "art-tsiolkovsky-rocket-equation",
-      "sectionId": "sec-4-8c2b26",
-      "sectionTitle": "4. 為什麼真實火箭必須分級？以及模型邊界",
+      "sectionId": "sec-4-a03826",
+      "sectionTitle": "4. 為什麼入軌火箭通常採用分級？以及模型邊界",
       "paragraphIndex": 1,
       "exactQuote": "必須強調的是，上述公式為忽略重力損耗、大氣阻力與排氣壓力隨高度變化的理想單級模型；真實發射軌跡需透過分段數值積分求解，且液氫雖然比衝高，但密度極低、儲槽體積龐大，因此現代運載火箭常在第一級選用推力大、密度高的煤油或甲烷，上面級才採用高比衝的液氫或真空最佳化噴嘴。",
-      "charStart": 2706,
-      "charEnd": 2837,
+      "charStart": 2692,
+      "charEnd": 2823,
       "contentHash": "7c6751937445f96a1af8cd71db09c41b4ded1dc12020f348adfb28137568fc58",
-      "contextNote": "4. 為什麼真實火箭必須分級？以及模型邊界 · 第 2 段"
+      "contextNote": "4. 為什麼入軌火箭通常採用分級？以及模型邊界 · 第 2 段"
     }
   ],
   "art-turbulence-kolmogorov-cascade": [
