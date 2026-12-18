@@ -5,13 +5,14 @@ export const ArchimedesBuoyancySimulator: React.FC = () => {
   const [rhoFluid, setRhoFluid] = useState<number>(1025);
 
   const sinks = rhoObj > rhoFluid;
+  const neutral = rhoObj === rhoFluid;
   const subFrac = Math.min(1, rhoObj / rhoFluid);
   const subPct = subFrac * 100;
   const abovePct = (1 - subFrac) * 100;
 
   const waterY = 85;
   const blockH = 80;
-  const blockY = sinks ? 115 : waterY - (1 - subFrac) * blockH;
+  const blockY = sinks ? 115 : neutral ? waterY + 14 : waterY - (1 - subFrac) * blockH;
 
   return (
     <div className="my-6 rounded-xl border border-slate-200 bg-slate-50/80 p-4 sm:p-5 text-slate-800">
@@ -58,7 +59,9 @@ export const ArchimedesBuoyancySimulator: React.FC = () => {
         </div>
         <div className="rounded-lg bg-white p-2.5 border border-slate-200">
           <div className="text-xs text-slate-500">浮沉狀態</div>
-          <div className="font-mono text-base font-bold text-slate-800">{sinks ? '下沉（ρ_o > ρ_f）' : '穩定漂浮'}</div>
+          <div className="font-mono text-base font-bold text-slate-800">
+            {sinks ? '下沉（ρ_o > ρ_f）' : neutral ? '中性浮力（可懸浮）' : '穩定漂浮'}
+          </div>
         </div>
       </div>
 
@@ -67,13 +70,13 @@ export const ArchimedesBuoyancySimulator: React.FC = () => {
         <line x1="20" y1={waterY} x2="360" y2={waterY} stroke="#0284c7" strokeWidth="2" />
         <rect x="140" y={blockY} width="100" height={blockH} rx="6" fill="#f8fafc" stroke="#334155" strokeWidth="2" />
         <text x="190" y={blockY + blockH / 2 + 4} textAnchor="middle" fontSize="11" fontWeight="bold" fill="#1e293b">
-          {sinks ? '沉底' : `${subPct.toFixed(1)}% 在水下`}
+          {sinks ? '沉底' : neutral ? '完全浸沒（可懸浮）' : `${subPct.toFixed(1)}% 在水下`}
         </text>
         <text x="34" y={waterY - 6} fontSize="10" fill="#0369a1">水面</text>
       </svg>
 
       <p className="mt-2.5 text-xs text-slate-500">
-        註：示意圖以等截面均勻密度柱體呈現；真實不規則冰山之水下深度比例與體積比例並不完全等同。
+        註：示意圖以等截面均勻密度柱體呈現；當 ρ_o = ρ_f 時為完全浸沒之中性浮力，可懸浮於水中而未必浮在水面。真實不規則冰山之水下深度比例與體積比例並不完全等同。
       </p>
     </div>
   );

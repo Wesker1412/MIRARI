@@ -1,7 +1,7 @@
 {
   "articleId": "art-acoustic-pipe-resonance",
   "slug": "acoustic-pipe-standing-wave-resonance",
-  "title": "把吹奏中的開管尾端封住，音高為何瞬間掉一個八度？空氣柱駐波與奇次諧波",
+  "title": "同長度的管子封住一端，理想基頻為什麼減半？空氣柱駐波與奇次諧波",
   "knowledgePoints": [
     {
       "id": "kp-acoustic-pipe-1",
@@ -26,7 +26,7 @@
         "單簧管",
         "圓錐管"
       ],
-      "plainExplanation": "開口端聲波向外輻射產生約 0.61a 的低頻端校正，使等效聲學長度略長於幾何長度；圓錐管因球面波幾何特性仍能產生完整整數諧波。",
+      "plainExplanation": "開口端聲波向外輻射產生約 0.61a 的低頻端校正，使等效聲學長度略長於幾何長度，且實際發聲亦受激發方式影響；雙簧管與薩克斯風以低音端簧片提供近似閉端的圓錐腔，因球面波幾何特性仍能支持近似完整的整數諧波。",
       "anchorSentenceId": "sent-f9e09569"
     }
   ]

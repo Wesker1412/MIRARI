@@ -75,7 +75,7 @@
   },
   "readability": {
     "language": "繁體中文",
-    "pedagogyProgression": "封住開管尾端掉一個八度 -> 開口波腹與閉口波節邊界條件 -> 0.500 m 頻率序列對照 -> 互動模擬器 -> 端校正與圓錐管邊界",
+    "pedagogyProgression": "同長度封閉一端理想基頻減半 -> 開口聲壓擾動近零與閉口位移波節 -> 0.500 m 頻率序列對照 -> 互動模擬器 -> 端校正、激發方式與圓錐管邊界",
     "technicalTermsDemystified": [
       {
         "term": "位移波節與波腹（Displacement Node & Antinode）",
@@ -84,7 +84,7 @@
     ]
   },
   "aestheticsAndNarrative": {
-    "coreQuestion": "把一根吹奏中的開管尾端封住，音高為什麼會瞬間掉整整一個八度，還少了所有偶數泛音？",
+    "coreQuestion": "同幾何長度的理想空氣柱封住一端後，基頻為何減半且僅允許奇數諧波？",
     "interactiveRole": "AcousticPipeSimulator 繪製開管與閉管的空氣分子縱向位移包絡，並即時切換前三個共振模態"
   },
   "issuesIdentifiedAndCorrected": [
