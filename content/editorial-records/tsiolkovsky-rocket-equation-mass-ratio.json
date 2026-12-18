@@ -1,0 +1,96 @@
+{
+  "articleId": "art-tsiolkovsky-rocket-equation",
+  "slug": "tsiolkovsky-rocket-equation-mass-ratio",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-18T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-turner-2009",
+        "citation": "Turner, M. J. L. (2009). Rocket and Spacecraft Propulsion: Principles, Practice and New Developments (3rd ed.). Springer / Praxis Publishing.",
+        "doi": "10.1007/978-3-540-69203-4",
+        "peerReviewStatus": "權威學術專書（Springer / Praxis 航太推進教科書）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Martin J. L. Turner (University of Leicester)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Springer DOI 10.1007/978-3-540-69203-4：確認齊奧爾科夫斯基火箭方程推導、比衝定義與多級火箭質量比分析。"
+        },
+        "verifiedClaims": [
+          "在理想單級模型下，I_sp = 300 s (v_e = 2,942.0 m/s) 達成 Δv = 9.4 km/s 需質量比 24.413（推進劑占 95.9%）；I_sp = 450 s 降至 8.415（88.1%）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "齊奧爾科夫斯基火箭方程 Δv = I_sp g₀ ln(m₀/m_f)"
+          ],
+          "empiricalFindings": [
+            "近地軌道任務典型參考總 Δv 預算約 9.4 km/s（含重力與大氣阻力損耗估算）"
+          ],
+          "hypothesesAndModels": [
+            "理想單級模型忽略飛行中重力損耗、大氣阻力與噴嘴背壓變化"
+          ]
+        }
+      },
+      {
+        "id": "ref-sutton-2003",
+        "citation": "Sutton, G. P. (2003). \"History of Liquid Propellant Rocket Engines in the United States.\" Journal of Propulsion and Power, 19(6), 978–1007.",
+        "doi": "10.2514/2.6942",
+        "peerReviewStatus": "已完成同行評審 (AIAA Journal of Propulsion and Power)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "George P. Sutton",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 J. Propuls. Power Vol. 19, No. 6, pp. 978–1007 (2003), DOI: 10.2514/2.6942：確認煤油/液氧與液氫/液氧推進劑比衝與密度工程權衡。"
+        },
+        "verifiedClaims": [
+          "液氫比衝高但密度低，實務運載火箭常於第一級與上面級搭配不同推進劑組合"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "推進劑排氣速度與儲槽體積權衡"
+          ],
+          "empiricalFindings": [
+            "歷代液體火箭發動機實測比衝範圍"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以常數比衝繪製理想單級曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\Delta v = I_{\\mathrm{sp}} g_0 \\ln(m_0 / m_f)",
+        "unitConsistency": "(s)(m/s²)(無因次) = m/s，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 g₀ = 9.80665 m/s² 計算 m₀/m_f = exp(Δv / (I_sp g₀))",
+      "numericalMethod": "精確解析計算，於 I_sp = 300 s, Δv = 9.4 km/s 輸出 24.413 (95.9%)；I_sp = 450 s 輸出 8.415 (88.1%)",
+      "modelAssumptionsAndLimits": "忽略重力損耗、大氣阻力與背壓變化之理想單級模型"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "一公噸衛星需二十多公噸燃料 -> 動量守恆推導火箭方程 -> 300 s 與 450 s 指數對照 -> 互動模擬器 -> 多級火箭與推進劑密度權衡",
+    "technicalTermsDemystified": [
+      {
+        "term": "比衝（Specific Impulse, I_sp）",
+        "intuitiveExplanation": "衡量火箭發動機燃油效率的指標，乘以標準重力加速度 g₀ 即為有效排氣速度"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼要把一公噸衛星送進近地軌道，發射台上的火箭往往要裝超過二十公噸燃料？",
+    "interactiveRole": "RocketEquationSimulator 即時繪製質量比指數曲線並顯示推進劑與乾重占比"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 I_sp = 300/450 s 與 Δv = 3.0/6.0/9.4 km/s 之質量比與推進劑占比，確保正文與模擬器一致"
+  ],
+  "unconfirmedLimits": [
+    "未納入三維重力轉彎軌跡積分與大氣阻力模型"
+  ]
+}

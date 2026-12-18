@@ -1,0 +1,79 @@
+---
+id: "art-tsiolkovsky-rocket-equation"
+slug: "tsiolkovsky-rocket-equation-mass-ratio"
+version: 1
+publishedDate: "2026-12-18"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "exponential_mass_budget"
+format: "depth"
+formatBadgeText: "航太力學"
+title: "送一公噸衛星進軌道，火箭為什麼要裝二十多公噸燃料？齊奧爾科夫斯基火箭方程與指數暴政"
+subtitle: "從動量守恆推導質量比如何隨目標速度增量呈指數暴漲，以及多級火箭為何是太空飛行的必然解"
+summary: "在忽略重力與大氣阻力的理想單級火箭模型下，速度增量 Δv 僅隨初始與最終質量比 m₀/m_f 的對數成長；反過來看，所需初始質量隨 Δv/v_e 呈指數暴漲。以比衝 300 s 推算，要達成 9.4 km/s 的近地軌道參考 Δv 預算，理想單級質量比高達 24.413（推進劑占 95.9%）。"
+topicIds:
+  - "topic-astrophysics-cosmology"
+  - "topic-classical-mechanics"
+tags:
+  - "齊奧爾科夫斯基火箭方程"
+  - "比衝"
+  - "質量比"
+  - "多級火箭"
+  - "動量守恆"
+difficultyLevel: "intermediate"
+interactiveComponent: "RocketEquationSimulator"
+interactiveType: "tsiolkovsky_rocket_equation"
+estimatedReadTimeMinutes: 10
+leadParagraph: "發射一顆一公噸重的衛星到近地軌道，為什麼發射台上矗立的火箭往往重達數十甚至數百公噸？答案藏在 1903 年齊奧爾科夫斯基寫下的火箭方程裡：因為火箭必須把還沒燃燒的推進劑一起加速，目標速度增量每線性增加一點，所需的初始質量比就會呈指數急遽膨脹。"
+quoteLead: "火箭最沉重的負擔不是酬載，而是「用來推動還沒燒完的燃料的燃料」——每多要一分速度，起飛質量就得按指數倍增。"
+authors:
+  - name: "MIRARI 航太與力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-turner-2009"
+    citation: "Turner, M. J. L. (2009). Rocket and Spacecraft Propulsion: Principles, Practice and New Developments (3rd ed.). Springer / Praxis Publishing."
+    doi: "10.1007/978-3-540-69203-4"
+    url: "https://doi.org/10.1007/978-3-540-69203-4"
+  - id: "ref-sutton-2003"
+    citation: "Sutton, G. P. (2003). \"History of Liquid Propellant Rocket Engines in the United States.\" Journal of Propulsion and Power, 19(6), 978–1007."
+    doi: "10.2514/2.6942"
+    url: "https://doi.org/10.2514/2.6942"
+---
+
+## 1. 為什麼火箭不能像汽車一樣只算「油箱大小」？
+
+在無重力、無大氣阻力的理想空間裡，火箭靠高速向後噴出推進劑獲得反作用推力。設某一瞬間火箭總質量為 $m$、相對於火箭的有效排氣速度為常數 $v_e$，當它噴出微小質量 $-dm$ 時，由動量守恆可得 $m\,dv = -v_e\,dm$。
+
+將上式從初始起飛總質量 $m_0$ 積分至推進劑耗盡時的最終質量 $m_f$（含結構乾重與酬載），便得到齊奧爾科夫斯基火箭方程（Tsiolkovsky rocket equation）：
+
+$$
+\Delta v = v_e \ln\!\left(\frac{m_0}{m_f}\right) = I_{\mathrm{sp}} g_0 \ln\!\left(\frac{m_0}{m_f}\right)
+$$
+
+其中 $I_{\mathrm{sp}}$ 為比衝（單位為秒），$g_0 = 9.80665\ \mathrm{m/s^2}$ 為標準重力加速度，故 $v_e = I_{\mathrm{sp}} g_0$。將方程改寫成質量比形式，便能一眼看出航太界常說的「火箭方程暴政（tyranny of the rocket equation）」：
+
+$$
+\frac{m_0}{m_f} = \exp\!\left(\frac{\Delta v}{I_{\mathrm{sp}} g_0}\right)
+$$
+
+## 2. 指數暴漲的量化對照：300 s 與 450 s 比衝的巨大落差
+
+以典型煤油／液氧發動機的參考比衝 $I_{\mathrm{sp}} = 300\ \mathrm{s}$（$v_e = 2,942.0\ \mathrm{m/s}$）代入此理想單級模型：
+
+- 若目標 $\Delta v = 3.0\ \mathrm{km/s}$，質量比 $m_0/m_f = 2.772$，推進劑占初始總質量的 $63.9\%$。
+- 若目標加倍至 $\Delta v = 6.0\ \mathrm{km/s}$，質量比不是加倍，而是平方至 $7.686$，推進劑占比躍升至 $87.0\%$。
+- 若目標為近地軌道常用的參考總 $\Delta v$ 預算 $9.4\ \mathrm{km/s}$（已將軌道速度約 $7.8\ \mathrm{km/s}$ 與典型重力、大氣阻力損耗合併估算），理想單級質量比會暴增至 $24.413$，推進劑占比高達 $95.9\%$，留給箭體結構、發動機與衛星酬載的空間合計只剩 $4.1\%$。
+
+反之，若改用排氣速度更高的液氫／液氧推進劑（參考比衝 $I_{\mathrm{sp}} = 450\ \mathrm{s}$，$v_e = 4,413.0\ \mathrm{m/s}$），在同樣 $\Delta v = 9.4\ \mathrm{km/s}$ 下，質量比會大幅降至 $8.415$（推進劑占 $88.1\%$）。這正是提高比衝在深空任務中價值連城的原因。
+
+## 3. 互動實驗：調整比衝與目標速度增量
+
+在下方模擬器中，你可以滑動目標速度增量 $\Delta v$ 與比衝 $I_{\mathrm{sp}}$，即時觀察理想單級質量比 $m_0/m_f$ 與推進劑占比曲線如何隨指數函數陡升。
+
+<InteractiveComponent id="RocketEquationSimulator" />
+
+## 4. 為什麼真實火箭必須分級？以及模型邊界
+
+既然單級火箭要達成 $9.4\ \mathrm{km/s}$ 時，結構與酬載合計只剩約 $4.1\%$ 的質量額度，任何稍微厚重一點的燃料槽都會把酬載擠壓到零。工程上的解方是**多級火箭（staging）**：在低層燃料燒完後，直接拋棄已經空掉的巨型燃料槽與第一級發動機，讓後續級數不必繼續白白加速無用的空殼，將總 $\Delta v$ 拆成數個較小質量比的總和。
+
+必須強調的是，上述公式為忽略重力損耗、大氣阻力與排氣壓力隨高度變化的理想單級模型；真實發射軌跡需透過分段數值積分求解，且液氫雖然比衝高，但密度極低、儲槽體積龐大，因此現代運載火箭常在第一級選用推力大、密度高的煤油或甲烷，上面級才採用高比衝的液氫或真空最佳化噴嘴。

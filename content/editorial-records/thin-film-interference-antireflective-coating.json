@@ -1,0 +1,96 @@
+{
+  "articleId": "art-thin-film-antireflective",
+  "slug": "thin-film-interference-antireflective-coating",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-18T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-macleod-2010",
+        "citation": "Macleod, H. A. (2010). Thin-Film Optical Filters (4th ed.). CRC Press.",
+        "doi": "10.1201/9781420073034",
+        "peerReviewStatus": "權威光學鍍膜專書（CRC Press 第四版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "H. Angus Macleod (Thin Film Center)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 CRC Press DOI 10.1201/9781420073034：確認單層四分之一波長抗反射鍍膜條件 n₁ = √(n₀n₂) 與 Airy 反射率公式。"
+        },
+        "verifiedClaims": [
+          "正入射下 n₂ = 1.52 未鍍膜反射率 4.26%；99.64 nm 氟化鎂 (n₁ = 1.38) 於 550 nm 處反射率降至 1.26%"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "四分之一波長破壞性干涉與折射率幾何平均匹配條件"
+          ],
+          "empiricalFindings": [
+            "氟化鎂為常見耐磨低折射率單層抗反射鍍膜材料"
+          ],
+          "hypothesesAndModels": [
+            "正入射、無色散、無吸收之單層均勻薄膜模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-raut-2011",
+        "citation": "Raut, H. K., Ganesh, V. A., Nair, A. S., & Ramakrishna, S. (2011). \"Anti-reflective coatings: A critical, in-depth review.\" Energy & Environmental Science, 4(10), 3779–3804.",
+        "doi": "10.1039/C1EE01297E",
+        "peerReviewStatus": "已完成同行評審 (Royal Society of Chemistry, Energy & Environmental Science)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Hemant Kumar Raut (National University of Singapore)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Energy Environ. Sci. Vol. 4, pp. 3779–3804 (2011), DOI: 10.1039/C1EE01297E：確認單層與多層寬頻抗反射鍍膜之物理機制與應用。"
+        },
+        "verifiedClaims": [
+          "多層高低折射率交替鍍膜可將寬頻可見光反射率壓低至 0.5% 以下"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "多層干涉鍍膜可拓寬低反射波段"
+          ],
+          "empiricalFindings": [
+            "實際鏡頭與太陽能板廣泛採用多層或奈米結構抗反射層"
+          ],
+          "hypothesesAndModels": [
+            "模擬器呈現單層正入射光譜作為核心原理示範"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "d = \\frac{\\lambda_0}{4 n_1}, \\quad R_{\\min} = \\left(\\frac{n_1^2 - n_0 n_2}{n_1^2 + n_0 n_2}\\right)^2",
+        "unitConsistency": "nm / 無因次 = nm，反射率為無因次比例，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 Airy 單層正入射公式計算 380–750 nm 反射率光譜",
+      "numericalMethod": "精確解析計算，n₂ = 1.52 輸出未鍍膜 4.26%、MgF₂ (99.64 nm) 於 550 nm 輸出 1.26%",
+      "modelAssumptionsAndLimits": "正入射、無色散與無吸收之單層均勻薄膜模型"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "多鍍一層膜反而更少反光 -> 相位與振幅雙重條件 -> 氟化鎂 550 nm 精算與淡紫紅反光 -> 互動光譜模擬器 -> 斜入射與多層寬頻鍍膜邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "四分之一波長膜厚（Quarter-Wave Thickness）",
+        "intuitiveExplanation": "讓薄膜內來回光程恰好等於半個波長，使兩道反射波波峰對波谷彼此抵消的最小厚度"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼在玻璃鏡片上多鍍一層透明薄膜，反射光反而大幅減少並呈現淡紫紅色微光？",
+    "interactiveRole": "ThinFilmInterferenceSimulator 繪製 380–750 nm 反射光譜，讓讀者比較氟化鎂與理想匹配折射率"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 n₁_ideal = 1.233、d = 99.64 nm、R_bare = 4.26% 與 R_min = 1.26%，確保全文一致"
+  ],
+  "unconfirmedLimits": [
+    "未納入斜入射偏振分裂與材料色散曲線"
+  ]
+}

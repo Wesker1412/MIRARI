@@ -1,0 +1,79 @@
+---
+id: "art-thin-film-antireflective"
+slug: "thin-film-interference-antireflective-coating"
+version: 1
+publishedDate: "2026-12-18"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "optical_interference_design"
+format: "depth"
+formatBadgeText: "光學與光子學"
+title: "在鏡片上多鍍一層透明膜，反射光為什麼反而幾乎消失？薄膜干涉與抗反射鍍膜"
+subtitle: "剖析四分之一波長光程差與折射率匹配條件，看懂眼鏡與鏡頭為何常泛出淡紫紅色微光"
+summary: "在正入射、單層均勻無吸收薄膜模型下，當薄膜折射率介於空氣與玻璃之間（n₀ < n₁ < n₂）且膜厚取四分之一設計波長 d = λ₀/(4n₁) 時，前後兩介面反射波相差半個波長而發生破壞性干涉。對 n₂ = 1.52 的玻璃鍍上 99.64 nm 氟化鎂（n₁ = 1.38），550 nm 綠光單面反射率可由 4.26% 降至 1.26%。"
+topicIds:
+  - "topic-optics-photonics"
+  - "topic-quantum-matter"
+tags:
+  - "薄膜干涉"
+  - "抗反射鍍膜"
+  - "破壞性干涉"
+  - "折射率匹配"
+  - "光學鍍膜"
+difficultyLevel: "intermediate"
+interactiveComponent: "ThinFilmInterferenceSimulator"
+interactiveType: "thin_film_antireflective"
+estimatedReadTimeMinutes: 10
+leadParagraph: "未鍍膜的普通玻璃每經過一個空氣－玻璃介面，就會反射掉約 4.26% 的正入射光；一顆由十片透鏡組成的相機鏡頭有二十個介面，若不處理，鬼影與光損將嚴重破壞成像。光學工程師的解法看似違反直覺：在玻璃表面再多鍍一層透明薄膜，利用兩道反射波的破壞性干涉把反射壓低。"
+quoteLead: "消除反射光的方法不是把光吸收掉，而是刻意製造第二道振幅相近、相位正好相反的反射波，讓兩道反射波彼此抵消。"
+authors:
+  - name: "MIRARI 光學與光子學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-macleod-2010"
+    citation: "Macleod, H. A. (2010). Thin-Film Optical Filters (4th ed.). CRC Press."
+    doi: "10.1201/9781420073034"
+    url: "https://doi.org/10.1201/9781420073034"
+  - id: "ref-raut-2011"
+    citation: "Raut, H. K., Ganesh, V. A., Nair, A. S., & Ramakrishna, S. (2011). \"Anti-reflective coatings: A critical, in-depth review.\" Energy & Environmental Science, 4(10), 3779–3804."
+    doi: "10.1039/C1EE01297E"
+    url: "https://doi.org/10.1039/C1EE01297E"
+---
+
+## 1. 兩道反射波如何「相消」？相位條件與振幅條件
+
+考慮正入射單色光由空氣（$n_0 = 1.00$）垂直射入折射率為 $n_1$、厚度為 $d$ 的均勻無吸收薄膜，下方為玻璃基板（$n_2 = 1.52$）。當滿足 $n_0 < n_1 < n_2$ 時，光線在「空氣→薄膜」與「薄膜→玻璃」兩個介面皆是由光疏介質進入光密介質，因此兩道反射波都會發生 $\pi$ 相位反轉，彼此的介面相位差抵消為零。
+
+此時，兩道反射波的相位差完全來自第二道波在薄膜內多走的一個來回光程 $2 n_1 d$。要使兩道波在設計波長 $\lambda_0$ 處發生破壞性干涉，來回光程必須等於半波長的奇數倍，最薄的解即為四分之一波長膜厚：
+
+$$
+d = \frac{\lambda_0}{4 n_1}
+$$
+
+除了相位正好相反（相差 $\pi$），兩道反射波的振幅也必須相等才能完全歸零。由菲涅耳正入射反射係數可知，單層膜在四分之一波長處的反射率為：
+
+$$
+R_{\min} = \left(\frac{n_1^2 - n_0 n_2}{n_1^2 + n_0 n_2}\right)^2
+$$
+
+因此，理論上要讓設計波長的反射率精確歸零，薄膜折射率須滿足幾何平均條件 $n_1 = \sqrt{n_0 n_2}$。對 $n_2 = 1.52$ 的冕牌玻璃而言，理想折射率為 $n_1 = \sqrt{1.52} \approx 1.233$。
+
+## 2. 為什麼單層氟化鎂鍍膜會讓鏡片泛出淡紫紅光？
+
+自然界中兼具機械耐磨性與低折射率的固體材料不多，光學工業最經典的單層鍍膜材料是氟化鎂（$\mathrm{MgF_2}$），其在可見光區的折射率約為 $n_1 = 1.38$。若以人眼最敏感的黃綠光 $\lambda_0 = 550\ \mathrm{nm}$ 作為設計中心波長：
+
+- 所需四分之一波長膜厚為 $d = \frac{550}{4 \times 1.38} = 99.64\ \mathrm{nm}$。
+- 未鍍膜玻璃單面正入射反射率為 $R_{\mathrm{bare}} = \left(\frac{1.52 - 1.00}{1.52 + 1.00}\right)^2 = 4.26\%$。
+- 鍍上 $99.64\ \mathrm{nm}$ 氟化鎂後，在 $550\ \mathrm{nm}$ 處反射率降至 $R_{\min} = \left(\frac{1.38^2 - 1.52}{1.38^2 + 1.52}\right)^2 = 1.26\%$，不到原本的三分之一。
+
+由於四分之一波長條件只對 $550\ \mathrm{nm}$ 附近最精確，當波長偏往短波藍紫光（約 $420\ \mathrm{nm}$）或長波紅光（約 $680\ \mathrm{nm}$）時，破壞性干涉不再完全，反射率會略微回升。藍光與紅光同時殘留較多反射，混合後便在人眼中呈現出經典的淡紫紅色（品紅）鏡片反光。
+
+## 3. 互動實驗：掃描可見光反射光譜
+
+在下方模擬器中，你可以調整薄膜折射率 $n_1$ 與厚度 $d$，觀察 $380\text{–}750\ \mathrm{nm}$ 可見光波段的反射率光譜變化，並比較理想匹配 $n_1 = 1.233$ 與實務氟化鎂 $n_1 = 1.38$ 的差異。
+
+<InteractiveComponent id="ThinFilmInterferenceSimulator" />
+
+## 4. 模型邊界與多層寬頻鍍膜
+
+本頁採用正入射、無色散（折射率不隨波長變化）與無吸收的單層薄膜 Airy 多重反射模型。真實光學鏡片常面臨斜入射角（有效光程縮短為 $2 n_1 d \cos\theta_1$，使最低反射波長藍移）以及寬頻消反射需求，因此現代高階鏡頭與眼鏡多採用四層至十餘層高低折射率交替的多層鍍膜，將整個可見光區的單面反射率壓低至 $0.5\%$ 以下。
