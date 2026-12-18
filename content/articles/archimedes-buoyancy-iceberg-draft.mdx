@@ -1,0 +1,73 @@
+---
+id: "art-archimedes-iceberg-buoyancy"
+slug: "archimedes-buoyancy-iceberg-draft"
+version: 1
+publishedDate: "2026-12-17"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "hydrostatic_density_ratio"
+format: "depth"
+formatBadgeText: "流體靜力學"
+title: "海面上的冰山為何約有九成體積藏在水下？阿基米德浮力原理與密度比"
+subtitle: "從靜水壓力平衡推導漂浮體的浸沒體積比例，並釐清「體積比例」與「水下深度」的常見混淆"
+summary: "（2026-12-17 排程補發，實際生成與提交於 2026-12-18）在均勻密度剛體漂浮於靜止均勻流體的理想模型下，重力與阿基米德浮力平衡得出浸沒體積比例 V_sub/V = ρ_o/ρ_f。以純冰（917 kg/m³）為例，在標準海水（1,025 kg/m³）中浸沒比例為 89.46%（露出 10.54%），在淡水（1,000 kg/m³）中則增至 91.70%。"
+topicIds:
+  - "topic-fluid-mechanics"
+  - "topic-classical-mechanics"
+tags:
+  - "阿基米德原理"
+  - "浮力"
+  - "冰山"
+  - "流體靜力學"
+  - "密度比"
+difficultyLevel: "intro"
+interactiveComponent: "ArchimedesBuoyancySimulator"
+interactiveType: "archimedes_buoyancy_draft"
+estimatedReadTimeMinutes: 9
+leadParagraph: "我們常說「冰山一角」，形容露在海面上的只是極小部分，而大約九成體積都隱藏在冰冷海水之下。這個比例既不取決於冰山有多重，也不取決於重力加速度有多強——在均勻密度的理想模型裡，它只由冰與海水的密度比唯一決定。"
+quoteLead: "漂浮體排開的流體重量恰好等於自身重量；因此密度越接近流體，就必須把越大部分的身體沉入水面以下來換取足夠浮力。"
+authors:
+  - name: "MIRARI 流體與地球物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-lima-2012"
+    citation: "Lima, F. M. S. (2012). \"Using surface integrals for checking Archimedes' law of buoyancy.\" European Journal of Physics, 33(1), 101–113."
+    doi: "10.1088/0143-0807/33/1/009"
+    url: "https://doi.org/10.1088/0143-0807/33/1/009"
+  - id: "ref-kundu-2015"
+    citation: "Kundu, P. K., Cohen, I. M., & Dowling, D. R. (2015). Fluid Mechanics (6th ed.). Academic Press."
+    doi: "10.1016/C2012-0-00611-4"
+    url: "https://doi.org/10.1016/C2012-0-00611-4"
+---
+
+## 1. 靜水壓力差如何產生阿基米德浮力？
+
+靜止流體中的壓力隨深度增加（$P = P_0 + \rho_f g h$）。以簡單的等截面柱體示意，底部所受向上的靜水壓力大於頂部向下的壓力；對任意形狀物體，則須對整個表面所受流體壓力的垂直分量進行面積分。若物體為部分浸沒，計算時應以表壓 $P - P_0 = \rho_f g h$ 對濕表面積分（或同時納入大氣壓力 $P_0$ 作用於乾表面、並忽略空氣浮力，絕不可只對濕表面積分含 $P_0$ 的絕對壓），所得淨向上合力即為阿基米德浮力，大小等於排開流體的重量 $F_B = \rho_f V_{\mathrm{sub}} g$。
+
+當平均密度為 $\rho_o$、總體積為 $V$ 的剛體靜止漂浮於密度為 $\rho_f$ 的流體表面（$\rho_o < \rho_f$）時，向下的重力 $\rho_o V g$ 與向上的浮力 $\rho_f V_{\mathrm{sub}} g$ 平衡，兩邊的 $g$ 恰好消去：
+
+$$
+\frac{V_{\mathrm{sub}}}{V} = \frac{\rho_o}{\rho_f}
+$$
+
+露出水面的體積比例則為 $1 - \rho_o/\rho_f$。
+
+## 2. 海水、淡水與不同材質的定量對照
+
+代入上述均勻密度理想模型，可以清楚看到流體與物體密度如何決定吃水比例：
+
+- **純冰（$\rho_o = 917\ \mathrm{kg/m^3}$）漂浮於標準海水（$\rho_f = 1,025\ \mathrm{kg/m^3}$）**：浸沒體積比例為 $917 / 1025 = 89.46\%$，露出海面僅 $10.54\%$。
+- **純冰漂浮於淡水（$\rho_f = 1,000\ \mathrm{kg/m^3}$）**：因淡水密度略低於海水，冰塊必須沉得更深才能排開等重的水，浸沒比例升至 $91.70\%$（露出 $8.30\%$）。
+- **橡木（$\rho_o = 700\ \mathrm{kg/m^3}$）漂浮於淡水**：浸沒比例為 $70.00\%$，露出水面 $30.00\%$。
+
+若物體密度大於流體密度（$\rho_o > \rho_f$），即使完全浸沒（$V_{\mathrm{sub}} = V$）浮力仍小於重力，物體便會下沉至底部。
+
+## 3. 互動實驗：調整物體與流體密度
+
+在下方模擬器中，你可以切換純冰／海水、純冰／淡水與橡木／淡水預設，或自行滑動物體密度 $\rho_o$ 與流體密度 $\rho_f$，觀察浸沒比例與吃水線的即時變化。
+
+<InteractiveExperiment id="ArchimedesBuoyancySimulator" />
+
+## 4. 模型邊界：體積比例不等於水下深度比例
+
+必須特別區分「浸沒**體積**比例」與「水下**深度**比例」：只有當物體為上下截面積完全相同的柱體（例如理想方塊或平板狀冰山）時，吃水深度比例才等於 $89.46\%$。真實冰山往往呈上窄下寬或鋸齒狀不規則幾何，且由積雪壓實形成的冰川冰內部含有大量氣泡，平均密度常低於純冰的 $917\ \mathrm{kg/m^3}$；此外，微尺度物體還須額外考量表面張力的貢獻。

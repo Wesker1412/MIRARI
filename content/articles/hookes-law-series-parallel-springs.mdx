@@ -1,0 +1,82 @@
+---
+id: "art-hookes-law-springs"
+slug: "hookes-law-series-parallel-springs"
+version: 1
+publishedDate: "2026-12-17"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "mechanical_network_scaling"
+format: "depth"
+formatBadgeText: "古典力學"
+title: "兩條相同彈簧並排掛與頭尾接起來掛，伸長量為何差了四倍？胡克定律與串並聯等效勁度"
+subtitle: "從力平衡與幾何相加推導彈簧串並聯規則，看懂為何等值外力下串聯彈簧儲存的彈性位能反而更大"
+summary: "（2026-12-17 排程補發，實際生成與提交於 2026-12-18）在理想無質量線性彈簧模型下，彈力遵循胡克定律 F = kx。兩條勁度皆為 100 N/m 的彈簧承受 20.0 N 靜載重時：並聯分擔外力使等效勁度加倍至 200.0 N/m（伸長 10.0 cm、儲能 1.00 J）；串聯則每條皆承受 20.0 N 且伸長量相加，等效勁度減半為 50.0 N/m（總伸長 40.0 cm、儲能 4.00 J），為並聯的四倍。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "胡克定律"
+  - "彈簧串並聯"
+  - "等效勁度"
+  - "彈性位能"
+  - "古典力學"
+difficultyLevel: "intro"
+interactiveComponent: "SpringNetworkSimulator"
+interactiveType: "hookes_law_spring_network"
+estimatedReadTimeMinutes: 9
+leadParagraph: "拿兩條一模一樣的彈簧，如果並排並聯掛上重物，它們會一起分擔重量而變得更硬；但如果頭尾相接串聯起來，掛上同一個重物時，總伸長量不是變成並聯的兩倍，而是整整四倍。這組看似簡單的「四倍落差」，正是理解結構剛度與彈性儲能的起點。"
+quoteLead: "並聯讓兩條彈簧「分擔同一份力」，串聯讓兩條彈簧「各自承受完整一份力」——相對於單條基準，串聯伸長為兩倍、並聯為一半，兩者相除便拉開了四倍的伸長差距。"
+authors:
+  - name: "MIRARI 古典力學與材料組"
+    role: "科學撰稿"
+references:
+  - id: "ref-moyer-1977"
+    citation: "Moyer, A. E. (1977). \"Robert Hooke's Ambiguous Presentation of 'Hooke's Law'.\" Isis, 68(2), 266–275."
+    doi: "10.1086/351771"
+    url: "https://doi.org/10.1086/351771"
+  - id: "ref-kleppner-2013"
+    citation: "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139013963"
+    url: "https://doi.org/10.1017/CBO9781139013963"
+---
+
+## 1. 胡克定律與串並聯的等效勁度
+
+在線性彈性極限內，理想無質量彈簧的回復力大小與伸長量 $x$ 成正比，即 $F = kx$，其中 $k$ 為勁度係數（單位 $\mathrm{N/m}$）。若將兩條勁度分別為 $k_1$、$k_2$ 的彈簧組合：
+
+- **並聯（Parallel）**：兩條彈簧的伸長量相同（$x_1 = x_2 = x$），共同分擔外力 $F = F_1 + F_2 = (k_1 + k_2)x$，故等效勁度直接相加：
+
+$$
+k_{\mathrm{eq,p}} = k_1 + k_2
+$$
+
+- **串聯（Series）**：兩條彈簧承受相同的內部張力（$F_1 = F_2 = F$），總伸長量為兩者之和 $x = x_1 + x_2 = F/k_1 + F/k_2$，故等效勁度的倒數相加：
+
+$$
+\frac{1}{k_{\mathrm{eq,s}}} = \frac{1}{k_1} + \frac{1}{k_2} \implies k_{\mathrm{eq,s}} = \frac{k_1 k_2}{k_1 + k_2}
+$$
+
+## 2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？
+
+由功與能量定理，將等效勁度為 $k_{\mathrm{eq}}$ 的彈簧拉長至平衡位置 $x = F/k_{\mathrm{eq}}$ 所儲存的彈性位能為：
+
+$$
+U = \frac{1}{2} k_{\mathrm{eq}} x^2 = \frac{F^2}{2 k_{\mathrm{eq}}}
+$$
+
+以兩條相同彈簧（$k_1 = k_2 = 100\ \mathrm{N/m}$）承受靜載重 $F = 20.0\ \mathrm{N}$ 為例：
+
+- **單條基準**：$k_{\mathrm{eq}} = 100.0\ \mathrm{N/m}$，伸長 $x = 20.0\ \mathrm{cm}$，儲能 $U = 2.00\ \mathrm{J}$。
+- **並聯兩條**：$k_{\mathrm{eq}} = 200.0\ \mathrm{N/m}$，伸長縮半為 $x = 10.0\ \mathrm{cm}$，儲能減半為 $U = 1.00\ \mathrm{J}$。
+- **串聯兩條**：$k_{\mathrm{eq}} = 50.0\ \mathrm{N/m}$，總伸長增至 $x = 40.0\ \mathrm{cm}$，儲能增至 $U = 4.00\ \mathrm{J}$，恰為並聯的四倍。
+
+這提醒我們比較儲能時必須區分「固定外力 $F$」與「固定位移 $x$」：固定位移時較硬的並聯儲能較多（$U \propto k_{\mathrm{eq}}$），但固定外力時較軟的串聯拉得更長，因此儲能反而更多（$U \propto 1/k_{\mathrm{eq}}$）。
+
+## 3. 互動實驗：切換單條、並聯與串聯彈簧
+
+在下方模擬器中，你可以調整 $k_1$、$k_2$ 與外力 $F$，並切換單條、並聯與串聯模式，即時對照等效勁度、平衡伸長量與彈性位能。
+
+<InteractiveExperiment id="SpringNetworkSimulator" />
+
+## 4. 模型邊界：非線性、彈簧自重與塑性降伏
+
+上述公式建立在無質量、小變形且完全線性彈性的理想模型上。真實金屬螺旋彈簧若拉伸超過彈性極限會發生不可逆的塑性變形，壓縮到底則會線圈密合而剛度驟增；在高速振動情境下，彈簧自身質量也會影響自然頻率，不能再完全忽略。

@@ -658,7 +658,7 @@
       }
     ],
     "totalWordCount": 4967,
-    "lastIndexedAt": "2026-12-18T08:17:18.039Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.455Z"
   },
   {
     "id": "art-acoustic-doppler-shift",
@@ -997,7 +997,253 @@
       }
     ],
     "totalWordCount": 2168,
-    "lastIndexedAt": "2026-12-18T08:17:18.043Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.459Z"
+  },
+  {
+    "id": "art-acoustic-pipe-resonance",
+    "slug": "acoustic-pipe-standing-wave-resonance",
+    "version": 1,
+    "publishedDate": "2026-12-17",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "boundary_condition_harmonics",
+    "format": "depth",
+    "formatBadgeText": "聲學與波動",
+    "title": "同長度的管子封住一端，理想基頻為什麼減半？空氣柱駐波與奇次諧波",
+    "subtitle": "從管口邊界條件比較同幾何長度開管與閉管的理想共振頻率序列，看懂長笛與單簧管泛音結構的差異",
+    "summary": "（2026-12-17 排程補發，實際生成與提交於 2026-12-18）在忽略管口端校正與激發耦合的一維理想空氣柱模型（聲速 c = 343.0 m/s）下，長度 L = 0.500 m 的兩端開管基頻為 f₁ = c/(2L) = 343.0 Hz 並包含所有整數諧波（343.0、686.0、1,029.0 Hz）；若同幾何長度改為一端閉管，理想基頻降至 f₁ = c/(4L) = 171.5 Hz（恰為一半，對應低一個八度），且僅允許奇數諧波（171.5、514.5、857.5 Hz）。",
+    "topicIds": [
+      "topic-classical-mechanics",
+      "topic-optics-photonics"
+    ],
+    "tags": [
+      "駐波",
+      "聲學共振",
+      "開管與閉管",
+      "諧波序列",
+      "管樂器物理"
+    ],
+    "difficultyLevel": "intro",
+    "interactiveComponent": "AcousticPipeSimulator",
+    "interactiveType": "acoustic_pipe_resonance",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "在管樂器聲學的一維理想模型中，將同幾何長度的兩端開管改為一端封閉，允許的最低共振基頻會精確減半（在音樂音程上對應低一個八度），且偶數諧波隨之消失。真實受驅發聲是否鎖定在基頻與實際音色仍取決於激發方式與管口端校正，但核心起點來自邊界條件把半波長改寫成了四分之一波長。",
+    "quoteLead": "開口處聲壓擾動近乎為零、閉口處空氣分子無法垂直穿過管壁——這兩個邊界條件決定了理想空氣柱允許哪些共振諧波。",
+    "authors": [
+      {
+        "name": "MIRARI 聲學與波動組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-fletcher-1998",
+        "citation": "Fletcher, N. H., & Rossing, T. D. (1998). The Physics of Musical Instruments (2nd ed.). Springer.",
+        "doi": "10.1007/978-0-387-21603-4",
+        "url": "https://doi.org/10.1007/978-0-387-21603-4"
+      },
+      {
+        "id": "ref-levine-1948",
+        "citation": "Levine, H., & Schwinger, J. (1948). \"On the Radiation of Sound from an Unflanged Circular Pipe.\" Physical Review, 73(4), 383–406.",
+        "doi": "10.1103/PhysRev.73.383",
+        "url": "https://doi.org/10.1103/PhysRev.73.383"
+      }
+    ],
+    "contentHash": "d550b15580e291d634b30a11fa9cf2600e144232841308269bb95c4ff3384d5a",
+    "sections": [
+      {
+        "id": "sec-1-58970a",
+        "title": "1. 兩端開管與一端閉管的邊界條件",
+        "level": 2,
+        "paragraphs": [
+          "在忽略管口端校正與黏滯熱損耗的一維理想圓柱空氣柱模型中，聲波在管內來回反射並干涉形成駐波。開口端與外界大氣連通，聲壓擾動近似為零（壓力波節、位移波腹）；封閉端有剛性管壁阻擋，空氣分子位移必須為零，為位移波節（壓力波腹）。",
+          "- **兩端開管（Open–Open）**：兩端皆為位移波腹，管長 $L$ 必須容納整數個半波長（$L = n \\lambda_n / 2$），因此允許所有正整數諧波：",
+          "$$\nf_n = n \\frac{c}{2L}, \\qquad n = 1, 2, 3, \\dots\n$$",
+          "- **一端閉管（Closed–Open）**：一端為波節、一端為波腹，管長 $L$ 只能容納奇數個四分之一波長（$L = n \\lambda_n / 4$），因此僅允許奇數諧波：",
+          "$$\nf_n = n \\frac{c}{4L}, \\qquad n = 1, 3, 5, \\dots\n$$"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-ca640c77",
+            "articleId": "art-acoustic-pipe-resonance",
+            "sectionId": "sec-1-58970a",
+            "sectionTitle": "1. 兩端開管與一端閉管的邊界條件",
+            "paragraphIndex": 0,
+            "exactQuote": "在忽略管口端校正與黏滯熱損耗的一維理想圓柱空氣柱模型中，聲波在管內來回反射並干涉形成駐波。",
+            "charStart": 0,
+            "charEnd": 45,
+            "contentHash": "ca640c77309c6bb485ab09c54bb1d5d18bcacb08253f2c92e14ac610944934cd",
+            "contextNote": "1. 兩端開管與一端閉管的邊界條件 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-c8148b8c",
+            "articleId": "art-acoustic-pipe-resonance",
+            "sectionId": "sec-1-58970a",
+            "sectionTitle": "1. 兩端開管與一端閉管的邊界條件",
+            "paragraphIndex": 0,
+            "exactQuote": "開口端與外界大氣連通，聲壓擾動近似為零（壓力波節、位移波腹）；封閉端有剛性管壁阻擋，空氣分子位移必須為零，為位移波節（壓力波腹）。",
+            "charStart": 46,
+            "charEnd": 111,
+            "contentHash": "c8148b8ce7ec4ca908a8a8b6fe8d3c74b7874966253222b5995dbaf89556066e",
+            "contextNote": "1. 兩端開管與一端閉管的邊界條件 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-c47ee74e",
+            "articleId": "art-acoustic-pipe-resonance",
+            "sectionId": "sec-1-58970a",
+            "sectionTitle": "1. 兩端開管與一端閉管的邊界條件",
+            "paragraphIndex": 1,
+            "exactQuote": "- **兩端開管（Open–Open）**：兩端皆為位移波腹，管長 $L$ 必須容納整數個半波長（$L = n \\lambda_n / 2$），因此允許所有正整數諧波：",
+            "charStart": 224,
+            "charEnd": 308,
+            "contentHash": "c47ee74ea5aed6e3a6a7b7cedd899eceafa671f8a8eccc5659d48b1f29071de9",
+            "contextNote": "1. 兩端開管與一端閉管的邊界條件 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-ebf00a5e",
+            "articleId": "art-acoustic-pipe-resonance",
+            "sectionId": "sec-1-58970a",
+            "sectionTitle": "1. 兩端開管與一端閉管的邊界條件",
+            "paragraphIndex": 3,
+            "exactQuote": "- **一端閉管（Closed–Open）**：一端為波節、一端為波腹，管長 $L$ 只能容納奇數個四分之一波長（$L = n \\lambda_n / 4$），因此僅允許奇數諧波：",
+            "charStart": 395,
+            "charEnd": 485,
+            "contentHash": "ebf00a5e83177aeb48ba645a3418cfe71a284eeececd81f75da9d0a5cc33ef75",
+            "contextNote": "1. 兩端開管與一端閉管的邊界條件 · 第 4 段"
+          }
+        ],
+        "formulas": [
+          "$$\nf_n = n \\frac{c}{2L}, \\qquad n = 1, 2, 3, \\dots\n$$",
+          "$$\nf_n = n \\frac{c}{4L}, \\qquad n = 1, 3, 5, \\dots\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-b4449a",
+        "title": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音",
+        "level": 2,
+        "paragraphs": [
+          "取室溫約 $20^\\circ\\mathrm{C}$ 乾燥空氣聲速 $c = 343.0\\ \\mathrm{m/s}$、管長 $L = 0.500\\ \\mathrm{m}$ 代入上述理想模型：",
+          "- **兩端開管**：基頻 $f_1 = 343.0\\ \\mathrm{Hz}$，第二諧波 $f_2 = 686.0\\ \\mathrm{Hz}$，第三諧波 $f_3 = 1,029.0\\ \\mathrm{Hz}$。\n- **一端閉管**：基頻 $f_1 = 171.5\\ \\mathrm{Hz}$，恰好是開管基頻的一半——在音樂上即為**低一個八度**；下一個共振模態跳至第三諧波 $f_3 = 514.5\\ \\mathrm{Hz}$（高出十二度），再其次為第五諧波 $f_5 = 857.5\\ \\mathrm{Hz}$，所有偶數諧波皆被邊界條件禁止。",
+          "這也是為何近似兩端開管的長笛擁有完整整數諧波，而近似一端閉管圓柱的單簧管在低音區特別強調奇數諧波，呈現出獨特的木質空靈音色。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-f9e09569",
+            "articleId": "art-acoustic-pipe-resonance",
+            "sectionId": "sec-2-b4449a",
+            "sectionTitle": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音",
+            "paragraphIndex": 0,
+            "exactQuote": "取室溫約 $20^\\circ\\mathrm{C}$ 乾燥空氣聲速 $c = 343.0\\ \\mathrm{m/s}$、管長 $L = 0.500\\ \\mathrm{m}$ 代入上述理想模型：",
+            "charStart": 578,
+            "charEnd": 673,
+            "contentHash": "f9e09569fdef3de106808e1f30905524401bd47fd99bdd4f0e9729c94d408f91",
+            "contextNote": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-ed11952e",
+            "articleId": "art-acoustic-pipe-resonance",
+            "sectionId": "sec-2-b4449a",
+            "sectionTitle": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音",
+            "paragraphIndex": 1,
+            "exactQuote": "- **兩端開管**：基頻 $f_1 = 343.0\\ \\mathrm{Hz}$，第二諧波 $f_2 = 686.0\\ \\mathrm{Hz}$，第三諧波 $f_3 = 1,029.0\\ \\mathrm{Hz}$。",
+            "charStart": 771,
+            "charEnd": 878,
+            "contentHash": "ed11952e341f78a4d67bd03007c85fc5e7ffe1cfa5979ecaa79bc3fb8cc2368b",
+            "contextNote": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-9367db88",
+            "articleId": "art-acoustic-pipe-resonance",
+            "sectionId": "sec-2-b4449a",
+            "sectionTitle": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音",
+            "paragraphIndex": 1,
+            "exactQuote": "- **一端閉管**：基頻 $f_1 = 171.5\\ \\mathrm{Hz}$，恰好是開管基頻的一半——在音樂上即為**低一個八度**；下一個共振模態跳至第三諧波 $f_3 = 514.5\\ \\mathrm{Hz}$（高出十二度），再其次為第五諧波 $f_5 = 857.5\\ \\mathrm{Hz}$，所有偶數諧波皆被邊界條件禁止。",
+            "charStart": 879,
+            "charEnd": 1047,
+            "contentHash": "9367db88f4ba4c53ce99c7f28182ad70e11e62c3c99329b9100f6871cc6e5fa1",
+            "contextNote": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-803c02ab",
+            "articleId": "art-acoustic-pipe-resonance",
+            "sectionId": "sec-2-b4449a",
+            "sectionTitle": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音",
+            "paragraphIndex": 2,
+            "exactQuote": "這也是為何近似兩端開管的長笛擁有完整整數諧波，而近似一端閉管圓柱的單簧管在低音區特別強調奇數諧波，呈現出獨特的木質空靈音色。",
+            "charStart": 1326,
+            "charEnd": 1388,
+            "contentHash": "803c02ab64e175446e44fd40536224ca11483fa2769af4a3f6c63c1a22834139",
+            "contextNote": "2. 半公尺空氣柱的定量對照：低一個八度與消失的偶數泛音 · 第 3 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-53ab7d",
+        "title": "3. 互動實驗：切換開管／閉管與共振模態",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以切換兩端開管與一端閉管、調整管長 $L$ 與共振模態，即時觀察管內空氣位移駐波波形與前三個允許共振頻率。",
+          "<InteractiveExperiment id=\"AcousticPipeSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-6af9e3ce",
+            "articleId": "art-acoustic-pipe-resonance",
+            "sectionId": "sec-3-53ab7d",
+            "sectionTitle": "3. 互動實驗：切換開管／閉管與共振模態",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以切換兩端開管與一端閉管、調整管長 $L$ 與共振模態，即時觀察管內空氣位移駐波波形與前三個允許共振頻率。",
+            "charStart": 1453,
+            "charEnd": 1516,
+            "contentHash": "6af9e3ce59ab9c755938828334f3816860628b1736741198a4b4e3d5944282cf",
+            "contextNote": "3. 互動實驗：切換開管／閉管與共振模態 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "AcousticPipeSimulator"
+      },
+      {
+        "id": "sec-4-8f6549",
+        "title": "4. 模型邊界：管口端校正與非圓柱管形",
+        "level": 2,
+        "paragraphs": [
+          "真實圓管開口處的聲波不會在幾何管口瞬間變成平面波，而是會稍微向外輻射延伸，使等效聲學長度略大於幾何管長（對無凸緣圓管，每個開口端的低頻端校正約為 $0.61 a$，$a$ 為管半徑，詳見 Levine & Schwinger 1948），且真實吹奏音高與泛音分布亦受激發方式（吹口或簧片耦合）影響。此外，西洋雙簧管與薩克斯風屬於圓錐管樂器，其低音端簧片提供近似閉端的邊界條件（並非理想剛性堵死），而圓錐腔體內的球面波幾何特性使它們仍能支持近似完整的整數諧波序列（見 Fletcher & Rossing 第 8 章）。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-d66c788d",
+            "articleId": "art-acoustic-pipe-resonance",
+            "sectionId": "sec-4-8f6549",
+            "sectionTitle": "4. 模型邊界：管口端校正與非圓柱管形",
+            "paragraphIndex": 0,
+            "exactQuote": "真實圓管開口處的聲波不會在幾何管口瞬間變成平面波，而是會稍微向外輻射延伸，使等效聲學長度略大於幾何管長（對無凸緣圓管，每個開口端的低頻端校正約為 $0.61 a$，$a$ 為管半徑，詳見 Levine & Schwinger 1948），且真實吹奏音高與泛音分布亦受激發方式（吹口或簧片耦合）影響。",
+            "charStart": 1582,
+            "charEnd": 1731,
+            "contentHash": "d66c788df81ddb3519e147b7dbff90f14e8850e8e1e1a4aef688f52ed84a3dcd",
+            "contextNote": "4. 模型邊界：管口端校正與非圓柱管形 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-24ea3bec",
+            "articleId": "art-acoustic-pipe-resonance",
+            "sectionId": "sec-4-8f6549",
+            "sectionTitle": "4. 模型邊界：管口端校正與非圓柱管形",
+            "paragraphIndex": 0,
+            "exactQuote": "此外，西洋雙簧管與薩克斯風屬於圓錐管樂器，其低音端簧片提供近似閉端的邊界條件（並非理想剛性堵死），而圓錐腔體內的球面波幾何特性使它們仍能支持近似完整的整數諧波序列（見 Fletcher & Rossing 第 8 章）。",
+            "charStart": 1732,
+            "charEnd": 1842,
+            "contentHash": "24ea3becd2c54583e2c286159f3d0a0814effae214b29d787c4c990bdcb6bd7a",
+            "contextNote": "4. 模型邊界：管口端校正與非圓柱管形 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1190,
+    "lastIndexedAt": "2026-12-18T11:28:08.461Z"
   },
   {
     "id": "art-neuron-action-potential",
@@ -1439,7 +1685,7 @@
       }
     ],
     "totalWordCount": 1930,
-    "lastIndexedAt": "2026-12-18T08:17:18.044Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.464Z"
   },
   {
     "id": "art-active-matter-vicsek",
@@ -2315,7 +2561,7 @@
       }
     ],
     "totalWordCount": 6268,
-    "lastIndexedAt": "2026-12-18T08:17:18.048Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.465Z"
   },
   {
     "id": "art-altermagnetism-spin-splitting",
@@ -3069,7 +3315,7 @@
       }
     ],
     "totalWordCount": 5790,
-    "lastIndexedAt": "2026-12-18T08:17:18.052Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.470Z"
   },
   {
     "id": "art-ambient-nickelate-superconductivity",
@@ -3732,7 +3978,7 @@
       }
     ],
     "totalWordCount": 5606,
-    "lastIndexedAt": "2026-12-18T08:17:18.055Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.473Z"
   },
   {
     "id": "art-amoc-tipping-fovs",
@@ -4475,7 +4721,7 @@
       }
     ],
     "totalWordCount": 4961,
-    "lastIndexedAt": "2026-12-18T08:17:18.057Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.475Z"
   },
   {
     "id": "art-amygdala-memory-encoding",
@@ -5011,7 +5257,7 @@
       }
     ],
     "totalWordCount": 2692,
-    "lastIndexedAt": "2026-12-18T08:17:18.059Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.478Z"
   },
   {
     "id": "art-anderson-localization",
@@ -5667,7 +5913,275 @@
       }
     ],
     "totalWordCount": 4276,
-    "lastIndexedAt": "2026-12-18T08:17:18.060Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.479Z"
+  },
+  {
+    "id": "art-archimedes-iceberg-buoyancy",
+    "slug": "archimedes-buoyancy-iceberg-draft",
+    "version": 1,
+    "publishedDate": "2026-12-17",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "hydrostatic_density_ratio",
+    "format": "depth",
+    "formatBadgeText": "流體靜力學",
+    "title": "海面上的冰山為何約有九成體積藏在水下？阿基米德浮力原理與密度比",
+    "subtitle": "從靜水壓力平衡推導漂浮體的浸沒體積比例，並釐清「體積比例」與「水下深度」的常見混淆",
+    "summary": "（2026-12-17 排程補發，實際生成與提交於 2026-12-18）在均勻密度剛體漂浮於靜止均勻流體的理想模型下，重力與阿基米德浮力平衡得出浸沒體積比例 V_sub/V = ρ_o/ρ_f。以純冰（917 kg/m³）為例，在標準海水（1,025 kg/m³）中浸沒比例為 89.46%（露出 10.54%），在淡水（1,000 kg/m³）中則增至 91.70%。",
+    "topicIds": [
+      "topic-fluid-mechanics",
+      "topic-classical-mechanics"
+    ],
+    "tags": [
+      "阿基米德原理",
+      "浮力",
+      "冰山",
+      "流體靜力學",
+      "密度比"
+    ],
+    "difficultyLevel": "intro",
+    "interactiveComponent": "ArchimedesBuoyancySimulator",
+    "interactiveType": "archimedes_buoyancy_draft",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "我們常說「冰山一角」，形容露在海面上的只是極小部分，而大約九成體積都隱藏在冰冷海水之下。這個比例既不取決於冰山有多重，也不取決於重力加速度有多強——在均勻密度的理想模型裡，它只由冰與海水的密度比唯一決定。",
+    "quoteLead": "漂浮體排開的流體重量恰好等於自身重量；因此密度越接近流體，就必須把越大部分的身體沉入水面以下來換取足夠浮力。",
+    "authors": [
+      {
+        "name": "MIRARI 流體與地球物理組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-lima-2012",
+        "citation": "Lima, F. M. S. (2012). \"Using surface integrals for checking Archimedes' law of buoyancy.\" European Journal of Physics, 33(1), 101–113.",
+        "doi": "10.1088/0143-0807/33/1/009",
+        "url": "https://doi.org/10.1088/0143-0807/33/1/009"
+      },
+      {
+        "id": "ref-kundu-2015",
+        "citation": "Kundu, P. K., Cohen, I. M., & Dowling, D. R. (2015). Fluid Mechanics (6th ed.). Academic Press.",
+        "doi": "10.1016/C2012-0-00611-4",
+        "url": "https://doi.org/10.1016/C2012-0-00611-4"
+      }
+    ],
+    "contentHash": "bb70b6d543c8ce437febc174197424ac71892ef0408a3899156dd274a8330b0f",
+    "sections": [
+      {
+        "id": "sec-1-3e9da9",
+        "title": "1. 靜水壓力差如何產生阿基米德浮力？",
+        "level": 2,
+        "paragraphs": [
+          "靜止流體中的壓力隨深度增加（$P = P_0 + \\rho_f g h$）。以簡單的等截面柱體示意，底部所受向上的靜水壓力大於頂部向下的壓力；對任意形狀物體，則須對整個表面所受流體壓力的垂直分量進行面積分。若物體為部分浸沒，計算時應以表壓 $P - P_0 = \\rho_f g h$ 對濕表面積分（或同時納入大氣壓力 $P_0$ 作用於乾表面、並忽略空氣浮力，絕不可只對濕表面積分含 $P_0$ 的絕對壓），所得淨向上合力即為阿基米德浮力，大小等於排開流體的重量 $F_B = \\rho_f V_{\\mathrm{sub}} g$。",
+          "當平均密度為 $\\rho_o$、總體積為 $V$ 的剛體靜止漂浮於密度為 $\\rho_f$ 的流體表面（$\\rho_o < \\rho_f$）時，向下的重力 $\\rho_o V g$ 與向上的浮力 $\\rho_f V_{\\mathrm{sub}} g$ 平衡，兩邊的 $g$ 恰好消去：",
+          "$$\n\\frac{V_{\\mathrm{sub}}}{V} = \\frac{\\rho_o}{\\rho_f}\n$$",
+          "露出水面的體積比例則為 $1 - \\rho_o/\\rho_f$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-0ffa6004",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-1-3e9da9",
+            "sectionTitle": "1. 靜水壓力差如何產生阿基米德浮力？",
+            "paragraphIndex": 0,
+            "exactQuote": "靜止流體中的壓力隨深度增加（$P = P_0 + \\rho_f g h$）。",
+            "charStart": 0,
+            "charEnd": 38,
+            "contentHash": "0ffa6004966cdd2383e281056578d0e672c5f2f600a61f6367fb7cbe9aa2d0f0",
+            "contextNote": "1. 靜水壓力差如何產生阿基米德浮力？ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-7c84fe95",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-1-3e9da9",
+            "sectionTitle": "1. 靜水壓力差如何產生阿基米德浮力？",
+            "paragraphIndex": 0,
+            "exactQuote": "以簡單的等截面柱體示意，底部所受向上的靜水壓力大於頂部向下的壓力；對任意形狀物體，則須對整個表面所受流體壓力的垂直分量進行面積分。",
+            "charStart": 39,
+            "charEnd": 104,
+            "contentHash": "7c84fe959c39dd5368a7ae4176c8f34260a0682802ce1badb83f12d9cbbf93bc",
+            "contextNote": "1. 靜水壓力差如何產生阿基米德浮力？ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-80f5bfc1",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-1-3e9da9",
+            "sectionTitle": "1. 靜水壓力差如何產生阿基米德浮力？",
+            "paragraphIndex": 0,
+            "exactQuote": "若物體為部分浸沒，計算時應以表壓 $P - P_0 = \\rho_f g h$ 對濕表面積分（或同時納入大氣壓力 $P_0$ 作用於乾表面、並忽略空氣浮力，絕不可只對濕表面積分含 $P_0$ 的絕對壓），所得淨向上合力即為阿基米德浮力，大小等於排開流體的重量 $F_B = \\rho_f V_{\\mathrm{sub}} g$。",
+            "charStart": 105,
+            "charEnd": 269,
+            "contentHash": "80f5bfc1c1aaadb732b4d1bc396a9826ee10c388ecf234ec486fe49e91b1ea8a",
+            "contextNote": "1. 靜水壓力差如何產生阿基米德浮力？ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-c47bc27e",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-1-3e9da9",
+            "sectionTitle": "1. 靜水壓力差如何產生阿基米德浮力？",
+            "paragraphIndex": 1,
+            "exactQuote": "當平均密度為 $\\rho_o$、總體積為 $V$ 的剛體靜止漂浮於密度為 $\\rho_f$ 的流體表面（$\\rho_o < \\rho_f$）時，向下的重力 $\\rho_o V g$ 與向上的浮力 $\\rho_f V_{\\mathrm{sub}} g$ 平衡，兩邊的 $g$ 恰好消去：",
+            "charStart": 539,
+            "charEnd": 681,
+            "contentHash": "c47bc27ee3072e9b7035726e81044f9ba2597ed81d95cd007c6ec5635163c50b",
+            "contextNote": "1. 靜水壓力差如何產生阿基米德浮力？ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-7115d37a",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-1-3e9da9",
+            "sectionTitle": "1. 靜水壓力差如何產生阿基米德浮力？",
+            "paragraphIndex": 3,
+            "exactQuote": "露出水面的體積比例則為 $1 - \\rho_o/\\rho_f$。",
+            "charStart": 826,
+            "charEnd": 858,
+            "contentHash": "7115d37a5210a352e9e109395a12f59fce4af7fe9458b3b77ad613326725f1dc",
+            "contextNote": "1. 靜水壓力差如何產生阿基米德浮力？ · 第 4 段"
+          }
+        ],
+        "formulas": [
+          "$$\n\\frac{V_{\\mathrm{sub}}}{V} = \\frac{\\rho_o}{\\rho_f}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-c6eafa",
+        "title": "2. 海水、淡水與不同材質的定量對照",
+        "level": 2,
+        "paragraphs": [
+          "代入上述均勻密度理想模型，可以清楚看到流體與物體密度如何決定吃水比例：",
+          "- **純冰（$\\rho_o = 917\\ \\mathrm{kg/m^3}$）漂浮於標準海水（$\\rho_f = 1,025\\ \\mathrm{kg/m^3}$）**：浸沒體積比例為 $917 / 1025 = 89.46\\%$，露出海面僅 $10.54\\%$。\n- **純冰漂浮於淡水（$\\rho_f = 1,000\\ \\mathrm{kg/m^3}$）**：因淡水密度略低於海水，冰塊必須沉得更深才能排開等重的水，浸沒比例升至 $91.70\\%$（露出 $8.30\\%$）。\n- **橡木（$\\rho_o = 700\\ \\mathrm{kg/m^3}$）漂浮於淡水**：浸沒比例為 $70.00\\%$，露出水面 $30.00\\%$。",
+          "若物體密度大於流體密度（$\\rho_o > \\rho_f$），即使完全浸沒（$V_{\\mathrm{sub}} = V$）浮力仍小於重力，物體便會下沉至底部。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-8698109d",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-2-c6eafa",
+            "sectionTitle": "2. 海水、淡水與不同材質的定量對照",
+            "paragraphIndex": 0,
+            "exactQuote": "代入上述均勻密度理想模型，可以清楚看到流體與物體密度如何決定吃水比例：",
+            "charStart": 893,
+            "charEnd": 928,
+            "contentHash": "8698109d5ee6a44e1a551c132fdbd5a0e46344ca40bb3134681eaafcca0fb7b3",
+            "contextNote": "2. 海水、淡水與不同材質的定量對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-f9aeda97",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-2-c6eafa",
+            "sectionTitle": "2. 海水、淡水與不同材質的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **純冰（$\\rho_o = 917\\ \\mathrm{kg/m^3}$）漂浮於標準海水（$\\rho_f = 1,025\\ \\mathrm{kg/m^3}$）**：浸沒體積比例為 $917 / 1025 = 89.46\\%$，露出海面僅 $10.54\\%$。",
+            "charStart": 966,
+            "charEnd": 1097,
+            "contentHash": "f9aeda97a3e8690b76d1466e29de9a3804ab048b7fabafd59cd94ee75163c764",
+            "contextNote": "2. 海水、淡水與不同材質的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-6dee9e5a",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-2-c6eafa",
+            "sectionTitle": "2. 海水、淡水與不同材質的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **純冰漂浮於淡水（$\\rho_f = 1,000\\ \\mathrm{kg/m^3}$）**：因淡水密度略低於海水，冰塊必須沉得更深才能排開等重的水，浸沒比例升至 $91.70\\%$（露出 $8.30\\%$）。",
+            "charStart": 1098,
+            "charEnd": 1205,
+            "contentHash": "6dee9e5ac6f6e2a8ea2dcfb5341e7bb2ec97fa5dfb814f16be109693e2688f88",
+            "contextNote": "2. 海水、淡水與不同材質的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-cdcd94b5",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-2-c6eafa",
+            "sectionTitle": "2. 海水、淡水與不同材質的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **橡木（$\\rho_o = 700\\ \\mathrm{kg/m^3}$）漂浮於淡水**：浸沒比例為 $70.00\\%$，露出水面 $30.00\\%$。",
+            "charStart": 1206,
+            "charEnd": 1284,
+            "contentHash": "cdcd94b5a907030e09c21d895ed2f52ad3af9f017378cdf94bb0764a5df5bfb3",
+            "contextNote": "2. 海水、淡水與不同材質的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-9feb22db",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-2-c6eafa",
+            "sectionTitle": "2. 海水、淡水與不同材質的定量對照",
+            "paragraphIndex": 2,
+            "exactQuote": "若物體密度大於流體密度（$\\rho_o > \\rho_f$），即使完全浸沒（$V_{\\mathrm{sub}} = V$）浮力仍小於重力，物體便會下沉至底部。",
+            "charStart": 1605,
+            "charEnd": 1684,
+            "contentHash": "9feb22dbb0663ffda3f38da4a0672eff16d7c2db4b53bddb2506b957a3b7b04f",
+            "contextNote": "2. 海水、淡水與不同材質的定量對照 · 第 3 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-c38d4a",
+        "title": "3. 互動實驗：調整物體與流體密度",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以切換純冰／海水、純冰／淡水與橡木／淡水預設，或自行滑動物體密度 $\\rho_o$ 與流體密度 $\\rho_f$，觀察浸沒比例與吃水線的即時變化。",
+          "<InteractiveExperiment id=\"ArchimedesBuoyancySimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-10711867",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-3-c38d4a",
+            "sectionTitle": "3. 互動實驗：調整物體與流體密度",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以切換純冰／海水、純冰／淡水與橡木／淡水預設，或自行滑動物體密度 $\\rho_o$ 與流體密度 $\\rho_f$，觀察浸沒比例與吃水線的即時變化。",
+            "charStart": 1766,
+            "charEnd": 1849,
+            "contentHash": "107118676bcd2ff2d7d3aeb44c9faef3d714ce20ed48309e4c149f1a948058af",
+            "contextNote": "3. 互動實驗：調整物體與流體密度 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "ArchimedesBuoyancySimulator"
+      },
+      {
+        "id": "sec-4-7c267f",
+        "title": "4. 模型邊界：體積比例不等於水下深度比例",
+        "level": 2,
+        "paragraphs": [
+          "必須特別區分「浸沒**體積**比例」與「水下**深度**比例」：只有當物體為上下截面積完全相同的柱體（例如理想方塊或平板狀冰山）時，吃水深度比例才等於 $89.46\\%$。真實冰山往往呈上窄下寬或鋸齒狀不規則幾何，且由積雪壓實形成的冰川冰內部含有大量氣泡，平均密度常低於純冰的 $917\\ \\mathrm{kg/m^3}$；此外，微尺度物體還須額外考量表面張力的貢獻。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-cdaf36e9",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-4-7c267f",
+            "sectionTitle": "4. 模型邊界：體積比例不等於水下深度比例",
+            "paragraphIndex": 0,
+            "exactQuote": "必須特別區分「浸沒**體積**比例」與「水下**深度**比例」：只有當物體為上下截面積完全相同的柱體（例如理想方塊或平板狀冰山）時，吃水深度比例才等於 $89.46\\%$。",
+            "charStart": 1935,
+            "charEnd": 2021,
+            "contentHash": "cdaf36e94f8ffa7c8717f1872c2812174cec53ffd000d175d4f0b1d8e53a2711",
+            "contextNote": "4. 模型邊界：體積比例不等於水下深度比例 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-37463b15",
+            "articleId": "art-archimedes-iceberg-buoyancy",
+            "sectionId": "sec-4-7c267f",
+            "sectionTitle": "4. 模型邊界：體積比例不等於水下深度比例",
+            "paragraphIndex": 0,
+            "exactQuote": "真實冰山往往呈上窄下寬或鋸齒狀不規則幾何，且由積雪壓實形成的冰川冰內部含有大量氣泡，平均密度常低於純冰的 $917\\ \\mathrm{kg/m^3}$；此外，微尺度物體還須額外考量表面張力的貢獻。",
+            "charStart": 2022,
+            "charEnd": 2120,
+            "contentHash": "37463b15ceb8236e8ca5e777a8c94703752473c0b24e9af295bd09c2887d995f",
+            "contextNote": "4. 模型邊界：體積比例不等於水下深度比例 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1247,
+    "lastIndexedAt": "2026-12-18T11:28:08.481Z"
   },
   {
     "id": "art-arrhenius-activation-energy",
@@ -5961,7 +6475,7 @@
       }
     ],
     "totalWordCount": 2506,
-    "lastIndexedAt": "2026-12-18T08:17:18.062Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.482Z"
   },
   {
     "id": "art-atp-synthase-rotary",
@@ -6643,7 +7157,7 @@
       }
     ],
     "totalWordCount": 3670,
-    "lastIndexedAt": "2026-12-18T08:17:18.063Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.483Z"
   },
   {
     "id": "art-attosecond-hhg",
@@ -7267,7 +7781,7 @@
       }
     ],
     "totalWordCount": 4727,
-    "lastIndexedAt": "2026-12-18T08:17:18.065Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.486Z"
   },
   {
     "id": "art-bacterial-chemotaxis",
@@ -8305,7 +8819,7 @@
       }
     ],
     "totalWordCount": 7882,
-    "lastIndexedAt": "2026-12-18T08:17:18.068Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.487Z"
   },
   {
     "id": "art-bb84-quantum-key-distribution",
@@ -8852,7 +9366,7 @@
       }
     ],
     "totalWordCount": 3704,
-    "lastIndexedAt": "2026-12-18T08:17:18.072Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.490Z"
   },
   {
     "id": "art-bcs-superconductivity",
@@ -9640,7 +10154,7 @@
       }
     ],
     "totalWordCount": 4019,
-    "lastIndexedAt": "2026-12-18T08:17:18.074Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.492Z"
   },
   {
     "id": "art-beer-lambert-spectrophotometry",
@@ -9959,7 +10473,7 @@
       }
     ],
     "totalWordCount": 2520,
-    "lastIndexedAt": "2026-12-18T08:17:18.076Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.494Z"
   },
   {
     "id": "art-bell-inequality-entanglement",
@@ -10699,7 +11213,7 @@
       }
     ],
     "totalWordCount": 4130,
-    "lastIndexedAt": "2026-12-18T08:17:18.077Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.496Z"
   },
   {
     "id": "art-bz-chemical-oscillator",
@@ -11220,7 +11734,7 @@
       }
     ],
     "totalWordCount": 3103,
-    "lastIndexedAt": "2026-12-18T08:17:18.079Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.499Z"
   },
   {
     "id": "art-bernoulli-venturi-pressure",
@@ -11568,7 +12082,7 @@
       }
     ],
     "totalWordCount": 2609,
-    "lastIndexedAt": "2026-12-18T08:17:18.080Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.500Z"
   },
   {
     "id": "art-biomolecular-condensates",
@@ -12370,7 +12884,7 @@
       }
     ],
     "totalWordCount": 5300,
-    "lastIndexedAt": "2026-12-18T08:17:18.084Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.501Z"
   },
   {
     "id": "art-biomolecular-diffusion-af3",
@@ -12843,7 +13357,7 @@
       }
     ],
     "totalWordCount": 3276,
-    "lastIndexedAt": "2026-12-18T08:17:18.086Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.503Z"
   },
   {
     "id": "art-bismuth-sulfide-photovoltaics",
@@ -13475,7 +13989,7 @@
       }
     ],
     "totalWordCount": 2919,
-    "lastIndexedAt": "2026-12-18T08:17:18.087Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.505Z"
   },
   {
     "id": "art-blackbody-planck-quantum",
@@ -14196,7 +14710,7 @@
       }
     ],
     "totalWordCount": 5352,
-    "lastIndexedAt": "2026-12-18T08:17:18.089Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.506Z"
   },
   {
     "id": "art-boson-sampling-quantum",
@@ -14912,7 +15426,7 @@
       }
     ],
     "totalWordCount": 3703,
-    "lastIndexedAt": "2026-12-18T08:17:18.091Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.508Z"
   },
   {
     "id": "art-brachistochrone-variational",
@@ -15663,7 +16177,7 @@
       }
     ],
     "totalWordCount": 4608,
-    "lastIndexedAt": "2026-12-18T08:17:18.092Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.511Z"
   },
   {
     "id": "art-bragg-diffraction-xray",
@@ -16107,7 +16621,7 @@
       }
     ],
     "totalWordCount": 3085,
-    "lastIndexedAt": "2026-12-18T08:17:18.093Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.513Z"
   },
   {
     "id": "art-brewster-angle-fresnel",
@@ -16502,7 +17016,7 @@
       }
     ],
     "totalWordCount": 2882,
-    "lastIndexedAt": "2026-12-18T08:17:18.096Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.514Z"
   },
   {
     "id": "art-bridge-rna-is110",
@@ -17364,7 +17878,7 @@
       }
     ],
     "totalWordCount": 6060,
-    "lastIndexedAt": "2026-12-18T08:17:18.097Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.515Z"
   },
   {
     "id": "art-brownian-ratchet-motors",
@@ -18069,7 +18583,7 @@
       }
     ],
     "totalWordCount": 3332,
-    "lastIndexedAt": "2026-12-18T08:17:18.099Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.517Z"
   },
   {
     "id": "art-car-t-immunology",
@@ -18645,7 +19159,7 @@
       }
     ],
     "totalWordCount": 3087,
-    "lastIndexedAt": "2026-12-18T08:17:18.100Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.518Z"
   },
   {
     "id": "art-carnot-cycle-efficiency",
@@ -18977,7 +19491,7 @@
       }
     ],
     "totalWordCount": 2258,
-    "lastIndexedAt": "2026-12-18T08:17:18.101Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.519Z"
   },
   {
     "id": "art-casimir-vacuum-force",
@@ -19550,7 +20064,7 @@
       }
     ],
     "totalWordCount": 3944,
-    "lastIndexedAt": "2026-12-18T08:17:18.102Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.520Z"
   },
   {
     "id": "art-cellular-automata-universality",
@@ -20190,7 +20704,7 @@
       }
     ],
     "totalWordCount": 4616,
-    "lastIndexedAt": "2026-12-18T08:17:18.104Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.524Z"
   },
   {
     "id": "art-central-limit-theorem-galton",
@@ -20617,7 +21131,7 @@
       }
     ],
     "totalWordCount": 2968,
-    "lastIndexedAt": "2026-12-18T08:17:18.109Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.526Z"
   },
   {
     "id": "art-chandrasekhar-limit",
@@ -21337,7 +21851,7 @@
       }
     ],
     "totalWordCount": 3556,
-    "lastIndexedAt": "2026-12-18T08:17:18.110Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.527Z"
   },
   {
     "id": "art-chaos-double-pendulum",
@@ -21860,7 +22374,7 @@
       }
     ],
     "totalWordCount": 2065,
-    "lastIndexedAt": "2026-12-18T08:17:18.112Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.528Z"
   },
   {
     "id": "art-cherenkov-radiation",
@@ -22541,7 +23055,7 @@
       }
     ],
     "totalWordCount": 4353,
-    "lastIndexedAt": "2026-12-18T08:17:18.113Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.529Z"
   },
   {
     "id": "art-chladni-vibrating-plate-modes",
@@ -22939,7 +23453,7 @@
       }
     ],
     "totalWordCount": 3252,
-    "lastIndexedAt": "2026-12-18T08:17:18.114Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.530Z"
   },
   {
     "id": "art-circadian-feedback-oscillator",
@@ -23474,7 +23988,7 @@
       }
     ],
     "totalWordCount": 3671,
-    "lastIndexedAt": "2026-12-18T08:17:18.115Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.531Z"
   },
   {
     "id": "art-clausius-clapeyron-phase-boiling",
@@ -23885,7 +24399,7 @@
       }
     ],
     "totalWordCount": 3841,
-    "lastIndexedAt": "2026-12-18T08:17:18.116Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.533Z"
   },
   {
     "id": "art-compressed-sensing-l1",
@@ -24812,7 +25326,7 @@
       }
     ],
     "totalWordCount": 6694,
-    "lastIndexedAt": "2026-12-18T08:17:18.117Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.534Z"
   },
   {
     "id": "art-compton-scattering-photon",
@@ -25118,7 +25632,7 @@
       }
     ],
     "totalWordCount": 2831,
-    "lastIndexedAt": "2026-12-18T08:17:18.119Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.536Z"
   },
   {
     "id": "art-coriolis-geostrophic",
@@ -25791,7 +26305,7 @@
       }
     ],
     "totalWordCount": 3371,
-    "lastIndexedAt": "2026-12-18T08:17:18.121Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.537Z"
   },
   {
     "id": "art-crispr-prime-editing",
@@ -26901,7 +27415,7 @@
       }
     ],
     "totalWordCount": 5882,
-    "lastIndexedAt": "2026-12-18T08:17:18.123Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.539Z"
   },
   {
     "id": "art-damped-harmonic-oscillator",
@@ -27218,7 +27732,7 @@
       }
     ],
     "totalWordCount": 2111,
-    "lastIndexedAt": "2026-12-18T08:17:18.125Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.541Z"
   },
   {
     "id": "art-de-broglie-electron-microscopy",
@@ -27487,7 +28001,7 @@
       }
     ],
     "totalWordCount": 1925,
-    "lastIndexedAt": "2026-12-18T08:17:18.126Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.542Z"
   },
   {
     "id": "art-desi-bao-dark-energy",
@@ -28109,7 +28623,7 @@
       }
     ],
     "totalWordCount": 4769,
-    "lastIndexedAt": "2026-12-18T08:17:18.127Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.543Z"
   },
   {
     "id": "art-donnan-osmosis",
@@ -28765,7 +29279,7 @@
       }
     ],
     "totalWordCount": 4846,
-    "lastIndexedAt": "2026-12-18T08:17:18.129Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.545Z"
   },
   {
     "id": "art-drosophila-connectome-flywire",
@@ -29409,7 +29923,7 @@
       }
     ],
     "totalWordCount": 4740,
-    "lastIndexedAt": "2026-12-18T08:17:18.131Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.549Z"
   },
   {
     "id": "art-earth-inner-core-backtracking",
@@ -30281,7 +30795,7 @@
       }
     ],
     "totalWordCount": 6116,
-    "lastIndexedAt": "2026-12-18T08:17:18.136Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.551Z"
   },
   {
     "id": "art-entorhinal-grid-cells",
@@ -30789,7 +31303,7 @@
       }
     ],
     "totalWordCount": 2970,
-    "lastIndexedAt": "2026-12-18T08:17:18.139Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.552Z"
   },
   {
     "id": "art-eht-polarization-magnetic-fields",
@@ -31588,7 +32102,7 @@
       }
     ],
     "totalWordCount": 4301,
-    "lastIndexedAt": "2026-12-18T08:17:18.141Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.553Z"
   },
   {
     "id": "art-faraday-eddy-current",
@@ -31640,7 +32154,7 @@
         "url": "https://doi.org/10.1088/0143-0807/30/4/018"
       }
     ],
-    "contentHash": "441d9a2c4bdbc79a07f018592b3db9f2332300f25a3e09954fc22ab7ec9c65fa",
+    "contentHash": "3b23e409a27e38130e954672ff7d387569cec8efed366d45538064ecb07cbae8",
     "sections": [
       {
         "id": "sec-1-f863da",
@@ -31887,7 +32401,7 @@
       }
     ],
     "totalWordCount": 1551,
-    "lastIndexedAt": "2026-12-18T08:17:18.142Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.555Z"
   },
   {
     "id": "art-faraday-parametric-waves",
@@ -32577,7 +33091,7 @@
       }
     ],
     "totalWordCount": 4638,
-    "lastIndexedAt": "2026-12-18T08:17:18.143Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.556Z"
   },
   {
     "id": "art-faraday-electrolysis-stoichiometry",
@@ -32807,7 +33321,7 @@
       }
     ],
     "totalWordCount": 1767,
-    "lastIndexedAt": "2026-12-18T08:17:18.144Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.557Z"
   },
   {
     "id": "art-feynman-path-integral",
@@ -33405,7 +33919,7 @@
       }
     ],
     "totalWordCount": 4351,
-    "lastIndexedAt": "2026-12-18T08:17:18.145Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.558Z"
   },
   {
     "id": "art-ficks-law-diffusion-msd",
@@ -33674,7 +34188,7 @@
       }
     ],
     "totalWordCount": 2178,
-    "lastIndexedAt": "2026-12-18T08:17:18.147Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.560Z"
   },
   {
     "id": "art-fput-recurrence",
@@ -34275,7 +34789,7 @@
       }
     ],
     "totalWordCount": 4128,
-    "lastIndexedAt": "2026-12-18T08:17:18.148Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.561Z"
   },
   {
     "id": "art-gencast-diffusion-weather",
@@ -34935,7 +35449,7 @@
       }
     ],
     "totalWordCount": 5405,
-    "lastIndexedAt": "2026-12-18T08:17:18.150Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.563Z"
   },
   {
     "id": "art-gibbs-fourier-overshoot",
@@ -35610,7 +36124,7 @@
       }
     ],
     "totalWordCount": 4390,
-    "lastIndexedAt": "2026-12-18T08:17:18.152Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.565Z"
   },
   {
     "id": "art-glymphatic-sleep-waves",
@@ -36241,7 +36755,7 @@
       }
     ],
     "totalWordCount": 4765,
-    "lastIndexedAt": "2026-12-18T08:17:18.154Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.567Z"
   },
   {
     "id": "art-gravitational-waves-kerr",
@@ -36854,7 +37368,7 @@
       }
     ],
     "totalWordCount": 3547,
-    "lastIndexedAt": "2026-12-18T08:17:18.157Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.569Z"
   },
   {
     "id": "art-gw230529-mass-gap",
@@ -37566,7 +38080,7 @@
       }
     ],
     "totalWordCount": 5188,
-    "lastIndexedAt": "2026-12-18T08:17:18.158Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.574Z"
   },
   {
     "id": "art-hagen-poiseuille-laminar-flow",
@@ -37861,7 +38375,7 @@
       }
     ],
     "totalWordCount": 2232,
-    "lastIndexedAt": "2026-12-18T08:17:18.162Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.575Z"
   },
   {
     "id": "art-hardy-weinberg-equilibrium",
@@ -38229,7 +38743,7 @@
       }
     ],
     "totalWordCount": 2344,
-    "lastIndexedAt": "2026-12-18T08:17:18.163Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.576Z"
   },
   {
     "id": "art-hawk-dove-ess",
@@ -39230,7 +39744,7 @@
       }
     ],
     "totalWordCount": 2689,
-    "lastIndexedAt": "2026-12-18T08:17:18.164Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.577Z"
   },
   {
     "id": "art-henderson-hasselbalch-buffer",
@@ -39525,7 +40039,7 @@
       }
     ],
     "totalWordCount": 2195,
-    "lastIndexedAt": "2026-12-18T08:17:18.165Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.578Z"
   },
   {
     "id": "art-henrys-law-gas-solubility",
@@ -39839,7 +40353,7 @@
       }
     ],
     "totalWordCount": 2797,
-    "lastIndexedAt": "2026-12-18T08:17:18.166Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.579Z"
   },
   {
     "id": "art-hofstadter-butterfly",
@@ -40514,7 +41028,7 @@
       }
     ],
     "totalWordCount": 4279,
-    "lastIndexedAt": "2026-12-18T08:17:18.167Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.580Z"
   },
   {
     "id": "art-hohmann-transfer-orbit",
@@ -40849,7 +41363,280 @@
       }
     ],
     "totalWordCount": 2963,
-    "lastIndexedAt": "2026-12-18T08:17:18.168Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.581Z"
+  },
+  {
+    "id": "art-hookes-law-springs",
+    "slug": "hookes-law-series-parallel-springs",
+    "version": 1,
+    "publishedDate": "2026-12-17",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "mechanical_network_scaling",
+    "format": "depth",
+    "formatBadgeText": "古典力學",
+    "title": "兩條相同彈簧並排掛與頭尾接起來掛，伸長量為何差了四倍？胡克定律與串並聯等效勁度",
+    "subtitle": "從力平衡與幾何相加推導彈簧串並聯規則，看懂為何等值外力下串聯彈簧儲存的彈性位能反而更大",
+    "summary": "（2026-12-17 排程補發，實際生成與提交於 2026-12-18）在理想無質量線性彈簧模型下，彈力遵循胡克定律 F = kx。兩條勁度皆為 100 N/m 的彈簧承受 20.0 N 靜載重時：並聯分擔外力使等效勁度加倍至 200.0 N/m（伸長 10.0 cm、儲能 1.00 J）；串聯則每條皆承受 20.0 N 且伸長量相加，等效勁度減半為 50.0 N/m（總伸長 40.0 cm、儲能 4.00 J），為並聯的四倍。",
+    "topicIds": [
+      "topic-classical-mechanics"
+    ],
+    "tags": [
+      "胡克定律",
+      "彈簧串並聯",
+      "等效勁度",
+      "彈性位能",
+      "古典力學"
+    ],
+    "difficultyLevel": "intro",
+    "interactiveComponent": "SpringNetworkSimulator",
+    "interactiveType": "hookes_law_spring_network",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "拿兩條一模一樣的彈簧，如果並排並聯掛上重物，它們會一起分擔重量而變得更硬；但如果頭尾相接串聯起來，掛上同一個重物時，總伸長量不是變成並聯的兩倍，而是整整四倍。這組看似簡單的「四倍落差」，正是理解結構剛度與彈性儲能的起點。",
+    "quoteLead": "並聯讓兩條彈簧「分擔同一份力」，串聯讓兩條彈簧「各自承受完整一份力」——相對於單條基準，串聯伸長為兩倍、並聯為一半，兩者相除便拉開了四倍的伸長差距。",
+    "authors": [
+      {
+        "name": "MIRARI 古典力學與材料組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-moyer-1977",
+        "citation": "Moyer, A. E. (1977). \"Robert Hooke's Ambiguous Presentation of 'Hooke's Law'.\" Isis, 68(2), 266–275.",
+        "doi": "10.1086/351771",
+        "url": "https://doi.org/10.1086/351771"
+      },
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "url": "https://doi.org/10.1017/CBO9781139013963"
+      }
+    ],
+    "contentHash": "5f6320a62b59d193b37bd107e1f4817e633a2c29b778ba8ae3728053ea43e5ab",
+    "sections": [
+      {
+        "id": "sec-1-5900dc",
+        "title": "1. 胡克定律與串並聯的等效勁度",
+        "level": 2,
+        "paragraphs": [
+          "在線性彈性極限內，理想無質量彈簧的回復力大小與伸長量 $x$ 成正比，即 $F = kx$，其中 $k$ 為勁度係數（單位 $\\mathrm{N/m}$）。若將兩條勁度分別為 $k_1$、$k_2$ 的彈簧組合：",
+          "- **並聯（Parallel）**：兩條彈簧的伸長量相同（$x_1 = x_2 = x$），共同分擔外力 $F = F_1 + F_2 = (k_1 + k_2)x$，故等效勁度直接相加：",
+          "$$\nk_{\\mathrm{eq,p}} = k_1 + k_2\n$$",
+          "- **串聯（Series）**：兩條彈簧承受相同的內部張力（$F_1 = F_2 = F$），總伸長量為兩者之和 $x = x_1 + x_2 = F/k_1 + F/k_2$，故等效勁度的倒數相加：",
+          "$$\n\\frac{1}{k_{\\mathrm{eq,s}}} = \\frac{1}{k_1} + \\frac{1}{k_2} \\implies k_{\\mathrm{eq,s}} = \\frac{k_1 k_2}{k_1 + k_2}\n$$"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-be34e7cf",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-1-5900dc",
+            "sectionTitle": "1. 胡克定律與串並聯的等效勁度",
+            "paragraphIndex": 0,
+            "exactQuote": "在線性彈性極限內，理想無質量彈簧的回復力大小與伸長量 $x$ 成正比，即 $F = kx$，其中 $k$ 為勁度係數（單位 $\\mathrm{N/m}$）。",
+            "charStart": 0,
+            "charEnd": 78,
+            "contentHash": "be34e7cf1c5b40aefae816abca115ef91c2b27a0b99beae6cffb3aa8419324c6",
+            "contextNote": "1. 胡克定律與串並聯的等效勁度 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-0a8bdfba",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-1-5900dc",
+            "sectionTitle": "1. 胡克定律與串並聯的等效勁度",
+            "paragraphIndex": 0,
+            "exactQuote": "若將兩條勁度分別為 $k_1$、$k_2$ 的彈簧組合：",
+            "charStart": 79,
+            "charEnd": 107,
+            "contentHash": "0a8bdfbad28558798b552dca74dfaf653af50bd1db8aa5f51642160ab494f37c",
+            "contextNote": "1. 胡克定律與串並聯的等效勁度 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-345fe146",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-1-5900dc",
+            "sectionTitle": "1. 胡克定律與串並聯的等效勁度",
+            "paragraphIndex": 1,
+            "exactQuote": "- **並聯（Parallel）**：兩條彈簧的伸長量相同（$x_1 = x_2 = x$），共同分擔外力 $F = F_1 + F_2 = (k_1 + k_2)x$，故等效勁度直接相加：",
+            "charStart": 216,
+            "charEnd": 311,
+            "contentHash": "345fe1467ac191d2e10e1330a8515eca566d19492f70628304498011218277ee",
+            "contextNote": "1. 胡克定律與串並聯的等效勁度 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-af7f733e",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-1-5900dc",
+            "sectionTitle": "1. 胡克定律與串並聯的等效勁度",
+            "paragraphIndex": 3,
+            "exactQuote": "- **串聯（Series）**：兩條彈簧承受相同的內部張力（$F_1 = F_2 = F$），總伸長量為兩者之和 $x = x_1 + x_2 = F/k_1 + F/k_2$，故等效勁度的倒數相加：",
+            "charStart": 409,
+            "charEnd": 510,
+            "contentHash": "af7f733eba4f433e64eb75c3055b5db4a053cb8e042ad8f20fc306adb5715190",
+            "contextNote": "1. 胡克定律與串並聯的等效勁度 · 第 4 段"
+          }
+        ],
+        "formulas": [
+          "$$\nk_{\\mathrm{eq,p}} = k_1 + k_2\n$$",
+          "$$\n\\frac{1}{k_{\\mathrm{eq,s}}} = \\frac{1}{k_1} + \\frac{1}{k_2} \\implies k_{\\mathrm{eq,s}} = \\frac{k_1 k_2}{k_1 + k_2}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-f7dd9e",
+        "title": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+        "level": 2,
+        "paragraphs": [
+          "由功與能量定理，將等效勁度為 $k_{\\mathrm{eq}}$ 的彈簧拉長至平衡位置 $x = F/k_{\\mathrm{eq}}$ 所儲存的彈性位能為：",
+          "$$\nU = \\frac{1}{2} k_{\\mathrm{eq}} x^2 = \\frac{F^2}{2 k_{\\mathrm{eq}}}\n$$",
+          "以兩條相同彈簧（$k_1 = k_2 = 100\\ \\mathrm{N/m}$）承受靜載重 $F = 20.0\\ \\mathrm{N}$ 為例：",
+          "- **單條基準**：$k_{\\mathrm{eq}} = 100.0\\ \\mathrm{N/m}$，伸長 $x = 20.0\\ \\mathrm{cm}$，儲能 $U = 2.00\\ \\mathrm{J}$。\n- **並聯兩條**：$k_{\\mathrm{eq}} = 200.0\\ \\mathrm{N/m}$，伸長縮半為 $x = 10.0\\ \\mathrm{cm}$，儲能減半為 $U = 1.00\\ \\mathrm{J}$。\n- **串聯兩條**：$k_{\\mathrm{eq}} = 50.0\\ \\mathrm{N/m}$，總伸長增至 $x = 40.0\\ \\mathrm{cm}$，儲能增至 $U = 4.00\\ \\mathrm{J}$，恰為並聯的四倍。",
+          "這提醒我們比較儲能時必須區分「固定外力 $F$」與「固定位移 $x$」：固定位移時較硬的並聯儲能較多（$U \\propto k_{\\mathrm{eq}}$），但固定外力時較軟的串聯拉得更長，因此儲能反而更多（$U \\propto 1/k_{\\mathrm{eq}}$）。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-2d7dd7ab",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-2-f7dd9e",
+            "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+            "paragraphIndex": 0,
+            "exactQuote": "由功與能量定理，將等效勁度為 $k_{\\mathrm{eq}}$ 的彈簧拉長至平衡位置 $x = F/k_{\\mathrm{eq}}$ 所儲存的彈性位能為：",
+            "charStart": 614,
+            "charEnd": 692,
+            "contentHash": "2d7dd7ab9d0052546cdf19c5821944b85f144e7fca44684db2023425a1cf5907",
+            "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-8b2bc925",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-2-f7dd9e",
+            "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+            "paragraphIndex": 2,
+            "exactQuote": "以兩條相同彈簧（$k_1 = k_2 = 100\\ \\mathrm{N/m}$）承受靜載重 $F = 20.0\\ \\mathrm{N}$ 為例：",
+            "charStart": 773,
+            "charEnd": 845,
+            "contentHash": "8b2bc9250fc5f0e54ac25182e3efd9c942a6dd22828b35febf7054b25b143b48",
+            "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-6a5f748b",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-2-f7dd9e",
+            "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+            "paragraphIndex": 3,
+            "exactQuote": "- **單條基準**：$k_{\\mathrm{eq}} = 100.0\\ \\mathrm{N/m}$，伸長 $x = 20.0\\ \\mathrm{cm}$，儲能 $U = 2.00\\ \\mathrm{J}$。",
+            "charStart": 920,
+            "charEnd": 1024,
+            "contentHash": "6a5f748bceea196bb8b63d8f5ecb55cf9f23a19e69a89a3e1909f9a7fbd06967",
+            "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-3a751adc",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-2-f7dd9e",
+            "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+            "paragraphIndex": 3,
+            "exactQuote": "- **並聯兩條**：$k_{\\mathrm{eq}} = 200.0\\ \\mathrm{N/m}$，伸長縮半為 $x = 10.0\\ \\mathrm{cm}$，儲能減半為 $U = 1.00\\ \\mathrm{J}$。",
+            "charStart": 1025,
+            "charEnd": 1135,
+            "contentHash": "3a751adc4e5c89482e8396d7be1b7f77686c004ff7e4c4f3c812d2016f040e42",
+            "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-cdbeea71",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-2-f7dd9e",
+            "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+            "paragraphIndex": 3,
+            "exactQuote": "- **串聯兩條**：$k_{\\mathrm{eq}} = 50.0\\ \\mathrm{N/m}$，總伸長增至 $x = 40.0\\ \\mathrm{cm}$，儲能增至 $U = 4.00\\ \\mathrm{J}$，恰為並聯的四倍。",
+            "charStart": 1136,
+            "charEnd": 1252,
+            "contentHash": "cdbeea71886499ef2f26aa3f34af23c12e0abc14453f9b5ac7ef6657b8ab3c81",
+            "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-64ee8ba4",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-2-f7dd9e",
+            "sectionTitle": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？",
+            "paragraphIndex": 4,
+            "exactQuote": "這提醒我們比較儲能時必須區分「固定外力 $F$」與「固定位移 $x$」：固定位移時較硬的並聯儲能較多（$U \\propto k_{\\mathrm{eq}}$），但固定外力時較軟的串聯拉得更長，因此儲能反而更多（$U \\propto 1/k_{\\mathrm{eq}}$）。",
+            "charStart": 1587,
+            "charEnd": 1723,
+            "contentHash": "64ee8ba43331940e042aea9322a8f5a3f569eaaf84def257d89f824b0ea087c4",
+            "contextNote": "2. 為什麼固定載重下，串聯儲能反而是並聯的四倍？ · 第 5 段"
+          }
+        ],
+        "formulas": [
+          "$$\nU = \\frac{1}{2} k_{\\mathrm{eq}} x^2 = \\frac{F^2}{2 k_{\\mathrm{eq}}}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-f2d3db",
+        "title": "3. 互動實驗：切換單條、並聯與串聯彈簧",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以調整 $k_1$、$k_2$ 與外力 $F$，並切換單條、並聯與串聯模式，即時對照等效勁度、平衡伸長量與彈性位能。",
+          "<InteractiveExperiment id=\"SpringNetworkSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-a906e01f",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-3-f2d3db",
+            "sectionTitle": "3. 互動實驗：切換單條、並聯與串聯彈簧",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以調整 $k_1$、$k_2$ 與外力 $F$，並切換單條、並聯與串聯模式，即時對照等效勁度、平衡伸長量與彈性位能。",
+            "charStart": 1862,
+            "charEnd": 1930,
+            "contentHash": "a906e01f6698cc42c12bd1cc8bbe2f7a9f816483d4136406d2e86c2c9a4ff243",
+            "contextNote": "3. 互動實驗：切換單條、並聯與串聯彈簧 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "SpringNetworkSimulator"
+      },
+      {
+        "id": "sec-4-542e93",
+        "title": "4. 模型邊界：非線性、彈簧自重與塑性降伏",
+        "level": 2,
+        "paragraphs": [
+          "上述公式建立在無質量、小變形且完全線性彈性的理想模型上。真實金屬螺旋彈簧若拉伸超過彈性極限會發生不可逆的塑性變形，壓縮到底則會線圈密合而剛度驟增；在高速振動情境下，彈簧自身質量也會影響自然頻率，不能再完全忽略。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-a2288581",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-4-542e93",
+            "sectionTitle": "4. 模型邊界：非線性、彈簧自重與塑性降伏",
+            "paragraphIndex": 0,
+            "exactQuote": "上述公式建立在無質量、小變形且完全線性彈性的理想模型上。",
+            "charStart": 2001,
+            "charEnd": 2029,
+            "contentHash": "a2288581c7f94aa36325a1ef06021523815e8e2409968f7c359b8fb65fece96b",
+            "contextNote": "4. 模型邊界：非線性、彈簧自重與塑性降伏 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-d9186480",
+            "articleId": "art-hookes-law-springs",
+            "sectionId": "sec-4-542e93",
+            "sectionTitle": "4. 模型邊界：非線性、彈簧自重與塑性降伏",
+            "paragraphIndex": 0,
+            "exactQuote": "真實金屬螺旋彈簧若拉伸超過彈性極限會發生不可逆的塑性變形，壓縮到底則會線圈密合而剛度驟增；在高速振動情境下，彈簧自身質量也會影響自然頻率，不能再完全忽略。",
+            "charStart": 2030,
+            "charEnd": 2107,
+            "contentHash": "d9186480797f96b17628ddd7f67b9025d7469966aad14efcff167aa24e3a046a",
+            "contextNote": "4. 模型邊界：非線性、彈簧自重與塑性降伏 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1329,
+    "lastIndexedAt": "2026-12-18T11:28:08.582Z"
   },
   {
     "id": "art-insect-flight-lev",
@@ -41949,7 +42736,7 @@
       }
     ],
     "totalWordCount": 6968,
-    "lastIndexedAt": "2026-12-18T08:17:18.170Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.583Z"
   },
   {
     "id": "art-ising-2d-criticality",
@@ -42633,7 +43420,7 @@
       }
     ],
     "totalWordCount": 4728,
-    "lastIndexedAt": "2026-12-18T08:17:18.173Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.585Z"
   },
   {
     "id": "art-joule-high-voltage-transmission",
@@ -42900,7 +43687,7 @@
       }
     ],
     "totalWordCount": 1815,
-    "lastIndexedAt": "2026-12-18T08:17:18.174Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.587Z"
   },
   {
     "id": "art-jwst-cosmos-web-lensing",
@@ -43552,7 +44339,7 @@
       }
     ],
     "totalWordCount": 3591,
-    "lastIndexedAt": "2026-12-18T08:17:18.175Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.588Z"
   },
   {
     "id": "art-jwst-jades-gs-z14",
@@ -44221,7 +45008,7 @@
       }
     ],
     "totalWordCount": 5781,
-    "lastIndexedAt": "2026-12-18T08:17:18.177Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.589Z"
   },
   {
     "id": "art-karman-vortex-street",
@@ -44850,7 +45637,7 @@
       }
     ],
     "totalWordCount": 4293,
-    "lastIndexedAt": "2026-12-18T08:17:18.178Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.590Z"
   },
   {
     "id": "art-katrin-neutrino-mass",
@@ -45519,7 +46306,7 @@
       }
     ],
     "totalWordCount": 4910,
-    "lastIndexedAt": "2026-12-18T08:17:18.180Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.593Z"
   },
   {
     "id": "art-kdv-soliton",
@@ -46176,7 +46963,7 @@
       }
     ],
     "totalWordCount": 4300,
-    "lastIndexedAt": "2026-12-18T08:17:18.181Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.598Z"
   },
   {
     "id": "art-keplers-third-law-period",
@@ -46433,7 +47220,7 @@
       }
     ],
     "totalWordCount": 1966,
-    "lastIndexedAt": "2026-12-18T08:17:18.185Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.599Z"
   },
   {
     "id": "art-kimura-neutral-evolution",
@@ -47299,7 +48086,7 @@
       }
     ],
     "totalWordCount": 4314,
-    "lastIndexedAt": "2026-12-18T08:17:18.186Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.600Z"
   },
   {
     "id": "art-kpz-surface-growth",
@@ -48071,7 +48858,7 @@
       }
     ],
     "totalWordCount": 5510,
-    "lastIndexedAt": "2026-12-18T08:17:18.188Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.602Z"
   },
   {
     "id": "art-kuramoto-synchronization",
@@ -48794,7 +49581,7 @@
       }
     ],
     "totalWordCount": 4597,
-    "lastIndexedAt": "2026-12-18T08:17:18.190Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.604Z"
   },
   {
     "id": "art-lagrange-points-cr3bp",
@@ -49756,7 +50543,7 @@
       }
     ],
     "totalWordCount": 6839,
-    "lastIndexedAt": "2026-12-18T08:17:18.192Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.605Z"
   },
   {
     "id": "art-laser-doppler-cooling",
@@ -50411,7 +51198,7 @@
       }
     ],
     "totalWordCount": 4289,
-    "lastIndexedAt": "2026-12-18T08:17:18.194Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.607Z"
   },
   {
     "id": "art-levinthal-paradox-funnel",
@@ -51222,7 +52009,7 @@
       }
     ],
     "totalWordCount": 3540,
-    "lastIndexedAt": "2026-12-18T08:17:18.195Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.608Z"
   },
   {
     "id": "art-lotka-volterra-cycles",
@@ -52333,7 +53120,7 @@
       }
     ],
     "totalWordCount": 7093,
-    "lastIndexedAt": "2026-12-18T08:17:18.197Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.610Z"
   },
   {
     "id": "art-magic-angle-graphene",
@@ -53189,7 +53976,7 @@
       }
     ],
     "totalWordCount": 4149,
-    "lastIndexedAt": "2026-12-18T08:17:18.199Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.612Z"
   },
   {
     "id": "art-magnetic-reconnection",
@@ -53808,7 +54595,7 @@
       }
     ],
     "totalWordCount": 4044,
-    "lastIndexedAt": "2026-12-18T08:17:18.201Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.613Z"
   },
   {
     "id": "art-malus-three-polarizer",
@@ -54116,7 +54903,7 @@
       }
     ],
     "totalWordCount": 1913,
-    "lastIndexedAt": "2026-12-18T08:17:18.203Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.614Z"
   },
   {
     "id": "art-marangoni-tears-of-wine",
@@ -54656,7 +55443,7 @@
       }
     ],
     "totalWordCount": 4374,
-    "lastIndexedAt": "2026-12-18T08:17:18.204Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.615Z"
   },
   {
     "id": "art-marcus-inverted-region",
@@ -55937,7 +56724,7 @@
       }
     ],
     "totalWordCount": 10066,
-    "lastIndexedAt": "2026-12-18T08:17:18.207Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.629Z"
   },
   {
     "id": "art-maxwells-demon-entropy",
@@ -56573,7 +57360,7 @@
       }
     ],
     "totalWordCount": 2262,
-    "lastIndexedAt": "2026-12-18T08:17:18.223Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.632Z"
   },
   {
     "id": "art-mcmc-metropolis-hastings",
@@ -57225,7 +58012,7 @@
       }
     ],
     "totalWordCount": 4778,
-    "lastIndexedAt": "2026-12-18T08:17:18.224Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.633Z"
   },
   {
     "id": "art-cof-carbon-capture",
@@ -57889,7 +58676,7 @@
       }
     ],
     "totalWordCount": 4885,
-    "lastIndexedAt": "2026-12-18T08:17:18.226Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.634Z"
   },
   {
     "id": "art-michaelis-menten-hill",
@@ -58585,7 +59372,7 @@
       }
     ],
     "totalWordCount": 5522,
-    "lastIndexedAt": "2026-12-18T08:17:18.228Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.636Z"
   },
   {
     "id": "art-microrna-threshold-dynamics",
@@ -59203,7 +59990,7 @@
       }
     ],
     "totalWordCount": 4553,
-    "lastIndexedAt": "2026-12-18T08:17:18.230Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.637Z"
   },
   {
     "id": "art-milankovitch-ice-age-pacemaker",
@@ -59628,7 +60415,7 @@
       }
     ],
     "totalWordCount": 3202,
-    "lastIndexedAt": "2026-12-18T08:17:18.231Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.639Z"
   },
   {
     "id": "art-muon-g-2-discrepancy",
@@ -60857,7 +61644,7 @@
       }
     ],
     "totalWordCount": 8188,
-    "lastIndexedAt": "2026-12-18T08:17:18.233Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.640Z"
   },
   {
     "id": "art-muon-time-dilation-relativity",
@@ -61291,7 +62078,7 @@
       }
     ],
     "totalWordCount": 3156,
-    "lastIndexedAt": "2026-12-18T08:17:18.235Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.642Z"
   },
   {
     "id": "art-nernst-ghk-resting-potential",
@@ -61699,7 +62486,7 @@
       }
     ],
     "totalWordCount": 3820,
-    "lastIndexedAt": "2026-12-18T08:17:18.237Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.644Z"
   },
   {
     "id": "art-neutral-atom-logical-qubits",
@@ -62269,7 +63056,7 @@
       }
     ],
     "totalWordCount": 3921,
-    "lastIndexedAt": "2026-12-18T08:17:18.239Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.645Z"
   },
   {
     "id": "art-nif-inertial-ignition",
@@ -62987,7 +63774,7 @@
       }
     ],
     "totalWordCount": 5091,
-    "lastIndexedAt": "2026-12-18T08:17:18.243Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.647Z"
   },
   {
     "id": "art-optical-tweezers-dna",
@@ -63523,7 +64310,7 @@
       }
     ],
     "totalWordCount": 3839,
-    "lastIndexedAt": "2026-12-18T08:17:18.245Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.648Z"
   },
   {
     "id": "art-orbital-resonance-tidal-heating",
@@ -64174,7 +64961,7 @@
       }
     ],
     "totalWordCount": 4020,
-    "lastIndexedAt": "2026-12-18T08:17:18.247Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.649Z"
   },
   {
     "id": "art-parker-alfven-surface",
@@ -64785,7 +65572,7 @@
       }
     ],
     "totalWordCount": 4070,
-    "lastIndexedAt": "2026-12-18T08:17:18.248Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.651Z"
   },
   {
     "id": "art-percolation-phase-transition",
@@ -65926,7 +66713,7 @@
       }
     ],
     "totalWordCount": 5617,
-    "lastIndexedAt": "2026-12-18T08:17:18.250Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.652Z"
   },
   {
     "id": "art-photoelectric-einstein-photon",
@@ -66282,7 +67069,7 @@
       }
     ],
     "totalWordCount": 2706,
-    "lastIndexedAt": "2026-12-18T08:17:18.252Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.654Z"
   },
   {
     "id": "art-pta-gravitational-waves",
@@ -67035,7 +67822,7 @@
       }
     ],
     "totalWordCount": 5713,
-    "lastIndexedAt": "2026-12-18T08:17:18.253Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.655Z"
   },
   {
     "id": "art-purcell-scallop-stokes",
@@ -67864,7 +68651,7 @@
       }
     ],
     "totalWordCount": 5748,
-    "lastIndexedAt": "2026-12-18T08:17:18.255Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.661Z"
   },
   {
     "id": "art-quantum-surface-code",
@@ -68506,7 +69293,7 @@
       }
     ],
     "totalWordCount": 3633,
-    "lastIndexedAt": "2026-12-18T08:17:18.257Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.664Z"
   },
   {
     "id": "art-quantum-hall-anyons",
@@ -69379,7 +70166,7 @@
       }
     ],
     "totalWordCount": 4789,
-    "lastIndexedAt": "2026-12-18T08:17:18.259Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.667Z"
   },
   {
     "id": "art-quantum-mpemba-effect",
@@ -70120,7 +70907,7 @@
       }
     ],
     "totalWordCount": 5733,
-    "lastIndexedAt": "2026-12-18T08:17:18.261Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.670Z"
   },
   {
     "id": "art-quantum-tunneling-stm",
@@ -70948,7 +71735,7 @@
       }
     ],
     "totalWordCount": 4935,
-    "lastIndexedAt": "2026-12-18T08:17:18.263Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.675Z"
   },
   {
     "id": "art-quasicrystals-aperiodic",
@@ -72003,7 +72790,7 @@
       }
     ],
     "totalWordCount": 7567,
-    "lastIndexedAt": "2026-12-18T08:17:18.266Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.678Z"
   },
   {
     "id": "art-radiocarbon-dating-libby",
@@ -72324,7 +73111,7 @@
       }
     ],
     "totalWordCount": 2683,
-    "lastIndexedAt": "2026-12-18T08:17:18.269Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.680Z"
   },
   {
     "id": "art-rc-circuit-time-constant",
@@ -72605,7 +73392,7 @@
       }
     ],
     "totalWordCount": 1956,
-    "lastIndexedAt": "2026-12-18T08:17:18.270Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.682Z"
   },
   {
     "id": "art-rfdiffusion-protein-design",
@@ -73340,7 +74127,7 @@
       }
     ],
     "totalWordCount": 5187,
-    "lastIndexedAt": "2026-12-18T08:17:18.272Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.684Z"
   },
   {
     "id": "art-rna-world-ribozyme",
@@ -73989,7 +74776,7 @@
       }
     ],
     "totalWordCount": 3321,
-    "lastIndexedAt": "2026-12-18T08:17:18.276Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.686Z"
   },
   {
     "id": "art-rutherford-scattering",
@@ -74665,7 +75452,7 @@
       }
     ],
     "totalWordCount": 5207,
-    "lastIndexedAt": "2026-12-18T08:17:18.279Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.687Z"
   },
   {
     "id": "art-sandpile-soc",
@@ -75156,7 +75943,7 @@
       }
     ],
     "totalWordCount": 3590,
-    "lastIndexedAt": "2026-12-18T08:17:18.281Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.689Z"
   },
   {
     "id": "art-shannon-channel-capacity",
@@ -75807,7 +76594,7 @@
       }
     ],
     "totalWordCount": 4470,
-    "lastIndexedAt": "2026-12-18T08:17:18.283Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.691Z"
   },
   {
     "id": "art-shear-thickening-jamming",
@@ -76397,7 +77184,7 @@
       }
     ],
     "totalWordCount": 4621,
-    "lastIndexedAt": "2026-12-18T08:17:18.285Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.698Z"
   },
   {
     "id": "art-sonoluminescence-sbsl",
@@ -77419,7 +78206,7 @@
       }
     ],
     "totalWordCount": 7202,
-    "lastIndexedAt": "2026-12-18T08:17:18.290Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.699Z"
   },
   {
     "id": "art-single-slit-diffraction",
@@ -77688,7 +78475,7 @@
       }
     ],
     "totalWordCount": 2002,
-    "lastIndexedAt": "2026-12-18T08:17:18.295Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.701Z"
   },
   {
     "id": "art-sir-epidemic-herd-immunity",
@@ -78227,7 +79014,7 @@
       }
     ],
     "totalWordCount": 3939,
-    "lastIndexedAt": "2026-12-18T08:17:18.296Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.702Z"
   },
   {
     "id": "art-snell-total-internal-reflection",
@@ -78557,7 +79344,7 @@
       }
     ],
     "totalWordCount": 2373,
-    "lastIndexedAt": "2026-12-18T08:17:18.297Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.704Z"
   },
   {
     "id": "art-snn-neuromorphic-compute",
@@ -79177,7 +79964,7 @@
       }
     ],
     "totalWordCount": 3713,
-    "lastIndexedAt": "2026-12-18T08:17:18.299Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.705Z"
   },
   {
     "id": "art-stefan-boltzmann-planetary-temp",
@@ -79518,7 +80305,7 @@
       }
     ],
     "totalWordCount": 2468,
-    "lastIndexedAt": "2026-12-18T08:17:18.301Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.706Z"
   },
   {
     "id": "art-stochastic-resonance-kramers",
@@ -80478,7 +81265,7 @@
       }
     ],
     "totalWordCount": 6903,
-    "lastIndexedAt": "2026-12-18T08:17:18.302Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.707Z"
   },
   {
     "id": "art-stokes-terminal-settling",
@@ -80759,7 +81546,7 @@
       }
     ],
     "totalWordCount": 2306,
-    "lastIndexedAt": "2026-12-18T08:17:18.304Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.709Z"
   },
   {
     "id": "art-supershear-earthquake-rupture",
@@ -81313,7 +82100,7 @@
       }
     ],
     "totalWordCount": 3511,
-    "lastIndexedAt": "2026-12-18T08:17:18.305Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.710Z"
   },
   {
     "id": "art-thermoelectric-zt",
@@ -82148,7 +82935,7 @@
       }
     ],
     "totalWordCount": 6005,
-    "lastIndexedAt": "2026-12-18T08:17:18.307Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.712Z"
   },
   {
     "id": "art-thin-film-antireflective",
@@ -82200,7 +82987,7 @@
         "url": "https://doi.org/10.1039/C1EE01297E"
       }
     ],
-    "contentHash": "58313310c28bceb3be6bde5360f7f83cd329278fdea8d594003998156c4fe6f5",
+    "contentHash": "afd478a61becf4542e4651217bf47888f5c84efd3cba55de717f607e9fbe050f",
     "sections": [
       {
         "id": "sec-1-f02e52",
@@ -82479,7 +83266,7 @@
       }
     ],
     "totalWordCount": 1497,
-    "lastIndexedAt": "2026-12-18T08:17:18.309Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.714Z"
   },
   {
     "id": "art-thorium-nuclear-clock",
@@ -83062,7 +83849,7 @@
       }
     ],
     "totalWordCount": 3193,
-    "lastIndexedAt": "2026-12-18T08:17:18.310Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.715Z"
   },
   {
     "id": "art-tokamak-elm-instability",
@@ -83899,7 +84686,7 @@
       }
     ],
     "totalWordCount": 2669,
-    "lastIndexedAt": "2026-12-18T08:17:18.312Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.716Z"
   },
   {
     "id": "art-topological-insulators-edge",
@@ -84606,7 +85393,7 @@
       }
     ],
     "totalWordCount": 4049,
-    "lastIndexedAt": "2026-12-18T08:17:18.313Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.717Z"
   },
   {
     "id": "art-tsiolkovsky-rocket-equation",
@@ -84658,7 +85445,7 @@
         "url": "https://doi.org/10.2514/2.6942"
       }
     ],
-    "contentHash": "ccbc8e7a24b0a12661764fceea8b54a7273a474db76d0e24a53c78ca24403892",
+    "contentHash": "03dd5658bdde7501740fb02a898077b4e78caeb11c5a96d8444bd5f9918cefec",
     "sections": [
       {
         "id": "sec-1-4b18c9",
@@ -84901,7 +85688,7 @@
       }
     ],
     "totalWordCount": 1690,
-    "lastIndexedAt": "2026-12-18T08:17:18.314Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.719Z"
   },
   {
     "id": "art-turbulence-kolmogorov-cascade",
@@ -85735,7 +86522,7 @@
       }
     ],
     "totalWordCount": 4164,
-    "lastIndexedAt": "2026-12-18T08:17:18.315Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.720Z"
   },
   {
     "id": "art-turing-reaction-diffusion",
@@ -86642,7 +87429,7 @@
       }
     ],
     "totalWordCount": 3346,
-    "lastIndexedAt": "2026-12-18T08:17:18.317Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.721Z"
   },
   {
     "id": "art-exoplanet-transit",
@@ -87171,7 +87958,7 @@
       }
     ],
     "totalWordCount": 1679,
-    "lastIndexedAt": "2026-12-18T08:17:18.318Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.723Z"
   },
   {
     "id": "art-mammoth-chromoglass",
@@ -87973,7 +88760,7 @@
       }
     ],
     "totalWordCount": 5153,
-    "lastIndexedAt": "2026-12-18T08:17:18.319Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.724Z"
   },
   {
     "id": "art-young-laplace-bubble-pressure",
@@ -88305,6 +89092,6 @@
       }
     ],
     "totalWordCount": 2169,
-    "lastIndexedAt": "2026-12-18T08:17:18.321Z"
+    "lastIndexedAt": "2026-12-18T11:28:08.726Z"
   }
 ]

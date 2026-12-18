@@ -1,0 +1,33 @@
+{
+  "articleId": "art-hookes-law-springs",
+  "slug": "hookes-law-series-parallel-springs",
+  "title": "兩條相同彈簧並排掛與頭尾接起來掛，伸長量為何差了四倍？胡克定律與串並聯等效勁度",
+  "knowledgePoints": [
+    {
+      "id": "kp-hooke-springs-1",
+      "label": "串並聯彈簧等效勁度與四倍伸長差",
+      "suggestedQuestion": "為什麼兩條相同彈簧串聯與並聯承受相同載重時，伸長量與彈性位能會相差四倍？",
+      "keywords": [
+        "胡克定律",
+        "彈簧串並聯",
+        "等效勁度",
+        "彈性位能"
+      ],
+      "plainExplanation": "並聯分擔外力使等效勁度加倍（k_eq = k₁+k₂），串聯則承受相同張力且伸長量相加使等效勁度減半（k_eq = k₁k₂/(k₁+k₂)）。以 k₁=k₂=100 N/m、F=20.0 N 為例，並聯伸長 10.0 cm（1.00 J），串聯伸長 40.0 cm（4.00 J）。",
+      "anchorSentenceId": "sent-be34e7cf"
+    },
+    {
+      "id": "kp-hooke-springs-2",
+      "label": "固定外力與固定位移下的儲能對比",
+      "suggestedQuestion": "比較較硬與較軟彈簧儲存的彈性位能時，為什麼必須先看是固定外力還是固定伸長量？",
+      "keywords": [
+        "彈性位能",
+        "胡克定律",
+        "線性彈性",
+        "塑性降伏"
+      ],
+      "plainExplanation": "由 U = ½ k_eq x² = F²/(2k_eq) 可知，固定位移 x 時較硬的並聯儲能較多，但固定外力 F 時較軟的串聯拉得更長，儲能反而是並聯的四倍。",
+      "anchorSentenceId": "sent-af7f733e"
+    }
+  ]
+}

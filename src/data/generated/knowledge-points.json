@@ -110,6 +110,39 @@
     ]
   },
   {
+    "articleId": "art-acoustic-pipe-resonance",
+    "slug": "acoustic-pipe-standing-wave-resonance",
+    "title": "同長度的管子封住一端，理想基頻為什麼減半？空氣柱駐波與奇次諧波",
+    "knowledgePoints": [
+      {
+        "id": "kp-acoustic-pipe-1",
+        "label": "開管與閉管空氣柱駐波與奇次諧波",
+        "suggestedQuestion": "為什麼把兩端開管的一端封住後，基頻會減半且所有偶數諧波都會消失？",
+        "keywords": [
+          "駐波",
+          "開管與閉管",
+          "奇次諧波",
+          "聲學共振"
+        ],
+        "plainExplanation": "開管兩端為位移波腹，f_n = nc/(2L) 含全整數諧波（L=0.500 m 時 343.0/686.0/1,029.0 Hz）；閉管一端波節一端波腹，f_n = nc/(4L) 僅含奇數諧波（171.5/514.5/857.5 Hz），基頻恰低一個八度。",
+        "anchorSentenceId": "sent-ca640c77"
+      },
+      {
+        "id": "kp-acoustic-pipe-2",
+        "label": "管口端校正與圓錐管樂器例外",
+        "suggestedQuestion": "真實圓管樂器的共振頻率為何略低於理想公式，且圓錐管為何仍能發出偶數諧波？",
+        "keywords": [
+          "端校正",
+          "長笛",
+          "單簧管",
+          "圓錐管"
+        ],
+        "plainExplanation": "開口端聲波向外輻射產生約 0.61a 的低頻端校正，使等效聲學長度略長於幾何長度，且實際發聲亦受激發方式影響；雙簧管與薩克斯風以低音端簧片提供近似閉端的圓錐腔，因球面波幾何特性仍能支持近似完整的整數諧波。",
+        "anchorSentenceId": "sent-f9e09569"
+      }
+    ]
+  },
+  {
     "articleId": "art-neuron-action-potential",
     "slug": "action-potential-hodgkin-huxley",
     "title": "神經元的數位之火：動作電位的全或無定律與離子閘門",
@@ -593,6 +626,39 @@
         ],
         "plainExplanation": "真實固體中的電子充滿庫倫交互作用且容易被熱聲子震動破壞相位相干性。2008 年 Billy 與 Aspect 等人改用無交互作用稀薄銣-87 玻色－愛因斯坦凝聚態物質波，放入由雷射穿透毛玻璃產生的可控光學散斑無序位勢裡，首次直接觀測到原子雲膨脹停滯並拍下精確的指數衰減密度輪廓。",
         "anchorSentenceId": "sent-040d1a12"
+      }
+    ]
+  },
+  {
+    "articleId": "art-archimedes-iceberg-buoyancy",
+    "slug": "archimedes-buoyancy-iceberg-draft",
+    "title": "海面上的冰山為何約有九成體積藏在水下？阿基米德浮力原理與密度比",
+    "knowledgePoints": [
+      {
+        "id": "kp-archimedes-1",
+        "label": "阿基米德浮力與漂浮浸沒體積比例",
+        "suggestedQuestion": "漂浮物體浸在水面下的體積比例是由哪些物理量決定的？",
+        "keywords": [
+          "阿基米德原理",
+          "浮力",
+          "密度比",
+          "冰山"
+        ],
+        "plainExplanation": "靜止漂浮時重力與浮力平衡，浸沒體積比例僅取決於密度比 V_sub/V = ρ_o/ρ_f。純冰 (917 kg/m³) 在海水 (1,025 kg/m³) 中浸沒 89.46%，在淡水 (1,000 kg/m³) 中浸沒 91.70%。",
+        "anchorSentenceId": "sent-0ffa6004"
+      },
+      {
+        "id": "kp-archimedes-2",
+        "label": "浸沒體積比例與水下深度的區別",
+        "suggestedQuestion": "為什麼說冰山約九成「體積」在水下，不等於水下「深度」一定占九成？",
+        "keywords": [
+          "吃水深度",
+          "冰川冰",
+          "流體靜力學",
+          "表面張力"
+        ],
+        "plainExplanation": "唯有上下截面積相同的柱體，吃水深度比例才等於體積比例；真實冰山幾何不規則且含氣泡使平均密度低於純冰。",
+        "anchorSentenceId": "sent-8698109d"
       }
     ]
   },
@@ -3957,6 +4023,39 @@
         ],
         "plainExplanation": "Prussing（1992）證明在「共面圓軌道雙脈衝」轉移類別中，霍曼轉移總 Δv 嚴格全域最小。但若放寬為「三次脈衝」的雙橢圓轉移，當半徑比 r_外/r_內 > 11.94 且中繼遠點足夠大時，可能比霍曼更省 Δv，代價是航程大幅拉長。",
         "anchorSentenceId": "sent-4730d8cd"
+      }
+    ]
+  },
+  {
+    "articleId": "art-hookes-law-springs",
+    "slug": "hookes-law-series-parallel-springs",
+    "title": "兩條相同彈簧並排掛與頭尾接起來掛，伸長量為何差了四倍？胡克定律與串並聯等效勁度",
+    "knowledgePoints": [
+      {
+        "id": "kp-hooke-springs-1",
+        "label": "串並聯彈簧等效勁度與四倍伸長差",
+        "suggestedQuestion": "為什麼兩條相同彈簧串聯與並聯承受相同載重時，伸長量與彈性位能會相差四倍？",
+        "keywords": [
+          "胡克定律",
+          "彈簧串並聯",
+          "等效勁度",
+          "彈性位能"
+        ],
+        "plainExplanation": "並聯分擔外力使等效勁度加倍（k_eq = k₁+k₂），串聯則承受相同張力且伸長量相加使等效勁度減半（k_eq = k₁k₂/(k₁+k₂)）。以 k₁=k₂=100 N/m、F=20.0 N 為例，並聯伸長 10.0 cm（1.00 J），串聯伸長 40.0 cm（4.00 J）。",
+        "anchorSentenceId": "sent-be34e7cf"
+      },
+      {
+        "id": "kp-hooke-springs-2",
+        "label": "固定外力與固定位移下的儲能對比",
+        "suggestedQuestion": "比較較硬與較軟彈簧儲存的彈性位能時，為什麼必須先看是固定外力還是固定伸長量？",
+        "keywords": [
+          "彈性位能",
+          "胡克定律",
+          "線性彈性",
+          "塑性降伏"
+        ],
+        "plainExplanation": "由 U = ½ k_eq x² = F²/(2k_eq) 可知，固定位移 x 時較硬的並聯儲能較多，但固定外力 F 時較軟的串聯拉得更長，儲能反而是並聯的四倍。",
+        "anchorSentenceId": "sent-af7f733e"
       }
     ]
   },
