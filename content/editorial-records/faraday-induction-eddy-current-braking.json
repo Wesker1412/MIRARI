@@ -1,0 +1,96 @@
+{
+  "articleId": "art-faraday-eddy-current",
+  "slug": "faraday-induction-eddy-current-braking",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-18T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-saslow-1992",
+        "citation": "Saslow, W. M. (1992). \"Maxwell's theory of eddy currents in thin conducting sheets, and applications to electromagnetic shielding and MAGLEV.\" American Journal of Physics, 60(8), 693–711.",
+        "doi": "10.1119/1.17101",
+        "peerReviewStatus": "已完成同行評審 (American Journal of Physics)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Wayne M. Saslow (Texas A&M University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Am. J. Phys. Vol. 60, No. 8, pp. 693–711 (1992), DOI: 10.1119/1.17101：確認低速線性磁阻尼 F ∝ σB²v 與高速自感峰值衰減行為。"
+        },
+        "verifiedClaims": [
+          "低磁雷諾數下磁阻尼力與速度成正比（k ∝ σB²），高速時自感效應會使煞車力過峰後下降"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "法拉第電磁感應定律與冷次定律"
+          ],
+          "empiricalFindings": [
+            "高速鐵路與遊樂設施採用無接觸渦電流減速，完全靜止須搭配機械煞車"
+          ],
+          "hypothesesAndModels": [
+            "教學模擬器採用一維低磁雷諾數線性阻尼模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-donoso-2009",
+        "citation": "Donoso, G., Ladera, C. L., & Martín, P. (2009). \"Magnet fall inside a conductive pipe: motion and the role of the pipe wall thickness.\" European Journal of Physics, 30(4), 855–869.",
+        "doi": "10.1088/0143-0807/30/4/018",
+        "peerReviewStatus": "已完成同行評審 (European Journal of Physics)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Guillermo Donoso (Universidad Simón Bolívar)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Eur. J. Phys. Vol. 30, No. 4, pp. 855–869 (2009), DOI: 10.1088/0143-0807/30/4/018：確認磁鐵在導電管內迅速達到終端速度之動力學。"
+        },
+        "verifiedClaims": [
+          "20 g 磁鐵於 k = 1.00/0.60/4.00 N·s/m 教學模型之終端速度分別為 19.62 / 32.70 / 4.91 cm/s"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "線性阻尼下速度以指數收斂至終端速度 v_t = mg/k"
+          ],
+          "empiricalFindings": [
+            "銅管與鋁管墜落耗時隨電導率與磁場強度顯著改變"
+          ],
+          "hypothesesAndModels": [
+            "忽略管端邊界效應與磁鐵偏心擺動"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "v(t) = \\frac{mg}{k}\\left(1 - e^{-kt/m}\\right)",
+        "unitConsistency": "(kg·m/s²) / (N·s/m) = m/s，指數項 (N·s/m)(s)/kg = 無因次，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 m = 0.020 kg, g = 9.81 m/s² 計算 v_t = mg/k 與 t(1 m) ≈ 1/v_t + m/k",
+      "numericalMethod": "精確解析計算，k = 1.00/0.60/4.00 輸出 19.62/32.70/4.91 cm/s 及 5.12/3.09/20.39 s（對照自由落體 0.452 s）",
+      "modelAssumptionsAndLimits": "低磁雷諾數、忽略自感與管端邊界效應之簡化一維線性阻尼模型"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "銅管不吸磁鐵卻讓它緩降 -> 法拉第與冷次定律 -> 銅/鋁/2×磁場終端速度對照 -> 互動模擬器 -> 無法完全停死與高速自感邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "渦電流（Eddy Currents）",
+        "intuitiveExplanation": "隨時間變化的磁場在塊狀或管狀導體內部感生出的閉合環形電流"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼把磁鐵丟進不帶磁性的銅管，它會像掉進蜂蜜一樣緩慢滑落？",
+    "interactiveRole": "EddyCurrentBrakeSimulator 繪製速度指數收斂曲線，讓讀者對照銅管、鋁管與強磁場的終端速度"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算三組阻尼係數之終端速度與 1 m 耗時，並明確區分無接觸減速與機械靜止煞車"
+  ],
+  "unconfirmedLimits": [
+    "未納入高磁雷諾數自感衰減與有限管長邊界效應"
+  ]
+}

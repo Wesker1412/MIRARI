@@ -138,6 +138,9 @@ import { StokesSettlingSimulator } from '../article/StokesSettlingSimulator';
 import { HighVoltageLossSimulator } from '../article/HighVoltageLossSimulator';
 import { SingleSlitDiffractionSimulator } from '../article/SingleSlitDiffractionSimulator';
 import { FaradayElectrolysisSimulator } from '../article/FaradayElectrolysisSimulator';
+import { RocketEquationSimulator } from '../article/RocketEquationSimulator';
+import { ThinFilmInterferenceSimulator } from '../article/ThinFilmInterferenceSimulator';
+import { EddyCurrentBrakeSimulator } from '../article/EddyCurrentBrakeSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1671,6 +1674,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['法拉第電解定律', '法拉第常數', '電鍍', '化學計量'],
     component: FaradayElectrolysisSimulator,
+  },
+  RocketEquationSimulator: {
+    id: 'RocketEquationSimulator',
+    nameZh: '齊奧爾科夫斯基火箭方程模擬器',
+    descriptionZh: '於理想單級模型計算質量比 m₀/m_f = exp(Δv/(I_sp g₀))，對照 300 s 與 450 s 比衝在 Δv = 9.4 km/s 時的指數落差（24.413 vs 8.415）。',
+    parameters: [],
+    keyConcepts: ['齊奧爾科夫斯基火箭方程', '比衝', '質量比', '多級火箭'],
+    component: RocketEquationSimulator,
+  },
+  ThinFilmInterferenceSimulator: {
+    id: 'ThinFilmInterferenceSimulator',
+    nameZh: '單層抗反射鍍膜光譜模擬器',
+    descriptionZh: '以正入射 Airy 多重反射模型計算 380–750 nm 反射光譜，對照未鍍膜玻璃（4.26%）與 99.64 nm 氟化鎂鍍膜在 550 nm 的最低反射率（1.26%）。',
+    parameters: [],
+    keyConcepts: ['薄膜干涉', '抗反射鍍膜', '破壞性干涉', '折射率匹配'],
+    component: ThinFilmInterferenceSimulator,
+  },
+  EddyCurrentBrakeSimulator: {
+    id: 'EddyCurrentBrakeSimulator',
+    nameZh: '渦電流磁阻尼墜落模擬器',
+    descriptionZh: '以一維準靜態線性阻尼模型 v(t) = v_t(1 − e^(−t/τ)) 對照銅管（19.62 cm/s）、鋁管（32.70 cm/s）與 2× 磁場（4.91 cm/s）的終端速度與 1 m 耗時。',
+    parameters: [],
+    keyConcepts: ['法拉第電磁感應', '冷次定律', '渦電流', '終端速度'],
+    component: EddyCurrentBrakeSimulator,
   },
 };
 

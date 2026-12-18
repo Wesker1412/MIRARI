@@ -1,0 +1,33 @@
+{
+  "articleId": "art-thin-film-antireflective",
+  "slug": "thin-film-interference-antireflective-coating",
+  "title": "在鏡片上多鍍一層透明膜，反射光為什麼反而幾乎消失？薄膜干涉與抗反射鍍膜",
+  "knowledgePoints": [
+    {
+      "id": "kp-thin-film-1",
+      "label": "四分之一波長破壞性干涉與折射率匹配",
+      "suggestedQuestion": "在玻璃上多鍍一層透明薄膜，究竟要滿足哪兩個條件才能讓反射光互相抵消？",
+      "keywords": [
+        "薄膜干涉",
+        "抗反射鍍膜",
+        "四分之一波長",
+        "折射率匹配"
+      ],
+      "plainExplanation": "正入射下當 n₀ < n₁ < n₂ 且膜厚 d = λ₀/(4n₁) 時兩道反射波相差半個波長而相消；理想零反射需 n₁ = √(n₀n₂) ≈ 1.233。實務鍍 99.64 nm 氟化鎂 (n₁ = 1.38) 可使 550 nm 反射率由 4.26% 降至 1.26%。",
+      "anchorSentenceId": "sent-cc4c544b"
+    },
+    {
+      "id": "kp-thin-film-2",
+      "label": "單層鍍膜的淡紫紅反光與多層寬頻鍍膜",
+      "suggestedQuestion": "為什麼抗反射鍍膜鏡片常泛出淡紫紅色微光，高階鏡頭又要鍍到十幾層？",
+      "keywords": [
+        "氟化鎂",
+        "反射光譜",
+        "多層鍍膜",
+        "斜入射藍移"
+      ],
+      "plainExplanation": "單層四分之一波長膜只在 550 nm 綠光最有效，藍光與紅光殘留反射較多而混合成淡紫紅色；現代高階鏡頭改採多層高低折射率交替鍍膜以壓低整個可見光區反射率。",
+      "anchorSentenceId": "sent-daf23783"
+    }
+  ]
+}

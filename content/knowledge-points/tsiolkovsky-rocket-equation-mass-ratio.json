@@ -1,0 +1,33 @@
+{
+  "articleId": "art-tsiolkovsky-rocket-equation",
+  "slug": "tsiolkovsky-rocket-equation-mass-ratio",
+  "title": "入軌火箭為何絕大部分質量都是推進劑？齊奧爾科夫斯基火箭方程與質量比指數律",
+  "knowledgePoints": [
+    {
+      "id": "kp-rocket-equation-1",
+      "label": "齊奧爾科夫斯基火箭方程與質量比指數律",
+      "suggestedQuestion": "為什麼目標速度增量每線性增加一點，火箭所需的初始推進劑質量會呈指數暴漲？",
+      "keywords": [
+        "齊奧爾科夫斯基火箭方程",
+        "比衝",
+        "質量比",
+        "動量守恆"
+      ],
+      "plainExplanation": "在理想單級教學模型中 Δv = I_sp g₀ ln(m₀/m_f)，m_f 為結構乾重加酬載。以 I_sp = 300 s、參考 Δv = 9.4 km/s 為例，質量比達 24.413（推進劑占 95.9%）；改用 450 s 則降至 8.415（88.1%）。",
+      "anchorSentenceId": "sent-eec3226a"
+    },
+    {
+      "id": "kp-rocket-equation-2",
+      "label": "多級火箭分級與推進劑密度權衡",
+      "suggestedQuestion": "既然單級火箭難以承載極高的質量比，工程上如何突破火箭方程的限制？",
+      "keywords": [
+        "多級火箭",
+        "結構乾重",
+        "液氫液氧",
+        "重力損耗"
+      ],
+      "plainExplanation": "多級火箭透過拋棄燒空的低層推進劑儲槽與發動機，避免持續加速無用空殼；同時工程上須在液氫的高比衝與低密度大儲槽之間權衡。",
+      "anchorSentenceId": "sent-4b7b6ba4"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+---
+id: "art-faraday-eddy-current"
+slug: "faraday-induction-eddy-current-braking"
+version: 1
+publishedDate: "2026-12-18"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "electromagnetic_damping_paradox"
+format: "depth"
+formatBadgeText: "電磁學"
+title: "把磁鐵丟進不帶磁性的銅管，它為什麼像掉進蜂蜜一樣緩慢滑落？法拉第電磁感應與渦電流煞車"
+subtitle: "從冷次定律與線性磁阻尼模型看懂無接觸煞車的終端速度，以及它為何無法讓列車完全停死"
+summary: "磁鐵在非鐵磁性良導體銅管內下墜時，變化的磁通量會在管壁感生渦電流，依冷次定律產生與速度成正比的反向洛倫茲阻尼力 F_drag = −kv（k ∝ σB²）。在簡化一維線性阻尼模型中，20 g 磁鐵於 k = 1.00 N·s/m 的銅管內終端速度僅 19.62 cm/s，滑落 1 m 約需 5.12 s，遠慢於自由落體的 0.452 s。"
+topicIds:
+  - "topic-electromagnetism"
+  - "topic-classical-mechanics"
+tags:
+  - "法拉第電磁感應"
+  - "冷次定律"
+  - "渦電流"
+  - "磁煞車"
+  - "終端速度"
+difficultyLevel: "intermediate"
+interactiveComponent: "EddyCurrentBrakeSimulator"
+interactiveType: "faraday_eddy_current_braking"
+estimatedReadTimeMinutes: 10
+leadParagraph: "拿一顆強力釹磁鐵靠近純銅管，銅管既不會吸住磁鐵也不會被磁化；然而一旦鬆手讓磁鐵沿管心墜落，原本不到半秒就會落地的自由落體，卻突然像沉入濃稠蜂蜜般緩慢飄降。這背後不是摩擦力，而是法拉第電磁感應、冷次定律與焦耳熱共同上演的能量轉換。"
+quoteLead: "銅管本身完全不吸磁鐵，但它拒絕讓穿過管壁的磁通量輕易改變——磁鐵掉得越快，感生渦電流反推得越兇。"
+authors:
+  - name: "MIRARI 電磁學與物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-saslow-1992"
+    citation: "Saslow, W. M. (1992). \"Maxwell's theory of eddy currents in thin conducting sheets, and applications to electromagnetic shielding and MAGLEV.\" American Journal of Physics, 60(8), 693–711."
+    doi: "10.1119/1.17101"
+    url: "https://doi.org/10.1119/1.17101"
+  - id: "ref-donoso-2009"
+    citation: "Donoso, G., Ladera, C. L., & Martín, P. (2009). \"Magnet fall inside a conductive pipe: motion and the role of the pipe wall thickness.\" European Journal of Physics, 30(4), 855–869."
+    doi: "10.1088/0143-0807/30/4/018"
+    url: "https://doi.org/10.1088/0143-0807/30/4/018"
+---
+
+## 1. 法拉第定律與冷次定律如何把重力位能變成熱？
+
+根據法拉第電磁感應定律，導體迴路中感生的電動勢正比於磁通量對時間的變化率，而負號代表冷次定律（Lenz's law）——感生電流的方向總是反抗原本的磁通量變化：
+
+$$
+\mathcal{E} = -\frac{d\Phi_B}{dt}
+$$
+
+當磁鐵以速度 $v$ 沿銅管軸線下墜時，磁鐵下方管壁的磁通量正在增加，上方管壁的磁通量正在減少，因此在管壁上激發出兩組方向相反的環形渦電流（eddy currents）。這些渦電流在磁鐵的磁場中受到洛倫茲力，反作用於磁鐵上便形成向上的磁阻尼力。
+
+在低磁雷諾數（忽略渦電流自感與趨膚效應）的準靜態線性模型下，感生電流正比於電導率 $\sigma$、磁場 $B$ 與速度 $v$，而洛倫茲力再乘一次 $B$，因此磁阻尼力可寫為：
+
+$$
+F_{\mathrm{drag}} = -k v, \qquad k \propto \sigma B^2
+$$
+
+磁鐵的重力位能並未消失，而是透過渦電流在銅管電阻中轉化為焦耳熱散失，使管壁微微升溫。
+
+## 2. 終端速度與指數收斂：銅管、鋁管與強磁場的對照
+
+在簡化一維線性阻尼模型中，質量 $m$ 的磁鐵由靜止釋放，其速度隨時間呈指數收斂至終端速度 $v_t = mg/k$，特徵時間常數為 $\tau = m/k$：
+
+$$
+v(t) = v_t \left(1 - e^{-t/\tau}\right)
+$$
+
+以 $m = 0.020\ \mathrm{kg}$、$g = 9.81\ \mathrm{m/s^2}$（重力 $mg = 0.1962\ \mathrm{N}$）的教學示例對照不同條件下滑落 $1.00\ \mathrm{m}$ 所需時間（自由落體僅需 $0.452\ \mathrm{s}$）：
+
+- **銅管基準（$k = 1.00\ \mathrm{N\cdot s/m}$）**：終端速度 $v_t = 19.62\ \mathrm{cm/s}$，$\tau = 0.020\ \mathrm{s}$，滑落 $1.00\ \mathrm{m}$ 約需 $5.12\ \mathrm{s}$。
+- **鋁管（電導率約銅的 $0.60\times$，取 $k = 0.60\ \mathrm{N\cdot s/m}$）**：終端速度升至 $32.70\ \mathrm{cm/s}$，滑落 $1.00\ \mathrm{m}$ 約需 $3.09\ \mathrm{s}$。
+- **磁場強度加倍（$k \propto B^2$ 增為 $4\times$，即 $k = 4.00\ \mathrm{N\cdot s/m}$）**：終端速度驟降至 $4.91\ \mathrm{cm/s}$，滑落 $1.00\ \mathrm{m}$ 拉長至 $20.39\ \mathrm{s}$。
+
+## 3. 互動實驗：調整電導率與磁場倍率
+
+在下方模擬器中，你可以切換銅管、鋁管與相對磁場倍率，觀察速度曲線 $v(t)$ 如何迅速收斂至終端速度 $v_t$，並對照自由落體與 $1.00\ \mathrm{m}$ 墜落耗時。
+
+<InteractiveExperiment id="EddyCurrentBrakeSimulator" />
+
+## 4. 工程應用與模型邊界：為何不能靠渦電流「完全停死」？
+
+渦電流煞車沒有機械接觸、零磨耗、也不受雨雪打滑影響，因此廣泛應用於高速鐵路、自由落體遊樂設施與雲霄飛車的末段減速。但從 $F_{\mathrm{drag}} = -kv$ 可以立刻看出它的根本限制：**當速度 $v \to 0$ 時，磁阻尼力也會跟著歸零**。因此，渦電流煞車只能負責平順且高可靠度的減速，若要把列車或車廂鎖定在完全靜止狀態，仍必須搭配傳統機械摩擦煞車。
+
+此外，上述線性關係僅適用於低磁雷諾數的準靜態區間；當導體相對磁場以極高速度運動時，渦電流自身產生的反磁場（自感效應）會開始限制感生電流，使煞車力在達到峰值後反而隨速度進一步升高而下降。

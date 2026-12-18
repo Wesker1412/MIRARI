@@ -2995,6 +2995,39 @@
     ]
   },
   {
+    "articleId": "art-faraday-eddy-current",
+    "slug": "faraday-induction-eddy-current-braking",
+    "title": "把磁鐵丟進不帶磁性的銅管，它為什麼像掉進蜂蜜一樣緩慢滑落？法拉第電磁感應與渦電流煞車",
+    "knowledgePoints": [
+      {
+        "id": "kp-eddy-current-1",
+        "label": "法拉第感應、冷次定律與線性磁阻尼",
+        "suggestedQuestion": "不帶磁性的銅管為什麼能對下墜磁鐵產生強大的向上阻力？",
+        "keywords": [
+          "法拉第電磁感應",
+          "冷次定律",
+          "渦電流",
+          "焦耳熱"
+        ],
+        "plainExplanation": "下墜磁鐵造成管壁磁通量變化而感生渦電流，產生反向洛倫茲力 F_drag = −kv（k ∝ σB²）。20 g 磁鐵在 k = 1.00 N·s/m 銅管模型中終端速度僅 19.62 cm/s，滑落 1 m 約 5.12 s（自由落體僅 0.452 s）。",
+        "anchorSentenceId": "sent-e7c8a29f"
+      },
+      {
+        "id": "kp-eddy-current-2",
+        "label": "渦電流煞車無法完全停死與高速自感邊界",
+        "suggestedQuestion": "既然渦電流煞車沒有磨耗，為什麼高速列車與雲霄飛車仍需要機械摩擦煞車？",
+        "keywords": [
+          "渦電流煞車",
+          "終端速度",
+          "自感效應",
+          "機械煞車"
+        ],
+        "plainExplanation": "因阻尼力正比於速度，當 v → 0 時磁煞車力亦歸零，故須搭配機械煞車鎖定靜止；此外極高速下渦電流自感會使煞車力過峰後反而下降。",
+        "anchorSentenceId": "sent-25928a15"
+      }
+    ]
+  },
+  {
     "articleId": "art-faraday-parametric-waves",
     "slug": "faraday-waves-parametric-instability",
     "title": "垂直搖晃為何會長出星形波紋？法拉第波與馬蒂厄參數共振的幾何奇蹟",
@@ -7763,6 +7796,39 @@
     ]
   },
   {
+    "articleId": "art-thin-film-antireflective",
+    "slug": "thin-film-interference-antireflective-coating",
+    "title": "在鏡片上多鍍一層透明膜，反射光為什麼反而幾乎消失？薄膜干涉與抗反射鍍膜",
+    "knowledgePoints": [
+      {
+        "id": "kp-thin-film-1",
+        "label": "四分之一波長破壞性干涉與折射率匹配",
+        "suggestedQuestion": "在玻璃上多鍍一層透明薄膜，究竟要滿足哪兩個條件才能讓反射光互相抵消？",
+        "keywords": [
+          "薄膜干涉",
+          "抗反射鍍膜",
+          "四分之一波長",
+          "折射率匹配"
+        ],
+        "plainExplanation": "正入射下當 n₀ < n₁ < n₂ 且膜厚 d = λ₀/(4n₁) 時兩道反射波相差半個波長而相消；理想零反射需 n₁ = √(n₀n₂) ≈ 1.233。實務鍍 99.64 nm 氟化鎂 (n₁ = 1.38) 可使 550 nm 反射率由 4.26% 降至 1.26%。",
+        "anchorSentenceId": "sent-cc4c544b"
+      },
+      {
+        "id": "kp-thin-film-2",
+        "label": "單層鍍膜的淡紫紅反光與多層寬頻鍍膜",
+        "suggestedQuestion": "為什麼抗反射鍍膜鏡片常泛出淡紫紅色微光，高階鏡頭又要鍍到十幾層？",
+        "keywords": [
+          "氟化鎂",
+          "反射光譜",
+          "多層鍍膜",
+          "斜入射藍移"
+        ],
+        "plainExplanation": "單層四分之一波長膜只在 550 nm 綠光最有效，藍光與紅光殘留反射較多而混合成淡紫紅色；現代高階鏡頭改採多層高低折射率交替鍍膜以壓低整個可見光區反射率。",
+        "anchorSentenceId": "sent-daf23783"
+      }
+    ]
+  },
+  {
     "articleId": "art-thorium-nuclear-clock",
     "slug": "thorium-229-nuclear-clock-laser",
     "title": "原子核內的宇宙脈搏：釷-229 光學核時鐘如何運作？",
@@ -7924,6 +7990,39 @@
         ],
         "plainExplanation": "陳絕緣體打破了時間反演對稱性，只留單向車道，連磁性雜質也擋不住它；而保留時間反演對稱的 ℤ₂ 拓撲絕緣體靠強自旋軌道耦合形成「自旋向上順時針、自旋向下逆時針」的雙向螺旋車道，能免疫非磁性雜質，但遇到磁性雜質打破對稱性時仍會發生背向散射。",
         "anchorSentenceId": "sent-9906ea47"
+      }
+    ]
+  },
+  {
+    "articleId": "art-tsiolkovsky-rocket-equation",
+    "slug": "tsiolkovsky-rocket-equation-mass-ratio",
+    "title": "入軌火箭為何絕大部分質量都是推進劑？齊奧爾科夫斯基火箭方程與質量比指數律",
+    "knowledgePoints": [
+      {
+        "id": "kp-rocket-equation-1",
+        "label": "齊奧爾科夫斯基火箭方程與質量比指數律",
+        "suggestedQuestion": "為什麼目標速度增量每線性增加一點，火箭所需的初始推進劑質量會呈指數暴漲？",
+        "keywords": [
+          "齊奧爾科夫斯基火箭方程",
+          "比衝",
+          "質量比",
+          "動量守恆"
+        ],
+        "plainExplanation": "在理想單級教學模型中 Δv = I_sp g₀ ln(m₀/m_f)，m_f 為結構乾重加酬載。以 I_sp = 300 s、參考 Δv = 9.4 km/s 為例，質量比達 24.413（推進劑占 95.9%）；改用 450 s 則降至 8.415（88.1%）。",
+        "anchorSentenceId": "sent-eec3226a"
+      },
+      {
+        "id": "kp-rocket-equation-2",
+        "label": "多級火箭分級與推進劑密度權衡",
+        "suggestedQuestion": "既然單級火箭難以承載極高的質量比，工程上如何突破火箭方程的限制？",
+        "keywords": [
+          "多級火箭",
+          "結構乾重",
+          "液氫液氧",
+          "重力損耗"
+        ],
+        "plainExplanation": "多級火箭透過拋棄燒空的低層推進劑儲槽與發動機，避免持續加速無用空殼；同時工程上須在液氫的高比衝與低密度大儲槽之間權衡。",
+        "anchorSentenceId": "sent-4b7b6ba4"
       }
     ]
   },
