@@ -1,0 +1,72 @@
+---
+id: "art-hydrogen-balmer-rydberg"
+slug: "hydrogen-balmer-series-rydberg-formula"
+version: 1
+publishedDate: "2026-12-19"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "quantum_discrete_spectrum"
+format: "depth"
+formatBadgeText: "原子與量子物理"
+title: "氫氣放電管為何只發出四條離散可見光譜線，而不是連續彩虹？波耳能階與芮得柏公式"
+subtitle: "從電子能階躍遷精算巴耳末系 Hα 至 Hδ 真空波長，看懂原子光譜如何成為量子力學的起點"
+summary: "在非相對論氫原子能階模型（採用折合質量修正之芮得柏常數 R_H = 1.096776 × 10⁷ m⁻¹）下，電子由高能階 n_i 躍遷至 n_f = 2 發射光子，其真空波長遵循 1/λ = R_H(1/2² − 1/n_i²)。可見光區四條巴耳末譜線依序為 Hα（656.47 nm 紅）、Hβ（486.27 nm 青藍）、Hγ（434.17 nm 藍紫）與 Hδ（410.29 nm 紫）。"
+topicIds:
+  - "topic-quantum-matter"
+  - "topic-optics-photonics"
+tags:
+  - "巴耳末系"
+  - "芮得柏公式"
+  - "波耳原子模型"
+  - "原子光譜"
+  - "能階躍遷"
+difficultyLevel: "intermediate"
+interactiveComponent: "BalmerSpectrumSimulator"
+interactiveType: "hydrogen_balmer_spectrum"
+estimatedReadTimeMinutes: 10
+leadParagraph: "白熾燈泡的燈絲會發出平滑連續的彩虹光譜，但把高壓電通進裝有稀薄氫氣的放電管，透過分光鏡卻只能看見四條銳利得像刀切般的彩色亮線：一紅、一青藍、兩道藍紫。為什麼氫原子只肯吐出這幾種特定顏色的光？"
+quoteLead: "原子內部的電子只能停留在離散的允許能階上；發射出的每一個光子，能量都精確等於兩個能階之間的高度差。"
+authors:
+  - name: "MIRARI 原子與量子物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-bohr-1913"
+    citation: "Bohr, N. (1913). \"On the Constitution of Atoms and Molecules.\" Philosophical Magazine, 26(151), 1–25."
+    doi: "10.1080/14786441308634955"
+    url: "https://doi.org/10.1080/14786441308634955"
+  - id: "ref-codata-2018"
+    citation: "Tiesinga, E., Mohr, P. J., Newell, D. B., & Taylor, B. N. (2021). \"CODATA Recommended Values of the Fundamental Physical Constants: 2018.\" Reviews of Modern Physics, 93(2), 025010."
+    doi: "10.1103/RevModPhys.93.025010"
+    url: "https://doi.org/10.1103/RevModPhys.93.025010"
+---
+
+## 1. 芮得柏公式與離散能階躍遷
+
+1913 年尼爾斯・波耳（Niels Bohr）提出氫原子能階量子化模型，成功解釋了 1885 年巴耳末發現的經驗光譜規律：電子在主量子數 $n_i$ 與 $n_f$（$n_i > n_f$）之間躍遷時，會釋出一個能量為 $E = hc/\lambda$ 的光子，其真空波長滿足芮得柏公式（Rydberg formula）：
+
+$$
+\frac{1}{\lambda} = R_H \left(\frac{1}{n_f^2} - \frac{1}{n_i^2}\right)
+$$
+
+其中採用質子有限質量折合修正的氫原子芮得柏常數為 $R_H = 1.09677583 \times 10^7\ \mathrm{m^{-1}}$（對照無限核質量極限 $R_\infty = 1.09737316 \times 10^7\ \mathrm{m^{-1}}$）。
+
+## 2. 巴耳末系四條可見光譜線的真空波長
+
+當終態固定為 $n_f = 2$（巴耳末系，Balmer series）時，前四條躍遷恰好落在人眼可見的 $380\text{–}750\ \mathrm{nm}$ 波段內：
+
+- **$\mathrm{H}\alpha$（$n_i = 3 \to 2$）**：真空波長 $656.47\ \mathrm{nm}$（光子能量 $1.889\ \mathrm{eV}$，鮮紅色）。
+- **$\mathrm{H}\beta$（$n_i = 4 \to 2$）**：真空波長 $486.27\ \mathrm{nm}$（光子能量 $2.550\ \mathrm{eV}$，青藍色）。
+- **$\mathrm{H}\gamma$（$n_i = 5 \to 2$）**：真空波長 $434.17\ \mathrm{nm}$（光子能量 $2.856\ \mathrm{eV}$，藍紫色）。
+- **$\mathrm{H}\delta$（$n_i = 6 \to 2$）**：真空波長 $410.29\ \mathrm{nm}$（光子能量 $3.022\ \mathrm{eV}$，紫色）。
+
+若改躍遷至基態 $n_f = 1$（來曼系），能量躍升至 $10.2\ \mathrm{eV}$ 以上，全部落在紫外線區；躍遷至 $n_f = 3$（帕申系）則全部落在紅外線區。
+
+## 3. 互動實驗：點選躍遷能階觀察光譜線
+
+在下方模擬器中，你可以切換終態 $n_f$（來曼、巴耳末、帕申系）與初態 $n_i$，即時檢視光子真空波長、能量（eV）與巴耳末可見光譜線位置。
+
+<InteractiveExperiment id="BalmerSpectrumSimulator" />
+
+## 4. 模型邊界：真空波長與空氣波長、精細結構
+
+必須區分**真空波長**與**標準空氣波長**：在乾燥空氣中因折射率 $n \approx 1.000277$，光速略降使波長略微縮短（例如 $\mathrm{H}\alpha$ 在空氣中約為 $656.28\ \mathrm{nm}$，比真空值短約 $0.19\ \mathrm{nm}$）。此外，非相對論芮得柏公式忽略了自旋－軌道耦合造成的精細結構劈裂、超精細結構與量子電動力學的蘭姆位移（Lamb shift），這些微小修正須透過狄拉克方程與 QED 才能精確描述。

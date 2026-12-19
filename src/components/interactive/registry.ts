@@ -144,6 +144,9 @@ import { EddyCurrentBrakeSimulator } from '../article/EddyCurrentBrakeSimulator'
 import { SpringNetworkSimulator } from '../article/SpringNetworkSimulator';
 import { ArchimedesBuoyancySimulator } from '../article/ArchimedesBuoyancySimulator';
 import { AcousticPipeSimulator } from '../article/AcousticPipeSimulator';
+import { NewtonsCoolingSimulator } from '../article/NewtonsCoolingSimulator';
+import { ThinLensSimulator } from '../article/ThinLensSimulator';
+import { BalmerSpectrumSimulator } from '../article/BalmerSpectrumSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1725,6 +1728,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['駐波', '聲學共振', '開管與閉管', '奇次諧波'],
     component: AcousticPipeSimulator,
+  },
+  NewtonsCoolingSimulator: {
+    id: 'NewtonsCoolingSimulator',
+    nameZh: '牛頓冷卻定律指數衰減模擬器',
+    descriptionZh: '於集總電容線性冷卻模型 T(t) = T_env + (T₀ − T_env)e^(−kt) 對照 90°C 熱飲於 20°C 室溫下之 10/20/30 分鐘降溫（62.46/45.75/35.62°C）。',
+    parameters: [],
+    keyConcepts: ['牛頓冷卻定律', '指數衰減', '冷卻半衰期', '熱傳遞'],
+    component: NewtonsCoolingSimulator,
+  },
+  ThinLensSimulator: {
+    id: 'ThinLensSimulator',
+    nameZh: '薄凸透鏡成像與放大率模擬器',
+    descriptionZh: '於近軸近似薄凸透鏡公式 1/d_o + 1/d_i = 1/f 呈現正立虛像（0.5f → +2.00×）、焦點平行光與倒立實像（1.5f → −2.00×, 2f → −1.00×）。',
+    parameters: [],
+    keyConcepts: ['薄透鏡公式', '實像與虛像', '放大率', '幾何光學'],
+    component: ThinLensSimulator,
+  },
+  BalmerSpectrumSimulator: {
+    id: 'BalmerSpectrumSimulator',
+    nameZh: '氫原子芮得柏光譜模擬器',
+    descriptionZh: '採用 R_H = 1.09677583 × 10⁷ m⁻¹ 計算氫原子來曼、巴耳末與帕申系真空波長，對照巴耳末四條可見譜線（656.47/486.27/434.17/410.29 nm）。',
+    parameters: [],
+    keyConcepts: ['巴耳末系', '芮得柏公式', '能階躍遷', '原子光譜'],
+    component: BalmerSpectrumSimulator,
   },
 };
 

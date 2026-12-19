@@ -1,0 +1,33 @@
+{
+  "articleId": "art-newtons-cooling-law",
+  "slug": "newtons-law-of-cooling-thermal-decay",
+  "title": "熱咖啡為何前十分鐘降溫最快，後面卻越涼越慢？牛頓冷卻定律與指數衰減",
+  "knowledgePoints": [
+    {
+      "id": "kp-newton-cooling-1",
+      "label": "牛頓冷卻定律與冷卻半衰期",
+      "suggestedQuestion": "為什麼熱飲在室溫下初期降溫最快，後面卻越來越慢？",
+      "keywords": [
+        "牛頓冷卻定律",
+        "指數衰減",
+        "冷卻半衰期",
+        "熱傳遞"
+      ],
+      "plainExplanation": "在集總電容與常數對流係數模型下，降溫速率正比於當下溫差，溫差每經半衰期 ln(2)/k 減半。90°C 飲品於 20°C 室溫、k = 0.050 min⁻¹ 時，前 10 分鐘降 27.54°C 至 62.46°C，第 20–30 分鐘僅再降 10.13°C。",
+      "anchorSentenceId": "sent-8fdcd8f2"
+    },
+    {
+      "id": "kp-newton-cooling-2",
+      "label": "蒸發潛熱、自然對流與熱輻射邊界",
+      "suggestedQuestion": "真實熱咖啡的降溫曲線在什麼情況下會偏離簡單指數衰減？",
+      "keywords": [
+        "蒸發潛熱",
+        "自然對流",
+        "熱輻射",
+        "集總電容"
+      ],
+      "plainExplanation": "開口熱飲的高溫蒸發潛熱、隨溫差變化的自然對流係數，以及遵循 T⁴ 的熱輻射，都會使真實冷卻偏離純線性牛頓冷卻模型。",
+      "anchorSentenceId": "sent-7bfc2891"
+    }
+  ]
+}

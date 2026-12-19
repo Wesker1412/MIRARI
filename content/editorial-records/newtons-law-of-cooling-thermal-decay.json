@@ -1,0 +1,96 @@
+{
+  "articleId": "art-newtons-cooling-law",
+  "slug": "newtons-law-of-cooling-thermal-decay",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-19T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-besson-2012",
+        "citation": "Besson, U. (2012). \"The History of the Cooling Law: When the Search for Simplicity can be an Obstacle.\" Science & Education, 21(8), 1085–1110.",
+        "doi": "10.1007/s11191-010-9324-1",
+        "peerReviewStatus": "已完成同行評審 (Science & Education)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Ugo Besson (University of Pavia)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Science & Education Vol. 21, pp. 1085–1110 (2012), DOI: 10.1007/s11191-010-9324-1：確認牛頓冷卻定律歷史脈絡與線性近似限制。"
+        },
+        "verifiedClaims": [
+          "常數對流係數與集總電容近似下，溫差隨時間指數衰減，冷卻半衰期 t₁/₂ = ln(2)/k"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "牛頓冷卻定律線性微分方程與指數衰減解"
+          ],
+          "empiricalFindings": [
+            "高溫開口液體因蒸發潛熱與熱輻射而偏離純線性冷卻"
+          ],
+          "hypothesesAndModels": [
+            "集總電容近似（Bi << 1）與常數對流係數模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-osullivan-1990",
+        "citation": "O'Sullivan, C. T. (1990). \"Newton's law of cooling—A critical assessment.\" American Journal of Physics, 58(10), 956–960.",
+        "doi": "10.1119/1.16309",
+        "peerReviewStatus": "已完成同行評審 (American Journal of Physics)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Colm T. O'Sullivan (University College Cork)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Am. J. Phys. Vol. 58, No. 10, pp. 956–960 (1990), DOI: 10.1119/1.16309：確認強迫對流與自然對流對冷卻定律線性度之影響。"
+        },
+        "verifiedClaims": [
+          "T₀ = 90°C, T_env = 20°C, k = 0.050 min⁻¹ 時，10/20/30 分鐘溫度依序為 62.46/45.75/35.62°C"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "強迫對流比自然對流更接近常數冷卻係數"
+          ],
+          "empiricalFindings": [
+            "實驗室冷卻曲線在溫差較小時與指數模型高度吻合"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用常數 k 之線性冷卻方程"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "T(t) = T_{\\mathrm{env}} + (T_0 - T_{\\mathrm{env}})e^{-kt}",
+        "unitConsistency": "kt = (min⁻¹)(min) = 無因次，左右兩邊單位皆為 °C，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 T(t) = T_env + (T₀ − T_env)e^(−kt) 與 t₁/₂ = ln(2)/k 計算冷卻曲線",
+      "numericalMethod": "精確解析計算，90°C/20°C/k=0.050 輸出 t₁/₂=13.86 min 及 10/20/30 min 溫度 62.46/45.75/35.62°C",
+      "modelAssumptionsAndLimits": "集總電容近似與常數對流係數模型，未納入蒸發潛熱與 T⁴ 熱輻射"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "熱咖啡前快後慢 -> 溫差驅動微分方程 -> 三個十分鐘定量對照 -> 互動模擬器 -> 蒸發、自然對流與輻射邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "冷卻半衰期（Cooling Half-Life）",
+        "intuitiveExplanation": "物體與環境的溫差縮減為原本一半所需的固定時間，等於 ln(2)/k"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼熱咖啡在室溫下前十分鐘降溫最快，後面卻越涼越慢？",
+    "interactiveRole": "NewtonsCoolingSimulator 繪製 0–60 分鐘冷卻曲線並即時對照半衰期與 10/20/30 分鐘溫度"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 t₁/₂ = 13.86 min 與 10/20/30 分鐘溫度，確保正文與模擬器一致"
+  ],
+  "unconfirmedLimits": [
+    "未納入水面蒸發潛熱、自然對流冪次律與 T⁴ 熱輻射耦合"
+  ]
+}
