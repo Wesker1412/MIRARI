@@ -1,0 +1,96 @@
+{
+  "articleId": "art-thin-lens-equation",
+  "slug": "thin-lens-equation-magnification-optics",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-19T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-born-wolf-1999",
+        "citation": "Born, M., & Wolf, E. (1999). Principles of Optics (7th ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139644181",
+        "peerReviewStatus": "權威光學專書（Cambridge University Press 第七版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Max Born",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press DOI 10.1017/CBO9781139644181：確認高斯近軸成像公式與符號慣例。"
+        },
+        "verifiedClaims": [
+          "f = 10.0 cm 理想薄凸透鏡在 d_o = 5/15/20 cm 時，像距依序為 −10.0/+30.0/+20.0 cm，放大率 +2.00×/−2.00×/−1.00×"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "高斯薄透鏡公式 1/d_o + 1/d_i = 1/f 與橫向放大率 m = −d_i/d_o"
+          ],
+          "empiricalFindings": [
+            "球面透鏡在離軸大角度下會產生球面像差與色差"
+          ],
+          "hypothesesAndModels": [
+            "近軸近似與零厚度薄透鏡模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-pedrotti-2017",
+        "citation": "Pedrotti, F. L., Pedrotti, L. M., & Pedrotti, L. S. (2017). Introduction to Optics (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108552493",
+        "peerReviewStatus": "權威大學光學教科書（Cambridge University Press 第三版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Frank L. Pedrotti",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press DOI 10.1017/9781108552493：確認實像、虛像與焦點平行光轉換。"
+        },
+        "verifiedClaims": [
+          "物距等於焦距時出射光線平行，不產生有限距離成像"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "焦點為正立虛像與倒立實像之幾何分界"
+          ],
+          "empiricalFindings": [
+            "多片透鏡組合用於現代相機鏡頭像差校正"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用理想薄凸透鏡主光線追蹤"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{1}{d_o} + \\frac{1}{d_i} = \\frac{1}{f}, \\quad m = -\\frac{d_i}{d_o}",
+        "unitConsistency": "cm⁻¹ + cm⁻¹ = cm⁻¹，放大率 m 為無因次比例，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 d_i = 1/(1/f − 1/d_o) 與 m = −d_i/d_o 計算像距與放大率，並於 |d_o − f| < 0.05 顯示平行光",
+      "numericalMethod": "精確解析計算，f=10 cm 下 d_o=5/10/15/20 cm 依序輸出 −10 cm (+2×)、無限遠、+30 cm (−2×)、+20 cm (−1×)",
+      "modelAssumptionsAndLimits": "近軸近似理想薄凸透鏡模型，未納入厚透鏡主平面、球面像差與色差"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "凸透鏡當放大鏡與白紙投出倒立實像 -> 薄透鏡公式與正負號慣例 -> 0.5f/f/1.5f/2f 定量對照與裸眼觀察區別 -> 互動模擬器 -> 厚透鏡與像差邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "實像與虛像（Real vs. Virtual Image）",
+        "intuitiveExplanation": "實像是折射光線實際交會並可投射在紙屏上的像；虛像則是光線發散後反向延長交會、只能透過透鏡觀看的像"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "同一片凸透鏡為何有時當作正立放大鏡、有時能在白紙上投出倒立實像？",
+    "interactiveRole": "ThinLensSimulator 讓讀者滑動物距與焦距，直觀觀察實像、虛像與焦點平行光轉換"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "特別處理 d_o = f 奇異點顯示「平行光（無限遠成像）」以避免 NaN 或 Infinity"
+  ],
+  "unconfirmedLimits": [
+    "未納入厚透鏡主平面與高階像差光線追蹤"
+  ]
+}

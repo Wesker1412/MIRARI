@@ -1,0 +1,76 @@
+---
+id: "art-newtons-cooling-law"
+slug: "newtons-law-of-cooling-thermal-decay"
+version: 1
+publishedDate: "2026-12-19"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "exponential_thermal_relaxation"
+format: "depth"
+formatBadgeText: "熱力學與熱傳遞"
+title: "熱咖啡為何前十分鐘降溫最快，後面卻越涼越慢？牛頓冷卻定律與指數衰減"
+subtitle: "從溫差驅動熱流推導指數冷卻曲線，看懂冷卻半衰期與集總電容模型的適用邊界"
+summary: "在均勻內部溫度（集總電容近似）與常數對流係數的簡化模型下，物體降溫速率正比於它與環境的溫差 dT/dt = −k(T − T_env)，解為指數衰減 T(t) = T_env + (T₀ − T_env)e^(−kt)。以 90.0°C 飲品置於 20.0°C 室溫、k = 0.050 min⁻¹ 為例，前 10 分鐘驟降 27.54°C 至 62.46°C，第 20–30 分鐘僅再降 10.13°C。"
+topicIds:
+  - "topic-thermodynamics-statmech"
+tags:
+  - "牛頓冷卻定律"
+  - "指數衰減"
+  - "熱傳遞"
+  - "冷卻半衰期"
+  - "集總電容模型"
+difficultyLevel: "intro"
+interactiveComponent: "NewtonsCoolingSimulator"
+interactiveType: "newtons_cooling_law"
+estimatedReadTimeMinutes: 9
+leadParagraph: "剛沖好的 90°C 熱咖啡放在 20°C 室溫裡，前十分鐘溫度就掉了一大截；但等它降到 40°C 左右時，卻能溫熱地維持好一陣子。降溫速率之所以不斷放慢，是因為散熱的驅動力正是「當下溫差」——溫差越縮越小，熱量流失就越慢，形成典型的指數衰減。"
+quoteLead: "冷卻速率不是固定每分鐘掉幾度，而是每經過一段固定半衰期，剩餘的「超額溫差」就恰好減半。"
+authors:
+  - name: "MIRARI 熱力學與統計物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-besson-2012"
+    citation: "Besson, U. (2012). \"The History of the Cooling Law: When the Search for Simplicity can be an Obstacle.\" Science & Education, 21(8), 1085–1110."
+    doi: "10.1007/s11191-010-9324-1"
+    url: "https://doi.org/10.1007/s11191-010-9324-1"
+  - id: "ref-osullivan-1990"
+    citation: "O'Sullivan, C. T. (1990). \"Newton's law of cooling—A critical assessment.\" American Journal of Physics, 58(10), 956–960."
+    doi: "10.1119/1.16309"
+    url: "https://doi.org/10.1119/1.16309"
+---
+
+## 1. 溫差越大、散熱越快：微分方程與冷卻半衰期
+
+當一個溫度為 $T(t)$ 的物體置於恆溫 $T_{\mathrm{env}}$ 的環境中，若內部導熱遠快於表面散熱（即畢奧數 $\mathrm{Bi} \ll 1$ 的集總電容近似），且表面對流熱傳係數近似為常數，則溫度變化率正比於當下溫差：
+
+$$
+\frac{dT}{dt} = -k\left(T - T_{\mathrm{env}}\right)
+$$
+
+其中 $k > 0$ 為冷卻常數（單位 $\mathrm{min^{-1}}$ 或 $\mathrm{s^{-1}}$），取決於表面積、熱傳係數與物體總熱容量。積分此一階線性微分方程，可得指數衰減解：
+
+$$
+T(t) = T_{\mathrm{env}} + \left(T_0 - T_{\mathrm{env}}\right)e^{-kt}
+$$
+
+與放射性衰變相同，溫差 $T(t) - T_{\mathrm{env}}$ 每經過一個冷卻半衰期 $t_{1/2} = \frac{\ln 2}{k}$ 便恰好減半。
+
+## 2. 90°C 熱飲的定量對照：三個十分鐘區間
+
+以教學算例取初始溫度 $T_0 = 90.0^\circ\mathrm{C}$、室溫 $T_{\mathrm{env}} = 20.0^\circ\mathrm{C}$（初始溫差 $70.0^\circ\mathrm{C}$）與冷卻常數 $k = 0.050\ \mathrm{min^{-1}}$（冷卻半衰期 $t_{1/2} = 13.86\ \mathrm{min}$）：
+
+- **第 0–10 分鐘**：溫度由 $90.00^\circ\mathrm{C}$ 降至 $62.46^\circ\mathrm{C}$，十分鐘內驟降 $27.54^\circ\mathrm{C}$。
+- **第 10–20 分鐘**：溫度由 $62.46^\circ\mathrm{C}$ 降至 $45.75^\circ\mathrm{C}$，降幅縮減為 $16.71^\circ\mathrm{C}$。
+- **第 20–30 分鐘**：溫度由 $45.75^\circ\mathrm{C}$ 降至 $35.62^\circ\mathrm{C}$，降幅進一步縮減為 $10.13^\circ\mathrm{C}$。
+
+每一段十分鐘的降幅皆乘上固定因子 $e^{-0.5} \approx 0.6065$，因此曲線前陡後緩，漸近貼近室溫線。
+
+## 3. 互動實驗：調整初始溫度、室溫與冷卻常數
+
+在下方模擬器中，你可以切換馬克杯、保溫杯與強風吹拂情境，或自行調整 $T_0$、$T_{\mathrm{env}}$ 與 $k$，即時觀察冷卻曲線與半衰期的變化。
+
+<InteractiveExperiment id="NewtonsCoolingSimulator" />
+
+## 4. 模型邊界：蒸發、自然對流與熱輻射
+
+牛頓冷卻定律是簡化的線性熱傳模型，在實際生活中常受三種非線性效應修正：第一，熱咖啡若未加蓋，水面蒸發潛熱在高溫時會帶走大量熱量，使初期降溫比純對流更快；第二，自然對流係數本身隨溫差略增；第三，高溫物體的熱輻射遵循史蒂芬－波茲曼定律 $T^4 - T_{\mathrm{env}}^4$，僅在溫差相對絕對溫度較小時才近似線性。

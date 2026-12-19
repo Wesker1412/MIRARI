@@ -1,0 +1,71 @@
+---
+id: "art-thin-lens-equation"
+slug: "thin-lens-equation-magnification-optics"
+version: 1
+publishedDate: "2026-12-19"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "geometric_optics_inversion"
+format: "depth"
+formatBadgeText: "幾何光學"
+title: "同一片凸透鏡為何有時當放大鏡、有時能在白紙上投出倒立實像？薄透鏡成像公式"
+subtitle: "從近軸薄透鏡公式 1/d_o + 1/d_i = 1/f 解析實像投影、正立虛像與焦點處的平行光轉換"
+summary: "在近軸近似的理想薄凸透鏡（焦距 f = 10.0 cm）模型下，物距 d_o、像距 d_i 與放大率 m = −d_i/d_o 遵循 1/d_o + 1/d_i = 1/f。物距小於焦距時（d_o = 5.0 cm）形成正立放大虛像（d_i = −10.0 cm, m = +2.00×）；d_o = f 時各物點出射光平行、無有限距離投影；d_o > f 則可在另一側白紙上接到倒立實像（d_o = 15.0 cm 得 m = −2.00×，d_o = 20.0 cm 得 m = −1.00×）。"
+topicIds:
+  - "topic-optics-photonics"
+tags:
+  - "薄透鏡公式"
+  - "幾何光學"
+  - "實像與虛像"
+  - "放大率"
+  - "近軸近似"
+difficultyLevel: "intro"
+interactiveComponent: "ThinLensSimulator"
+interactiveType: "thin_lens_optics"
+estimatedReadTimeMinutes: 9
+leadParagraph: "同一片焦距 10 公分的凸透鏡，貼近書頁時能當作正立放大鏡使用；但若拿它對準窗外景物並在後方適當距離放一張白紙，紙面上卻會映出一幅清晰的上下顛倒實像。這兩種截然不同的成像模式，全由薄透鏡公式裡物距與焦距的相對位置決定。"
+quoteLead: "焦點是凸透鏡的幾何分水嶺：物體在焦點內看到的是同側正立虛像，跨過焦點後光線會在另一側匯聚成倒立實像。"
+authors:
+  - name: "MIRARI 光學與光子學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-born-wolf-1999"
+    citation: "Born, M., & Wolf, E. (1999). Principles of Optics (7th ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139644181"
+    url: "https://doi.org/10.1017/CBO9781139644181"
+  - id: "ref-pedrotti-2017"
+    citation: "Pedrotti, F. L., Pedrotti, L. M., & Pedrotti, L. S. (2017). Introduction to Optics (3rd ed.). Cambridge University Press."
+    doi: "10.1017/9781108552493"
+    url: "https://doi.org/10.1017/9781108552493"
+---
+
+## 1. 薄透鏡成像公式與橫向放大率
+
+在近軸近似（光線與光軸夾角極小）與忽略透鏡厚度的理想薄凸透鏡（焦距 $f > 0$）模型下，物距 $d_o$、像距 $d_i$ 與焦距 $f$ 滿足高斯薄透鏡公式，橫向放大率為 $m$：
+
+$$
+\frac{1}{d_o} + \frac{1}{d_i} = \frac{1}{f}, \qquad m = -\frac{d_i}{d_o}
+$$
+
+依標準符號慣例：$d_i > 0$ 代表光線在透鏡另一側實際匯聚的**實像**（此時 $m < 0$，上下顛倒）；$d_i < 0$ 代表光線發散、反向延長線交於物體同側的**虛像**（此時 $m > 0$，保持正立）。
+
+## 2. 焦距 10.0 cm 凸透鏡的三個典型區間
+
+取焦距 $f = 10.0\ \mathrm{cm}$ 的理想薄凸透鏡，對照物體逐步遠離鏡面的成像變化：
+
+- **焦點內（$d_o = 5.0\ \mathrm{cm} = 0.5f$）**：$d_i = -10.0\ \mathrm{cm}$，$m = +2.00\times$，形成正立放大虛像（放大鏡模式）。
+- **恰好在焦點上（$d_o = 10.0\ \mathrm{cm} = f$）**：來自同一物點的光線通過透鏡後彼此平行，無法在有限距離形成投影實像或有限距離虛像（$d_i \to \infty$）。
+- **一倍至兩倍焦距間（$d_o = 15.0\ \mathrm{cm} = 1.5f$）**：$d_i = +30.0\ \mathrm{cm}$，$m = -2.00\times$，可在透鏡另一側 $30.0\ \mathrm{cm}$ 處的白紙上接到放大倒立實像（投影機模式）。
+- **兩倍焦距處（$d_o = 20.0\ \mathrm{cm} = 2f$）**：$d_i = +20.0\ \mathrm{cm}$，$m = -1.00\times$，可在另一側 $20.0\ \mathrm{cm}$ 處接到等大倒立實像。
+
+須區分理想幾何成像與裸眼實際觀察：上述白紙投影位置由公式唯一決定，但若直接用肉眼透過鏡片觀看，眼前是否清晰或何時看到倒像，還取決於眼睛與透鏡的距離、水晶體調焦範圍與視野大小，並非一跨過焦距就必定瞬間模糊或立刻看見清晰倒字。
+
+## 3. 互動實驗：拖動物距觀察光線追蹤與實虛像轉換
+
+在下方模擬器中，你可以滑動物距 $d_o$ 與焦距 $f$，或點選預設位置，即時觀察主光線路徑、實像與虛像切換以及 $d_o = f$ 處的平行出射光。
+
+<InteractiveExperiment id="ThinLensSimulator" />
+
+## 4. 模型邊界：厚透鏡、球面像差與色差
+
+薄透鏡公式僅適用於近軸小角度與極薄鏡片。真實厚透鏡須改用兩組主平面（principal planes）量測物距與像距；當光線遠離光軸入射球面透鏡時會產生球面像差，不同波長折射率不同則會引起色差，因此高品質相機鏡頭通常以多片不同玻璃組合校正像差。

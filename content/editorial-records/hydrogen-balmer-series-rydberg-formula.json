@@ -1,0 +1,96 @@
+{
+  "articleId": "art-hydrogen-balmer-rydberg",
+  "slug": "hydrogen-balmer-series-rydberg-formula",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-19T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-bohr-1913",
+        "citation": "Bohr, N. (1913). \"On the Constitution of Atoms and Molecules.\" Philosophical Magazine, 26(151), 1–25.",
+        "doi": "10.1080/14786441308634955",
+        "peerReviewStatus": "已完成同行評審 (Philosophical Magazine 1913 奠基論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Niels Bohr",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Phil. Mag. Vol. 26, pp. 1–25 (1913), DOI: 10.1080/14786441308634955：確認氫原子離散能階與巴耳末光譜推導。"
+        },
+        "verifiedClaims": [
+          "電子在離散主量子數能階間躍遷釋放特定波長光子，解釋巴耳末系四條可見譜線"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "芮得柏公式與氫原子來曼／巴耳末／帕申譜系"
+          ],
+          "empiricalFindings": [
+            "氫放電管可見光區四條銳利譜線 Hα、Hβ、Hγ、Hδ"
+          ],
+          "hypothesesAndModels": [
+            "非相對論波耳／薛丁格能階模型，未含精細結構與蘭姆位移"
+          ]
+        }
+      },
+      {
+        "id": "ref-codata-2018",
+        "citation": "Tiesinga, E., Mohr, P. J., Newell, D. B., & Taylor, B. N. (2021). \"CODATA Recommended Values of the Fundamental Physical Constants: 2018.\" Reviews of Modern Physics, 93(2), 025010.",
+        "doi": "10.1103/RevModPhys.93.025010",
+        "peerReviewStatus": "已完成同行評審 (Reviews of Modern Physics, CODATA 2018)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Eite Tiesinga (NIST)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Rev. Mod. Phys. 93, 025010 (2021), DOI: 10.1103/RevModPhys.93.025010：確認芮得柏常數 R_∞ 與質子折合質量修正 R_H。"
+        },
+        "verifiedClaims": [
+          "採用 R_H = 1.09677583 × 10⁷ m⁻¹ 計算巴耳末真空波長：Hα 656.47 nm、Hβ 486.27 nm、Hγ 434.17 nm、Hδ 410.29 nm"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "CODATA 推薦基本物理常數與真空／空氣波長差異"
+          ],
+          "empiricalFindings": [
+            "乾燥空氣折射率使 Hα 空氣波長約為 656.28 nm"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用 R_H 計算真空波長"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{1}{\\lambda} = R_H \\left(\\frac{1}{n_f^2} - \\frac{1}{n_i^2}\\right)",
+        "unitConsistency": "m⁻¹ × 無因次 = m⁻¹，取倒數得波長單位 m（換算 nm），因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 R_H = 1.09677583 × 10⁷ m⁻¹ 與 hc = 1239.841984 eV·nm 計算真空波長與光子能量",
+      "numericalMethod": "精確解析計算，巴耳末系 n_i=3..6 輸出 656.47/486.27/434.17/410.29 nm",
+      "modelAssumptionsAndLimits": "非相對論真空波長模型，未含精細結構、超精細結構、蘭姆位移與空氣折射率"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "氫氣管四條離散彩線 -> 芮得柏公式與能階躍遷 -> Hα 至 Hδ 真空波長精算 -> 互動光譜模擬器 -> 真空與空氣波長及 QED 精細結構邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "巴耳末系（Balmer Series）",
+        "intuitiveExplanation": "氫原子電子由更高能階躍遷回第二層（n_f = 2）所發出的譜線序列，前四條恰好落在可見光區"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼氫氣放電管發出離散的可見光譜線，而不是連續彩虹？",
+    "interactiveRole": "BalmerSpectrumSimulator 讓讀者切換來曼、巴耳末與帕申系並即時檢視真空波長、能量與可見光譜線位置"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確採用質子有限質量折合修正 R_H 計算真空波長，並於第 4 節區分空氣波長（Hα 約 656.28 nm）"
+  ],
+  "unconfirmedLimits": [
+    "未納入相對論精細結構劈裂與 QED 蘭姆位移"
+  ]
+}

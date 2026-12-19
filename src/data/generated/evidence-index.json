@@ -31657,6 +31657,152 @@
       "contextNote": "4. 模型邊界：非線性、彈簧自重與塑性降伏 · 第 1 段"
     }
   ],
+  "art-hydrogen-balmer-rydberg": [
+    {
+      "sentenceId": "sent-a8410b2b",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-1-c48a31",
+      "sectionTitle": "1. 芮得柏公式與離散能階躍遷",
+      "paragraphIndex": 0,
+      "exactQuote": "1913 年尼爾斯・波耳（Niels Bohr）提出氫原子能階量子化模型，成功解釋了 1885 年巴耳末發現的經驗光譜規律：電子在主量子數 $n_i$ 與 $n_f$（$n_i > n_f$）之間躍遷時，會釋出一個能量為 $E = hc/\\lambda$ 的光子，其真空波長滿足芮得柏公式（Rydberg formula）：",
+      "charStart": 0,
+      "charEnd": 162,
+      "contentHash": "a8410b2bf935820cf550adafdf9958a179815a0c622f19affd35366e78bf4d10",
+      "contextNote": "1. 芮得柏公式與離散能階躍遷 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-08ef3e31",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-1-c48a31",
+      "sectionTitle": "1. 芮得柏公式與離散能階躍遷",
+      "paragraphIndex": 2,
+      "exactQuote": "其中採用質子有限質量折合修正的氫原子芮得柏常數為 $R_H = 1.09677583 \\times 10^7\\ \\mathrm{m^{-1}}$（對照無限核質量極限 $R_\\infty = 1.09737316 \\times 10^7\\ \\mathrm{m^{-1}}$）。",
+      "charStart": 327,
+      "charEnd": 464,
+      "contentHash": "08ef3e31ec672d8648c0986305f018860fcbc139f3f3265097f0134d7de07e38",
+      "contextNote": "1. 芮得柏公式與離散能階躍遷 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-21c4d248",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-2-ae736e",
+      "sectionTitle": "2. 巴耳末系四條代表性可見譜線的真空波長",
+      "paragraphIndex": 0,
+      "exactQuote": "當終態固定為 $n_f = 2$（巴耳末系，Balmer series）時，最常在教學分光鏡中觀察到的四條較醒目代表性譜線（示例）依序為：",
+      "charStart": 604,
+      "charEnd": 673,
+      "contentHash": "21c4d248876b84539547227623191b663ad83569b1162862e7356263049cf770",
+      "contextNote": "2. 巴耳末系四條代表性可見譜線的真空波長 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-bffabda7",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-2-ae736e",
+      "sectionTitle": "2. 巴耳末系四條代表性可見譜線的真空波長",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$\\mathrm{H}\\alpha$（$n_i = 3 \\to 2$）**：真空波長 $656.47\\ \\mathrm{nm}$（光子能量 $1.889\\ \\mathrm{eV}$，鮮紅色）。",
+      "charStart": 745,
+      "charEnd": 845,
+      "contentHash": "bffabda7c2e1f19e99685924db3ae14dc0097482ce5d18ec3839bbaaec045e54",
+      "contextNote": "2. 巴耳末系四條代表性可見譜線的真空波長 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-3fe9a050",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-2-ae736e",
+      "sectionTitle": "2. 巴耳末系四條代表性可見譜線的真空波長",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$\\mathrm{H}\\beta$（$n_i = 4 \\to 2$）**：真空波長 $486.27\\ \\mathrm{nm}$（光子能量 $2.550\\ \\mathrm{eV}$，青藍色）。",
+      "charStart": 846,
+      "charEnd": 945,
+      "contentHash": "3fe9a050e91d53918ada20d3c1be46dac9f4dc686310f7b49582c1f4ce5fdb9c",
+      "contextNote": "2. 巴耳末系四條代表性可見譜線的真空波長 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-1dd46551",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-2-ae736e",
+      "sectionTitle": "2. 巴耳末系四條代表性可見譜線的真空波長",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$\\mathrm{H}\\gamma$（$n_i = 5 \\to 2$）**：真空波長 $434.17\\ \\mathrm{nm}$（光子能量 $2.856\\ \\mathrm{eV}$，藍紫色）。",
+      "charStart": 946,
+      "charEnd": 1046,
+      "contentHash": "1dd4655124b25f1b131f7381dc56d98b5c2585f32b945eed496e62dfe1e767a4",
+      "contextNote": "2. 巴耳末系四條代表性可見譜線的真空波長 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-cf6fc2e5",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-2-ae736e",
+      "sectionTitle": "2. 巴耳末系四條代表性可見譜線的真空波長",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$\\mathrm{H}\\delta$（$n_i = 6 \\to 2$）**：真空波長 $410.29\\ \\mathrm{nm}$（光子能量 $3.022\\ \\mathrm{eV}$，紫色）。",
+      "charStart": 1047,
+      "charEnd": 1146,
+      "contentHash": "cf6fc2e5964a661e307f048169e126d8c2f15da239c42166478e5964e9b392ea",
+      "contextNote": "2. 巴耳末系四條代表性可見譜線的真空波長 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-55d49df2",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-2-ae736e",
+      "sectionTitle": "2. 巴耳末系四條代表性可見譜線的真空波長",
+      "paragraphIndex": 2,
+      "exactQuote": "這四條並非 $380\\text{–}750\\ \\mathrm{nm}$ 波段內的全部譜線：$n_i = 7, 8, 9, 10 \\to 2$ 等較弱的高階譜線仍落在靠近紫端的波段內（例如 NIST 標準空氣波長表亦列出 $397.0072\\ \\mathrm{nm}$ 與 $388.9049\\ \\mathrm{nm}$），且隨著 $n_i \\to \\infty$，整個巴耳末系會密集收斂至約 $364.7\\ \\mathrm{nm}$ 的紫外系列極限。",
+      "charStart": 1550,
+      "charEnd": 1775,
+      "contentHash": "55d49df24567f7357697d6eece914d5c674e784a14616b7aea7e79688ff64668",
+      "contextNote": "2. 巴耳末系四條代表性可見譜線的真空波長 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-7a1ba6ad",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-2-ae736e",
+      "sectionTitle": "2. 巴耳末系四條代表性可見譜線的真空波長",
+      "paragraphIndex": 2,
+      "exactQuote": "若改躍遷至基態 $n_f = 1$（來曼系），能量躍升至 $10.2\\ \\mathrm{eV}$ 以上，全部落在紫外線區；躍遷至 $n_f = 3$（帕申系）則全部落在紅外線區。",
+      "charStart": 1776,
+      "charEnd": 1865,
+      "contentHash": "7a1ba6adb4f92f4b1e58f4302f911493c22289d5bc2569d9a92efb2d1b2a8693",
+      "contextNote": "2. 巴耳末系四條代表性可見譜線的真空波長 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-beaf5f00",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-3-9d77c8",
+      "sectionTitle": "3. 互動實驗：點選躍遷能階觀察光譜線",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換終態 $n_f$（來曼、巴耳末、帕申系）與初態 $n_i$，即時檢視光子真空波長、能量（eV）與巴耳末可見光譜線位置。",
+      "charStart": 2182,
+      "charEnd": 2254,
+      "contentHash": "beaf5f00028b5ed6b74b7cd669e5f842309b77f7b918f23170498fd7bbbfe878",
+      "contextNote": "3. 互動實驗：點選躍遷能階觀察光譜線 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-5d1446bf",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-4-efca97",
+      "sectionTitle": "4. 模型邊界：真空波長與空氣波長、精細結構",
+      "paragraphIndex": 0,
+      "exactQuote": "必須區分**真空波長**與**標準空氣波長**：在乾燥空氣中因折射率 $n \\approx 1.000277$，光速略降使波長略微縮短（例如 $\\mathrm{H}\\alpha$ 在空氣中約為 $656.28\\ \\mathrm{nm}$，比真空值短約 $0.19\\ \\mathrm{nm}$）。",
+      "charStart": 2329,
+      "charEnd": 2476,
+      "contentHash": "5d1446bf3f3aaf98e4ea83868ff1112e6f90a07c907a88529e8d3e056038fd60",
+      "contextNote": "4. 模型邊界：真空波長與空氣波長、精細結構 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-fcc6f7b0",
+      "articleId": "art-hydrogen-balmer-rydberg",
+      "sectionId": "sec-4-efca97",
+      "sectionTitle": "4. 模型邊界：真空波長與空氣波長、精細結構",
+      "paragraphIndex": 0,
+      "exactQuote": "此外，非相對論芮得柏公式忽略了自旋－軌道耦合造成的精細結構劈裂、超精細結構與量子電動力學的蘭姆位移（Lamb shift），這些微小修正須透過狄拉克方程與 QED 才能精確描述。",
+      "charStart": 2477,
+      "charEnd": 2566,
+      "contentHash": "fcc6f7b0ae0d44a4681cef3dd853c835893b9b16678fd6c0c9534d74c53ea7bc",
+      "contextNote": "4. 模型邊界：真空波長與空氣波長、精細結構 · 第 1 段"
+    }
+  ],
   "art-insect-flight-lev": [
     {
       "sentenceId": "sent-e4633df3",
@@ -48387,6 +48533,140 @@
       "contextNote": "五、科學邊界與階段釐清：為什麼這還不是「連續即時主動糾錯」？ · 第 3 段"
     }
   ],
+  "art-newtons-cooling-law": [
+    {
+      "sentenceId": "sent-8fdcd8f2",
+      "articleId": "art-newtons-cooling-law",
+      "sectionId": "sec-1-70ac6d",
+      "sectionTitle": "1. 溫差越大、散熱越快：微分方程與冷卻半衰期",
+      "paragraphIndex": 0,
+      "exactQuote": "當一個溫度為 $T(t)$ 的物體置於恆溫 $T_{\\mathrm{env}}$ 的環境中，若內部導熱遠快於表面散熱（即畢奧數 $\\mathrm{Bi} \\ll 1$ 的集總電容近似），且表面對流熱傳係數近似為常數，則溫度變化率正比於當下溫差：",
+      "charStart": 0,
+      "charEnd": 122,
+      "contentHash": "8fdcd8f292b5a5d67f1bdbd988d1dde94e2861f279462aebf9ad1167d79a89df",
+      "contextNote": "1. 溫差越大、散熱越快：微分方程與冷卻半衰期 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-1ed26c9f",
+      "articleId": "art-newtons-cooling-law",
+      "sectionId": "sec-1-70ac6d",
+      "sectionTitle": "1. 溫差越大、散熱越快：微分方程與冷卻半衰期",
+      "paragraphIndex": 2,
+      "exactQuote": "其中 $k > 0$ 為冷卻常數（單位 $\\mathrm{min^{-1}}$ 或 $\\mathrm{s^{-1}}$），取決於表面積、熱傳係數與物體總熱容量。",
+      "charStart": 247,
+      "charEnd": 327,
+      "contentHash": "1ed26c9f4bf53712a448b67661be76cd21498552726106b47def7081bd1c396e",
+      "contextNote": "1. 溫差越大、散熱越快：微分方程與冷卻半衰期 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-6d8c1aea",
+      "articleId": "art-newtons-cooling-law",
+      "sectionId": "sec-1-70ac6d",
+      "sectionTitle": "1. 溫差越大、散熱越快：微分方程與冷卻半衰期",
+      "paragraphIndex": 2,
+      "exactQuote": "積分此一階線性微分方程，可得指數衰減解：",
+      "charStart": 328,
+      "charEnd": 348,
+      "contentHash": "6d8c1aeafba3f876e241f1ef94745b2f35da80f9485046d1de03056aba8ab039",
+      "contextNote": "1. 溫差越大、散熱越快：微分方程與冷卻半衰期 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-b8434c9c",
+      "articleId": "art-newtons-cooling-law",
+      "sectionId": "sec-1-70ac6d",
+      "sectionTitle": "1. 溫差越大、散熱越快：微分方程與冷卻半衰期",
+      "paragraphIndex": 4,
+      "exactQuote": "與放射性衰變相同，溫差 $T(t) - T_{\\mathrm{env}}$ 每經過一個冷卻半衰期 $t_{1/2} = \\frac{\\ln 2}{k}$ 便恰好減半。",
+      "charStart": 451,
+      "charEnd": 534,
+      "contentHash": "b8434c9c80101127ca93c09b6e2aabd49e36e5f762a2a05e0eb2ea161e13baa8",
+      "contextNote": "1. 溫差越大、散熱越快：微分方程與冷卻半衰期 · 第 5 段"
+    },
+    {
+      "sentenceId": "sent-139ab036",
+      "articleId": "art-newtons-cooling-law",
+      "sectionId": "sec-2-58063f",
+      "sectionTitle": "2. 90°C 熱飲的定量對照：三個十分鐘區間",
+      "paragraphIndex": 0,
+      "exactQuote": "以教學算例取初始溫度 $T_0 = 90.0^\\circ\\mathrm{C}$、室溫 $T_{\\mathrm{env}} = 20.0^\\circ\\mathrm{C}$（初始溫差 $70.0^\\circ\\mathrm{C}$）與冷卻常數 $k = 0.050\\ \\mathrm{min^{-1}}$（冷卻半衰期 $t_{1/2} = 13.86\\ \\mathrm{min}$）：",
+      "charStart": 620,
+      "charEnd": 809,
+      "contentHash": "139ab036c65d64b449d4bd7fb2773a8737520983a42f43dc7bcc763a1488196f",
+      "contextNote": "2. 90°C 熱飲的定量對照：三個十分鐘區間 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-7bfc2891",
+      "articleId": "art-newtons-cooling-law",
+      "sectionId": "sec-2-58063f",
+      "sectionTitle": "2. 90°C 熱飲的定量對照：三個十分鐘區間",
+      "paragraphIndex": 1,
+      "exactQuote": "- **第 0–10 分鐘**：溫度由 $90.00^\\circ\\mathrm{C}$ 降至 $62.46^\\circ\\mathrm{C}$，十分鐘內驟降 $27.54^\\circ\\mathrm{C}$。",
+      "charStart": 1001,
+      "charEnd": 1103,
+      "contentHash": "7bfc2891c085be0691d9ac6ff6b099b37e4da56fe000ae50b25d36c2e617d735",
+      "contextNote": "2. 90°C 熱飲的定量對照：三個十分鐘區間 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-ac4d7d8c",
+      "articleId": "art-newtons-cooling-law",
+      "sectionId": "sec-2-58063f",
+      "sectionTitle": "2. 90°C 熱飲的定量對照：三個十分鐘區間",
+      "paragraphIndex": 1,
+      "exactQuote": "- **第 10–20 分鐘**：溫度由 $62.46^\\circ\\mathrm{C}$ 降至 $45.75^\\circ\\mathrm{C}$，降幅縮減為 $16.71^\\circ\\mathrm{C}$。",
+      "charStart": 1104,
+      "charEnd": 1206,
+      "contentHash": "ac4d7d8cc3fc0e45c33508bf4976f99037755c8d392aee4912f78921cd8003db",
+      "contextNote": "2. 90°C 熱飲的定量對照：三個十分鐘區間 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-cb20c4b4",
+      "articleId": "art-newtons-cooling-law",
+      "sectionId": "sec-2-58063f",
+      "sectionTitle": "2. 90°C 熱飲的定量對照：三個十分鐘區間",
+      "paragraphIndex": 1,
+      "exactQuote": "- **第 20–30 分鐘**：溫度由 $45.75^\\circ\\mathrm{C}$ 降至 $35.62^\\circ\\mathrm{C}$，降幅進一步縮減為 $10.13^\\circ\\mathrm{C}$。",
+      "charStart": 1207,
+      "charEnd": 1312,
+      "contentHash": "cb20c4b47118649baddfc0db734404b3edec4a64077855b1b6a2a67526dc9bfc",
+      "contextNote": "2. 90°C 熱飲的定量對照：三個十分鐘區間 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-96bdadde",
+      "articleId": "art-newtons-cooling-law",
+      "sectionId": "sec-2-58063f",
+      "sectionTitle": "2. 90°C 熱飲的定量對照：三個十分鐘區間",
+      "paragraphIndex": 2,
+      "exactQuote": "每一段十分鐘的降幅皆乘上固定因子 $e^{-0.5} \\approx 0.6065$，因此曲線前陡後緩，漸近貼近室溫線。",
+      "charStart": 1626,
+      "charEnd": 1686,
+      "contentHash": "96bdaddebe2eef37e97c80f48779d456e7d2b978d77f353d65f7fa8a14f0c507",
+      "contextNote": "2. 90°C 熱飲的定量對照：三個十分鐘區間 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-c26bcaad",
+      "articleId": "art-newtons-cooling-law",
+      "sectionId": "sec-3-a4ba9b",
+      "sectionTitle": "3. 互動實驗：調整初始溫度、室溫與冷卻常數",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換馬克杯、保溫杯與強風吹拂情境，或自行調整 $T_0$、$T_{\\mathrm{env}}$ 與 $k$，即時觀察冷卻曲線與半衰期的變化。",
+      "charStart": 1749,
+      "charEnd": 1830,
+      "contentHash": "c26bcaad2b2bd0ee3b14f10ca0dc7ec07b520133ddd0f59ef9ebaa6ee27efefa",
+      "contextNote": "3. 互動實驗：調整初始溫度、室溫與冷卻常數 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-242ee123",
+      "articleId": "art-newtons-cooling-law",
+      "sectionId": "sec-4-c80033",
+      "sectionTitle": "4. 模型邊界：蒸發、自然對流與熱輻射",
+      "paragraphIndex": 0,
+      "exactQuote": "牛頓冷卻定律是簡化的線性熱傳模型，在實際生活中常受三種非線性效應修正：第一，熱咖啡若未加蓋，水面蒸發潛熱在高溫時會帶走大量熱量，使初期降溫比純對流更快；第二，自然對流係數本身隨溫差略增；第三，高溫物體的熱輻射遵循史蒂芬－波茲曼定律 $T^4 - T_{\\mathrm{env}}^4$，僅在溫差相對絕對溫度較小時才近似線性。",
+      "charStart": 1914,
+      "charEnd": 2076,
+      "contentHash": "242ee123dc26383f1c78057f717bdc2d7a9bf4edda25a711e218f1cc7924d58d",
+      "contextNote": "4. 模型邊界：蒸發、自然對流與熱輻射 · 第 1 段"
+    }
+  ],
   "art-nif-inertial-ignition": [
     {
       "sentenceId": "sent-052842e6",
@@ -64145,6 +64425,140 @@
       "charEnd": 2611,
       "contentHash": "544aaa6bd90711a087d782d9fc6e06c82e8b8466ffaa8aa53a2520fb81a25d2a",
       "contextNote": "4. 模型邊界與多層寬頻鍍膜 · 第 1 段"
+    }
+  ],
+  "art-thin-lens-equation": [
+    {
+      "sentenceId": "sent-db2f968e",
+      "articleId": "art-thin-lens-equation",
+      "sectionId": "sec-1-7c6b8a",
+      "sectionTitle": "1. 薄透鏡成像公式與橫向放大率",
+      "paragraphIndex": 0,
+      "exactQuote": "在近軸近似（光線與光軸夾角極小）與忽略透鏡厚度的理想薄凸透鏡（焦距 $f > 0$）模型下，物距 $d_o$、像距 $d_i$ 與焦距 $f$ 滿足高斯薄透鏡公式，橫向放大率為 $m$：",
+      "charStart": 0,
+      "charEnd": 93,
+      "contentHash": "db2f968eadaf99b82098edc4aadcfcb22a880b552b249035efd4fb453e97acbd",
+      "contextNote": "1. 薄透鏡成像公式與橫向放大率 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-85dbab3d",
+      "articleId": "art-thin-lens-equation",
+      "sectionId": "sec-1-7c6b8a",
+      "sectionTitle": "1. 薄透鏡成像公式與橫向放大率",
+      "paragraphIndex": 2,
+      "exactQuote": "依標準符號慣例：$d_i > 0$ 代表光線在透鏡另一側實際匯聚的**實像**（此時 $m < 0$，上下顛倒）；$d_i < 0$ 代表光線發散、反向延長線交於物體同側的**虛像**（此時 $m > 0$，保持正立）。",
+      "charStart": 189,
+      "charEnd": 299,
+      "contentHash": "85dbab3d10d51a8adebaad3110e0b72e9f57f3a5e467778bb0ec46ec753a638e",
+      "contextNote": "1. 薄透鏡成像公式與橫向放大率 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-1af73de7",
+      "articleId": "art-thin-lens-equation",
+      "sectionId": "sec-2-8ee8dc",
+      "sectionTitle": "2. 焦距 10.0 cm 凸透鏡的三個典型區間",
+      "paragraphIndex": 0,
+      "exactQuote": "取焦距 $f = 10.0\\ \\mathrm{cm}$ 的理想薄凸透鏡，對照物體逐步遠離鏡面的成像變化：",
+      "charStart": 412,
+      "charEnd": 464,
+      "contentHash": "1af73de7f7705160eb224be85f1f411ee46f48719844a29171090f2916d7aada",
+      "contextNote": "2. 焦距 10.0 cm 凸透鏡的三個典型區間 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-4dd17a01",
+      "articleId": "art-thin-lens-equation",
+      "sectionId": "sec-2-8ee8dc",
+      "sectionTitle": "2. 焦距 10.0 cm 凸透鏡的三個典型區間",
+      "paragraphIndex": 1,
+      "exactQuote": "- **焦點內（$d_o = 5.0\\ \\mathrm{cm} = 0.5f$）**：$d_i = -10.0\\ \\mathrm{cm}$，$m = +2.00\\times$，形成正立放大虛像（放大鏡模式）。",
+      "charStart": 519,
+      "charEnd": 623,
+      "contentHash": "4dd17a019c81b221623ed296b54d4558f33ac7c321a9a3203973c2ecd300660f",
+      "contextNote": "2. 焦距 10.0 cm 凸透鏡的三個典型區間 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-c981777c",
+      "articleId": "art-thin-lens-equation",
+      "sectionId": "sec-2-8ee8dc",
+      "sectionTitle": "2. 焦距 10.0 cm 凸透鏡的三個典型區間",
+      "paragraphIndex": 1,
+      "exactQuote": "- **恰好在焦點上（$d_o = 10.0\\ \\mathrm{cm} = f$）**：來自同一物點的光線通過透鏡後彼此平行，無法在有限距離形成投影實像或有限距離虛像（$d_i \\to \\infty$）。",
+      "charStart": 624,
+      "charEnd": 726,
+      "contentHash": "c981777c43373c575b05fd3b13ba3bf7f8818800f1996dbfcea0c57f23074061",
+      "contextNote": "2. 焦距 10.0 cm 凸透鏡的三個典型區間 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-28b23009",
+      "articleId": "art-thin-lens-equation",
+      "sectionId": "sec-2-8ee8dc",
+      "sectionTitle": "2. 焦距 10.0 cm 凸透鏡的三個典型區間",
+      "paragraphIndex": 1,
+      "exactQuote": "- **一倍至兩倍焦距間（$d_o = 15.0\\ \\mathrm{cm} = 1.5f$）**：$d_i = +30.0\\ \\mathrm{cm}$，$m = -2.00\\times$，可在透鏡另一側 $30.0\\ \\mathrm{cm}$ 處的白紙上接到放大倒立實像（投影機模式）。",
+      "charStart": 727,
+      "charEnd": 870,
+      "contentHash": "28b230093ef3b051c71eb06838e7f208ac671d3d30306ddc57106fda779a406d",
+      "contextNote": "2. 焦距 10.0 cm 凸透鏡的三個典型區間 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-a4aa1365",
+      "articleId": "art-thin-lens-equation",
+      "sectionId": "sec-2-8ee8dc",
+      "sectionTitle": "2. 焦距 10.0 cm 凸透鏡的三個典型區間",
+      "paragraphIndex": 1,
+      "exactQuote": "- **兩倍焦距處（$d_o = 20.0\\ \\mathrm{cm} = 2f$）**：$d_i = +20.0\\ \\mathrm{cm}$，$m = -1.00\\times$，可在另一側 $20.0\\ \\mathrm{cm}$ 處接到等大倒立實像。",
+      "charStart": 871,
+      "charEnd": 996,
+      "contentHash": "a4aa13655cbb6b1cdcf945360e452d6e03471fcd4b7cabc27cd12831eec43a6a",
+      "contextNote": "2. 焦距 10.0 cm 凸透鏡的三個典型區間 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-f5a15cde",
+      "articleId": "art-thin-lens-equation",
+      "sectionId": "sec-2-8ee8dc",
+      "sectionTitle": "2. 焦距 10.0 cm 凸透鏡的三個典型區間",
+      "paragraphIndex": 2,
+      "exactQuote": "須區分理想幾何成像與裸眼實際觀察：上述白紙投影位置由公式唯一決定，但若直接用肉眼透過鏡片觀看，眼前是否清晰或何時看到倒像，還取決於眼睛與透鏡的距離、水晶體調焦範圍與視野大小，並非一跨過焦距就必定瞬間模糊或立刻看見清晰倒字。",
+      "charStart": 1476,
+      "charEnd": 1587,
+      "contentHash": "f5a15cde75077ae0adac6af137bdb796b12a45b0ed719bb371c040707af8f1eb",
+      "contextNote": "2. 焦距 10.0 cm 凸透鏡的三個典型區間 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-3e7e4d71",
+      "articleId": "art-thin-lens-equation",
+      "sectionId": "sec-3-c64040",
+      "sectionTitle": "3. 互動實驗：拖動物距觀察光線追蹤與實虛像轉換",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以滑動物距 $d_o$ 與焦距 $f$，或點選預設位置，即時觀察主光線路徑、實像與虛像切換以及 $d_o = f$ 處的平行出射光。",
+      "charStart": 1701,
+      "charEnd": 1777,
+      "contentHash": "3e7e4d71588d59db5156ba5424b960305eb5fdd1e5907077ffca597190db53db",
+      "contextNote": "3. 互動實驗：拖動物距觀察光線追蹤與實虛像轉換 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-9c0978dd",
+      "articleId": "art-thin-lens-equation",
+      "sectionId": "sec-4-044b54",
+      "sectionTitle": "4. 模型邊界：厚透鏡、球面像差與色差",
+      "paragraphIndex": 0,
+      "exactQuote": "薄透鏡公式僅適用於近軸小角度與極薄鏡片。",
+      "charStart": 1856,
+      "charEnd": 1876,
+      "contentHash": "9c0978ddb24fd1c0016f1e687a3ec2d6da056c1bf7aab250b5915563db978988",
+      "contextNote": "4. 模型邊界：厚透鏡、球面像差與色差 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-e3e496d6",
+      "articleId": "art-thin-lens-equation",
+      "sectionId": "sec-4-044b54",
+      "sectionTitle": "4. 模型邊界：厚透鏡、球面像差與色差",
+      "paragraphIndex": 0,
+      "exactQuote": "真實厚透鏡須改用兩組主平面（principal planes）量測物距與像距；當光線遠離光軸入射球面透鏡時會產生球面像差，不同波長折射率不同則會引起色差，因此高品質相機鏡頭通常以多片不同玻璃組合校正像差。",
+      "charStart": 1877,
+      "charEnd": 1979,
+      "contentHash": "e3e496d6fc9d37bf393a879dd6bb9e4be222f77edf77e92cbb7af6344fefbb9a",
+      "contextNote": "4. 模型邊界：厚透鏡、球面像差與色差 · 第 1 段"
     }
   ],
   "art-thorium-nuclear-clock": [

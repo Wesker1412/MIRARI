@@ -4060,6 +4060,39 @@
     ]
   },
   {
+    "articleId": "art-hydrogen-balmer-rydberg",
+    "slug": "hydrogen-balmer-series-rydberg-formula",
+    "title": "氫氣放電管為何發出離散光譜線，而不是連續彩虹？波耳能階與芮得柏公式",
+    "knowledgePoints": [
+      {
+        "id": "kp-balmer-1",
+        "label": "芮得柏公式與巴耳末系代表性可見譜線",
+        "suggestedQuestion": "氫氣放電管可見光區的代表性亮線是怎麼由電子能階躍遷算出來的？",
+        "keywords": [
+          "巴耳末系",
+          "芮得柏公式",
+          "能階躍遷",
+          "波耳模型"
+        ],
+        "plainExplanation": "採用折合質量修正 R_H = 1.09677583 × 10⁷ m⁻¹，四條較醒目的代表性譜線（n_i = 3..6 → 2）真空波長依序為 Hα 656.47 nm、Hβ 486.27 nm、Hγ 434.17 nm 與 Hδ 410.29 nm；n_i ≥ 7 的較弱譜線持續靠近紫端並收斂至約 364.7 nm 極限。",
+        "anchorSentenceId": "sent-a8410b2b"
+      },
+      {
+        "id": "kp-balmer-2",
+        "label": "真空波長與空氣波長、精細結構邊界",
+        "suggestedQuestion": "為什麼文獻裡 Hα 譜線有時寫 656.47 nm，有時卻寫 656.28 nm？",
+        "keywords": [
+          "真空波長",
+          "空氣折射率",
+          "精細結構",
+          "蘭姆位移"
+        ],
+        "plainExplanation": "656.47 nm 為真空波長，656.28 nm 為標準乾燥空氣中之波長（折射率 n ≈ 1.000277）；更精密的光譜則須納入自旋－軌道精細結構與 QED 蘭姆位移。",
+        "anchorSentenceId": "sent-1dd46551"
+      }
+    ]
+  },
+  {
     "articleId": "art-insect-flight-lev",
     "slug": "insect-flight-leading-edge-vortex",
     "title": "昆蟲飛行的非定常空氣動力學：前緣渦流、延遲失速與旋轉環流",
@@ -6044,6 +6077,39 @@
     ]
   },
   {
+    "articleId": "art-newtons-cooling-law",
+    "slug": "newtons-law-of-cooling-thermal-decay",
+    "title": "熱咖啡為何前十分鐘降溫最快，後面卻越涼越慢？牛頓冷卻定律與指數衰減",
+    "knowledgePoints": [
+      {
+        "id": "kp-newton-cooling-1",
+        "label": "牛頓冷卻定律與冷卻半衰期",
+        "suggestedQuestion": "為什麼熱飲在室溫下初期降溫最快，後面卻越來越慢？",
+        "keywords": [
+          "牛頓冷卻定律",
+          "指數衰減",
+          "冷卻半衰期",
+          "熱傳遞"
+        ],
+        "plainExplanation": "在集總電容與常數對流係數模型下，降溫速率正比於當下溫差，溫差每經半衰期 ln(2)/k 減半。90°C 飲品於 20°C 室溫、k = 0.050 min⁻¹ 時，前 10 分鐘降 27.54°C 至 62.46°C，第 20–30 分鐘僅再降 10.13°C。",
+        "anchorSentenceId": "sent-8fdcd8f2"
+      },
+      {
+        "id": "kp-newton-cooling-2",
+        "label": "蒸發潛熱、自然對流與熱輻射邊界",
+        "suggestedQuestion": "真實熱咖啡的降溫曲線在什麼情況下會偏離簡單指數衰減？",
+        "keywords": [
+          "蒸發潛熱",
+          "自然對流",
+          "熱輻射",
+          "集總電容"
+        ],
+        "plainExplanation": "開口熱飲的高溫蒸發潛熱、隨溫差變化的自然對流係數，以及遵循 T⁴ 的熱輻射，都會使真實冷卻偏離純線性牛頓冷卻模型。",
+        "anchorSentenceId": "sent-7bfc2891"
+      }
+    ]
+  },
+  {
     "articleId": "art-nif-inertial-ignition",
     "slug": "nif-inertial-fusion-target-gain-ignition",
     "title": "把恆星心臟壓進兩毫米胡椒粒：NIF 實現目標能量增益 G > 1 的核融合點火突破",
@@ -7924,6 +7990,39 @@
         ],
         "plainExplanation": "單層四分之一波長膜只在 550 nm 綠光最有效，藍光與紅光殘留反射較多而混合成淡紫紅色；現代高階鏡頭改採多層高低折射率交替鍍膜以壓低整個可見光區反射率。",
         "anchorSentenceId": "sent-daf23783"
+      }
+    ]
+  },
+  {
+    "articleId": "art-thin-lens-equation",
+    "slug": "thin-lens-equation-magnification-optics",
+    "title": "同一片凸透鏡為何有時當放大鏡、有時能在白紙上投出倒立實像？薄透鏡成像公式",
+    "knowledgePoints": [
+      {
+        "id": "kp-thin-lens-1",
+        "label": "薄透鏡公式與實像、虛像轉換",
+        "suggestedQuestion": "同一片凸透鏡在什麼物距下會形成正立虛像，什麼時候又能在白紙上投出倒立實像？",
+        "keywords": [
+          "薄透鏡公式",
+          "實像與虛像",
+          "放大率",
+          "焦點"
+        ],
+        "plainExplanation": "由 1/d_o + 1/d_i = 1/f 可知，焦距 10 cm 的凸透鏡在 d_o = 5 cm 時形成正立虛像（m = +2.00×）；d_o = 10 cm 時各物點出射光平行、無有限距離投影；d_o = 15 cm 則可在另一側 30 cm 處白紙上接到倒立實像（m = −2.00×）。裸眼實際觀察另受眼距、調焦與視野影響。",
+        "anchorSentenceId": "sent-db2f968e"
+      },
+      {
+        "id": "kp-thin-lens-2",
+        "label": "近軸近似、厚透鏡與像差邊界",
+        "suggestedQuestion": "薄透鏡公式在真實相機鏡頭中為何需要多片透鏡組合修正？",
+        "keywords": [
+          "近軸近似",
+          "球面像差",
+          "色差",
+          "厚透鏡"
+        ],
+        "plainExplanation": "薄透鏡公式僅適用近軸小角度；真實鏡頭須處理厚透鏡主平面、離軸球面像差與不同波長造成的色差。",
+        "anchorSentenceId": "sent-9c0978dd"
       }
     ]
   },
