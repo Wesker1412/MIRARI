@@ -1,19 +1,19 @@
 {
   "articleId": "art-hydrogen-balmer-rydberg",
   "slug": "hydrogen-balmer-series-rydberg-formula",
-  "title": "氫氣放電管為何只發出四條離散可見光譜線，而不是連續彩虹？波耳能階與芮得柏公式",
+  "title": "氫氣放電管為何發出離散光譜線，而不是連續彩虹？波耳能階與芮得柏公式",
   "knowledgePoints": [
     {
       "id": "kp-balmer-1",
-      "label": "芮得柏公式與巴耳末系四條可見譜線",
-      "suggestedQuestion": "氫氣放電管可見光區的四條亮線是怎麼由電子能階躍遷算出來的？",
+      "label": "芮得柏公式與巴耳末系代表性可見譜線",
+      "suggestedQuestion": "氫氣放電管可見光區的代表性亮線是怎麼由電子能階躍遷算出來的？",
       "keywords": [
         "巴耳末系",
         "芮得柏公式",
         "能階躍遷",
         "波耳模型"
       ],
-      "plainExplanation": "採用折合質量修正 R_H = 1.09677583 × 10⁷ m⁻¹，電子由 n_i = 3, 4, 5, 6 躍遷至 n_f = 2 的真空波長依序為 Hα 656.47 nm、Hβ 486.27 nm、Hγ 434.17 nm 與 Hδ 410.29 nm。",
+      "plainExplanation": "採用折合質量修正 R_H = 1.09677583 × 10⁷ m⁻¹，四條較醒目的代表性譜線（n_i = 3..6 → 2）真空波長依序為 Hα 656.47 nm、Hβ 486.27 nm、Hγ 434.17 nm 與 Hδ 410.29 nm；n_i ≥ 7 的較弱譜線持續靠近紫端並收斂至約 364.7 nm 極限。",
       "anchorSentenceId": "sent-a8410b2b"
     },
     {

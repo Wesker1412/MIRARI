@@ -81,7 +81,7 @@ export const BalmerSpectrumSimulator: React.FC = () => {
       </div>
 
       <svg viewBox="0 0 380 120" className="w-full h-auto rounded-lg bg-slate-950 border border-slate-700">
-        <text x="190" y="20" textAnchor="middle" fontSize="11" fill="#cbd5e1">巴耳末系可見光譜線（380–750 nm 真空波長）</text>
+        <text x="190" y="20" textAnchor="middle" fontSize="11" fill="#cbd5e1">巴耳末系四條代表性可見譜線示例（Hα–Hδ，真空波長）</text>
         {BALMER_LINES.map((line) => {
           const { lamNm: l } = calcTransition(line.ni, 2);
           const x = 30 + ((l - 380) / 370) * 320;
@@ -98,7 +98,7 @@ export const BalmerSpectrumSimulator: React.FC = () => {
       </svg>
 
       <p className="mt-2.5 text-xs text-slate-500">
-        註：採用折合質量修正芮得柏常數 R_H = 1.09677583 × 10⁷ m⁻¹ 計算真空波長，未含精細結構與空氣折射率修正。
+        註：圖中僅標示 Hα–Hδ 四條代表性可見譜線示例（n_i = 7 以上較弱譜線靠近紫端並收斂至約 364.7 nm 極限）；數值採用 R_H = 1.09677583 × 10⁷ m⁻¹ 計算真空波長，未含精細結構與空氣折射率修正。
       </p>
     </div>
   );

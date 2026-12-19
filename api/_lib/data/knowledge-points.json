@@ -4062,19 +4062,19 @@
   {
     "articleId": "art-hydrogen-balmer-rydberg",
     "slug": "hydrogen-balmer-series-rydberg-formula",
-    "title": "氫氣放電管為何只發出四條離散可見光譜線，而不是連續彩虹？波耳能階與芮得柏公式",
+    "title": "氫氣放電管為何發出離散光譜線，而不是連續彩虹？波耳能階與芮得柏公式",
     "knowledgePoints": [
       {
         "id": "kp-balmer-1",
-        "label": "芮得柏公式與巴耳末系四條可見譜線",
-        "suggestedQuestion": "氫氣放電管可見光區的四條亮線是怎麼由電子能階躍遷算出來的？",
+        "label": "芮得柏公式與巴耳末系代表性可見譜線",
+        "suggestedQuestion": "氫氣放電管可見光區的代表性亮線是怎麼由電子能階躍遷算出來的？",
         "keywords": [
           "巴耳末系",
           "芮得柏公式",
           "能階躍遷",
           "波耳模型"
         ],
-        "plainExplanation": "採用折合質量修正 R_H = 1.09677583 × 10⁷ m⁻¹，電子由 n_i = 3, 4, 5, 6 躍遷至 n_f = 2 的真空波長依序為 Hα 656.47 nm、Hβ 486.27 nm、Hγ 434.17 nm 與 Hδ 410.29 nm。",
+        "plainExplanation": "採用折合質量修正 R_H = 1.09677583 × 10⁷ m⁻¹，四條較醒目的代表性譜線（n_i = 3..6 → 2）真空波長依序為 Hα 656.47 nm、Hβ 486.27 nm、Hγ 434.17 nm 與 Hδ 410.29 nm；n_i ≥ 7 的較弱譜線持續靠近紫端並收斂至約 364.7 nm 極限。",
         "anchorSentenceId": "sent-a8410b2b"
       },
       {
@@ -7996,19 +7996,19 @@
   {
     "articleId": "art-thin-lens-equation",
     "slug": "thin-lens-equation-magnification-optics",
-    "title": "把放大鏡慢慢拉離紙面，文字為何先越變越大、跨過焦點卻突然上下顛倒？薄透鏡成像公式",
+    "title": "同一片凸透鏡為何有時當放大鏡、有時能在白紙上投出倒立實像？薄透鏡成像公式",
     "knowledgePoints": [
       {
         "id": "kp-thin-lens-1",
         "label": "薄透鏡公式與實像、虛像轉換",
-        "suggestedQuestion": "為什麼把放大鏡拉離紙面跨過焦點後，文字會從正立放大瞬間變成上下顛倒？",
+        "suggestedQuestion": "同一片凸透鏡在什麼物距下會形成正立虛像，什麼時候又能在白紙上投出倒立實像？",
         "keywords": [
           "薄透鏡公式",
           "實像與虛像",
           "放大率",
           "焦點"
         ],
-        "plainExplanation": "由 1/d_o + 1/d_i = 1/f 可知，焦距 10 cm 的凸透鏡在 d_o = 5 cm 時形成正立虛像（m = +2.00×）；d_o = 10 cm 時出射光平行；跨過焦點至 15 cm 則轉為倒立實像（m = −2.00×）。",
+        "plainExplanation": "由 1/d_o + 1/d_i = 1/f 可知，焦距 10 cm 的凸透鏡在 d_o = 5 cm 時形成正立虛像（m = +2.00×）；d_o = 10 cm 時各物點出射光平行、無有限距離投影；d_o = 15 cm 則可在另一側 30 cm 處白紙上接到倒立實像（m = −2.00×）。裸眼實際觀察另受眼距、調焦與視野影響。",
         "anchorSentenceId": "sent-db2f968e"
       },
       {
@@ -8022,7 +8022,7 @@
           "厚透鏡"
         ],
         "plainExplanation": "薄透鏡公式僅適用近軸小角度；真實鏡頭須處理厚透鏡主平面、離軸球面像差與不同波長造成的色差。",
-        "anchorSentenceId": "sent-8429fc3b"
+        "anchorSentenceId": "sent-9c0978dd"
       }
     ]
   },

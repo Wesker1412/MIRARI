@@ -75,7 +75,7 @@
   },
   "readability": {
     "language": "繁體中文",
-    "pedagogyProgression": "放大鏡拉高突然上下顛倒 -> 薄透鏡公式與正負號慣例 -> 0.5f/f/1.5f/2f 定量對照 -> 互動模擬器 -> 厚透鏡與像差邊界",
+    "pedagogyProgression": "凸透鏡當放大鏡與白紙投出倒立實像 -> 薄透鏡公式與正負號慣例 -> 0.5f/f/1.5f/2f 定量對照與裸眼觀察區別 -> 互動模擬器 -> 厚透鏡與像差邊界",
     "technicalTermsDemystified": [
       {
         "term": "實像與虛像（Real vs. Virtual Image）",
@@ -84,7 +84,7 @@
     ]
   },
   "aestheticsAndNarrative": {
-    "coreQuestion": "把放大鏡慢慢拉離紙面，文字為什麼先越變越大，跨過焦點後卻突然上下顛倒？",
+    "coreQuestion": "同一片凸透鏡為何有時當作正立放大鏡、有時能在白紙上投出倒立實像？",
     "interactiveRole": "ThinLensSimulator 讓讀者滑動物距與焦距，直觀觀察實像、虛像與焦點平行光轉換"
   },
   "issuesIdentifiedAndCorrected": [

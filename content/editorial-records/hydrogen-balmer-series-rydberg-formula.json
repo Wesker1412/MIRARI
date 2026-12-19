@@ -84,7 +84,7 @@
     ]
   },
   "aestheticsAndNarrative": {
-    "coreQuestion": "為什麼氫氣放電管只發出四條離散的可見光譜線，而不是連續彩虹？",
+    "coreQuestion": "為什麼氫氣放電管發出離散的可見光譜線，而不是連續彩虹？",
     "interactiveRole": "BalmerSpectrumSimulator 讓讀者切換來曼、巴耳末與帕申系並即時檢視真空波長、能量與可見光譜線位置"
   },
   "issuesIdentifiedAndCorrected": [

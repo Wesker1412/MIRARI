@@ -1748,7 +1748,7 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
   BalmerSpectrumSimulator: {
     id: 'BalmerSpectrumSimulator',
     nameZh: '氫原子芮得柏光譜模擬器',
-    descriptionZh: '採用 R_H = 1.09677583 × 10⁷ m⁻¹ 計算氫原子來曼、巴耳末與帕申系真空波長，對照巴耳末四條可見譜線（656.47/486.27/434.17/410.29 nm）。',
+    descriptionZh: '採用 R_H = 1.09677583 × 10⁷ m⁻¹ 計算氫原子來曼、巴耳末與帕申系真空波長，並標示巴耳末系四條代表性可見譜線示例（656.47/486.27/434.17/410.29 nm）。',
     parameters: [],
     keyConcepts: ['巴耳末系', '芮得柏公式', '能階躍遷', '原子光譜'],
     component: BalmerSpectrumSimulator,
