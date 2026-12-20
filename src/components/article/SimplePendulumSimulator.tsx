@@ -99,7 +99,7 @@ export const SimplePendulumSimulator: React.FC = () => {
       </svg>
 
       <p className="mt-2.5 text-xs text-slate-500">
-        註：無阻尼、無質量剛性細桿之理想單擺模型（g = 9.80665 m/s²），120° 時比值為 1.3729（位於縱軸上限 1.40 內無截平）。
+        註：無阻尼、無質量剛性細桿之理想單擺模型（g = 9.80665 m/s²），最大擺角 120° 時週期比值為 1.3729。
       </p>
     </div>
   );

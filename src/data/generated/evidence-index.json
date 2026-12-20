@@ -24265,27 +24265,27 @@
       "contextNote": "2. 太陽系四大天體的定量對照 · 第 2 段"
     },
     {
-      "sentenceId": "sent-830afdc5",
+      "sentenceId": "sent-0e683471",
       "articleId": "art-escape-velocity-gravity",
       "sectionId": "sec-2-603cb1",
       "sectionTitle": "2. 太陽系四大天體的定量對照",
       "paragraphIndex": 1,
-      "exactQuote": "- **木星（$R = 69,911\\ \\mathrm{km}$）**：$v_e = 60.202\\ \\mathrm{km/s}$，$v_c = 42.569\\ \\mathrm{km/s}$。",
+      "exactQuote": "- **木星（平均半徑參考值 $R = 69,911\\ \\mathrm{km}$，此為球體模型平均半徑，非實際固體表面）**：$v_e = 60.202\\ \\mathrm{km/s}$，$v_c = 42.569\\ \\mathrm{km/s}$。",
       "charStart": 864,
-      "charEnd": 960,
-      "contentHash": "830afdc56224fac9885f51d95c46991adf58777eebde84c30b994f9302666751",
+      "charEnd": 987,
+      "contentHash": "0e683471db92c7e6abca5cc542fad85baeb58d1ad80ae0e735b2c73849913bfb",
       "contextNote": "2. 太陽系四大天體的定量對照 · 第 2 段"
     },
     {
-      "sentenceId": "sent-b163c5db",
+      "sentenceId": "sent-7520b4f7",
       "articleId": "art-escape-velocity-gravity",
       "sectionId": "sec-3-57e428",
       "sectionTitle": "3. 互動實驗：切換天體並調整出發高度",
       "paragraphIndex": 0,
-      "exactQuote": "在下方模擬器中，你可以切換地球、月球、火星與木星，並拉動出發高度倍數 $r/R$，觀察逃逸速度 $v_e$ 與圓軌道速度 $v_c$ 如何隨距離平方根遞減。",
-      "charStart": 1363,
-      "charEnd": 1441,
-      "contentHash": "b163c5db0ce419bc6dc6f5cf0719cee9f50001ee15c4faf31f936a31763e86e0",
+      "exactQuote": "在下方模擬器中，你可以切換地球、月球、火星與木星，並拉動出發距心半徑倍數 $r/R$，觀察逃逸速度 $v_e$ 與圓軌道速度 $v_c$ 如何與距心半徑平方根成反比（$v \\propto 1/\\sqrt{r}$）。",
+      "charStart": 1417,
+      "charEnd": 1524,
+      "contentHash": "7520b4f7028a003b260c590b35b79fcba8da7b420571540cb5e4475ccfdeba8c",
       "contextNote": "3. 互動實驗：切換天體並調整出發高度 · 第 1 段"
     },
     {
@@ -24295,8 +24295,8 @@
       "sectionTitle": "4. 模型邊界：無動力拋體不等於持續推力火箭",
       "paragraphIndex": 0,
       "exactQuote": "常見誤解是「火箭必須在地面瞬間加速到 $11.19\\ \\mathrm{km/s}$ 才能離開地球」。",
-      "charStart": 1522,
-      "charEnd": 1572,
+      "charStart": 1634,
+      "charEnd": 1684,
       "contentHash": "69588f010e19dfbf1729e530a609dd202ee94248b8977ed7db38bd485d2b5d45",
       "contextNote": "4. 模型邊界：無動力拋體不等於持續推力火箭 · 第 1 段"
     },
@@ -24307,8 +24307,8 @@
       "sectionTitle": "4. 模型邊界：無動力拋體不等於持續推力火箭",
       "paragraphIndex": 0,
       "exactQuote": "事實上，逃逸速度針對的是**無動力瞬時拋體**；具有持續推力的火箭原則上能以遠低於 $11.19\\ \\mathrm{km/s}$ 的速度緩慢爬升，只是在重力場中逗留越久、重力損耗越大。",
-      "charStart": 1573,
-      "charEnd": 1665,
+      "charStart": 1685,
+      "charEnd": 1777,
       "contentHash": "3c56c70a6e4eaebcd8bdf7e907c95dc7a52c7edddd36afbc5830f7d026b8531e",
       "contextNote": "4. 模型邊界：無動力拋體不等於持續推力火箭 · 第 1 段"
     },
@@ -24319,8 +24319,8 @@
       "sectionTitle": "4. 模型邊界：無動力拋體不等於持續推力火箭",
       "paragraphIndex": 0,
       "exactQuote": "此外，真實太空任務還須計入大氣阻力、地球自轉助推（赤道向東發射可獲約 $0.465\\ \\mathrm{km/s}$）以及太陽與其他行星的多體引力。",
-      "charStart": 1666,
-      "charEnd": 1739,
+      "charStart": 1778,
+      "charEnd": 1851,
       "contentHash": "faaf4857465c2696ea0d2160b754655cc73449c80b88ef3cfdb9cc880a95ed31",
       "contextNote": "4. 模型邊界：無動力拋體不等於持續推力火箭 · 第 1 段"
     }

@@ -93,7 +93,7 @@ export const EscapeVelocitySimulator: React.FC = () => {
         <text x="203" y="188" textAnchor="middle" fontSize="10" fill="#64748b">3R</text>
         <text x="358" y="188" textAnchor="middle" fontSize="10" fill="#64748b">5R</text>
         <text x="42" y="178" textAnchor="end" fontSize="10" fill="#64748b">0</text>
-        <text x="42" y="106" textAnchor="end" fontSize="10" fill="#64748b">{(yMax / 2).toFixed(0)}</text>
+        <text x="42" y="106" textAnchor="end" fontSize="10" fill="#64748b">{(yMax / 2).toFixed(1)}</text>
         <text x="42" y="34" textAnchor="end" fontSize="10" fill="#64748b">{yMax}</text>
       </svg>
 
