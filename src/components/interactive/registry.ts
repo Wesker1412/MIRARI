@@ -147,6 +147,9 @@ import { AcousticPipeSimulator } from '../article/AcousticPipeSimulator';
 import { NewtonsCoolingSimulator } from '../article/NewtonsCoolingSimulator';
 import { ThinLensSimulator } from '../article/ThinLensSimulator';
 import { BalmerSpectrumSimulator } from '../article/BalmerSpectrumSimulator';
+import { SimplePendulumSimulator } from '../article/SimplePendulumSimulator';
+import { DecibelScaleSimulator } from '../article/DecibelScaleSimulator';
+import { EscapeVelocitySimulator } from '../article/EscapeVelocitySimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1752,6 +1755,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['巴耳末系', '芮得柏公式', '能階躍遷', '原子光譜'],
     component: BalmerSpectrumSimulator,
+  },
+  SimplePendulumSimulator: {
+    id: 'SimplePendulumSimulator',
+    nameZh: '單擺大角度非線性週期模擬器',
+    descriptionZh: '以算術－幾何平均（AGM）精算第一類完全橢圓積分，對照 L = 1.000 m 單擺於 5°/30°/60°/90° 相對小角度基準的週期拉長（+0.05% 至 +18.03%）。',
+    parameters: [],
+    keyConcepts: ['單擺', '等時性', '橢圓積分', '非線性振盪'],
+    component: SimplePendulumSimulator,
+  },
+  DecibelScaleSimulator: {
+    id: 'DecibelScaleSimulator',
+    nameZh: '非相干聲源分貝疊加模擬器',
+    descriptionZh: '以 L_I = 10 log₁₀(I/I₀) 計算 N 個獨立非相干等聲強聲源之對數增量，對照 2/10/100 台 60 dB 聲源（63.01/70.00/80.00 dB）。',
+    parameters: [],
+    keyConcepts: ['分貝', '聲強級', '對數刻度', '非相干疊加'],
+    component: DecibelScaleSimulator,
+  },
+  EscapeVelocitySimulator: {
+    id: 'EscapeVelocitySimulator',
+    nameZh: '孤立球體逃逸速度與圓軌道速度模擬器',
+    descriptionZh: '以 v_e = √(2GM/r) 與 v_c = √(GM/r) 對照地球（11.186 km/s）、月球（2.376 km/s）、火星（5.027 km/s）與木星（60.202 km/s）隨高度遞減曲線。',
+    parameters: [],
+    keyConcepts: ['逃逸速度', '重力位能', '圓軌道速度', '天體力學'],
+    component: EscapeVelocitySimulator,
   },
 };
 

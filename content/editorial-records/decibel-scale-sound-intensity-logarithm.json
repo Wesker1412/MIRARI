@@ -1,0 +1,96 @@
+{
+  "articleId": "art-decibel-sound-intensity",
+  "slug": "decibel-scale-sound-intensity-logarithm",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-20T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-rossing-2007",
+        "citation": "Rossing, T. D. (Ed.). (2007). Springer Handbook of Acoustics. Springer.",
+        "doi": "10.1007/978-0-387-30425-0",
+        "peerReviewStatus": "權威聲學手冊（Springer Handbook）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Thomas D. Rossing",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Springer DOI 10.1007/978-0-387-30425-0：確認聲強級定義、非相干聲源能量疊加 (+3.01 dB) 與相干干涉 (+6.02 dB) 區別。"
+        },
+        "verifiedClaims": [
+          "N 個非相干等聲強聲源疊加增量為 10 log₁₀(N) dB：N=2 為 +3.01 dB，N=10 為 +10.00 dB，N=100 為 +20.00 dB"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "聲強級 L_I = 10 log₁₀(I/I₀) 與非相干能量相加"
+          ],
+          "empiricalFindings": [
+            "環境噪音量測常採 A 加權（dBA）反映人耳頻率響應"
+          ],
+          "hypothesesAndModels": [
+            "自由場無反射、彼此非相干之等聲強獨立聲源模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-fastl-2007",
+        "citation": "Fastl, H., & Zwicker, E. (2007). Psychoacoustics: Facts and Models (3rd ed.). Springer.",
+        "doi": "10.1007/978-3-540-68888-4",
+        "peerReviewStatus": "權威心理聲學專書（Springer 第三版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Hugo Fastl (TU Munich)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Springer DOI 10.1007/978-3-540-68888-4：確認物理聲強級與主觀響度（等響度曲線）之區別。"
+        },
+        "verifiedClaims": [
+          "約每增加 10 dB 主觀響度大致感覺加倍屬心理聲學經驗，且隨頻率變化"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "物理聲強級與主觀響度為不同概念"
+          ],
+          "empiricalFindings": [
+            "等響度曲線顯示人耳對中頻較敏感"
+          ],
+          "hypothesesAndModels": [
+            "模擬器呈現物理聲強級對數疊加"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "L_I = 10\\log_{10}(I / I_0), \\quad \\Delta L_I = 10\\log_{10}(N)",
+        "unitConsistency": "(W/m²)/(W/m²) 為無因次比值，對數結果以無因次單位 dB 表示，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 L_tot = L₁ + 10 log₁₀(N) 與 I_tot = N · 10^((L₁ − 120)/10) 計算",
+      "numericalMethod": "精確解析計算，60 dB 下 N=2/10/100 輸出 63.01/70.00/80.00 dB",
+      "modelAssumptionsAndLimits": "非相干等聲強獨立聲源模型，未含相干相位干涉與室內殘響"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "兩台 60 dB 不是 120 dB -> 分貝對數定義 -> 2/10/100 台定量對照 -> 互動模擬器 -> 相干干涉與心理聲學響度邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "非相干疊加（Incoherent Superposition）",
+        "intuitiveExplanation": "多個獨立聲源的波峰波谷相位隨機錯開，長期平均下總能量直接相加，不會產生固定干涉條紋"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "兩台 60 分貝的冷氣同時運轉，總音量為什麼不是 120 分貝而是約 63 分貝？",
+    "interactiveRole": "DecibelScaleSimulator 繪製 1–100 台非相干聲源的對數增量曲線並同步顯示總聲強（W/m²）"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分非相干 (+3.01 dB) 與相干建設性干涉 (+6.02 dB)，並區分物理聲強級與主觀響度"
+  ],
+  "unconfirmedLimits": [
+    "未納入室內吸音殘響與頻率加權濾波曲線"
+  ]
+}

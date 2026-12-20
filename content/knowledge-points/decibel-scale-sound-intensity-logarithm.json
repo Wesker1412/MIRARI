@@ -1,0 +1,33 @@
+{
+  "articleId": "art-decibel-sound-intensity",
+  "slug": "decibel-scale-sound-intensity-logarithm",
+  "title": "兩台 60 分貝冷氣同時開，總音量為何不是 120 分貝而是約 63 分貝？分貝對數刻度",
+  "knowledgePoints": [
+    {
+      "id": "kp-decibel-1",
+      "label": "分貝對數定義與非相干聲源疊加",
+      "suggestedQuestion": "為什麼兩台 60 分貝的獨立聲源同時運轉，總分貝只增加約 3.01 dB？",
+      "keywords": [
+        "分貝",
+        "聲強級",
+        "對數刻度",
+        "非相干疊加"
+      ],
+      "plainExplanation": "分貝以 L_I = 10 log₁₀(I/I₀) 定義；N 個非相干等聲強聲源總聲強為 NI，故增量為 10 log₁₀(N) dB。兩台 60 dB 合計 63.01 dB，十台為 70.00 dB，一百台為 80.00 dB。",
+      "anchorSentenceId": "sent-1209a7dd"
+    },
+    {
+      "id": "kp-decibel-2",
+      "label": "相干干涉與心理聲學主觀響度邊界",
+      "suggestedQuestion": "物理分貝數值與人耳主觀感覺到的音量大小有什麼差別？",
+      "keywords": [
+        "主觀響度",
+        "等響度曲線",
+        "相干干涉",
+        "A加權"
+      ],
+      "plainExplanation": "相干波在建設性干涉點可增達 +6.02 dB；人耳主觀響度另受頻率與等響度曲線影響，約每增 10 dB 感覺響度大致加倍屬心理聲學經驗而非物理定義。",
+      "anchorSentenceId": "sent-dccf5d2b"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "articleId": "art-simple-pendulum-period",
+  "slug": "simple-pendulum-small-angle-nonlinearity",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-20T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-nelson-1986",
+        "citation": "Nelson, R. A., & Olsson, M. G. (1986). \"The pendulum—Rich physics from a simple system.\" American Journal of Physics, 54(2), 112–121.",
+        "doi": "10.1119/1.14703",
+        "peerReviewStatus": "已完成同行評審 (American Journal of Physics)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Robert A. Nelson",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Am. J. Phys. Vol. 54, No. 2, pp. 112–121 (1986), DOI: 10.1119/1.14703：確認大角度橢圓積分週期展開與真實擺鐘修正項。"
+        },
+        "verifiedClaims": [
+          "L = 1.000 m, g = 9.80665 m/s² 單擺小角度週期 T₀ = 2.0064 s；5°/30°/60°/90° 偏離分別為 +0.05%/+1.74%/+7.32%/+18.03%"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "單擺精確週期由第一類完全橢圓積分給出"
+          ],
+          "empiricalFindings": [
+            "精密擺鐘將擺幅控制在小角度以維持等時性"
+          ],
+          "hypothesesAndModels": [
+            "無阻尼、無質量剛性擺桿之理想單擺模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-lima-2006",
+        "citation": "Lima, F. M. S., & Arun, P. (2006). \"An accurate formula for the period of a simple pendulum oscillating beyond the small angle regime.\" American Journal of Physics, 74(10), 892–895.",
+        "doi": "10.1119/1.2215616",
+        "peerReviewStatus": "已完成同行評審 (American Journal of Physics)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Fábio M. S. Lima",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Am. J. Phys. Vol. 74, No. 10, pp. 892–895 (2006), DOI: 10.1119/1.2215616：確認大擺幅非線性週期數值行為。"
+        },
+        "verifiedClaims": [
+          "大擺幅下 sin θ < θ 使回復力矩相對減弱，週期隨擺幅單調遞增"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "算術－幾何平均（AGM）可高效率精算完全橢圓積分"
+          ],
+          "empiricalFindings": [
+            "90° 釋放時單擺週期比小角度近似慢 18.03%"
+          ],
+          "hypothesesAndModels": [
+            "忽略空氣浮力、附加質量與轉軸摩擦"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "T_0 = 2\\pi\\sqrt{\\frac{L}{g}}, \\quad T(\\theta_0) = T_0 \\cdot \\frac{2}{\\pi} K\\!\\left(\\sin\\frac{\\theta_0}{2}\\right)",
+        "unitConsistency": "√(m / (m/s²)) = s，K 為無因次，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 AGM 計算 2K(sin(θ₀/2))/π 並乘上 T₀ = 2π√(L/g)",
+      "numericalMethod": "精確 AGM 迭代（16 步），L=1.000 m 於 5°/30°/60°/90° 輸出 +0.05%/+1.74%/+7.32%/+18.03%",
+      "modelAssumptionsAndLimits": "無阻尼、無質量剛性細桿與點質球之理想單擺模型"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "單擺等時性大角度失效 -> 橢圓積分與級數展開 -> 5°至90°定量對照 -> 互動模擬器 -> 空氣阻尼與物理擺邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "等時性（Isochronism）",
+        "intuitiveExplanation": "擺幅改變但振動週期維持不變的特性，在理想單擺中僅於小角度近似成立"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "單擺的週期真的完全不看擺幅嗎？把擺球拉高到 90° 釋放會慢多少？",
+    "interactiveRole": "SimplePendulumSimulator 繪製 1°–120° 精確週期比值曲線並即時顯示偏差百分比"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node AGM 精算 5°/30°/60°/90° 週期與偏差，並確保 120° (1.3729) 完整容納於縱軸上限 1.40 內"
+  ],
+  "unconfirmedLimits": [
+    "未納入空氣浮力、附加質量與物理擺剛體轉動慣量"
+  ]
+}

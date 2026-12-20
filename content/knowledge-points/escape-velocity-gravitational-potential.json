@@ -1,0 +1,33 @@
+{
+  "articleId": "art-escape-velocity-gravity",
+  "slug": "escape-velocity-gravitational-potential",
+  "title": "脫離地球引力為何需要約每秒 11.19 公里，且與太空船多重無關？逃逸速度與重力位能",
+  "knowledgePoints": [
+    {
+      "id": "kp-escape-1",
+      "label": "能量守恆推導逃逸速度與 √2 關係",
+      "suggestedQuestion": "為什麼逃逸速度與物體自身質量無關，而且永遠是同高度圓軌道速度的 √2 倍？",
+      "keywords": [
+        "逃逸速度",
+        "重力位能",
+        "圓軌道速度",
+        "能量守恆"
+      ],
+      "plainExplanation": "由 ½mv_e² − GMm/r = 0 消去質量 m 得 v_e = √(2GM/r) = √2 v_c。孤立無大氣球體模型下，地球為 11.186 km/s、月球 2.376 km/s、火星 5.027 km/s、木星 60.202 km/s。",
+      "anchorSentenceId": "sent-7147a627"
+    },
+    {
+      "id": "kp-escape-2",
+      "label": "無動力拋體與持續推力火箭的區別",
+      "suggestedQuestion": "火箭離開地球時，真的必須在地面瞬間加速到每秒 11.19 公里嗎？",
+      "keywords": [
+        "無動力拋體",
+        "持續推力",
+        "自轉助推",
+        "重力損耗"
+      ],
+      "plainExplanation": "逃逸速度針對無動力瞬時拋體；持續推力的火箭能以較低速度逐步爬升，只是在重力場中逗留越久重力損耗越大。",
+      "anchorSentenceId": "sent-cb939645"
+    }
+  ]
+}
