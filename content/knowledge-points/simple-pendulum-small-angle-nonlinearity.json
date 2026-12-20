@@ -1,0 +1,33 @@
+{
+  "articleId": "art-simple-pendulum-period",
+  "slug": "simple-pendulum-small-angle-nonlinearity",
+  "title": "單擺的週期真的完全不看擺幅嗎？小角度等時性與大角度非線性修正",
+  "knowledgePoints": [
+    {
+      "id": "kp-pendulum-1",
+      "label": "單擺小角度等時性與大角度橢圓積分修正",
+      "suggestedQuestion": "為什麼把單擺拉到 60° 或 90° 釋放時，週期會明顯比小角度公式預測得慢？",
+      "keywords": [
+        "單擺",
+        "等時性",
+        "橢圓積分",
+        "非線性振盪"
+      ],
+      "plainExplanation": "因大角度時 sin θ < θ 使回復力矩相對變弱，週期須以第一類完全橢圓積分計算。L = 1.000 m 單擺在 5° 僅偏離 +0.05%，30° 為 +1.74%，60° 為 +7.32%，90° 則慢了 +18.03%。",
+      "anchorSentenceId": "sent-92a0fc41"
+    },
+    {
+      "id": "kp-pendulum-2",
+      "label": "真實擺鐘的阻尼、浮力與物理擺邊界",
+      "suggestedQuestion": "除了大角度非線性外，還有哪些因素會影響真實擺鐘的準確度？",
+      "keywords": [
+        "物理擺",
+        "空氣浮力",
+        "熱脹冷縮",
+        "擺鐘"
+      ],
+      "plainExplanation": "真實擺鐘須同時考量空氣浮力與附加質量、轉軸摩擦、溫度熱脹冷縮改變擺長 L，以及剛體轉動慣量修正。",
+      "anchorSentenceId": "sent-1cdd0910"
+    }
+  ]
+}

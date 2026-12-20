@@ -1,0 +1,75 @@
+---
+id: "art-simple-pendulum-period"
+slug: "simple-pendulum-small-angle-nonlinearity"
+version: 1
+publishedDate: "2026-12-20"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "nonlinear_oscillation_correction"
+format: "depth"
+formatBadgeText: "古典力學"
+title: "單擺的週期真的完全不看擺幅嗎？小角度等時性與大角度非線性修正"
+subtitle: "從簡諧近似 T₀ = 2π√(L/g) 出發，用第一類完全橢圓積分精算擺角拉大到 90° 時為何變慢 18.03%"
+summary: "在無空氣阻力、無質量剛性擺桿的理想單擺模型下，僅當最大擺角 θ₀ 很小時回復力矩正比於角度，週期才近似常數 T₀ = 2π√(L/g)。當擺幅增大，sin θ < θ 使回復力矩相對變弱、週期拉長：對 L = 1.000 m 單擺（T₀ = 2.0064 s），擺角 5° 僅偏離 +0.05%，30° 為 +1.74%，60° 達 +7.32%，90° 則慢了 +18.03%（2.3682 s）。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "單擺"
+  - "等時性"
+  - "橢圓積分"
+  - "非線性振盪"
+  - "小角度近似"
+difficultyLevel: "intermediate"
+interactiveComponent: "SimplePendulumSimulator"
+interactiveType: "simple_pendulum_nonlinearity"
+estimatedReadTimeMinutes: 9
+leadParagraph: "中學物理常強調單擺具有「等時性」：擺長固定時，週期只取決於擺長與重力加速度，和擺幅大小無關。然而這其實是小角度近似的結果——只要把擺球拉高到 60° 甚至 90° 釋放，你會發現它來回一次花的時間明顯變長，等時性悄悄失效了。"
+quoteLead: "小角度等時性來自 sin θ ≈ θ 的線性近似；一旦擺角拉大，sin θ 落後於 θ，回復力矩變軟，單擺週期必然拉長。"
+authors:
+  - name: "MIRARI 古典力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-nelson-1986"
+    citation: "Nelson, R. A., & Olsson, M. G. (1986). \"The pendulum—Rich physics from a simple system.\" American Journal of Physics, 54(2), 112–121."
+    doi: "10.1119/1.14703"
+    url: "https://doi.org/10.1119/1.14703"
+  - id: "ref-lima-2006"
+    citation: "Lima, F. M. S., & Arun, P. (2006). \"An accurate formula for the period of a simple pendulum oscillating beyond the small angle regime.\" American Journal of Physics, 74(10), 892–895."
+    doi: "10.1119/1.2215616"
+    url: "https://doi.org/10.1119/1.2215616"
+---
+
+## 1. 為什麼小角度近似會在大擺幅失效？
+
+理想單擺的運動方程為 $\ddot{\theta} + (g/L)\sin\theta = 0$。當最大擺角 $\theta_0$ 很小時，可用 $\sin\theta \approx \theta$ 將方程線性化，得到與擺幅無關的簡諧週期：
+
+$$
+T_0 = 2\pi\sqrt{\frac{L}{g}}
+$$
+
+但對任意有限擺角 $\theta_0 \in (0, \pi)$，因 $\sin\theta < \theta$，大角度時的回復力矩比線性胡克定律預測的更弱，因此精確週期必須以第一類完全橢圓積分 $K(\sin(\theta_0/2))$ 計算，其冪級數展開為：
+
+$$
+T(\theta_0) = T_0 \cdot \frac{2}{\pi} K\!\left(\sin\frac{\theta_0}{2}\right) = T_0 \left(1 + \frac{1}{16}\theta_0^2 + \frac{11}{3072}\theta_0^4 + \cdots\right)
+$$
+
+## 2. 一公尺單擺的定量對照：從 5° 到 90°
+
+取擺長 $L = 1.000\ \mathrm{m}$、標準重力加速度 $g = 9.80665\ \mathrm{m/s^2}$，小角度基準週期為 $T_0 = 2.0064\ \mathrm{s}$。以算術－幾何平均（AGM）精確計算橢圓積分可得：
+
+- **$\theta_0 = 5^\circ$**：$T/T_0 = 1.0005$（$+0.05\%$，$T = 2.0074\ \mathrm{s}$），小角度近似極為精準。
+- **$\theta_0 = 30^\circ$**：$T/T_0 = 1.0174$（$+1.74\%$，$T = 2.0413\ \mathrm{s}$）。
+- **$\theta_0 = 60^\circ$**：$T/T_0 = 1.0732$（$+7.32\%$，$T = 2.1532\ \mathrm{s}$）。
+- **$\theta_0 = 90^\circ$**：$T/T_0 = 1.1803$（$+18.03\%$，$T = 2.3682\ \mathrm{s}$）。
+
+這正是精密擺鐘必須將擺幅嚴格控制在數度以內（或由惠更斯設計擺線約束軌道）的原因。
+
+## 3. 互動實驗：調整擺長與最大擺角
+
+在下方模擬器中，你可以滑動最大擺角 $\theta_0$ 與擺長 $L$，即時比較精確橢圓積分週期 $T(\theta_0)$ 與小角度近似 $T_0$ 的偏差百分比。
+
+<InteractiveExperiment id="SimplePendulumSimulator" />
+
+## 4. 模型邊界：空氣阻力、浮力與物理擺
+
+本模型假設無質量剛性細桿、點質球與零阻尼。真實擺鐘還須考量擺球體積造成的空氣浮力與附加質量、轉軸摩擦、溫度熱脹冷縮對擺長 $L$ 的影響，以及剛體轉動慣量（物理擺修正）。

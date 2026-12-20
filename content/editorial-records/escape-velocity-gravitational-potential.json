@@ -1,0 +1,96 @@
+{
+  "articleId": "art-escape-velocity-gravity",
+  "slug": "escape-velocity-gravitational-potential",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-20T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-curtis-2020",
+        "citation": "Curtis, H. D. (2020). Orbital Mechanics for Engineering Students (4th ed.). Butterworth-Heinemann.",
+        "doi": "10.1016/C2016-0-02107-1",
+        "peerReviewStatus": "權威軌道力學教科書（Butterworth-Heinemann 第四版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Howard D. Curtis (Embry-Riddle Aeronautical University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 DOI 10.1016/C2016-0-02107-1：確認逃逸速度 v_e = √(2GM/r)、v_e/v_c = √2 及拋物線逃逸軌道。"
+        },
+        "verifiedClaims": [
+          "孤立無大氣球體模型下，地球 11.186 km/s、月球 2.376 km/s、火星 5.027 km/s、木星 60.202 km/s"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "能量守恆推導無動力拋體逃逸速度與圓軌道速度之 √2 關係"
+          ],
+          "empiricalFindings": [
+            "赤道向東發射可借助地球自轉約 0.465 km/s"
+          ],
+          "hypothesesAndModels": [
+            "孤立球對稱、無大氣阻力、無自轉之二體模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-carroll-2017",
+        "citation": "Carroll, B. W., & Ostlie, D. A. (2017). An Introduction to Modern Astrophysics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108380980",
+        "peerReviewStatus": "權威天體物理學教科書（Cambridge University Press 第二版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Bradley W. Carroll (Weber State University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press DOI 10.1017/9781108380980：確認重力位能與逃逸速度定義。"
+        },
+        "verifiedClaims": [
+          "逃逸速度與拋體自身質量無關，且不等於持續推力火箭的必要起飛瞬時速度"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "重力位能零點設於無窮遠處之總能量判據"
+          ],
+          "empiricalFindings": [
+            "行星表面重力與逃逸速度影響大氣氣體熱逃逸速率"
+          ],
+          "hypothesesAndModels": [
+            "忽略多體引力攝動與大氣阻力"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "v_e = \\sqrt{\\frac{2GM}{r}}, \\quad \\frac{v_e}{v_c} = \\sqrt{2}",
+        "unitConsistency": "√((m³/s²) / m) = m/s，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 v_e = √(2GM/r) 與 v_c = √(GM/r) 計算四大天體隨 r/R 變化曲線",
+      "numericalMethod": "精確解析計算，r=R 輸出地球 11.186、月球 2.376、火星 5.027、木星 60.202 km/s",
+      "modelAssumptionsAndLimits": "孤立無大氣、無自轉球體之無動力拋體模型"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "脫離地球與質量無關 -> 能量守恆推導與 √2 關係 -> 四大天體對照 -> 互動模擬器 -> 無動力拋體與持續推力火箭邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "逃逸速度（Escape Velocity）",
+        "intuitiveExplanation": "在沒有後續推力與空氣阻力的情況下，從某高度出發恰能飛抵無窮遠而不落回的最小初速"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "脫離地球引力為何需要約每秒 11.19 公里，且這個速度與太空船本身有多重無關？",
+    "interactiveRole": "EscapeVelocitySimulator 讓讀者切換地球、月球、火星與木星並調整出發半徑倍數 r/R"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分無動力瞬時拋體逃逸速度與持續推力火箭爬升速度，並使用動態縱軸容納木星 60.202 km/s"
+  ],
+  "unconfirmedLimits": [
+    "未納入大氣阻力、自轉助推與太陽系多體引力攝動"
+  ]
+}

@@ -1,0 +1,74 @@
+---
+id: "art-decibel-sound-intensity"
+slug: "decibel-scale-sound-intensity-logarithm"
+version: 1
+publishedDate: "2026-12-20"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "logarithmic_sensory_scale"
+format: "depth"
+formatBadgeText: "聲學與量測"
+title: "兩台 60 分貝冷氣同時開，總音量為何不是 120 分貝而是約 63 分貝？分貝對數刻度"
+subtitle: "從聲強級定義 L_I = 10 log₁₀(I/I₀) 解析非相干聲源疊加，並區分物理聲強與主觀響度"
+summary: "分貝是壓縮橫跨十二個數量級聲強的對數刻度：L_I = 10 log₁₀(I/I₀)，其中基準聲強 I₀ = 10⁻¹² W/m²。對 N 個彼此非相干且等聲強的獨立聲源，總聲強為 NI，聲強級僅增加 10 log₁₀(N) dB：兩台 60.0 dB 聲源合計約 63.01 dB（+3.01 dB），十台為 70.00 dB（+10.00 dB），一百台為 80.00 dB（+20.00 dB）。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "分貝"
+  - "聲強級"
+  - "對數刻度"
+  - "非相干疊加"
+  - "心理聲學"
+difficultyLevel: "intro"
+interactiveComponent: "DecibelScaleSimulator"
+interactiveType: "decibel_logarithmic_scale"
+estimatedReadTimeMinutes: 9
+leadParagraph: "如果兩台冷氣各自在同一測點、相同設定下單獨運轉時，噪音計都量到 60 分貝，且兩者聲音彼此非相干、背景噪音可忽略，那麼同時打開兩台時，總音量不會跳成 120 分貝，而是只上升到大約 63 分貝。噪音計量測的是聲壓級，本文以聲強級推導對數疊加規律——在獨立非相干聲源條件下，平均平方聲壓與聲強同樣可直接相加。"
+quoteLead: "在分貝刻度上，聲強每加倍只增加約 3.01 dB；聲強暴增十倍，讀數才增加 10 dB。"
+authors:
+  - name: "MIRARI 聲學與量測組"
+    role: "科學撰稿"
+references:
+  - id: "ref-rossing-2007"
+    citation: "Rossing, T. D. (Ed.). (2007). Springer Handbook of Acoustics. Springer."
+    doi: "10.1007/978-0-387-30425-0"
+    url: "https://doi.org/10.1007/978-0-387-30425-0"
+  - id: "ref-fastl-2007"
+    citation: "Fastl, H., & Zwicker, E. (2007). Psychoacoustics: Facts and Models (3rd ed.). Springer."
+    doi: "10.1007/978-3-540-68888-4"
+    url: "https://doi.org/10.1007/978-3-540-68888-4"
+---
+
+## 1. 為什麼要用對數定義分貝？
+
+如果兩台冷氣各自在同一測點、相同設定下單獨運轉時，噪音計都量到 $60\ \mathrm{dB}$，且兩者聲音彼此非相干、背景噪音可忽略，那麼同時打開兩台時，總音量只會上升到約 $63\ \mathrm{dB}$。實務上噪音計量測的是**聲壓級**，本文以**聲強級**推導對數疊加規律——在獨立非相干聲源條件下，平均平方聲壓與聲強同樣可直接相加。
+
+人類聽覺能偵測的聲強範圍極其寬廣，從約 $I_0 = 10^{-12}\ \mathrm{W/m^2}$ 的聽覺下限參考值，一路跨越到超過 $1\ \mathrm{W/m^2}$ 的痛覺門檻，足足橫跨十二個數量級。為了方便標示，聲學以基準聲強 $I_0$ 定義聲強級（Sound Intensity Level）：
+
+$$
+L_I = 10 \log_{10}\!\left(\frac{I}{I_0}\right)\ \mathrm{dB}
+$$
+
+當 $N$ 個彼此**非相干（incoherent，相位隨機無固定干涉）**且單一聲強皆為 $I_1$ 的獨立聲源同時發聲時，總聲強直接相加 $I_{\mathrm{tot}} = N I_1$，因此總聲強級增量為：
+
+$$
+\Delta L_I = 10 \log_{10}(N)\ \mathrm{dB}
+$$
+
+## 2. 等聲強獨立聲源的定量對照
+
+以單台 $L_1 = 60.0\ \mathrm{dB}$（對應聲強 $I_1 = 1.00 \times 10^{-6}\ \mathrm{W/m^2}$）的獨立非相干聲源為例：
+
+- **$N = 2$ 台**：總聲強加倍，$\Delta L_I = 10 \log_{10}(2) = +3.01\ \mathrm{dB}$，總計 $63.01\ \mathrm{dB}$。
+- **$N = 10$ 台**：總聲強增為十倍，$\Delta L_I = +10.00\ \mathrm{dB}$，總計 $70.00\ \mathrm{dB}$。
+- **$N = 100$ 台**：總聲強增為百倍，$\Delta L_I = +20.00\ \mathrm{dB}$，總計 $80.00\ \mathrm{dB}$。
+
+## 3. 互動實驗：調整單源分貝與獨立聲源數量
+
+在下方模擬器中，你可以滑動單一聲源聲強級 $L_1$ 與獨立聲源數量 $N$，即時觀察對數增量 $\Delta L_I$ 與總聲強（$\mathrm{W/m^2}$）的變化：固定單源聲強級 $L_1$ 時，總聲強對聲源數 $N$ 線性增加；固定 $N$ 時，總聲強才隨單源分貝 $L_1$ 呈指數成長。
+
+<InteractiveExperiment id="DecibelScaleSimulator" />
+
+## 4. 模型邊界：非相干疊加、相干干涉與主觀響度
+
+必須區分三件事：第一，上述 $+3.01\ \mathrm{dB}$ 適用於**非相干**獨立聲源；若是兩支同頻同相的**相干**喇叭在建設性干涉點，振幅加倍使聲強變四倍，增量可達 $+6.02\ \mathrm{dB}$。第二，分貝是物理聲強／聲壓級，而人耳主觀感受到的「響度（loudness）」隨頻率變化（等響度曲線），心理聲學經驗上約每增加 $10\ \mathrm{dB}$ 主觀響度大致感覺加倍，但這並非嚴格的物理定律。第三，實務環境噪音常使用 A 加權分貝（dBA）模擬人耳對不同頻率的靈敏度。

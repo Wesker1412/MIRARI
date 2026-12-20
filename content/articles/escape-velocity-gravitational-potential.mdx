@@ -1,0 +1,76 @@
+---
+id: "art-escape-velocity-gravity"
+slug: "escape-velocity-gravitational-potential"
+version: 1
+publishedDate: "2026-12-20"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "gravitational_potential_well"
+format: "depth"
+formatBadgeText: "天體力學"
+title: "脫離地球引力為何需要約每秒 11.19 公里，且與太空船多重無關？逃逸速度與重力位能"
+subtitle: "從能量守恆推導孤立球對稱天體的逃逸速度 v_e = √(2GM/r)，並對照地球、月球、火星與木星"
+summary: "在忽略大氣阻力、自轉與其他天體引力的孤立球對稱天體模型下，無動力拋體自半徑 r 出發恰能抵達無窮遠且末速為零時，所需初速為逃逸速度 v_e = √(2GM/r)，與拋體質量無關且恆為同半徑圓軌道速度的 √2 倍。地球表面理想值約 11.186 km/s，月球 2.376 km/s，火星 5.027 km/s，木星 60.202 km/s。"
+topicIds:
+  - "topic-astrophysics-cosmology"
+  - "topic-classical-mechanics"
+tags:
+  - "逃逸速度"
+  - "重力位能"
+  - "能量守恆"
+  - "天體力學"
+  - "圓軌道速度"
+difficultyLevel: "intro"
+interactiveComponent: "EscapeVelocitySimulator"
+interactiveType: "escape_velocity_gravity"
+estimatedReadTimeMinutes: 9
+leadParagraph: "把一顆石頭往上丟，它總會落回地面；丟得越快，飛得越高。如果忽略空氣阻力，究竟要丟得多快，它才會一去不回、永遠掙脫地球引力？令人驚訝的是，這個臨界速度只取決於行星的質量與半徑，不論你丟出的是一顆彈珠還是一艘百噸太空船，答案都是同一個數字。"
+quoteLead: "逃逸速度是把物體從重力位能井底一口氣推到無窮遠零能量面所需的無動力初速——因為動能與位能都正比於物體質量，質量 m 在方程兩邊完美消去。"
+authors:
+  - name: "MIRARI 天體力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-curtis-2020"
+    citation: "Curtis, H. D. (2020). Orbital Mechanics for Engineering Students (4th ed.). Butterworth-Heinemann."
+    doi: "10.1016/C2016-0-02107-1"
+    url: "https://doi.org/10.1016/C2016-0-02107-1"
+  - id: "ref-carroll-2017"
+    citation: "Carroll, B. W., & Ostlie, D. A. (2017). An Introduction to Modern Astrophysics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/9781108380980"
+    url: "https://doi.org/10.1017/9781108380980"
+---
+
+## 1. 從能量守恆推導逃逸速度
+
+考慮一顆質量為 $m$ 的無動力拋體，自質量為 $M$ 的孤立球對稱天體距中心 $r$ 處出發，忽略大氣阻力與天體自轉。若它恰能飛抵無窮遠（位能趨近零）且末速歸零（動能趨近零），則出發時的總力學能必為零：
+
+$$
+\frac{1}{2} m v_e^2 - \frac{G M m}{r} = 0 \implies v_e = \sqrt{\frac{2GM}{r}}
+$$
+
+因為兩項皆含拋體質量 $m$，消去後可知 $v_e$ 與拋體多重無關。若與同半徑圓軌道速度 $v_c = \sqrt{GM/r}$ 比較，兩者比值恆為：
+
+$$
+\frac{v_e}{v_c} = \sqrt{2} \approx 1.4142
+$$
+
+這意味著處於圓軌道的太空船，只要沿切線方向把速度再提高約 $41.4\%$，就能從封閉橢圓軌道跨入拋物線逃逸軌道。
+
+## 2. 太陽系四大天體的定量對照
+
+採用標準重力參數 $GM$ 與平均半徑 $R$ 代入無大氣、無自轉球體模型：
+
+- **地球（$R = 6,371.0\ \mathrm{km}$）**：逃逸速度 $v_e = 11.186\ \mathrm{km/s}$，地表理想圓軌道速度 $v_c = 7.910\ \mathrm{km/s}$。
+- **月球（$R = 1,737.4\ \mathrm{km}$）**：$v_e = 2.376\ \mathrm{km/s}$，$v_c = 1.680\ \mathrm{km/s}$。
+- **火星（$R = 3,389.5\ \mathrm{km}$）**：$v_e = 5.027\ \mathrm{km/s}$，$v_c = 3.555\ \mathrm{km/s}$。
+- **木星（平均半徑參考值 $R = 69,911\ \mathrm{km}$，此為球體模型平均半徑，非實際固體表面）**：$v_e = 60.202\ \mathrm{km/s}$，$v_c = 42.569\ \mathrm{km/s}$。
+
+## 3. 互動實驗：切換天體並調整出發高度
+
+在下方模擬器中，你可以切換地球、月球、火星與木星，並拉動出發距心半徑倍數 $r/R$，觀察逃逸速度 $v_e$ 與圓軌道速度 $v_c$ 如何與距心半徑平方根成反比（$v \propto 1/\sqrt{r}$）。
+
+<InteractiveExperiment id="EscapeVelocitySimulator" />
+
+## 4. 模型邊界：無動力拋體不等於持續推力火箭
+
+常見誤解是「火箭必須在地面瞬間加速到 $11.19\ \mathrm{km/s}$ 才能離開地球」。事實上，逃逸速度針對的是**無動力瞬時拋體**；具有持續推力的火箭原則上能以遠低於 $11.19\ \mathrm{km/s}$ 的速度緩慢爬升，只是在重力場中逗留越久、重力損耗越大。此外，真實太空任務還須計入大氣阻力、地球自轉助推（赤道向東發射可獲約 $0.465\ \mathrm{km/s}$）以及太陽與其他行星的多體引力。
