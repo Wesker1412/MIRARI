@@ -1,0 +1,33 @@
+{
+  "articleId": "art-wiens-displacement-law",
+  "slug": "wiens-displacement-law-stellar-color",
+  "title": "表面越炙熱的恆星為何反而偏藍白色，較冷的卻偏橘紅？維恩位移定律",
+  "knowledgePoints": [
+    {
+      "id": "kp-wien-1",
+      "label": "維恩位移定律與按波長分布峰值",
+      "suggestedQuestion": "溫度升高時黑體光譜峰值波長如何移動，為何沒有純綠色恆星？",
+      "keywords": [
+        "維恩位移定律",
+        "黑體輻射",
+        "普朗克分布",
+        "恆星顏色"
+      ],
+      "plainExplanation": "由 λ_max T = b ≈ 2.898 × 10⁻³ m·K，3,000 K 峰值在 965.9 nm（偏橘紅）、5,778 K 太陽在 501.5 nm（寬譜混合呈白光）、10,000 K 在 289.8 nm（偏藍白）。",
+      "anchorSentenceId": "sent-bc532831"
+    },
+    {
+      "id": "kp-wien-2",
+      "label": "波長與頻率峰值區別及大氣吸收線邊界",
+      "suggestedQuestion": "為什麼維恩位移定律的峰值波長不等於按頻率分布峰值對應的 c/ν_max？",
+      "keywords": [
+        "座標變換",
+        "夫朗和斐吸收線",
+        "非熱輻射",
+        "有效溫度"
+      ],
+      "plainExplanation": "因 dν = −(c/λ²)dλ 的分布密度變換，按頻率峰值對應波長長約 1.76 倍；真實恆星亦含大氣吸收線，非熱輻射則不適用此定律。",
+      "anchorSentenceId": "sent-3cbfca89"
+    }
+  ]
+}

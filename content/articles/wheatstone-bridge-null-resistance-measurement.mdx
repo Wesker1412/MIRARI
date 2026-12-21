@@ -1,0 +1,74 @@
+---
+id: "art-wheatstone-bridge-null"
+slug: "wheatstone-bridge-null-resistance-measurement"
+version: 1
+publishedDate: "2026-12-21"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "null_balance_metrology"
+format: "depth"
+formatBadgeText: "電路與精密量測"
+title: "量測微小的電阻變化，為何要用四顆電阻搭成電橋？惠斯通電橋與零位平衡"
+subtitle: "從分壓差公式推導平衡條件 R_x/R_3 = R_2/R_1，看懂微小應變量測與大偏移非線性"
+summary: "在理想直流電源與高輸入阻抗電壓表模型下，惠斯通電橋的橋間電位差為 V_g = V_s[R_x/(R_3+R_x) − R_2/(R_1+R_2)]。當 R_x/R_3 = R_2/R_1 時 V_g = 0，零位平衡不受電源電壓波動影響。在 V_s = 10.0 V、基準電阻 1,000 Ω 的對稱電橋中，R_x 增加 1.0%（1,010 Ω）得 V_g = +24.876 mV（線性近似 +25.000 mV）；增加 10.0%（1,100 Ω）則為 +238.095 mV。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "惠斯通電橋"
+  - "零位量測"
+  - "分壓電路"
+  - "應變規"
+  - "精密量測"
+difficultyLevel: "intro"
+interactiveComponent: "WheatstoneBridgeSimulator"
+interactiveType: "wheatstone_bridge_null"
+estimatedReadTimeMinutes: 9
+leadParagraph: "工程師在橋樑或機翼上貼附應變規時，金屬受力產生的電阻變化往往不到千分之一。如果直接用普通電表量測總電阻，微弱訊號很容易被讀數解析度與漂移淹沒；而 1843 年由查爾斯・惠斯通推廣的菱形電橋，透過「兩臂相減歸零」，把微小變化放大成清晰可讀的差分電壓。"
+quoteLead: "惠斯通電橋的核心不是直接讀出絕對電阻，而是用另一支已知分壓臂把龐大的基準電位抵消到零，讓微小的相對變化浮出水面。"
+authors:
+  - name: "MIRARI 電路與量測組"
+    role: "科學撰稿"
+references:
+  - id: "ref-wheatstone-1843"
+    citation: "Wheatstone, C. (1843). \"An account of several new instruments and processes for determining the constants of a voltaic circuit.\" Philosophical Transactions of the Royal Society of London, 133, 303–327."
+    doi: "10.1098/rstl.1843.0014"
+    url: "https://doi.org/10.1098/rstl.1843.0014"
+  - id: "ref-fraden-2016"
+    citation: "Fraden, J. (2016). Handbook of Modern Sensors: Physics, Designs, and Applications (5th ed.). Springer."
+    doi: "10.1007/978-3-319-19303-8"
+    url: "https://doi.org/10.1007/978-3-319-19303-8"
+---
+
+## 1. 橋間電位差與零位平衡條件
+
+將四顆電阻 $R_1, R_2, R_3, R_x$ 接成兩條並聯分壓臂並施加理想直流電源 $V_s$。若中點接上理想高輸入阻抗電壓表（忽略表頭分流電流），兩中點間的電位差為：
+
+$$
+V_g = V_s \left(\frac{R_x}{R_3 + R_x} - \frac{R_2}{R_1 + R_2}\right)
+$$
+
+當滿足平衡條件 $\frac{R_x}{R_3} = \frac{R_2}{R_1}$ 時，$V_g = 0$。這個「零位平衡」點完全不取決於電源電壓 $V_s$ 的精確數值——即使電池電壓略微漂移，平衡點依然維持為零。
+
+## 2. 對稱電橋的微小變化線性區與大偏移非線性
+
+在應變規量測中，常取對稱基準 $R_1 = R_2 = R_3 = R_0$，並令 $R_x = R_0 + \Delta R$。當 $|\Delta R| \ll R_0$ 時，上式可線性近似為：
+
+$$
+V_g \approx \frac{V_s}{4}\frac{\Delta R}{R_0}
+$$
+
+以 $V_s = 10.0\ \mathrm{V}$、$R_0 = 1,000\ \Omega$ 的理想對稱電橋為例：
+
+- **$R_x = 1,000\ \Omega$（$\Delta R = 0$）**：精確平衡，$V_g = 0.000\ \mathrm{mV}$。
+- **$R_x = 1,010\ \Omega$（$+1.0\%$）**：精確值 $V_g = +24.876\ \mathrm{mV}$，線性近似為 $+25.000\ \mathrm{mV}$，兩者極為接近。
+- **$R_x = 1,100\ \Omega$（$+10.0\%$）**：精確值 $V_g = +238.095\ \mathrm{mV}$，已明顯低於線性近似的 $+250.000\ \mathrm{mV}$，顯示大偏移時必須使用完整非線性公式。
+
+## 3. 互動實驗：調整待測電阻觀察精確輸出與線性近似
+
+在下方模擬器中，你可以滑動 $R_x$ 與電源電壓 $V_s$，即時比較精確橋間電壓 $V_g$ 與小訊號線性近似曲線的偏離程度。
+
+<InteractiveExperiment id="WheatstoneBridgeSimulator" />
+
+## 4. 模型邊界：表頭阻抗、導線電阻與自熱漂移
+
+上述公式假設量測儀表輸入阻抗趨近無窮大；若接上低內阻檢流計，則須透過戴維南等效電路計入分流負載效應。實務高精密量測還須處理長導線電阻、溫度變化造成的電阻漂移（常用全橋或半橋溫度補償），以及激勵電流過大引起的電阻自熱效應。

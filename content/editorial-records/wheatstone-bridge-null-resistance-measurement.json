@@ -1,0 +1,96 @@
+{
+  "articleId": "art-wheatstone-bridge-null",
+  "slug": "wheatstone-bridge-null-resistance-measurement",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-21T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-wheatstone-1843",
+        "citation": "Wheatstone, C. (1843). \"An account of several new instruments and processes for determining the constants of a voltaic circuit.\" Philosophical Transactions of the Royal Society of London, 133, 303–327.",
+        "doi": "10.1098/rstl.1843.0014",
+        "peerReviewStatus": "已完成同行評審 (Philosophical Transactions 1843 經典論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Charles Wheatstone",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Phil. Trans. R. Soc. Vol. 133, pp. 303–327 (1843), DOI: 10.1098/rstl.1843.0014：確認零位平衡電橋量測原理。"
+        },
+        "verifiedClaims": [
+          "平衡條件 R_x/R_3 = R_2/R_1 與電源電壓 V_s 無關"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "惠斯通電橋分壓差與零位平衡條件"
+          ],
+          "empiricalFindings": [
+            "零位平衡法可消除電源電壓漂移對量測平衡點的影響"
+          ],
+          "hypothesesAndModels": [
+            "理想直流電源與無窮大輸入阻抗電壓表模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-fraden-2016",
+        "citation": "Fraden, J. (2016). Handbook of Modern Sensors: Physics, Designs, and Applications (5th ed.). Springer.",
+        "doi": "10.1007/978-3-319-19303-8",
+        "peerReviewStatus": "權威感測器工程手冊（Springer 第五版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Jacob Fraden",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Springer DOI 10.1007/978-3-319-19303-8：確認應變規對稱電橋小訊號線性近似與大偏移非線性。"
+        },
+        "verifiedClaims": [
+          "V_s = 10 V, R₀ = 1,000 Ω 時，R_x = 1,010 Ω 得 +24.876 mV（線性 +25.000 mV）；1,100 Ω 得 +238.095 mV（線性 +250.000 mV）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "四分之一橋小訊號靈敏度 V_g ≈ (V_s/4)(ΔR/R₀)"
+          ],
+          "empiricalFindings": [
+            "實務常以半橋或全橋補償環境溫度漂移"
+          ],
+          "hypothesesAndModels": [
+            "忽略導線電阻與電阻自熱效應"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "V_g = V_s\\left(\\frac{R_x}{R_3+R_x} - \\frac{R_2}{R_1+R_2}\\right)",
+        "unitConsistency": "V × (無因次) = V（換算 mV），因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "計算對稱電橋精確 V_g 與小訊號線性近似 (V_s/4)(ΔR/R₀)",
+      "numericalMethod": "精確解析計算，10 V / 1,000 Ω 下 1,000/1,010/1,100 Ω 輸出 0.000/+24.876/+238.095 mV",
+      "modelAssumptionsAndLimits": "高輸入阻抗電壓表模型，未含低內阻檢流計分流與導線電阻"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "微小應變電阻量測難題 -> 兩臂相減歸零 -> +1% 與 +10% 精確與線性對照 -> 互動模擬器 -> 表頭負載與溫度補償邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "零位平衡（Null Balance）",
+        "intuitiveExplanation": "將兩支分壓臂調至完全等電位（輸出為零），使平衡判斷不受電源電壓微小起伏干擾"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "量測微小的電阻變化，為什麼要用四顆電阻搭成電橋？",
+    "interactiveRole": "WheatstoneBridgeSimulator 同步繪製精確橋間電壓與小訊號線性近似曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確呈現 +1% 與 +10% 時精確公式與線性近似的差值，避免將線性近似誤用於大偏移"
+  ],
+  "unconfirmedLimits": [
+    "未納入低阻抗檢流計戴維南負載、長導線電阻與自熱漂移"
+  ]
+}

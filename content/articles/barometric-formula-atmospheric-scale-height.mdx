@@ -1,0 +1,69 @@
+---
+id: "art-barometric-scale-height"
+slug: "barometric-formula-atmospheric-scale-height"
+version: 1
+publishedDate: "2026-12-21"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "hydrostatic_exponential_atmosphere"
+format: "depth"
+formatBadgeText: "大氣與統計物理"
+title: "海拔每升高約 5.8 公里，大氣壓力為何就少一半？等溫大氣氣壓高度公式與標尺高度"
+subtitle: "從靜力平衡與理想氣體狀態方程推導標尺高度 H = RT/(Mg)，並對照等溫模型與真實對流層差異"
+summary: "在靜力平衡、理想乾燥氣體且溫度 T 與重力加速度 g 皆取常數的等溫大氣模型下，氣壓隨海拔呈指數衰減 P(z) = P₀ exp(−z/H)，其中標尺高度 H = RT/(Mg)。取 T = 288.15 K（15°C）與海平面氣壓 101.325 kPa 時，H = 8.435 km、半壓高度 5.846 km；玉山（3.952 km）與聖母峰（8.849 km）之等溫模型估計分別為 63.42 kPa 與 35.49 kPa。"
+topicIds:
+  - "topic-thermodynamics-statmech"
+  - "topic-fluid-mechanics"
+tags:
+  - "氣壓高度公式"
+  - "標尺高度"
+  - "靜力平衡"
+  - "等溫大氣"
+  - "理想氣體"
+difficultyLevel: "intro"
+interactiveComponent: "BarometricFormulaSimulator"
+interactiveType: "barometric_scale_height"
+estimatedReadTimeMinutes: 9
+leadParagraph: "搭飛機爬升或登上海拔近四千公尺的高山時，耳朵會因氣壓驟降而感到脹痛。空氣之所以不是均勻鋪在地球表面，而是底層濃密、越往高處越稀薄，背後是重力往下拉與氣體熱運動往上撐的靜力平衡。"
+quoteLead: "在等溫理想大氣裡，海拔每上升一個標尺高度 H = RT/(Mg)，大氣壓力就乘上 1/e（約 36.8%）；每上升約 5.85 公里，氣壓恰好減半。"
+authors:
+  - name: "MIRARI 大氣與統計物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-berberan-1997"
+    citation: "Berberan-Santos, M. N., Bodunov, E. N., & Pogliani, L. (1997). \"On the barometric formula.\" American Journal of Physics, 65(5), 404–412."
+    doi: "10.1119/1.18555"
+    url: "https://doi.org/10.1119/1.18555"
+  - id: "ref-wallace-2006"
+    citation: "Wallace, J. M., & Hobbs, P. V. (2006). Atmospheric Science: An Introductory Survey (2nd ed.). Academic Press."
+    doi: "10.1016/C2009-0-00034-8"
+    url: "https://doi.org/10.1016/C2009-0-00034-8"
+---
+
+## 1. 靜力平衡與等溫標尺高度
+
+在靜止大氣中，任意薄層空氣上下兩面的壓力差必須恰好撐住該層空氣的重量，此即靜力平衡 $dP/dz = -\rho g$。若進一步假設空氣為均勻組成的乾燥理想氣體（$\rho = PM/(RT)$），且溫度 $T$ 與重力加速度 $g$ 不隨高度變化，代入積分便得到等溫氣壓高度公式：
+
+$$
+P(z) = P_0 \exp\!\left(-\frac{z}{H}\right), \qquad H = \frac{R T}{M g}
+$$
+
+其中 $R = 8.31446\ \mathrm{J/(mol\cdot K)}$ 為理想氣體常數，$M = 0.0289644\ \mathrm{kg/mol}$ 為乾燥空氣平均莫耳質量，$g = 9.80665\ \mathrm{m/s^2}$。標尺高度 $H$ 代表氣壓降至海平面 $1/e$（約 $36.79\%$）所需的垂直高度，而氣壓減半的高度為 $z_{1/2} = H \ln 2$。
+
+## 2. 15°C 等溫模型的定量對照
+
+取標準海平面參考條件 $T = 288.15\ \mathrm{K}$（$15.0^\circ\mathrm{C}$）、$P_0 = 101.325\ \mathrm{kPa}$：
+
+- **標尺高度與半壓高度**：$H = 8.435\ \mathrm{km}$，半壓高度 $z_{1/2} = 5.846\ \mathrm{km}$。
+- **玉山參考海拔（$z = 3.952\ \mathrm{km}$）**：等溫模型氣壓為 $63.42\ \mathrm{kPa}$（海平面的 $62.6\%$）。
+- **聖母峰參考海拔（$z = 8.849\ \mathrm{km}$）**：等溫模型氣壓為 $35.49\ \mathrm{kPa}$（海平面的 $35.0\%$）。
+
+## 3. 互動實驗：調整等溫溫度與海拔高度
+
+在下方模擬器中，你可以滑動大氣溫度 $T$ 與海拔高度 $z$，觀察標尺高度 $H$ 如何隨溫度線性伸展（暖空氣膨脹使高空壓降變緩），並即時對照各海拔的等溫模型氣壓。
+
+<InteractiveExperiment id="BarometricFormulaSimulator" />
+
+## 4. 模型邊界：等溫近似與真實對流層溫度遞減
+
+真實對流層並非等溫：在國際標準大氣（ISA）中，海平面至 $11\ \mathrm{km}$ 之間溫度平均每公里下降約 $6.5\ \mathrm{K}$。高空較冷的空氣密度較高，使氣壓隨高度下降得比 $288.15\ \mathrm{K}$ 等溫模型更快——例如聖母峰頂的 ISA 標準氣壓約為 $31.4\ \mathrm{kPa}$，明顯低於等溫模型估計的 $35.49\ \mathrm{kPa}$。此外，水氣含量、天氣系統高低壓與超高空重力減弱也會造成偏離。

@@ -914,6 +914,39 @@
     ]
   },
   {
+    "articleId": "art-barometric-scale-height",
+    "slug": "barometric-formula-atmospheric-scale-height",
+    "title": "海拔每升高約 5.8 公里，大氣壓力為何就少一半？等溫大氣氣壓高度公式與標尺高度",
+    "knowledgePoints": [
+      {
+        "id": "kp-barometric-1",
+        "label": "等溫氣壓高度公式與標尺高度 H",
+        "suggestedQuestion": "在等溫理想大氣模型下，氣壓為何隨海拔高度呈指數下降？",
+        "keywords": [
+          "氣壓高度公式",
+          "標尺高度",
+          "靜力平衡",
+          "等溫大氣"
+        ],
+        "plainExplanation": "由靜力平衡與理想氣體定律得 P(z) = P₀ exp(−z/H)，H = RT/(Mg)。288.15 K 下 H = 8.435 km、半壓高度 5.846 km；玉山與聖母峰等溫估計分別為 63.42 kPa 與 35.49 kPa。",
+        "anchorSentenceId": "sent-5c979666"
+      },
+      {
+        "id": "kp-barometric-2",
+        "label": "真實對流層溫度遞減與等溫模型差異",
+        "suggestedQuestion": "為什麼聖母峰實際標準大氣壓比 15°C 等溫模型的預測更低？",
+        "keywords": [
+          "對流層",
+          "溫度遞減率",
+          "標準大氣",
+          "聖母峰氣壓"
+        ],
+        "plainExplanation": "真實對流層溫度每公里約降 6.5 K，冷空氣密度較高使壓降更快，故聖母峰 ISA 標準氣壓約 31.4 kPa，低於等溫模型的 35.49 kPa。",
+        "anchorSentenceId": "sent-c980c118"
+      }
+    ]
+  },
+  {
     "articleId": "art-bb84-quantum-key-distribution",
     "slug": "bb84-quantum-key-distribution-no-cloning",
     "title": "竊聽為何會留下統計指紋？BB84 量子密鑰分發與不可複製定理",
@@ -8426,6 +8459,39 @@
     ]
   },
   {
+    "articleId": "art-wheatstone-bridge-null",
+    "slug": "wheatstone-bridge-null-resistance-measurement",
+    "title": "量測微小的電阻變化，為何要用四顆電阻搭成電橋？惠斯通電橋與零位平衡",
+    "knowledgePoints": [
+      {
+        "id": "kp-wheatstone-1",
+        "label": "惠斯通電橋零位平衡與小訊號靈敏度",
+        "suggestedQuestion": "為什麼惠斯通電橋的零位平衡條件不受電源電壓微小波動影響？",
+        "keywords": [
+          "惠斯通電橋",
+          "零位量測",
+          "分壓電路",
+          "應變規"
+        ],
+        "plainExplanation": "橋間電位差 V_g = V_s[R_x/(R_3+R_x) − R_2/(R_1+R_2)]，當 R_x/R_3 = R_2/R_1 時恆為零。10 V / 1,000 Ω 對稱電橋在 +1% 時得 +24.876 mV，+10% 時得 +238.095 mV。",
+        "anchorSentenceId": "sent-b937ab12"
+      },
+      {
+        "id": "kp-wheatstone-2",
+        "label": "大偏移非線性與表頭負載邊界",
+        "suggestedQuestion": "什麼情況下不能直接套用惠斯通電橋的小訊號線性近似公式？",
+        "keywords": [
+          "非線性偏離",
+          "戴維南等效",
+          "溫度補償",
+          "自熱效應"
+        ],
+        "plainExplanation": "當 ΔR/R₀ 達 10% 以上時精確值與線性近似顯著偏離；實務亦須考量低內阻檢流計分流、導線電阻與溫度漂移補償。",
+        "anchorSentenceId": "sent-837cd9a7"
+      }
+    ]
+  },
+  {
     "articleId": "art-exoplanet-transit",
     "slug": "when-starlight-dims",
     "title": "當星光暗了一點",
@@ -8475,6 +8541,39 @@
         ],
         "plainExplanation": "當行星掠過恆星時，邊緣稀薄的大氣層會過濾背後的星光。大氣中的特定分子（如水蒸氣、二氧化碳）會強烈吸收特定紅外波長，使行星在該波長下顯得稍微「大了一圈」。測量不同顏色星光的變暗深度微差，便能精準解析出外星大氣的化學成分。",
         "anchorSentenceId": "sent-f5768fa2"
+      }
+    ]
+  },
+  {
+    "articleId": "art-wiens-displacement-law",
+    "slug": "wiens-displacement-law-stellar-color",
+    "title": "表面越炙熱的恆星為何反而偏藍白色，較冷的卻偏橘紅？維恩位移定律",
+    "knowledgePoints": [
+      {
+        "id": "kp-wien-1",
+        "label": "維恩位移定律與按波長分布峰值",
+        "suggestedQuestion": "溫度升高時黑體光譜峰值波長如何移動，為何沒有純綠色恆星？",
+        "keywords": [
+          "維恩位移定律",
+          "黑體輻射",
+          "普朗克分布",
+          "恆星顏色"
+        ],
+        "plainExplanation": "由 λ_max T = b ≈ 2.898 × 10⁻³ m·K，3,000 K 峰值在 965.9 nm（偏橘紅）、5,778 K 太陽在 501.5 nm（寬譜混合呈白光）、10,000 K 在 289.8 nm（偏藍白）。",
+        "anchorSentenceId": "sent-bc532831"
+      },
+      {
+        "id": "kp-wien-2",
+        "label": "波長與頻率峰值區別及大氣吸收線邊界",
+        "suggestedQuestion": "為什麼維恩位移定律的峰值波長不等於按頻率分布峰值對應的 c/ν_max？",
+        "keywords": [
+          "座標變換",
+          "夫朗和斐吸收線",
+          "非熱輻射",
+          "有效溫度"
+        ],
+        "plainExplanation": "因 dν = −(c/λ²)dλ 的分布密度變換，按頻率峰值對應波長長約 1.76 倍；真實恆星亦含大氣吸收線，非熱輻射則不適用此定律。",
+        "anchorSentenceId": "sent-3cbfca89"
       }
     ]
   },

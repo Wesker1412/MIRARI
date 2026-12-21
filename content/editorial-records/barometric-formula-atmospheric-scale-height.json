@@ -1,0 +1,96 @@
+{
+  "articleId": "art-barometric-scale-height",
+  "slug": "barometric-formula-atmospheric-scale-height",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-21T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-berberan-1997",
+        "citation": "Berberan-Santos, M. N., Bodunov, E. N., & Pogliani, L. (1997). \"On the barometric formula.\" American Journal of Physics, 65(5), 404–412.",
+        "doi": "10.1119/1.18555",
+        "peerReviewStatus": "已完成同行評審 (American Journal of Physics)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Mário N. Berberan-Santos",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Am. J. Phys. Vol. 65, No. 5, pp. 404–412 (1997), DOI: 10.1119/1.18555：確認靜力平衡推導等溫氣壓高度公式與非等溫大氣修正。"
+        },
+        "verifiedClaims": [
+          "T = 288.15 K 等溫乾燥理想氣體模型下，H = 8.435 km、半壓高度 5.846 km；玉山 63.42 kPa、聖母峰 35.49 kPa"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "靜力平衡 dP/dz = −ρg 與等溫標尺高度 H = RT/(Mg)"
+          ],
+          "empiricalFindings": [
+            "對流層實際溫度隨高度遞減（ISA 約 6.5 K/km），聖母峰標準氣壓約 31.4 kPa"
+          ],
+          "hypothesesAndModels": [
+            "乾燥理想氣體、恆溫與恆定重力加速度之等溫大氣模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-wallace-2006",
+        "citation": "Wallace, J. M., & Hobbs, P. V. (2006). Atmospheric Science: An Introductory Survey (2nd ed.). Academic Press.",
+        "doi": "10.1016/C2009-0-00034-8",
+        "peerReviewStatus": "權威大氣科學教科書（Academic Press 第二版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "John M. Wallace (University of Washington)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Academic Press DOI 10.1016/C2009-0-00034-8：確認標準大氣垂直壓降與溫度遞減率。"
+        },
+        "verifiedClaims": [
+          "暖空氣標尺高度較大，冷空氣密度較高使氣壓隨海拔下降更快"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "標尺高度正比於絕對溫度 T"
+          ],
+          "empiricalFindings": [
+            "真實對流層受水氣與天氣系統高低壓調變"
+          ],
+          "hypothesesAndModels": [
+            "模擬器呈現等溫大氣指數壓降模型"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "P(z) = P_0 \\exp(-z/H), \\quad H = \\frac{RT}{Mg}",
+        "unitConsistency": "(J/(mol·K))(K) / ((kg/mol)(m/s²)) = m，z/H 無因次，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 H = RT/(Mg) 與 P(z) = P₀ exp(−z/H) 計算等溫模型氣壓",
+      "numericalMethod": "精確解析計算，288.15 K 下輸出 H=8.435 km、半壓 5.846 km、玉山 63.42 kPa、聖母峰 35.49 kPa",
+      "modelAssumptionsAndLimits": "乾燥等溫理想大氣模型，未納入對流層溫度遞減率與水氣"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "高海拔氣壓驟降 -> 靜力平衡與標尺高度 -> 玉山與聖母峰等溫對照 -> 互動模擬器 -> 真實對流層溫度遞減邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "標尺高度（Scale Height, H）",
+        "intuitiveExplanation": "等溫大氣中氣壓降至海平面 1/e（約 36.8%）所需的垂直高度"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "海拔每升高約 5.8 公里，大氣壓力為何就少一半？",
+    "interactiveRole": "BarometricFormulaSimulator 繪製 0–15 km 等溫氣壓曲線並顯示標尺高度與半壓高度"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分 288.15 K 等溫模型估計（聖母峰 35.49 kPa）與 ISA 對流層遞減模型（約 31.4 kPa）"
+  ],
+  "unconfirmedLimits": [
+    "未納入對流層 6.5 K/km 溫度遞減、水氣壓與高空重力變化"
+  ]
+}

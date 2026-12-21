@@ -1,0 +1,33 @@
+{
+  "articleId": "art-barometric-scale-height",
+  "slug": "barometric-formula-atmospheric-scale-height",
+  "title": "海拔每升高約 5.8 公里，大氣壓力為何就少一半？等溫大氣氣壓高度公式與標尺高度",
+  "knowledgePoints": [
+    {
+      "id": "kp-barometric-1",
+      "label": "等溫氣壓高度公式與標尺高度 H",
+      "suggestedQuestion": "在等溫理想大氣模型下，氣壓為何隨海拔高度呈指數下降？",
+      "keywords": [
+        "氣壓高度公式",
+        "標尺高度",
+        "靜力平衡",
+        "等溫大氣"
+      ],
+      "plainExplanation": "由靜力平衡與理想氣體定律得 P(z) = P₀ exp(−z/H)，H = RT/(Mg)。288.15 K 下 H = 8.435 km、半壓高度 5.846 km；玉山與聖母峰等溫估計分別為 63.42 kPa 與 35.49 kPa。",
+      "anchorSentenceId": "sent-5c979666"
+    },
+    {
+      "id": "kp-barometric-2",
+      "label": "真實對流層溫度遞減與等溫模型差異",
+      "suggestedQuestion": "為什麼聖母峰實際標準大氣壓比 15°C 等溫模型的預測更低？",
+      "keywords": [
+        "對流層",
+        "溫度遞減率",
+        "標準大氣",
+        "聖母峰氣壓"
+      ],
+      "plainExplanation": "真實對流層溫度每公里約降 6.5 K，冷空氣密度較高使壓降更快，故聖母峰 ISA 標準氣壓約 31.4 kPa，低於等溫模型的 35.49 kPa。",
+      "anchorSentenceId": "sent-c980c118"
+    }
+  ]
+}

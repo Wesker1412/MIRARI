@@ -1,0 +1,69 @@
+---
+id: "art-wiens-displacement-law"
+slug: "wiens-displacement-law-stellar-color"
+version: 1
+publishedDate: "2026-12-21"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "blackbody_spectral_peak"
+format: "depth"
+formatBadgeText: "熱輻射與天體物理"
+title: "表面越炙熱的恆星為何反而偏藍白色，較冷的卻偏橘紅？維恩位移定律"
+subtitle: "從普朗克黑體波長分布推導 λ_max T = b，看懂太陽為何峰值在綠光卻看起來是白色"
+summary: "對理想黑體而言，單位波長間隔內的光譜輻射度峰值波長 λ_max 與絕對溫度 T 成反比：λ_max T = b ≈ 2.897772 × 10⁻³ m·K。3,000 K 紅矮星峰值位於 965.9 nm（近紅外，可見光以紅端最強）；5,778 K 太陽峰值位於 501.5 nm（青綠波段，因同時涵蓋全可見光故呈白光）；10,000 K 高溫星峰值移至 289.8 nm（紫外，可見光以藍紫端最強）。"
+topicIds:
+  - "topic-thermodynamics-statmech"
+  - "topic-astrophysics-cosmology"
+tags:
+  - "維恩位移定律"
+  - "黑體輻射"
+  - "普朗克分布"
+  - "恆星顏色"
+  - "有效溫度"
+difficultyLevel: "intro"
+interactiveComponent: "WienDisplacementSimulator"
+interactiveType: "wiens_displacement_law"
+estimatedReadTimeMinutes: 9
+leadParagraph: "日常直覺常把紅色聯想成「熱」、藍色聯想成「冷」，但夜空中的恆星與爐火裡的鐵塊恰好相反：較冷的參宿四閃著橘紅光芒，而表面高達上萬度的織女星卻透出耀眼的藍白色。這背後的物理規律，是德國物理學家維恩發現的黑體峰值位移定律。"
+quoteLead: "溫度越高，黑體輻射的能量重心越往短波長移動——從不可見的紅外線、紅光、白光一路推進到藍白與紫外線。"
+authors:
+  - name: "MIRARI 熱輻射與天文物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-marr-2012"
+    citation: "Marr, J. M., & Wilkin, F. P. (2012). \"A better presentation of Planck's radiation law.\" American Journal of Physics, 80(5), 399–405."
+    doi: "10.1119/1.3696974"
+    url: "https://doi.org/10.1119/1.3696974"
+  - id: "ref-codata-2018"
+    citation: "Tiesinga, E., Mohr, P. J., Newell, D. B., & Taylor, B. N. (2021). \"CODATA Recommended Values of the Fundamental Physical Constants: 2018.\" Reviews of Modern Physics, 93(2), 025010."
+    doi: "10.1103/RevModPhys.93.025010"
+    url: "https://doi.org/10.1103/RevModPhys.93.025010"
+---
+
+## 1. 維恩位移定律與按波長分布的峰值
+
+對普朗克黑體輻射的單位波長光譜輻射度 $B_\lambda(T)$ 對波長微分並令其為零，可得峰值波長 $\lambda_{\max}$ 與絕對溫度 $T$ 的反比關係，即維恩位移定律（Wien's displacement law）：
+
+$$
+\lambda_{\max} T = b \approx 2.897772 \times 10^{-3}\ \mathrm{m\cdot K}
+$$
+
+必須留意：此處的 $\lambda_{\max}$ 是**按單位波長間隔（$B_\lambda$）**定義的峰值；若改為按單位頻率間隔（$B_\nu$）求峰值，因 $d\nu = -(c/\lambda^2)\,d\lambda$ 的座標變換因子，峰值頻率對應的波長 $c/\nu_{\max}$ 會長約 $1.76$ 倍，兩者不可混為一談。
+
+## 2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？
+
+以 $b = 2,897,771.955\ \mathrm{nm\cdot K}$ 代入理想黑體模型：
+
+- **$T = 3,000\ \mathrm{K}$（低溫紅矮星／白熾燈絲參考）**：$\lambda_{\max} = 965.9\ \mathrm{nm}$（近紅外區）。雖然峰值不在可見光內，但在 $380\text{–}750\ \mathrm{nm}$ 可見光波段中以紅端強度最高，故呈現橘紅色。
+- **$T = 5,778\ \mathrm{K}$（太陽有效溫度）**：$\lambda_{\max} = 501.5\ \mathrm{nm}$（青綠光波段）。然而黑體光譜極寬，紅、綠、藍波段同時都有強烈輸出，混合後在人眼視覺中呈現接近純白（大氣瑞利散射才使低仰角夕陽偏黃紅），因此宇宙中不會出現看起來純綠色的黑體恆星。
+- **$T = 10,000\ \mathrm{K}$（織女星級高溫恆星）**：$\lambda_{\max} = 289.8\ \mathrm{nm}$（紫外線區）。可見光波段中以藍紫端最強，故呈現藍白色。
+
+## 3. 互動實驗：調整黑體溫度觀察峰值位移
+
+在下方模擬器中，你可以切換 $3,000\ \mathrm{K}$、$5,778\ \mathrm{K}$ 與 $10,000\ \mathrm{K}$，或滑動溫度 $T$，即時觀察正規化普朗克光譜 $B_\lambda$ 與峰值波長 $\lambda_{\max}$ 相對可見光區（$380\text{–}750\ \mathrm{nm}$）的移動。
+
+<InteractiveExperiment id="WienDisplacementSimulator" />
+
+## 4. 模型邊界：真實恆星大氣吸收線與非黑體發射
+
+真實恆星並非完美黑體：恆星大氣層中的氫、氦與金屬元素會產生夫朗和斐吸收線與連續譜邊緣（例如巴耳末跳躍），使實測光譜略微偏離理想普朗克曲線。此外，霓虹燈、雷射與星雲發射線屬於非熱輻射或線譜發射，不能直接套用維恩位移定律反推溫度。
