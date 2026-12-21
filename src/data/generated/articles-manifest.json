@@ -658,7 +658,7 @@
       }
     ],
     "totalWordCount": 4967,
-    "lastIndexedAt": "2026-12-20T02:15:02.711Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.169Z"
   },
   {
     "id": "art-acoustic-doppler-shift",
@@ -997,7 +997,7 @@
       }
     ],
     "totalWordCount": 2168,
-    "lastIndexedAt": "2026-12-20T02:15:02.714Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.174Z"
   },
   {
     "id": "art-acoustic-pipe-resonance",
@@ -1243,7 +1243,7 @@
       }
     ],
     "totalWordCount": 1190,
-    "lastIndexedAt": "2026-12-20T02:15:02.715Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.175Z"
   },
   {
     "id": "art-neuron-action-potential",
@@ -1685,7 +1685,7 @@
       }
     ],
     "totalWordCount": 1930,
-    "lastIndexedAt": "2026-12-20T02:15:02.718Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.178Z"
   },
   {
     "id": "art-active-matter-vicsek",
@@ -2561,7 +2561,7 @@
       }
     ],
     "totalWordCount": 6268,
-    "lastIndexedAt": "2026-12-20T02:15:02.720Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.179Z"
   },
   {
     "id": "art-altermagnetism-spin-splitting",
@@ -3315,7 +3315,7 @@
       }
     ],
     "totalWordCount": 5790,
-    "lastIndexedAt": "2026-12-20T02:15:02.723Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.185Z"
   },
   {
     "id": "art-ambient-nickelate-superconductivity",
@@ -3978,7 +3978,7 @@
       }
     ],
     "totalWordCount": 5606,
-    "lastIndexedAt": "2026-12-20T02:15:02.726Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.188Z"
   },
   {
     "id": "art-amoc-tipping-fovs",
@@ -4721,7 +4721,7 @@
       }
     ],
     "totalWordCount": 4961,
-    "lastIndexedAt": "2026-12-20T02:15:02.727Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.190Z"
   },
   {
     "id": "art-amygdala-memory-encoding",
@@ -5257,7 +5257,7 @@
       }
     ],
     "totalWordCount": 2692,
-    "lastIndexedAt": "2026-12-20T02:15:02.729Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.193Z"
   },
   {
     "id": "art-anderson-localization",
@@ -5913,7 +5913,7 @@
       }
     ],
     "totalWordCount": 4276,
-    "lastIndexedAt": "2026-12-20T02:15:02.730Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.195Z"
   },
   {
     "id": "art-archimedes-iceberg-buoyancy",
@@ -6181,7 +6181,7 @@
       }
     ],
     "totalWordCount": 1247,
-    "lastIndexedAt": "2026-12-20T02:15:02.731Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.196Z"
   },
   {
     "id": "art-arrhenius-activation-energy",
@@ -6475,7 +6475,7 @@
       }
     ],
     "totalWordCount": 2506,
-    "lastIndexedAt": "2026-12-20T02:15:02.733Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.197Z"
   },
   {
     "id": "art-atp-synthase-rotary",
@@ -7157,7 +7157,7 @@
       }
     ],
     "totalWordCount": 3670,
-    "lastIndexedAt": "2026-12-20T02:15:02.734Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.199Z"
   },
   {
     "id": "art-attosecond-hhg",
@@ -7781,7 +7781,7 @@
       }
     ],
     "totalWordCount": 4727,
-    "lastIndexedAt": "2026-12-20T02:15:02.736Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.203Z"
   },
   {
     "id": "art-bacterial-chemotaxis",
@@ -8819,7 +8819,261 @@
       }
     ],
     "totalWordCount": 7882,
-    "lastIndexedAt": "2026-12-20T02:15:02.738Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.205Z"
+  },
+  {
+    "id": "art-barometric-scale-height",
+    "slug": "barometric-formula-atmospheric-scale-height",
+    "version": 1,
+    "publishedDate": "2026-12-21",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "hydrostatic_exponential_atmosphere",
+    "format": "depth",
+    "formatBadgeText": "大氣與統計物理",
+    "title": "海拔每升高約 5.8 公里，大氣壓力為何就少一半？等溫大氣氣壓高度公式與標尺高度",
+    "subtitle": "從靜力平衡與理想氣體狀態方程推導標尺高度 H = RT/(Mg)，並對照等溫模型與真實對流層差異",
+    "summary": "在靜力平衡、理想乾燥氣體且溫度 T 與重力加速度 g 皆取常數的等溫大氣模型下，氣壓隨海拔呈指數衰減 P(z) = P₀ exp(−z/H)，其中標尺高度 H = RT/(Mg)。取 T = 288.15 K（15°C）與海平面氣壓 101.325 kPa 時，H = 8.435 km、半壓高度 5.846 km；玉山（3.952 km）與聖母峰（8.849 km）之等溫模型估計分別為 63.42 kPa 與 35.49 kPa。",
+    "topicIds": [
+      "topic-thermodynamics-statmech",
+      "topic-fluid-mechanics"
+    ],
+    "tags": [
+      "氣壓高度公式",
+      "標尺高度",
+      "靜力平衡",
+      "等溫大氣",
+      "理想氣體"
+    ],
+    "difficultyLevel": "intro",
+    "interactiveComponent": "BarometricFormulaSimulator",
+    "interactiveType": "barometric_scale_height",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "搭飛機爬升或登上海拔近四千公尺的高山時，耳朵會因氣壓驟降而感到脹痛。空氣之所以不是均勻鋪在地球表面，而是底層濃密、越往高處越稀薄，背後是重力往下拉與氣體熱運動往上撐的靜力平衡。",
+    "quoteLead": "在等溫理想大氣裡，海拔每上升一個標尺高度 H = RT/(Mg)，大氣壓力就乘上 1/e（約 36.8%）；每上升約 5.85 公里，氣壓恰好減半。",
+    "authors": [
+      {
+        "name": "MIRARI 大氣與統計物理組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-berberan-1997",
+        "citation": "Berberan-Santos, M. N., Bodunov, E. N., & Pogliani, L. (1997). \"On the barometric formula.\" American Journal of Physics, 65(5), 404–412.",
+        "doi": "10.1119/1.18555",
+        "url": "https://doi.org/10.1119/1.18555"
+      },
+      {
+        "id": "ref-wallace-2006",
+        "citation": "Wallace, J. M., & Hobbs, P. V. (2006). Atmospheric Science: An Introductory Survey (2nd ed.). Academic Press.",
+        "doi": "10.1016/C2009-0-00034-8",
+        "url": "https://doi.org/10.1016/C2009-0-00034-8"
+      }
+    ],
+    "contentHash": "c3fa39939eb7abdd4043110f68b178254be2564acb3f9e6b4a2cf98d7d377107",
+    "sections": [
+      {
+        "id": "sec-1-c57079",
+        "title": "1. 靜力平衡與等溫標尺高度",
+        "level": 2,
+        "paragraphs": [
+          "在靜止大氣中，任意薄層空氣上下兩面的壓力差必須恰好撐住該層空氣的重量，此即靜力平衡 $dP/dz = -\\rho g$。若進一步假設空氣為均勻組成的乾燥理想氣體（$\\rho = PM/(RT)$），且溫度 $T$ 與重力加速度 $g$ 不隨高度變化，代入積分便得到等溫氣壓高度公式：",
+          "$$\nP(z) = P_0 \\exp\\!\\left(-\\frac{z}{H}\\right), \\qquad H = \\frac{R T}{M g}\n$$",
+          "其中 $R = 8.31446\\ \\mathrm{J/(mol\\cdot K)}$ 為理想氣體常數，$M = 0.0289644\\ \\mathrm{kg/mol}$ 為乾燥空氣平均莫耳質量，$g = 9.80665\\ \\mathrm{m/s^2}$。標尺高度 $H$ 代表氣壓降至海平面 $1/e$（約 $36.79\\%$）所需的垂直高度，而氣壓減半的高度為 $z_{1/2} = H \\ln 2$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-5c979666",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-1-c57079",
+            "sectionTitle": "1. 靜力平衡與等溫標尺高度",
+            "paragraphIndex": 0,
+            "exactQuote": "在靜止大氣中，任意薄層空氣上下兩面的壓力差必須恰好撐住該層空氣的重量，此即靜力平衡 $dP/dz = -\\rho g$。",
+            "charStart": 0,
+            "charEnd": 60,
+            "contentHash": "5c9796665766eefb3924c67ba49bb361c7c7fcdd5b4187216cb6628489add109",
+            "contextNote": "1. 靜力平衡與等溫標尺高度 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-747a3c3f",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-1-c57079",
+            "sectionTitle": "1. 靜力平衡與等溫標尺高度",
+            "paragraphIndex": 0,
+            "exactQuote": "若進一步假設空氣為均勻組成的乾燥理想氣體（$\\rho = PM/(RT)$），且溫度 $T$ 與重力加速度 $g$ 不隨高度變化，代入積分便得到等溫氣壓高度公式：",
+            "charStart": 61,
+            "charEnd": 142,
+            "contentHash": "747a3c3f405e191ac1dce7519ddb01fc7b05dc5a88f292235f53d89364aa776b",
+            "contextNote": "1. 靜力平衡與等溫標尺高度 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-9d888bbb",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-1-c57079",
+            "sectionTitle": "1. 靜力平衡與等溫標尺高度",
+            "paragraphIndex": 2,
+            "exactQuote": "其中 $R = 8.31446\\ \\mathrm{J/(mol\\cdot K)}$ 為理想氣體常數，$M = 0.0289644\\ \\mathrm{kg/mol}$ 為乾燥空氣平均莫耳質量，$g = 9.80665\\ \\mathrm{m/s^2}$。",
+            "charStart": 286,
+            "charEnd": 411,
+            "contentHash": "9d888bbb5da72b8809486ad13b369fd4624706a8488a4ad6732d0ff8195fb9b6",
+            "contextNote": "1. 靜力平衡與等溫標尺高度 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-f9fc5418",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-1-c57079",
+            "sectionTitle": "1. 靜力平衡與等溫標尺高度",
+            "paragraphIndex": 2,
+            "exactQuote": "標尺高度 $H$ 代表氣壓降至海平面 $1/e$（約 $36.79\\%$）所需的垂直高度，而氣壓減半的高度為 $z_{1/2} = H \\ln 2$。",
+            "charStart": 412,
+            "charEnd": 487,
+            "contentHash": "f9fc5418353232d0787775b9148f92caf14b265849518d4faf537dab6694aab3",
+            "contextNote": "1. 靜力平衡與等溫標尺高度 · 第 3 段"
+          }
+        ],
+        "formulas": [
+          "$$\nP(z) = P_0 \\exp\\!\\left(-\\frac{z}{H}\\right), \\qquad H = \\frac{R T}{M g}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-142c2c",
+        "title": "2. 15°C 等溫模型的定量對照",
+        "level": 2,
+        "paragraphs": [
+          "取標準海平面參考條件 $T = 288.15\\ \\mathrm{K}$（$15.0^\\circ\\mathrm{C}$）、$P_0 = 101.325\\ \\mathrm{kPa}$：",
+          "- **標尺高度與半壓高度**：$H = 8.435\\ \\mathrm{km}$，半壓高度 $z_{1/2} = 5.846\\ \\mathrm{km}$。\n- **玉山參考海拔（$z = 3.952\\ \\mathrm{km}$）**：等溫模型氣壓為 $63.42\\ \\mathrm{kPa}$（海平面的 $62.6\\%$）。\n- **聖母峰參考海拔（$z = 8.849\\ \\mathrm{km}$）**：等溫模型氣壓為 $35.49\\ \\mathrm{kPa}$（海平面的 $35.0\\%$）。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-01aeb2fb",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-2-142c2c",
+            "sectionTitle": "2. 15°C 等溫模型的定量對照",
+            "paragraphIndex": 0,
+            "exactQuote": "取標準海平面參考條件 $T = 288.15\\ \\mathrm{K}$（$15.0^\\circ\\mathrm{C}$）、$P_0 = 101.325\\ \\mathrm{kPa}$：",
+            "charStart": 690,
+            "charEnd": 780,
+            "contentHash": "01aeb2fb0152da4169ac273d8e351b891800217dfd2dcd23049f21a5e94522bd",
+            "contextNote": "2. 15°C 等溫模型的定量對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-c980c118",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-2-142c2c",
+            "sectionTitle": "2. 15°C 等溫模型的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **標尺高度與半壓高度**：$H = 8.435\\ \\mathrm{km}$，半壓高度 $z_{1/2} = 5.846\\ \\mathrm{km}$。",
+            "charStart": 873,
+            "charEnd": 950,
+            "contentHash": "c980c118bbdbb60b3f502a3b660d8fe6ca3e9545464161ba2bf05eaf59a9748b",
+            "contextNote": "2. 15°C 等溫模型的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-cffd7944",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-2-142c2c",
+            "sectionTitle": "2. 15°C 等溫模型的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **玉山參考海拔（$z = 3.952\\ \\mathrm{km}$）**：等溫模型氣壓為 $63.42\\ \\mathrm{kPa}$（海平面的 $62.6\\%$）。",
+            "charStart": 951,
+            "charEnd": 1035,
+            "contentHash": "cffd794408a7fdf31e787385118917b7348ef5843f524da799f8370e44ea3af6",
+            "contextNote": "2. 15°C 等溫模型的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-5c0327b5",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-2-142c2c",
+            "sectionTitle": "2. 15°C 等溫模型的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **聖母峰參考海拔（$z = 8.849\\ \\mathrm{km}$）**：等溫模型氣壓為 $35.49\\ \\mathrm{kPa}$（海平面的 $35.0\\%$）。",
+            "charStart": 1036,
+            "charEnd": 1121,
+            "contentHash": "5c0327b5c86069aa4e6fdc22845c828930563c444256f598a4d99baade318127",
+            "contextNote": "2. 15°C 等溫模型的定量對照 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-ed9348",
+        "title": "3. 互動實驗：調整等溫溫度與海拔高度",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以滑動大氣溫度 $T$ 與海拔高度 $z$，觀察標尺高度 $H$ 如何隨溫度線性伸展（暖空氣膨脹使高空壓降變緩），並即時對照各海拔的等溫模型氣壓。",
+          "<InteractiveExperiment id=\"BarometricFormulaSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-dbf9af52",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-3-ed9348",
+            "sectionTitle": "3. 互動實驗：調整等溫溫度與海拔高度",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以滑動大氣溫度 $T$ 與海拔高度 $z$，觀察標尺高度 $H$ 如何隨溫度線性伸展（暖空氣膨脹使高空壓降變緩），並即時對照各海拔的等溫模型氣壓。",
+            "charStart": 1372,
+            "charEnd": 1455,
+            "contentHash": "dbf9af52c1bd733d3b24b3c1dc6c94a39525cabe4258512fab533b562cd443a2",
+            "contextNote": "3. 互動實驗：調整等溫溫度與海拔高度 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "BarometricFormulaSimulator"
+      },
+      {
+        "id": "sec-4-fd4367",
+        "title": "4. 模型邊界：等溫近似與真實對流層溫度遞減",
+        "level": 2,
+        "paragraphs": [
+          "真實對流層並非等溫：在國際標準大氣（ISA）中，海平面至 $11\\ \\mathrm{km}$ 之間溫度平均每公里下降約 $6.5\\ \\mathrm{K}$。高空較冷的空氣密度較高，使氣壓隨高度下降得比 $288.15\\ \\mathrm{K}$ 等溫模型更快——例如聖母峰頂的 ISA 標準氣壓約為 $31.4\\ \\mathrm{kPa}$，明顯低於等溫模型估計的 $35.49\\ \\mathrm{kPa}$。此外，水氣含量、天氣系統高低壓與超高空重力減弱也會造成偏離。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-fe410c4d",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-4-fd4367",
+            "sectionTitle": "4. 模型邊界：等溫近似與真實對流層溫度遞減",
+            "paragraphIndex": 0,
+            "exactQuote": "真實對流層並非等溫：在國際標準大氣（ISA）中，海平面至 $11\\ \\mathrm{km}$ 之間溫度平均每公里下降約 $6.5\\ \\mathrm{K}$。",
+            "charStart": 1541,
+            "charEnd": 1619,
+            "contentHash": "fe410c4d55a7721a45597038bd5e9882048498e898ece43fd326a206557d6f20",
+            "contextNote": "4. 模型邊界：等溫近似與真實對流層溫度遞減 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-0357dc52",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-4-fd4367",
+            "sectionTitle": "4. 模型邊界：等溫近似與真實對流層溫度遞減",
+            "paragraphIndex": 0,
+            "exactQuote": "高空較冷的空氣密度較高，使氣壓隨高度下降得比 $288.15\\ \\mathrm{K}$ 等溫模型更快——例如聖母峰頂的 ISA 標準氣壓約為 $31.4\\ \\mathrm{kPa}$，明顯低於等溫模型估計的 $35.49\\ \\mathrm{kPa}$。",
+            "charStart": 1620,
+            "charEnd": 1746,
+            "contentHash": "0357dc5288985214f726ec2fce4553d071b2b877291bb1b326f409c4eb88ad63",
+            "contextNote": "4. 模型邊界：等溫近似與真實對流層溫度遞減 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-89e4b882",
+            "articleId": "art-barometric-scale-height",
+            "sectionId": "sec-4-fd4367",
+            "sectionTitle": "4. 模型邊界：等溫近似與真實對流層溫度遞減",
+            "paragraphIndex": 0,
+            "exactQuote": "此外，水氣含量、天氣系統高低壓與超高空重力減弱也會造成偏離。",
+            "charStart": 1747,
+            "charEnd": 1777,
+            "contentHash": "89e4b882e4483d711cd63c996a46efe66dfb702448e4ae40c770a10d0ff92d0c",
+            "contextNote": "4. 模型邊界：等溫近似與真實對流層溫度遞減 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1109,
+    "lastIndexedAt": "2026-12-21T02:07:41.208Z"
   },
   {
     "id": "art-bb84-quantum-key-distribution",
@@ -9366,7 +9620,7 @@
       }
     ],
     "totalWordCount": 3704,
-    "lastIndexedAt": "2026-12-20T02:15:02.740Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.210Z"
   },
   {
     "id": "art-bcs-superconductivity",
@@ -10154,7 +10408,7 @@
       }
     ],
     "totalWordCount": 4019,
-    "lastIndexedAt": "2026-12-20T02:15:02.742Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.211Z"
   },
   {
     "id": "art-beer-lambert-spectrophotometry",
@@ -10473,7 +10727,7 @@
       }
     ],
     "totalWordCount": 2520,
-    "lastIndexedAt": "2026-12-20T02:15:02.743Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.213Z"
   },
   {
     "id": "art-bell-inequality-entanglement",
@@ -11213,7 +11467,7 @@
       }
     ],
     "totalWordCount": 4130,
-    "lastIndexedAt": "2026-12-20T02:15:02.744Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.215Z"
   },
   {
     "id": "art-bz-chemical-oscillator",
@@ -11734,7 +11988,7 @@
       }
     ],
     "totalWordCount": 3103,
-    "lastIndexedAt": "2026-12-20T02:15:02.749Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.219Z"
   },
   {
     "id": "art-bernoulli-venturi-pressure",
@@ -12082,7 +12336,7 @@
       }
     ],
     "totalWordCount": 2609,
-    "lastIndexedAt": "2026-12-20T02:15:02.750Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.221Z"
   },
   {
     "id": "art-biomolecular-condensates",
@@ -12884,7 +13138,7 @@
       }
     ],
     "totalWordCount": 5300,
-    "lastIndexedAt": "2026-12-20T02:15:02.751Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.222Z"
   },
   {
     "id": "art-biomolecular-diffusion-af3",
@@ -13357,7 +13611,7 @@
       }
     ],
     "totalWordCount": 3276,
-    "lastIndexedAt": "2026-12-20T02:15:02.752Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.225Z"
   },
   {
     "id": "art-bismuth-sulfide-photovoltaics",
@@ -13989,7 +14243,7 @@
       }
     ],
     "totalWordCount": 2919,
-    "lastIndexedAt": "2026-12-20T02:15:02.754Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.227Z"
   },
   {
     "id": "art-blackbody-planck-quantum",
@@ -14710,7 +14964,7 @@
       }
     ],
     "totalWordCount": 5352,
-    "lastIndexedAt": "2026-12-20T02:15:02.755Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.228Z"
   },
   {
     "id": "art-boson-sampling-quantum",
@@ -15426,7 +15680,7 @@
       }
     ],
     "totalWordCount": 3703,
-    "lastIndexedAt": "2026-12-20T02:15:02.757Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.230Z"
   },
   {
     "id": "art-brachistochrone-variational",
@@ -16177,7 +16431,7 @@
       }
     ],
     "totalWordCount": 4608,
-    "lastIndexedAt": "2026-12-20T02:15:02.759Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.233Z"
   },
   {
     "id": "art-bragg-diffraction-xray",
@@ -16621,7 +16875,7 @@
       }
     ],
     "totalWordCount": 3085,
-    "lastIndexedAt": "2026-12-20T02:15:02.760Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.234Z"
   },
   {
     "id": "art-brewster-angle-fresnel",
@@ -17016,7 +17270,7 @@
       }
     ],
     "totalWordCount": 2882,
-    "lastIndexedAt": "2026-12-20T02:15:02.761Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.236Z"
   },
   {
     "id": "art-bridge-rna-is110",
@@ -17878,7 +18132,7 @@
       }
     ],
     "totalWordCount": 6060,
-    "lastIndexedAt": "2026-12-20T02:15:02.761Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.237Z"
   },
   {
     "id": "art-brownian-ratchet-motors",
@@ -18583,7 +18837,7 @@
       }
     ],
     "totalWordCount": 3332,
-    "lastIndexedAt": "2026-12-20T02:15:02.763Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.239Z"
   },
   {
     "id": "art-car-t-immunology",
@@ -19159,7 +19413,7 @@
       }
     ],
     "totalWordCount": 3087,
-    "lastIndexedAt": "2026-12-20T02:15:02.763Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.240Z"
   },
   {
     "id": "art-carnot-cycle-efficiency",
@@ -19491,7 +19745,7 @@
       }
     ],
     "totalWordCount": 2258,
-    "lastIndexedAt": "2026-12-20T02:15:02.764Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.241Z"
   },
   {
     "id": "art-casimir-vacuum-force",
@@ -20064,7 +20318,7 @@
       }
     ],
     "totalWordCount": 3944,
-    "lastIndexedAt": "2026-12-20T02:15:02.767Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.242Z"
   },
   {
     "id": "art-cellular-automata-universality",
@@ -20704,7 +20958,7 @@
       }
     ],
     "totalWordCount": 4616,
-    "lastIndexedAt": "2026-12-20T02:15:02.768Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.247Z"
   },
   {
     "id": "art-central-limit-theorem-galton",
@@ -21131,7 +21385,7 @@
       }
     ],
     "totalWordCount": 2968,
-    "lastIndexedAt": "2026-12-20T02:15:02.770Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.248Z"
   },
   {
     "id": "art-chandrasekhar-limit",
@@ -21851,7 +22105,7 @@
       }
     ],
     "totalWordCount": 3556,
-    "lastIndexedAt": "2026-12-20T02:15:02.770Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.249Z"
   },
   {
     "id": "art-chaos-double-pendulum",
@@ -22374,7 +22628,7 @@
       }
     ],
     "totalWordCount": 2065,
-    "lastIndexedAt": "2026-12-20T02:15:02.771Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.250Z"
   },
   {
     "id": "art-cherenkov-radiation",
@@ -23055,7 +23309,7 @@
       }
     ],
     "totalWordCount": 4353,
-    "lastIndexedAt": "2026-12-20T02:15:02.772Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.252Z"
   },
   {
     "id": "art-chladni-vibrating-plate-modes",
@@ -23453,7 +23707,7 @@
       }
     ],
     "totalWordCount": 3252,
-    "lastIndexedAt": "2026-12-20T02:15:02.773Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.255Z"
   },
   {
     "id": "art-circadian-feedback-oscillator",
@@ -23988,7 +24242,7 @@
       }
     ],
     "totalWordCount": 3671,
-    "lastIndexedAt": "2026-12-20T02:15:02.774Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.256Z"
   },
   {
     "id": "art-clausius-clapeyron-phase-boiling",
@@ -24399,7 +24653,7 @@
       }
     ],
     "totalWordCount": 3841,
-    "lastIndexedAt": "2026-12-20T02:15:02.775Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.257Z"
   },
   {
     "id": "art-compressed-sensing-l1",
@@ -25326,7 +25580,7 @@
       }
     ],
     "totalWordCount": 6694,
-    "lastIndexedAt": "2026-12-20T02:15:02.776Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.259Z"
   },
   {
     "id": "art-compton-scattering-photon",
@@ -25632,7 +25886,7 @@
       }
     ],
     "totalWordCount": 2831,
-    "lastIndexedAt": "2026-12-20T02:15:02.778Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.262Z"
   },
   {
     "id": "art-coriolis-geostrophic",
@@ -26305,7 +26559,7 @@
       }
     ],
     "totalWordCount": 3371,
-    "lastIndexedAt": "2026-12-20T02:15:02.779Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.263Z"
   },
   {
     "id": "art-crispr-prime-editing",
@@ -27415,7 +27669,7 @@
       }
     ],
     "totalWordCount": 5882,
-    "lastIndexedAt": "2026-12-20T02:15:02.780Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.265Z"
   },
   {
     "id": "art-damped-harmonic-oscillator",
@@ -27732,7 +27986,7 @@
       }
     ],
     "totalWordCount": 2111,
-    "lastIndexedAt": "2026-12-20T02:15:02.782Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.267Z"
   },
   {
     "id": "art-de-broglie-electron-microscopy",
@@ -28001,7 +28255,7 @@
       }
     ],
     "totalWordCount": 1925,
-    "lastIndexedAt": "2026-12-20T02:15:02.784Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.268Z"
   },
   {
     "id": "art-decibel-sound-intensity",
@@ -28052,7 +28306,7 @@
         "url": "https://doi.org/10.1007/978-3-540-68888-4"
       }
     ],
-    "contentHash": "88fb696fc146c19b39a3276ff4e45df3c0ac8f07d27492e652b67990a95cb58f",
+    "contentHash": "6863d4b888c76aea23e30a6acd6920fb709f2fb3a3a57975d1b53e5025e90cd7",
     "sections": [
       {
         "id": "sec-1-8f48fe",
@@ -28269,7 +28523,7 @@
       }
     ],
     "totalWordCount": 1337,
-    "lastIndexedAt": "2026-12-20T02:15:02.785Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.269Z"
   },
   {
     "id": "art-desi-bao-dark-energy",
@@ -28891,7 +29145,7 @@
       }
     ],
     "totalWordCount": 4769,
-    "lastIndexedAt": "2026-12-20T02:15:02.786Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.271Z"
   },
   {
     "id": "art-donnan-osmosis",
@@ -29547,7 +29801,7 @@
       }
     ],
     "totalWordCount": 4846,
-    "lastIndexedAt": "2026-12-20T02:15:02.787Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.273Z"
   },
   {
     "id": "art-drosophila-connectome-flywire",
@@ -30191,7 +30445,7 @@
       }
     ],
     "totalWordCount": 4740,
-    "lastIndexedAt": "2026-12-20T02:15:02.791Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.277Z"
   },
   {
     "id": "art-earth-inner-core-backtracking",
@@ -31063,7 +31317,7 @@
       }
     ],
     "totalWordCount": 6116,
-    "lastIndexedAt": "2026-12-20T02:15:02.792Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.280Z"
   },
   {
     "id": "art-entorhinal-grid-cells",
@@ -31571,7 +31825,7 @@
       }
     ],
     "totalWordCount": 2970,
-    "lastIndexedAt": "2026-12-20T02:15:02.794Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.281Z"
   },
   {
     "id": "art-escape-velocity-gravity",
@@ -31623,7 +31877,7 @@
         "url": "https://doi.org/10.1017/9781108380980"
       }
     ],
-    "contentHash": "5b0ec35c46fe65c2366c064f3a4dbfed55cc9f8b04f1cdd7776a8bcbe6b81389",
+    "contentHash": "1ba3aaa17fa011dbb87c07f805d4a9810608c53693db7ef94c3a0d56eabac364",
     "sections": [
       {
         "id": "sec-1-e14bc6",
@@ -31852,7 +32106,7 @@
       }
     ],
     "totalWordCount": 1179,
-    "lastIndexedAt": "2026-12-20T02:15:02.794Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.282Z"
   },
   {
     "id": "art-eht-polarization-magnetic-fields",
@@ -32651,7 +32905,7 @@
       }
     ],
     "totalWordCount": 4301,
-    "lastIndexedAt": "2026-12-20T02:15:02.795Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.284Z"
   },
   {
     "id": "art-faraday-eddy-current",
@@ -32950,7 +33204,7 @@
       }
     ],
     "totalWordCount": 1551,
-    "lastIndexedAt": "2026-12-20T02:15:02.796Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.286Z"
   },
   {
     "id": "art-faraday-parametric-waves",
@@ -33640,7 +33894,7 @@
       }
     ],
     "totalWordCount": 4638,
-    "lastIndexedAt": "2026-12-20T02:15:02.797Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.288Z"
   },
   {
     "id": "art-faraday-electrolysis-stoichiometry",
@@ -33870,7 +34124,7 @@
       }
     ],
     "totalWordCount": 1767,
-    "lastIndexedAt": "2026-12-20T02:15:02.798Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.289Z"
   },
   {
     "id": "art-feynman-path-integral",
@@ -34468,7 +34722,7 @@
       }
     ],
     "totalWordCount": 4351,
-    "lastIndexedAt": "2026-12-20T02:15:02.799Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.291Z"
   },
   {
     "id": "art-ficks-law-diffusion-msd",
@@ -34737,7 +34991,7 @@
       }
     ],
     "totalWordCount": 2178,
-    "lastIndexedAt": "2026-12-20T02:15:02.801Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.293Z"
   },
   {
     "id": "art-fput-recurrence",
@@ -35338,7 +35592,7 @@
       }
     ],
     "totalWordCount": 4128,
-    "lastIndexedAt": "2026-12-20T02:15:02.802Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.294Z"
   },
   {
     "id": "art-gencast-diffusion-weather",
@@ -35998,7 +36252,7 @@
       }
     ],
     "totalWordCount": 5405,
-    "lastIndexedAt": "2026-12-20T02:15:02.804Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.296Z"
   },
   {
     "id": "art-gibbs-fourier-overshoot",
@@ -36673,7 +36927,7 @@
       }
     ],
     "totalWordCount": 4390,
-    "lastIndexedAt": "2026-12-20T02:15:02.805Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.298Z"
   },
   {
     "id": "art-glymphatic-sleep-waves",
@@ -37304,7 +37558,7 @@
       }
     ],
     "totalWordCount": 4765,
-    "lastIndexedAt": "2026-12-20T02:15:02.807Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.301Z"
   },
   {
     "id": "art-gravitational-waves-kerr",
@@ -37917,7 +38171,7 @@
       }
     ],
     "totalWordCount": 3547,
-    "lastIndexedAt": "2026-12-20T02:15:02.811Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.304Z"
   },
   {
     "id": "art-gw230529-mass-gap",
@@ -38629,7 +38883,7 @@
       }
     ],
     "totalWordCount": 5188,
-    "lastIndexedAt": "2026-12-20T02:15:02.812Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.306Z"
   },
   {
     "id": "art-hagen-poiseuille-laminar-flow",
@@ -38924,7 +39178,7 @@
       }
     ],
     "totalWordCount": 2232,
-    "lastIndexedAt": "2026-12-20T02:15:02.813Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.307Z"
   },
   {
     "id": "art-hardy-weinberg-equilibrium",
@@ -39292,7 +39546,7 @@
       }
     ],
     "totalWordCount": 2344,
-    "lastIndexedAt": "2026-12-20T02:15:02.814Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.308Z"
   },
   {
     "id": "art-hawk-dove-ess",
@@ -40293,7 +40547,7 @@
       }
     ],
     "totalWordCount": 2689,
-    "lastIndexedAt": "2026-12-20T02:15:02.816Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.310Z"
   },
   {
     "id": "art-henderson-hasselbalch-buffer",
@@ -40588,7 +40842,7 @@
       }
     ],
     "totalWordCount": 2195,
-    "lastIndexedAt": "2026-12-20T02:15:02.817Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.311Z"
   },
   {
     "id": "art-henrys-law-gas-solubility",
@@ -40902,7 +41156,7 @@
       }
     ],
     "totalWordCount": 2797,
-    "lastIndexedAt": "2026-12-20T02:15:02.817Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.311Z"
   },
   {
     "id": "art-hofstadter-butterfly",
@@ -41577,7 +41831,7 @@
       }
     ],
     "totalWordCount": 4279,
-    "lastIndexedAt": "2026-12-20T02:15:02.818Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.313Z"
   },
   {
     "id": "art-hohmann-transfer-orbit",
@@ -41912,7 +42166,7 @@
       }
     ],
     "totalWordCount": 2963,
-    "lastIndexedAt": "2026-12-20T02:15:02.820Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.315Z"
   },
   {
     "id": "art-hookes-law-springs",
@@ -42185,7 +42439,7 @@
       }
     ],
     "totalWordCount": 1329,
-    "lastIndexedAt": "2026-12-20T02:15:02.820Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.316Z"
   },
   {
     "id": "art-hydrogen-balmer-rydberg",
@@ -42440,7 +42694,7 @@
       }
     ],
     "totalWordCount": 1477,
-    "lastIndexedAt": "2026-12-20T02:15:02.821Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.317Z"
   },
   {
     "id": "art-insect-flight-lev",
@@ -43540,7 +43794,7 @@
       }
     ],
     "totalWordCount": 6968,
-    "lastIndexedAt": "2026-12-20T02:15:02.822Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.318Z"
   },
   {
     "id": "art-ising-2d-criticality",
@@ -44224,7 +44478,7 @@
       }
     ],
     "totalWordCount": 4728,
-    "lastIndexedAt": "2026-12-20T02:15:02.823Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.320Z"
   },
   {
     "id": "art-joule-high-voltage-transmission",
@@ -44491,7 +44745,7 @@
       }
     ],
     "totalWordCount": 1815,
-    "lastIndexedAt": "2026-12-20T02:15:02.824Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.322Z"
   },
   {
     "id": "art-jwst-cosmos-web-lensing",
@@ -45143,7 +45397,7 @@
       }
     ],
     "totalWordCount": 3591,
-    "lastIndexedAt": "2026-12-20T02:15:02.825Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.323Z"
   },
   {
     "id": "art-jwst-jades-gs-z14",
@@ -45812,7 +46066,7 @@
       }
     ],
     "totalWordCount": 5781,
-    "lastIndexedAt": "2026-12-20T02:15:02.826Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.325Z"
   },
   {
     "id": "art-karman-vortex-street",
@@ -46441,7 +46695,7 @@
       }
     ],
     "totalWordCount": 4293,
-    "lastIndexedAt": "2026-12-20T02:15:02.827Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.326Z"
   },
   {
     "id": "art-katrin-neutrino-mass",
@@ -47110,7 +47364,7 @@
       }
     ],
     "totalWordCount": 4910,
-    "lastIndexedAt": "2026-12-20T02:15:02.830Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.331Z"
   },
   {
     "id": "art-kdv-soliton",
@@ -47767,7 +48021,7 @@
       }
     ],
     "totalWordCount": 4300,
-    "lastIndexedAt": "2026-12-20T02:15:02.831Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.333Z"
   },
   {
     "id": "art-keplers-third-law-period",
@@ -48024,7 +48278,7 @@
       }
     ],
     "totalWordCount": 1966,
-    "lastIndexedAt": "2026-12-20T02:15:02.833Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.335Z"
   },
   {
     "id": "art-kimura-neutral-evolution",
@@ -48890,7 +49144,7 @@
       }
     ],
     "totalWordCount": 4314,
-    "lastIndexedAt": "2026-12-20T02:15:02.834Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.336Z"
   },
   {
     "id": "art-kpz-surface-growth",
@@ -49662,7 +49916,7 @@
       }
     ],
     "totalWordCount": 5510,
-    "lastIndexedAt": "2026-12-20T02:15:02.835Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.338Z"
   },
   {
     "id": "art-kuramoto-synchronization",
@@ -50385,7 +50639,7 @@
       }
     ],
     "totalWordCount": 4597,
-    "lastIndexedAt": "2026-12-20T02:15:02.836Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.340Z"
   },
   {
     "id": "art-lagrange-points-cr3bp",
@@ -51347,7 +51601,7 @@
       }
     ],
     "totalWordCount": 6839,
-    "lastIndexedAt": "2026-12-20T02:15:02.838Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.342Z"
   },
   {
     "id": "art-laser-doppler-cooling",
@@ -52002,7 +52256,7 @@
       }
     ],
     "totalWordCount": 4289,
-    "lastIndexedAt": "2026-12-20T02:15:02.839Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.343Z"
   },
   {
     "id": "art-levinthal-paradox-funnel",
@@ -52813,7 +53067,7 @@
       }
     ],
     "totalWordCount": 3540,
-    "lastIndexedAt": "2026-12-20T02:15:02.840Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.345Z"
   },
   {
     "id": "art-lotka-volterra-cycles",
@@ -53924,7 +54178,7 @@
       }
     ],
     "totalWordCount": 7093,
-    "lastIndexedAt": "2026-12-20T02:15:02.841Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.347Z"
   },
   {
     "id": "art-magic-angle-graphene",
@@ -54780,7 +55034,7 @@
       }
     ],
     "totalWordCount": 4149,
-    "lastIndexedAt": "2026-12-20T02:15:02.843Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.349Z"
   },
   {
     "id": "art-magnetic-reconnection",
@@ -55399,7 +55653,7 @@
       }
     ],
     "totalWordCount": 4044,
-    "lastIndexedAt": "2026-12-20T02:15:02.844Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.351Z"
   },
   {
     "id": "art-malus-three-polarizer",
@@ -55707,7 +55961,7 @@
       }
     ],
     "totalWordCount": 1913,
-    "lastIndexedAt": "2026-12-20T02:15:02.849Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.356Z"
   },
   {
     "id": "art-marangoni-tears-of-wine",
@@ -56247,7 +56501,7 @@
       }
     ],
     "totalWordCount": 4374,
-    "lastIndexedAt": "2026-12-20T02:15:02.857Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.357Z"
   },
   {
     "id": "art-marcus-inverted-region",
@@ -57528,7 +57782,7 @@
       }
     ],
     "totalWordCount": 10066,
-    "lastIndexedAt": "2026-12-20T02:15:02.859Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.370Z"
   },
   {
     "id": "art-maxwells-demon-entropy",
@@ -58164,7 +58418,7 @@
       }
     ],
     "totalWordCount": 2262,
-    "lastIndexedAt": "2026-12-20T02:15:02.861Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.373Z"
   },
   {
     "id": "art-mcmc-metropolis-hastings",
@@ -58816,7 +59070,7 @@
       }
     ],
     "totalWordCount": 4778,
-    "lastIndexedAt": "2026-12-20T02:15:02.861Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.374Z"
   },
   {
     "id": "art-cof-carbon-capture",
@@ -59480,7 +59734,7 @@
       }
     ],
     "totalWordCount": 4885,
-    "lastIndexedAt": "2026-12-20T02:15:02.863Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.376Z"
   },
   {
     "id": "art-michaelis-menten-hill",
@@ -60176,7 +60430,7 @@
       }
     ],
     "totalWordCount": 5522,
-    "lastIndexedAt": "2026-12-20T02:15:02.864Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.378Z"
   },
   {
     "id": "art-microrna-threshold-dynamics",
@@ -60794,7 +61048,7 @@
       }
     ],
     "totalWordCount": 4553,
-    "lastIndexedAt": "2026-12-20T02:15:02.865Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.380Z"
   },
   {
     "id": "art-milankovitch-ice-age-pacemaker",
@@ -61219,7 +61473,7 @@
       }
     ],
     "totalWordCount": 3202,
-    "lastIndexedAt": "2026-12-20T02:15:02.867Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.381Z"
   },
   {
     "id": "art-muon-g-2-discrepancy",
@@ -62448,7 +62702,7 @@
       }
     ],
     "totalWordCount": 8188,
-    "lastIndexedAt": "2026-12-20T02:15:02.869Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.383Z"
   },
   {
     "id": "art-muon-time-dilation-relativity",
@@ -62882,7 +63136,7 @@
       }
     ],
     "totalWordCount": 3156,
-    "lastIndexedAt": "2026-12-20T02:15:02.870Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.386Z"
   },
   {
     "id": "art-nernst-ghk-resting-potential",
@@ -63290,7 +63544,7 @@
       }
     ],
     "totalWordCount": 3820,
-    "lastIndexedAt": "2026-12-20T02:15:02.871Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.387Z"
   },
   {
     "id": "art-neutral-atom-logical-qubits",
@@ -63860,7 +64114,7 @@
       }
     ],
     "totalWordCount": 3921,
-    "lastIndexedAt": "2026-12-20T02:15:02.872Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.388Z"
   },
   {
     "id": "art-newtons-cooling-law",
@@ -64105,7 +64359,7 @@
       }
     ],
     "totalWordCount": 1296,
-    "lastIndexedAt": "2026-12-20T02:15:02.873Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.389Z"
   },
   {
     "id": "art-nif-inertial-ignition",
@@ -64823,7 +65077,7 @@
       }
     ],
     "totalWordCount": 5091,
-    "lastIndexedAt": "2026-12-20T02:15:02.873Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.390Z"
   },
   {
     "id": "art-optical-tweezers-dna",
@@ -65359,7 +65613,7 @@
       }
     ],
     "totalWordCount": 3839,
-    "lastIndexedAt": "2026-12-20T02:15:02.874Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.392Z"
   },
   {
     "id": "art-orbital-resonance-tidal-heating",
@@ -66010,7 +66264,7 @@
       }
     ],
     "totalWordCount": 4020,
-    "lastIndexedAt": "2026-12-20T02:15:02.875Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.393Z"
   },
   {
     "id": "art-parker-alfven-surface",
@@ -66621,7 +66875,7 @@
       }
     ],
     "totalWordCount": 4070,
-    "lastIndexedAt": "2026-12-20T02:15:02.877Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.395Z"
   },
   {
     "id": "art-percolation-phase-transition",
@@ -67762,7 +68016,7 @@
       }
     ],
     "totalWordCount": 5617,
-    "lastIndexedAt": "2026-12-20T02:15:02.878Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.397Z"
   },
   {
     "id": "art-photoelectric-einstein-photon",
@@ -68118,7 +68372,7 @@
       }
     ],
     "totalWordCount": 2706,
-    "lastIndexedAt": "2026-12-20T02:15:02.880Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.399Z"
   },
   {
     "id": "art-pta-gravitational-waves",
@@ -68871,7 +69125,7 @@
       }
     ],
     "totalWordCount": 5713,
-    "lastIndexedAt": "2026-12-20T02:15:02.881Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.401Z"
   },
   {
     "id": "art-purcell-scallop-stokes",
@@ -69700,7 +69954,7 @@
       }
     ],
     "totalWordCount": 5748,
-    "lastIndexedAt": "2026-12-20T02:15:02.884Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.403Z"
   },
   {
     "id": "art-quantum-surface-code",
@@ -70342,7 +70596,7 @@
       }
     ],
     "totalWordCount": 3633,
-    "lastIndexedAt": "2026-12-20T02:15:02.885Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.405Z"
   },
   {
     "id": "art-quantum-hall-anyons",
@@ -71215,7 +71469,7 @@
       }
     ],
     "totalWordCount": 4789,
-    "lastIndexedAt": "2026-12-20T02:15:02.886Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.412Z"
   },
   {
     "id": "art-quantum-mpemba-effect",
@@ -71956,7 +72210,7 @@
       }
     ],
     "totalWordCount": 5733,
-    "lastIndexedAt": "2026-12-20T02:15:02.888Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.416Z"
   },
   {
     "id": "art-quantum-tunneling-stm",
@@ -72784,7 +73038,7 @@
       }
     ],
     "totalWordCount": 4935,
-    "lastIndexedAt": "2026-12-20T02:15:02.889Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.420Z"
   },
   {
     "id": "art-quasicrystals-aperiodic",
@@ -73839,7 +74093,7 @@
       }
     ],
     "totalWordCount": 7567,
-    "lastIndexedAt": "2026-12-20T02:15:02.892Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.423Z"
   },
   {
     "id": "art-radiocarbon-dating-libby",
@@ -74160,7 +74414,7 @@
       }
     ],
     "totalWordCount": 2683,
-    "lastIndexedAt": "2026-12-20T02:15:02.893Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.426Z"
   },
   {
     "id": "art-rc-circuit-time-constant",
@@ -74441,7 +74695,7 @@
       }
     ],
     "totalWordCount": 1956,
-    "lastIndexedAt": "2026-12-20T02:15:02.894Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.427Z"
   },
   {
     "id": "art-rfdiffusion-protein-design",
@@ -75176,7 +75430,7 @@
       }
     ],
     "totalWordCount": 5187,
-    "lastIndexedAt": "2026-12-20T02:15:02.895Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.428Z"
   },
   {
     "id": "art-rna-world-ribozyme",
@@ -75825,7 +76079,7 @@
       }
     ],
     "totalWordCount": 3321,
-    "lastIndexedAt": "2026-12-20T02:15:02.896Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.430Z"
   },
   {
     "id": "art-rutherford-scattering",
@@ -76501,7 +76755,7 @@
       }
     ],
     "totalWordCount": 5207,
-    "lastIndexedAt": "2026-12-20T02:15:02.897Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.432Z"
   },
   {
     "id": "art-sandpile-soc",
@@ -76992,7 +77246,7 @@
       }
     ],
     "totalWordCount": 3590,
-    "lastIndexedAt": "2026-12-20T02:15:02.903Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.438Z"
   },
   {
     "id": "art-shannon-channel-capacity",
@@ -77643,7 +77897,7 @@
       }
     ],
     "totalWordCount": 4470,
-    "lastIndexedAt": "2026-12-20T02:15:02.905Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.443Z"
   },
   {
     "id": "art-shear-thickening-jamming",
@@ -78233,7 +78487,7 @@
       }
     ],
     "totalWordCount": 4621,
-    "lastIndexedAt": "2026-12-20T02:15:02.906Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.445Z"
   },
   {
     "id": "art-simple-pendulum-period",
@@ -78284,7 +78538,7 @@
         "url": "https://doi.org/10.1119/1.2215616"
       }
     ],
-    "contentHash": "649cf0de4956f88831a180625a8bd457db278a6c8b2512fbbd5e08008351af5d",
+    "contentHash": "698e03634d6dabeda29f8896ac976ebb59c109bed78694ba62db41cde97f7eaf",
     "sections": [
       {
         "id": "sec-1-8ca8cb",
@@ -78501,7 +78755,7 @@
       }
     ],
     "totalWordCount": 1159,
-    "lastIndexedAt": "2026-12-20T02:15:02.907Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.446Z"
   },
   {
     "id": "art-sonoluminescence-sbsl",
@@ -79523,7 +79777,7 @@
       }
     ],
     "totalWordCount": 7202,
-    "lastIndexedAt": "2026-12-20T02:15:02.908Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.447Z"
   },
   {
     "id": "art-single-slit-diffraction",
@@ -79792,7 +80046,7 @@
       }
     ],
     "totalWordCount": 2002,
-    "lastIndexedAt": "2026-12-20T02:15:02.909Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.449Z"
   },
   {
     "id": "art-sir-epidemic-herd-immunity",
@@ -80331,7 +80585,7 @@
       }
     ],
     "totalWordCount": 3939,
-    "lastIndexedAt": "2026-12-20T02:15:02.910Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.451Z"
   },
   {
     "id": "art-snell-total-internal-reflection",
@@ -80661,7 +80915,7 @@
       }
     ],
     "totalWordCount": 2373,
-    "lastIndexedAt": "2026-12-20T02:15:02.911Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.452Z"
   },
   {
     "id": "art-snn-neuromorphic-compute",
@@ -81281,7 +81535,7 @@
       }
     ],
     "totalWordCount": 3713,
-    "lastIndexedAt": "2026-12-20T02:15:02.912Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.453Z"
   },
   {
     "id": "art-stefan-boltzmann-planetary-temp",
@@ -81622,7 +81876,7 @@
       }
     ],
     "totalWordCount": 2468,
-    "lastIndexedAt": "2026-12-20T02:15:02.913Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.455Z"
   },
   {
     "id": "art-stochastic-resonance-kramers",
@@ -82582,7 +82836,7 @@
       }
     ],
     "totalWordCount": 6903,
-    "lastIndexedAt": "2026-12-20T02:15:02.914Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.456Z"
   },
   {
     "id": "art-stokes-terminal-settling",
@@ -82863,7 +83117,7 @@
       }
     ],
     "totalWordCount": 2306,
-    "lastIndexedAt": "2026-12-20T02:15:02.917Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.459Z"
   },
   {
     "id": "art-supershear-earthquake-rupture",
@@ -83417,7 +83671,7 @@
       }
     ],
     "totalWordCount": 3511,
-    "lastIndexedAt": "2026-12-20T02:15:02.918Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.460Z"
   },
   {
     "id": "art-thermoelectric-zt",
@@ -84252,7 +84506,7 @@
       }
     ],
     "totalWordCount": 6005,
-    "lastIndexedAt": "2026-12-20T02:15:02.919Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.462Z"
   },
   {
     "id": "art-thin-film-antireflective",
@@ -84583,7 +84837,7 @@
       }
     ],
     "totalWordCount": 1497,
-    "lastIndexedAt": "2026-12-20T02:15:02.920Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.464Z"
   },
   {
     "id": "art-thin-lens-equation",
@@ -84825,7 +85079,7 @@
       }
     ],
     "totalWordCount": 1155,
-    "lastIndexedAt": "2026-12-20T02:15:02.921Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.465Z"
   },
   {
     "id": "art-thorium-nuclear-clock",
@@ -85408,7 +85662,7 @@
       }
     ],
     "totalWordCount": 3193,
-    "lastIndexedAt": "2026-12-20T02:15:02.921Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.466Z"
   },
   {
     "id": "art-tokamak-elm-instability",
@@ -86245,7 +86499,7 @@
       }
     ],
     "totalWordCount": 2669,
-    "lastIndexedAt": "2026-12-20T02:15:02.922Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.469Z"
   },
   {
     "id": "art-topological-insulators-edge",
@@ -86952,7 +87206,7 @@
       }
     ],
     "totalWordCount": 4049,
-    "lastIndexedAt": "2026-12-20T02:15:02.923Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.471Z"
   },
   {
     "id": "art-tsiolkovsky-rocket-equation",
@@ -87247,7 +87501,7 @@
       }
     ],
     "totalWordCount": 1690,
-    "lastIndexedAt": "2026-12-20T02:15:02.925Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.473Z"
   },
   {
     "id": "art-turbulence-kolmogorov-cascade",
@@ -88081,7 +88335,7 @@
       }
     ],
     "totalWordCount": 4164,
-    "lastIndexedAt": "2026-12-20T02:15:02.926Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.474Z"
   },
   {
     "id": "art-turing-reaction-diffusion",
@@ -88988,7 +89242,276 @@
       }
     ],
     "totalWordCount": 3346,
-    "lastIndexedAt": "2026-12-20T02:15:02.927Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.476Z"
+  },
+  {
+    "id": "art-wheatstone-bridge-null",
+    "slug": "wheatstone-bridge-null-resistance-measurement",
+    "version": 1,
+    "publishedDate": "2026-12-21",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "null_balance_metrology",
+    "format": "depth",
+    "formatBadgeText": "電路與精密量測",
+    "title": "量測微小的電阻變化，為何要用四顆電阻搭成電橋？惠斯通電橋與零位平衡",
+    "subtitle": "從分壓差公式推導平衡條件 R_x/R_3 = R_2/R_1，看懂微小應變量測與大偏移非線性",
+    "summary": "在理想直流電源與高輸入阻抗電壓表模型下，惠斯通電橋的橋間電位差為 V_g = V_s[R_x/(R_3+R_x) − R_2/(R_1+R_2)]。當 R_x/R_3 = R_2/R_1 時 V_g = 0，零位平衡不受電源電壓波動影響。在 V_s = 10.0 V、基準電阻 1,000 Ω 的對稱電橋中，R_x 增加 1.0%（1,010 Ω）得 V_g = +24.876 mV（線性近似 +25.000 mV）；增加 10.0%（1,100 Ω）則為 +238.095 mV。",
+    "topicIds": [
+      "topic-electromagnetism"
+    ],
+    "tags": [
+      "惠斯通電橋",
+      "零位量測",
+      "分壓電路",
+      "應變規",
+      "精密量測"
+    ],
+    "difficultyLevel": "intro",
+    "interactiveComponent": "WheatstoneBridgeSimulator",
+    "interactiveType": "wheatstone_bridge_null",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "工程師在橋樑或機翼上貼附應變規時，金屬受力產生的電阻變化往往不到千分之一。如果直接用普通電表量測總電阻，微弱訊號很容易被讀數解析度與漂移淹沒；而 1843 年由查爾斯・惠斯通推廣的菱形電橋，透過「兩臂相減歸零」，把微小變化放大成清晰可讀的差分電壓。",
+    "quoteLead": "惠斯通電橋的核心不是直接讀出絕對電阻，而是用另一支已知分壓臂把龐大的基準電位抵消到零，讓微小的相對變化浮出水面。",
+    "authors": [
+      {
+        "name": "MIRARI 電路與量測組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-wheatstone-1843",
+        "citation": "Wheatstone, C. (1843). \"An account of several new instruments and processes for determining the constants of a voltaic circuit.\" Philosophical Transactions of the Royal Society of London, 133, 303–327.",
+        "doi": "10.1098/rstl.1843.0014",
+        "url": "https://doi.org/10.1098/rstl.1843.0014"
+      },
+      {
+        "id": "ref-fraden-2016",
+        "citation": "Fraden, J. (2016). Handbook of Modern Sensors: Physics, Designs, and Applications (5th ed.). Springer.",
+        "doi": "10.1007/978-3-319-19303-8",
+        "url": "https://doi.org/10.1007/978-3-319-19303-8"
+      }
+    ],
+    "contentHash": "1dd71661b642b54192253f917cc92a0026fd831c2051bf10362fc9d894bd7545",
+    "sections": [
+      {
+        "id": "sec-1-830832",
+        "title": "1. 橋間電位差與零位平衡條件",
+        "level": 2,
+        "paragraphs": [
+          "將四顆電阻 $R_1, R_2, R_3, R_x$ 接成兩條並聯分壓臂並施加理想直流電源 $V_s$。若中點接上理想高輸入阻抗電壓表（忽略表頭分流電流），兩中點間的電位差為：",
+          "$$\nV_g = V_s \\left(\\frac{R_x}{R_3 + R_x} - \\frac{R_2}{R_1 + R_2}\\right)\n$$",
+          "當滿足平衡條件 $\\frac{R_x}{R_3} = \\frac{R_2}{R_1}$ 時，$V_g = 0$。這個「零位平衡」點完全不取決於電源電壓 $V_s$ 的精確數值——即使電池電壓略微漂移，平衡點依然維持為零。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-b937ab12",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-1-830832",
+            "sectionTitle": "1. 橋間電位差與零位平衡條件",
+            "paragraphIndex": 0,
+            "exactQuote": "將四顆電阻 $R_1, R_2, R_3, R_x$ 接成兩條並聯分壓臂並施加理想直流電源 $V_s$。",
+            "charStart": 0,
+            "charEnd": 52,
+            "contentHash": "b937ab1266e46a91360ecd704cf76d91f50f383b6e0e8b79ef9f10418b29da8f",
+            "contextNote": "1. 橋間電位差與零位平衡條件 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-c04313b0",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-1-830832",
+            "sectionTitle": "1. 橋間電位差與零位平衡條件",
+            "paragraphIndex": 0,
+            "exactQuote": "若中點接上理想高輸入阻抗電壓表（忽略表頭分流電流），兩中點間的電位差為：",
+            "charStart": 53,
+            "charEnd": 89,
+            "contentHash": "c04313b0ffe5736f95e499a6d93339b480f3f07592810d1a5e857b25316f7a93",
+            "contextNote": "1. 橋間電位差與零位平衡條件 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-91444066",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-1-830832",
+            "sectionTitle": "1. 橋間電位差與零位平衡條件",
+            "paragraphIndex": 2,
+            "exactQuote": "當滿足平衡條件 $\\frac{R_x}{R_3} = \\frac{R_2}{R_1}$ 時，$V_g = 0$。",
+            "charStart": 180,
+            "charEnd": 236,
+            "contentHash": "914440665b295db4517572b89b2ab8dfd56b992ed0e3c7a9fab2661ee94c5fe0",
+            "contextNote": "1. 橋間電位差與零位平衡條件 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-68414a7d",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-1-830832",
+            "sectionTitle": "1. 橋間電位差與零位平衡條件",
+            "paragraphIndex": 2,
+            "exactQuote": "這個「零位平衡」點完全不取決於電源電壓 $V_s$ 的精確數值——即使電池電壓略微漂移，平衡點依然維持為零。",
+            "charStart": 237,
+            "charEnd": 291,
+            "contentHash": "68414a7d7be405a49960fd10538e863700b1100172e5c6498535d9a21505212f",
+            "contextNote": "1. 橋間電位差與零位平衡條件 · 第 3 段"
+          }
+        ],
+        "formulas": [
+          "$$\nV_g = V_s \\left(\\frac{R_x}{R_3 + R_x} - \\frac{R_2}{R_1 + R_2}\\right)\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-8eb240",
+        "title": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+        "level": 2,
+        "paragraphs": [
+          "在應變規量測中，常取對稱基準 $R_1 = R_2 = R_3 = R_0$，並令 $R_x = R_0 + \\Delta R$。當 $|\\Delta R| \\ll R_0$ 時，上式可線性近似為：",
+          "$$\nV_g \\approx \\frac{V_s}{4}\\frac{\\Delta R}{R_0}\n$$",
+          "以 $V_s = 10.0\\ \\mathrm{V}$、$R_0 = 1,000\\ \\Omega$ 的理想對稱電橋為例：",
+          "- **$R_x = 1,000\\ \\Omega$（$\\Delta R = 0$）**：精確平衡，$V_g = 0.000\\ \\mathrm{mV}$。\n- **$R_x = 1,010\\ \\Omega$（$+1.0\\%$）**：精確值 $V_g = +24.876\\ \\mathrm{mV}$，線性近似為 $+25.000\\ \\mathrm{mV}$，兩者極為接近。\n- **$R_x = 1,100\\ \\Omega$（$+10.0\\%$）**：精確值 $V_g = +238.095\\ \\mathrm{mV}$，已明顯低於線性近似的 $+250.000\\ \\mathrm{mV}$，顯示大偏移時必須使用完整非線性公式。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-1f0796a0",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-2-8eb240",
+            "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+            "paragraphIndex": 0,
+            "exactQuote": "在應變規量測中，常取對稱基準 $R_1 = R_2 = R_3 = R_0$，並令 $R_x = R_0 + \\Delta R$。",
+            "charStart": 404,
+            "charEnd": 469,
+            "contentHash": "1f0796a039b73463426a240691b3b7d9eee9e254f328af4e78bbc6b306838ea8",
+            "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-837cd9a7",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-2-8eb240",
+            "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+            "paragraphIndex": 0,
+            "exactQuote": "當 $|\\Delta R| \\ll R_0$ 時，上式可線性近似為：",
+            "charStart": 470,
+            "charEnd": 504,
+            "contentHash": "837cd9a73d7c93065a1c2f9305156592b1450e2aa784f9e204215415d34c6fc3",
+            "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-982b76bd",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-2-8eb240",
+            "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+            "paragraphIndex": 2,
+            "exactQuote": "以 $V_s = 10.0\\ \\mathrm{V}$、$R_0 = 1,000\\ \\Omega$ 的理想對稱電橋為例：",
+            "charStart": 606,
+            "charEnd": 665,
+            "contentHash": "982b76bdcf8ad0e07c1b613474b0ddc962d22525fde29e1345c9be8f530c660f",
+            "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-e24774a5",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-2-8eb240",
+            "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+            "paragraphIndex": 3,
+            "exactQuote": "- **$R_x = 1,000\\ \\Omega$（$\\Delta R = 0$）**：精確平衡，$V_g = 0.000\\ \\mathrm{mV}$。",
+            "charStart": 727,
+            "charEnd": 803,
+            "contentHash": "e24774a52e121989808a08be7be5fe7c720ef43358637735b083bfb613df4a20",
+            "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-afcd8ab9",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-2-8eb240",
+            "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+            "paragraphIndex": 3,
+            "exactQuote": "- **$R_x = 1,010\\ \\Omega$（$+1.0\\%$）**：精確值 $V_g = +24.876\\ \\mathrm{mV}$，線性近似為 $+25.000\\ \\mathrm{mV}$，兩者極為接近。",
+            "charStart": 804,
+            "charEnd": 911,
+            "contentHash": "afcd8ab96833d833cca4bf89c6c5a8497f4d496ee91ae6883f8ba13ce4996b83",
+            "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 4 段"
+          },
+          {
+            "sentenceId": "sent-b6a18304",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-2-8eb240",
+            "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+            "paragraphIndex": 3,
+            "exactQuote": "- **$R_x = 1,100\\ \\Omega$（$+10.0\\%$）**：精確值 $V_g = +238.095\\ \\mathrm{mV}$，已明顯低於線性近似的 $+250.000\\ \\mathrm{mV}$，顯示大偏移時必須使用完整非線性公式。",
+            "charStart": 912,
+            "charEnd": 1038,
+            "contentHash": "b6a183041da9c4d07534dd682c3fcac82184dbcc1656edeeb04f43d48702a78f",
+            "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 4 段"
+          }
+        ],
+        "formulas": [
+          "$$\nV_g \\approx \\frac{V_s}{4}\\frac{\\Delta R}{R_0}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-90e706",
+        "title": "3. 互動實驗：調整待測電阻觀察精確輸出與線性近似",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以滑動 $R_x$ 與電源電壓 $V_s$，即時比較精確橋間電壓 $V_g$ 與小訊號線性近似曲線的偏離程度。",
+          "<InteractiveExperiment id=\"WheatstoneBridgeSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-9da279d7",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-3-90e706",
+            "sectionTitle": "3. 互動實驗：調整待測電阻觀察精確輸出與線性近似",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以滑動 $R_x$ 與電源電壓 $V_s$，即時比較精確橋間電壓 $V_g$ 與小訊號線性近似曲線的偏離程度。",
+            "charStart": 1352,
+            "charEnd": 1417,
+            "contentHash": "9da279d77b9d0551f8c34ab15384ccf7936de12edf7c71099c551a1b3d6e9c28",
+            "contextNote": "3. 互動實驗：調整待測電阻觀察精確輸出與線性近似 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "WheatstoneBridgeSimulator"
+      },
+      {
+        "id": "sec-4-ec3fe6",
+        "title": "4. 模型邊界：表頭阻抗、導線電阻與自熱漂移",
+        "level": 2,
+        "paragraphs": [
+          "上述公式假設量測儀表輸入阻抗趨近無窮大；若接上低內阻檢流計，則須透過戴維南等效電路計入分流負載效應。實務高精密量測還須處理長導線電阻、溫度變化造成的電阻漂移（常用全橋或半橋溫度補償），以及激勵電流過大引起的電阻自熱效應。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-ac15c739",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-4-ec3fe6",
+            "sectionTitle": "4. 模型邊界：表頭阻抗、導線電阻與自熱漂移",
+            "paragraphIndex": 0,
+            "exactQuote": "上述公式假設量測儀表輸入阻抗趨近無窮大；若接上低內阻檢流計，則須透過戴維南等效電路計入分流負載效應。",
+            "charStart": 1485,
+            "charEnd": 1535,
+            "contentHash": "ac15c739a7695eda2ff6e049f551c317f257109e4e29e0a6441bf9ea881bffad",
+            "contextNote": "4. 模型邊界：表頭阻抗、導線電阻與自熱漂移 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-1b0b9eba",
+            "articleId": "art-wheatstone-bridge-null",
+            "sectionId": "sec-4-ec3fe6",
+            "sectionTitle": "4. 模型邊界：表頭阻抗、導線電阻與自熱漂移",
+            "paragraphIndex": 0,
+            "exactQuote": "實務高精密量測還須處理長導線電阻、溫度變化造成的電阻漂移（常用全橋或半橋溫度補償），以及激勵電流過大引起的電阻自熱效應。",
+            "charStart": 1536,
+            "charEnd": 1596,
+            "contentHash": "1b0b9ebadd639f33a3f46e57ecb94dda8397a1e56f9feb62201d6ac89ba21829",
+            "contextNote": "4. 模型邊界：表頭阻抗、導線電阻與自熱漂移 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1016,
+    "lastIndexedAt": "2026-12-21T02:07:41.477Z"
   },
   {
     "id": "art-exoplanet-transit",
@@ -89517,7 +90040,261 @@
       }
     ],
     "totalWordCount": 1679,
-    "lastIndexedAt": "2026-12-20T02:15:02.928Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.478Z"
+  },
+  {
+    "id": "art-wiens-displacement-law",
+    "slug": "wiens-displacement-law-stellar-color",
+    "version": 1,
+    "publishedDate": "2026-12-21",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "blackbody_spectral_peak",
+    "format": "depth",
+    "formatBadgeText": "熱輻射與天體物理",
+    "title": "表面越炙熱的恆星為何反而偏藍白色，較冷的卻偏橘紅？維恩位移定律",
+    "subtitle": "從普朗克黑體波長分布推導 λ_max T = b，看懂太陽為何峰值在綠光卻看起來是白色",
+    "summary": "對理想黑體而言，單位波長間隔內的光譜輻射度峰值波長 λ_max 與絕對溫度 T 成反比：λ_max T = b ≈ 2.897772 × 10⁻³ m·K。3,000 K 紅矮星峰值位於 965.9 nm（近紅外，可見光以紅端最強）；5,778 K 太陽峰值位於 501.5 nm（青綠波段，因同時涵蓋全可見光故呈白光）；10,000 K 高溫星峰值移至 289.8 nm（紫外，可見光以藍紫端最強）。",
+    "topicIds": [
+      "topic-thermodynamics-statmech",
+      "topic-astrophysics-cosmology"
+    ],
+    "tags": [
+      "維恩位移定律",
+      "黑體輻射",
+      "普朗克分布",
+      "恆星顏色",
+      "有效溫度"
+    ],
+    "difficultyLevel": "intro",
+    "interactiveComponent": "WienDisplacementSimulator",
+    "interactiveType": "wiens_displacement_law",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "日常直覺常把紅色聯想成「熱」、藍色聯想成「冷」，但夜空中的恆星與爐火裡的鐵塊恰好相反：較冷的參宿四閃著橘紅光芒，而表面高達上萬度的織女星卻透出耀眼的藍白色。這背後的物理規律，是德國物理學家維恩發現的黑體峰值位移定律。",
+    "quoteLead": "溫度越高，黑體輻射的能量重心越往短波長移動——從不可見的紅外線、紅光、白光一路推進到藍白與紫外線。",
+    "authors": [
+      {
+        "name": "MIRARI 熱輻射與天文物理組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-marr-2012",
+        "citation": "Marr, J. M., & Wilkin, F. P. (2012). \"A better presentation of Planck's radiation law.\" American Journal of Physics, 80(5), 399–405.",
+        "doi": "10.1119/1.3696974",
+        "url": "https://doi.org/10.1119/1.3696974"
+      },
+      {
+        "id": "ref-codata-2018",
+        "citation": "Tiesinga, E., Mohr, P. J., Newell, D. B., & Taylor, B. N. (2021). \"CODATA Recommended Values of the Fundamental Physical Constants: 2018.\" Reviews of Modern Physics, 93(2), 025010.",
+        "doi": "10.1103/RevModPhys.93.025010",
+        "url": "https://doi.org/10.1103/RevModPhys.93.025010"
+      }
+    ],
+    "contentHash": "22806e1c998ad8c7bdbab3a2a048cd9a1d4699fca553932450bda3e51a64cbf0",
+    "sections": [
+      {
+        "id": "sec-1-c581f0",
+        "title": "1. 維恩位移定律與按波長分布的峰值",
+        "level": 2,
+        "paragraphs": [
+          "對普朗克黑體輻射的單位波長光譜輻射度 $B_\\lambda(T)$ 對波長微分並令其為零，可得峰值波長 $\\lambda_{\\max}$ 與絕對溫度 $T$ 的反比關係，即維恩位移定律（Wien's displacement law）：",
+          "$$\n\\lambda_{\\max} T = b \\approx 2.897772 \\times 10^{-3}\\ \\mathrm{m\\cdot K}\n$$",
+          "必須留意：此處的 $\\lambda_{\\max}$ 是**按單位波長間隔（$B_\\lambda$）**定義的峰值；若改為按單位頻率間隔（$B_\\nu$）求峰值，因 $d\\nu = -(c/\\lambda^2)\\,d\\lambda$ 的座標變換因子，峰值頻率對應的波長 $c/\\nu_{\\max}$ 會長約 $1.76$ 倍，兩者不可混為一談。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-bc532831",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-1-c581f0",
+            "sectionTitle": "1. 維恩位移定律與按波長分布的峰值",
+            "paragraphIndex": 0,
+            "exactQuote": "對普朗克黑體輻射的單位波長光譜輻射度 $B_\\lambda(T)$ 對波長微分並令其為零，可得峰值波長 $\\lambda_{\\max}$ 與絕對溫度 $T$ 的反比關係，即維恩位移定律（Wien's displacement law）：",
+            "charStart": 0,
+            "charEnd": 118,
+            "contentHash": "bc5328319a8897b53a48a1fe4fba2b953e1530ec909184cf821f81227853fa6d",
+            "contextNote": "1. 維恩位移定律與按波長分布的峰值 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-4bddaae9",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-1-c581f0",
+            "sectionTitle": "1. 維恩位移定律與按波長分布的峰值",
+            "paragraphIndex": 2,
+            "exactQuote": "必須留意：此處的 $\\lambda_{\\max}$ 是**按單位波長間隔（$B_\\lambda$）**定義的峰值；若改為按單位頻率間隔（$B_\\nu$）求峰值，因 $d\\nu = -(c/\\lambda^2)\\,d\\lambda$ 的座標變換因子，峰值頻率對應的波長 $c/\\nu_{\\max}$ 會長約 $1.76$ 倍，兩者不可混為一談。",
+            "charStart": 239,
+            "charEnd": 410,
+            "contentHash": "4bddaae9da4e1f7810997ecb77b25cbbe32aed620bbeeb96c5674ddc203859ab",
+            "contextNote": "1. 維恩位移定律與按波長分布的峰值 · 第 3 段"
+          }
+        ],
+        "formulas": [
+          "$$\n\\lambda_{\\max} T = b \\approx 2.897772 \\times 10^{-3}\\ \\mathrm{m\\cdot K}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-0495a0",
+        "title": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+        "level": 2,
+        "paragraphs": [
+          "以 $b = 2,897,771.955\\ \\mathrm{nm\\cdot K}$ 代入理想黑體模型：",
+          "- **$T = 3,000\\ \\mathrm{K}$（低溫紅矮星／白熾燈絲參考）**：$\\lambda_{\\max} = 965.9\\ \\mathrm{nm}$（近紅外區）。雖然峰值不在可見光內，但在 $380\\text{–}750\\ \\mathrm{nm}$ 可見光波段中以紅端強度最高，故呈現橘紅色。\n- **$T = 5,778\\ \\mathrm{K}$（太陽有效溫度）**：$\\lambda_{\\max} = 501.5\\ \\mathrm{nm}$（青綠光波段）。然而黑體光譜極寬，紅、綠、藍波段同時都有強烈輸出，混合後在人眼視覺中呈現接近純白（大氣瑞利散射才使低仰角夕陽偏黃紅），因此宇宙中不會出現看起來純綠色的黑體恆星。\n- **$T = 10,000\\ \\mathrm{K}$（織女星級高溫恆星）**：$\\lambda_{\\max} = 289.8\\ \\mathrm{nm}$（紫外線區）。可見光波段中以藍紫端最強，故呈現藍白色。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-fcfc4724",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-2-0495a0",
+            "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+            "paragraphIndex": 0,
+            "exactQuote": "以 $b = 2,897,771.955\\ \\mathrm{nm\\cdot K}$ 代入理想黑體模型：",
+            "charStart": 584,
+            "charEnd": 635,
+            "contentHash": "fcfc4724702826b95ea429e4f41827b7ebf1cc1ee67b2ab936f25dcfb1479120",
+            "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-d14d9700",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-2-0495a0",
+            "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+            "paragraphIndex": 1,
+            "exactQuote": "- **$T = 3,000\\ \\mathrm{K}$（低溫紅矮星／白熾燈絲參考）**：$\\lambda_{\\max} = 965.9\\ \\mathrm{nm}$（近紅外區）。",
+            "charStart": 689,
+            "charEnd": 777,
+            "contentHash": "d14d9700710e39d421a63c37e8282d89faf46827771955dcfa26fee16d0538d9",
+            "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-4580fb60",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-2-0495a0",
+            "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+            "paragraphIndex": 1,
+            "exactQuote": "雖然峰值不在可見光內，但在 $380\\text{–}750\\ \\mathrm{nm}$ 可見光波段中以紅端強度最高，故呈現橘紅色。",
+            "charStart": 778,
+            "charEnd": 843,
+            "contentHash": "4580fb600b52d73ccdd25d7d25020ca28a3e3088bcda6b79da15151417ccde76",
+            "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-3cbfca89",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-2-0495a0",
+            "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+            "paragraphIndex": 1,
+            "exactQuote": "- **$T = 5,778\\ \\mathrm{K}$（太陽有效溫度）**：$\\lambda_{\\max} = 501.5\\ \\mathrm{nm}$（青綠光波段）。",
+            "charStart": 844,
+            "charEnd": 927,
+            "contentHash": "3cbfca89a3da8f6c2a9270e7660222662a4828e8e7ba6f9f34aa8f335b87f9d9",
+            "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-2eee7634",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-2-0495a0",
+            "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+            "paragraphIndex": 1,
+            "exactQuote": "然而黑體光譜極寬，紅、綠、藍波段同時都有強烈輸出，混合後在人眼視覺中呈現接近純白（大氣瑞利散射才使低仰角夕陽偏黃紅），因此宇宙中不會出現看起來純綠色的黑體恆星。",
+            "charStart": 928,
+            "charEnd": 1008,
+            "contentHash": "2eee763443371392af2e7942e44dbb62f0d4850e8cc3f8cbf57a7bf99c588fa6",
+            "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-f575d3c0",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-2-0495a0",
+            "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+            "paragraphIndex": 1,
+            "exactQuote": "- **$T = 10,000\\ \\mathrm{K}$（織女星級高溫恆星）**：$\\lambda_{\\max} = 289.8\\ \\mathrm{nm}$（紫外線區）。",
+            "charStart": 1009,
+            "charEnd": 1094,
+            "contentHash": "f575d3c0eaec01db9186e70c9e68ce31732f31482f84e5d878169ab234473b06",
+            "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-17a1af96",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-2-0495a0",
+            "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+            "paragraphIndex": 1,
+            "exactQuote": "可見光波段中以藍紫端最強，故呈現藍白色。",
+            "charStart": 1095,
+            "charEnd": 1115,
+            "contentHash": "17a1af960d5d4ecf79cbaee69366bf54eb29e6434c5afa10c103843d0ca5df48",
+            "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-a0b32a",
+        "title": "3. 互動實驗：調整黑體溫度觀察峰值位移",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以切換 $3,000\\ \\mathrm{K}$、$5,778\\ \\mathrm{K}$ 與 $10,000\\ \\mathrm{K}$，或滑動溫度 $T$，即時觀察正規化普朗克光譜 $B_\\lambda$ 與峰值波長 $\\lambda_{\\max}$ 相對可見光區（$380\\text{–}750\\ \\mathrm{nm}$）的移動。",
+          "<InteractiveExperiment id=\"WienDisplacementSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-a0e6f711",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-3-a0b32a",
+            "sectionTitle": "3. 互動實驗：調整黑體溫度觀察峰值位移",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以切換 $3,000\\ \\mathrm{K}$、$5,778\\ \\mathrm{K}$ 與 $10,000\\ \\mathrm{K}$，或滑動溫度 $T$，即時觀察正規化普朗克光譜 $B_\\lambda$ 與峰值波長 $\\lambda_{\\max}$ 相對可見光區（$380\\text{–}750\\ \\mathrm{nm}$）的移動。",
+            "charStart": 1541,
+            "charEnd": 1717,
+            "contentHash": "a0e6f711cde136b87b6292a3f023b5a0ec9969c36ddc8a47d0e673504447ef38",
+            "contextNote": "3. 互動實驗：調整黑體溫度觀察峰值位移 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "WienDisplacementSimulator"
+      },
+      {
+        "id": "sec-4-d8a991",
+        "title": "4. 模型邊界：真實恆星大氣吸收線與非黑體發射",
+        "level": 2,
+        "paragraphs": [
+          "真實恆星並非完美黑體：恆星大氣層中的氫、氦與金屬元素會產生夫朗和斐吸收線與連續譜邊緣（例如巴耳末跳躍），使實測光譜略微偏離理想普朗克曲線。此外，霓虹燈、雷射與星雲發射線屬於非熱輻射或線譜發射，不能直接套用維恩位移定律反推溫度。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-d7b0390b",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-4-d8a991",
+            "sectionTitle": "4. 模型邊界：真實恆星大氣吸收線與非黑體發射",
+            "paragraphIndex": 0,
+            "exactQuote": "真實恆星並非完美黑體：恆星大氣層中的氫、氦與金屬元素會產生夫朗和斐吸收線與連續譜邊緣（例如巴耳末跳躍），使實測光譜略微偏離理想普朗克曲線。",
+            "charStart": 1896,
+            "charEnd": 1965,
+            "contentHash": "d7b0390b4c92e86271bca536b8bf8a66b1fffc0cd1b1c1ae6927134b5788f7aa",
+            "contextNote": "4. 模型邊界：真實恆星大氣吸收線與非黑體發射 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-3dc3a118",
+            "articleId": "art-wiens-displacement-law",
+            "sectionId": "sec-4-d8a991",
+            "sectionTitle": "4. 模型邊界：真實恆星大氣吸收線與非黑體發射",
+            "paragraphIndex": 0,
+            "exactQuote": "此外，霓虹燈、雷射與星雲發射線屬於非熱輻射或線譜發射，不能直接套用維恩位移定律反推溫度。",
+            "charStart": 1966,
+            "charEnd": 2010,
+            "contentHash": "3dc3a1186dd5d083f8b6274f898acf6bb5a6d6227c52d762d7f9a8d5c6ce50fb",
+            "contextNote": "4. 模型邊界：真實恆星大氣吸收線與非黑體發射 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1201,
+    "lastIndexedAt": "2026-12-21T02:07:41.478Z"
   },
   {
     "id": "art-mammoth-chromoglass",
@@ -90319,7 +91096,7 @@
       }
     ],
     "totalWordCount": 5153,
-    "lastIndexedAt": "2026-12-20T02:15:02.929Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.479Z"
   },
   {
     "id": "art-young-laplace-bubble-pressure",
@@ -90651,6 +91428,6 @@
       }
     ],
     "totalWordCount": 2169,
-    "lastIndexedAt": "2026-12-20T02:15:02.930Z"
+    "lastIndexedAt": "2026-12-21T02:07:41.482Z"
   }
 ]

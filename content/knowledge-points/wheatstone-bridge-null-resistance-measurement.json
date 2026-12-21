@@ -1,0 +1,33 @@
+{
+  "articleId": "art-wheatstone-bridge-null",
+  "slug": "wheatstone-bridge-null-resistance-measurement",
+  "title": "量測微小的電阻變化，為何要用四顆電阻搭成電橋？惠斯通電橋與零位平衡",
+  "knowledgePoints": [
+    {
+      "id": "kp-wheatstone-1",
+      "label": "惠斯通電橋零位平衡與小訊號靈敏度",
+      "suggestedQuestion": "為什麼惠斯通電橋的零位平衡條件不受電源電壓微小波動影響？",
+      "keywords": [
+        "惠斯通電橋",
+        "零位量測",
+        "分壓電路",
+        "應變規"
+      ],
+      "plainExplanation": "橋間電位差 V_g = V_s[R_x/(R_3+R_x) − R_2/(R_1+R_2)]，當 R_x/R_3 = R_2/R_1 時恆為零。10 V / 1,000 Ω 對稱電橋在 +1% 時得 +24.876 mV，+10% 時得 +238.095 mV。",
+      "anchorSentenceId": "sent-b937ab12"
+    },
+    {
+      "id": "kp-wheatstone-2",
+      "label": "大偏移非線性與表頭負載邊界",
+      "suggestedQuestion": "什麼情況下不能直接套用惠斯通電橋的小訊號線性近似公式？",
+      "keywords": [
+        "非線性偏離",
+        "戴維南等效",
+        "溫度補償",
+        "自熱效應"
+      ],
+      "plainExplanation": "當 ΔR/R₀ 達 10% 以上時精確值與線性近似顯著偏離；實務亦須考量低內阻檢流計分流、導線電阻與溫度漂移補償。",
+      "anchorSentenceId": "sent-837cd9a7"
+    }
+  ]
+}

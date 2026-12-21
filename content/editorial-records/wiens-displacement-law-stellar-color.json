@@ -1,0 +1,96 @@
+{
+  "articleId": "art-wiens-displacement-law",
+  "slug": "wiens-displacement-law-stellar-color",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-21T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-marr-2012",
+        "citation": "Marr, J. M., & Wilkin, F. P. (2012). \"A better presentation of Planck's radiation law.\" American Journal of Physics, 80(5), 399–405.",
+        "doi": "10.1119/1.3696974",
+        "peerReviewStatus": "已完成同行評審 (American Journal of Physics)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Jonathan M. Marr (Union College)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Am. J. Phys. Vol. 80, No. 5, pp. 399–405 (2012), DOI: 10.1119/1.3696974：確認按波長 B_λ 與按頻率 B_ν 峰值之座標變換差異。"
+        },
+        "verifiedClaims": [
+          "按波長分布峰值 λ_max 與按頻率分布峰值 c/ν_max 不同（相差約 1.76 倍）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "維恩位移定律 λ_max T = b 對應單位波長間隔之光譜輻射度峰值"
+          ],
+          "empiricalFindings": [
+            "5,778 K 太陽因寬頻涵蓋全可見光而在人眼視覺中呈白色，無純綠色黑體恆星"
+          ],
+          "hypothesesAndModels": [
+            "理想黑體普朗克分布模型，忽略恆星大氣吸收線"
+          ]
+        }
+      },
+      {
+        "id": "ref-codata-2018",
+        "citation": "Tiesinga, E., Mohr, P. J., Newell, D. B., & Taylor, B. N. (2021). \"CODATA Recommended Values of the Fundamental Physical Constants: 2018.\" Reviews of Modern Physics, 93(2), 025010.",
+        "doi": "10.1103/RevModPhys.93.025010",
+        "peerReviewStatus": "已完成同行評審 (Reviews of Modern Physics, CODATA 2018)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Eite Tiesinga (NIST)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Rev. Mod. Phys. 93, 025010 (2021), DOI: 10.1103/RevModPhys.93.025010：確認維恩位移常數 b = 2.897771955 × 10⁻³ m·K。"
+        },
+        "verifiedClaims": [
+          "3,000 K → 965.9 nm、5,778 K → 501.5 nm、10,000 K → 289.8 nm"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "CODATA 2018 維恩位移常數 b"
+          ],
+          "empiricalFindings": [
+            "恆星色指數與有效溫度具單調對應關係"
+          ],
+          "hypothesesAndModels": [
+            "模擬器繪製正規化 B_λ 曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\lambda_{\\max} T = b \\approx 2.897772 \\times 10^{-3}\\ \\mathrm{m\\cdot K}",
+        "unitConsistency": "(m)(K) = m·K，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 λ_max = b/T 與正規化普朗克函數 B_λ(T) 繪製 150–1,600 nm 光譜",
+      "numericalMethod": "精確解析計算，3,000/5,778/10,000 K 輸出 965.9/501.5/289.8 nm",
+      "modelAssumptionsAndLimits": "理想黑體按波長分布模型，未含恆星大氣吸收線與非熱輻射"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "高溫恆星反偏藍白 -> 維恩位移定律與波長/頻率峰值區別 -> 三溫度對照與無綠星原因 -> 互動光譜模擬器 -> 大氣吸收線與非熱輻射邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "維恩位移常數（Wien's Displacement Constant, b）",
+        "intuitiveExplanation": "將理想黑體按波長分布的峰值波長與絕對溫度相乘所得的普適常數，約 2.898 × 10⁻³ m·K"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼表面越炙熱的恆星反而偏藍白色，較冷的卻偏橘紅？",
+    "interactiveRole": "WienDisplacementSimulator 讓讀者切換 3,000/5,778/10,000 K 觀察峰值波長相對可見光區的移動"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分按波長分布 B_λ 與按頻率分布 B_ν 之峰值差異，並說明太陽峰值在 501.5 nm 卻呈白光的原因"
+  ],
+  "unconfirmedLimits": [
+    "未納入恆星大氣夫朗和斐吸收線與星際紅化效應"
+  ]
+}

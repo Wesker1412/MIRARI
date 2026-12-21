@@ -150,6 +150,9 @@ import { BalmerSpectrumSimulator } from '../article/BalmerSpectrumSimulator';
 import { SimplePendulumSimulator } from '../article/SimplePendulumSimulator';
 import { DecibelScaleSimulator } from '../article/DecibelScaleSimulator';
 import { EscapeVelocitySimulator } from '../article/EscapeVelocitySimulator';
+import { BarometricFormulaSimulator } from '../article/BarometricFormulaSimulator';
+import { WheatstoneBridgeSimulator } from '../article/WheatstoneBridgeSimulator';
+import { WienDisplacementSimulator } from '../article/WienDisplacementSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1779,6 +1782,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['逃逸速度', '重力位能', '圓軌道速度', '天體力學'],
     component: EscapeVelocitySimulator,
+  },
+  BarometricFormulaSimulator: {
+    id: 'BarometricFormulaSimulator',
+    nameZh: '等溫大氣氣壓高度模擬器',
+    descriptionZh: '於乾燥等溫理想大氣模型計算 P(z) = P₀ exp(−z/H) 與標尺高度 H = RT/(Mg)，對照 288.15 K 下玉山（63.42 kPa）與聖母峰（35.49 kPa）。',
+    parameters: [],
+    keyConcepts: ['氣壓高度公式', '標尺高度', '靜力平衡', '等溫大氣'],
+    component: BarometricFormulaSimulator,
+  },
+  WheatstoneBridgeSimulator: {
+    id: 'WheatstoneBridgeSimulator',
+    nameZh: '對稱惠斯通電橋模擬器',
+    descriptionZh: '計算對稱惠斯通電橋精確橋間電壓 V_g 與小訊號線性近似，對照 1,000 Ω 基準在 +1%（+24.876 mV）與 +10%（+238.095 mV）之非線性偏離。',
+    parameters: [],
+    keyConcepts: ['惠斯通電橋', '零位量測', '分壓電路', '應變規'],
+    component: WheatstoneBridgeSimulator,
+  },
+  WienDisplacementSimulator: {
+    id: 'WienDisplacementSimulator',
+    nameZh: '維恩位移定律與黑體光譜模擬器',
+    descriptionZh: '繪製正規化普朗克光譜 B_λ 與峰值波長 λ_max = b/T，對照 3,000 K（965.9 nm）、5,778 K（501.5 nm）與 10,000 K（289.8 nm）。',
+    parameters: [],
+    keyConcepts: ['維恩位移定律', '黑體輻射', '普朗克分布', '恆星顏色'],
+    component: WienDisplacementSimulator,
   },
 };
 

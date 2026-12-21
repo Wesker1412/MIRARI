@@ -6785,6 +6785,152 @@
       "contextNote": "從微米演算法到控制論與模型物理邊界 · 第 4 段"
     }
   ],
+  "art-barometric-scale-height": [
+    {
+      "sentenceId": "sent-5c979666",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-1-c57079",
+      "sectionTitle": "1. 靜力平衡與等溫標尺高度",
+      "paragraphIndex": 0,
+      "exactQuote": "在靜止大氣中，任意薄層空氣上下兩面的壓力差必須恰好撐住該層空氣的重量，此即靜力平衡 $dP/dz = -\\rho g$。",
+      "charStart": 0,
+      "charEnd": 60,
+      "contentHash": "5c9796665766eefb3924c67ba49bb361c7c7fcdd5b4187216cb6628489add109",
+      "contextNote": "1. 靜力平衡與等溫標尺高度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-747a3c3f",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-1-c57079",
+      "sectionTitle": "1. 靜力平衡與等溫標尺高度",
+      "paragraphIndex": 0,
+      "exactQuote": "若進一步假設空氣為均勻組成的乾燥理想氣體（$\\rho = PM/(RT)$），且溫度 $T$ 與重力加速度 $g$ 不隨高度變化，代入積分便得到等溫氣壓高度公式：",
+      "charStart": 61,
+      "charEnd": 142,
+      "contentHash": "747a3c3f405e191ac1dce7519ddb01fc7b05dc5a88f292235f53d89364aa776b",
+      "contextNote": "1. 靜力平衡與等溫標尺高度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-9d888bbb",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-1-c57079",
+      "sectionTitle": "1. 靜力平衡與等溫標尺高度",
+      "paragraphIndex": 2,
+      "exactQuote": "其中 $R = 8.31446\\ \\mathrm{J/(mol\\cdot K)}$ 為理想氣體常數，$M = 0.0289644\\ \\mathrm{kg/mol}$ 為乾燥空氣平均莫耳質量，$g = 9.80665\\ \\mathrm{m/s^2}$。",
+      "charStart": 286,
+      "charEnd": 411,
+      "contentHash": "9d888bbb5da72b8809486ad13b369fd4624706a8488a4ad6732d0ff8195fb9b6",
+      "contextNote": "1. 靜力平衡與等溫標尺高度 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-f9fc5418",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-1-c57079",
+      "sectionTitle": "1. 靜力平衡與等溫標尺高度",
+      "paragraphIndex": 2,
+      "exactQuote": "標尺高度 $H$ 代表氣壓降至海平面 $1/e$（約 $36.79\\%$）所需的垂直高度，而氣壓減半的高度為 $z_{1/2} = H \\ln 2$。",
+      "charStart": 412,
+      "charEnd": 487,
+      "contentHash": "f9fc5418353232d0787775b9148f92caf14b265849518d4faf537dab6694aab3",
+      "contextNote": "1. 靜力平衡與等溫標尺高度 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-01aeb2fb",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-2-142c2c",
+      "sectionTitle": "2. 15°C 等溫模型的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "取標準海平面參考條件 $T = 288.15\\ \\mathrm{K}$（$15.0^\\circ\\mathrm{C}$）、$P_0 = 101.325\\ \\mathrm{kPa}$：",
+      "charStart": 690,
+      "charEnd": 780,
+      "contentHash": "01aeb2fb0152da4169ac273d8e351b891800217dfd2dcd23049f21a5e94522bd",
+      "contextNote": "2. 15°C 等溫模型的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c980c118",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-2-142c2c",
+      "sectionTitle": "2. 15°C 等溫模型的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **標尺高度與半壓高度**：$H = 8.435\\ \\mathrm{km}$，半壓高度 $z_{1/2} = 5.846\\ \\mathrm{km}$。",
+      "charStart": 873,
+      "charEnd": 950,
+      "contentHash": "c980c118bbdbb60b3f502a3b660d8fe6ca3e9545464161ba2bf05eaf59a9748b",
+      "contextNote": "2. 15°C 等溫模型的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-cffd7944",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-2-142c2c",
+      "sectionTitle": "2. 15°C 等溫模型的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **玉山參考海拔（$z = 3.952\\ \\mathrm{km}$）**：等溫模型氣壓為 $63.42\\ \\mathrm{kPa}$（海平面的 $62.6\\%$）。",
+      "charStart": 951,
+      "charEnd": 1035,
+      "contentHash": "cffd794408a7fdf31e787385118917b7348ef5843f524da799f8370e44ea3af6",
+      "contextNote": "2. 15°C 等溫模型的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-5c0327b5",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-2-142c2c",
+      "sectionTitle": "2. 15°C 等溫模型的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **聖母峰參考海拔（$z = 8.849\\ \\mathrm{km}$）**：等溫模型氣壓為 $35.49\\ \\mathrm{kPa}$（海平面的 $35.0\\%$）。",
+      "charStart": 1036,
+      "charEnd": 1121,
+      "contentHash": "5c0327b5c86069aa4e6fdc22845c828930563c444256f598a4d99baade318127",
+      "contextNote": "2. 15°C 等溫模型的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-dbf9af52",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-3-ed9348",
+      "sectionTitle": "3. 互動實驗：調整等溫溫度與海拔高度",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以滑動大氣溫度 $T$ 與海拔高度 $z$，觀察標尺高度 $H$ 如何隨溫度線性伸展（暖空氣膨脹使高空壓降變緩），並即時對照各海拔的等溫模型氣壓。",
+      "charStart": 1372,
+      "charEnd": 1455,
+      "contentHash": "dbf9af52c1bd733d3b24b3c1dc6c94a39525cabe4258512fab533b562cd443a2",
+      "contextNote": "3. 互動實驗：調整等溫溫度與海拔高度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-fe410c4d",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-4-fd4367",
+      "sectionTitle": "4. 模型邊界：等溫近似與真實對流層溫度遞減",
+      "paragraphIndex": 0,
+      "exactQuote": "真實對流層並非等溫：在國際標準大氣（ISA）中，海平面至 $11\\ \\mathrm{km}$ 之間溫度平均每公里下降約 $6.5\\ \\mathrm{K}$。",
+      "charStart": 1541,
+      "charEnd": 1619,
+      "contentHash": "fe410c4d55a7721a45597038bd5e9882048498e898ece43fd326a206557d6f20",
+      "contextNote": "4. 模型邊界：等溫近似與真實對流層溫度遞減 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-0357dc52",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-4-fd4367",
+      "sectionTitle": "4. 模型邊界：等溫近似與真實對流層溫度遞減",
+      "paragraphIndex": 0,
+      "exactQuote": "高空較冷的空氣密度較高，使氣壓隨高度下降得比 $288.15\\ \\mathrm{K}$ 等溫模型更快——例如聖母峰頂的 ISA 標準氣壓約為 $31.4\\ \\mathrm{kPa}$，明顯低於等溫模型估計的 $35.49\\ \\mathrm{kPa}$。",
+      "charStart": 1620,
+      "charEnd": 1746,
+      "contentHash": "0357dc5288985214f726ec2fce4553d071b2b877291bb1b326f409c4eb88ad63",
+      "contextNote": "4. 模型邊界：等溫近似與真實對流層溫度遞減 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-89e4b882",
+      "articleId": "art-barometric-scale-height",
+      "sectionId": "sec-4-fd4367",
+      "sectionTitle": "4. 模型邊界：等溫近似與真實對流層溫度遞減",
+      "paragraphIndex": 0,
+      "exactQuote": "此外，水氣含量、天氣系統高低壓與超高空重力減弱也會造成偏離。",
+      "charStart": 1747,
+      "charEnd": 1777,
+      "contentHash": "89e4b882e4483d711cd63c996a46efe66dfb702448e4ae40c770a10d0ff92d0c",
+      "contextNote": "4. 模型邊界：等溫近似與真實對流層溫度遞減 · 第 1 段"
+    }
+  ],
   "art-bb84-quantum-key-distribution": [
     {
       "sentenceId": "sent-d236da4d",
@@ -68299,6 +68445,164 @@
       "contextNote": "九、科學邊界 · 第 3 段"
     }
   ],
+  "art-wheatstone-bridge-null": [
+    {
+      "sentenceId": "sent-b937ab12",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-1-830832",
+      "sectionTitle": "1. 橋間電位差與零位平衡條件",
+      "paragraphIndex": 0,
+      "exactQuote": "將四顆電阻 $R_1, R_2, R_3, R_x$ 接成兩條並聯分壓臂並施加理想直流電源 $V_s$。",
+      "charStart": 0,
+      "charEnd": 52,
+      "contentHash": "b937ab1266e46a91360ecd704cf76d91f50f383b6e0e8b79ef9f10418b29da8f",
+      "contextNote": "1. 橋間電位差與零位平衡條件 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c04313b0",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-1-830832",
+      "sectionTitle": "1. 橋間電位差與零位平衡條件",
+      "paragraphIndex": 0,
+      "exactQuote": "若中點接上理想高輸入阻抗電壓表（忽略表頭分流電流），兩中點間的電位差為：",
+      "charStart": 53,
+      "charEnd": 89,
+      "contentHash": "c04313b0ffe5736f95e499a6d93339b480f3f07592810d1a5e857b25316f7a93",
+      "contextNote": "1. 橋間電位差與零位平衡條件 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-91444066",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-1-830832",
+      "sectionTitle": "1. 橋間電位差與零位平衡條件",
+      "paragraphIndex": 2,
+      "exactQuote": "當滿足平衡條件 $\\frac{R_x}{R_3} = \\frac{R_2}{R_1}$ 時，$V_g = 0$。",
+      "charStart": 180,
+      "charEnd": 236,
+      "contentHash": "914440665b295db4517572b89b2ab8dfd56b992ed0e3c7a9fab2661ee94c5fe0",
+      "contextNote": "1. 橋間電位差與零位平衡條件 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-68414a7d",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-1-830832",
+      "sectionTitle": "1. 橋間電位差與零位平衡條件",
+      "paragraphIndex": 2,
+      "exactQuote": "這個「零位平衡」點完全不取決於電源電壓 $V_s$ 的精確數值——即使電池電壓略微漂移，平衡點依然維持為零。",
+      "charStart": 237,
+      "charEnd": 291,
+      "contentHash": "68414a7d7be405a49960fd10538e863700b1100172e5c6498535d9a21505212f",
+      "contextNote": "1. 橋間電位差與零位平衡條件 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-1f0796a0",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-2-8eb240",
+      "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+      "paragraphIndex": 0,
+      "exactQuote": "在應變規量測中，常取對稱基準 $R_1 = R_2 = R_3 = R_0$，並令 $R_x = R_0 + \\Delta R$。",
+      "charStart": 404,
+      "charEnd": 469,
+      "contentHash": "1f0796a039b73463426a240691b3b7d9eee9e254f328af4e78bbc6b306838ea8",
+      "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-837cd9a7",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-2-8eb240",
+      "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+      "paragraphIndex": 0,
+      "exactQuote": "當 $|\\Delta R| \\ll R_0$ 時，上式可線性近似為：",
+      "charStart": 470,
+      "charEnd": 504,
+      "contentHash": "837cd9a73d7c93065a1c2f9305156592b1450e2aa784f9e204215415d34c6fc3",
+      "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-982b76bd",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-2-8eb240",
+      "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+      "paragraphIndex": 2,
+      "exactQuote": "以 $V_s = 10.0\\ \\mathrm{V}$、$R_0 = 1,000\\ \\Omega$ 的理想對稱電橋為例：",
+      "charStart": 606,
+      "charEnd": 665,
+      "contentHash": "982b76bdcf8ad0e07c1b613474b0ddc962d22525fde29e1345c9be8f530c660f",
+      "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-e24774a5",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-2-8eb240",
+      "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+      "paragraphIndex": 3,
+      "exactQuote": "- **$R_x = 1,000\\ \\Omega$（$\\Delta R = 0$）**：精確平衡，$V_g = 0.000\\ \\mathrm{mV}$。",
+      "charStart": 727,
+      "charEnd": 803,
+      "contentHash": "e24774a52e121989808a08be7be5fe7c720ef43358637735b083bfb613df4a20",
+      "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-afcd8ab9",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-2-8eb240",
+      "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+      "paragraphIndex": 3,
+      "exactQuote": "- **$R_x = 1,010\\ \\Omega$（$+1.0\\%$）**：精確值 $V_g = +24.876\\ \\mathrm{mV}$，線性近似為 $+25.000\\ \\mathrm{mV}$，兩者極為接近。",
+      "charStart": 804,
+      "charEnd": 911,
+      "contentHash": "afcd8ab96833d833cca4bf89c6c5a8497f4d496ee91ae6883f8ba13ce4996b83",
+      "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-b6a18304",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-2-8eb240",
+      "sectionTitle": "2. 對稱電橋的微小變化線性區與大偏移非線性",
+      "paragraphIndex": 3,
+      "exactQuote": "- **$R_x = 1,100\\ \\Omega$（$+10.0\\%$）**：精確值 $V_g = +238.095\\ \\mathrm{mV}$，已明顯低於線性近似的 $+250.000\\ \\mathrm{mV}$，顯示大偏移時必須使用完整非線性公式。",
+      "charStart": 912,
+      "charEnd": 1038,
+      "contentHash": "b6a183041da9c4d07534dd682c3fcac82184dbcc1656edeeb04f43d48702a78f",
+      "contextNote": "2. 對稱電橋的微小變化線性區與大偏移非線性 · 第 4 段"
+    },
+    {
+      "sentenceId": "sent-9da279d7",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-3-90e706",
+      "sectionTitle": "3. 互動實驗：調整待測電阻觀察精確輸出與線性近似",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以滑動 $R_x$ 與電源電壓 $V_s$，即時比較精確橋間電壓 $V_g$ 與小訊號線性近似曲線的偏離程度。",
+      "charStart": 1352,
+      "charEnd": 1417,
+      "contentHash": "9da279d77b9d0551f8c34ab15384ccf7936de12edf7c71099c551a1b3d6e9c28",
+      "contextNote": "3. 互動實驗：調整待測電阻觀察精確輸出與線性近似 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-ac15c739",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-4-ec3fe6",
+      "sectionTitle": "4. 模型邊界：表頭阻抗、導線電阻與自熱漂移",
+      "paragraphIndex": 0,
+      "exactQuote": "上述公式假設量測儀表輸入阻抗趨近無窮大；若接上低內阻檢流計，則須透過戴維南等效電路計入分流負載效應。",
+      "charStart": 1485,
+      "charEnd": 1535,
+      "contentHash": "ac15c739a7695eda2ff6e049f551c317f257109e4e29e0a6441bf9ea881bffad",
+      "contextNote": "4. 模型邊界：表頭阻抗、導線電阻與自熱漂移 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-1b0b9eba",
+      "articleId": "art-wheatstone-bridge-null",
+      "sectionId": "sec-4-ec3fe6",
+      "sectionTitle": "4. 模型邊界：表頭阻抗、導線電阻與自熱漂移",
+      "paragraphIndex": 0,
+      "exactQuote": "實務高精密量測還須處理長導線電阻、溫度變化造成的電阻漂移（常用全橋或半橋溫度補償），以及激勵電流過大引起的電阻自熱效應。",
+      "charStart": 1536,
+      "charEnd": 1596,
+      "contentHash": "1b0b9ebadd639f33a3f46e57ecb94dda8397a1e56f9feb62201d6ac89ba21829",
+      "contextNote": "4. 模型邊界：表頭阻抗、導線電阻與自熱漂移 · 第 1 段"
+    }
+  ],
   "art-exoplanet-transit": [
     {
       "sentenceId": "sent-2c6fedb2",
@@ -68683,6 +68987,152 @@
       "charEnd": 2984,
       "contentHash": "f5768fa25d17294c77caffcce69ab26c6ae753589dfbd47c06f0a744fab6d9ea",
       "contextNote": "五、延伸：用星光穿透外星大氣 · 第 3 段"
+    }
+  ],
+  "art-wiens-displacement-law": [
+    {
+      "sentenceId": "sent-bc532831",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-1-c581f0",
+      "sectionTitle": "1. 維恩位移定律與按波長分布的峰值",
+      "paragraphIndex": 0,
+      "exactQuote": "對普朗克黑體輻射的單位波長光譜輻射度 $B_\\lambda(T)$ 對波長微分並令其為零，可得峰值波長 $\\lambda_{\\max}$ 與絕對溫度 $T$ 的反比關係，即維恩位移定律（Wien's displacement law）：",
+      "charStart": 0,
+      "charEnd": 118,
+      "contentHash": "bc5328319a8897b53a48a1fe4fba2b953e1530ec909184cf821f81227853fa6d",
+      "contextNote": "1. 維恩位移定律與按波長分布的峰值 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-4bddaae9",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-1-c581f0",
+      "sectionTitle": "1. 維恩位移定律與按波長分布的峰值",
+      "paragraphIndex": 2,
+      "exactQuote": "必須留意：此處的 $\\lambda_{\\max}$ 是**按單位波長間隔（$B_\\lambda$）**定義的峰值；若改為按單位頻率間隔（$B_\\nu$）求峰值，因 $d\\nu = -(c/\\lambda^2)\\,d\\lambda$ 的座標變換因子，峰值頻率對應的波長 $c/\\nu_{\\max}$ 會長約 $1.76$ 倍，兩者不可混為一談。",
+      "charStart": 239,
+      "charEnd": 410,
+      "contentHash": "4bddaae9da4e1f7810997ecb77b25cbbe32aed620bbeeb96c5674ddc203859ab",
+      "contextNote": "1. 維恩位移定律與按波長分布的峰值 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-fcfc4724",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-2-0495a0",
+      "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+      "paragraphIndex": 0,
+      "exactQuote": "以 $b = 2,897,771.955\\ \\mathrm{nm\\cdot K}$ 代入理想黑體模型：",
+      "charStart": 584,
+      "charEnd": 635,
+      "contentHash": "fcfc4724702826b95ea429e4f41827b7ebf1cc1ee67b2ab936f25dcfb1479120",
+      "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-d14d9700",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-2-0495a0",
+      "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$T = 3,000\\ \\mathrm{K}$（低溫紅矮星／白熾燈絲參考）**：$\\lambda_{\\max} = 965.9\\ \\mathrm{nm}$（近紅外區）。",
+      "charStart": 689,
+      "charEnd": 777,
+      "contentHash": "d14d9700710e39d421a63c37e8282d89faf46827771955dcfa26fee16d0538d9",
+      "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-4580fb60",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-2-0495a0",
+      "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+      "paragraphIndex": 1,
+      "exactQuote": "雖然峰值不在可見光內，但在 $380\\text{–}750\\ \\mathrm{nm}$ 可見光波段中以紅端強度最高，故呈現橘紅色。",
+      "charStart": 778,
+      "charEnd": 843,
+      "contentHash": "4580fb600b52d73ccdd25d7d25020ca28a3e3088bcda6b79da15151417ccde76",
+      "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-3cbfca89",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-2-0495a0",
+      "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$T = 5,778\\ \\mathrm{K}$（太陽有效溫度）**：$\\lambda_{\\max} = 501.5\\ \\mathrm{nm}$（青綠光波段）。",
+      "charStart": 844,
+      "charEnd": 927,
+      "contentHash": "3cbfca89a3da8f6c2a9270e7660222662a4828e8e7ba6f9f34aa8f335b87f9d9",
+      "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-2eee7634",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-2-0495a0",
+      "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+      "paragraphIndex": 1,
+      "exactQuote": "然而黑體光譜極寬，紅、綠、藍波段同時都有強烈輸出，混合後在人眼視覺中呈現接近純白（大氣瑞利散射才使低仰角夕陽偏黃紅），因此宇宙中不會出現看起來純綠色的黑體恆星。",
+      "charStart": 928,
+      "charEnd": 1008,
+      "contentHash": "2eee763443371392af2e7942e44dbb62f0d4850e8cc3f8cbf57a7bf99c588fa6",
+      "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-f575d3c0",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-2-0495a0",
+      "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$T = 10,000\\ \\mathrm{K}$（織女星級高溫恆星）**：$\\lambda_{\\max} = 289.8\\ \\mathrm{nm}$（紫外線區）。",
+      "charStart": 1009,
+      "charEnd": 1094,
+      "contentHash": "f575d3c0eaec01db9186e70c9e68ce31732f31482f84e5d878169ab234473b06",
+      "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-17a1af96",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-2-0495a0",
+      "sectionTitle": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？",
+      "paragraphIndex": 1,
+      "exactQuote": "可見光波段中以藍紫端最強，故呈現藍白色。",
+      "charStart": 1095,
+      "charEnd": 1115,
+      "contentHash": "17a1af960d5d4ecf79cbaee69366bf54eb29e6434c5afa10c103843d0ca5df48",
+      "contextNote": "2. 三種典型溫度的定量對照：為何沒有「綠色恆星」？ · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-a0e6f711",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-3-a0b32a",
+      "sectionTitle": "3. 互動實驗：調整黑體溫度觀察峰值位移",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換 $3,000\\ \\mathrm{K}$、$5,778\\ \\mathrm{K}$ 與 $10,000\\ \\mathrm{K}$，或滑動溫度 $T$，即時觀察正規化普朗克光譜 $B_\\lambda$ 與峰值波長 $\\lambda_{\\max}$ 相對可見光區（$380\\text{–}750\\ \\mathrm{nm}$）的移動。",
+      "charStart": 1541,
+      "charEnd": 1717,
+      "contentHash": "a0e6f711cde136b87b6292a3f023b5a0ec9969c36ddc8a47d0e673504447ef38",
+      "contextNote": "3. 互動實驗：調整黑體溫度觀察峰值位移 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-d7b0390b",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-4-d8a991",
+      "sectionTitle": "4. 模型邊界：真實恆星大氣吸收線與非黑體發射",
+      "paragraphIndex": 0,
+      "exactQuote": "真實恆星並非完美黑體：恆星大氣層中的氫、氦與金屬元素會產生夫朗和斐吸收線與連續譜邊緣（例如巴耳末跳躍），使實測光譜略微偏離理想普朗克曲線。",
+      "charStart": 1896,
+      "charEnd": 1965,
+      "contentHash": "d7b0390b4c92e86271bca536b8bf8a66b1fffc0cd1b1c1ae6927134b5788f7aa",
+      "contextNote": "4. 模型邊界：真實恆星大氣吸收線與非黑體發射 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-3dc3a118",
+      "articleId": "art-wiens-displacement-law",
+      "sectionId": "sec-4-d8a991",
+      "sectionTitle": "4. 模型邊界：真實恆星大氣吸收線與非黑體發射",
+      "paragraphIndex": 0,
+      "exactQuote": "此外，霓虹燈、雷射與星雲發射線屬於非熱輻射或線譜發射，不能直接套用維恩位移定律反推溫度。",
+      "charStart": 1966,
+      "charEnd": 2010,
+      "contentHash": "3dc3a1186dd5d083f8b6274f898acf6bb5a6d6227c52d762d7f9a8d5c6ce50fb",
+      "contextNote": "4. 模型邊界：真實恆星大氣吸收線與非黑體發射 · 第 1 段"
     }
   ],
   "art-mammoth-chromoglass": [
