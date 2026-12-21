@@ -13,7 +13,7 @@ export const WienDisplacementSimulator: React.FC = () => {
   const [tempK, setTempK] = useState<number>(5778);
 
   const lamMax = WIEN_B / tempK;
-  const band = lamMax < 380 ? '紫外線區（可見光偏藍白）' : lamMax <= 750 ? '可見光區（寬譜混合呈白光）' : '紅外線區（可見光偏橘紅）';
+  const band = lamMax < 380 ? '紫外線區（< 380 nm）' : lamMax <= 750 ? '可見光區（380–750 nm）' : '紅外線區（> 750 nm）';
 
   const curvePath = useMemo(() => {
     const peakVal = planckRel(lamMax, tempK);
@@ -55,7 +55,7 @@ export const WienDisplacementSimulator: React.FC = () => {
             <span>黑體有效溫度 T</span>
             <span className="font-mono font-semibold">{tempK.toLocaleString()} K</span>
           </span>
-          <input type="range" min={2500} max={12000} step={50} value={tempK} onChange={(e) => setTempK(Number(e.target.value))} className="w-full accent-indigo-600" />
+          <input type="range" min={2500} max={12000} step={1} value={tempK} onChange={(e) => setTempK(Number(e.target.value))} className="w-full accent-indigo-600" />
         </label>
       </div>
 
@@ -65,7 +65,7 @@ export const WienDisplacementSimulator: React.FC = () => {
           <div className="font-mono text-base font-bold text-indigo-700">{lamMax.toFixed(1)} nm</div>
         </div>
         <div className="rounded-lg bg-white p-2.5 border border-slate-200">
-          <div className="text-xs text-slate-500">峰值波段與視覺色調</div>
+          <div className="text-xs text-slate-500">峰值所在波段</div>
           <div className="text-sm font-bold text-amber-700">{band}</div>
         </div>
       </div>
@@ -88,7 +88,7 @@ export const WienDisplacementSimulator: React.FC = () => {
       </svg>
 
       <p className="mt-2.5 text-xs text-slate-500">
-        註：曲線為按單位波長間隔正規化之理想黑體光譜 B_λ / B_λ(λ_max)，不含恆星大氣吸收線。
+        註：曲線為按單位波長間隔正規化之理想黑體光譜 B_λ / B_λ(λ_max)，不含恆星大氣吸收線；人眼色感由整段可見光譜的相對強度分布決定，不能僅憑單一峰值波長位置直接推定顏色。
       </p>
     </div>
   );

@@ -37,8 +37,18 @@ export const BarometricFormulaSimulator: React.FC = () => {
           <button type="button" onClick={() => { setTempK(288.15); setAltKm(3.952); }} className="rounded-md border border-slate-300 bg-white px-2 py-1 hover:bg-slate-100">
             玉山 (3.952 km)
           </button>
-          <button type="button" onClick={() => { setTempK(288.15); setAltKm(5.846); }} className="rounded-md border border-slate-300 bg-white px-2 py-1 hover:bg-slate-100">
-            半壓高度 (5.846 km)
+          <button
+            type="button"
+            onClick={() => {
+              const t = 288.15;
+              const h = (R_GAS * t) / (M_AIR * G0) / 1000;
+              const zHalf = Number((h * Math.LN2).toFixed(3));
+              setTempK(t);
+              setAltKm(zHalf);
+            }}
+            className="rounded-md border border-slate-300 bg-white px-2 py-1 hover:bg-slate-100"
+          >
+            半壓高度 (約 5.846 km)
           </button>
           <button type="button" onClick={() => { setTempK(288.15); setAltKm(8.849); }} className="rounded-md border border-slate-300 bg-white px-2 py-1 hover:bg-slate-100">
             聖母峰 (8.849 km)
@@ -52,21 +62,21 @@ export const BarometricFormulaSimulator: React.FC = () => {
             <span>等溫大氣溫度 T</span>
             <span className="font-mono font-semibold">{tempK.toFixed(2)} K（{(tempK - 273.15).toFixed(1)} °C）</span>
           </span>
-          <input type="range" min={220} max={320} step={1} value={tempK} onChange={(e) => setTempK(Number(e.target.value))} className="w-full accent-indigo-600" />
+          <input type="range" min={220} max={320} step={0.05} value={tempK} onChange={(e) => setTempK(Number(e.target.value))} className="w-full accent-indigo-600" />
         </label>
         <label className="flex flex-col gap-1">
           <span className="flex justify-between">
             <span>海拔高度 z</span>
             <span className="font-mono font-semibold">{altKm.toFixed(3)} km</span>
           </span>
-          <input type="range" min={0} max={15} step={0.1} value={altKm} onChange={(e) => setAltKm(Number(e.target.value))} className="w-full accent-indigo-600" />
+          <input type="range" min={0} max={15} step={0.001} value={altKm} onChange={(e) => setAltKm(Number(e.target.value))} className="w-full accent-indigo-600" />
         </label>
       </div>
 
       <div className="grid grid-cols-3 gap-2 mb-4 text-center">
         <div className="rounded-lg bg-white p-2.5 border border-slate-200">
           <div className="text-xs text-slate-500">模型氣壓 P(z)</div>
-          <div className="font-mono text-base font-bold text-indigo-700">{pKpa.toFixed(2)} kPa</div>
+          <div className="font-mono text-base font-bold text-indigo-700">約 {pKpa.toFixed(2)} kPa</div>
         </div>
         <div className="rounded-lg bg-white p-2.5 border border-slate-200">
           <div className="text-xs text-slate-500">相對海平面比例</div>
