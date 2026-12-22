@@ -1,0 +1,33 @@
+{
+  "articleId": "art-diffraction-grating",
+  "slug": "diffraction-grating-spectral-dispersion",
+  "title": "刻滿平行細紋的玻璃片為何能把白光拆成銳利彩虹？繞射光柵方程與多縫干涉",
+  "knowledgePoints": [
+    {
+      "id": "kp-grating-1",
+      "label": "正入射光柵方程與最高階幾何上限",
+      "suggestedQuestion": "為什麼在繞射光柵中，波長較長的紅光偏折角度反而比藍光更大？",
+      "keywords": [
+        "繞射光柵",
+        "多縫干涉",
+        "色散",
+        "繞射階數"
+      ],
+      "plainExplanation": "正入射下 d sin θ_m = mλ，故 sin θ_m ∝ λ，紅光偏折大於藍光。600 lines/mm 光柵一階繞射角為 450 nm 15.66°、532 nm 18.61°、650 nm 22.95°，且最高階受 |m| ≤ ⌊d/λ⌋ 限制。",
+      "anchorSentenceId": "sent-5737e946"
+    },
+    {
+      "id": "kp-grating-2",
+      "label": "階次重疊、斜入射與閃耀光柵",
+      "suggestedQuestion": "寬頻白光通過繞射光柵時為什麼會出現不同顏色的階次重疊，光譜儀如何提高效率？",
+      "keywords": [
+        "階次重疊",
+        "閃耀光柵",
+        "斜入射",
+        "光譜儀"
+      ],
+      "plainExplanation": "當 m₁λ₁ = m₂λ₂（如二階 400 nm 與一階 800 nm）時會重疊於同角度，須以濾光片分離；閃耀光柵則利用鋸齒傾角將能量集中於特定繞射階。",
+      "anchorSentenceId": "sent-42abc7af"
+    }
+  ]
+}

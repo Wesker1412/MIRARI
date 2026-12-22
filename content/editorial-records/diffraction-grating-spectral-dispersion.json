@@ -1,0 +1,96 @@
+{
+  "articleId": "art-diffraction-grating",
+  "slug": "diffraction-grating-spectral-dispersion",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-22T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-born-wolf-1999",
+        "citation": "Born, M., & Wolf, E. (1999). Principles of Optics (7th ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139644181",
+        "peerReviewStatus": "權威光學專書（Cambridge University Press 第七版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Max Born",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press DOI 10.1017/CBO9781139644181：確認多縫干涉光柵方程 d sin θ_m = mλ 與階數上限。"
+        },
+        "verifiedClaims": [
+          "N = 600 lines/mm (d = 1,666.67 nm) 正入射下，450/532/650 nm 一階繞射角依序為 15.66°/18.61°/22.95°"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "正入射光柵方程與紅光偏折大於藍光之色散方向"
+          ],
+          "empiricalFindings": [
+            "寬頻白光高階光譜會出現階次重疊"
+          ],
+          "hypothesesAndModels": [
+            "正入射單色平面波與理想無限寬週期光柵模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-loewen-1997",
+        "citation": "Loewen, E. G., & Popov, E. (1997). Diffraction Gratings and Applications. CRC Press.",
+        "doi": "10.1201/9781315214849",
+        "peerReviewStatus": "權威繞射光柵工程專書（CRC Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Erwin G. Loewen",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 CRC Press DOI 10.1201/9781315214849：確認斜入射推廣公式與閃耀光柵能量集中原理。"
+        },
+        "verifiedClaims": [
+          "閃耀光柵透過鋸齒傾角將繞射能量集中於指定非零階"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "斜入射光柵方程 d(sin θ_m ± sin θ_i) = mλ"
+          ],
+          "empiricalFindings": [
+            "現代光譜儀搭配濾光片消除高階重疊"
+          ],
+          "hypothesesAndModels": [
+            "模擬器呈現正入射幾何繞射角"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "d \\sin\\theta_m = m\\lambda, \\quad |m| \\le \\lfloor d/\\lambda \\rfloor",
+        "unitConsistency": "(nm)(無因次) = (無因次)(nm)，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 d = 10⁶/N nm 與 θ_m = arcsin(mλ/d) 計算各允許繞射階角度",
+      "numericalMethod": "精確解析計算，600 lines/mm 下 450/532/650 nm 輸出 m_max=3/3/2 與精確各階角度",
+      "modelAssumptionsAndLimits": "正入射理想平面波光柵模型，未含單縫包絡強度調製與閃耀角效率"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "光碟與光譜儀彩虹 -> 正入射光柵方程與上限 -> 600 lines/mm 藍綠紅精算 -> 互動模擬器 -> 斜入射、階次重疊與閃耀光柵邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "光柵常數（Grating Spacing, d）",
+        "intuitiveExplanation": "相鄰兩條平行刻線中心之間的距離，等於每毫米刻線數 N 的倒數"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "為什麼刻滿平行細紋的玻璃片能把白光拆成銳利彩虹，且紅光反而比藍光偏折得更遠？",
+    "interactiveRole": "DiffractionGratingSimulator 繪製各允許繞射階光束方向並即時更新 θ₁、θ₂ 與 m_max"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "預先以 Node 精算 600 lines/mm 下 450/532/650 nm 各階角度與 m_max，並確認所有預設皆落在滑桿步進格點"
+  ],
+  "unconfirmedLimits": [
+    "未納入單縫繞射強度包絡、閃耀效率曲線與斜入射偏振效應"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "articleId": "art-osmotic-vant-hoff",
+  "slug": "osmotic-pressure-vant-hoff-law",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-22T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-grattoni-2007",
+        "citation": "Grattoni, A., Merlo, M., & Ferrari, M. (2007). \"Osmotic Pressure beyond Concentration Restrictions.\" Journal of Physical Chemistry B, 111(40), 11770–11775.",
+        "doi": "10.1021/jp0726430",
+        "peerReviewStatus": "已完成同行評審 (Journal of Physical Chemistry B)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Alessandro Grattoni",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 J. Phys. Chem. B Vol. 111, pp. 11770–11775 (2007), DOI: 10.1021/jp0726430：確認凡特荷夫稀溶液極限與高濃度非理想修正。"
+        },
+        "verifiedClaims": [
+          "310.15 K 下 0.154 M NaCl (i=2) 與 0.308 M 葡萄糖 (i=1) 理想滲透壓為 794.2 kPa (7.84 atm)；293.15 K 下 0.600 M 等效海水為 2,924.9 kPa (28.87 atm)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "凡特荷夫定律 Π = icRT 屬依數性質"
+          ],
+          "empiricalFindings": [
+            "真實 NaCl 水溶液受離子活度影響，滲透係數略小於 1（約 0.93）"
+          ],
+          "hypothesesAndModels": [
+            "理想稀溶液與理想完全半透膜模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-kiil-2003",
+        "citation": "Kiil, F. (2003). \"Kinetic model of osmosis through semipermeable and solute-permeable membranes.\" Acta Physiologica Scandinavica, 177(2), 107–117.",
+        "doi": "10.1046/j.1365-201X.2003.01062.x",
+        "peerReviewStatus": "已完成同行評審 (Acta Physiologica Scandinavica)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Fredrik Kiil",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Acta Physiol. Scand. Vol. 177, pp. 107–117 (2003), DOI: 10.1046/j.1365-201X.2003.01062.x：確認半透膜化學勢與滲透流機制。"
+        },
+        "verifiedClaims": [
+          "半透膜兩側溶質濃度差驅動溶劑淨流，施加高於 Π 的壓力可實現逆滲透"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "逆滲透海水淡化之熱力學最低壓力門檻由海水滲透壓決定"
+          ],
+          "empiricalFindings": [
+            "紅血球於低張／高張環境會發生溶血或皺縮"
+          ],
+          "hypothesesAndModels": [
+            "假設反射係數 σ = 1（溶質完全無法穿透薄膜）"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\Pi = i c R T",
+        "unitConsistency": "(無因次)(mol/L)(kPa·L/(mol·K))(K) = kPa，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 Π = icRT 與 1 atm = 101.325 kPa 計算理想滲透壓",
+      "numericalMethod": "精確解析計算，生理食鹽水 794.2 kPa (7.84 atm)、海水 2,924.9 kPa (28.87 atm)",
+      "modelAssumptionsAndLimits": "理想稀溶液與理想完全解離近似，未納入滲透係數與膜反射係數 < 1"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "點滴等張與海水淡化高壓泵 -> 半透膜化學勢與凡特荷夫公式 -> 生理食鹽水/葡萄糖/海水對照 -> 互動模擬器 -> 離子活度與濃溶液邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "滲透壓（Osmotic Pressure, Π）",
+        "intuitiveExplanation": "為了阻止純水透過半透膜持續淨流入溶液側，在溶液側所需施加的額外平衡壓力"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "紅血球放進純水為何會脹破，海水淡化又為何需要近三十大氣壓以上的高壓泵？",
+    "interactiveRole": "OsmoticPressureSimulator 讓讀者切換生理食鹽水、等張葡萄糖與海水預設並觀察線性 Π(c) 曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確標示 0.154 M NaCl 實測滲透壓受離子活度影響約為理想值的 93%，避免將理想公式當作濃電解質精確值"
+  ],
+  "unconfirmedLimits": [
+    "未納入 Debye–Hückel 離子活度係數與濃溶液維里高階項"
+  ]
+}

@@ -1,0 +1,68 @@
+---
+id: "art-osmotic-vant-hoff"
+slug: "osmotic-pressure-vant-hoff-law"
+version: 1
+publishedDate: "2026-12-22"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "colligative_membrane_equilibrium"
+format: "depth"
+formatBadgeText: "物理化學與生物物理"
+title: "紅血球放進純水為何會脹破，海水淡化又為何需要高壓泵？凡特荷夫滲透壓定律"
+subtitle: "從半透膜化學勢平衡推導 Π = i c R T，對照生理食鹽水（7.84 atm）與海水逆滲透門檻（28.87 atm）"
+summary: "在理想稀溶液與理想半透膜（僅溶劑可通過、溶質完全受阻）模型下，平衡滲透壓遵循凡特荷夫定律 Π = i c R T。於 37°C（310.15 K）體溫下，約 0.154 mol/L NaCl 生理食鹽水（理想 i = 2）與 0.308 mol/L 葡萄糖（i = 1）的理想滲透壓皆約 794.2 kPa（7.84 atm）；20°C 下 0.600 mol/L 等效海水則達 2,924.9 kPa（28.87 atm）。"
+topicIds:
+  - "topic-thermodynamics-statmech"
+tags:
+  - "滲透壓"
+  - "凡特荷夫定律"
+  - "半透膜"
+  - "生理食鹽水"
+  - "逆滲透"
+difficultyLevel: "intro"
+interactiveComponent: "OsmoticPressureSimulator"
+interactiveType: "osmotic_pressure_vant_hoff"
+estimatedReadTimeMinutes: 9
+leadParagraph: "醫院點滴絕不能直接注射純水，而必須使用特定濃度的生理食鹽水或葡萄糖液；另一方面，海水淡化廠則必須用巨型高壓泵把海水壓過薄膜才能擠出淡水。這兩個看似無關的現象，背後由同一條依數性質公式掌控：凡特荷夫滲透壓定律。"
+quoteLead: "在理想稀溶液裡，滲透壓只看溶質粒子的總莫耳濃度與溫度，而不看粒子本身是鈉離子、氯離子還是葡萄糖分子。"
+authors:
+  - name: "MIRARI 物理化學與生物物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-grattoni-2007"
+    citation: "Grattoni, A., Merlo, M., & Ferrari, M. (2007). \"Osmotic Pressure beyond Concentration Restrictions.\" Journal of Physical Chemistry B, 111(40), 11770–11775."
+    doi: "10.1021/jp0726430"
+    url: "https://doi.org/10.1021/jp0726430"
+  - id: "ref-kiil-2003"
+    citation: "Kiil, F. (2003). \"Kinetic model of osmosis through semipermeable and solute-permeable membranes.\" Acta Physiologica Scandinavica, 177(2), 107–117."
+    doi: "10.1046/j.1365-201X.2003.01062.x"
+    url: "https://doi.org/10.1046/j.1365-201X.2003.01062.x"
+---
+
+## 1. 半透膜平衡與凡特荷夫公式
+
+當半透膜兩側分別為純水與稀溶液，且膜僅允許水分子自由進出、完全阻擋溶質時，溶液側因溶質稀釋了水的化學勢，水分子會淨流向溶液側。若要阻止水分子繼續淨流入，必須在溶液側施加額外的平衡壓力，即為滲透壓 $\Pi$。在理想稀溶液近似下，它遵循與理想氣體方程形式驚人相似的凡特荷夫定律：
+
+$$
+\Pi = i c R T
+$$
+
+其中 $i$ 為凡特荷夫因子（理想非電解質 $i = 1$；理想完全解離 NaCl 近似 $i = 2$），$c$ 為溶質體積莫耳濃度（$\mathrm{mol/L}$），$R = 8.31446\ \mathrm{kPa\cdot L/(mol\cdot K)}$，$T$ 為絕對溫度（$\mathrm{K}$）。
+
+## 2. 生理食鹽水與海水的定量對照
+
+代入上述理想稀溶液模型：
+
+- **生理食鹽水（$0.154\ \mathrm{mol/L\ NaCl}$，理想 $i = 2$，$37.0^\circ\mathrm{C} = 310.15\ \mathrm{K}$）**：理想滲透壓為 $794.2\ \mathrm{kPa}$（約 $7.84\ \mathrm{atm}$）。若將紅血球置於純水，巨大內外滲透壓差會驅使水分湧入導致脹破；置於高張濃鹽水則會失水皺縮。
+- **等張葡萄糖液（$0.308\ \mathrm{mol/L}$，非電解質 $i = 1$，$310.15\ \mathrm{K}$）**：因不解離，$i c = 0.308\ \mathrm{mol/L}$ 與生理食鹽水相同，理想滲透壓同為 $794.2\ \mathrm{kPa}$（$7.84\ \mathrm{atm}$）。
+- **海水逆滲透參考（等效 $0.600\ \mathrm{mol/L\ NaCl}$，$i = 2$，$20.0^\circ\mathrm{C} = 293.15\ \mathrm{K}$）**：理想滲透壓達 $2,924.9\ \mathrm{kPa}$（約 $28.87\ \mathrm{atm}$）。這代表海水淡化廠施加的壓力至少須超過約 $29\ \mathrm{atm}$，才能逆轉水分子淨流方向擠出淡水。
+
+## 3. 互動實驗：調整濃度、解離因子與溫度
+
+在下方模擬器中，你可以切換生理食鹽水、葡萄糖液與海水預設，或滑動濃度 $c$ 與溫度 $T$，即時觀察滲透壓（$\mathrm{kPa}$ 與 $\mathrm{atm}$）的線性變化。
+
+<InteractiveExperiment id="OsmoticPressureSimulator" />
+
+## 4. 模型邊界：濃溶液非理想性與離子活度
+
+凡特荷夫公式僅在稀溶液與理想完全解離時最精確。在真實電解質溶液中（如生理食鹽水或濃海水），正負離子間的靜電交互作用會使實際滲透係數小於 $1$（例如 $0.154\ \mathrm{mol/L\ NaCl}$ 的實測滲透壓約為理想值的 $93\%$）；高濃度或大分子溶液則須改用維里展開或化學勢活度模型。

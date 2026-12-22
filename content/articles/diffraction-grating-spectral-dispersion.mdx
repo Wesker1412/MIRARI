@@ -1,0 +1,74 @@
+---
+id: "art-diffraction-grating"
+slug: "diffraction-grating-spectral-dispersion"
+version: 1
+publishedDate: "2026-12-22"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "multi_slit_spectral_dispersion"
+format: "depth"
+formatBadgeText: "光學與光譜學"
+title: "刻滿平行細紋的玻璃片為何能把白光拆成銳利彩虹？繞射光柵方程與多縫干涉"
+subtitle: "從正入射光柵方程 d sin θ_m = m λ 精算紅、綠、藍光各階繞射角與最高階幾何上限"
+summary: "單色平面波正入射於週期為 d 的理想繞射光柵時，建設性干涉主極大滿足 d sin θ_m = m λ，且受 |sin θ_m| ≤ 1 限制存在最高階數 ⌊d/λ⌋。以每毫米 600 條刻線（d = 1,666.67 nm）為例，一階繞射角依序為藍紫 450 nm（15.66°）、綠 532 nm（18.61°）與紅 650 nm（22.95°），波長越長偏折越大，恰與玻璃稜鏡色散方向相反。"
+topicIds:
+  - "topic-optics-photonics"
+tags:
+  - "繞射光柵"
+  - "多縫干涉"
+  - "光譜學"
+  - "色散"
+  - "繞射階數"
+difficultyLevel: "intro"
+interactiveComponent: "DiffractionGratingSimulator"
+interactiveType: "diffraction_grating_dispersion"
+estimatedReadTimeMinutes: 9
+leadParagraph: "拿一片光碟在燈光下輕輕轉動，碟面會閃出極其鮮明飽和的彩虹條紋；天文台與實驗室的光譜儀，也大多仰賴刻有數千條平行細紋的繞射光柵，而不是傳統玻璃稜鏡。為什麼波長越長的紅光在光柵裡反而偏折得比藍光更遠？"
+quoteLead: "光柵把成千上萬道細縫的波前精確對齊：唯有相鄰刻線光程差恰好為整數倍波長的角度，所有子波才會同相疊加出銳利亮紋。"
+authors:
+  - name: "MIRARI 光學與光子學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-born-wolf-1999"
+    citation: "Born, M., & Wolf, E. (1999). Principles of Optics (7th ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139644181"
+    url: "https://doi.org/10.1017/CBO9781139644181"
+  - id: "ref-loewen-1997"
+    citation: "Loewen, E. G., & Popov, E. (1997). Diffraction Gratings and Applications. CRC Press."
+    doi: "10.1201/9781315214849"
+    url: "https://doi.org/10.1201/9781315214849"
+---
+
+## 1. 正入射光柵方程與最高階幾何上限
+
+當波長為 $\lambda$ 的單色平面波垂直（正入射，$\theta_i = 0$）照射週期（刻線間距）為 $d$ 的理想透射或反射光柵時，相鄰兩道狹縫出射波在繞射角 $\theta_m$ 方向的光程差為 $d \sin\theta_m$。當光程差等於整數倍波長時，所有狹縫波前同相疊加形成極銳利的主極大亮紋：
+
+$$
+d \sin\theta_m = m \lambda, \qquad m = 0, \pm 1, \pm 2, \dots
+$$
+
+由於 $|\sin\theta_m| \le 1$，任一波長在給定光柵上能觀測到的最高繞射階數存在嚴格幾何上限：
+
+$$
+|m| \le \left\lfloor \frac{d}{\lambda} \right\rfloor
+$$
+
+與玻璃稜鏡（短波藍光折射率較大、偏折較大）相反，在光柵中 $\sin\theta_m \propto \lambda$，因此**波長越長的紅光偏折角度越大**。
+
+## 2. 600 lines/mm 光柵的定量對照
+
+取實驗室常見的每毫米 $N = 600$ 條刻線光柵（光柵常數 $d = 1/600\ \mathrm{mm} = 1,666.67\ \mathrm{nm}$），正入射下三種代表性單色光的各階繞射角為：
+
+- **藍紫光（$\lambda = 450\ \mathrm{nm}$）**：$m_{\max} = 3$；一階 $15.66^\circ$、二階 $32.68^\circ$、三階 $54.10^\circ$。
+- **綠光（$\lambda = 532\ \mathrm{nm}$）**：$m_{\max} = 3$；一階 $18.61^\circ$、二階 $39.67^\circ$、三階 $73.26^\circ$。
+- **紅光（$\lambda = 650\ \mathrm{nm}$）**：$m_{\max} = 2$；一階 $22.95^\circ$、二階 $51.26^\circ$（因 $3 \times 650 > 1,666.67$，不存在三階繞射）。
+
+## 3. 互動實驗：調整刻線密度與波長觀察各階繞射角
+
+在下方模擬器中，你可以切換藍、綠、紅光預設並調整光柵刻線密度 $N$（lines/mm），即時觀察各階繞射光束角度與最高階數變化。
+
+<InteractiveExperiment id="DiffractionGratingSimulator" />
+
+## 4. 模型邊界：斜入射、高階重疊與閃耀光柵
+
+若光線以斜角 $\theta_i$ 入射，光柵方程須推廣為 $d(\sin\theta_m \pm \sin\theta_i) = m\lambda$。此外，對寬頻白光而言，二階藍光（$2 \times 400 = 800\ \mathrm{nm}$）會與一階近紅外（$1 \times 800\ \mathrm{nm}$）出現在同一角度，實務光譜儀須搭配濾光片消除階次重疊；單純狹縫光柵的大部分能量會浪費在無色散的零階，因此現代光譜儀常採用具有特定鋸齒傾角的**閃耀光柵（blazed grating）**將能量集中至指定繞射階。

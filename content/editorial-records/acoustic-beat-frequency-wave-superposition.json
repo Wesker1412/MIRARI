@@ -1,0 +1,96 @@
+{
+  "articleId": "art-acoustic-beat-frequency",
+  "slug": "acoustic-beat-frequency-wave-superposition",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-22T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-fletcher-1998",
+        "citation": "Fletcher, N. H., & Rossing, T. D. (1998). The Physics of Musical Instruments (2nd ed.). Springer.",
+        "doi": "10.1007/978-0-387-21603-4",
+        "peerReviewStatus": "權威樂器聲學專書（Springer 第二版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Neville H. Fletcher",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Springer DOI 10.1007/978-0-387-21603-4：確認兩列相近頻率正弦波線性疊加之拍頻 f_beat = |f₁ − f₂| 與調音應用。"
+        },
+        "verifiedClaims": [
+          "f₁ = 440.0 Hz 與 f₂ = 442.0/445.0 Hz 疊加，拍頻分別為 2.0/5.0 Hz（拍週期 0.500/0.200 s）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "和差化積推導振幅包絡與拍頻 f_beat = |f₁ − f₂|"
+          ],
+          "empiricalFindings": [
+            "樂器調音師以拍動歸零判斷同頻"
+          ],
+          "hypothesesAndModels": [
+            "等振幅、線性介質無失真正弦波疊加模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-plomp-1965",
+        "citation": "Plomp, R., & Levelt, W. J. M. (1965). \"Tonal Consonance and Critical Bandwidth.\" Journal of the Acoustical Society of America, 38(4), 548–560.",
+        "doi": "10.1121/1.1909741",
+        "peerReviewStatus": "已完成同行評審 (JASA 心理聲學經典論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Reinier Plomp",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 J. Acoust. Soc. Am. Vol. 38, pp. 548–560 (1965), DOI: 10.1121/1.1909741：確認臨界頻寬與粗糙感轉折。"
+        },
+        "verifiedClaims": [
+          "頻率差超過約 15–30 Hz 轉為粗糙感，超過耳蝸臨界頻寬則解析為兩個獨立音高"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "聽覺臨界頻寬決定拍動、粗糙感與雙音解析之邊界"
+          ],
+          "empiricalFindings": [
+            "心理聲學聽覺實驗量測之協和度曲線"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以示意載波呈現真實拍頻包絡"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "f_{\\mathrm{beat}} = |f_1 - f_2|, \\quad T_{\\mathrm{beat}} = \\frac{1}{f_{\\mathrm{beat}}}",
+        "unitConsistency": "Hz − Hz = Hz，倒數為 s，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "計算 f_beat = |f₂ − f₁| 與包絡 ±2A|cos(πΔft)|",
+      "numericalMethod": "精確解析計算，Δf=0/2.0/5.0 Hz 輸出無拍動 / 0.500 s / 0.200 s",
+      "modelAssumptionsAndLimits": "等振幅正弦波線性疊加模型，圖中載波採示意頻率"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "兩弦走音脈動 -> 和差化積包絡推導 -> 440 Hz 定量對照 -> 互動模擬器 -> 臨界頻寬與不等振幅邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "拍頻（Beat Frequency）",
+        "intuitiveExplanation": "兩列頻率相近的波疊加後，合成振幅每秒強弱起伏的次數，恰好等於兩頻率之差的絕對值"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "兩根音高幾乎相同的弦同時撥響，聲音為何會一強一弱規律脈動？",
+    "interactiveRole": "BeatFrequencySimulator 繪製真實拍頻包絡與合成波形，讓讀者切換 Δf = 0/2.0/5.0 Hz"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確說明包絡絕對值每餘弦週期有兩次波峰故 f_beat = |f₁ − f₂|，並補註臨界頻寬與粗糙感轉折"
+  ],
+  "unconfirmedLimits": [
+    "未納入高次泛音交互拍動與耳蝸非線性結合音"
+  ]
+}

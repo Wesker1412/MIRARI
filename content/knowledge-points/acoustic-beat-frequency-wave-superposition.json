@@ -1,0 +1,33 @@
+{
+  "articleId": "art-acoustic-beat-frequency",
+  "slug": "acoustic-beat-frequency-wave-superposition",
+  "title": "兩根音高幾乎相同的弦同時撥響，聲音為何一強一弱規律脈動？拍頻與波的疊加",
+  "knowledgePoints": [
+    {
+      "id": "kp-beat-1",
+      "label": "和差化積與拍頻 f_beat = |f₁ − f₂|",
+      "suggestedQuestion": "為什麼兩列相近頻率聲波疊加後的強弱脈動頻率等於頻率差本身，而不是頻率差的一半？",
+      "keywords": [
+        "拍頻",
+        "波的疊加",
+        "振幅包絡",
+        "樂器調音"
+      ],
+      "plainExplanation": "合成波包絡絕對值 |cos(π|f₁−f₂|t)| 在每個餘弦週期內出現兩次極大，故強弱脈動頻率為 f_beat = |f₁ − f₂|。440.0 Hz 與 442.0 Hz 疊加時每秒脈動 2.0 次（拍週期 0.500 s）。",
+      "anchorSentenceId": "sent-9db4a36d"
+    },
+    {
+      "id": "kp-beat-2",
+      "label": "耳蝸臨界頻寬與粗糙感轉折",
+      "suggestedQuestion": "當兩列聲波的頻率差越拉越大時，人耳聽覺會發生什麼變化？",
+      "keywords": [
+        "臨界頻寬",
+        "粗糙感",
+        "心理聲學",
+        "雙音解析"
+      ],
+      "plainExplanation": "頻率差約 1–10 Hz 可清楚數出拍動；超過約 15–30 Hz 轉為粗糙感；進一步超過耳蝸臨界頻寬則解析為兩個獨立音高。",
+      "anchorSentenceId": "sent-4bc61a0d"
+    }
+  ]
+}

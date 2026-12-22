@@ -1,0 +1,33 @@
+{
+  "articleId": "art-osmotic-vant-hoff",
+  "slug": "osmotic-pressure-vant-hoff-law",
+  "title": "紅血球放進純水為何會脹破，海水淡化又為何需要高壓泵？凡特荷夫滲透壓定律",
+  "knowledgePoints": [
+    {
+      "id": "kp-osmotic-1",
+      "label": "凡特荷夫滲透壓公式 Π = icRT",
+      "suggestedQuestion": "為什麼生理食鹽水與等張葡萄糖液的莫耳濃度不同，滲透壓卻幾乎相等？",
+      "keywords": [
+        "滲透壓",
+        "凡特荷夫定律",
+        "生理食鹽水",
+        "逆滲透"
+      ],
+      "plainExplanation": "滲透壓屬依數性質，取決於總溶質粒子濃度 ic。37°C 下 0.154 M NaCl（理想 i=2）與 0.308 M 葡萄糖（i=1）的理想滲透壓皆約 794.2 kPa（7.84 atm）；20°C 海水約 2,924.9 kPa（28.87 atm）。",
+      "anchorSentenceId": "sent-e566a03b"
+    },
+    {
+      "id": "kp-osmotic-2",
+      "label": "真實電解質離子活度與非理想邊界",
+      "suggestedQuestion": "為什麼真實鹽水的實測滲透壓通常略低於凡特荷夫公式的理想計算值？",
+      "keywords": [
+        "離子活度",
+        "滲透係數",
+        "濃溶液",
+        "半透膜"
+      ],
+      "plainExplanation": "電解質溶液中正負離子間的靜電交互作用會使滲透係數小於 1（0.154 M NaCl 實測約為理想值的 93%），濃溶液須改用活度或維里展開模型。",
+      "anchorSentenceId": "sent-b324ece6"
+    }
+  ]
+}

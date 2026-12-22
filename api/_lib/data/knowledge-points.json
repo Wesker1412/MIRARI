@@ -77,6 +77,39 @@
     ]
   },
   {
+    "articleId": "art-acoustic-beat-frequency",
+    "slug": "acoustic-beat-frequency-wave-superposition",
+    "title": "兩根音高幾乎相同的弦同時撥響，聲音為何一強一弱規律脈動？拍頻與波的疊加",
+    "knowledgePoints": [
+      {
+        "id": "kp-beat-1",
+        "label": "和差化積與拍頻 f_beat = |f₁ − f₂|",
+        "suggestedQuestion": "為什麼兩列相近頻率聲波疊加後的強弱脈動頻率等於頻率差本身，而不是頻率差的一半？",
+        "keywords": [
+          "拍頻",
+          "波的疊加",
+          "振幅包絡",
+          "樂器調音"
+        ],
+        "plainExplanation": "合成波包絡絕對值 |cos(π|f₁−f₂|t)| 在每個餘弦週期內出現兩次極大，故強弱脈動頻率為 f_beat = |f₁ − f₂|。440.0 Hz 與 442.0 Hz 疊加時每秒脈動 2.0 次（拍週期 0.500 s）。",
+        "anchorSentenceId": "sent-9db4a36d"
+      },
+      {
+        "id": "kp-beat-2",
+        "label": "耳蝸臨界頻寬與粗糙感轉折",
+        "suggestedQuestion": "當兩列聲波的頻率差越拉越大時，人耳聽覺會發生什麼變化？",
+        "keywords": [
+          "臨界頻寬",
+          "粗糙感",
+          "心理聲學",
+          "雙音解析"
+        ],
+        "plainExplanation": "頻率差約 1–10 Hz 可清楚數出拍動；超過約 15–30 Hz 轉為粗糙感；進一步超過耳蝸臨界頻寬則解析為兩個獨立音高。",
+        "anchorSentenceId": "sent-4bc61a0d"
+      }
+    ]
+  },
+  {
     "articleId": "art-acoustic-doppler-shift",
     "slug": "acoustic-doppler-effect-frequency-shift",
     "title": "救護車呼嘯而過時警笛為何突然變低沉？聲波都卜勒效應與介質參考系",
@@ -2776,6 +2809,39 @@
         ],
         "plainExplanation": "絕對還沒。在物理學中，2.5σ 至 3.9σ 僅屬於值得高度追蹤的重要線索，距離確立新物理發現所需的 5σ 黃金門檻仍有距離，且受超新星系統校正與雙參數模型選擇影響甚深，因此絕不能宣稱已經推翻愛因斯坦宇宙常數。",
         "anchorSentenceId": "sent-64dad135"
+      }
+    ]
+  },
+  {
+    "articleId": "art-diffraction-grating",
+    "slug": "diffraction-grating-spectral-dispersion",
+    "title": "刻滿平行細紋的玻璃片為何能把白光拆成銳利彩虹？繞射光柵方程與多縫干涉",
+    "knowledgePoints": [
+      {
+        "id": "kp-grating-1",
+        "label": "正入射光柵方程與最高階幾何上限",
+        "suggestedQuestion": "為什麼在繞射光柵中，波長較長的紅光偏折角度反而比藍光更大？",
+        "keywords": [
+          "繞射光柵",
+          "多縫干涉",
+          "色散",
+          "繞射階數"
+        ],
+        "plainExplanation": "正入射下 d sin θ_m = mλ，故 sin θ_m ∝ λ，紅光偏折大於藍光。600 lines/mm 光柵一階繞射角為 450 nm 15.66°、532 nm 18.61°、650 nm 22.95°，且最高階受 |m| ≤ ⌊d/λ⌋ 限制。",
+        "anchorSentenceId": "sent-5737e946"
+      },
+      {
+        "id": "kp-grating-2",
+        "label": "階次重疊、斜入射與閃耀光柵",
+        "suggestedQuestion": "寬頻白光通過繞射光柵時為什麼會出現不同顏色的階次重疊，光譜儀如何提高效率？",
+        "keywords": [
+          "階次重疊",
+          "閃耀光柵",
+          "斜入射",
+          "光譜儀"
+        ],
+        "plainExplanation": "當 m₁λ₁ = m₂λ₂（如二階 400 nm 與一階 800 nm）時會重疊於同角度，須以濾光片分離；閃耀光柵則利用鋸齒傾角將能量集中於特定繞射階。",
+        "anchorSentenceId": "sent-42abc7af"
       }
     ]
   },
@@ -6400,6 +6466,39 @@
         ],
         "plainExplanation": "歐羅巴同樣受拉普拉斯共振維持著約 0.009 的偏心率。雖然它離木星較遠、潮汐熱流不足以熔化整顆岩石，但這股不靠陽光、源於引力耗散的穩定熱能，正好能在厚重水冰殼底下維持一個深達百公里的全球性液態鹽水海洋，將潛在生命搖籃的疆界推向遠離恆星的深空冰衛。",
         "anchorSentenceId": "sent-631f0a82"
+      }
+    ]
+  },
+  {
+    "articleId": "art-osmotic-vant-hoff",
+    "slug": "osmotic-pressure-vant-hoff-law",
+    "title": "紅血球放進純水為何會脹破，海水淡化又為何需要高壓泵？凡特荷夫滲透壓定律",
+    "knowledgePoints": [
+      {
+        "id": "kp-osmotic-1",
+        "label": "凡特荷夫滲透壓公式 Π = icRT",
+        "suggestedQuestion": "為什麼生理食鹽水與等張葡萄糖液的莫耳濃度不同，滲透壓卻幾乎相等？",
+        "keywords": [
+          "滲透壓",
+          "凡特荷夫定律",
+          "生理食鹽水",
+          "逆滲透"
+        ],
+        "plainExplanation": "滲透壓屬依數性質，取決於總溶質粒子濃度 ic。37°C 下 0.154 M NaCl（理想 i=2）與 0.308 M 葡萄糖（i=1）的理想滲透壓皆約 794.2 kPa（7.84 atm）；20°C 海水約 2,924.9 kPa（28.87 atm）。",
+        "anchorSentenceId": "sent-e566a03b"
+      },
+      {
+        "id": "kp-osmotic-2",
+        "label": "真實電解質離子活度與非理想邊界",
+        "suggestedQuestion": "為什麼真實鹽水的實測滲透壓通常略低於凡特荷夫公式的理想計算值？",
+        "keywords": [
+          "離子活度",
+          "滲透係數",
+          "濃溶液",
+          "半透膜"
+        ],
+        "plainExplanation": "電解質溶液中正負離子間的靜電交互作用會使滲透係數小於 1（0.154 M NaCl 實測約為理想值的 93%），濃溶液須改用活度或維里展開模型。",
+        "anchorSentenceId": "sent-b324ece6"
       }
     ]
   },

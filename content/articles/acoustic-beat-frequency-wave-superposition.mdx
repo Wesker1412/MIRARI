@@ -1,0 +1,72 @@
+---
+id: "art-acoustic-beat-frequency"
+slug: "acoustic-beat-frequency-wave-superposition"
+version: 1
+publishedDate: "2026-12-22"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "wave_superposition_envelope"
+format: "depth"
+formatBadgeText: "波動與聲學"
+title: "兩根音高幾乎相同的弦同時撥響，聲音為何一強一弱規律脈動？拍頻與波的疊加"
+subtitle: "從三角和差化積推導振幅包絡與拍頻 f_beat = |f₁ − f₂|，看懂樂器調音師為何聽「拍動消失」"
+summary: "兩列等振幅、頻率相近的正弦聲波線性疊加時，合成波可視為平均頻率載波乘上慢變振幅包絡 2A cos(π|f₁−f₂|t)。因包絡絕對值在每個餘弦週期內出現兩次極大，聽覺上可分辨的強弱脈動頻率為拍頻 f_beat = |f₁ − f₂|。以 440.0 Hz 標準音叉對照 442.0 Hz，每秒脈動 2.0 次（拍週期 0.500 s）；調至同頻時拍動歸零。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "拍頻"
+  - "波的疊加"
+  - "振幅包絡"
+  - "樂器調音"
+  - "聲學"
+difficultyLevel: "intro"
+interactiveComponent: "BeatFrequencySimulator"
+interactiveType: "acoustic_beat_frequency"
+estimatedReadTimeMinutes: 9
+leadParagraph: "幫吉他或鋼琴調音時，若把一根略微走音的弦與標準音叉同時敲響，你不會聽到兩個分開的音高，而是聽到一個「嗡—嗡—嗡—」規律起伏的脈動聲。當弦越調越準，這股脈動會越來越慢，直到完全平順靜止——這就是聲波疊加產生的拍頻現象。"
+quoteLead: "兩列頻率只差幾赫茲的聲波在時間軸上反覆「同相增強、反相抵消」，其強弱起伏的速率恰好等於兩者頻率差的絕對值。"
+authors:
+  - name: "MIRARI 波動與聲學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-fletcher-1998"
+    citation: "Fletcher, N. H., & Rossing, T. D. (1998). The Physics of Musical Instruments (2nd ed.). Springer."
+    doi: "10.1007/978-0-387-21603-4"
+    url: "https://doi.org/10.1007/978-0-387-21603-4"
+  - id: "ref-plomp-1965"
+    citation: "Plomp, R., & Levelt, W. J. M. (1965). \"Tonal Consonance and Critical Bandwidth.\" Journal of the Acoustical Society of America, 38(4), 548–560."
+    doi: "10.1121/1.1909741"
+    url: "https://doi.org/10.1121/1.1909741"
+---
+
+## 1. 和差化積：載波與慢變包絡
+
+考慮在同一空間測點上，兩列等振幅、頻率分別為 $f_1$ 與 $f_2$ 的正弦聲波線性疊加：$y(t) = A\cos(2\pi f_1 t) + A\cos(2\pi f_2 t)$。利用三角恆等式和差化積，可精確改寫為：
+
+$$
+y(t) = 2A \cos\!\left(2\pi \frac{f_1 - f_2}{2} t\right) \cos\!\left(2\pi \frac{f_1 + f_2}{2} t\right)
+$$
+
+右式分成兩部分：後方的高頻因子以平均頻率 $f_{\mathrm{avg}} = (f_1 + f_2)/2$ 快速振盪，決定聽覺上的主要音高；前方的低頻因子則像外殼一樣調變振幅。由於聲強正比於振幅平方，包絡絕對值 $\left|\cos(\pi |f_1 - f_2| t)\right|$ 在一個完整餘弦週期內會經過**兩次**波峰（$+1$ 與 $-1$），因此人耳聽到的強弱脈動頻率（拍頻）恰好為頻率差本身，而不是一半：
+
+$$
+f_{\mathrm{beat}} = |f_1 - f_2|
+$$
+
+## 2. 標準 A4 音叉（440.0 Hz）的定量對照
+
+以 $f_1 = 440.0\ \mathrm{Hz}$ 作為基準，對照不同偏離頻率 $f_2$：
+
+- **$f_2 = 442.0\ \mathrm{Hz}$**：拍頻 $f_{\mathrm{beat}} = 2.0\ \mathrm{Hz}$，拍週期 $T_{\mathrm{beat}} = 0.500\ \mathrm{s}$（每秒清楚脈動 2 次）。
+- **$f_2 = 445.0\ \mathrm{Hz}$**：拍頻 $f_{\mathrm{beat}} = 5.0\ \mathrm{Hz}$，拍週期 $T_{\mathrm{beat}} = 0.200\ \mathrm{s}$（脈動明顯加快）。
+- **$f_2 = 440.0\ \mathrm{Hz}$**：拍頻 $f_{\mathrm{beat}} = 0.0\ \mathrm{Hz}$，強弱脈動完全消失。
+
+## 3. 互動實驗：調整兩列聲波頻率觀察合成包絡
+
+在下方模擬器中，你可以調整頻率差 $\Delta f = |f_1 - f_2|$，即時觀察合成波形的慢變振幅包絡與拍週期變化。
+
+<InteractiveExperiment id="BeatFrequencySimulator" />
+
+## 4. 模型邊界：臨界頻寬與粗糙感
+
+當頻率差很小時（約 $1\text{–}10\ \mathrm{Hz}$），人耳能清楚數出每一次強弱拍動；當頻率差增至約 $15\text{–}30\ \mathrm{Hz}$ 以上，聽覺不再分辨單次脈動，而是轉為粗糙不協和感（roughness）；若頻率差進一步超過耳蝸的臨界頻寬（critical bandwidth，詳見 Plomp & Levelt 1965），大腦便會將其解析為兩個獨立音高。此外，若兩列波振幅不等，包絡極小值為 $|A_1 - A_2|$ 而非零。
