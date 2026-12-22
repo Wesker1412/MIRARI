@@ -51061,15 +51061,15 @@
       "contextNote": "4. 模型邊界：濃溶液非理想性與離子活度 · 第 1 段"
     },
     {
-      "sentenceId": "sent-4401ff6f",
+      "sentenceId": "sent-2afc2df8",
       "articleId": "art-osmotic-vant-hoff",
       "sectionId": "sec-4-f8a5af",
       "sectionTitle": "4. 模型邊界：濃溶液非理想性與離子活度",
       "paragraphIndex": 0,
-      "exactQuote": "在真實電解質溶液中（如鹽水或濃海水），正負離子間的靜電交互作用會使實際滲透係數小於 $1$，實測滲透壓低於理想計算值；高濃度或大分子溶液則須改用維里展開或化學勢活度模型。",
+      "exactQuote": "在真實電解質溶液中，正負離子間的交互作用會使滲透係數偏離 $1$，偏離的大小與方向視濃度、溫度與組成而定；高濃度或大分子溶液須改用維里展開或化學勢活度模型。",
       "charStart": 2256,
-      "charEnd": 2341,
-      "contentHash": "4401ff6fc362a222fee66e9bad54b60a032956d6af71547048e9c1842f7a9a7c",
+      "charEnd": 2334,
+      "contentHash": "2afc2df8630f8331bb390adabc0c1f0211358cd12ad81fb31aae39e07e54c910",
       "contextNote": "4. 模型邊界：濃溶液非理想性與離子活度 · 第 1 段"
     }
   ],

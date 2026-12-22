@@ -100,7 +100,7 @@ export const OsmoticPressureSimulator: React.FC = () => {
       </svg>
 
       <p className="mt-2.5 text-xs text-slate-500">
-        註：此為理想稀溶液與理想完全解離近似；真實電解質受離子活度影響，實測滲透壓略低於理想值。
+        註：此為理想稀溶液與理想完全解離近似；真實電解質受離子交互作用影響，滲透係數會偏離 1（大小與方向視濃度、溫度與組成而定）。
       </p>
     </div>
   );
