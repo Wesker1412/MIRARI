@@ -517,6 +517,140 @@
       "contextNote": "六、目前學界共識：未定論的假說，正等待原位重複驗證 · 第 2 段"
     }
   ],
+  "art-acoustic-beat-frequency": [
+    {
+      "sentenceId": "sent-9db4a36d",
+      "articleId": "art-acoustic-beat-frequency",
+      "sectionId": "sec-1-0ec638",
+      "sectionTitle": "1. 和差化積：載波與慢變包絡",
+      "paragraphIndex": 0,
+      "exactQuote": "考慮在同一空間測點上，兩列等振幅、頻率分別為 $f_1$ 與 $f_2$ 的正弦聲波線性疊加：$y(t) = A\\cos(2\\pi f_1 t) + A\\cos(2\\pi f_2 t)$。",
+      "charStart": 0,
+      "charEnd": 94,
+      "contentHash": "9db4a36d60c5dd9ae189ff91a0f8c68dbeb1b9e81b378b399c21bba7575fc4e4",
+      "contextNote": "1. 和差化積：載波與慢變包絡 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-11a3bbcc",
+      "articleId": "art-acoustic-beat-frequency",
+      "sectionId": "sec-1-0ec638",
+      "sectionTitle": "1. 和差化積：載波與慢變包絡",
+      "paragraphIndex": 0,
+      "exactQuote": "利用三角恆等式和差化積，可精確改寫為：",
+      "charStart": 95,
+      "charEnd": 114,
+      "contentHash": "11a3bbcc8946f0ee6d946e2cd3cdeb51b3760a4ada571ea5f614d96f7402f6b5",
+      "contextNote": "1. 和差化積：載波與慢變包絡 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-76668b65",
+      "articleId": "art-acoustic-beat-frequency",
+      "sectionId": "sec-1-0ec638",
+      "sectionTitle": "1. 和差化積：載波與慢變包絡",
+      "paragraphIndex": 2,
+      "exactQuote": "右式分成兩部分：後方的高頻因子以平均頻率 $f_{\\mathrm{avg}} = (f_1 + f_2)/2$ 快速振盪，決定聽覺上的主要音高；前方的低頻因子則像外殼一樣調變振幅。",
+      "charStart": 230,
+      "charEnd": 320,
+      "contentHash": "76668b658b2321dea8ad94d6a565c3b590a30ead21a30a2664e5f7bd75cea145",
+      "contextNote": "1. 和差化積：載波與慢變包絡 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-05e52076",
+      "articleId": "art-acoustic-beat-frequency",
+      "sectionId": "sec-1-0ec638",
+      "sectionTitle": "1. 和差化積：載波與慢變包絡",
+      "paragraphIndex": 2,
+      "exactQuote": "由於聲強正比於振幅平方，包絡絕對值 $\\left|\\cos(\\pi |f_1 - f_2| t)\\right|$ 在一個完整餘弦週期內會經過**兩次**波峰（$+1$ 與 $-1$），因此人耳聽到的強弱脈動頻率（拍頻）恰好為頻率差本身，而不是一半：",
+      "charStart": 321,
+      "charEnd": 445,
+      "contentHash": "05e520763daf238e41f0b157e538b2eb8201c19345e2fec5299f1fc9173cf06c",
+      "contextNote": "1. 和差化積：載波與慢變包絡 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-bdfebb12",
+      "articleId": "art-acoustic-beat-frequency",
+      "sectionId": "sec-2-0612f0",
+      "sectionTitle": "2. 標準 A4 音叉（440.0 Hz）的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "以 $f_1 = 440.0\\ \\mathrm{Hz}$ 作為基準，對照不同偏離頻率 $f_2$：",
+      "charStart": 662,
+      "charEnd": 711,
+      "contentHash": "bdfebb12b5a3d264d8a8483f065e6219d09dd0e7b295705da8b70f4c94e441b2",
+      "contextNote": "2. 標準 A4 音叉（440.0 Hz）的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-4bc61a0d",
+      "articleId": "art-acoustic-beat-frequency",
+      "sectionId": "sec-2-0612f0",
+      "sectionTitle": "2. 標準 A4 音叉（440.0 Hz）的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$f_2 = 442.0\\ \\mathrm{Hz}$**：拍頻 $f_{\\mathrm{beat}} = 2.0\\ \\mathrm{Hz}$，拍週期 $T_{\\mathrm{beat}} = 0.500\\ \\mathrm{s}$（每秒清楚脈動 2 次）。",
+      "charStart": 763,
+      "charEnd": 894,
+      "contentHash": "4bc61a0df94e466c0e3bccffc491f1cd169d0eacb9f7bf1beca857b988768dda",
+      "contextNote": "2. 標準 A4 音叉（440.0 Hz）的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-6a779b2e",
+      "articleId": "art-acoustic-beat-frequency",
+      "sectionId": "sec-2-0612f0",
+      "sectionTitle": "2. 標準 A4 音叉（440.0 Hz）的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$f_2 = 445.0\\ \\mathrm{Hz}$**：拍頻 $f_{\\mathrm{beat}} = 5.0\\ \\mathrm{Hz}$，拍週期 $T_{\\mathrm{beat}} = 0.200\\ \\mathrm{s}$（脈動明顯加快）。",
+      "charStart": 895,
+      "charEnd": 1022,
+      "contentHash": "6a779b2eded19a5b85f1318f744ac49da4cc9ce3b0bfdd2f92d5376b812c3759",
+      "contextNote": "2. 標準 A4 音叉（440.0 Hz）的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-457ab1c5",
+      "articleId": "art-acoustic-beat-frequency",
+      "sectionId": "sec-2-0612f0",
+      "sectionTitle": "2. 標準 A4 音叉（440.0 Hz）的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$f_2 = 440.0\\ \\mathrm{Hz}$**：拍頻 $f_{\\mathrm{beat}} = 0.0\\ \\mathrm{Hz}$，強弱脈動完全消失。",
+      "charStart": 1023,
+      "charEnd": 1107,
+      "contentHash": "457ab1c58fee4b02009bb3a9aff53a807694ddd26052df406ae26e232ff7ad99",
+      "contextNote": "2. 標準 A4 音叉（440.0 Hz）的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-89fdc954",
+      "articleId": "art-acoustic-beat-frequency",
+      "sectionId": "sec-3-694528",
+      "sectionTitle": "3. 互動實驗：調整兩列聲波頻率觀察合成包絡",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以調整頻率差 $\\Delta f = |f_1 - f_2|$，即時觀察合成波形的慢變振幅包絡與拍週期變化。",
+      "charStart": 1454,
+      "charEnd": 1518,
+      "contentHash": "89fdc954199bddbe6f6ac79fc7cf957f58c4fc598dcc67f51d55af64a31afdbe",
+      "contextNote": "3. 互動實驗：調整兩列聲波頻率觀察合成包絡 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c3aa358b",
+      "articleId": "art-acoustic-beat-frequency",
+      "sectionId": "sec-4-6d4142",
+      "sectionTitle": "4. 模型邊界：臨界頻寬與粗糙感",
+      "paragraphIndex": 0,
+      "exactQuote": "當頻率差很小時（約 $1\\text{–}10\\ \\mathrm{Hz}$），人耳能清楚數出每一次強弱拍動；當頻率差增至約 $15\\text{–}30\\ \\mathrm{Hz}$ 以上，聽覺不再分辨單次脈動，而是轉為粗糙不協和感（roughness）；若頻率差進一步超過耳蝸的臨界頻寬（critical bandwidth，詳見 Plomp & Levelt 1965），大腦便會將其解析為兩個獨立音高。",
+      "charStart": 1585,
+      "charEnd": 1786,
+      "contentHash": "c3aa358b86051f229c76327bdd12f92b74510a2f650e6a179153f72f34fe53c1",
+      "contextNote": "4. 模型邊界：臨界頻寬與粗糙感 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-cee232a4",
+      "articleId": "art-acoustic-beat-frequency",
+      "sectionId": "sec-4-6d4142",
+      "sectionTitle": "4. 模型邊界：臨界頻寬與粗糙感",
+      "paragraphIndex": 0,
+      "exactQuote": "此外，若兩列波振幅不等，包絡極小值為 $|A_1 - A_2|$ 而非零。",
+      "charStart": 1787,
+      "charEnd": 1824,
+      "contentHash": "cee232a43bd0e8e7f10802fb30261e8b413f502253ec37efe914ea3d63bf8a53",
+      "contextNote": "4. 模型邊界：臨界頻寬與粗糙感 · 第 1 段"
+    }
+  ],
   "art-acoustic-doppler-shift": [
     {
       "sentenceId": "sent-7ac6d4a2",
@@ -22215,6 +22349,140 @@
       "charEnd": 8998,
       "contentHash": "434c1ba670c68b85f816f96bba4213aa1680973fa8a057c7bea2d26e7f2659f9",
       "contextNote": "六、科學邊界：系統誤差、模型依賴與未來五年的裁決 · 第 3 段"
+    }
+  ],
+  "art-diffraction-grating": [
+    {
+      "sentenceId": "sent-5737e946",
+      "articleId": "art-diffraction-grating",
+      "sectionId": "sec-1-7271af",
+      "sectionTitle": "1. 正入射光柵方程與最高階幾何上限",
+      "paragraphIndex": 0,
+      "exactQuote": "當波長為 $\\lambda$ 的單色平面波垂直（正入射，$\\theta_i = 0$）照射週期（刻線間距）為 $d$ 的理想透射或反射光柵時，相鄰兩道狹縫出射波在繞射角 $\\theta_m$ 方向的光程差為 $d \\sin\\theta_m$。",
+      "charStart": 0,
+      "charEnd": 121,
+      "contentHash": "5737e946826793e2185d5f2c6b24d2a94c26a83fad4248cd95bab8795faab53e",
+      "contextNote": "1. 正入射光柵方程與最高階幾何上限 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-f407797c",
+      "articleId": "art-diffraction-grating",
+      "sectionId": "sec-1-7271af",
+      "sectionTitle": "1. 正入射光柵方程與最高階幾何上限",
+      "paragraphIndex": 0,
+      "exactQuote": "當光程差等於整數倍波長時，所有狹縫波前同相疊加形成極銳利的主極大亮紋：",
+      "charStart": 122,
+      "charEnd": 157,
+      "contentHash": "f407797cf49fe68fb0250f3ab4186261eaa960901c3680163203c18d1171e1a1",
+      "contextNote": "1. 正入射光柵方程與最高階幾何上限 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-6fa1cf9f",
+      "articleId": "art-diffraction-grating",
+      "sectionId": "sec-1-7271af",
+      "sectionTitle": "1. 正入射光柵方程與最高階幾何上限",
+      "paragraphIndex": 2,
+      "exactQuote": "由於 $|\\sin\\theta_m| \\le 1$，任一波長在給定光柵上能觀測到的最高繞射階數存在嚴格幾何上限：",
+      "charStart": 316,
+      "charEnd": 372,
+      "contentHash": "6fa1cf9fce002e9aa24af9b76bc7c808647e35ee670c0f6fd3b6cf3cb20e54d0",
+      "contextNote": "1. 正入射光柵方程與最高階幾何上限 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-11b1c409",
+      "articleId": "art-diffraction-grating",
+      "sectionId": "sec-1-7271af",
+      "sectionTitle": "1. 正入射光柵方程與最高階幾何上限",
+      "paragraphIndex": 4,
+      "exactQuote": "與玻璃稜鏡（短波藍光折射率較大、偏折較大）相反，在光柵中 $\\sin\\theta_m \\propto \\lambda$，因此**波長越長的紅光偏折角度越大**。",
+      "charStart": 431,
+      "charEnd": 511,
+      "contentHash": "11b1c4099cc233460537373d633bd749cce61af8327ad99d2846c663012a3979",
+      "contextNote": "1. 正入射光柵方程與最高階幾何上限 · 第 5 段"
+    },
+    {
+      "sentenceId": "sent-8cd15212",
+      "articleId": "art-diffraction-grating",
+      "sectionId": "sec-2-18aed0",
+      "sectionTitle": "2. 600 lines/mm 光柵的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "取實驗室常見的每毫米 $N = 600$ 條刻線光柵（光柵常數 $d = 1/600\\ \\mathrm{mm} = 1,666.67\\ \\mathrm{nm}$），正入射下三種代表性單色光的各階繞射角為：",
+      "charStart": 594,
+      "charEnd": 696,
+      "contentHash": "8cd1521254992312c28177a75065e9f8daae4aaaf180360ef7d0bd5efd981376",
+      "contextNote": "2. 600 lines/mm 光柵的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-42abc7af",
+      "articleId": "art-diffraction-grating",
+      "sectionId": "sec-2-18aed0",
+      "sectionTitle": "2. 600 lines/mm 光柵的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **藍紫光（$\\lambda = 450\\ \\mathrm{nm}$）**：$m_{\\max} = 3$；一階 $15.66^\\circ$、二階 $32.68^\\circ$、三階 $54.10^\\circ$。",
+      "charStart": 801,
+      "charEnd": 907,
+      "contentHash": "42abc7af40d11d869a3621c1a94be7f6ebcd5338315e8f76817757d5832c770d",
+      "contextNote": "2. 600 lines/mm 光柵的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-5ddaf6c5",
+      "articleId": "art-diffraction-grating",
+      "sectionId": "sec-2-18aed0",
+      "sectionTitle": "2. 600 lines/mm 光柵的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **綠光（$\\lambda = 532\\ \\mathrm{nm}$）**：$m_{\\max} = 3$；一階 $18.61^\\circ$、二階 $39.67^\\circ$、三階 $73.26^\\circ$。",
+      "charStart": 908,
+      "charEnd": 1013,
+      "contentHash": "5ddaf6c56ceb9399469284b3e2ac5990ad87a246bfc8b6431e9eec2394080540",
+      "contextNote": "2. 600 lines/mm 光柵的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-4e78dd17",
+      "articleId": "art-diffraction-grating",
+      "sectionId": "sec-2-18aed0",
+      "sectionTitle": "2. 600 lines/mm 光柵的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **紅光（$\\lambda = 650\\ \\mathrm{nm}$）**：$m_{\\max} = 2$；一階 $22.95^\\circ$、二階 $51.26^\\circ$（因 $3 \\times 650 > 1,666.67$，不存在三階繞射）。",
+      "charStart": 1014,
+      "charEnd": 1139,
+      "contentHash": "4e78dd17bf874a07a95b55ee665b8b89ba6f3191b7449c609b61dcc8a2dd738d",
+      "contextNote": "2. 600 lines/mm 光柵的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-e6fb02c5",
+      "articleId": "art-diffraction-grating",
+      "sectionId": "sec-3-e28cf8",
+      "sectionTitle": "3. 互動實驗：調整刻線密度與波長觀察各階繞射角",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換藍、綠、紅光預設並調整光柵刻線密度 $N$（lines/mm），即時觀察各階繞射光束角度與最高階數變化。",
+      "charStart": 1480,
+      "charEnd": 1545,
+      "contentHash": "e6fb02c5e307ae036651fe2cefb6a1b23adc12be204f099588b424dbb684190d",
+      "contextNote": "3. 互動實驗：調整刻線密度與波長觀察各階繞射角 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-ce7c92a0",
+      "articleId": "art-diffraction-grating",
+      "sectionId": "sec-4-f7767c",
+      "sectionTitle": "4. 模型邊界：斜入射、高階重疊與閃耀光柵",
+      "paragraphIndex": 0,
+      "exactQuote": "若光線以斜角 $\\theta_i$ 入射，光柵方程須推廣為 $d(\\sin\\theta_m \\pm \\sin\\theta_i) = m\\lambda$。",
+      "charStart": 1613,
+      "charEnd": 1689,
+      "contentHash": "ce7c92a0bd55550112b582050847718cd54ca10d62e1e0585347854344b33235",
+      "contextNote": "4. 模型邊界：斜入射、高階重疊與閃耀光柵 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-b8869759",
+      "articleId": "art-diffraction-grating",
+      "sectionId": "sec-4-f7767c",
+      "sectionTitle": "4. 模型邊界：斜入射、高階重疊與閃耀光柵",
+      "paragraphIndex": 0,
+      "exactQuote": "此外，對寬頻白光而言，二階藍光（$2 \\times 400 = 800\\ \\mathrm{nm}$）會與一階近紅外（$1 \\times 800\\ \\mathrm{nm}$）出現在同一角度，實務光譜儀須搭配濾光片消除階次重疊；單純狹縫光柵的大部分能量會浪費在無色散的零階，因此現代光譜儀常採用具有特定鋸齒傾角的**閃耀光柵（blazed grating）**將能量集中至指定繞射階。",
+      "charStart": 1690,
+      "charEnd": 1880,
+      "contentHash": "b8869759459d5543fc2aa59bb308da4b051142f73f417dcbb5b0f6a8f041322e",
+      "contextNote": "4. 模型邊界：斜入射、高階重疊與閃耀光柵 · 第 1 段"
     }
   ],
   "art-donnan-osmosis": [
@@ -50633,6 +50901,176 @@
       "charEnd": 7461,
       "contentHash": "76d438d78cffc887ffc5936e5dac77c3b21587e61d6374b750f8f1fdd018bcbc",
       "contextNote": "從熔岩到冰下海洋：重寫太陽系宜居帶邊界 · 第 4 段"
+    }
+  ],
+  "art-osmotic-vant-hoff": [
+    {
+      "sentenceId": "sent-e566a03b",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-1-be46b7",
+      "sectionTitle": "1. 半透膜平衡與凡特荷夫公式",
+      "paragraphIndex": 0,
+      "exactQuote": "當半透膜兩側分別為純水與稀溶液，且膜僅允許水分子自由進出、完全阻擋溶質時，溶液側因溶質稀釋了水的化學勢，水分子會淨流向溶液側。",
+      "charStart": 0,
+      "charEnd": 63,
+      "contentHash": "e566a03b2f212273086ac277ee14372b7ebbcffae019e4b14fdacd7efe12a748",
+      "contextNote": "1. 半透膜平衡與凡特荷夫公式 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-30080b2a",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-1-be46b7",
+      "sectionTitle": "1. 半透膜平衡與凡特荷夫公式",
+      "paragraphIndex": 0,
+      "exactQuote": "若要阻止水分子繼續淨流入，必須在溶液側施加額外的平衡壓力，即為滲透壓 $\\Pi$。",
+      "charStart": 64,
+      "charEnd": 105,
+      "contentHash": "30080b2aa54024a33f9a9fd09061f48042ea48e9d6a9e5e283cb6181d1038aad",
+      "contextNote": "1. 半透膜平衡與凡特荷夫公式 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-16cbbc33",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-1-be46b7",
+      "sectionTitle": "1. 半透膜平衡與凡特荷夫公式",
+      "paragraphIndex": 0,
+      "exactQuote": "在理想稀溶液近似下，它遵循與理想氣體方程形式驚人相似的凡特荷夫定律：",
+      "charStart": 106,
+      "charEnd": 140,
+      "contentHash": "16cbbc339e1147fcddf3133c2f7e0033fd2271a73e04855c0e73e90072674677",
+      "contextNote": "1. 半透膜平衡與凡特荷夫公式 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-4e71feb5",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-1-be46b7",
+      "sectionTitle": "1. 半透膜平衡與凡特荷夫公式",
+      "paragraphIndex": 2,
+      "exactQuote": "其中 $i$ 為凡特荷夫因子（理想非電解質 $i = 1$；理想完全解離 NaCl 近似 $i = 2$），$c$ 為溶質體積莫耳濃度（$\\mathrm{mol/L}$），$R = 8.31446\\ \\mathrm{kPa\\cdot L/(mol\\cdot K)}$，$T$ 為絕對溫度（$\\mathrm{K}$）。",
+      "charStart": 281,
+      "charEnd": 439,
+      "contentHash": "4e71feb52a54f1e460c70a5fb6a7e550ee13b1567be1ddec2fb8b00debbebe71",
+      "contextNote": "1. 半透膜平衡與凡特荷夫公式 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-c5c7480d",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-2-38067a",
+      "sectionTitle": "2. 生理食鹽水與海水的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "代入上述理想稀溶液模型：",
+      "charStart": 600,
+      "charEnd": 612,
+      "contentHash": "c5c7480d155fe0fcb5bfeca0b485df02f5274d92910612634c9d234283bbd2a5",
+      "contextNote": "2. 生理食鹽水與海水的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-b324ece6",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-2-38067a",
+      "sectionTitle": "2. 生理食鹽水與海水的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **生理食鹽水（$0.154\\ \\mathrm{mol/L\\ NaCl}$，理想 $i = 2$，$37.0^\\circ\\mathrm{C} = 310.15\\ \\mathrm{K}$）**：理想滲透壓為 $794.2\\ \\mathrm{kPa}$（約 $7.84\\ \\mathrm{atm}$）。",
+      "charStart": 627,
+      "charEnd": 778,
+      "contentHash": "b324ece69199e9492c0c294a065e6227b21bbe36e60c781404eca9d1d16f7ea0",
+      "contextNote": "2. 生理食鹽水與海水的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-b6df7439",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-2-38067a",
+      "sectionTitle": "2. 生理食鹽水與海水的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "若將紅血球置於純水，巨大內外滲透壓差會驅使水分湧入導致脹破；置於高張濃鹽水則會失水皺縮。",
+      "charStart": 779,
+      "charEnd": 823,
+      "contentHash": "b6df743915bdc74572f9da6c3a8548b201fbd75a90fe2ee9dc452ef8355b0f16",
+      "contextNote": "2. 生理食鹽水與海水的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-f559f5af",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-2-38067a",
+      "sectionTitle": "2. 生理食鹽水與海水的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **理想等滲葡萄糖對照（$0.308\\ \\mathrm{mol/L}$，非電解質 $i = 1$，$310.15\\ \\mathrm{K}$）**：因不解離，$i c = 0.308\\ \\mathrm{mol/L}$ 與上述 NaCl 算例相同，理想滲透壓同為 $794.2\\ \\mathrm{kPa}$（$7.84\\ \\mathrm{atm}$）。",
+      "charStart": 824,
+      "charEnd": 1000,
+      "contentHash": "f559f5afcef55d098c87bdcc8546b6d60f8a296a15959ae8e04793f1b0bbbea0",
+      "contextNote": "2. 生理食鹽水與海水的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-bd2139d5",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-2-38067a",
+      "sectionTitle": "2. 生理食鹽水與海水的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "但須注意**相同理想滲透壓（等滲）不等於對紅血球等張**：有效張力取決於細胞膜對溶質的通透性，而葡萄糖可經人體紅血球膜進行易化擴散，因此兩者不可視為臨床輸液互換。",
+      "charStart": 1001,
+      "charEnd": 1082,
+      "contentHash": "bd2139d52e718a7bfe5677f1edd2e22b4f4a76328267690c0edd8be6bce85121",
+      "contextNote": "2. 生理食鹽水與海水的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-1c78b929",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-2-38067a",
+      "sectionTitle": "2. 生理食鹽水與海水的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **海水逆滲透算例（等效 $0.600\\ \\mathrm{mol/L\\ NaCl}$，$i = 2$，$20.0^\\circ\\mathrm{C} = 293.15\\ \\mathrm{K}$）**：在此指定濃度與溫度下的理想近似值為 $2,924.9\\ \\mathrm{kPa}$（約 $28.87\\ \\mathrm{atm}$）。",
+      "charStart": 1083,
+      "charEnd": 1250,
+      "contentHash": "1c78b929da0cfc249aab709ef4ed467722fc829b7a216cf54e3abb4f7e487fb5",
+      "contextNote": "2. 生理食鹽水與海水的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-84f617f3",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-2-38067a",
+      "sectionTitle": "2. 生理食鹽水與海水的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "這並非所有海水淡化廠固定的最低操作壓力；實際逆滲透時，施加的跨膜壓差必須超過膜兩側的有效滲透壓差（隨海水鹽度、溫度與回收率變化），才能逆轉水分子淨流方向。",
+      "charStart": 1251,
+      "charEnd": 1328,
+      "contentHash": "84f617f3804589dc1acc31f6865bc05469a67f98d2684867f3d3dcd0740b9296",
+      "contextNote": "2. 生理食鹽水與海水的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-4209de6f",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-3-308df9",
+      "sectionTitle": "3. 互動實驗：調整濃度、解離因子與溫度",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換生理食鹽水、理想等滲葡萄糖與海水參考預設，或滑動濃度 $c$ 與溫度 $T$，即時觀察理想滲透壓（$\\mathrm{kPa}$ 與 $\\mathrm{atm}$）的線性變化。",
+      "charStart": 2029,
+      "charEnd": 2129,
+      "contentHash": "4209de6f6f642d7674f52dc31057757a357073ce2631d96c047f562928e08945",
+      "contextNote": "3. 互動實驗：調整濃度、解離因子與溫度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-5995850c",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-4-f8a5af",
+      "sectionTitle": "4. 模型邊界：濃溶液非理想性與離子活度",
+      "paragraphIndex": 0,
+      "exactQuote": "凡特荷夫公式僅在稀溶液與理想完全解離時最精確。",
+      "charStart": 2232,
+      "charEnd": 2255,
+      "contentHash": "5995850c414f30c820b9187b0b4125c5dde446d06cba4f7f9aa603597a3d3b59",
+      "contextNote": "4. 模型邊界：濃溶液非理想性與離子活度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-2afc2df8",
+      "articleId": "art-osmotic-vant-hoff",
+      "sectionId": "sec-4-f8a5af",
+      "sectionTitle": "4. 模型邊界：濃溶液非理想性與離子活度",
+      "paragraphIndex": 0,
+      "exactQuote": "在真實電解質溶液中，正負離子間的交互作用會使滲透係數偏離 $1$，偏離的大小與方向視濃度、溫度與組成而定；高濃度或大分子溶液須改用維里展開或化學勢活度模型。",
+      "charStart": 2256,
+      "charEnd": 2334,
+      "contentHash": "2afc2df8630f8331bb390adabc0c1f0211358cd12ad81fb31aae39e07e54c910",
+      "contextNote": "4. 模型邊界：濃溶液非理想性與離子活度 · 第 1 段"
     }
   ],
   "art-parker-alfven-surface": [

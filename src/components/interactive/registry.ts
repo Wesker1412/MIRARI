@@ -153,6 +153,9 @@ import { EscapeVelocitySimulator } from '../article/EscapeVelocitySimulator';
 import { BarometricFormulaSimulator } from '../article/BarometricFormulaSimulator';
 import { WheatstoneBridgeSimulator } from '../article/WheatstoneBridgeSimulator';
 import { WienDisplacementSimulator } from '../article/WienDisplacementSimulator';
+import { BeatFrequencySimulator } from '../article/BeatFrequencySimulator';
+import { OsmoticPressureSimulator } from '../article/OsmoticPressureSimulator';
+import { DiffractionGratingSimulator } from '../article/DiffractionGratingSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1806,6 +1809,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['維恩位移定律', '黑體輻射', '普朗克分布', '恆星顏色'],
     component: WienDisplacementSimulator,
+  },
+  BeatFrequencySimulator: {
+    id: 'BeatFrequencySimulator',
+    nameZh: '聲波拍頻與包絡模擬器',
+    descriptionZh: '以和差化積呈現等振幅相近頻率聲波疊加之慢變包絡 ±2A|cos(πΔft)|，對照 440.0 Hz 與 Δf = 2.0/5.0 Hz 拍頻與拍週期。',
+    parameters: [],
+    keyConcepts: ['拍頻', '波的疊加', '振幅包絡', '樂器調音'],
+    component: BeatFrequencySimulator,
+  },
+  OsmoticPressureSimulator: {
+    id: 'OsmoticPressureSimulator',
+    nameZh: '凡特荷夫滲透壓模擬器',
+    descriptionZh: '以理想稀溶液公式 Π = icRT 對照 37°C 生理食鹽水（794.2 kPa / 7.84 atm）、理想等滲葡萄糖與 20°C 海水算例（2,924.9 kPa / 28.87 atm）。',
+    parameters: [],
+    keyConcepts: ['滲透壓', '凡特荷夫定律', '半透膜', '逆滲透'],
+    component: OsmoticPressureSimulator,
+  },
+  DiffractionGratingSimulator: {
+    id: 'DiffractionGratingSimulator',
+    nameZh: '正入射繞射光柵模擬器',
+    descriptionZh: '以 d sin θ_m = mλ 與最高階上限 ⌊d/λ⌋ 繪製 600 lines/mm 光柵下藍（450 nm）、綠（532 nm）與紅（650 nm）光各階繞射角。',
+    parameters: [],
+    keyConcepts: ['繞射光柵', '多縫干涉', '光譜學', '色散'],
+    component: DiffractionGratingSimulator,
   },
 };
 
