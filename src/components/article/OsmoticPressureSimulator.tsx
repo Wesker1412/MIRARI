@@ -37,7 +37,7 @@ export const OsmoticPressureSimulator: React.FC = () => {
             生理食鹽水 (0.154 M)
           </button>
           <button type="button" onClick={() => { setConc(0.308); setVanHoffI(1); setTempC(37); }} className="rounded-md border border-slate-300 bg-white px-2 py-1 hover:bg-slate-100">
-            等張葡萄糖 (0.308 M)
+            理想等滲葡萄糖 (0.308 M)
           </button>
           <button type="button" onClick={() => { setConc(0.600); setVanHoffI(2); setTempC(20); }} className="rounded-md border border-slate-300 bg-white px-2 py-1 hover:bg-slate-100">
             海水參考 (0.600 M)

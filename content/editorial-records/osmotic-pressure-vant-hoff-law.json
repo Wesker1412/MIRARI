@@ -10,22 +10,22 @@
       {
         "id": "ref-grattoni-2007",
         "citation": "Grattoni, A., Merlo, M., & Ferrari, M. (2007). \"Osmotic Pressure beyond Concentration Restrictions.\" Journal of Physical Chemistry B, 111(40), 11770–11775.",
-        "doi": "10.1021/jp0726430",
+        "doi": "10.1021/jp075834j",
         "peerReviewStatus": "已完成同行評審 (Journal of Physical Chemistry B)",
         "citationAudit": {
           "verifiedFirstAuthor": "Alessandro Grattoni",
           "originalPublicationPageVerified": true,
-          "auditNotes": "核實 J. Phys. Chem. B Vol. 111, pp. 11770–11775 (2007), DOI: 10.1021/jp0726430：確認凡特荷夫稀溶液極限與高濃度非理想修正。"
+          "auditNotes": "核實 J. Phys. Chem. B Vol. 111, pp. 11770–11775 (2007), DOI: 10.1021/jp075834j（PubMed 17880133）：確認凡特荷夫稀溶液極限與高濃度非理想修正。"
         },
         "verifiedClaims": [
-          "310.15 K 下 0.154 M NaCl (i=2) 與 0.308 M 葡萄糖 (i=1) 理想滲透壓為 794.2 kPa (7.84 atm)；293.15 K 下 0.600 M 等效海水為 2,924.9 kPa (28.87 atm)"
+          "凡特荷夫定律僅適用稀溶液極限，高濃度溶液須考量非理想修正"
         ],
         "distinctions": {
           "establishedKnowledge": [
             "凡特荷夫定律 Π = icRT 屬依數性質"
           ],
           "empiricalFindings": [
-            "真實 NaCl 水溶液受離子活度影響，滲透係數略小於 1（約 0.93）"
+            "真實電解質水溶液受離子活度影響，滲透係數小於 1"
           ],
           "hypothesesAndModels": [
             "理想稀溶液與理想完全半透膜模型"
@@ -85,10 +85,10 @@
   },
   "aestheticsAndNarrative": {
     "coreQuestion": "紅血球放進純水為何會脹破，海水淡化又為何需要近三十大氣壓以上的高壓泵？",
-    "interactiveRole": "OsmoticPressureSimulator 讓讀者切換生理食鹽水、等張葡萄糖與海水預設並觀察線性 Π(c) 曲線"
+    "interactiveRole": "OsmoticPressureSimulator 讓讀者切換生理食鹽水、理想等滲葡萄糖與海水參考預設並觀察線性 Π(c) 曲線"
   },
   "issuesIdentifiedAndCorrected": [
-    "明確標示 0.154 M NaCl 實測滲透壓受離子活度影響約為理想值的 93%，避免將理想公式當作濃電解質精確值"
+    "修正 Grattoni et al. (2007) DOI 為 10.1021/jp075834j，區分等滲與對紅血球等張，並將 28.87 atm 限定為指定濃度與溫度之理想近似"
   ],
   "unconfirmedLimits": [
     "未納入 Debye–Hückel 離子活度係數與濃溶液維里高階項"

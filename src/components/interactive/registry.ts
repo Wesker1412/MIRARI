@@ -1821,7 +1821,7 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
   OsmoticPressureSimulator: {
     id: 'OsmoticPressureSimulator',
     nameZh: '凡特荷夫滲透壓模擬器',
-    descriptionZh: '以理想稀溶液公式 Π = icRT 對照 37°C 生理食鹽水（794.2 kPa / 7.84 atm）、等張葡萄糖與 20°C 海水（2,924.9 kPa / 28.87 atm）。',
+    descriptionZh: '以理想稀溶液公式 Π = icRT 對照 37°C 生理食鹽水（794.2 kPa / 7.84 atm）、理想等滲葡萄糖與 20°C 海水算例（2,924.9 kPa / 28.87 atm）。',
     parameters: [],
     keyConcepts: ['滲透壓', '凡特荷夫定律', '半透膜', '逆滲透'],
     component: OsmoticPressureSimulator,
