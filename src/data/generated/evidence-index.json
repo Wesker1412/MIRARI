@@ -32545,6 +32545,164 @@
       "contextNote": "4. 模型邊界：真空波長與空氣波長、精細結構 · 第 1 段"
     }
   ],
+  "art-ideal-transformer": [
+    {
+      "sentenceId": "sent-c65b9400",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-1-fd5171",
+      "sectionTitle": "1. 匝數比、功率守恆與反射阻抗",
+      "paragraphIndex": 0,
+      "exactQuote": "在理想變壓器模型（零線圈電阻、零漏磁通、零鐵芯磁滯與渦流損耗、鐵芯導磁率趨近無窮大）下，一次側（$N_1$ 匝）與二次側（$N_2$ 匝）穿過每一匝的時變磁通量 $\\Phi_B(t)$ 完全相同。",
+      "charStart": 0,
+      "charEnd": 98,
+      "contentHash": "c65b9400ec913d8a7d3860feed447dd3d5d4ad5575b9368c98701e108e6037bd",
+      "contextNote": "1. 匝數比、功率守恆與反射阻抗 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-e95c320c",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-1-fd5171",
+      "sectionTitle": "1. 匝數比、功率守恆與反射阻抗",
+      "paragraphIndex": 0,
+      "exactQuote": "由法拉第電磁感應定律，兩側交流有效值電壓與電流滿足：",
+      "charStart": 99,
+      "charEnd": 125,
+      "contentHash": "e95c320c325412d5a3e337dcc6f19279adab371751fb4775493ed1b1ee45a1ab",
+      "contextNote": "1. 匝數比、功率守恆與反射阻抗 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-b8a4ef82",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-1-fd5171",
+      "sectionTitle": "1. 匝數比、功率守恆與反射阻抗",
+      "paragraphIndex": 2,
+      "exactQuote": "一般交流負載的有功（實）功率須計入相位差 $\\cos\\varphi$，即 $P = V_{\\mathrm{rms}} I_{\\mathrm{rms}} \\cos\\varphi$；理想變壓器維持兩側實功率守恆（$P_1 = P_2$）。",
+      "charStart": 252,
+      "charEnd": 369,
+      "contentHash": "b8a4ef82f8805362d486ba1bbcc96de32d020b6f5039ed9276a0d98dca46e86c",
+      "contextNote": "1. 匝數比、功率守恆與反射阻抗 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-1523b19e",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-1-fd5171",
+      "sectionTitle": "1. 匝數比、功率守恆與反射阻抗",
+      "paragraphIndex": 2,
+      "exactQuote": "在本文的**純電阻同相負載**示例（$\\cos\\varphi = 1$）中，才簡化為 $P = V_1 I_1 = V_2 I_2$。",
+      "charStart": 370,
+      "charEnd": 437,
+      "contentHash": "1523b19e107621ac1e60f47a7b1e7a9b2b8dad1ec4ac94e15d0210e5b583325f",
+      "contextNote": "1. 匝數比、功率守恆與反射阻抗 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-db92a69f",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-1-fd5171",
+      "sectionTitle": "1. 匝數比、功率守恆與反射阻抗",
+      "paragraphIndex": 2,
+      "exactQuote": "若二次側接上純電阻負載 $R_L$（$I_2 = V_2 / R_L$），從一次側電源看進去的等效輸入阻抗為：",
+      "charStart": 438,
+      "charEnd": 493,
+      "contentHash": "db92a69fa2e16e1d07693c2cdf38f258fe2d0fee7dced4e0c8039aaa6cee2fb8",
+      "contextNote": "1. 匝數比、功率守恆與反射阻抗 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-5a531299",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-1-fd5171",
+      "sectionTitle": "1. 匝數比、功率守恆與反射阻抗",
+      "paragraphIndex": 4,
+      "exactQuote": "反射阻抗隨匝數比的**平方**縮放，這正是音訊系統與射頻電路利用變壓器進行阻抗匹配的物理基礎。",
+      "charStart": 735,
+      "charEnd": 782,
+      "contentHash": "5a5312997624482c7866d064358eaf35bf842b3ec02a0edaff1191623b709ad4",
+      "contextNote": "1. 匝數比、功率守恆與反射阻抗 · 第 5 段"
+    },
+    {
+      "sentenceId": "sent-9e5d2774",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-2-433924",
+      "sectionTitle": "2. 120 V 交流輸入與 8 Ω 負載的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "取 $V_1 = 120.0\\ \\mathrm{V}$、$N_1 = 100$、純電阻負載 $R_L = 8.0\\ \\Omega$：",
+      "charStart": 832,
+      "charEnd": 898,
+      "contentHash": "9e5d2774bbcc9deaf2e238034a7a259e90dc55bf8a3e88995681619d5f6d66a8",
+      "contextNote": "2. 120 V 交流輸入與 8 Ω 負載的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-379cb9e1",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-2-433924",
+      "sectionTitle": "2. 120 V 交流輸入與 8 Ω 負載的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **1:1 隔離（$N_2 = 100$）**：$V_2 = 120.0\\ \\mathrm{V}$，$I_2 = I_1 = 15.00\\ \\mathrm{A}$，$R_{\\mathrm{in}} = 8.0\\ \\Omega$，輸送功率 $1,800\\ \\mathrm{W}$。",
+      "charStart": 967,
+      "charEnd": 1108,
+      "contentHash": "379cb9e1b1f919427d2d530c0a61d79a0d50ef576e5ff7f1d25257dddf0e1d74",
+      "contextNote": "2. 120 V 交流輸入與 8 Ω 負載的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-96b49277",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-2-433924",
+      "sectionTitle": "2. 120 V 交流輸入與 8 Ω 負載的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **2:1 降壓（$N_2 = 50$）**：$V_2 = 60.0\\ \\mathrm{V}$，$I_2 = 7.50\\ \\mathrm{A}$，$I_1 = 3.75\\ \\mathrm{A}$，$R_{\\mathrm{in}} = 32.0\\ \\Omega$（增為 $4\\times$），輸送功率 $450\\ \\mathrm{W}$。",
+      "charStart": 1109,
+      "charEnd": 1279,
+      "contentHash": "96b49277d1ef5179d3949632221567930dec5aba120e2e850d616c8cef8ee717",
+      "contextNote": "2. 120 V 交流輸入與 8 Ω 負載的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-a56c6ff9",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-2-433924",
+      "sectionTitle": "2. 120 V 交流輸入與 8 Ω 負載的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **1:2 升壓（$N_2 = 200$）**：$V_2 = 240.0\\ \\mathrm{V}$，$I_2 = 30.00\\ \\mathrm{A}$，$I_1 = 60.00\\ \\mathrm{A}$，$R_{\\mathrm{in}} = 2.0\\ \\Omega$（降為 $1/4$），輸送功率 $7,200\\ \\mathrm{W}$。",
+      "charStart": 1280,
+      "charEnd": 1451,
+      "contentHash": "a56c6ff97629c7a96b05673ef120fc47927997b0f141b8572d5f6d3a188ca10e",
+      "contextNote": "2. 120 V 交流輸入與 8 Ω 負載的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-4ac5c758",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-3-288abc",
+      "sectionTitle": "3. 互動實驗：調整二次側匝數與負載電阻",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換 2:1 降壓、1:1 隔離與 1:2 升壓預設，或滑動 $N_2$ 與 $R_L$，即時觀察電壓、電流與反射阻抗的變化。",
+      "charStart": 1938,
+      "charEnd": 2012,
+      "contentHash": "4ac5c758471d93479b73493c85e3f3771f0907e0316d62c1ce5eca5bdf7b207d",
+      "contextNote": "3. 互動實驗：調整二次側匝數與負載電阻 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c80cadda",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-4-180c5f",
+      "sectionTitle": "4. 模型邊界：為何直流電不能用變壓器？",
+      "paragraphIndex": 0,
+      "exactQuote": "法拉第定律要求磁通量隨時間變化（$d\\Phi_B/dt \\neq 0$）；若將穩恆直流電接上變壓器，穩定後磁通量不再改變，二次側感應電壓為零，且一次側僅剩極小的銅線直流電阻，極易過流燒毀。",
+      "charStart": 2089,
+      "charEnd": 2183,
+      "contentHash": "c80caddaea9094e4c1214a898b9c5e3ac4ab614390aea560e74dffe4642f7e61",
+      "contextNote": "4. 模型邊界：為何直流電不能用變壓器？ · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-ca7dc913",
+      "articleId": "art-ideal-transformer",
+      "sectionId": "sec-4-180c5f",
+      "sectionTitle": "4. 模型邊界：為何直流電不能用變壓器？",
+      "paragraphIndex": 0,
+      "exactQuote": "真實交流變壓器亦須計入銅損（$I^2 R$）、鐵芯渦流與磁滯損耗、漏磁電感以及大電流下的鐵芯磁飽和效應。",
+      "charStart": 2184,
+      "charEnd": 2236,
+      "contentHash": "ca7dc913e4770d6ad68371a3226f6ab4a40774a374ff4373769cf87749964c75",
+      "contextNote": "4. 模型邊界：為何直流電不能用變壓器？ · 第 1 段"
+    }
+  ],
   "art-insect-flight-lev": [
     {
       "sentenceId": "sent-e4633df3",
@@ -63207,6 +63365,152 @@
       "contextNote": "四、有效輻射溫度模型的適用邊界 · 第 1 段"
     }
   ],
+  "art-stellar-parallax-parsec": [
+    {
+      "sentenceId": "sent-3a5651e2",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-1-1db0bc",
+      "sectionTitle": "1. 周年視差與秒差距（Parsec）的定義",
+      "paragraphIndex": 0,
+      "exactQuote": "地球繞太陽公轉的平均半徑為 $1\\ \\mathrm{AU}$（約 $1.496 \\times 10^8\\ \\mathrm{km}$）。",
+      "charStart": 0,
+      "charEnd": 67,
+      "contentHash": "3a5651e2ce0252f481cf7d0e8ebcf1e87f9e0d8d2c78694fee15316c3e5f8f3f",
+      "contextNote": "1. 周年視差與秒差距（Parsec）的定義 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-831a53c5",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-1-1db0bc",
+      "sectionTitle": "1. 周年視差與秒差距（Parsec）的定義",
+      "paragraphIndex": 0,
+      "exactQuote": "當我們在相隔半年的軌道兩端觀測同一顆鄰近恆星時，它相對於極遙遠背景星的視方向會來回擺動，其**半張角**定義為周年視差 $p$。",
+      "charStart": 68,
+      "charEnd": 132,
+      "contentHash": "831a53c5967605766c54df1888f3939fc0170c11b2e6c0a200fe638ed312fa7b",
+      "contextNote": "1. 周年視差與秒差距（Parsec）的定義 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-797ba3e2",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-1-1db0bc",
+      "sectionTitle": "1. 周年視差與秒差距（Parsec）的定義",
+      "paragraphIndex": 0,
+      "exactQuote": "由直角三角形關係 $\\tan p = 1\\ \\mathrm{AU} / d$，因恆星視差角皆遠小於 $1$ 角秒，小角度近似 $\\tan p \\approx p\\ (\\mathrm{rad})$ 極為精確。",
+      "charStart": 133,
+      "charEnd": 236,
+      "contentHash": "797ba3e220c08f92fec86a2a65f40a5a944c7696a1b909d4a1f94ecd1441bd43",
+      "contextNote": "1. 周年視差與秒差距（Parsec）的定義 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-f3962036",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-1-1db0bc",
+      "sectionTitle": "1. 周年視差與秒差距（Parsec）的定義",
+      "paragraphIndex": 1,
+      "exactQuote": "天文學將「周年視差恰好為 $1$ 角秒（$1'' = 1/3600^\\circ$）」所對應的距離定義為 $1$ **秒差距（parsec, pc）**，換算約為 $206,264.8\\ \\mathrm{AU} \\approx 3.26156\\ \\mathrm{ly}$。",
+      "charStart": 473,
+      "charEnd": 608,
+      "contentHash": "f3962036ed26fd8802136959ff64926947b065e5a680f3ec2f5ce7e973edb9c6",
+      "contextNote": "1. 周年視差與秒差距（Parsec）的定義 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-8ee53ab3",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-1-1db0bc",
+      "sectionTitle": "1. 周年視差與秒差距（Parsec）的定義",
+      "paragraphIndex": 1,
+      "exactQuote": "採用此單位後，距離公式化簡為極優雅的倒數關係：",
+      "charStart": 609,
+      "charEnd": 632,
+      "contentHash": "8ee53ab3ef499057ae1aabf193d9baeb54da70e06393885eb7d1d27ccd8ed7d1",
+      "contextNote": "1. 周年視差與秒差距（Parsec）的定義 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-1f0e8f87",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-2-4501d1",
+      "sectionTitle": "2. 三顆著名鄰近恆星的取整教學算例",
+      "paragraphIndex": 0,
+      "exactQuote": "以下採用參考自 Hipparcos／SIMBAD 天體測量資料（如 van Leeuwen 2007）並取整至千分之一角秒的教學例視差 $p$，代入 $d(\\mathrm{pc}) = 1/p$ 與 $1\\ \\mathrm{pc} = 3.26156\\ \\mathrm{ly}$ 計算（下方三位小數光年數值僅為由取整輸入做公式換算之算術結果，不代表實際觀測不確定度）：",
+      "charStart": 793,
+      "charEnd": 977,
+      "contentHash": "1f0e8f8786df939041b5c3fc4d9b49a2cd0e365428589d25b9efdfa0156607ba",
+      "contextNote": "2. 三顆著名鄰近恆星的取整教學算例 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-5e4c7925",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-2-4501d1",
+      "sectionTitle": "2. 三顆著名鄰近恆星的取整教學算例",
+      "paragraphIndex": 1,
+      "exactQuote": "- **比鄰星（Proxima Centauri，取整例 $p = 0.768''$）**：公式換算 $d = 1.302\\ \\mathrm{pc} = 4.247\\ \\mathrm{ly}$，是距離太陽最近的已知恆星。",
+      "charStart": 1164,
+      "charEnd": 1274,
+      "contentHash": "5e4c792598a6cb671ffb36bf9dff4fea22c03991dd7265bd9b900e9a5323db5b",
+      "contextNote": "2. 三顆著名鄰近恆星的取整教學算例 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-8cbb63ad",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-2-4501d1",
+      "sectionTitle": "2. 三顆著名鄰近恆星的取整教學算例",
+      "paragraphIndex": 1,
+      "exactQuote": "- **天狼星（Sirius，取整例 $p = 0.379''$）**：公式換算 $d = 2.639\\ \\mathrm{pc} = 8.606\\ \\mathrm{ly}$。",
+      "charStart": 1275,
+      "charEnd": 1362,
+      "contentHash": "8cbb63adb511cf21591b19f032faef631720313b7da59ece65429e3c7791f874",
+      "contextNote": "2. 三顆著名鄰近恆星的取整教學算例 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-7495302c",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-2-4501d1",
+      "sectionTitle": "2. 三顆著名鄰近恆星的取整教學算例",
+      "paragraphIndex": 1,
+      "exactQuote": "- **織女星（Vega，取整例 $p = 0.130''$）**：公式換算 $d = 7.692\\ \\mathrm{pc} = 25.089\\ \\mathrm{ly}$。",
+      "charStart": 1363,
+      "charEnd": 1449,
+      "contentHash": "7495302c71939711b5b1a43f08851cd9c3512bbc98633b1189395bdd3029b0a6",
+      "contextNote": "2. 三顆著名鄰近恆星的取整教學算例 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-53f357f1",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-3-f9bec6",
+      "sectionTitle": "3. 互動實驗：調整周年視差角觀察距離換算",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換比鄰星、天狼星與織女星，或自行滑動視差角 $p$，即時觀察秒差距（pc）與光年（ly）的反比變化。",
+      "charStart": 1737,
+      "charEnd": 1799,
+      "contentHash": "53f357f17f958f869186e5c477c16c5eb7fffb98a06722532c5f908e0b49ed3e",
+      "contextNote": "3. 互動實驗：調整周年視差角觀察距離換算 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-32585ee9",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-4-a15fb9",
+      "sectionTitle": "4. 模型邊界：大氣擾動與太空天體測量精度",
+      "paragraphIndex": 0,
+      "exactQuote": "即使距離太陽最近的比鄰星，其視差角也不到 $1$ 角秒（相當於在 $2.7$ 公里外看一枚一公分硬幣的張角）。",
+      "charStart": 1864,
+      "charEnd": 1919,
+      "contentHash": "32585ee9af7eff1a1c0cd643cce09f186d83eff691043bbf88e93c517fec7686",
+      "contextNote": "4. 模型邊界：大氣擾動與太空天體測量精度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-d7254dd8",
+      "articleId": "art-stellar-parallax-parsec",
+      "sectionId": "sec-4-a15fb9",
+      "sectionTitle": "4. 模型邊界：大氣擾動與太空天體測量精度",
+      "paragraphIndex": 0,
+      "exactQuote": "地面光學望遠鏡受大氣擾動與儀器系統誤差影響，在長距離高精度視差量測上挑戰較大；歐洲太空總署（ESA）的 Gaia 太空望遠鏡任務（Gaia Collaboration 2016）避開大氣干擾，依任務設計規格在不同星等下可達數十微角秒至數百微角秒級的視差精度（實際精度依星等與各次資料釋出而異），將直接幾何測距延伸至數千秒差距，為更遙遠的造父變星與超新星標準燭光提供關鍵校準。",
+      "charStart": 1920,
+      "charEnd": 2107,
+      "contentHash": "d7254dd8ceb2b6847d33e596c4d9c16c59aa12a9e00af0f25b43784ee795545e",
+      "contextNote": "4. 模型邊界：大氣擾動與太空天體測量精度 · 第 1 段"
+    }
+  ],
   "art-stochastic-resonance-kramers": [
     {
       "sentenceId": "sent-d79f774e",
@@ -67339,6 +67643,140 @@
       "charEnd": 7356,
       "contentHash": "04041271ec50790601e66bce520937eb606ca47861667b72a8bb1c4a9dc038f3",
       "contextNote": "時間反演的岔路：陳絕緣體與 ℤ₂ 拓撲絕緣體 · 第 4 段"
+    }
+  ],
+  "art-torricelli-efflux": [
+    {
+      "sentenceId": "sent-6c1d83ff",
+      "articleId": "art-torricelli-efflux",
+      "sectionId": "sec-1-458632",
+      "sectionTitle": "1. 托里切利定律與理想水平射程",
+      "paragraphIndex": 0,
+      "exactQuote": "考慮一只置於水平桌面、總水深為 $H$ 的開口水箱，在距水面深度 $h$ 處開一小孔（孔口面積遠小於水面面積，使水面下降速度可忽略，且水面與孔口皆承受相同大氣壓）。",
+      "charStart": 0,
+      "charEnd": 82,
+      "contentHash": "6c1d83fff5ecfabb327031b492179eab949576a7a240f47abccef041c6b98633",
+      "contextNote": "1. 托里切利定律與理想水平射程 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-9f576747",
+      "articleId": "art-torricelli-efflux",
+      "sectionId": "sec-1-458632",
+      "sectionTitle": "1. 托里切利定律與理想水平射程",
+      "paragraphIndex": 0,
+      "exactQuote": "在忽略黏滯損耗的理想不可壓縮定常流下，由白努利方程可得托里切利定律（Torricelli's law）：",
+      "charStart": 83,
+      "charEnd": 135,
+      "contentHash": "9f57674773f0d0a8496c035b13de94f9dc9142754d17cc693cbb989c324fda05",
+      "contextNote": "1. 托里切利定律與理想水平射程 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-3d8833a8",
+      "articleId": "art-torricelli-efflux",
+      "sectionId": "sec-1-458632",
+      "sectionTitle": "1. 托里切利定律與理想水平射程",
+      "paragraphIndex": 2,
+      "exactQuote": "這正好與質點自水面自由落體高度 $h$ 的速度相同。",
+      "charStart": 272,
+      "charEnd": 298,
+      "contentHash": "3d8833a88b7447bbdc66cf60bacebce0ee00b8532b6fd4d98d2ad60f921cdf46",
+      "contextNote": "1. 托里切利定律與理想水平射程 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-567d565c",
+      "articleId": "art-torricelli-efflux",
+      "sectionId": "sec-1-458632",
+      "sectionTitle": "1. 托里切利定律與理想水平射程",
+      "paragraphIndex": 2,
+      "exactQuote": "若再忽略空氣阻力，小孔距桌面高度為 $H - h$，水平噴出的水柱落地時間為 $t = \\sqrt{2(H - h)/g}$，因此理想水平射程為：",
+      "charStart": 299,
+      "charEnd": 372,
+      "contentHash": "567d565c195434acaff7e4ef34a5bc405cd217828d552eea0f727f1831aa684c",
+      "contextNote": "1. 托里切利定律與理想水平射程 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-3fc092c4",
+      "articleId": "art-torricelli-efflux",
+      "sectionId": "sec-1-458632",
+      "sectionTitle": "1. 托里切利定律與理想水平射程",
+      "paragraphIndex": 4,
+      "exactQuote": "由算幾不等式可知，當 $h = H/2$（水深正中央）時，射程達到最大值 $R_{\\max} = H$；此外將 $h$ 與 $H - h$ 互換公式不變，代表對稱高度會落在完全相同的理想落點。",
+      "charStart": 474,
+      "charEnd": 570,
+      "contentHash": "3fc092c46af7ec34b68d5f3db4f507f0e69b47124dee46f7ba1c32cbddf82372",
+      "contextNote": "1. 托里切利定律與理想水平射程 · 第 5 段"
+    },
+    {
+      "sentenceId": "sent-7c9e23ec",
+      "articleId": "art-torricelli-efflux",
+      "sectionId": "sec-2-1d069b",
+      "sectionTitle": "2. 一公尺水深的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "取 $H = 1.00\\ \\mathrm{m}$、$g = 9.81\\ \\mathrm{m/s^2}$ 代入上述理想模型：",
+      "charStart": 669,
+      "charEnd": 730,
+      "contentHash": "7c9e23ec24c8f7ec3051e9ea1b4bc3cd17ab0b14aeb1cc56470f2a7545f8e739",
+      "contextNote": "2. 一公尺水深的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-51ca9afc",
+      "articleId": "art-torricelli-efflux",
+      "sectionId": "sec-2-1d069b",
+      "sectionTitle": "2. 一公尺水深的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$h = 0.25\\ \\mathrm{m}$（距底 $0.75\\ \\mathrm{m}$）**：出流速度 $v = 2.215\\ \\mathrm{m/s}$，理想射程 $R = 0.866\\ \\mathrm{m}$。",
+      "charStart": 794,
+      "charEnd": 906,
+      "contentHash": "51ca9afcc21651d9a9c8cd2b0ca0006151804962606f4849d337bd849ef65751",
+      "contextNote": "2. 一公尺水深的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-8399a2f7",
+      "articleId": "art-torricelli-efflux",
+      "sectionId": "sec-2-1d069b",
+      "sectionTitle": "2. 一公尺水深的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$h = 0.50\\ \\mathrm{m}$（水深正中央）**：出流速度 $v = 3.132\\ \\mathrm{m/s}$，理想射程達最大 $R = 1.000\\ \\mathrm{m}$。",
+      "charStart": 907,
+      "charEnd": 1006,
+      "contentHash": "8399a2f79ca9b9f22b079b408edddcd4256e6b93fa5e1ed8b052abad8d3b13e3",
+      "contextNote": "2. 一公尺水深的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-15309d5d",
+      "articleId": "art-torricelli-efflux",
+      "sectionId": "sec-2-1d069b",
+      "sectionTitle": "2. 一公尺水深的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$h = 0.75\\ \\mathrm{m}$（距底 $0.25\\ \\mathrm{m}$）**：出流速度增至 $v = 3.836\\ \\mathrm{m/s}$，但因落地時間較短，理想射程同樣為 $R = 0.866\\ \\mathrm{m}$。",
+      "charStart": 1007,
+      "charEnd": 1133,
+      "contentHash": "15309d5d72f802a1b7127cb30ffc3e2c3f1940971adaba96de45247e3d72d218",
+      "contextNote": "2. 一公尺水深的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-b4d7d1ab",
+      "articleId": "art-torricelli-efflux",
+      "sectionId": "sec-3-ddda76",
+      "sectionTitle": "3. 互動實驗：調整開孔深度觀察拋物線軌跡",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以滑動開孔深度 $h$ 或點選 $0.25\\ \\mathrm{m}$、$0.50\\ \\mathrm{m}$、$0.75\\ \\mathrm{m}$ 預設，即時比較出流速度、落地時間與對稱射程。",
+      "charStart": 1475,
+      "charEnd": 1580,
+      "contentHash": "b4d7d1ab48194bfc78d169ede814de5a0d68ac9d2afd4466b4c8c673bf411fd9",
+      "contextNote": "3. 互動實驗：調整開孔深度觀察拋物線軌跡 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-b7970cb7",
+      "articleId": "art-torricelli-efflux",
+      "sectionId": "sec-4-e7d1a5",
+      "sectionTitle": "4. 模型邊界：孔口黏滯損耗與流束收縮",
+      "paragraphIndex": 0,
+      "exactQuote": "真實水箱小孔的實測出流速度通常低於 $\\sqrt{2gh}$，須乘上速度係數 $C_v < 1$（反映孔口邊緣黏滯耗散與局部渦流，詳見 Saleta, Tobia & Gil 2005）；此外，水流穿過銳緣孔口後會發生流束收縮（vena contracta），體積流量亦須乘上收縮係數，且高速水柱在空氣中會因表面張力與空氣阻力破碎成水滴。",
+      "charStart": 1688,
+      "charEnd": 1857,
+      "contentHash": "b7970cb777ef993036d61ba5e6ee77a94703931dd238d06b637d6769283127b7",
+      "contextNote": "4. 模型邊界：孔口黏滯損耗與流束收縮 · 第 1 段"
     }
   ],
   "art-tsiolkovsky-rocket-equation": [

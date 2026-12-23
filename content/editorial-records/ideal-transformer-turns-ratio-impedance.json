@@ -1,0 +1,96 @@
+{
+  "articleId": "art-ideal-transformer",
+  "slug": "ideal-transformer-turns-ratio-impedance",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-23T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "權威電磁學教科書（Cambridge University Press 第三版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press DOI 10.1017/CBO9781139012973：確認理想變壓器匝數比與互感原理。"
+        },
+        "verifiedClaims": [
+          "理想變壓器滿足 V₂/V₁ = N₂/N₁、I₂/I₁ = N₁/N₂ 與反射阻抗 R_in = (N₁/N₂)² R_L"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "法拉第定律推導變壓器匝數比與理想功率守恆"
+          ],
+          "empiricalFindings": [
+            "變壓器僅適用於時變交流電，穩恆直流無法感應二次側電壓"
+          ],
+          "hypothesesAndModels": [
+            "零銅損、零鐵損、零漏磁通之理想交流變壓器模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "權威電動力學教科書（Cambridge University Press 第四版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths (Reed College)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press DOI 10.1017/9781108333511：確認法拉第感應與鐵芯磁通耦合條件。"
+        },
+        "verifiedClaims": [
+          "磁通量變化率決定感應電動勢，鐵芯磁飽和與渦流損耗限制真實變壓器效率"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "時變磁通量為變壓器運作必要條件"
+          ],
+          "empiricalFindings": [
+            "矽鋼疊片結構用於抑制真實鐵芯渦流損耗"
+          ],
+          "hypothesesAndModels": [
+            "模擬器採用純電阻負載理想模型"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{V_2}{V_1} = \\frac{N_2}{N_1}, \\quad R_{\\mathrm{in}} = \\left(\\frac{N_1}{N_2}\\right)^2 R_L",
+        "unitConsistency": "無因次平方 × Ω = Ω，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 V₂ = V₁(N₂/N₁)、I₂ = V₂/R_L、I₁ = I₂(N₂/N₁) 與 R_in = (N₁/N₂)² R_L 計算",
+      "numericalMethod": "精確解析計算，120 V / 8 Ω 下 N₂=50/100/200 輸出 V₂=60/120/240 V、R_in=32.0/8.0/2.0 Ω",
+      "modelAssumptionsAndLimits": "理想交流變壓器純電阻負載模型，未含銅損、鐵損與漏感"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "無旋轉零件變壓 -> 匝數比與反射阻抗推導 -> 降壓/隔離/升壓對照 -> 互動模擬器 -> 直流失效與鐵芯損耗邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "反射阻抗（Reflected Impedance）",
+        "intuitiveExplanation": "二次側負載經由變壓器匝數比平方換算後，在一次側電源端呈現出的等效電阻大小"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "變壓器沒有旋轉零件，為何能把交流電壓精準放大或縮小，且不違反能量守恆？",
+    "interactiveRole": "TransformerTurnsSimulator 讓讀者切換 2:1 降壓、1:1 隔離與 1:2 升壓並觀察電壓、電流與反射阻抗"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分交流感應與直流失效邊界，並以純電阻負載驗證功率守恆"
+  ],
+  "unconfirmedLimits": [
+    "未納入漏磁電感、激磁電流與鐵芯磁滯飽和曲線"
+  ]
+}

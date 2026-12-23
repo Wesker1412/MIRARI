@@ -1,0 +1,33 @@
+{
+  "articleId": "art-stellar-parallax-parsec",
+  "slug": "stellar-parallax-parsec-distance-ladder",
+  "title": "人類從未飛到其他恆星，如何量出比鄰星距地球約 4.25 光年？周年視差與秒差距",
+  "knowledgePoints": [
+    {
+      "id": "kp-parallax-1",
+      "label": "周年視差與秒差距倒數關係 d = 1/p",
+      "suggestedQuestion": "天文學家如何只靠地球公轉軌道就量出鄰近恆星的精確距離？",
+      "keywords": [
+        "周年視差",
+        "秒差距",
+        "三角測量",
+        "宇宙距離階梯"
+      ],
+      "plainExplanation": "以地球公轉半徑 1 AU 為基線，小角度下距離 d(pc) = 1/p(″)（1 pc ≈ 3.2616 ly）。取整教學例 0.768″（比鄰星）、0.379″（天狼星）與 0.130″（織女星）依公式換算分別為 4.247、8.606 與 25.089 ly。",
+      "anchorSentenceId": "sent-3a5651e2"
+    },
+    {
+      "id": "kp-parallax-2",
+      "label": "大氣擾動限制與 Gaia 太空天體測量",
+      "suggestedQuestion": "為什麼遠距離恆星的視差量測必須依賴像 Gaia 這樣的太空望遠鏡？",
+      "keywords": [
+        "Gaia任務",
+        "大氣擾動",
+        "微角秒",
+        "標準燭光"
+      ],
+      "plainExplanation": "遙遠恆星視差角極小，太空天體測量可避開大氣擾動；Gaia 任務依星等設計達數十至數百微角秒級視差精度（實際精度依各次資料釋出而異），為更遙遠的標準燭光提供校準。",
+      "anchorSentenceId": "sent-32585ee9"
+    }
+  ]
+}

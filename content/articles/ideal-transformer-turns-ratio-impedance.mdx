@@ -1,0 +1,74 @@
+---
+id: "art-ideal-transformer"
+slug: "ideal-transformer-turns-ratio-impedance"
+version: 1
+publishedDate: "2026-12-23"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "electromagnetic_turns_scaling"
+format: "depth"
+formatBadgeText: "電磁學與電力工程"
+title: "變壓器沒有旋轉零件，為何能把交流電壓精準放大或縮小？理想變壓器與阻抗反射"
+subtitle: "從法拉第電磁感應推導匝數比 V₂/V₁ = N₂/N₁、功率守恆與反射阻抗平方律"
+summary: "在零繞組電阻、零漏磁通與零鐵芯損耗的理想變壓器模型下，一、二次側交流有效值電壓與匝數成正比 V₂/V₁ = N₂/N₁，電流成反比 I₂/I₁ = N₁/N₂，並維持實功率守恆（一般交流負載有功功率為 V_rms I_rms cos φ；純電阻同相負載下簡化為 V_rms I_rms），純電阻負載 R_L 反射至一次側的等效阻抗為 R_in = (N₁/N₂)² R_L。在 V₁ = 120 V、純電阻 R_L = 8 Ω、N₁ = 100 下，2:1 降壓（N₂ = 50）使 V₂ = 60 V、R_in = 32.0 Ω。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "理想變壓器"
+  - "法拉第電磁感應"
+  - "匝數比"
+  - "阻抗匹配"
+  - "交流電路"
+difficultyLevel: "intro"
+interactiveComponent: "TransformerTurnsSimulator"
+interactiveType: "ideal_transformer_turns"
+estimatedReadTimeMinutes: 9
+leadParagraph: "手機充電器、電線桿上的桶狀變壓器與音響擴大機內部，都藏著由兩組線圈與鐵芯構成的變壓器。它沒有齒輪也沒有馬達，只靠交變磁通在鐵芯中來回穿梭，就能把電壓精準放大或縮小——而且把電壓放大的同時，電流一定成反比縮小，絕不違反能量守恆。"
+quoteLead: "理想變壓器不是能量放大器，而是交流電的「齒輪箱」：升壓必降流、降壓必升流，並以匝數比的平方轉換負載阻抗。"
+authors:
+  - name: "MIRARI 電磁學與電力工程組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 匝數比、功率守恆與反射阻抗
+
+在理想變壓器模型（零線圈電阻、零漏磁通、零鐵芯磁滯與渦流損耗、鐵芯導磁率趨近無窮大）下，一次側（$N_1$ 匝）與二次側（$N_2$ 匝）穿過每一匝的時變磁通量 $\Phi_B(t)$ 完全相同。由法拉第電磁感應定律，兩側交流有效值電壓與電流滿足：
+
+$$
+\frac{V_2}{V_1} = \frac{N_2}{N_1}, \qquad \frac{I_2}{I_1} = \frac{N_1}{N_2}
+$$
+
+一般交流負載的有功（實）功率須計入相位差 $\cos\varphi$，即 $P = V_{\mathrm{rms}} I_{\mathrm{rms}} \cos\varphi$；理想變壓器維持兩側實功率守恆（$P_1 = P_2$）。在本文的**純電阻同相負載**示例（$\cos\varphi = 1$）中，才簡化為 $P = V_1 I_1 = V_2 I_2$。若二次側接上純電阻負載 $R_L$（$I_2 = V_2 / R_L$），從一次側電源看進去的等效輸入阻抗為：
+
+$$
+R_{\mathrm{in}} = \frac{V_1}{I_1} = \left(\frac{N_1}{N_2}\right)^2 R_L
+$$
+
+反射阻抗隨匝數比的**平方**縮放，這正是音訊系統與射頻電路利用變壓器進行阻抗匹配的物理基礎。
+
+## 2. 120 V 交流輸入與 8 Ω 負載的定量對照
+
+取 $V_1 = 120.0\ \mathrm{V}$、$N_1 = 100$、純電阻負載 $R_L = 8.0\ \Omega$：
+
+- **1:1 隔離（$N_2 = 100$）**：$V_2 = 120.0\ \mathrm{V}$，$I_2 = I_1 = 15.00\ \mathrm{A}$，$R_{\mathrm{in}} = 8.0\ \Omega$，輸送功率 $1,800\ \mathrm{W}$。
+- **2:1 降壓（$N_2 = 50$）**：$V_2 = 60.0\ \mathrm{V}$，$I_2 = 7.50\ \mathrm{A}$，$I_1 = 3.75\ \mathrm{A}$，$R_{\mathrm{in}} = 32.0\ \Omega$（增為 $4\times$），輸送功率 $450\ \mathrm{W}$。
+- **1:2 升壓（$N_2 = 200$）**：$V_2 = 240.0\ \mathrm{V}$，$I_2 = 30.00\ \mathrm{A}$，$I_1 = 60.00\ \mathrm{A}$，$R_{\mathrm{in}} = 2.0\ \Omega$（降為 $1/4$），輸送功率 $7,200\ \mathrm{W}$。
+
+## 3. 互動實驗：調整二次側匝數與負載電阻
+
+在下方模擬器中，你可以切換 2:1 降壓、1:1 隔離與 1:2 升壓預設，或滑動 $N_2$ 與 $R_L$，即時觀察電壓、電流與反射阻抗的變化。
+
+<InteractiveExperiment id="TransformerTurnsSimulator" />
+
+## 4. 模型邊界：為何直流電不能用變壓器？
+
+法拉第定律要求磁通量隨時間變化（$d\Phi_B/dt \neq 0$）；若將穩恆直流電接上變壓器，穩定後磁通量不再改變，二次側感應電壓為零，且一次側僅剩極小的銅線直流電阻，極易過流燒毀。真實交流變壓器亦須計入銅損（$I^2 R$）、鐵芯渦流與磁滯損耗、漏磁電感以及大電流下的鐵芯磁飽和效應。

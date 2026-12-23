@@ -1,0 +1,74 @@
+---
+id: "art-torricelli-efflux"
+slug: "torricelli-law-tank-efflux-range"
+version: 1
+publishedDate: "2026-12-23"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "hydrodynamic_range_optimization"
+format: "depth"
+formatBadgeText: "流體力學"
+title: "在水桶側壁哪個高度鑽孔，水柱會射得最遠？托里切利定律與對稱射程"
+subtitle: "從理想白努利方程推導出流速度 v = √(2gh)，證明水深正中央能達成最大理想水平射程 R_max = H"
+summary: "在理想不可壓縮無黏滯定常流、開孔面積遠小於水面且兩端通大氣的模型下，水面下深度 h 處的出流速度滿足托里切利定律 v = √(2gh)。若水箱總水深 H 置於水平桌面並忽略空氣阻力，水平射程為 R = 2√(h(H−h))：水深正中央（h = H/2）射程最遠（R_max = H），且對稱深度 h 與 H−h 具有相同理想射程。"
+topicIds:
+  - "topic-fluid-mechanics"
+  - "topic-classical-mechanics"
+tags:
+  - "托里切利定律"
+  - "白努利方程"
+  - "流體力學"
+  - "平拋運動"
+  - "最佳化"
+difficultyLevel: "intro"
+interactiveComponent: "TorricelliJetSimulator"
+interactiveType: "torricelli_tank_jet"
+estimatedReadTimeMinutes: 9
+leadParagraph: "一個裝滿水的透明圓桶放在桌面上，如果要在側壁鑽一個小孔讓水柱水平噴出，開在越靠近桶底的地方，水壓越大、水噴得越快；但開得太低，水柱剛噴出來就立刻撞到桌面。究竟開在哪個高度，水柱才能在落地前射得最遠？"
+quoteLead: "高處落地時間長但水壓小，低處水壓大但落地時間短——兩者的幾何平均在水深正中央達到極大，理想射程恰好等於水深本身。"
+authors:
+  - name: "MIRARI 流體力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kundu-2015"
+    citation: "Kundu, P. K., Cohen, I. M., & Dowling, D. R. (2015). Fluid Mechanics (6th ed., ISBN 978-0-12-405935-1). Academic Press / Elsevier."
+    url: "https://shop.elsevier.com/books/fluid-mechanics/kundu/978-0-12-405935-1"
+  - id: "ref-saleta-2005"
+    citation: "Saleta, M. E., Tobia, D., & Gil, S. (2005). \"Experimental study of Bernoulli's equation with losses.\" American Journal of Physics, 73(7), 598–602."
+    doi: "10.1119/1.1858486"
+    url: "https://doi.org/10.1119/1.1858486"
+---
+
+## 1. 托里切利定律與理想水平射程
+
+考慮一只置於水平桌面、總水深為 $H$ 的開口水箱，在距水面深度 $h$ 處開一小孔（孔口面積遠小於水面面積，使水面下降速度可忽略，且水面與孔口皆承受相同大氣壓）。在忽略黏滯損耗的理想不可壓縮定常流下，由白努利方程可得托里切利定律（Torricelli's law）：
+
+$$
+v = \sqrt{2 g h}
+$$
+
+這正好與質點自水面自由落體高度 $h$ 的速度相同。若再忽略空氣阻力，小孔距桌面高度為 $H - h$，水平噴出的水柱落地時間為 $t = \sqrt{2(H - h)/g}$，因此理想水平射程為：
+
+$$
+R = v t = 2\sqrt{h(H - h)}
+$$
+
+由算幾不等式可知，當 $h = H/2$（水深正中央）時，射程達到最大值 $R_{\max} = H$；此外將 $h$ 與 $H - h$ 互換公式不變，代表對稱高度會落在完全相同的理想落點。
+
+## 2. 一公尺水深的定量對照
+
+取 $H = 1.00\ \mathrm{m}$、$g = 9.81\ \mathrm{m/s^2}$ 代入上述理想模型：
+
+- **$h = 0.25\ \mathrm{m}$（距底 $0.75\ \mathrm{m}$）**：出流速度 $v = 2.215\ \mathrm{m/s}$，理想射程 $R = 0.866\ \mathrm{m}$。
+- **$h = 0.50\ \mathrm{m}$（水深正中央）**：出流速度 $v = 3.132\ \mathrm{m/s}$，理想射程達最大 $R = 1.000\ \mathrm{m}$。
+- **$h = 0.75\ \mathrm{m}$（距底 $0.25\ \mathrm{m}$）**：出流速度增至 $v = 3.836\ \mathrm{m/s}$，但因落地時間較短，理想射程同樣為 $R = 0.866\ \mathrm{m}$。
+
+## 3. 互動實驗：調整開孔深度觀察拋物線軌跡
+
+在下方模擬器中，你可以滑動開孔深度 $h$ 或點選 $0.25\ \mathrm{m}$、$0.50\ \mathrm{m}$、$0.75\ \mathrm{m}$ 預設，即時比較出流速度、落地時間與對稱射程。
+
+<InteractiveExperiment id="TorricelliJetSimulator" />
+
+## 4. 模型邊界：孔口黏滯損耗與流束收縮
+
+真實水箱小孔的實測出流速度通常低於 $\sqrt{2gh}$，須乘上速度係數 $C_v < 1$（反映孔口邊緣黏滯耗散與局部渦流，詳見 Saleta, Tobia & Gil 2005）；此外，水流穿過銳緣孔口後會發生流束收縮（vena contracta），體積流量亦須乘上收縮係數，且高速水柱在空氣中會因表面張力與空氣阻力破碎成水滴。

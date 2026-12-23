@@ -4258,6 +4258,39 @@
     ]
   },
   {
+    "articleId": "art-ideal-transformer",
+    "slug": "ideal-transformer-turns-ratio-impedance",
+    "title": "變壓器沒有旋轉零件，為何能把交流電壓精準放大或縮小？理想變壓器與阻抗反射",
+    "knowledgePoints": [
+      {
+        "id": "kp-transformer-1",
+        "label": "理想變壓器匝數比與反射阻抗平方律",
+        "suggestedQuestion": "變壓器放大交流電壓時電流如何變化，為什麼能用來做阻抗匹配？",
+        "keywords": [
+          "理想變壓器",
+          "匝數比",
+          "反射阻抗",
+          "功率守恆"
+        ],
+        "plainExplanation": "理想交流變壓器滿足 V₂/V₁ = N₂/N₁、I₂/I₁ = N₁/N₂（功率守恆），且負載反射阻抗 R_in = (N₁/N₂)² R_L。2:1 降壓時電壓減半、反射阻抗增為四倍。",
+        "anchorSentenceId": "sent-c65b9400"
+      },
+      {
+        "id": "kp-transformer-2",
+        "label": "直流失效與真實銅損鐵損邊界",
+        "suggestedQuestion": "為什麼不能把穩恆直流電源直接接在變壓器一次側？",
+        "keywords": [
+          "法拉第電磁感應",
+          "鐵芯損耗",
+          "磁飽和",
+          "銅損"
+        ],
+        "plainExplanation": "穩恆直流不產生磁通量變化（dΦ_B/dt = 0），二次側無感應電壓且一次側僅剩極小直流電阻極易過流；真實交流變壓器亦須計入銅損、渦流與磁飽和。",
+        "anchorSentenceId": "sent-9e5d2774"
+      }
+    ]
+  },
+  {
     "articleId": "art-insect-flight-lev",
     "slug": "insect-flight-leading-edge-vortex",
     "title": "昆蟲飛行的非定常空氣動力學：前緣渦流、延遲失速與旋轉環流",
@@ -7940,6 +7973,39 @@
     ]
   },
   {
+    "articleId": "art-stellar-parallax-parsec",
+    "slug": "stellar-parallax-parsec-distance-ladder",
+    "title": "人類從未飛到其他恆星，如何量出比鄰星距地球約 4.25 光年？周年視差與秒差距",
+    "knowledgePoints": [
+      {
+        "id": "kp-parallax-1",
+        "label": "周年視差與秒差距倒數關係 d = 1/p",
+        "suggestedQuestion": "天文學家如何只靠地球公轉軌道就量出鄰近恆星的精確距離？",
+        "keywords": [
+          "周年視差",
+          "秒差距",
+          "三角測量",
+          "宇宙距離階梯"
+        ],
+        "plainExplanation": "以地球公轉半徑 1 AU 為基線，小角度下距離 d(pc) = 1/p(″)（1 pc ≈ 3.2616 ly）。取整教學例 0.768″（比鄰星）、0.379″（天狼星）與 0.130″（織女星）依公式換算分別為 4.247、8.606 與 25.089 ly。",
+        "anchorSentenceId": "sent-3a5651e2"
+      },
+      {
+        "id": "kp-parallax-2",
+        "label": "大氣擾動限制與 Gaia 太空天體測量",
+        "suggestedQuestion": "為什麼遠距離恆星的視差量測必須依賴像 Gaia 這樣的太空望遠鏡？",
+        "keywords": [
+          "Gaia任務",
+          "大氣擾動",
+          "微角秒",
+          "標準燭光"
+        ],
+        "plainExplanation": "遙遠恆星視差角極小，太空天體測量可避開大氣擾動；Gaia 任務依星等設計達數十至數百微角秒級視差精度（實際精度依各次資料釋出而異），為更遙遠的標準燭光提供校準。",
+        "anchorSentenceId": "sent-32585ee9"
+      }
+    ]
+  },
+  {
     "articleId": "art-stochastic-resonance-kramers",
     "slug": "stochastic-resonance-bistable-noise-amplification",
     "title": "隨機共振：雜訊如何反過來放大微弱訊號與地球冰河期節律？",
@@ -8419,6 +8485,39 @@
         ],
         "plainExplanation": "陳絕緣體打破了時間反演對稱性，只留單向車道，連磁性雜質也擋不住它；而保留時間反演對稱的 ℤ₂ 拓撲絕緣體靠強自旋軌道耦合形成「自旋向上順時針、自旋向下逆時針」的雙向螺旋車道，能免疫非磁性雜質，但遇到磁性雜質打破對稱性時仍會發生背向散射。",
         "anchorSentenceId": "sent-9906ea47"
+      }
+    ]
+  },
+  {
+    "articleId": "art-torricelli-efflux",
+    "slug": "torricelli-law-tank-efflux-range",
+    "title": "在水桶側壁哪個高度鑽孔，水柱會射得最遠？托里切利定律與對稱射程",
+    "knowledgePoints": [
+      {
+        "id": "kp-torricelli-1",
+        "label": "托里切利定律與水深正中央最大射程",
+        "suggestedQuestion": "為什麼水桶側壁開在水深正中央時水平射程最遠，且上下對稱高度落點相同？",
+        "keywords": [
+          "托里切利定律",
+          "白努利方程",
+          "平拋運動",
+          "對稱射程"
+        ],
+        "plainExplanation": "理想無黏滯出流速度 v = √(2gh)，配合落地時間 t = √(2(H−h)/g) 得射程 R = 2√(h(H−h))。H = 1.00 m 時正中央 h = 0.50 m 達最大射程 1.000 m，h = 0.25 與 0.75 m 皆為 0.866 m。",
+        "anchorSentenceId": "sent-6c1d83ff"
+      },
+      {
+        "id": "kp-torricelli-2",
+        "label": "孔口黏滯損耗與流束收縮邊界",
+        "suggestedQuestion": "真實水箱鑽孔噴出的水柱為什麼常比托里切利公式預測的射程略短？",
+        "keywords": [
+          "速度係數",
+          "流束收縮",
+          "黏滯損耗",
+          "表面張力"
+        ],
+        "plainExplanation": "真實孔口邊緣的黏滯耗散使速度係數 C_v < 1，流束收縮則縮減有效截面積，加上空氣阻力使實測射程略低於理想值。",
+        "anchorSentenceId": "sent-7c9e23ec"
       }
     ]
   },
