@@ -156,6 +156,9 @@ import { WienDisplacementSimulator } from '../article/WienDisplacementSimulator'
 import { BeatFrequencySimulator } from '../article/BeatFrequencySimulator';
 import { OsmoticPressureSimulator } from '../article/OsmoticPressureSimulator';
 import { DiffractionGratingSimulator } from '../article/DiffractionGratingSimulator';
+import { TorricelliJetSimulator } from '../article/TorricelliJetSimulator';
+import { TransformerTurnsSimulator } from '../article/TransformerTurnsSimulator';
+import { StellarParallaxSimulator } from '../article/StellarParallaxSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1833,6 +1836,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['繞射光柵', '多縫干涉', '光譜學', '色散'],
     component: DiffractionGratingSimulator,
+  },
+  TorricelliJetSimulator: {
+    id: 'TorricelliJetSimulator',
+    nameZh: '托里切利噴流射程模擬器',
+    descriptionZh: '於理想無黏滯定常流模型計算 v = √(2gh) 與水平射程 R = 2√(h(H−h))，對照 H = 1.00 m 下 h = 0.25/0.50/0.75 m 的對稱與最大射程。',
+    parameters: [],
+    keyConcepts: ['托里切利定律', '白努利方程', '平拋運動', '流體力學'],
+    component: TorricelliJetSimulator,
+  },
+  TransformerTurnsSimulator: {
+    id: 'TransformerTurnsSimulator',
+    nameZh: '理想變壓器匝數比與反射阻抗模擬器',
+    descriptionZh: '計算理想交流變壓器 V₂/V₁ = N₂/N₁、I₂/I₁ = N₁/N₂ 與反射阻抗 R_in = (N₁/N₂)² R_L，對照 2:1 降壓、1:1 隔離與 1:2 升壓。',
+    parameters: [],
+    keyConcepts: ['理想變壓器', '法拉第電磁感應', '匝數比', '阻抗匹配'],
+    component: TransformerTurnsSimulator,
+  },
+  StellarParallaxSimulator: {
+    id: 'StellarParallaxSimulator',
+    nameZh: '周年視差與秒差距距離換算模擬器',
+    descriptionZh: '以 1 AU 基線與 d(pc) = 1/p(″) 繪製距離反比曲線，對照比鄰星（0.768″ → 4.247 ly）、天狼星（0.379″）與織女星（0.130″）。',
+    parameters: [],
+    keyConcepts: ['周年視差', '秒差距', '宇宙距離階梯', '三角測量'],
+    component: StellarParallaxSimulator,
   },
 };
 

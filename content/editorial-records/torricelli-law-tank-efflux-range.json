@@ -1,0 +1,96 @@
+{
+  "articleId": "art-torricelli-efflux",
+  "slug": "torricelli-law-tank-efflux-range",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-23T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kundu-2015",
+        "citation": "Kundu, P. K., Cohen, I. M., & Dowling, D. R. (2015). Fluid Mechanics (6th ed.). Academic Press.",
+        "doi": "10.1016/C2012-0-00611-4",
+        "peerReviewStatus": "權威流體力學教科書（Academic Press 第六版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Pijush K. Kundu",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Academic Press DOI 10.1016/C2012-0-00611-4：確認白努利方程推導托里切利定律 v = √(2gh) 與流束收縮。"
+        },
+        "verifiedClaims": [
+          "理想無黏滯定常流下，小孔出流速度滿足 v = √(2gh)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "托里切利定律與理想水平射程 R = 2√(h(H−h))"
+          ],
+          "empiricalFindings": [
+            "銳緣孔口會產生流束收縮與局部黏滯損耗"
+          ],
+          "hypothesesAndModels": [
+            "忽略黏滯損耗、流束收縮與空氣阻力之理想模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-saleta-2005",
+        "citation": "Saleta, M. E., Tobia, D., & Gil, S. (2005). \"Experimental study of Bernoulli's equation with losses.\" American Journal of Physics, 73(7), 598–602.",
+        "doi": "10.1119/1.1858486",
+        "peerReviewStatus": "已完成同行評審 (American Journal of Physics)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "M. E. Saleta",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Am. J. Phys. Vol. 73, No. 7, pp. 598–602 (2005), DOI: 10.1119/1.1858486：確認真實孔口速度係數與黏滯耗散偏離。"
+        },
+        "verifiedClaims": [
+          "真實孔口實測出流速度低於理想值，須引入速度係數 C_v < 1"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "黏滯損耗降低孔口實際出流速度"
+          ],
+          "empiricalFindings": [
+            "實驗室水箱射程略短於理想值 2√(h(H−h))"
+          ],
+          "hypothesesAndModels": [
+            "模擬器呈現理想定常流對稱射程"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "v = \\sqrt{2gh}, \\quad R = 2\\sqrt{h(H-h)}",
+        "unitConsistency": "√((m/s²)(m)) = m/s；√(m·m) = m，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 v = √(2gh)、t = √(2(H−h)/g) 與 R = 2√(h(H−h)) 計算",
+      "numericalMethod": "精確解析計算，H=1.00 m 下 h=0.25/0.50/0.75 m 輸出 R = 0.866/1.000/0.866 m",
+      "modelAssumptionsAndLimits": "忽略孔口黏滯損耗、流束收縮與空氣阻力"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "水桶鑽孔最遠射程 -> 托里切利定律與平拋合成 -> 0.25/0.50/0.75 m 對稱對照 -> 互動模擬器 -> 黏滯損耗與流束收縮邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "流束收縮（Vena Contracta）",
+        "intuitiveExplanation": "流體穿過銳緣小孔時因慣性向內收束，使水柱最小截面積略小於孔口幾何面積的現象"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "在水桶側壁哪個高度鑽一個小孔，噴出來的水柱能射得最遠？",
+    "interactiveRole": "TorricelliJetSimulator 繪製水柱平拋軌跡並讓讀者切換 0.25/0.50/0.75 m 驗證對稱性與最大射程"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確限定孔口面積遠小於水面、兩端通大氣與無黏滯條件，並於第 4 節補註速度係數與流束收縮"
+  ],
+  "unconfirmedLimits": [
+    "未納入液面隨時間下降之非定常排空過程與空氣阻力"
+  ]
+}

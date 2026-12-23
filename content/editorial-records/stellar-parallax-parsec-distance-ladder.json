@@ -1,0 +1,96 @@
+{
+  "articleId": "art-stellar-parallax-parsec",
+  "slug": "stellar-parallax-parsec-distance-ladder",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-23T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-carroll-2017",
+        "citation": "Carroll, B. W., & Ostlie, D. A. (2017). An Introduction to Modern Astrophysics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108380980",
+        "peerReviewStatus": "權威天體物理學教科書（Cambridge University Press 第二版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Bradley W. Carroll",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press DOI 10.1017/9781108380980：確認周年視差、秒差距定義（1 pc ≈ 3.26156 ly）與 d(pc) = 1/p(″)。"
+        },
+        "verifiedClaims": [
+          "以 1 AU 為基線，小角度近似下距離 d(pc) = 1/p(″)，不依賴恆星亮度模型"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "周年視差與秒差距定義"
+          ],
+          "empiricalFindings": [
+            "比鄰星、天狼星與織女星之觀測視差角"
+          ],
+          "hypothesesAndModels": [
+            "忽略遠方背景星自身微小視差之幾何基線模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-gaia-2016",
+        "citation": "Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et al. (2016). \"The Gaia mission.\" Astronomy & Astrophysics, 595, A1.",
+        "doi": "10.1051/0004-6361/201629272",
+        "peerReviewStatus": "已完成同行評審 (Astronomy & Astrophysics)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Timo Prusti (ESA / Gaia Collaboration)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 A&A 595, A1 (2016), DOI: 10.1051/0004-6361/201629272：確認太空天體測量達成微角秒級視差精度。"
+        },
+        "verifiedClaims": [
+          "Gaia 太空望遠鏡在太空中避開大氣擾動，達成數十微角秒級視差精度"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "太空天體測量大幅擴展直接幾何測距範圍"
+          ],
+          "empiricalFindings": [
+            "Gaia 任務為數十億顆恆星建立高精度視差星表"
+          ],
+          "hypothesesAndModels": [
+            "模擬器呈現理想無雜訊倒數曲線 d = 1/p"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "d\\ (\\mathrm{pc}) = \\frac{1}{p\\ (\\mathrm{arcsec})}",
+        "unitConsistency": "1 pc 定義為 1 AU 對張 1 arcsec 之距離，故單位換算自洽",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 d_pc = 1/p 與 d_ly = 3.261563777 × d_pc 計算",
+      "numericalMethod": "精確解析計算，0.768″/0.379″/0.130″ 輸出 4.247/8.606/25.089 ly",
+      "modelAssumptionsAndLimits": "小角度近似理想無雜訊倒數關係，未納入觀測誤差不對稱性"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "雙眼視差放大到太陽系 -> 周年視差與秒差距定義 -> 比鄰星/天狼星/織女星對照 -> 互動模擬器 -> 大氣擾動與 Gaia 太空測量邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "秒差距（Parsec, pc）",
+        "intuitiveExplanation": "當地球公轉半徑 1 AU 對某顆恆星張開恰好 1 角秒視差角時，該恆星與太陽的距離，約 3.26 光年"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "天文學家從未飛到其他恆星，如何量出比鄰星距離地球約 4.25 光年？",
+    "interactiveRole": "StellarParallaxSimulator 讓讀者切換比鄰星、天狼星與織女星並滑動視差角觀察距離反比曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "確認所有預設視差角（0.768/0.379/0.130″）皆落在滑桿 0.001″ 格點上，避免瀏覽器吸附誤差"
+  ],
+  "unconfirmedLimits": [
+    "未納入微角秒級觀測雜訊下的貝氏距離推論"
+  ]
+}

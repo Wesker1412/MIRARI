@@ -1,0 +1,68 @@
+---
+id: "art-stellar-parallax-parsec"
+slug: "stellar-parallax-parsec-distance-ladder"
+version: 1
+publishedDate: "2026-12-23"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "geometric_cosmic_baseline"
+format: "depth"
+formatBadgeText: "觀測天文學"
+title: "人類從未飛到其他恆星，如何量出比鄰星距地球約 4.25 光年？周年視差與秒差距"
+subtitle: "以地球公轉軌道半徑 1 AU 為三角基線，從 d(pc) = 1/p(\") 看懂宇宙距離階梯的幾何起點"
+summary: "利用地球繞太陽公轉半徑 1 AU 作為三角測量基線，觀測鄰近恆星相對於遙遠背景星的半年視位置偏移半張角（周年視差 p），在小角度近似下距離 d（秒差距 pc）與視差 p（角秒）成倒數關係 d = 1/p（1 pc ≈ 3.2616 光年）。比鄰星視差 0.768″ 對應 1.302 pc（4.247 光年），天狼星 0.379″ 對應 8.606 光年，織女星 0.130″ 對應 25.089 光年。"
+topicIds:
+  - "topic-astrophysics-cosmology"
+tags:
+  - "周年視差"
+  - "秒差距"
+  - "宇宙距離階梯"
+  - "三角測量"
+  - "Gaia任務"
+difficultyLevel: "intro"
+interactiveComponent: "StellarParallaxSimulator"
+interactiveType: "stellar_parallax_parsec"
+estimatedReadTimeMinutes: 9
+leadParagraph: "把一根手指伸在眼前，輪流閉上左眼和右眼，你會看到手指相對於遠方牆壁左右跳動；手指越遠，跳動幅度越小。天文學家把這套簡單的三角幾何放大到太陽系尺度——用地球相隔半年的兩個公轉位置當作「雙眼」，直接量出了鄰近恆星的距離。"
+quoteLead: "幾何視差完全不依賴恆星有多亮的物理假設，它只用地球公轉軌道的純幾何三角，撐起了整個宇宙距離階梯的第一階。"
+authors:
+  - name: "MIRARI 天體物理與觀測組"
+    role: "科學撰稿"
+references:
+  - id: "ref-carroll-2017"
+    citation: "Carroll, B. W., & Ostlie, D. A. (2017). An Introduction to Modern Astrophysics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/9781108380980"
+    url: "https://doi.org/10.1017/9781108380980"
+  - id: "ref-gaia-2016"
+    citation: "Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et al. (2016). \"The Gaia mission.\" Astronomy & Astrophysics, 595, A1."
+    doi: "10.1051/0004-6361/201629272"
+    url: "https://doi.org/10.1051/0004-6361/201629272"
+---
+
+## 1. 周年視差與秒差距（Parsec）的定義
+
+地球繞太陽公轉的平均半徑為 $1\ \mathrm{AU}$（約 $1.496 \times 10^8\ \mathrm{km}$）。當我們在相隔半年的軌道兩端觀測同一顆鄰近恆星時，它相對於極遙遠背景星的視方向會來回擺動，其**半張角**定義為周年視差 $p$。由直角三角形關係 $\tan p = 1\ \mathrm{AU} / d$，因恆星視差角皆遠小於 $1$ 角秒，小角度近似 $\tan p \approx p\ (\mathrm{rad})$ 極為精確。
+
+天文學將「周年視差恰好為 $1$ 角秒（$1'' = 1/3600^\circ$）」所對應的距離定義為 $1$ **秒差距（parsec, pc）**，換算約為 $206,264.8\ \mathrm{AU} \approx 3.26156\ \mathrm{ly}$。採用此單位後，距離公式化簡為極優雅的倒數關係：
+
+$$
+d\ (\mathrm{pc}) = \frac{1}{p\ (\mathrm{arcsec})}
+$$
+
+## 2. 三顆著名鄰近恆星的定量對照
+
+代入參考周年視差角 $p$ 計算幾何距離（$1\ \mathrm{pc} = 3.26156\ \mathrm{ly}$）：
+
+- **比鄰星（Proxima Centauri，$p = 0.768''$）**：$d = 1.302\ \mathrm{pc} = 4.247\ \mathrm{ly}$，是距離太陽最近的已知恆星。
+- **天狼星（Sirius，$p = 0.379''$）**：$d = 2.639\ \mathrm{pc} = 8.606\ \mathrm{ly}$。
+- **織女星（Vega，$p = 0.130''$）**：$d = 7.692\ \mathrm{pc} = 25.089\ \mathrm{ly}$。
+
+## 3. 互動實驗：調整周年視差角觀察距離換算
+
+在下方模擬器中，你可以切換比鄰星、天狼星與織女星，或自行滑動視差角 $p$，即時觀察秒差距（pc）與光年（ly）的反比變化。
+
+<InteractiveExperiment id="StellarParallaxSimulator" />
+
+## 4. 模型邊界：大氣擾動與太空天體測量精度
+
+即使距離太陽最近的比鄰星，其視差角也不到 $1$ 角秒（相當於在 $2.7$ 公里外看一枚一公分硬幣的張角）。地面光學望遠鏡受地球大氣擾動限制，難以精確量測遙遠恆星的微角秒級偏移；因此歐洲太空總署（ESA）發射了 Gaia 太空望遠鏡（Gaia Collaboration 2016），在太空中達成數十微角秒級視差精度，將直接幾何測距延伸至數千秒差距，為更遙遠的造父變星與超新星標準燭光提供關鍵校準。

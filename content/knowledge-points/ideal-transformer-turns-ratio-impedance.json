@@ -1,0 +1,33 @@
+{
+  "articleId": "art-ideal-transformer",
+  "slug": "ideal-transformer-turns-ratio-impedance",
+  "title": "變壓器沒有旋轉零件，為何能把交流電壓精準放大或縮小？理想變壓器與阻抗反射",
+  "knowledgePoints": [
+    {
+      "id": "kp-transformer-1",
+      "label": "理想變壓器匝數比與反射阻抗平方律",
+      "suggestedQuestion": "變壓器放大交流電壓時電流如何變化，為什麼能用來做阻抗匹配？",
+      "keywords": [
+        "理想變壓器",
+        "匝數比",
+        "反射阻抗",
+        "功率守恆"
+      ],
+      "plainExplanation": "理想交流變壓器滿足 V₂/V₁ = N₂/N₁、I₂/I₁ = N₁/N₂（功率守恆），且負載反射阻抗 R_in = (N₁/N₂)² R_L。2:1 降壓時電壓減半、反射阻抗增為四倍。",
+      "anchorSentenceId": "sent-c65b9400"
+    },
+    {
+      "id": "kp-transformer-2",
+      "label": "直流失效與真實銅損鐵損邊界",
+      "suggestedQuestion": "為什麼不能把穩恆直流電源直接接在變壓器一次側？",
+      "keywords": [
+        "法拉第電磁感應",
+        "鐵芯損耗",
+        "磁飽和",
+        "銅損"
+      ],
+      "plainExplanation": "穩恆直流不產生磁通量變化（dΦ_B/dt = 0），二次側無感應電壓且一次側僅剩極小直流電阻極易過流；真實交流變壓器亦須計入銅損、渦流與磁飽和。",
+      "anchorSentenceId": "sent-9e5d2774"
+    }
+  ]
+}

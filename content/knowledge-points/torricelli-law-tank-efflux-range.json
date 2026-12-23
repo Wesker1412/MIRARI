@@ -1,0 +1,33 @@
+{
+  "articleId": "art-torricelli-efflux",
+  "slug": "torricelli-law-tank-efflux-range",
+  "title": "在水桶側壁哪個高度鑽孔，水柱會射得最遠？托里切利定律與對稱射程",
+  "knowledgePoints": [
+    {
+      "id": "kp-torricelli-1",
+      "label": "托里切利定律與水深正中央最大射程",
+      "suggestedQuestion": "為什麼水桶側壁開在水深正中央時水平射程最遠，且上下對稱高度落點相同？",
+      "keywords": [
+        "托里切利定律",
+        "白努利方程",
+        "平拋運動",
+        "對稱射程"
+      ],
+      "plainExplanation": "理想無黏滯出流速度 v = √(2gh)，配合落地時間 t = √(2(H−h)/g) 得射程 R = 2√(h(H−h))。H = 1.00 m 時正中央 h = 0.50 m 達最大射程 1.000 m，h = 0.25 與 0.75 m 皆為 0.866 m。",
+      "anchorSentenceId": "sent-6c1d83ff"
+    },
+    {
+      "id": "kp-torricelli-2",
+      "label": "孔口黏滯損耗與流束收縮邊界",
+      "suggestedQuestion": "真實水箱鑽孔噴出的水柱為什麼常比托里切利公式預測的射程略短？",
+      "keywords": [
+        "速度係數",
+        "流束收縮",
+        "黏滯損耗",
+        "表面張力"
+      ],
+      "plainExplanation": "真實孔口邊緣的黏滯耗散使速度係數 C_v < 1，流束收縮則縮減有效截面積，加上空氣阻力使實測射程略低於理想值。",
+      "anchorSentenceId": "sent-7c9e23ec"
+    }
+  ]
+}
