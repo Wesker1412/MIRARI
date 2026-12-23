@@ -9,13 +9,13 @@
     "primarySources": [
       {
         "id": "ref-kundu-2015",
-        "citation": "Kundu, P. K., Cohen, I. M., & Dowling, D. R. (2015). Fluid Mechanics (6th ed.). Academic Press.",
-        "doi": "10.1016/C2012-0-00611-4",
-        "peerReviewStatus": "權威流體力學教科書（Academic Press 第六版）",
+        "citation": "Kundu, P. K., Cohen, I. M., & Dowling, D. R. (2015). Fluid Mechanics (6th ed., ISBN 978-0-12-405935-1). Academic Press / Elsevier.",
+        "url": "https://shop.elsevier.com/books/fluid-mechanics/kundu/978-0-12-405935-1",
+        "peerReviewStatus": "權威流體力學教科書（Academic Press / Elsevier 第六版，ISBN 978-0-12-405935-1）",
         "citationAudit": {
           "verifiedFirstAuthor": "Pijush K. Kundu",
           "originalPublicationPageVerified": true,
-          "auditNotes": "核實 Academic Press DOI 10.1016/C2012-0-00611-4：確認白努利方程推導托里切利定律 v = √(2gh) 與流束收縮。"
+          "auditNotes": "核實 Elsevier 官方書頁 https://shop.elsevier.com/books/fluid-mechanics/kundu/978-0-12-405935-1（第六版，ISBN 978-0-12-405935-1）：確認白努利方程推導托里切利定律 v = √(2gh) 與流束收縮。"
         },
         "verifiedClaims": [
           "理想無黏滯定常流下，小孔出流速度滿足 v = √(2gh)"

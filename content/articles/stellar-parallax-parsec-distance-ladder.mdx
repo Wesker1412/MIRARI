@@ -10,7 +10,7 @@ format: "depth"
 formatBadgeText: "觀測天文學"
 title: "人類從未飛到其他恆星，如何量出比鄰星距地球約 4.25 光年？周年視差與秒差距"
 subtitle: "以地球公轉軌道半徑 1 AU 為三角基線，從 d(pc) = 1/p(\") 看懂宇宙距離階梯的幾何起點"
-summary: "利用地球繞太陽公轉半徑 1 AU 作為三角測量基線，觀測鄰近恆星相對於遙遠背景星的半年視位置偏移半張角（周年視差 p），在小角度近似下距離 d（秒差距 pc）與視差 p（角秒）成倒數關係 d = 1/p（1 pc ≈ 3.2616 光年）。比鄰星視差 0.768″ 對應 1.302 pc（4.247 光年），天狼星 0.379″ 對應 8.606 光年，織女星 0.130″ 對應 25.089 光年。"
+summary: "利用地球繞太陽公轉半徑 1 AU 作為三角測量基線，觀測鄰近恆星相對於遙遠背景星的半年視位置偏移半張角（周年視差 p），在小角度近似下距離 d（秒差距 pc）與視差 p（角秒）成倒數關係 d = 1/p（1 pc ≈ 3.2616 光年）。以取整教學例代入（參考 Hipparcos／SIMBAD 天體測量資料），0.768″（比鄰星）算得約 1.302 pc（4.247 光年），0.379″（天狼星）約 8.606 光年，0.130″（織女星）約 25.089 光年。"
 topicIds:
   - "topic-astrophysics-cosmology"
 tags:
@@ -33,6 +33,10 @@ references:
     citation: "Carroll, B. W., & Ostlie, D. A. (2017). An Introduction to Modern Astrophysics (2nd ed.). Cambridge University Press."
     doi: "10.1017/9781108380980"
     url: "https://doi.org/10.1017/9781108380980"
+  - id: "ref-van-leeuwen-2007"
+    citation: "van Leeuwen, F. (2007). \"Validation of the new Hipparcos reduction.\" Astronomy & Astrophysics, 474(2), 653–664."
+    doi: "10.1051/0004-6361:20078357"
+    url: "https://doi.org/10.1051/0004-6361:20078357"
   - id: "ref-gaia-2016"
     citation: "Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et al. (2016). \"The Gaia mission.\" Astronomy & Astrophysics, 595, A1."
     doi: "10.1051/0004-6361/201629272"
@@ -49,13 +53,13 @@ $$
 d\ (\mathrm{pc}) = \frac{1}{p\ (\mathrm{arcsec})}
 $$
 
-## 2. 三顆著名鄰近恆星的定量對照
+## 2. 三顆著名鄰近恆星的取整教學算例
 
-代入參考周年視差角 $p$ 計算幾何距離（$1\ \mathrm{pc} = 3.26156\ \mathrm{ly}$）：
+以下採用參考自 Hipparcos／SIMBAD 天體測量資料（如 van Leeuwen 2007）並取整至千分之一角秒的教學例視差 $p$，代入 $d(\mathrm{pc}) = 1/p$ 與 $1\ \mathrm{pc} = 3.26156\ \mathrm{ly}$ 計算（下方三位小數光年數值僅為由取整輸入做公式換算之算術結果，不代表實際觀測不確定度）：
 
-- **比鄰星（Proxima Centauri，$p = 0.768''$）**：$d = 1.302\ \mathrm{pc} = 4.247\ \mathrm{ly}$，是距離太陽最近的已知恆星。
-- **天狼星（Sirius，$p = 0.379''$）**：$d = 2.639\ \mathrm{pc} = 8.606\ \mathrm{ly}$。
-- **織女星（Vega，$p = 0.130''$）**：$d = 7.692\ \mathrm{pc} = 25.089\ \mathrm{ly}$。
+- **比鄰星（Proxima Centauri，取整例 $p = 0.768''$）**：公式換算 $d = 1.302\ \mathrm{pc} = 4.247\ \mathrm{ly}$，是距離太陽最近的已知恆星。
+- **天狼星（Sirius，取整例 $p = 0.379''$）**：公式換算 $d = 2.639\ \mathrm{pc} = 8.606\ \mathrm{ly}$。
+- **織女星（Vega，取整例 $p = 0.130''$）**：公式換算 $d = 7.692\ \mathrm{pc} = 25.089\ \mathrm{ly}$。
 
 ## 3. 互動實驗：調整周年視差角觀察距離換算
 
@@ -65,4 +69,4 @@ $$
 
 ## 4. 模型邊界：大氣擾動與太空天體測量精度
 
-即使距離太陽最近的比鄰星，其視差角也不到 $1$ 角秒（相當於在 $2.7$ 公里外看一枚一公分硬幣的張角）。地面光學望遠鏡受地球大氣擾動限制，難以精確量測遙遠恆星的微角秒級偏移；因此歐洲太空總署（ESA）發射了 Gaia 太空望遠鏡（Gaia Collaboration 2016），在太空中達成數十微角秒級視差精度，將直接幾何測距延伸至數千秒差距，為更遙遠的造父變星與超新星標準燭光提供關鍵校準。
+即使距離太陽最近的比鄰星，其視差角也不到 $1$ 角秒（相當於在 $2.7$ 公里外看一枚一公分硬幣的張角）。地面光學望遠鏡受大氣擾動與儀器系統誤差影響，在長距離高精度視差量測上挑戰較大；歐洲太空總署（ESA）的 Gaia 太空望遠鏡任務（Gaia Collaboration 2016）避開大氣干擾，依任務設計規格在不同星等下可達數十微角秒至數百微角秒級的視差精度（實際精度依星等與各次資料釋出而異），將直接幾何測距延伸至數千秒差距，為更遙遠的造父變星與超新星標準燭光提供關鍵校準。
