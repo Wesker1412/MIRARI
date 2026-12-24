@@ -1,0 +1,96 @@
+{
+  "articleId": "art-fourier-heat-conduction",
+  "slug": "fourier-law-heat-conduction-thermal-resistance",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-24T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-narasimhan-1999",
+        "citation": "Narasimhan, T. N. (1999). \"Fourier's heat conduction equation: History, influence, and connections.\" Reviews of Geophysics, 37(1), 151–172.",
+        "doi": "10.1029/1998RG900006",
+        "peerReviewStatus": "已完成同行評審 (Reviews of Geophysics)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "T. N. Narasimhan (UC Berkeley)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Rev. Geophys. Vol. 37, No. 1, pp. 151–172 (1999), DOI: 10.1029/1998RG900006：確認傅立葉熱傳導定律歷史與一維穩態熱阻類比。"
+        },
+        "verifiedClaims": [
+          "一維穩態平板熱通量與溫度梯度成正比 q″ = kΔT/L，熱阻 R_th = L/(kA)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "傅立葉熱傳導定律與熱阻電路類比"
+          ],
+          "empiricalFindings": [
+            "常見保溫材、木材、玻璃與鋁合金之熱導率橫跨三個以上數量級"
+          ],
+          "hypothesesAndModels": [
+            "一維穩態、常數熱導率之純傳導模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-marin-2007",
+        "citation": "Marín, E. (2007). \"Teaching thermal properties of matter.\" Physics Education, 42(5), 495–500.",
+        "doi": "10.1088/0031-9120/42/5/008",
+        "peerReviewStatus": "已完成同行評審 (Physics Education)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Ernesto Marín",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Phys. Educ. Vol. 42, No. 5, pp. 495–500 (2007), DOI: 10.1088/0031-9120/42/5/008：確認瞬間觸覺冷熱感由熱滲透係數 √(kρc_p) 決定。"
+        },
+        "verifiedClaims": [
+          "手指接觸室溫金屬感到冰冷屬暫態熱傳導，由熱滲透係數 √(kρc_p) 共同決定"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "區分穩態熱導率 k 與暫態熱滲透係數 √(kρc_p)"
+          ],
+          "empiricalFindings": [
+            "室溫金屬與木頭溫度相同但觸覺截然不同"
+          ],
+          "hypothesesAndModels": [
+            "模擬器呈現一維穩態純傳導熱通量"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "q'' = k\\frac{\\Delta T}{L}, \\quad R_{\\mathrm{th}} = \\frac{L}{kA}",
+        "unitConsistency": "(W/(m·K))(K/m) = W/m²，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 q″ = kΔT/L 與 L/k 計算四種典型材料之穩態熱通量與單位面積熱阻",
+      "numericalMethod": "精確解析計算，L=2.0 cm, ΔT=20 K 下輸出 40.0/150.0/1,000.0/200,000 W/m²",
+      "modelAssumptionsAndLimits": "一維穩態純傳導模型，不含表面空氣對流熱阻與輻射換熱"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "室溫金屬比木頭冰 -> 傅立葉定律與熱阻 -> 四種材料三個數量級對照 -> 互動模擬器 -> 穩態導熱與暫態熱滲透係數邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "熱阻（Thermal Resistance, R_th）",
+        "intuitiveExplanation": "衡量材料阻擋熱流通過的能力，等於厚度除以熱導率與截面積，概念類比於電路中的電阻"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "同樣處在室溫下，金屬門把為何摸起來比木桌冰冷得多？",
+    "interactiveRole": "ThermalConductionSimulator 以對數長條圖對照四種材料在相同厚度與溫差下的穩態熱通量"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分一維穩態傅立葉導熱與手指觸摸瞬間的暫態熱滲透係數 √(kρc_p)"
+  ],
+  "unconfirmedLimits": [
+    "未納入多層複合牆對流邊界層熱阻與溫度相依熱導率"
+  ]
+}

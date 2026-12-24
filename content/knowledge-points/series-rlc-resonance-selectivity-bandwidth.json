@@ -1,0 +1,33 @@
+{
+  "articleId": "art-series-rlc-resonance",
+  "slug": "series-rlc-resonance-selectivity-bandwidth",
+  "title": "收音機天線同時收到上百個電台，為何轉一下旋鈕就能只挑出其中一台？串聯 RLC 共振",
+  "knowledgePoints": [
+    {
+      "id": "kp-rlc-1",
+      "label": "串聯 RLC 共振頻率與品質因子 Q",
+      "suggestedQuestion": "電阻 R 變小時，串聯 RLC 電路的共振峰與頻寬選擇性會如何變化？",
+      "keywords": [
+        "RLC共振",
+        "品質因子Q",
+        "頻寬選擇性",
+        "複阻抗"
+      ],
+      "plainExplanation": "共振頻率 f₀ = 1/(2π√(LC))，Q = (1/R)√(L/C)，頻寬 Δf = f₀/Q。L=1 mH、C=1 μF（f₀=5,032.9 Hz）時，R 由 10 Ω 降至 5 Ω 使 Q 由 3.162 升至 6.325、頻寬縮半至 795.8 Hz。",
+      "anchorSentenceId": "sent-68bce5ab"
+    },
+    {
+      "id": "kp-rlc-2",
+      "label": "高 Q 串聯共振過電壓與寄生參數邊界",
+      "suggestedQuestion": "高 Q 串聯共振電路在實務設計上為什麼要注意電容耐壓？",
+      "keywords": [
+        "內部過電壓",
+        "寄生電容",
+        "集膚效應",
+        "濾波器"
+      ],
+      "plainExplanation": "共振時電感與電容端電壓相位相反而抵消，但各自電壓大小可達 Q·V_rms，高 Q 電路易產生高於電源的內部過電壓。",
+      "anchorSentenceId": "sent-39d95afd"
+    }
+  ]
+}

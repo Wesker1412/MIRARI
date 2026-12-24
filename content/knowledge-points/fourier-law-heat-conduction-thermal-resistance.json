@@ -1,0 +1,33 @@
+{
+  "articleId": "art-fourier-heat-conduction",
+  "slug": "fourier-law-heat-conduction-thermal-resistance",
+  "title": "同樣處在室溫下，金屬門把為何摸起來比木桌冰冷得多？傅立葉熱傳導定律與熱阻",
+  "knowledgePoints": [
+    {
+      "id": "kp-fourier-1",
+      "label": "傅立葉一維穩態熱傳導與熱阻",
+      "suggestedQuestion": "相同厚度與溫差下，金屬與木材的穩態導熱能力相差多少？",
+      "keywords": [
+        "傅立葉熱傳導定律",
+        "熱導率",
+        "熱阻",
+        "熱通量"
+      ],
+      "plainExplanation": "由 q″ = kΔT/L，厚度 2.0 cm、溫差 20.0 K 下，發泡保溫材為 40.0 W/m²、乾燥木材 150.0 W/m²、玻璃 1,000.0 W/m²、鋁合金高達 200,000 W/m²。",
+      "anchorSentenceId": "sent-721cc33f"
+    },
+    {
+      "id": "kp-fourier-2",
+      "label": "穩態導熱與瞬間觸感熱滲透係數邊界",
+      "suggestedQuestion": "為什麼手指碰觸室溫金屬瞬間的冰冷感不能只用穩態傅立葉定律解釋？",
+      "keywords": [
+        "熱滲透係數",
+        "暫態熱傳導",
+        "比熱容",
+        "對流熱阻"
+      ],
+      "plainExplanation": "瞬間觸摸屬暫態熱傳導，冷熱感由熱滲透係數 √(kρc_p) 共同決定；真實建築牆體亦須計入表面對流熱阻與輻射換熱。",
+      "anchorSentenceId": "sent-cbb0e802"
+    }
+  ]
+}
