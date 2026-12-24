@@ -1,0 +1,96 @@
+{
+  "articleId": "art-rayleigh-scattering-sky",
+  "slug": "rayleigh-scattering-blue-sky-wavelength",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-24T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-bohren-1985",
+        "citation": "Bohren, C. F., & Fraser, A. B. (1985). \"Colors of the sky.\" The Physics Teacher, 23(5), 267–272.",
+        "doi": "10.1119/1.2341808",
+        "peerReviewStatus": "已完成同行評審 (The Physics Teacher)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Craig F. Bohren (Pennsylvania State University)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Crossref 出版商 metadata：Phys. Teach. Vol. 23, No. 5, pp. 267–272 (1985), DOI: 10.1119/1.2341808。"
+        },
+        "verifiedClaims": [
+          "天空呈現藍色而非紫色係因太陽光譜紫端較弱且人眼視錐細胞對藍光靈敏度遠高於紫光"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "瑞利散射強度遵循 λ⁻⁴，而雲滴大於波長須用米氏散射"
+          ],
+          "empiricalFindings": [
+            "晴朗白晝天空呈蔚藍色，低仰角夕陽呈橘紅色"
+          ],
+          "hypothesesAndModels": [
+            "忽略折射率色散之理想瑞利散射模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-rayleigh-1899",
+        "citation": "Strutt, J. W. (Lord Rayleigh). (1899). \"On the transmission of light through an atmosphere containing small particles in suspension, and on the origin of the blue of the sky.\" Philosophical Magazine, 47(287), 375–384.",
+        "doi": "10.1080/14786449908621276",
+        "peerReviewStatus": "已完成同行評審 (Philosophical Magazine 1899 經典論文)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "John William Strutt (Lord Rayleigh)",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Phil. Mag. Vol. 47, pp. 375–384 (1899), DOI: 10.1080/14786449908621276：確認空氣分子偶極散射為藍天主因。"
+        },
+        "verifiedClaims": [
+          "空氣分子尺寸遠小於可見光波長時，偶極散射截面積與 λ⁻⁴ 成正比"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "分子級散射截面積 λ⁻⁴ 標度律"
+          ],
+          "empiricalFindings": [
+            "無塵乾燥大氣本身即可產生藍天散射"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 650 nm 為 1.00× 基準呈現相對 λ⁻⁴ 曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{I_{\\mathrm{scat}}(\\lambda)}{I_{\\mathrm{scat}}(\\lambda_{\\mathrm{ref}})} = \\left(\\frac{\\lambda_{\\mathrm{ref}}}{\\lambda}\\right)^4",
+        "unitConsistency": "(nm/nm)⁴ = 無因次比值，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 (650/λ)⁴ 計算相對散射強度",
+      "numericalMethod": "精確解析計算，650/532/450/400 nm 輸出 1.00×/2.23×/4.35×/6.97×",
+      "modelAssumptionsAndLimits": "忽略折射率色散與多次散射之理想瑞利散射模型"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "藍天與夕陽對比 -> 偶極散射 λ⁻⁴ -> 紅綠藍紫對照與為何不是紫色 -> 互動模擬器 -> 雲朵米氏散射邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "瑞利散射（Rayleigh Scattering）",
+        "intuitiveExplanation": "當散射粒子（如空氣分子）遠小於光波長時發生的彈性散射，對短波藍紫光的散射強度遠高於紅光"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "晴朗的天空為何是蔚藍色而不是紫色，夕陽又為何染成橘紅色？",
+    "interactiveRole": "RayleighScatteringSimulator 繪製 380–700 nm 的 λ⁻⁴ 相對散射強度曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確結合太陽光譜與人眼視錐靈敏度解釋為何不是紫色，並區分瑞利散射與雲滴米氏散射"
+  ],
+  "unconfirmedLimits": [
+    "未納入大氣多次散射、臭氧 Chappuis 吸收帶與氣膠米氏混合散射"
+  ]
+}

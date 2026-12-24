@@ -1,0 +1,71 @@
+---
+id: "art-rayleigh-scattering-sky"
+slug: "rayleigh-scattering-blue-sky-wavelength"
+version: 1
+publishedDate: "2026-12-24"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "atmospheric_optics_scaling"
+format: "depth"
+formatBadgeText: "大氣光學"
+title: "晴朗的天空為何是蔚藍色，夕陽卻染成橘紅色？瑞利散射與波長四次方反比律"
+subtitle: "從空氣分子偶極散射的 λ⁻⁴ 規律出發，看懂為何天空看起來是藍色而不是紫色"
+summary: "當散射粒子（空氣分子）尺寸遠小於入射光波長（d ≪ λ）時，在忽略折射率色散的理想瑞利散射近似下，散射強度與波長的四次方成反比 I_scat ∝ λ⁻⁴。以 650 nm 紅光為 1.00× 基準，532 nm 綠光為 2.23×，450 nm 藍光達 4.35×，400 nm 紫光達 6.97×；綜合太陽光譜與人眼視錐細胞靈敏度，白晝天空呈現蔚藍色，夕陽長程透射則偏橘紅。"
+topicIds:
+  - "topic-optics-photonics"
+tags:
+  - "瑞利散射"
+  - "大氣光學"
+  - "藍天與夕陽"
+  - "波長四次方律"
+  - "米氏散射"
+difficultyLevel: "intro"
+interactiveComponent: "RayleighScatteringSimulator"
+interactiveType: "rayleigh_scattering_sky"
+estimatedReadTimeMinutes: 9
+leadParagraph: "抬頭看萬里無雲的白晝天空，是一片柔和的蔚藍；但傍晚太陽貼近地平線時，同一片大氣層卻把太陽與雲霞染成了溫暖的橘紅。這兩種截然不同的色彩，竟然出自同一條物理規律——空氣分子對短波長光線的劇烈瑞利散射。"
+quoteLead: "波長只要縮短三分之一，空氣分子的瑞利散射強度就會暴增超過四倍——白晝看見的是被散射下來的藍光，夕陽看見的是穿越長程大氣後殘留的紅光。"
+authors:
+  - name: "MIRARI 大氣與光學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-bohren-1985"
+    citation: "Bohren, C. F., & Fraser, A. B. (1985). \"Colors of the sky.\" The Physics Teacher, 23(5), 267–272."
+    doi: "10.1119/1.2341808"
+    url: "https://doi.org/10.1119/1.2341808"
+  - id: "ref-rayleigh-1899"
+    citation: "Strutt, J. W. (Lord Rayleigh). (1899). \"On the transmission of light through an atmosphere containing small particles in suspension, and on the origin of the blue of the sky.\" Philosophical Magazine, 47(287), 375–384."
+    doi: "10.1080/14786449908621276"
+    url: "https://doi.org/10.1080/14786449908621276"
+---
+
+## 1. 偶極散射與波長四次方反比律
+
+大氣中的氮氣與氧氣分子直徑約 $0.3\ \mathrm{nm}$，遠小於可見光波長（$380\text{–}750\ \mathrm{nm}$）。當太陽光電磁波掠過這些微小分子時，會驅動分子內的電子雲以相同頻率受迫振盪，形成感應電偶極並向四面八方重新輻射光波。
+
+由古典電動力學（偶極輻射功率正比於頻率四次方 $\omega^4$），在忽略折射率微小色散的理想瑞利散射（Rayleigh scattering）近似下，相對散射強度遵循波長四次方反比律：
+
+$$
+\frac{I_{\mathrm{scat}}(\lambda)}{I_{\mathrm{scat}}(\lambda_{\mathrm{ref}})} = \left(\frac{\lambda_{\mathrm{ref}}}{\lambda}\right)^4
+$$
+
+## 2. 紅、綠、藍、紫的定量對照與「為何不是紫色？」
+
+以紅光 $\lambda_{\mathrm{ref}} = 650\ \mathrm{nm}$ 作為 $1.00\times$ 基準，代入 $\lambda^{-4}$ 規律可得：
+
+- **紅光（$650\ \mathrm{nm}$）**：$1.00\times$
+- **綠光（$532\ \mathrm{nm}$）**：$(650/532)^4 = 2.23\times$
+- **藍光（$450\ \mathrm{nm}$）**：$(650/450)^4 = 4.35\times$
+- **紫光（$400\ \mathrm{nm}$）**：$(650/400)^4 = 6.97\times$
+
+既然 $400\ \mathrm{nm}$ 紫光的瑞利散射強度比藍光還高，為什麼天空看起來不是紫色？關鍵在於兩個額外因子（詳見 Bohren & Fraser 1985）：第一，太陽在紫光波段的原始輻射通量明顯低於藍光；第二，人眼三種視錐細胞對 $400\ \mathrm{nm}$ 紫光的靈敏度遠低於 $450\text{–}480\ \mathrm{nm}$ 藍光，綜合太陽光譜、大氣散射與人眼視覺響應後，大腦便將晴朗天空感知為蔚藍色。
+
+## 3. 互動實驗：比較不同波長的相對瑞利散射強度
+
+在下方模擬器中，你可以滑動波長 $\lambda$ 或切換紅、綠、藍、紫預設，即時觀察 $\lambda^{-4}$ 曲線如何向短波端急遽攀升。
+
+<InteractiveExperiment id="RayleighScatteringSimulator" />
+
+## 4. 模型邊界：為何雲朵是白色的？（米氏散射）
+
+瑞利散射的 $\lambda^{-4}$ 規律僅適用於尺寸遠小於波長的分子（$d \ll \lambda$）。雲層中的小水滴直徑約 $10\text{–}20\ \mathrm{\mu m}$，遠大於可見光波長，此時須改用**米氏散射（Mie scattering）**描述——各波長的可見光散射效率相近，沒有強烈的短波偏好，因此雲朵、霧氣與白牛奶在白光照射下皆呈現白色。

@@ -3475,6 +3475,39 @@
     ]
   },
   {
+    "articleId": "art-fourier-heat-conduction",
+    "slug": "fourier-law-heat-conduction-thermal-resistance",
+    "title": "同樣處在室溫下，金屬門把為何摸起來比木桌冰冷得多？傅立葉熱傳導定律與熱阻",
+    "knowledgePoints": [
+      {
+        "id": "kp-fourier-1",
+        "label": "傅立葉一維穩態熱傳導與熱阻",
+        "suggestedQuestion": "相同厚度與溫差下，金屬與木材的穩態導熱能力相差多少？",
+        "keywords": [
+          "傅立葉熱傳導定律",
+          "熱導率",
+          "熱阻",
+          "熱通量"
+        ],
+        "plainExplanation": "由 q″ = kΔT/L，厚度 2.0 cm、溫差 20.0 K 下，發泡保溫材為 40.0 W/m²、乾燥木材 150.0 W/m²、玻璃 1,000.0 W/m²、鋁合金高達 200,000 W/m²。",
+        "anchorSentenceId": "sent-29d6b6c2"
+      },
+      {
+        "id": "kp-fourier-2",
+        "label": "穩態導熱與瞬間觸感熱滲透係數邊界",
+        "suggestedQuestion": "為什麼手指碰觸室溫金屬瞬間的冰冷感不能只用穩態傅立葉定律解釋？",
+        "keywords": [
+          "熱滲透係數",
+          "暫態熱傳導",
+          "比熱容",
+          "對流熱阻"
+        ],
+        "plainExplanation": "瞬間觸摸屬暫態熱傳導，冷熱感取決於接觸雙方的熱滲透係數 √(kρc_p) 與介面接觸條件；真實建築牆體亦須計入表面對流熱阻與輻射換熱。",
+        "anchorSentenceId": "sent-3464512e"
+      }
+    ]
+  },
+  {
     "articleId": "art-fput-recurrence",
     "slug": "fput-paradox-nonlinear-recurrence",
     "title": "費米－烏拉姆－帕斯塔－清戈悖論（FPUT）：為何非線性彈簧鏈拒絕走向熱平衡？",
@@ -7197,6 +7230,39 @@
     ]
   },
   {
+    "articleId": "art-rayleigh-scattering-sky",
+    "slug": "rayleigh-scattering-blue-sky-wavelength",
+    "title": "晴朗的天空為何是蔚藍色，夕陽卻染成橘紅色？瑞利散射與波長四次方反比律",
+    "knowledgePoints": [
+      {
+        "id": "kp-rayleigh-1",
+        "label": "瑞利散射 λ⁻⁴ 規律與藍天成因",
+        "suggestedQuestion": "為什麼空氣分子對藍光的散射強度遠高於紅光，天空卻呈現藍色而不是紫色？",
+        "keywords": [
+          "瑞利散射",
+          "波長四次方律",
+          "藍天",
+          "夕陽"
+        ],
+        "plainExplanation": "空氣分子遠小於光波長，理想瑞利散射強度 ∝ λ⁻⁴（以 650 nm 紅光為 1×，450 nm 藍光達 4.35×、400 nm 紫光達 6.97×）；因太陽光譜紫端較弱且人眼對藍光靈敏度遠高於紫光，晴天呈現蔚藍色。",
+        "anchorSentenceId": "sent-07a8f631"
+      },
+      {
+        "id": "kp-rayleigh-2",
+        "label": "雲朵呈白色的米氏散射邊界",
+        "suggestedQuestion": "既然天空是藍色的，為什麼雲朵和霧氣在陽光下卻呈現白色？",
+        "keywords": [
+          "米氏散射",
+          "雲滴",
+          "大氣光學",
+          "粒子尺寸"
+        ],
+        "plainExplanation": "雲滴直徑約 10–20 μm 遠大於可見光波長，須改用米氏散射描述，各波長散射效率相近而混合呈現白色。",
+        "anchorSentenceId": "sent-ef09ae5a"
+      }
+    ]
+  },
+  {
     "articleId": "art-rc-circuit-time-constant",
     "slug": "rc-circuit-time-constant-exponential",
     "title": "為何電容充電永遠差一點才滿，而 τ = RC 決定了 63.2% 的關鍵門檻？RC 電路指數充放電",
@@ -7494,6 +7560,39 @@
         ],
         "plainExplanation": "多數真實圓形砂礫堆並不會乖乖呈現純 BTW 冪律，因為真實沙粒具有滾動慣性且開始崩塌與停止崩塌的休止角存在滯後，容易變成準週期大滑坡；只有改用不易滾動的細長米粒實驗或極小阻尼系統，才觀察到清楚的 SOC 標度律，這提醒我們區分極簡玩具模型與真實顆粒力學。",
         "anchorSentenceId": "sent-1bec0553"
+      }
+    ]
+  },
+  {
+    "articleId": "art-series-rlc-resonance",
+    "slug": "series-rlc-resonance-selectivity-bandwidth",
+    "title": "收音機天線同時收到上百個電台，為何轉一下旋鈕就能只挑出其中一台？串聯 RLC 共振",
+    "knowledgePoints": [
+      {
+        "id": "kp-rlc-1",
+        "label": "串聯 RLC 共振頻率與品質因子 Q",
+        "suggestedQuestion": "電阻 R 變小時，串聯 RLC 電路的共振峰與頻寬選擇性會如何變化？",
+        "keywords": [
+          "RLC共振",
+          "品質因子Q",
+          "頻寬選擇性",
+          "複阻抗"
+        ],
+        "plainExplanation": "共振頻率 f₀ = 1/(2π√(LC))，Q = (1/R)√(L/C)，頻寬 Δf = f₀/Q。L=1 mH、C=1 μF（f₀=5,032.9 Hz）時，R 由 10 Ω 降至 5 Ω 使 Q 由 3.162 升至 6.325、頻寬縮半至 795.8 Hz。",
+        "anchorSentenceId": "sent-ec4971ea"
+      },
+      {
+        "id": "kp-rlc-2",
+        "label": "高 Q 串聯共振過電壓與寄生參數邊界",
+        "suggestedQuestion": "高 Q 串聯共振電路在實務設計上為什麼要注意電容耐壓？",
+        "keywords": [
+          "內部過電壓",
+          "寄生電容",
+          "集膚效應",
+          "濾波器"
+        ],
+        "plainExplanation": "共振時電感與電容端電壓相位相反而抵消，但各自電壓大小可達 Q·V_rms，高 Q 電路易產生高於電源的內部過電壓。",
+        "anchorSentenceId": "sent-a15e5ea6"
       }
     ]
   },

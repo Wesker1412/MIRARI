@@ -1,0 +1,96 @@
+{
+  "articleId": "art-series-rlc-resonance",
+  "slug": "series-rlc-resonance-selectivity-bandwidth",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-24T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "權威電磁學教科書（Cambridge University Press 第三版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press DOI 10.1017/CBO9781139012973：確認串聯 RLC 交流共振頻率 f₀、品質因子 Q 與 −3 dB 頻寬。"
+        },
+        "verifiedClaims": [
+          "串聯 RLC 共振頻率 f₀ = 1/(2π√(LC))，品質因子 Q = (1/R)√(L/C)，半功率頻寬 Δf = f₀/Q"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "串聯 RLC 複阻抗相消與頻率選擇性"
+          ],
+          "empiricalFindings": [
+            "高 Q 共振時電感與電容端電壓可達 Q·V_rms"
+          ],
+          "hypothesesAndModels": [
+            "理想集總參數串聯 RLC 交流電路模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "權威電動力學教科書（Cambridge University Press 第四版）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press DOI 10.1017/9781108333511：確認交流電路複阻抗與相位關係。"
+        },
+        "verifiedClaims": [
+          "共振點上感抗與容抗相位相反互相抵消，總阻抗降至純電阻 R"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "交流複阻抗 |Z(ω)| = √(R² + (ωL − 1/(ωC))²)"
+          ],
+          "empiricalFindings": [
+            "高頻真實電感須計入寄生電容與集膚效應"
+          ],
+          "hypothesesAndModels": [
+            "模擬器繪製 1–10 kHz 理想電流頻率響應"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "f_0 = \\frac{1}{2\\pi\\sqrt{LC}}, \\quad Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}}",
+        "unitConsistency": "1/√(H·F) = 1/s = Hz；(1/Ω)√(H/F) = 無因次，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 I(f) = V_rms / √(R² + (2πfL − 1/(2πfC))²) 繪製響應曲線",
+      "numericalMethod": "精確解析計算，L=1 mH, C=1 μF 得 f₀=5,032.9 Hz，R=5/10/20 Ω 得 Q=6.325/3.162/1.581",
+      "modelAssumptionsAndLimits": "理想集總參數模型，未含高頻寄生電容與集膚效應"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "收音機挑單一電台 -> 感抗與容抗相消 -> 5.033 kHz 三組電阻對照 -> 互動頻率響應模擬器 -> 高 Q 過電壓與寄生參數邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "−3 dB 半功率頻寬（Bandwidth, Δf）",
+        "intuitiveExplanation": "共振峰兩側電流降至峰值 1/√2（功率降至一半）之間的頻率寬度，越窄代表濾波選擇性越強"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "收音機天線同時收到上百個電台，為何轉一下旋鈕就能只挑出其中一台？",
+    "interactiveRole": "RlcResonanceSimulator 繪製電流頻率響應曲線與 −3 dB 參考線，即時展現電阻對 Q 值與頻寬的影響"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "補註高 Q 串聯共振時電感與電容各自承受 Q·V_rms 內部過電壓之實務風險，並使用動態縱軸容納 R=5 Ω (2.000 A)"
+  ],
+  "unconfirmedLimits": [
+    "未納入高頻寄生電容、電感磁芯損耗與集膚效應"
+  ]
+}

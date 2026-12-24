@@ -159,6 +159,9 @@ import { DiffractionGratingSimulator } from '../article/DiffractionGratingSimula
 import { TorricelliJetSimulator } from '../article/TorricelliJetSimulator';
 import { TransformerTurnsSimulator } from '../article/TransformerTurnsSimulator';
 import { StellarParallaxSimulator } from '../article/StellarParallaxSimulator';
+import { RayleighScatteringSimulator } from '../article/RayleighScatteringSimulator';
+import { ThermalConductionSimulator } from '../article/ThermalConductionSimulator';
+import { RlcResonanceSimulator } from '../article/RlcResonanceSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1860,6 +1863,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['周年視差', '秒差距', '宇宙距離階梯', '三角測量'],
     component: StellarParallaxSimulator,
+  },
+  RayleighScatteringSimulator: {
+    id: 'RayleighScatteringSimulator',
+    nameZh: '瑞利散射 λ⁻⁴ 相對強度模擬器',
+    descriptionZh: '以 650 nm 紅光為 1.00× 基準繪製 λ⁻⁴ 曲線，對照綠光（2.23×）、藍光（4.35×）與紫光（6.97×）之分子散射強度落差。',
+    parameters: [],
+    keyConcepts: ['瑞利散射', '大氣光學', '波長四次方律', '米氏散射'],
+    component: RayleighScatteringSimulator,
+  },
+  ThermalConductionSimulator: {
+    id: 'ThermalConductionSimulator',
+    nameZh: '傅立葉一維穩態熱傳導模擬器',
+    descriptionZh: '以 q″ = kΔT/L 對照發泡保溫材（0.04）、木材（0.15）、玻璃（1.00）與鋁合金（200 W/(m·K)）之穩態熱通量與單位面積熱阻。',
+    parameters: [],
+    keyConcepts: ['傅立葉熱傳導定律', '熱導率', '熱阻', '熱通量'],
+    component: ThermalConductionSimulator,
+  },
+  RlcResonanceSimulator: {
+    id: 'RlcResonanceSimulator',
+    nameZh: '串聯 RLC 共振頻率響應模擬器',
+    descriptionZh: '於 L=1 mH、C=1 μF（f₀=5,032.9 Hz）繪製電流頻率響應曲線，對照 R=5/10/20 Ω 的品質因子 Q 與 −3 dB 頻寬選擇性。',
+    parameters: [],
+    keyConcepts: ['RLC共振', '品質因子Q', '頻寬選擇性', '交流阻抗'],
+    component: RlcResonanceSimulator,
   },
 };
 

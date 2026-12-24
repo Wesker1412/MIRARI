@@ -1,0 +1,74 @@
+---
+id: "art-series-rlc-resonance"
+slug: "series-rlc-resonance-selectivity-bandwidth"
+version: 1
+publishedDate: "2026-12-24"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "frequency_domain_selectivity"
+format: "depth"
+formatBadgeText: "電磁學與訊號工程"
+title: "收音機天線同時收到上百個電台，為何轉一下旋鈕就能只挑出其中一台？串聯 RLC 共振"
+subtitle: "從感抗與容抗相消推導共振頻率 f₀ = 1/(2π√(LC))、品質因子 Q 與 −3 dB 頻寬選擇性"
+summary: "在理想集總參數串聯 RLC 交流電路中，複阻抗大小為 |Z(ω)| = √(R² + (ωL − 1/(ωC))²)。當感抗等於容抗時達到共振頻率 f₀ = 1/(2π√(LC))，阻抗降至最小值 R、電流達極大。以 L = 1.00 mH、C = 1.00 μF、V_rms = 10.0 V 為例，f₀ = 5,032.9 Hz；R = 10 Ω 時 Q = 3.162、頻寬 1,591.5 Hz，R 減半至 5 Ω 則 Q 加倍至 6.325、頻寬縮半至 795.8 Hz。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "RLC共振"
+  - "品質因子Q"
+  - "頻寬選擇性"
+  - "交流阻抗"
+  - "濾波器"
+difficultyLevel: "intermediate"
+interactiveComponent: "RlcResonanceSimulator"
+interactiveType: "series_rlc_resonance"
+estimatedReadTimeMinutes: 10
+leadParagraph: "此時此刻，你身邊的空氣裡同時穿梭著數十個廣播電台與無線通訊訊號。在傳統類比收音機的調諧級中，由電阻、電感與可變電容組成的被動串聯 RLC 共振電路，能在目標共振頻率形成相對最高的電流頻率響應（非共振頻率仍有較小電流通過，不會完全歸零），再配合後續的放大與解調電路還原聲音。"
+quoteLead: "電感抗拒高頻、電容抗拒低頻——唯有在兩者阻抗恰好互相抵消的共振頻率 f₀ 上，電路才會為特定訊號敞開大門。"
+authors:
+  - name: "MIRARI 電磁學與訊號組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 複阻抗相消、共振頻率與品質因子 Q
+
+在理想集總參數串聯 RLC 交流電路中，電感抗 $X_L = \omega L$ 隨角頻率 $\omega = 2\pi f$ 線性增大，電容抗 $X_C = 1/(\omega C)$ 則隨頻率反比縮小，且兩者相位相反，因此總阻抗大小為：
+
+$$
+|Z(\omega)| = \sqrt{R^2 + \left(\omega L - \frac{1}{\omega C}\right)^2}
+$$
+
+當 $X_L = X_C$ 時，虛部恰好歸零，達到共振頻率 $f_0$，阻抗降至純電阻最小值 $R$，有效值電流達到極大 $I_{\max} = V_{\mathrm{rms}}/R$：
+
+$$
+f_0 = \frac{1}{2\pi\sqrt{LC}}, \qquad Q = \frac{1}{R}\sqrt{\frac{L}{C}}, \qquad \Delta f = \frac{f_0}{Q} = \frac{R}{2\pi L}
+$$
+
+其中品質因子 $Q$ 越高，半功率（$-3\ \mathrm{dB}$，電流降至 $I_{\max}/\sqrt{2}$）頻寬 $\Delta f$ 越窄，電路挑選單一頻率的能力（選擇性）越銳利。
+
+## 2. 5.033 kHz 教學例共振電路的定量對照
+
+以下採用方便計算的教學例參數 $L = 1.00\ \mathrm{mH}$、$C = 1.00\ \mathrm{\mu F}$、交流電源有效值 $V_{\mathrm{rms}} = 10.0\ \mathrm{V}$（共振頻率 $f_0 = 5,032.9\ \mathrm{Hz}$ 為教學示範頻率，並非實際 AM/FM 廣播調諧頻段；真實收音機除被動調諧共振外，亦須搭配後續放大與解調級）：
+
+- **$R = 10.0\ \Omega$（基準）**：$Q = 3.162$，$-3\ \mathrm{dB}$ 頻寬 $\Delta f = 1,591.5\ \mathrm{Hz}$，共振電流 $I_{\max} = 1.000\ \mathrm{A}$。
+- **$R = 5.0\ \Omega$（低阻高選擇性）**：$Q = 6.325$，頻寬縮半至 $\Delta f = 795.8\ \mathrm{Hz}$，共振電流增倍至 $I_{\max} = 2.000\ \mathrm{A}$。
+- **$R = 20.0\ \Omega$（高阻寬頻）**：$Q = 1.581$，頻寬倍增至 $\Delta f = 3,183.1\ \mathrm{Hz}$，共振電流降至 $I_{\max} = 0.500\ \mathrm{A}$。
+
+## 3. 互動實驗：調整電阻 R 觀察共振峰銳利度
+
+在下方模擬器中，你可以切換 $R = 5\ \Omega$、$10\ \Omega$、$20\ \Omega$ 或滑動電阻值，即時觀察電流頻率響應曲線 $I(f)$ 的峰值高度與 $-3\ \mathrm{dB}$ 頻寬變化。
+
+<InteractiveExperiment id="RlcResonanceSimulator" />
+
+## 4. 模型邊界：高 $Q$ 過電壓與寄生參數
+
+必須留意：在串聯共振點上，雖然電感與電容兩端電壓相位相反互相抵消，但各自單獨承受的電壓大小可達 $Q \cdot V_{\mathrm{rms}}$——高 $Q$ 電路可能產生遠高於電源電壓的內部過電壓而擊穿電容。此外，高頻真實元件須計入電感繞組寄生電容與集膚效應電阻。

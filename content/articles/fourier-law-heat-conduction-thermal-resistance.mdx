@@ -1,0 +1,69 @@
+---
+id: "art-fourier-heat-conduction"
+slug: "fourier-law-heat-conduction-thermal-resistance"
+version: 1
+publishedDate: "2026-12-24"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "steady_thermal_flux_contrast"
+format: "depth"
+formatBadgeText: "熱傳遞與材料物理"
+title: "同樣處在室溫下，金屬門把為何摸起來比木桌冰冷得多？傅立葉熱傳導定律與熱阻"
+subtitle: "從一維穩態熱通量 q″ = k ΔT/L 對照保溫材、木材、玻璃與鋁合金三個數量級的導熱落差"
+summary: "在一維穩態、均勻平板（厚度 L、常數熱導率 k、兩面溫差 ΔT）模型下，單位面積熱通量遵循傅立葉熱傳導定律 q″ = k ΔT / L。對厚度 2.0 cm、溫差 20.0 K 的平板而言，發泡保溫材（k = 0.04 W/(m·K)）僅導出 40.0 W/m²，木材（0.15）為 150.0 W/m²，玻璃（1.00）為 1,000.0 W/m²，鋁合金（200）則高達 200,000 W/m²。"
+topicIds:
+  - "topic-thermodynamics-statmech"
+tags:
+  - "傅立葉熱傳導定律"
+  - "熱導率"
+  - "熱阻"
+  - "熱通量"
+  - "材料熱性質"
+difficultyLevel: "intro"
+interactiveComponent: "ThermalConductionSimulator"
+interactiveType: "fourier_heat_conduction"
+estimatedReadTimeMinutes: 9
+leadParagraph: "冬天的房間裡，木頭桌面和金屬門把明明都已經和室溫平衡，用溫度計量出來都是 20°C；但雙手一碰上去，金屬門把卻冰得讓人縮手，木頭卻顯得溫和許多。皮膚感受到的其實不是物體本身的溫度，而是熱量從指尖被抽走的速率。"
+quoteLead: "熱阻 R_th = L/(kA) 就像熱流的電阻：熱導率 k 橫跨四個數量級，決定了同一份溫差下熱量究竟是緩慢滲出還是傾瀉而出。"
+authors:
+  - name: "MIRARI 熱傳遞與材料組"
+    role: "科學撰稿"
+references:
+  - id: "ref-narasimhan-1999"
+    citation: "Narasimhan, T. N. (1999). \"Fourier's heat conduction equation: History, influence, and connections.\" Reviews of Geophysics, 37(1), 151–172."
+    doi: "10.1029/1998RG900006"
+    url: "https://doi.org/10.1029/1998RG900006"
+  - id: "ref-marin-2006"
+    citation: "Marín, E. (2006). \"Thermal Physics Concepts: The Role of the Thermal Effusivity.\" The Physics Teacher, 44(7), 432–434."
+    doi: "10.1119/1.2353583"
+    url: "https://doi.org/10.1119/1.2353583"
+---
+
+## 1. 傅立葉熱傳導定律與一維熱阻
+
+在均勻平板（厚度 $L$、截面積 $A$、常數熱導率 $k$）兩面維持穩定溫差 $\Delta T = T_1 - T_2$ 的一維穩態模型下，熱流率 $q$（單位 $\mathrm{W}$）與單位面積熱通量 $q''$（單位 $\mathrm{W/m^2}$）遵循傅立葉熱傳導定律：
+
+$$
+q = k A \frac{\Delta T}{L} = \frac{\Delta T}{R_{\mathrm{th}}}, \qquad q'' = \frac{q}{A} = k \frac{\Delta T}{L}
+$$
+
+其中 $R_{\mathrm{th}} = L/(kA)$ 稱為傳導熱阻（單位 $\mathrm{K/W}$）。這與歐姆定律 $I = \Delta V / R$ 形式完全對稱：溫差對應電壓、熱流對應電流、熱阻對應電阻。
+
+## 2. 四種常見材料的穩態熱通量對照
+
+取厚度 $L = 0.020\ \mathrm{m}$（$2.0\ \mathrm{cm}$）、穩定溫差 $\Delta T = 20.0\ \mathrm{K}$ 的教學算例，對照典型參考熱導率：
+
+- **發泡保溫材（$k = 0.04\ \mathrm{W/(m\cdot K)}$）**：$q'' = 40.0\ \mathrm{W/m^2}$，熱阻極高。
+- **乾燥木材參考（$k = 0.15\ \mathrm{W/(m\cdot K)}$）**：$q'' = 150.0\ \mathrm{W/m^2}$。
+- **窗戶玻璃參考（$k = 1.00\ \mathrm{W/(m\cdot K)}$）**：$q'' = 1,000.0\ \mathrm{W/m^2}$。
+- **鋁合金參考（$k = 200\ \mathrm{W/(m\cdot K)}$）**：$q'' = 200,000\ \mathrm{W/m^2}$，是乾燥木材的 $1,333$ 倍。
+
+## 3. 互動實驗：切換材料與調整厚度、溫差
+
+在下方模擬器中，你可以切換保溫材、木材、玻璃與鋁合金，並調整平板厚度 $L$ 與溫差 $\Delta T$，即時觀察單位面積熱通量 $q''$ 與單位面積熱阻 $L/k$。
+
+<InteractiveExperiment id="ThermalConductionSimulator" />
+
+## 4. 模型邊界：穩態導熱與瞬間觸感的暫態熱滲透
+
+必須區分穩態與暫態過程：上述公式描述的是兩面溫差固定時的**一維穩態**熱流；而手指剛碰觸金屬門把瞬間感到冰冷的過程屬於**暫態熱傳導**，除了熱導率 $k$ 外，還取決於接觸雙方（皮膚與物體）各自的熱滲透係數（thermal effusivity $e = \sqrt{k\rho c_p}$）以及實際介面接觸條件，並非由單一材料的 $e$ 唯一決定（詳見 Marín 2006）。此外，真實建築牆體還須計入室內外空氣對流熱阻與輻射換熱。

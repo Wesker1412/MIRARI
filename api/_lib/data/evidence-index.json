@@ -26827,6 +26827,140 @@
       "contextNote": "四、理想自由擴散模型的適用邊界 · 第 1 段"
     }
   ],
+  "art-fourier-heat-conduction": [
+    {
+      "sentenceId": "sent-721cc33f",
+      "articleId": "art-fourier-heat-conduction",
+      "sectionId": "sec-1-b4d89f",
+      "sectionTitle": "1. 傅立葉熱傳導定律與一維熱阻",
+      "paragraphIndex": 0,
+      "exactQuote": "在均勻平板（厚度 $L$、截面積 $A$、常數熱導率 $k$）兩面維持穩定溫差 $\\Delta T = T_1 - T_2$ 的一維穩態模型下，熱流率 $q$（單位 $\\mathrm{W}$）與單位面積熱通量 $q''$（單位 $\\mathrm{W/m^2}$）遵循傅立葉熱傳導定律：",
+      "charStart": 0,
+      "charEnd": 142,
+      "contentHash": "721cc33fe83dbec232661a1f227a5f3732083c958b137591139731fb758ff5c2",
+      "contextNote": "1. 傅立葉熱傳導定律與一維熱阻 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-811bbd20",
+      "articleId": "art-fourier-heat-conduction",
+      "sectionId": "sec-1-b4d89f",
+      "sectionTitle": "1. 傅立葉熱傳導定律與一維熱阻",
+      "paragraphIndex": 2,
+      "exactQuote": "其中 $R_{\\mathrm{th}} = L/(kA)$ 稱為傳導熱阻（單位 $\\mathrm{K/W}$）。",
+      "charStart": 287,
+      "charEnd": 343,
+      "contentHash": "811bbd208a4d8850ae023b00842afe53d8fd17cabba1493f5096bc77347f73a1",
+      "contextNote": "1. 傅立葉熱傳導定律與一維熱阻 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-2e8053dc",
+      "articleId": "art-fourier-heat-conduction",
+      "sectionId": "sec-1-b4d89f",
+      "sectionTitle": "1. 傅立葉熱傳導定律與一維熱阻",
+      "paragraphIndex": 2,
+      "exactQuote": "這與歐姆定律 $I = \\Delta V / R$ 形式完全對稱：溫差對應電壓、熱流對應電流、熱阻對應電阻。",
+      "charStart": 344,
+      "charEnd": 398,
+      "contentHash": "2e8053dcaf72fc95507e41f98823f408482b05544fef0417332b162dcc9d75e6",
+      "contextNote": "1. 傅立葉熱傳導定律與一維熱阻 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-29d6b6c2",
+      "articleId": "art-fourier-heat-conduction",
+      "sectionId": "sec-2-9bc5c3",
+      "sectionTitle": "2. 四種常見材料的穩態熱通量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "取厚度 $L = 0.020\\ \\mathrm{m}$（$2.0\\ \\mathrm{cm}$）、穩定溫差 $\\Delta T = 20.0\\ \\mathrm{K}$ 的教學算例，對照典型參考熱導率：",
+      "charStart": 511,
+      "charEnd": 610,
+      "contentHash": "29d6b6c2d9f58beaeb2fb384c3eacdabbaa5d6dbce79fcbb27e6182bfcdcf74f",
+      "contextNote": "2. 四種常見材料的穩態熱通量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-20d4f4dd",
+      "articleId": "art-fourier-heat-conduction",
+      "sectionId": "sec-2-9bc5c3",
+      "sectionTitle": "2. 四種常見材料的穩態熱通量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **發泡保溫材（$k = 0.04\\ \\mathrm{W/(m\\cdot K)}$）**：$q'' = 40.0\\ \\mathrm{W/m^2}$，熱阻極高。",
+      "charStart": 712,
+      "charEnd": 793,
+      "contentHash": "20d4f4dda33c7215d630eee302c96ce2bbda00fc300e9ab37064dbbe557c242c",
+      "contextNote": "2. 四種常見材料的穩態熱通量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-cbb0e802",
+      "articleId": "art-fourier-heat-conduction",
+      "sectionId": "sec-2-9bc5c3",
+      "sectionTitle": "2. 四種常見材料的穩態熱通量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **乾燥木材參考（$k = 0.15\\ \\mathrm{W/(m\\cdot K)}$）**：$q'' = 150.0\\ \\mathrm{W/m^2}$。",
+      "charStart": 794,
+      "charEnd": 872,
+      "contentHash": "cbb0e802dbb366a0ae3bb7a12c3eb2bf1e4258890d5cd68ccd5596e2de3e68b0",
+      "contextNote": "2. 四種常見材料的穩態熱通量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-35e4efe6",
+      "articleId": "art-fourier-heat-conduction",
+      "sectionId": "sec-2-9bc5c3",
+      "sectionTitle": "2. 四種常見材料的穩態熱通量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **窗戶玻璃參考（$k = 1.00\\ \\mathrm{W/(m\\cdot K)}$）**：$q'' = 1,000.0\\ \\mathrm{W/m^2}$。",
+      "charStart": 873,
+      "charEnd": 953,
+      "contentHash": "35e4efe613d2b5215a9c589492cd647429cacb69088c176425882cf51c51ab2a",
+      "contextNote": "2. 四種常見材料的穩態熱通量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-724c3720",
+      "articleId": "art-fourier-heat-conduction",
+      "sectionId": "sec-2-9bc5c3",
+      "sectionTitle": "2. 四種常見材料的穩態熱通量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **鋁合金參考（$k = 200\\ \\mathrm{W/(m\\cdot K)}$）**：$q'' = 200,000\\ \\mathrm{W/m^2}$，是乾燥木材的 $1,333$ 倍。",
+      "charStart": 954,
+      "charEnd": 1049,
+      "contentHash": "724c37206471c3eb032e33860e94d62f900210e638a23f104883ba9b34ef183c",
+      "contextNote": "2. 四種常見材料的穩態熱通量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-4340201f",
+      "articleId": "art-fourier-heat-conduction",
+      "sectionId": "sec-3-4bb5a4",
+      "sectionTitle": "3. 互動實驗：切換材料與調整厚度、溫差",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換保溫材、木材、玻璃與鋁合金，並調整平板厚度 $L$ 與溫差 $\\Delta T$，即時觀察單位面積熱通量 $q''$ 與單位面積熱阻 $L/k$。",
+      "charStart": 1389,
+      "charEnd": 1475,
+      "contentHash": "4340201fcb67602b053a05be26cff505c0dda560844616f447f07a9ec3d77e7b",
+      "contextNote": "3. 互動實驗：切換材料與調整厚度、溫差 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-3464512e",
+      "articleId": "art-fourier-heat-conduction",
+      "sectionId": "sec-4-744930",
+      "sectionTitle": "4. 模型邊界：穩態導熱與瞬間觸感的暫態熱滲透",
+      "paragraphIndex": 0,
+      "exactQuote": "必須區分穩態與暫態過程：上述公式描述的是兩面溫差固定時的**一維穩態**熱流；而手指剛碰觸金屬門把瞬間感到冰冷的過程屬於**暫態熱傳導**，除了熱導率 $k$ 外，還取決於接觸雙方（皮膚與物體）各自的熱滲透係數（thermal effusivity $e = \\sqrt{k\\rho c_p}$）以及實際介面接觸條件，並非由單一材料的 $e$ 唯一決定（詳見 Marín 2006）。",
+      "charStart": 1564,
+      "charEnd": 1756,
+      "contentHash": "3464512e49c86473de86d32f89d924732d6bd18bc3cde7c079c4cc59797dea68",
+      "contextNote": "4. 模型邊界：穩態導熱與瞬間觸感的暫態熱滲透 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-fa866836",
+      "articleId": "art-fourier-heat-conduction",
+      "sectionId": "sec-4-744930",
+      "sectionTitle": "4. 模型邊界：穩態導熱與瞬間觸感的暫態熱滲透",
+      "paragraphIndex": 0,
+      "exactQuote": "此外，真實建築牆體還須計入室內外空氣對流熱阻與輻射換熱。",
+      "charStart": 1757,
+      "charEnd": 1785,
+      "contentHash": "fa866836c185c02016a77801d332f90f423a7db1054314147ac328d085dd5bdc",
+      "contextNote": "4. 模型邊界：穩態導熱與瞬間觸感的暫態熱滲透 · 第 1 段"
+    }
+  ],
   "art-fput-recurrence": [
     {
       "sentenceId": "sent-ea73a8d0",
@@ -57697,6 +57831,128 @@
       "contextNote": "四、IntCal20 校正曲線與海洋儲庫效應 · 第 2 段"
     }
   ],
+  "art-rayleigh-scattering-sky": [
+    {
+      "sentenceId": "sent-fab3e044",
+      "articleId": "art-rayleigh-scattering-sky",
+      "sectionId": "sec-1-6ed2c9",
+      "sectionTitle": "1. 偶極散射與波長四次方反比律",
+      "paragraphIndex": 0,
+      "exactQuote": "大氣中的氮氣與氧氣分子直徑約 $0.3\\ \\mathrm{nm}$，遠小於可見光波長（$380\\text{–}750\\ \\mathrm{nm}$）。",
+      "charStart": 0,
+      "charEnd": 74,
+      "contentHash": "fab3e04417bd625951c1f17a32b83b083bf130454898dbf1d76e7478831a37c0",
+      "contextNote": "1. 偶極散射與波長四次方反比律 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-377ed502",
+      "articleId": "art-rayleigh-scattering-sky",
+      "sectionId": "sec-1-6ed2c9",
+      "sectionTitle": "1. 偶極散射與波長四次方反比律",
+      "paragraphIndex": 0,
+      "exactQuote": "當太陽光電磁波掠過這些微小分子時，會驅動分子內的電子雲以相同頻率受迫振盪，形成感應電偶極並向四面八方重新輻射光波。",
+      "charStart": 75,
+      "charEnd": 132,
+      "contentHash": "377ed5021ba7ef369fd3f166ab1d0198bd1c6e52780de71b044e7ef70b1b1783",
+      "contextNote": "1. 偶極散射與波長四次方反比律 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-76a34898",
+      "articleId": "art-rayleigh-scattering-sky",
+      "sectionId": "sec-1-6ed2c9",
+      "sectionTitle": "1. 偶極散射與波長四次方反比律",
+      "paragraphIndex": 1,
+      "exactQuote": "由古典電動力學（偶極輻射功率正比於頻率四次方 $\\omega^4$），在忽略折射率微小色散的理想瑞利散射（Rayleigh scattering）近似下，相對散射強度遵循波長四次方反比律：",
+      "charStart": 266,
+      "charEnd": 360,
+      "contentHash": "76a3489805d45b4414c7e89a02e2cd4f971b0f97f2b4b36ed363fb90bf61533f",
+      "contextNote": "1. 偶極散射與波長四次方反比律 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-96405fe8",
+      "articleId": "art-rayleigh-scattering-sky",
+      "sectionId": "sec-2-eca446",
+      "sectionTitle": "2. 紅、綠、藍、紫的定量對照與「為何不是紫色？」",
+      "paragraphIndex": 0,
+      "exactQuote": "以紅光 $\\lambda_{\\mathrm{ref}} = 650\\ \\mathrm{nm}$ 作為 $1.00\\times$ 基準，代入 $\\lambda^{-4}$ 規律可得：",
+      "charStart": 457,
+      "charEnd": 547,
+      "contentHash": "96405fe899cf0a0702440aa1b814009f9cd92c049534467ee16e64cafb99d8bc",
+      "contextNote": "2. 紅、綠、藍、紫的定量對照與「為何不是紫色？」 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-3b72a4e4",
+      "articleId": "art-rayleigh-scattering-sky",
+      "sectionId": "sec-2-eca446",
+      "sectionTitle": "2. 紅、綠、藍、紫的定量對照與「為何不是紫色？」",
+      "paragraphIndex": 1,
+      "exactQuote": "- **紅光（$650\\ \\mathrm{nm}$）**：$1.00\\times$\n- **綠光（$532\\ \\mathrm{nm}$）**：$(650/532)^4 = 2.23\\times$\n- **藍光（$450\\ \\mathrm{nm}$）**：$(650/450)^4 = 4.35\\times$\n- **紫光（$400\\ \\mathrm{nm}$）**：$(650/400)^4 = 6.97\\times$",
+      "charStart": 640,
+      "charEnd": 849,
+      "contentHash": "3b72a4e46ba933c071c9395f50ff45e3766e070276f64f28bf64477d444ea973",
+      "contextNote": "2. 紅、綠、藍、紫的定量對照與「為何不是紫色？」 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-2539e62b",
+      "articleId": "art-rayleigh-scattering-sky",
+      "sectionId": "sec-2-eca446",
+      "sectionTitle": "2. 紅、綠、藍、紫的定量對照與「為何不是紫色？」",
+      "paragraphIndex": 2,
+      "exactQuote": "既然 $400\\ \\mathrm{nm}$ 紫光的瑞利散射強度比藍光還高，為什麼天空看起來不是紫色？",
+      "charStart": 1061,
+      "charEnd": 1111,
+      "contentHash": "2539e62b44e8446eb2c45e86f2f016f783d3526d214b1e3d6d41155f53248581",
+      "contextNote": "2. 紅、綠、藍、紫的定量對照與「為何不是紫色？」 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-07a8f631",
+      "articleId": "art-rayleigh-scattering-sky",
+      "sectionId": "sec-2-eca446",
+      "sectionTitle": "2. 紅、綠、藍、紫的定量對照與「為何不是紫色？」",
+      "paragraphIndex": 2,
+      "exactQuote": "關鍵在於兩個額外因子（詳見 Bohren & Fraser 1985）：第一，太陽在紫光波段的原始輻射通量明顯低於藍光；第二，人眼三種視錐細胞對 $400\\ \\mathrm{nm}$ 紫光的靈敏度遠低於 $450\\text{–}480\\ \\mathrm{nm}$ 藍光，綜合太陽光譜、大氣散射與人眼視覺響應後，大腦便將晴朗天空感知為蔚藍色。",
+      "charStart": 1112,
+      "charEnd": 1282,
+      "contentHash": "07a8f631028e5ded5bf8979d422b8ed0b3eef332887c755a35f33e14ba7ef7b4",
+      "contextNote": "2. 紅、綠、藍、紫的定量對照與「為何不是紫色？」 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-32338644",
+      "articleId": "art-rayleigh-scattering-sky",
+      "sectionId": "sec-3-795575",
+      "sectionTitle": "3. 互動實驗：比較不同波長的相對瑞利散射強度",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以滑動波長 $\\lambda$ 或切換紅、綠、藍、紫預設，即時觀察 $\\lambda^{-4}$ 曲線如何向短波端急遽攀升。",
+      "charStart": 1505,
+      "charEnd": 1577,
+      "contentHash": "32338644da6de6c0a36aee33a9de0af3441ee4efcad51fe6808ecb35fd61dd13",
+      "contextNote": "3. 互動實驗：比較不同波長的相對瑞利散射強度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-5fd7487c",
+      "articleId": "art-rayleigh-scattering-sky",
+      "sectionId": "sec-4-89766d",
+      "sectionTitle": "4. 模型邊界：為何雲朵是白色的？（米氏散射）",
+      "paragraphIndex": 0,
+      "exactQuote": "瑞利散射的 $\\lambda^{-4}$ 規律僅適用於尺寸遠小於波長的分子（$d \\ll \\lambda$）。",
+      "charStart": 1652,
+      "charEnd": 1707,
+      "contentHash": "5fd7487c965f78456f040df38195f0056e5a0f0b261a0bdab9b99064397f1f60",
+      "contextNote": "4. 模型邊界：為何雲朵是白色的？（米氏散射） · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-ef09ae5a",
+      "articleId": "art-rayleigh-scattering-sky",
+      "sectionId": "sec-4-89766d",
+      "sectionTitle": "4. 模型邊界：為何雲朵是白色的？（米氏散射）",
+      "paragraphIndex": 0,
+      "exactQuote": "雲層中的小水滴直徑約 $10\\text{–}20\\ \\mathrm{\\mu m}$，遠大於可見光波長，此時須改用**米氏散射（Mie scattering）**描述——各波長的可見光散射效率相近，沒有強烈的短波偏好，因此雲朵、霧氣與白牛奶在白光照射下皆呈現白色。",
+      "charStart": 1708,
+      "charEnd": 1839,
+      "contentHash": "ef09ae5a9b824423be1bea2550c4fe136dcecd095af2aea70a0e8decb6f51efc",
+      "contextNote": "4. 模型邊界：為何雲朵是白色的？（米氏散射） · 第 1 段"
+    }
+  ],
   "art-rc-circuit-time-constant": [
     {
       "sentenceId": "sent-272bc22d",
@@ -59865,6 +60121,128 @@
       "charEnd": 6737,
       "contentHash": "896498dc61800a6d4227314964c2443f85d64584de1fc129f95e0509d1624fb7",
       "contextNote": "四、科學邊界：真實砂礫堆為何反而不像 BTW 沙堆？ · 第 3 段"
+    }
+  ],
+  "art-series-rlc-resonance": [
+    {
+      "sentenceId": "sent-68bce5ab",
+      "articleId": "art-series-rlc-resonance",
+      "sectionId": "sec-1-f3b83c",
+      "sectionTitle": "1. 複阻抗相消、共振頻率與品質因子 Q",
+      "paragraphIndex": 0,
+      "exactQuote": "在理想集總參數串聯 RLC 交流電路中，電感抗 $X_L = \\omega L$ 隨角頻率 $\\omega = 2\\pi f$ 線性增大，電容抗 $X_C = 1/(\\omega C)$ 則隨頻率反比縮小，且兩者相位相反，因此總阻抗大小為：",
+      "charStart": 0,
+      "charEnd": 120,
+      "contentHash": "68bce5ab1a11801e0ce1be9d373b40ce114c42a4f2fdbed1f530c3e160b7bd60",
+      "contextNote": "1. 複阻抗相消、共振頻率與品質因子 Q · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-bf8773f4",
+      "articleId": "art-series-rlc-resonance",
+      "sectionId": "sec-1-f3b83c",
+      "sectionTitle": "1. 複阻抗相消、共振頻率與品質因子 Q",
+      "paragraphIndex": 2,
+      "exactQuote": "當 $X_L = X_C$ 時，虛部恰好歸零，達到共振頻率 $f_0$，阻抗降至純電阻最小值 $R$，有效值電流達到極大 $I_{\\max} = V_{\\mathrm{rms}}/R$：",
+      "charStart": 243,
+      "charEnd": 336,
+      "contentHash": "bf8773f46cc1bbc376cd0d745c6ba2ffd18102c48b2e61b511a43f380c0e4517",
+      "contextNote": "1. 複阻抗相消、共振頻率與品質因子 Q · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-ec4971ea",
+      "articleId": "art-series-rlc-resonance",
+      "sectionId": "sec-1-f3b83c",
+      "sectionTitle": "1. 複阻抗相消、共振頻率與品質因子 Q",
+      "paragraphIndex": 4,
+      "exactQuote": "其中品質因子 $Q$ 越高，半功率（$-3\\ \\mathrm{dB}$，電流降至 $I_{\\max}/\\sqrt{2}$）頻寬 $\\Delta f$ 越窄，電路挑選單一頻率的能力（選擇性）越銳利。",
+      "charStart": 432,
+      "charEnd": 530,
+      "contentHash": "ec4971eafcaae0e38d96b1325dd64084bab5ef66ad517c442fa53cd7882f7de0",
+      "contextNote": "1. 複阻抗相消、共振頻率與品質因子 Q · 第 5 段"
+    },
+    {
+      "sentenceId": "sent-899246e7",
+      "articleId": "art-series-rlc-resonance",
+      "sectionId": "sec-2-a3fde2",
+      "sectionTitle": "2. 5.033 kHz 教學例共振電路的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "以下採用方便計算的教學例參數 $L = 1.00\\ \\mathrm{mH}$、$C = 1.00\\ \\mathrm{\\mu F}$、交流電源有效值 $V_{\\mathrm{rms}} = 10.0\\ \\mathrm{V}$（共振頻率 $f_0 = 5,032.9\\ \\mathrm{Hz}$ 為教學示範頻率，並非實際 AM/FM 廣播調諧頻段；真實收音機除被動調諧共振外，亦須搭配後續放大與解調級）：",
+      "charStart": 631,
+      "charEnd": 831,
+      "contentHash": "899246e7674c88cbd8dc4ed0bb43154cf5550d5f03d70c658e1a8edf422c6256",
+      "contextNote": "2. 5.033 kHz 教學例共振電路的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-cef72ec1",
+      "articleId": "art-series-rlc-resonance",
+      "sectionId": "sec-2-a3fde2",
+      "sectionTitle": "2. 5.033 kHz 教學例共振電路的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$R = 10.0\\ \\Omega$（基準）**：$Q = 3.162$，$-3\\ \\mathrm{dB}$ 頻寬 $\\Delta f = 1,591.5\\ \\mathrm{Hz}$，共振電流 $I_{\\max} = 1.000\\ \\mathrm{A}$。",
+      "charStart": 1034,
+      "charEnd": 1166,
+      "contentHash": "cef72ec14ca8a0ff62a791778713a4eb9b5eb28c0c53d4b9eec087af768e1a0f",
+      "contextNote": "2. 5.033 kHz 教學例共振電路的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-39d95afd",
+      "articleId": "art-series-rlc-resonance",
+      "sectionId": "sec-2-a3fde2",
+      "sectionTitle": "2. 5.033 kHz 教學例共振電路的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$R = 5.0\\ \\Omega$（低阻高選擇性）**：$Q = 6.325$，頻寬縮半至 $\\Delta f = 795.8\\ \\mathrm{Hz}$，共振電流增倍至 $I_{\\max} = 2.000\\ \\mathrm{A}$。",
+      "charStart": 1167,
+      "charEnd": 1288,
+      "contentHash": "39d95afd52799035e57a4ac521172f34033d2c06f6a60cae86abee11e534ef5b",
+      "contextNote": "2. 5.033 kHz 教學例共振電路的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-1569f820",
+      "articleId": "art-series-rlc-resonance",
+      "sectionId": "sec-2-a3fde2",
+      "sectionTitle": "2. 5.033 kHz 教學例共振電路的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$R = 20.0\\ \\Omega$（高阻寬頻）**：$Q = 1.581$，頻寬倍增至 $\\Delta f = 3,183.1\\ \\mathrm{Hz}$，共振電流降至 $I_{\\max} = 0.500\\ \\mathrm{A}$。",
+      "charStart": 1289,
+      "charEnd": 1410,
+      "contentHash": "1569f8209240e351db68392fcd06993b66319087099d978e90bb5297d87bc089",
+      "contextNote": "2. 5.033 kHz 教學例共振電路的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-038f8a30",
+      "articleId": "art-series-rlc-resonance",
+      "sectionId": "sec-3-baf826",
+      "sectionTitle": "3. 互動實驗：調整電阻 R 觀察共振峰銳利度",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換 $R = 5\\ \\Omega$、$10\\ \\Omega$、$20\\ \\Omega$ 或滑動電阻值，即時觀察電流頻率響應曲線 $I(f)$ 的峰值高度與 $-3\\ \\mathrm{dB}$ 頻寬變化。",
+      "charStart": 1789,
+      "charEnd": 1902,
+      "contentHash": "038f8a308bf616be7f8e89cd1a933072091b045089ca2bc2409d91cf4023a3af",
+      "contextNote": "3. 互動實驗：調整電阻 R 觀察共振峰銳利度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-a15e5ea6",
+      "articleId": "art-series-rlc-resonance",
+      "sectionId": "sec-4-51b1b2",
+      "sectionTitle": "4. 模型邊界：高 $Q$ 過電壓與寄生參數",
+      "paragraphIndex": 0,
+      "exactQuote": "必須留意：在串聯共振點上，雖然電感與電容兩端電壓相位相反互相抵消，但各自單獨承受的電壓大小可達 $Q \\cdot V_{\\mathrm{rms}}$——高 $Q$ 電路可能產生遠高於電源電壓的內部過電壓而擊穿電容。",
+      "charStart": 2018,
+      "charEnd": 2125,
+      "contentHash": "a15e5ea6aafe73eee7a6fc138ba44b38e6a9e7e8cfc128b28a2fce25c516b7ca",
+      "contextNote": "4. 模型邊界：高 $Q$ 過電壓與寄生參數 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-97bc4ff3",
+      "articleId": "art-series-rlc-resonance",
+      "sectionId": "sec-4-51b1b2",
+      "sectionTitle": "4. 模型邊界：高 $Q$ 過電壓與寄生參數",
+      "paragraphIndex": 0,
+      "exactQuote": "此外，高頻真實元件須計入電感繞組寄生電容與集膚效應電阻。",
+      "charStart": 2126,
+      "charEnd": 2154,
+      "contentHash": "97bc4ff3c37565b819117f06175dec954b99359eb37a0f0bdbb2b89b46226b9e",
+      "contextNote": "4. 模型邊界：高 $Q$ 過電壓與寄生參數 · 第 1 段"
     }
   ],
   "art-shannon-channel-capacity": [
