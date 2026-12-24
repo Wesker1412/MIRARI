@@ -14,7 +14,7 @@
         "複阻抗"
       ],
       "plainExplanation": "共振頻率 f₀ = 1/(2π√(LC))，Q = (1/R)√(L/C)，頻寬 Δf = f₀/Q。L=1 mH、C=1 μF（f₀=5,032.9 Hz）時，R 由 10 Ω 降至 5 Ω 使 Q 由 3.162 升至 6.325、頻寬縮半至 795.8 Hz。",
-      "anchorSentenceId": "sent-68bce5ab"
+      "anchorSentenceId": "sent-ec4971ea"
     },
     {
       "id": "kp-rlc-2",
@@ -27,7 +27,7 @@
         "濾波器"
       ],
       "plainExplanation": "共振時電感與電容端電壓相位相反而抵消，但各自電壓大小可達 Q·V_rms，高 Q 電路易產生高於電源的內部過電壓。",
-      "anchorSentenceId": "sent-39d95afd"
+      "anchorSentenceId": "sent-a15e5ea6"
     }
   ]
 }

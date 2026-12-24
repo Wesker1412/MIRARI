@@ -3490,7 +3490,7 @@
           "熱通量"
         ],
         "plainExplanation": "由 q″ = kΔT/L，厚度 2.0 cm、溫差 20.0 K 下，發泡保溫材為 40.0 W/m²、乾燥木材 150.0 W/m²、玻璃 1,000.0 W/m²、鋁合金高達 200,000 W/m²。",
-        "anchorSentenceId": "sent-721cc33f"
+        "anchorSentenceId": "sent-29d6b6c2"
       },
       {
         "id": "kp-fourier-2",
@@ -3503,7 +3503,7 @@
           "對流熱阻"
         ],
         "plainExplanation": "瞬間觸摸屬暫態熱傳導，冷熱感取決於接觸雙方的熱滲透係數 √(kρc_p) 與介面接觸條件；真實建築牆體亦須計入表面對流熱阻與輻射換熱。",
-        "anchorSentenceId": "sent-cbb0e802"
+        "anchorSentenceId": "sent-3464512e"
       }
     ]
   },
@@ -7245,7 +7245,7 @@
           "夕陽"
         ],
         "plainExplanation": "空氣分子遠小於光波長，理想瑞利散射強度 ∝ λ⁻⁴（以 650 nm 紅光為 1×，450 nm 藍光達 4.35×、400 nm 紫光達 6.97×）；因太陽光譜紫端較弱且人眼對藍光靈敏度遠高於紫光，晴天呈現蔚藍色。",
-        "anchorSentenceId": "sent-fab3e044"
+        "anchorSentenceId": "sent-07a8f631"
       },
       {
         "id": "kp-rayleigh-2",
@@ -7258,7 +7258,7 @@
           "粒子尺寸"
         ],
         "plainExplanation": "雲滴直徑約 10–20 μm 遠大於可見光波長，須改用米氏散射描述，各波長散射效率相近而混合呈現白色。",
-        "anchorSentenceId": "sent-2539e62b"
+        "anchorSentenceId": "sent-ef09ae5a"
       }
     ]
   },
@@ -7579,7 +7579,7 @@
           "複阻抗"
         ],
         "plainExplanation": "共振頻率 f₀ = 1/(2π√(LC))，Q = (1/R)√(L/C)，頻寬 Δf = f₀/Q。L=1 mH、C=1 μF（f₀=5,032.9 Hz）時，R 由 10 Ω 降至 5 Ω 使 Q 由 3.162 升至 6.325、頻寬縮半至 795.8 Hz。",
-        "anchorSentenceId": "sent-68bce5ab"
+        "anchorSentenceId": "sent-ec4971ea"
       },
       {
         "id": "kp-rlc-2",
@@ -7592,7 +7592,7 @@
           "濾波器"
         ],
         "plainExplanation": "共振時電感與電容端電壓相位相反而抵消，但各自電壓大小可達 Q·V_rms，高 Q 電路易產生高於電源的內部過電壓。",
-        "anchorSentenceId": "sent-39d95afd"
+        "anchorSentenceId": "sent-a15e5ea6"
       }
     ]
   },

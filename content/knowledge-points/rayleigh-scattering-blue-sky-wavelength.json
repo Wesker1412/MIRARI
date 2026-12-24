@@ -14,7 +14,7 @@
         "夕陽"
       ],
       "plainExplanation": "空氣分子遠小於光波長，理想瑞利散射強度 ∝ λ⁻⁴（以 650 nm 紅光為 1×，450 nm 藍光達 4.35×、400 nm 紫光達 6.97×）；因太陽光譜紫端較弱且人眼對藍光靈敏度遠高於紫光，晴天呈現蔚藍色。",
-      "anchorSentenceId": "sent-fab3e044"
+      "anchorSentenceId": "sent-07a8f631"
     },
     {
       "id": "kp-rayleigh-2",
@@ -27,7 +27,7 @@
         "粒子尺寸"
       ],
       "plainExplanation": "雲滴直徑約 10–20 μm 遠大於可見光波長，須改用米氏散射描述，各波長散射效率相近而混合呈現白色。",
-      "anchorSentenceId": "sent-2539e62b"
+      "anchorSentenceId": "sent-ef09ae5a"
     }
   ]
 }
