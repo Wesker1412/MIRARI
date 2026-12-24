@@ -33,17 +33,17 @@
         }
       },
       {
-        "id": "ref-marin-2007",
-        "citation": "Marín, E. (2007). \"Teaching thermal properties of matter.\" Physics Education, 42(5), 495–500.",
-        "doi": "10.1088/0031-9120/42/5/008",
-        "peerReviewStatus": "已完成同行評審 (Physics Education)",
+        "id": "ref-marin-2006",
+        "citation": "Marín, E. (2006). \"Thermal Physics Concepts: The Role of the Thermal Effusivity.\" The Physics Teacher, 44(7), 432–434.",
+        "doi": "10.1119/1.2353583",
+        "peerReviewStatus": "已完成同行評審 (The Physics Teacher)",
         "citationAudit": {
           "verifiedFirstAuthor": "Ernesto Marín",
           "originalPublicationPageVerified": true,
-          "auditNotes": "核實 Phys. Educ. Vol. 42, No. 5, pp. 495–500 (2007), DOI: 10.1088/0031-9120/42/5/008：確認瞬間觸覺冷熱感由熱滲透係數 √(kρc_p) 決定。"
+          "auditNotes": "核實 Crossref 出版商 metadata：The Physics Teacher, Vol. 44, No. 7, pp. 432–434 (2006), DOI: 10.1119/1.2353583。"
         },
         "verifiedClaims": [
-          "手指接觸室溫金屬感到冰冷屬暫態熱傳導，由熱滲透係數 √(kρc_p) 共同決定"
+          "手指接觸室溫物體的暫態冷熱感取決於接觸雙方的熱滲透係數 √(kρc_p) 與介面接觸條件"
         ],
         "distinctions": {
           "establishedKnowledge": [

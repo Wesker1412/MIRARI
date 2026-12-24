@@ -23,7 +23,7 @@ difficultyLevel: "intermediate"
 interactiveComponent: "RlcResonanceSimulator"
 interactiveType: "series_rlc_resonance"
 estimatedReadTimeMinutes: 10
-leadParagraph: "此時此刻，你身邊的空氣裡同時穿梭著數十個廣播電台與無線通訊訊號。傳統類比收音機只靠一組電阻、電感與可變電容串聯起來的共振電路，就能把目標頻率的電流大幅放大，同時把其他頻率擋在門外。"
+leadParagraph: "此時此刻，你身邊的空氣裡同時穿梭著數十個廣播電台與無線通訊訊號。在傳統類比收音機的調諧級中，由電阻、電感與可變電容組成的被動串聯 RLC 共振電路，能在目標共振頻率形成相對最高的電流頻率響應（非共振頻率仍有較小電流通過，不會完全歸零），再配合後續的放大與解調電路還原聲音。"
 quoteLead: "電感抗拒高頻、電容抗拒低頻——唯有在兩者阻抗恰好互相抵消的共振頻率 f₀ 上，電路才會為特定訊號敞開大門。"
 authors:
   - name: "MIRARI 電磁學與訊號組"
@@ -55,9 +55,9 @@ $$
 
 其中品質因子 $Q$ 越高，半功率（$-3\ \mathrm{dB}$，電流降至 $I_{\max}/\sqrt{2}$）頻寬 $\Delta f$ 越窄，電路挑選單一頻率的能力（選擇性）越銳利。
 
-## 2. 5.033 kHz 共振電路的定量對照
+## 2. 5.033 kHz 教學例共振電路的定量對照
 
-取 $L = 1.00\ \mathrm{mH}$、$C = 1.00\ \mathrm{\mu F}$、交流電源有效值 $V_{\mathrm{rms}} = 10.0\ \mathrm{V}$，共振頻率固定為 $f_0 = 5,032.9\ \mathrm{Hz}$：
+以下採用方便計算的教學例參數 $L = 1.00\ \mathrm{mH}$、$C = 1.00\ \mathrm{\mu F}$、交流電源有效值 $V_{\mathrm{rms}} = 10.0\ \mathrm{V}$（共振頻率 $f_0 = 5,032.9\ \mathrm{Hz}$ 為教學示範頻率，並非實際 AM/FM 廣播調諧頻段；真實收音機除被動調諧共振外，亦須搭配後續放大與解調級）：
 
 - **$R = 10.0\ \Omega$（基準）**：$Q = 3.162$，$-3\ \mathrm{dB}$ 頻寬 $\Delta f = 1,591.5\ \mathrm{Hz}$，共振電流 $I_{\max} = 1.000\ \mathrm{A}$。
 - **$R = 5.0\ \Omega$（低阻高選擇性）**：$Q = 6.325$，頻寬縮半至 $\Delta f = 795.8\ \mathrm{Hz}$，共振電流增倍至 $I_{\max} = 2.000\ \mathrm{A}$。
