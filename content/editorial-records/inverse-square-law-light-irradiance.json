@@ -1,0 +1,96 @@
+{
+  "articleId": "art-inverse-square-irradiance",
+  "slug": "inverse-square-law-light-irradiance",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-25T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-carroll-2017",
+        "citation": "Carroll, B. W., & Ostlie, D. A. (2017). An Introduction to Modern Astrophysics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108380980",
+        "peerReviewStatus": "標準現代天文物理學教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Bradley W. Carroll & Dale A. Ostlie",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108380980，確認輻射通量平方反比定律 F = L/(4πr²) 與太陽常數定義。"
+        },
+        "verifiedClaims": [
+          "在無吸收介質的遠場點光源近似下，輻射通量與球面面積 4πr² 成反比，即 S(r) = S₀ / r²（r 以 AU 計）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "能量守恆結合三維球面積 4πr² 導出平方反比定律"
+          ],
+          "empiricalFindings": [
+            "地球軌道平均太陽常數約 1,361 W/m²，木星軌道（5.204 AU）僅約 50.3 W/m²"
+          ],
+          "hypothesesAndModels": [
+            "理想各向同性點光源與真空無衰減模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-born-1999",
+        "citation": "Born, M., & Wolf, E. (1999). Principles of Optics (7th ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139644181",
+        "peerReviewStatus": "光學經典權威專書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Max Born & Emil Wolf",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139644181，確認輻射度學、遠場點光源近似與準直光束繞射邊界。"
+        },
+        "verifiedClaims": [
+          "平方反比定律僅嚴格適用於遠場點光源與無吸收散射介質；近場大型面光源或準直雷射光束在瑞利範圍內不遵循 1/r² 衰減"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "遠場點光源與近場延伸光源／準直光束的區別"
+          ],
+          "empiricalFindings": [
+            "深空探測器於遠日軌道常採放射性同位素熱電機（RTG），而 NASA 朱諾號則以大型太陽能陣列在木星軌道運作"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 S₀ = 1,361.0 W/m² 繪製 0.500–5.500 AU 之理想輻照度曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "I(r) = \\frac{P}{4\\pi r^2}, \\quad S(r) = \\frac{S_0}{(r / 1\\,\\mathrm{AU})^2}",
+        "unitConsistency": "W / m² = W·m⁻²，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "S(r) = 1361.0 / r² (W/m²)",
+      "numericalMethod": "解析精算：金星 0.723 AU → 2,603.6 W/m²（1.913×）、地球 1.000 AU → 1,361.0 W/m²、火星 1.524 AU → 586.0 W/m²（0.431×）、木星 5.204 AU → 50.3 W/m²（0.037×）",
+      "modelAssumptionsAndLimits": "假設各向同性點光源、真空無吸收且接收面垂直於光線，不適用於近場大型面光源或準直雷射光束"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "距離加倍光強剩四分之一 -> 球面積 4πr² 與能量守恆 -> 太陽系行星輻照度對照 -> 互動模擬器 -> 面光源與雷射邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "輻照度（Irradiance）",
+        "intuitiveExplanation": "單位時間內垂直照射在單位面積上的光能功率，國際單位為瓦特每平方公尺（W/m²）"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "距離光源變遠一倍，亮度為什麼不是剩一半而是只剩四分之一？",
+    "interactiveRole": "InverseSquareLightSimulator 繪製 0.500–5.500 AU 太陽能通量曲線並對照四顆行星"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分點光源遠場平方反比律與近場大型面光源、準直雷射光束及介質吸收之適用邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入行星大氣吸收、軌道離心率季節變化與太陽能電池低溫效率修正"
+  ]
+}

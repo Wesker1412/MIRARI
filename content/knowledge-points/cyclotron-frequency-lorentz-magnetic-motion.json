@@ -1,0 +1,33 @@
+{
+  "articleId": "art-cyclotron-lorentz-motion",
+  "slug": "cyclotron-frequency-lorentz-magnetic-motion",
+  "title": "質子在均勻磁場中被越加速越快，繞一圈的時間為何幾乎不變？回旋頻率與洛倫茲力",
+  "knowledgePoints": [
+    {
+      "id": "kp-cyclotron-1",
+      "label": "非相對論迴旋頻率的等時性",
+      "suggestedQuestion": "為什麼帶電粒子在均勻磁場中速率加倍時，繞行一圈的週期卻維持不變？",
+      "keywords": [
+        "迴旋頻率",
+        "洛倫茲力",
+        "拉莫爾半徑",
+        "等時性"
+      ],
+      "plainExplanation": "在非相對論均勻磁場中，軌道半徑 r = mv/(|q|B) 與速率成正比，粒子跑得越快、圓周長 2πr 也按相同比例變長，因此繞一圈的時間 T_c = 2πm/(|q|B) 與速率無關。",
+      "anchorSentenceId": "sent-d28f59c1"
+    },
+    {
+      "id": "kp-cyclotron-2",
+      "label": "相對論高速極限與同步加速器邊界",
+      "suggestedQuestion": "當質子被加速到接近光速時，固定頻率的傳統迴旋加速器為何會失步？",
+      "keywords": [
+        "相對論效應",
+        "勞倫茲因子",
+        "同步加速器",
+        "高能物理"
+      ],
+      "plainExplanation": "當速率不再遠小於光速時，勞倫茲因子 γ 顯著大於 1，真實迴旋頻率下降為 f = f_c/γ，固定頻率電場便會與粒子失步，須改採動態調頻或同步加速器設計。",
+      "anchorSentenceId": "sent-41292d3e"
+    }
+  ]
+}

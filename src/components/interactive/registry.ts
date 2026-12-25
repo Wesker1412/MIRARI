@@ -162,6 +162,9 @@ import { StellarParallaxSimulator } from '../article/StellarParallaxSimulator';
 import { RayleighScatteringSimulator } from '../article/RayleighScatteringSimulator';
 import { ThermalConductionSimulator } from '../article/ThermalConductionSimulator';
 import { RlcResonanceSimulator } from '../article/RlcResonanceSimulator';
+import { CyclotronMotionSimulator } from '../article/CyclotronMotionSimulator';
+import { AngularMomentumSimulator } from '../article/AngularMomentumSimulator';
+import { InverseSquareLightSimulator } from '../article/InverseSquareLightSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1887,6 +1890,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['RLC共振', '品質因子Q', '頻寬選擇性', '交流阻抗'],
     component: RlcResonanceSimulator,
+  },
+  CyclotronMotionSimulator: {
+    id: 'CyclotronMotionSimulator',
+    nameZh: '迴旋頻率與拉莫爾半徑互動模擬器',
+    descriptionZh: '於非相對論均勻磁場模型下調整磁場 B 與速率 v，觀察質子在 B=1.00 T（f_c=15.245 MHz）時速率加倍僅放大半徑而不改變週期。',
+    parameters: [],
+    keyConcepts: ['洛倫茲力', '迴旋頻率', '拉莫爾半徑', '等時性'],
+    component: CyclotronMotionSimulator,
+  },
+  AngularMomentumSimulator: {
+    id: 'AngularMomentumSimulator',
+    nameZh: '角動量守恆與轉動動能模擬器',
+    descriptionZh: '在無外力矩理想模型下固定 I₁=4.00 kg·m²、n₁=1.00 圈/秒，比較收臂至 I₂=2.00 與 1.00 kg·m² 時轉速與內力作功 ΔK 的變化。',
+    parameters: [],
+    keyConcepts: ['角動量守恆', '轉動慣量', '轉動動能', '內力作功'],
+    component: AngularMomentumSimulator,
+  },
+  InverseSquareLightSimulator: {
+    id: 'InverseSquareLightSimulator',
+    nameZh: '光強平方反比與太陽能通量模擬器',
+    descriptionZh: '以地球軌道太陽常數 S₀=1,361.0 W/m² 為基準繪製 1/r² 輻照度曲線，對照金星（0.723 AU）、地球（1.000 AU）、火星（1.524 AU）與木星（5.204 AU）。',
+    parameters: [],
+    keyConcepts: ['平方反比定律', '輻照度', '太陽常數', '點光源模型'],
+    component: InverseSquareLightSimulator,
   },
 };
 

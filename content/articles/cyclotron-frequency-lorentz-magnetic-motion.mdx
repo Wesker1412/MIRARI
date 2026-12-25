@@ -1,0 +1,67 @@
+---
+id: "art-cyclotron-lorentz-motion"
+slug: "cyclotron-frequency-lorentz-magnetic-motion"
+version: 1
+publishedDate: "2026-12-25"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "magnetic_orbital_isochronism"
+format: "depth"
+formatBadgeText: "電磁學與粒子物理"
+title: "質子在均勻磁場中被越加速越快，繞一圈的時間為何幾乎不變？回旋頻率與洛倫茲力"
+subtitle: "從洛倫茲力充當向心力推導 f_c = |q|B/(2πm)，看懂回旋加速器的運作原理與相對論極限"
+summary: "在非相對論極限（v ≪ c）下，帶電粒子垂直射入均勻磁場 B 時，洛倫茲力提供向心力，使軌道半徑 r = mv/(|q|B) 與速率成正比，迴旋頻率 f_c = |q|B/(2πm) 則與速率無關。對質子而言，B = 1.00 T 時 f_c = 15.245 MHz（週期 65.59 ns），速率 1.00 × 10⁷ m/s 下半徑 10.44 cm；B = 2.00 T 時 f_c = 30.490 MHz、半徑縮半至 5.22 cm。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "回旋頻率"
+  - "洛倫茲力"
+  - "回旋加速器"
+  - "均勻磁場"
+  - "相對論修正"
+difficultyLevel: "intermediate"
+interactiveComponent: "CyclotronMotionSimulator"
+interactiveType: "cyclotron_lorentz_motion"
+estimatedReadTimeMinutes: 9
+leadParagraph: "在傳統回旋加速器裡，質子每跨過中央縫隙一次就被電場加速一次，飛得越來越快、繞出的圓弧也越來越大；但令人驚訝的是，只要速度還遠低於光速，質子繞完一整圈花的時間竟然幾乎維持不變。"
+quoteLead: "速度加倍，軌道圓周也跟著加倍——兩者恰好抵消，使非相對論帶電粒子在均勻磁場中的迴旋頻率只取決於荷質比與磁場強度。"
+authors:
+  - name: "MIRARI 電磁學與粒子物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 洛倫茲力與速率無關的迴旋頻率
+
+當電量為 $q$、質量為 $m$ 的帶電粒子以速率 $v$（非相對論極限 $v \ll c$）垂直射入均勻磁場 $B$ 時，磁洛倫茲力大小為 $|q|vB$ 且恆垂直於速度方向，因此只改變運動方向而不改變速率，扮演等速圓周運動的向心力 $|q|vB = mv^2/r$。解出軌道半徑 $r$ 與迴旋頻率 $f_c = v/(2\pi r)$：
+
+$$
+r = \frac{m v}{|q| B}, \qquad f_c = \frac{|q| B}{2\pi m}
+$$
+
+由於 $r \propto v$，粒子越快時走過的一圈圓周長 $2\pi r$ 也按相同比例變長，因此繞一圈所需時間 $T_c = 1/f_c$ 完全不依賴速率 $v$。這讓固定頻率的射頻交流電場得以在中央縫隙一次次精準同步加速質子。
+
+## 2. 質子在 1.00 T 與 2.00 T 磁場中的定量對照
+
+代入質子基本常數（$q = 1.602176634 \times 10^{-19}\ \mathrm{C}$，$m_p = 1.67262192369 \times 10^{-27}\ \mathrm{kg}$）與非相對論教學速率 $v = 1.00 \times 10^7\ \mathrm{m/s}$（約 $0.033c$）：
+
+- **$B = 1.00\ \mathrm{T}$**：迴旋頻率 $f_c = 15.245\ \mathrm{MHz}$（週期 $65.59\ \mathrm{ns}$），軌道半徑 $r = 10.44\ \mathrm{cm}$。
+- **$B = 2.00\ \mathrm{T}$**：迴旋頻率加倍至 $f_c = 30.490\ \mathrm{MHz}$（週期 $32.80\ \mathrm{ns}$），相同速率下軌道半徑縮半為 $r = 5.22\ \mathrm{cm}$。
+
+## 3. 互動實驗：調整磁場強度與質子速率
+
+在下方模擬器中，你可以滑動磁場強度 $B$ 與質子速率 $v$：當固定磁場強度 $B$ 與粒子種類時，軌道半徑 $r$ 隨速率線性放大，但非相對論迴旋頻率 $f_c$ 維持固定；若改變 $B$ 或切換粒子種類，則 $f_c$ 會隨之改變。
+
+<InteractiveExperiment id="CyclotronMotionSimulator" />
+
+## 4. 模型邊界：相對論失步與同步加速器
+
+當質子動能被加速至數十 MeV 以上、速率不再遠小於光速時，狹義相對論的勞倫茲因子 $\gamma = (1 - v^2/c^2)^{-1/2}$ 顯著大於 $1$，真實迴旋頻率會下降為 $f = f_c / \gamma$。固定頻率的傳統回旋加速器此時便會與粒子失步，因此高能物理實驗須改採隨能量動態調頻的同步回旋加速器，或改用隨動量同步增強磁場的同步加速器（synchrotron）。

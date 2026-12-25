@@ -1,0 +1,33 @@
+{
+  "articleId": "art-angular-momentum-skater",
+  "slug": "angular-momentum-conservation-moment-of-inertia",
+  "title": "花式滑冰選手收臂時轉速為何瞬間飆升，多出的動能又從哪來？角動量守恆",
+  "knowledgePoints": [
+    {
+      "id": "kp-angular-1",
+      "label": "無外力矩條件下的角動量守恆",
+      "suggestedQuestion": "滑冰選手收回手臂時，為什麼沒有外力推動卻能越轉越快？",
+      "keywords": [
+        "角動量守恆",
+        "轉動慣量",
+        "角速度",
+        "轉動運動"
+      ],
+      "plainExplanation": "忽略冰刀摩擦與空氣阻力時系統淨外力矩為零，總角動量 L = Iω 守恆；收臂使質量靠近轉軸、轉動慣量 I 縮小，角速度 ω 便按 I₁/I₂ 比例反比放大。",
+      "anchorSentenceId": "sent-7e6602c6"
+    },
+    {
+      "id": "kp-angular-2",
+      "label": "轉動動能增加與肌肉內力作功",
+      "suggestedQuestion": "收臂後轉動動能變大，這多出來的能量從哪裡來？",
+      "keywords": [
+        "轉動動能",
+        "內力作功",
+        "能量守恆",
+        "離心慣性"
+      ],
+      "plainExplanation": "在角動量守恆下，轉動動能 K = L²/(2I) 隨 I 縮小而增加；能量來自選手肌肉克服離心慣性趨勢將雙臂向內拉近轉軸所作的正功。",
+      "anchorSentenceId": "sent-e78b8a63"
+    }
+  ]
+}
