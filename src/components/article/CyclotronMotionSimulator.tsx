@@ -32,9 +32,9 @@ export const CyclotronMotionSimulator: React.FC = () => {
     return { v, fcMHz, periodNs, radiusCm };
   }, [particle, bField, speedUnit]);
 
-  // SVG trajectory & radius-vs-speed plot
-  const maxRCm = 65; // fixed visual reference scale for orbit circle (cm)
-  const orbitRpx = Math.min(72, Math.max(12, (metrics.radiusCm / maxRCm) * 72));
+  // SVG trajectory: consistent linear scale covering full slider range (min ~1.74 cm to max ~125.22 cm) without clamping
+  const maxRCm = 130; // cm, covers deuteron at B=0.50 T, v=3.0e7 m/s (~125.22 cm)
+  const orbitRpx = (metrics.radiusCm / maxRCm) * 72;
 
   // Plot: f_c (MHz) vs v (10^7 m/s) — flat horizontal line!
   const w = 320;
@@ -210,7 +210,7 @@ export const CyclotronMotionSimulator: React.FC = () => {
         {/* Orbit schematic */}
         <div className="rounded-xl border border-stone-200 bg-stone-50/40 p-3 flex flex-col items-center">
           <div className="text-xs font-medium text-stone-600 mb-1">
-            圓周軌道示意（磁場方向垂直射入紙面 ⊗）
+            圓周軌道示意（統一線性比例尺：虛線外圈 = 130 cm，磁場 ⊗）
           </div>
           <svg viewBox="0 0 180 165" className="w-full max-w-[200px] h-auto">
             {/* Background B-field crosses */}
@@ -228,6 +228,16 @@ export const CyclotronMotionSimulator: React.FC = () => {
                 </text>
               ))
             )}
+            {/* Full-scale reference circle (r = 130 cm) */}
+            <circle
+              cx={90}
+              cy={82}
+              r={72}
+              fill="none"
+              stroke="#d6d3d1"
+              strokeWidth={1}
+              strokeDasharray="4 3"
+            />
             <circle
               cx={90}
               cy={82}
@@ -245,14 +255,14 @@ export const CyclotronMotionSimulator: React.FC = () => {
               strokeWidth={1.2}
               strokeDasharray="3 2"
             />
-            <circle cx={90 + orbitRpx} cy={82} r={4.5} fill="#0f172a" />
+            <circle cx={90 + orbitRpx} cy={82} r={4} fill="#0f172a" />
             <text
-              x={90 + orbitRpx / 2}
-              y={75}
+              x={90}
+              y={160}
               textAnchor="middle"
               className="fill-stone-700 text-[9px] font-mono"
             >
-              r={metrics.radiusCm.toFixed(1)}cm
+              r = {metrics.radiusCm.toFixed(2)} cm（外圈 130 cm）
             </text>
           </svg>
         </div>
@@ -346,7 +356,7 @@ export const CyclotronMotionSimulator: React.FC = () => {
       </div>
 
       <p className="text-[11px] text-stone-500 mt-3 leading-relaxed">
-        模型邊界：非相對論極限（v ≪ c，忽略相對論質量因子 γ）、均勻靜磁場且忽略輻射阻尼。在高速接近光速時，迴旋頻率會因 γ 增大而下降，須改採同步迴旋加速器或同步加速器設計。
+        模型邊界：非相對論極限（v ≪ c，忽略相對論動量因子 γ）、均勻靜磁場且忽略輻射阻尼。在高速接近光速時，迴旋頻率會因 γ 增大而下降，須改採同步迴旋加速器或同步加速器設計。
       </p>
     </div>
   );

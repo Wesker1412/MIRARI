@@ -691,7 +691,7 @@
           "離心慣性"
         ],
         "plainExplanation": "在角動量守恆下，轉動動能 K = L²/(2I) 隨 I 縮小而增加；能量來自選手肌肉克服離心慣性趨勢將雙臂向內拉近轉軸所作的正功。",
-        "anchorSentenceId": "sent-086e4109"
+        "anchorSentenceId": "sent-e78b8a63"
       }
     ]
   },
@@ -2673,7 +2673,7 @@
   {
     "articleId": "art-cyclotron-lorentz-motion",
     "slug": "cyclotron-frequency-lorentz-magnetic-motion",
-    "title": "帶電粒子在磁場裡跑得越快，繞一圈的時間為何竟然不變？迴旋頻率與洛倫茲力",
+    "title": "質子在均勻磁場中被越加速越快，繞一圈的時間為何幾乎不變？回旋頻率與洛倫茲力",
     "knowledgePoints": [
       {
         "id": "kp-cyclotron-1",
@@ -4487,7 +4487,7 @@
   {
     "articleId": "art-inverse-square-irradiance",
     "slug": "inverse-square-law-light-irradiance",
-    "title": "距離光源變遠一倍，亮度為何不是剩一半而是只剩四分之一？平方反比定律",
+    "title": "火星離太陽約為地球的 1.52 倍，大氣外垂直日照為何掉到不到一半？光的平方反比律",
     "knowledgePoints": [
       {
         "id": "kp-irradiance-1",

@@ -133,7 +133,7 @@ export const InverseSquareLightSimulator: React.FC = () => {
           </div>
         </div>
         <div className="rounded-xl border border-stone-200 bg-stone-50/60 p-3 text-center">
-          <div className="text-[11px] text-stone-500">同功率所需面積</div>
+          <div className="text-[11px] text-stone-500">同效率垂直入射面積</div>
           <div className="text-base sm:text-lg font-bold font-mono text-sky-700 mt-0.5">
             {metrics.areaFactor.toFixed(2)}×
           </div>

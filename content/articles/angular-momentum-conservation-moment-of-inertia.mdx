@@ -9,7 +9,7 @@ narrativeStyle: "rotational_work_energy_contrast"
 format: "depth"
 formatBadgeText: "古典力學"
 title: "花式滑冰選手收臂時轉速為何瞬間飆升，多出的動能又從哪來？角動量守恆"
-subtitle: "從孤立系統角動量守恆 I₁ω₁ = I₂ω₂ 與轉動動能 K = L²/(2I) 看懂肌肉向內做功的物理"
+subtitle: "從固定軸淨外力矩為零的角動量守恆 I₁ω₁ = I₂ω₂ 與轉動動能 K = L²/(2I) 看懂肌肉向內做功的物理"
 summary: "在忽略冰面摩擦與空氣阻力（淨外力矩為零）的理想轉動模型下，角動量 L = Iω 守恆，故轉動慣量縮小為 I₂ 時角速度放大為 ω₂ = (I₁/I₂)ω₁，而轉動動能 K = L²/(2I) 同步放大為 (I₁/I₂) 倍。以 I₁ = 4.00 kg·m²、初始轉速 1.00 rev/s（K₁ = 78.96 J）為例，收臂至 1.00 kg·m² 時轉速升至 4.00 rev/s，動能增至 315.83 J，多出的 236.87 J 來自手臂向內收縮所做的內功。"
 topicIds:
   - "topic-classical-mechanics"
@@ -24,7 +24,7 @@ interactiveComponent: "AngularMomentumSimulator"
 interactiveType: "angular_momentum_skater"
 estimatedReadTimeMinutes: 9
 leadParagraph: "花式滑冰選手在冰面旋轉時，原本張開雙臂轉得悠閒從容，一旦把雙臂緊貼胸口收回，整個人立刻像陀螺般高速狂轉。這不只是角動量守恆讓轉速加倍——仔細一算，你會發現選手的轉動動能竟然也跟著暴增了好幾倍！"
-quoteLead: "孤立轉動系統中角動量 L 維持不變，但轉動動能 K = L²/(2I) 反而隨轉動慣量縮小而暴增——多出來的能量全由向內拉回手臂的內功買單。"
+quoteLead: "在固定軸且淨外力矩為零的理想模型中，角動量 L 維持不變，但轉動動能 K = L²/(2I) 反而隨轉動慣量縮小而暴增——多出來的動能來自向內拉回手臂的內力作功。"
 authors:
   - name: "MIRARI 古典力學組"
     role: "科學撰稿"
@@ -37,6 +37,9 @@ references:
     citation: "Carroll, B. W., & Ostlie, D. A. (2017). An Introduction to Modern Astrophysics (2nd ed.). Cambridge University Press."
     doi: "10.1017/9781108380980"
     url: "https://doi.org/10.1017/9781108380980"
+  - id: "ref-nasa-fermi-pulsars"
+    citation: "NASA Fermi Gamma-ray Space Telescope. \"Pulsars.\" Goddard Space Flight Center."
+    url: "https://fermi.gsfc.nasa.gov/science/eteu/pulsars/"
 ---
 
 ## 1. 角動量守恆與轉動動能的增加
@@ -53,7 +56,7 @@ $$
 \frac{K_2}{K_1} = \frac{I_1}{I_2}, \qquad \Delta K = K_2 - K_1 = W_{\mathrm{internal}}
 $$
 
-能量並未憑空產生：旋轉時雙臂具有向外甩出的離心慣性趨勢，選手必須靠肌肉施力將雙臂往內拉近轉軸，這段向內施力與位移同向所做的正功，便精確轉化為額外增加的轉動動能。
+能量並未憑空產生：旋轉時雙臂具有向外甩出的離心慣性趨勢，選手必須靠肌肉消耗化學能施力將雙臂往內拉近轉軸；在端點無額外徑向動能且忽略耗散的理想條件下，這段向內施力與位移同向所做的機械內功 $W_{\mathrm{internal}}$ 便等於增加的轉動動能 $\Delta K$。
 
 ## 2. 教學轉動模型的定量對照
 
@@ -62,7 +65,7 @@ $$
 - **半收臂（$I_2 = 2.00\ \mathrm{kg\cdot m^2}$）**：轉速加倍至 $2.00\ \mathrm{rev/s}$，動能增倍至 $157.91\ \mathrm{J}$（內功 $+78.96\ \mathrm{J}$）。
 - **緊收臂（$I_2 = 1.00\ \mathrm{kg\cdot m^2}$）**：轉速飆升至 $4.00\ \mathrm{rev/s}$，動能增為四倍達 $315.83\ \mathrm{J}$（內功 $+236.87\ \mathrm{J}$）。
 
-同樣的角動量守恆原理也在天體物理中上演：大質量恆星核心重力坍縮成半徑僅約十公里的中子星時，轉動慣量劇降十餘個數量級，便能造就每秒旋轉數百圈的毫秒脈衝星（見 Carroll & Ostlie 2017）。
+同樣的角動量守恆原理也出現在天體物理中：大質量恆星核心重力坍縮為致密中子星時，半徑與轉動慣量大幅縮小會使自轉明顯加快（見 Carroll & Ostlie 2017）；至於每秒旋轉數百圈的典型毫秒脈衝星，則常是在雙星系統中透過伴星物質吸積轉移角動量而進一步再加速形成（見 NASA Fermi 脈衝星介紹）。
 
 ## 3. 互動實驗：調整轉動慣量觀察轉速與動能
 
@@ -72,4 +75,4 @@ $$
 
 ## 4. 模型邊界：冰面摩擦矩與非剛體耗散
 
-上述計算假設完全無外力矩的孤立系統。真實冰面上的旋轉會持續受到冰刀切冰摩擦矩與空氣阻力矩影響，使角動量隨時間緩慢衰減；人體肌肉收縮本身亦伴隨熱能消耗，實際代謝耗能高於力學淨內功 $\Delta K$。
+上述計算假設固定轉軸且淨外力矩為零的理想模型。真實冰面上的旋轉會持續受到冰刀切冰摩擦矩與空氣阻力矩影響，使角動量隨時間緩慢衰減；人體肌肉收縮本身亦伴隨熱能消耗，並非所有代謝能都能轉為轉動動能，實際代謝耗能高於力學淨內功 $\Delta K$。
