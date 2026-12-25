@@ -1,0 +1,33 @@
+{
+  "articleId": "art-inverse-square-irradiance",
+  "slug": "inverse-square-law-light-irradiance",
+  "title": "距離光源變遠一倍，亮度為何不是剩一半而是只剩四分之一？平方反比定律",
+  "knowledgePoints": [
+    {
+      "id": "kp-irradiance-1",
+      "label": "球面積 4πr² 與光強平方反比律",
+      "suggestedQuestion": "為什麼距離點光源變遠一倍時，單位面積接收到的光能只剩四分之一？",
+      "keywords": [
+        "平方反比定律",
+        "輻照度",
+        "太陽常數",
+        "能量守恆"
+      ],
+      "plainExplanation": "各向同性點光源在真空中發出的總功率 L 均勻分布於半徑 r 的假想球面（面積 4πr²）上，因此單位面積輻照度 E(r) = L/(4πr²)，距離加倍時面積增為四倍、亮度剩四分之一。",
+      "anchorSentenceId": "sent-15a0e082"
+    },
+    {
+      "id": "kp-irradiance-2",
+      "label": "準直雷射與介質吸收的適用邊界",
+      "suggestedQuestion": "所有光線在任何情況下都嚴格遵守 1/r² 衰減嗎？",
+      "keywords": [
+        "瑞利長度",
+        "雷射光束",
+        "比爾－朗伯定律",
+        "模型邊界"
+      ],
+      "plainExplanation": "高度準直的雷射光束在瑞利長度內發散角極小，近場不遵守 1/r²；此外，光穿過大氣或星際塵埃時還會受到額外的吸收與散射衰減。",
+      "anchorSentenceId": "sent-fa39dba7"
+    }
+  ]
+}

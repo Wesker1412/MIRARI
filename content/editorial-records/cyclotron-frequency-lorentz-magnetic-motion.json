@@ -1,0 +1,96 @@
+{
+  "articleId": "art-cyclotron-lorentz-motion",
+  "slug": "cyclotron-frequency-lorentz-magnetic-motion",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-25T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "標準大學電磁學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press ISBN 9781107014022 / DOI: 10.1017/CBO9781139012973，確認均勻磁場中洛倫茲力與迴旋運動推導。"
+        },
+        "verifiedClaims": [
+          "非相對論均勻磁場中，帶電粒子圓周運動之角頻率 ω_c = |q|B/m 與速率無關，軌道半徑 r = mv/(|q|B) 與速率成正比"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "非相對論迴旋頻率 f_c = |q|B/(2πm) 與拉莫爾半徑 r = mv/(|q|B)"
+          ],
+          "empiricalFindings": [
+            "磁力恆垂直於速度方向，不改變粒子速率與動能"
+          ],
+          "hypothesesAndModels": [
+            "非相對論（v ≪ c）、均勻靜磁場且忽略同步輻射損耗的理想模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "標準大學電動力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108333511，確認洛倫茲力不做功與迴旋加速器邊界條件。"
+        },
+        "verifiedClaims": [
+          "洛倫茲磁力對自由帶電粒子不做功；在高速接近光速時，相對論效應使迴旋頻率下降，須改採同步設計"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "洛倫茲力公式 F = q(v × B) 與非相對論等時性"
+          ],
+          "empiricalFindings": [
+            "質子在 B=1.00 T 均勻磁場下之迴旋頻率約 15.245 MHz"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以質子與氘核於 0.50–3.00 T 呈現非相對論理想結果"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "r = \\frac{mv}{|q|B}, \\quad f_c = \\frac{|q|B}{2\\pi m}",
+        "unitConsistency": "(kg·m/s)/(C·T) = m；(C·T)/kg = s⁻¹ = Hz，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "r = mv/(|q|B), f_c = |q|B/(2πm), T = 1/f_c",
+      "numericalMethod": "解析精算：質子 B=1.00 T、v=1.0×10⁷ m/s 得 f_c=15.245 MHz、T=65.59 ns、r=10.44 cm；B=2.00 T 得 f_c=30.490 MHz、T=32.80 ns、r=5.22 cm",
+      "modelAssumptionsAndLimits": "非相對論（v ≪ c）、均勻靜磁場且忽略輻射阻尼與空間電荷效應"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "磁力不做功的直覺反差 -> 軌道半徑與速率成正比 -> 迴旋頻率等時性 -> 互動模擬器 -> 相對論邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "迴旋頻率（Cyclotron Frequency）",
+        "intuitiveExplanation": "帶電粒子在均勻磁場中每秒繞圓周運行的圈數，在非相對論近似下僅取決於荷質比與磁場強度"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "帶電粒子在均勻磁場中跑得越快，為什麼繞一圈的時間卻幾乎不變？",
+    "interactiveRole": "CyclotronMotionSimulator 同步呈現圓周軌道半徑 r 與 f_c–v 水平線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確限定等時性於非相對論（v ≪ c）與均勻靜磁場條件，並說明高速時須計入相對論因子 γ"
+  ],
+  "unconfirmedLimits": [
+    "未納入相對論修正、非均勻邊緣場與同步輻射能量損失"
+  ]
+}

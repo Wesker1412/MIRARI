@@ -4701,6 +4701,140 @@
       "contextNote": "五、從絕緣體到光學與聲學：一切波的共同宿命 · 第 3 段"
     }
   ],
+  "art-angular-momentum-skater": [
+    {
+      "sentenceId": "sent-7e6602c6",
+      "articleId": "art-angular-momentum-skater",
+      "sectionId": "sec-1-d52aee",
+      "sectionTitle": "1. 角動量守恆與轉動動能的增加",
+      "paragraphIndex": 0,
+      "exactQuote": "在忽略冰刀摩擦與空氣阻力的理想模型下，系統所受淨外力矩為零（$\\tau_{\\mathrm{ext}} = 0$），因此總角動量 $L = I\\omega$ 守恆。",
+      "charStart": 0,
+      "charEnd": 81,
+      "contentHash": "7e6602c698d3795ee8dcc5e68c204cfc8fca3e10419996cc4045c25f687575e4",
+      "contextNote": "1. 角動量守恆與轉動動能的增加 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-352d7fdb",
+      "articleId": "art-angular-momentum-skater",
+      "sectionId": "sec-1-d52aee",
+      "sectionTitle": "1. 角動量守恆與轉動動能的增加",
+      "paragraphIndex": 0,
+      "exactQuote": "當選手收回雙臂，質量更靠近轉軸使轉動慣量由 $I_1$ 縮小至 $I_2$ 時，角速度必然反比放大：",
+      "charStart": 82,
+      "charEnd": 132,
+      "contentHash": "352d7fdb32a21cb24f2443ccc75b9a9b124d6d11628e0ebec208112f24483225",
+      "contextNote": "1. 角動量守恆與轉動動能的增加 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-a16dd8ed",
+      "articleId": "art-angular-momentum-skater",
+      "sectionId": "sec-1-d52aee",
+      "sectionTitle": "1. 角動量守恆與轉動動能的增加",
+      "paragraphIndex": 2,
+      "exactQuote": "然而轉動動能 $K = \\frac{1}{2} I \\omega^2 = \\frac{L^2}{2I}$ 與轉動慣量成反比，因此動能比值同樣等於 $I_1 / I_2$：",
+      "charStart": 266,
+      "charEnd": 351,
+      "contentHash": "a16dd8edf91de70342382ba155a7c4a53b1773457e92d8dc2dc97d93281c3e1e",
+      "contextNote": "1. 角動量守恆與轉動動能的增加 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-086e4109",
+      "articleId": "art-angular-momentum-skater",
+      "sectionId": "sec-1-d52aee",
+      "sectionTitle": "1. 角動量守恆與轉動動能的增加",
+      "paragraphIndex": 4,
+      "exactQuote": "能量並未憑空產生：旋轉時雙臂具有向外甩出的離心慣性趨勢，選手必須靠肌肉施力將雙臂往內拉近轉軸，這段向內施力與位移同向所做的正功，便精確轉化為額外增加的轉動動能。",
+      "charStart": 439,
+      "charEnd": 519,
+      "contentHash": "086e4109dd4ae2778d95976e3b2440668a653964e850ffc59b3824f96f34b561",
+      "contextNote": "1. 角動量守恆與轉動動能的增加 · 第 5 段"
+    },
+    {
+      "sentenceId": "sent-5f2bd080",
+      "articleId": "art-angular-momentum-skater",
+      "sectionId": "sec-2-9d0c34",
+      "sectionTitle": "2. 教學轉動模型的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "取簡化轉動模型：張臂轉動慣量 $I_1 = 4.00\\ \\mathrm{kg\\cdot m^2}$，初始轉速 $n_1 = 1.00\\ \\mathrm{rev/s}$（$\\omega_1 = 6.283\\ \\mathrm{rad/s}$），對應角動量 $L = 25.133\\ \\mathrm{kg\\cdot m^2/s}$、初始動能 $K_1 = 78.96\\ \\mathrm{J}$：",
+      "charStart": 602,
+      "charEnd": 796,
+      "contentHash": "5f2bd080baff66a131feb4e3565c54073ddce47a7233051d86b9f4859ce17b4f",
+      "contextNote": "2. 教學轉動模型的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-27c821f2",
+      "articleId": "art-angular-momentum-skater",
+      "sectionId": "sec-2-9d0c34",
+      "sectionTitle": "2. 教學轉動模型的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **半收臂（$I_2 = 2.00\\ \\mathrm{kg\\cdot m^2}$）**：轉速加倍至 $2.00\\ \\mathrm{rev/s}$，動能增倍至 $157.91\\ \\mathrm{J}$（內功 $+78.96\\ \\mathrm{J}$）。",
+      "charStart": 993,
+      "charEnd": 1120,
+      "contentHash": "27c821f2a4c9a3cd263675a9f5553fe67e84ea1cc478e6cf5249dae4598a8c2a",
+      "contextNote": "2. 教學轉動模型的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-553435b8",
+      "articleId": "art-angular-momentum-skater",
+      "sectionId": "sec-2-9d0c34",
+      "sectionTitle": "2. 教學轉動模型的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **緊收臂（$I_2 = 1.00\\ \\mathrm{kg\\cdot m^2}$）**：轉速飆升至 $4.00\\ \\mathrm{rev/s}$，動能增為四倍達 $315.83\\ \\mathrm{J}$（內功 $+236.87\\ \\mathrm{J}$）。",
+      "charStart": 1121,
+      "charEnd": 1251,
+      "contentHash": "553435b8ae7130cb7477f4500a8eb58d17abf09a86bcc4933ccf3dfcd32cfba6",
+      "contextNote": "2. 教學轉動模型的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-0423eb9b",
+      "articleId": "art-angular-momentum-skater",
+      "sectionId": "sec-2-9d0c34",
+      "sectionTitle": "2. 教學轉動模型的定量對照",
+      "paragraphIndex": 2,
+      "exactQuote": "同樣的角動量守恆原理也在天體物理中上演：大質量恆星核心重力坍縮成半徑僅約十公里的中子星時，轉動慣量劇降十餘個數量級，便能造就每秒旋轉數百圈的毫秒脈衝星（見 Carroll & Ostlie 2017）。",
+      "charStart": 1512,
+      "charEnd": 1613,
+      "contentHash": "0423eb9beed313931119599fa9696a67e8c51989de27956c10c228a4dc7d569d",
+      "contextNote": "2. 教學轉動模型的定量對照 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-eec5ea32",
+      "articleId": "art-angular-momentum-skater",
+      "sectionId": "sec-3-3c2e30",
+      "sectionTitle": "3. 互動實驗：調整轉動慣量觀察轉速與動能",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以滑動收臂後的轉動慣量 $I_2$，即時觀察轉速 $n_2$ 與肌肉內功 $\\Delta K$ 的反比躍升。",
+      "charStart": 1717,
+      "charEnd": 1781,
+      "contentHash": "eec5ea328896ad7c26461331d1e5fb7bd54e077f1f907d79d52a18111b00783f",
+      "contextNote": "3. 互動實驗：調整轉動慣量觀察轉速與動能 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-ff92b5af",
+      "articleId": "art-angular-momentum-skater",
+      "sectionId": "sec-4-05cfb0",
+      "sectionTitle": "4. 模型邊界：冰面摩擦矩與非剛體耗散",
+      "paragraphIndex": 0,
+      "exactQuote": "上述計算假設完全無外力矩的孤立系統。",
+      "charStart": 1848,
+      "charEnd": 1866,
+      "contentHash": "ff92b5af098b2fbdbe48c6385b44ff6f38819fd7848203c413d873d475652db9",
+      "contextNote": "4. 模型邊界：冰面摩擦矩與非剛體耗散 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-75575a29",
+      "articleId": "art-angular-momentum-skater",
+      "sectionId": "sec-4-05cfb0",
+      "sectionTitle": "4. 模型邊界：冰面摩擦矩與非剛體耗散",
+      "paragraphIndex": 0,
+      "exactQuote": "真實冰面上的旋轉會持續受到冰刀切冰摩擦矩與空氣阻力矩影響，使角動量隨時間緩慢衰減；人體肌肉收縮本身亦伴隨熱能消耗，實際代謝耗能高於力學淨內功 $\\Delta K$。",
+      "charStart": 1867,
+      "charEnd": 1949,
+      "contentHash": "75575a293cee810c3a97faa02d219898103b5dae455f7b06c758879e5520959f",
+      "contextNote": "4. 模型邊界：冰面摩擦矩與非剛體耗散 · 第 1 段"
+    }
+  ],
   "art-archimedes-iceberg-buoyancy": [
     {
       "sentenceId": "sent-0ffa6004",
@@ -21359,6 +21493,128 @@
       "contextNote": "參考文獻與延伸閱讀 · 第 1 段"
     }
   ],
+  "art-cyclotron-lorentz-motion": [
+    {
+      "sentenceId": "sent-ed8c0dbe",
+      "articleId": "art-cyclotron-lorentz-motion",
+      "sectionId": "sec-1-814fc2",
+      "sectionTitle": "1. 洛倫茲力與速率無關的迴旋頻率",
+      "paragraphIndex": 0,
+      "exactQuote": "當電量為 $q$、質量為 $m$ 的帶電粒子以速率 $v$（非相對論極限 $v \\ll c$）垂直射入均勻磁場 $B$ 時，磁洛倫茲力大小為 $|q|vB$ 且恆垂直於速度方向，因此只改變運動方向而不改變速率，扮演等速圓周運動的向心力 $|q|vB = mv^2/r$。",
+      "charStart": 0,
+      "charEnd": 135,
+      "contentHash": "ed8c0dbe4baeee6e88458cfdbdf7dddf71667f61736c9c0051a9015eae878a46",
+      "contextNote": "1. 洛倫茲力與速率無關的迴旋頻率 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-5bfdeeca",
+      "articleId": "art-cyclotron-lorentz-motion",
+      "sectionId": "sec-1-814fc2",
+      "sectionTitle": "1. 洛倫茲力與速率無關的迴旋頻率",
+      "paragraphIndex": 0,
+      "exactQuote": "解出軌道半徑 $r$ 與迴旋頻率 $f_c = v/(2\\pi r)$：",
+      "charStart": 136,
+      "charEnd": 172,
+      "contentHash": "5bfdeeca31c74e9b007dabb4881d390fc0746f1b538bd5fd88d2ea1bbf84a5ed",
+      "contextNote": "1. 洛倫茲力與速率無關的迴旋頻率 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-d28f59c1",
+      "articleId": "art-cyclotron-lorentz-motion",
+      "sectionId": "sec-1-814fc2",
+      "sectionTitle": "1. 洛倫茲力與速率無關的迴旋頻率",
+      "paragraphIndex": 2,
+      "exactQuote": "由於 $r \\propto v$，粒子越快時走過的一圈圓周長 $2\\pi r$ 也按相同比例變長，因此繞一圈所需時間 $T_c = 1/f_c$ 完全不依賴速率 $v$。",
+      "charStart": 346,
+      "charEnd": 431,
+      "contentHash": "d28f59c19ad40ae579e1a66e690da145b151197bb6e2a05b078801f259b63d97",
+      "contextNote": "1. 洛倫茲力與速率無關的迴旋頻率 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-65b551b1",
+      "articleId": "art-cyclotron-lorentz-motion",
+      "sectionId": "sec-1-814fc2",
+      "sectionTitle": "1. 洛倫茲力與速率無關的迴旋頻率",
+      "paragraphIndex": 2,
+      "exactQuote": "這讓固定頻率的射頻交流電場得以在中央縫隙一次次精準同步加速質子。",
+      "charStart": 432,
+      "charEnd": 464,
+      "contentHash": "65b551b12773d671971190465fa3ce0c2a68233cb37769ed0a42209077ec922c",
+      "contextNote": "1. 洛倫茲力與速率無關的迴旋頻率 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-385a3886",
+      "articleId": "art-cyclotron-lorentz-motion",
+      "sectionId": "sec-2-9f6067",
+      "sectionTitle": "2. 質子在 1.00 T 與 2.00 T 磁場中的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "代入質子基本常數（$q = 1.602176634 \\times 10^{-19}\\ \\mathrm{C}$，$m_p = 1.67262192369 \\times 10^{-27}\\ \\mathrm{kg}$）與非相對論教學速率 $v = 1.00 \\times 10^7\\ \\mathrm{m/s}$（約 $0.033c$）：",
+      "charStart": 584,
+      "charEnd": 749,
+      "contentHash": "385a38866e5835139e365e67e91085e41165cc710d955aa54ae5ae626b77b5ef",
+      "contextNote": "2. 質子在 1.00 T 與 2.00 T 磁場中的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-1a781866",
+      "articleId": "art-cyclotron-lorentz-motion",
+      "sectionId": "sec-2-9f6067",
+      "sectionTitle": "2. 質子在 1.00 T 與 2.00 T 磁場中的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$B = 1.00\\ \\mathrm{T}$**：迴旋頻率 $f_c = 15.245\\ \\mathrm{MHz}$（週期 $65.59\\ \\mathrm{ns}$），軌道半徑 $r = 10.44\\ \\mathrm{cm}$。",
+      "charStart": 917,
+      "charEnd": 1035,
+      "contentHash": "1a7818667be30a68ae252ce2fc1da8f77efb6d531d6a14b51acf7542a5c07d49",
+      "contextNote": "2. 質子在 1.00 T 與 2.00 T 磁場中的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-9473ebd8",
+      "articleId": "art-cyclotron-lorentz-motion",
+      "sectionId": "sec-2-9f6067",
+      "sectionTitle": "2. 質子在 1.00 T 與 2.00 T 磁場中的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **$B = 2.00\\ \\mathrm{T}$**：迴旋頻率加倍至 $f_c = 30.490\\ \\mathrm{MHz}$（週期 $32.80\\ \\mathrm{ns}$），相同速率下軌道半徑縮半為 $r = 5.22\\ \\mathrm{cm}$。",
+      "charStart": 1036,
+      "charEnd": 1164,
+      "contentHash": "9473ebd8bf742b1441c116b678def00c8cf11f0ff1961474d109f412e36251f5",
+      "contextNote": "2. 質子在 1.00 T 與 2.00 T 磁場中的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-73d50062",
+      "articleId": "art-cyclotron-lorentz-motion",
+      "sectionId": "sec-3-ec247c",
+      "sectionTitle": "3. 互動實驗：調整磁場強度與質子速率",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以滑動磁場強度 $B$ 與質子速率 $v$，即時觀察軌道半徑 $r$ 隨速率線性放大，但非相對論迴旋頻率 $f_c$ 始終維持固定。",
+      "charStart": 1414,
+      "charEnd": 1490,
+      "contentHash": "73d50062d8fa143c483063858cf1b27aa9be86d69de2362590bc1f6a47cb55c4",
+      "contextNote": "3. 互動實驗：調整磁場強度與質子速率 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-41292d3e",
+      "articleId": "art-cyclotron-lorentz-motion",
+      "sectionId": "sec-4-915dc0",
+      "sectionTitle": "4. 模型邊界：相對論失步與同步加速器",
+      "paragraphIndex": 0,
+      "exactQuote": "當質子動能被加速至數十 MeV 以上、速率不再遠小於光速時，狹義相對論的勞倫茲因子 $\\gamma = (1 - v^2/c^2)^{-1/2}$ 顯著大於 $1$，真實迴旋頻率會下降為 $f = f_c / \\gamma$。",
+      "charStart": 1569,
+      "charEnd": 1682,
+      "contentHash": "41292d3e81ad5f072ae9566a26458c19fa5d4822a584d9132dbdd8b40569c595",
+      "contextNote": "4. 模型邊界：相對論失步與同步加速器 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-89977d52",
+      "articleId": "art-cyclotron-lorentz-motion",
+      "sectionId": "sec-4-915dc0",
+      "sectionTitle": "4. 模型邊界：相對論失步與同步加速器",
+      "paragraphIndex": 0,
+      "exactQuote": "固定頻率的傳統回旋加速器此時便會與粒子失步，因此高能物理實驗須改採隨能量動態調頻的同步回旋加速器，或改用隨動量同步增強磁場的同步加速器（synchrotron）。",
+      "charStart": 1683,
+      "charEnd": 1764,
+      "contentHash": "89977d52b9ca0ea05ba2cc33029e17efe8f4aa0628d11a91f034aeac5161edaf",
+      "contextNote": "4. 模型邊界：相對論失步與同步加速器 · 第 1 段"
+    }
+  ],
   "art-damped-harmonic-oscillator": [
     {
       "sentenceId": "sent-24d766a6",
@@ -33749,6 +34005,164 @@
       "charEnd": 13674,
       "contentHash": "09a97e7f504881f1348a74ca045b79be84099ba2abaa43c9f0888c23d98bb9cf",
       "contextNote": "六、科學邊界與模型限制：真實昆蟲翼的未竟細節 · 第 3 段"
+    }
+  ],
+  "art-inverse-square-irradiance": [
+    {
+      "sentenceId": "sent-ae07bd27",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-1-effe95",
+      "sectionTitle": "1. 球面幾何與平方反比定律",
+      "paragraphIndex": 0,
+      "exactQuote": "考慮一顆總輻射功率（光度）為 $L$ 的各向同性點光源置於真空無吸收空間中。",
+      "charStart": 0,
+      "charEnd": 38,
+      "contentHash": "ae07bd277e3d0c9b3a8110d880c6e5ed2d239f150224473078b036b15e880e4c",
+      "contextNote": "1. 球面幾何與平方反比定律 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-15a0e082",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-1-effe95",
+      "sectionTitle": "1. 球面幾何與平方反比定律",
+      "paragraphIndex": 0,
+      "exactQuote": "由於能量守恆，在距離光源半徑 $r$ 處所圍成的假想球面（總面積 $4\\pi r^2$）上，每秒通過的總輻射功率恆等於 $L$。",
+      "charStart": 39,
+      "charEnd": 103,
+      "contentHash": "15a0e0821f76d9be483cee3d95a87394b001ddd2f55c1fa6768be46adde3d2ac",
+      "contextNote": "1. 球面幾何與平方反比定律 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-56faa774",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-1-effe95",
+      "sectionTitle": "1. 球面幾何與平方反比定律",
+      "paragraphIndex": 0,
+      "exactQuote": "因此，垂直入射於單位面積的輻照度（irradiance，單位 $\\mathrm{W/m^2}$）遵循平方反比定律：",
+      "charStart": 104,
+      "charEnd": 161,
+      "contentHash": "56faa774abeb324f21eb3eb920732418cc05981b176fd73980696799a8aa5eac",
+      "contextNote": "1. 球面幾何與平方反比定律 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-a492b898",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-1-effe95",
+      "sectionTitle": "1. 球面幾何與平方反比定律",
+      "paragraphIndex": 2,
+      "exactQuote": "這意味著以任意已知參考距離 $r_0$ 的輻照度 $E_0$ 為基準，其他距離 $r$ 處的輻照度比值純粹由距離比平方倒數決定：$E(r)/E_0 = (r_0/r)^2$。",
+      "charStart": 323,
+      "charEnd": 410,
+      "contentHash": "a492b89808c1672347469e959e9074eadd5d19d70d25fd8e13b75399d76479a7",
+      "contextNote": "1. 球面幾何與平方反比定律 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-dc5a447b",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-2-ec8221",
+      "sectionTitle": "2. 太陽系四大行星軌道的日照強度對照",
+      "paragraphIndex": 0,
+      "exactQuote": "以地球平均軌道距離 $r_0 = 1.000\\ \\mathrm{AU}$ 處的太陽常數參考值 $S_0 = 1,361.0\\ \\mathrm{W/m^2}$ 代入各向同性點光源模型：",
+      "charStart": 500,
+      "charEnd": 591,
+      "contentHash": "dc5a447b922f41aef885fa37a84245dc6bced6ce0de514394fa8d59825ed21e9",
+      "contextNote": "2. 太陽系四大行星軌道的日照強度對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-bc76ff03",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-2-ec8221",
+      "sectionTitle": "2. 太陽系四大行星軌道的日照強度對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **金星（$r = 0.723\\ \\mathrm{AU}$）**：$E = 2,603.6\\ \\mathrm{W/m^2}$（地球的 $1.913\\times$）。",
+      "charStart": 685,
+      "charEnd": 769,
+      "contentHash": "bc76ff0324beb0d5009a6074173dc408b1a1bc467c21a2e08707c681930fa5a1",
+      "contextNote": "2. 太陽系四大行星軌道的日照強度對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-1e852f51",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-2-ec8221",
+      "sectionTitle": "2. 太陽系四大行星軌道的日照強度對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **地球（$r = 1.000\\ \\mathrm{AU}$）**：$E = 1,361.0\\ \\mathrm{W/m^2}$（$1.000\\times$）。",
+      "charStart": 770,
+      "charEnd": 850,
+      "contentHash": "1e852f512dff1b0951ad7da6893ef1a4b2c14b74ed790ef513332288a6d86f81",
+      "contextNote": "2. 太陽系四大行星軌道的日照強度對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-01a7f00a",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-2-ec8221",
+      "sectionTitle": "2. 太陽系四大行星軌道的日照強度對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **火星（$r = 1.524\\ \\mathrm{AU}$）**：$E = 586.0\\ \\mathrm{W/m^2}$（僅剩 $0.431\\times$，不到一半）。",
+      "charStart": 851,
+      "charEnd": 937,
+      "contentHash": "01a7f00a070172b280e616eaccff7cdb6439fcbee3ae799db5b90f14fde992fe",
+      "contextNote": "2. 太陽系四大行星軌道的日照強度對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-160750fa",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-2-ec8221",
+      "sectionTitle": "2. 太陽系四大行星軌道的日照強度對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **木星（$r = 5.204\\ \\mathrm{AU}$）**：$E = 50.3\\ \\mathrm{W/m^2}$（僅剩 $0.037\\times$，不到 $4\\%$）。",
+      "charStart": 938,
+      "charEnd": 1027,
+      "contentHash": "160750fa04ec91f17e3385678caa1acb2a7d85eaf7824d5e6c67a5443432fbc4",
+      "contextNote": "2. 太陽系四大行星軌道的日照強度對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-d7a14ce8",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-2-ec8221",
+      "sectionTitle": "2. 太陽系四大行星軌道的日照強度對照",
+      "paragraphIndex": 2,
+      "exactQuote": "這正是為何飛往土星、天王星與海王星的深空探測器（如航海家號與卡西尼號）難以單靠太陽能板供電，而常改採放射性同位素熱電機（RTG）。",
+      "charStart": 1372,
+      "charEnd": 1437,
+      "contentHash": "d7a14ce8d5f28baff2e9b04d2dd3fd4d08689a243675c697119709e7951226d0",
+      "contextNote": "2. 太陽系四大行星軌道的日照強度對照 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-4b38de1d",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-3-6ae4b3",
+      "sectionTitle": "3. 互動實驗：切換行星軌道與調整日距",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換金星、地球、火星與木星，或滑動日距 $r$（AU），即時觀察太陽輻照度 $E(r)$ 隨 $1/r^2$ 急遽衰減的曲線。",
+      "charStart": 1505,
+      "charEnd": 1579,
+      "contentHash": "4b38de1d689ac5bece21556c8a27c4d6c876ee9a4e255c821dc9d1515a57c302",
+      "contextNote": "3. 互動實驗：切換行星軌道與調整日距 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c5132006",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-4-699306",
+      "sectionTitle": "4. 模型邊界：準直雷射束與大氣衰減",
+      "paragraphIndex": 0,
+      "exactQuote": "平方反比定律僅適用於遠場各向同性（或固定立體角發散）的無吸收傳播。",
+      "charStart": 1656,
+      "charEnd": 1689,
+      "contentHash": "c513200695333dd8055dbc18819eb00d671386b4e1e6fa562a7d0a06c656e8a7",
+      "contextNote": "4. 模型邊界：準直雷射束與大氣衰減 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-fa39dba7",
+      "articleId": "art-inverse-square-irradiance",
+      "sectionId": "sec-4-699306",
+      "sectionTitle": "4. 模型邊界：準直雷射束與大氣衰減",
+      "paragraphIndex": 0,
+      "exactQuote": "高度準直的雷射光束在瑞利長度（Rayleigh range）內發散角極小，其中心強度在近距離並不遵循 $1/r^2$；此外，陽光穿過行星大氣或星光穿過星際塵埃時，還會受到額外的吸收與散射（比爾－朗伯指數衰減）。",
+      "charStart": 1690,
+      "charEnd": 1795,
+      "contentHash": "fa39dba7dc348a9ce5d3fee03d57846d026e99ab99e237848a4943ca23279e3f",
+      "contextNote": "4. 模型邊界：準直雷射束與大氣衰減 · 第 1 段"
     }
   ],
   "art-ising-2d-criticality": [

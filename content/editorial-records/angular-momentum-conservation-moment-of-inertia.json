@@ -1,0 +1,96 @@
+{
+  "articleId": "art-angular-momentum-skater",
+  "slug": "angular-momentum-conservation-moment-of-inertia",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-25T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "peerReviewStatus": "標準大學力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Daniel Kleppner & Robert Kolenkow",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139013963，確認角動量守恆與內力作功改變轉動動能之分析。"
+        },
+        "verifiedClaims": [
+          "當系統所受淨外力矩為零時，總角動量 L = Iω 守恆；收縮質量分布使 I 減小時，轉動動能 K = L²/(2I) 增加，其能量來自內力作功"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "無外力矩條件下 L = I₁ω₁ = I₂ω₂ 與 K = L²/(2I)"
+          ],
+          "empiricalFindings": [
+            "花式滑冰選手收攏雙臂時轉速明顯加快"
+          ],
+          "hypothesesAndModels": [
+            "忽略冰面摩擦與空氣阻力的無外力矩理想轉動模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-carroll-2017",
+        "citation": "Carroll, B. W., & Ostlie, D. A. (2017). An Introduction to Modern Astrophysics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108380980",
+        "peerReviewStatus": "標準現代天文物理學教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Bradley W. Carroll & Dale A. Ostlie",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108380980，確認恆星塌縮成脈衝星之角動量守恆尺度估算。"
+        },
+        "verifiedClaims": [
+          "大質量恆星核心塌縮至中子星尺度時，轉動慣量大幅縮小使自轉角速度急劇上升，實際週期亦受質量流失與磁煞車影響"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "角動量守恆在天體塌縮中的基本角色"
+          ],
+          "empiricalFindings": [
+            "觀測到毫秒至數秒自轉週期的脈衝星"
+          ],
+          "hypothesesAndModels": [
+            "理想化 I₁=4.00 kg·m² 收臂算例"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "L = I_1 \\omega_1 = I_2 \\omega_2, \\quad K = \\frac{L^2}{2I}",
+        "unitConsistency": "(kg·m²)·(rad/s) = kg·m²/s；(kg·m²/s)²/(kg·m²) = kg·m²/s² = J，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "n₂ = (I₁/I₂)n₁, K₂ = ½ I₂ (2πn₂)², ΔK = K₂ − K₁",
+      "numericalMethod": "解析精算：I₁=4.00、n₁=1.00 圈/秒得 K₁=78.96 J；I₂=2.00 得 2.00 圈/秒、157.91 J（+78.96 J）；I₂=1.00 得 4.00 圈/秒、315.83 J（+236.87 J）",
+      "modelAssumptionsAndLimits": "無外力矩、固定轉軸之理想模型，未計入冰刀摩擦與空氣阻力耗散"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "滑冰收臂加速現象 -> 轉動慣量與角動量守恆 -> 轉動動能增加與肌肉內力作功 -> 互動模擬器 -> 恆星塌縮與摩擦邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "轉動慣量（Moment of Inertia）",
+        "intuitiveExplanation": "衡量質量分布抵抗轉動狀態改變的程度，質量離轉軸越遠，轉動慣量以距離平方快速增大"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "滑冰選手收回手臂為什麼會越轉越快？多出來的轉動動能從哪裡來？",
+    "interactiveRole": "AngularMomentumSimulator 同步展示質量收縮與 K₂ = L²/(2I₂) 曲線及內力作功 ΔK"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "清楚區分角動量守恆與機械能不守恆，說明 ΔK 來自肌肉克服離心趨勢收臂所作的正功"
+  ],
+  "unconfirmedLimits": [
+    "未納入冰刀摩擦外力矩、空氣阻力與非剛體姿態擺動"
+  ]
+}

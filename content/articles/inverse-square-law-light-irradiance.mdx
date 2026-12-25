@@ -1,0 +1,72 @@
+---
+id: "art-inverse-square-irradiance"
+slug: "inverse-square-law-light-irradiance"
+version: 1
+publishedDate: "2026-12-25"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "spherical_flux_dilution"
+format: "depth"
+formatBadgeText: "光學與天文物理"
+title: "火星離太陽約為地球的 1.52 倍，太陽能板發電量為何掉到不到一半？光的平方反比律"
+subtitle: "從三維球面面積 4πr² 推導輻照度 E(r) = L/(4πr²)，看懂木星軌道為何只剩不到 4% 日照"
+summary: "在真空無吸收介質中，各向同性點光源的總輻射功率 L 均勻擴散至半徑 r 的球面 4πr²，使單位面積輻照度遵循平方反比律 E(r) = L/(4πr²)。以地球 1.000 AU 處太陽常數 1,361.0 W/m² 為基準，金星（0.723 AU）達 2,603.6 W/m²（1.913×），火星（1.524 AU）降至 586.0 W/m²（0.431×），木星（5.204 AU）僅剩 50.3 W/m²（0.037×）。"
+topicIds:
+  - "topic-optics-photonics"
+  - "topic-astrophysics-cosmology"
+tags:
+  - "平方反比定律"
+  - "輻照度"
+  - "太陽常數"
+  - "球面幾何"
+  - "深空探測"
+difficultyLevel: "intro"
+interactiveComponent: "InverseSquareLightSimulator"
+interactiveType: "inverse_square_light"
+estimatedReadTimeMinutes: 9
+leadParagraph: "火星繞太陽的平均距離只是地球的 1.52 倍，聽起來不算遙遠；然而火星探測車的太陽能板在相同面積下能接收到的陽光能量，卻連地球軌道的一半都不到。到了木星軌道，日照強度甚至暴跌到不到地球的 4%，背後全是三維球面幾何的平方反比定律。"
+quoteLead: "三維空間裡球面面積隨半徑平方 4πr² 膨脹——距離每拉遠一倍，同一束光就被攤平在四倍大的面積上。"
+authors:
+  - name: "MIRARI 光學與天文物理組"
+    role: "科學撰稿"
+references:
+  - id: "ref-carroll-2017"
+    citation: "Carroll, B. W., & Ostlie, D. A. (2017). An Introduction to Modern Astrophysics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/9781108380980"
+    url: "https://doi.org/10.1017/9781108380980"
+  - id: "ref-born-wolf-1999"
+    citation: "Born, M., & Wolf, E. (1999). Principles of Optics (7th ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139644181"
+    url: "https://doi.org/10.1017/CBO9781139644181"
+---
+
+## 1. 球面幾何與平方反比定律
+
+考慮一顆總輻射功率（光度）為 $L$ 的各向同性點光源置於真空無吸收空間中。由於能量守恆，在距離光源半徑 $r$ 處所圍成的假想球面（總面積 $4\pi r^2$）上，每秒通過的總輻射功率恆等於 $L$。因此，垂直入射於單位面積的輻照度（irradiance，單位 $\mathrm{W/m^2}$）遵循平方反比定律：
+
+$$
+E(r) = \frac{L}{4\pi r^2}
+$$
+
+這意味著以任意已知參考距離 $r_0$ 的輻照度 $E_0$ 為基準，其他距離 $r$ 處的輻照度比值純粹由距離比平方倒數決定：$E(r)/E_0 = (r_0/r)^2$。
+
+## 2. 太陽系四大行星軌道的日照強度對照
+
+以地球平均軌道距離 $r_0 = 1.000\ \mathrm{AU}$ 處的太陽常數參考值 $S_0 = 1,361.0\ \mathrm{W/m^2}$ 代入各向同性點光源模型：
+
+- **金星（$r = 0.723\ \mathrm{AU}$）**：$E = 2,603.6\ \mathrm{W/m^2}$（地球的 $1.913\times$）。
+- **地球（$r = 1.000\ \mathrm{AU}$）**：$E = 1,361.0\ \mathrm{W/m^2}$（$1.000\times$）。
+- **火星（$r = 1.524\ \mathrm{AU}$）**：$E = 586.0\ \mathrm{W/m^2}$（僅剩 $0.431\times$，不到一半）。
+- **木星（$r = 5.204\ \mathrm{AU}$）**：$E = 50.3\ \mathrm{W/m^2}$（僅剩 $0.037\times$，不到 $4\%$）。
+
+這正是為何飛往土星、天王星與海王星的深空探測器（如航海家號與卡西尼號）難以單靠太陽能板供電，而常改採放射性同位素熱電機（RTG）。
+
+## 3. 互動實驗：切換行星軌道與調整日距
+
+在下方模擬器中，你可以切換金星、地球、火星與木星，或滑動日距 $r$（AU），即時觀察太陽輻照度 $E(r)$ 隨 $1/r^2$ 急遽衰減的曲線。
+
+<InteractiveExperiment id="InverseSquareLightSimulator" />
+
+## 4. 模型邊界：準直雷射束與大氣衰減
+
+平方反比定律僅適用於遠場各向同性（或固定立體角發散）的無吸收傳播。高度準直的雷射光束在瑞利長度（Rayleigh range）內發散角極小，其中心強度在近距離並不遵循 $1/r^2$；此外，陽光穿過行星大氣或星光穿過星際塵埃時，還會受到額外的吸收與散射（比爾－朗伯指數衰減）。

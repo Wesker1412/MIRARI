@@ -663,6 +663,39 @@
     ]
   },
   {
+    "articleId": "art-angular-momentum-skater",
+    "slug": "angular-momentum-conservation-moment-of-inertia",
+    "title": "花式滑冰選手收臂時轉速為何瞬間飆升，多出的動能又從哪來？角動量守恆",
+    "knowledgePoints": [
+      {
+        "id": "kp-angular-1",
+        "label": "無外力矩條件下的角動量守恆",
+        "suggestedQuestion": "滑冰選手收回手臂時，為什麼沒有外力推動卻能越轉越快？",
+        "keywords": [
+          "角動量守恆",
+          "轉動慣量",
+          "角速度",
+          "轉動運動"
+        ],
+        "plainExplanation": "忽略冰刀摩擦與空氣阻力時系統淨外力矩為零，總角動量 L = Iω 守恆；收臂使質量靠近轉軸、轉動慣量 I 縮小，角速度 ω 便按 I₁/I₂ 比例反比放大。",
+        "anchorSentenceId": "sent-7e6602c6"
+      },
+      {
+        "id": "kp-angular-2",
+        "label": "轉動動能增加與肌肉內力作功",
+        "suggestedQuestion": "收臂後轉動動能變大，這多出來的能量從哪裡來？",
+        "keywords": [
+          "轉動動能",
+          "內力作功",
+          "能量守恆",
+          "離心慣性"
+        ],
+        "plainExplanation": "在角動量守恆下，轉動動能 K = L²/(2I) 隨 I 縮小而增加；能量來自選手肌肉克服離心慣性趨勢將雙臂向內拉近轉軸所作的正功。",
+        "anchorSentenceId": "sent-086e4109"
+      }
+    ]
+  },
+  {
     "articleId": "art-archimedes-iceberg-buoyancy",
     "slug": "archimedes-buoyancy-iceberg-draft",
     "title": "海面上的冰山為何約有九成體積藏在水下？阿基米德浮力原理與密度比",
@@ -2638,6 +2671,39 @@
     ]
   },
   {
+    "articleId": "art-cyclotron-lorentz-motion",
+    "slug": "cyclotron-frequency-lorentz-magnetic-motion",
+    "title": "帶電粒子在磁場裡跑得越快，繞一圈的時間為何竟然不變？迴旋頻率與洛倫茲力",
+    "knowledgePoints": [
+      {
+        "id": "kp-cyclotron-1",
+        "label": "非相對論迴旋頻率的等時性",
+        "suggestedQuestion": "為什麼帶電粒子在均勻磁場中速率加倍時，繞行一圈的週期卻維持不變？",
+        "keywords": [
+          "迴旋頻率",
+          "洛倫茲力",
+          "拉莫爾半徑",
+          "等時性"
+        ],
+        "plainExplanation": "在非相對論均勻磁場中，軌道半徑 r = mv/(|q|B) 與速率成正比，粒子跑得越快、圓周長 2πr 也按相同比例變長，因此繞一圈的時間 T_c = 2πm/(|q|B) 與速率無關。",
+        "anchorSentenceId": "sent-d28f59c1"
+      },
+      {
+        "id": "kp-cyclotron-2",
+        "label": "相對論高速極限與同步加速器邊界",
+        "suggestedQuestion": "當質子被加速到接近光速時，固定頻率的傳統迴旋加速器為何會失步？",
+        "keywords": [
+          "相對論效應",
+          "勞倫茲因子",
+          "同步加速器",
+          "高能物理"
+        ],
+        "plainExplanation": "當速率不再遠小於光速時，勞倫茲因子 γ 顯著大於 1，真實迴旋頻率下降為 f = f_c/γ，固定頻率電場便會與粒子失步，須改採動態調頻或同步加速器設計。",
+        "anchorSentenceId": "sent-41292d3e"
+      }
+    ]
+  },
+  {
     "articleId": "art-damped-harmonic-oscillator",
     "slug": "damped-harmonic-oscillator-quality-factor",
     "title": "為何汽車避震器不是阻尼越硬越好？欠阻尼、臨界阻尼與品質因子 Q",
@@ -4415,6 +4481,39 @@
         ],
         "plainExplanation": "在雷諾數低至 10 左右的極小昆蟲（如纓小蜂）身上，魏斯-福於 1973 年發現牠們會在半拍頂點讓雙翼面對面「拍合」擠出氣流，接著保持後緣相接、讓前緣像打開書本般猛烈「甩開」。迅速張開的 V 形低壓縫隙會立刻把空氣吸入並同時建立對稱前緣渦流，繞開一般機翼啟動初期的瓦格納升力延遲。",
         "anchorSentenceId": "sent-ee920176"
+      }
+    ]
+  },
+  {
+    "articleId": "art-inverse-square-irradiance",
+    "slug": "inverse-square-law-light-irradiance",
+    "title": "距離光源變遠一倍，亮度為何不是剩一半而是只剩四分之一？平方反比定律",
+    "knowledgePoints": [
+      {
+        "id": "kp-irradiance-1",
+        "label": "球面積 4πr² 與光強平方反比律",
+        "suggestedQuestion": "為什麼距離點光源變遠一倍時，單位面積接收到的光能只剩四分之一？",
+        "keywords": [
+          "平方反比定律",
+          "輻照度",
+          "太陽常數",
+          "能量守恆"
+        ],
+        "plainExplanation": "各向同性點光源在真空中發出的總功率 L 均勻分布於半徑 r 的假想球面（面積 4πr²）上，因此單位面積輻照度 E(r) = L/(4πr²)，距離加倍時面積增為四倍、亮度剩四分之一。",
+        "anchorSentenceId": "sent-15a0e082"
+      },
+      {
+        "id": "kp-irradiance-2",
+        "label": "準直雷射與介質吸收的適用邊界",
+        "suggestedQuestion": "所有光線在任何情況下都嚴格遵守 1/r² 衰減嗎？",
+        "keywords": [
+          "瑞利長度",
+          "雷射光束",
+          "比爾－朗伯定律",
+          "模型邊界"
+        ],
+        "plainExplanation": "高度準直的雷射光束在瑞利長度內發散角極小，近場不遵守 1/r²；此外，光穿過大氣或星際塵埃時還會受到額外的吸收與散射衰減。",
+        "anchorSentenceId": "sent-fa39dba7"
       }
     ]
   },
