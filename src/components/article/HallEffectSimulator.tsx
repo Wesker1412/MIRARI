@@ -45,7 +45,7 @@ export const HallEffectSimulator: React.FC = () => {
             霍爾電壓與載子極性互動模擬器（固定 I = 1.00 A、t = 1.00 mm）
           </h4>
           <p className="text-xs text-stone-500 mt-0.5">
-            切換 n 型／p 型載子並調整磁場 B 與載子濃度 n，觀察 V_H = ±IB/(nqt) 的線性關係
+            約定 I 沿 +x、B 沿 +z 且量測 V_H = V(−y)−V(+y)；單一主導載子近似下觀察 V_H = IB/(nqt)
           </p>
         </div>
         <button

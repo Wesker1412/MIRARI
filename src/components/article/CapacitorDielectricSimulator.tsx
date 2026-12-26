@@ -128,7 +128,7 @@ export const CapacitorDielectricSimulator: React.FC = () => {
       </div>
 
       {/* Metrics */}
-      <div className="grid grid-cols-3 gap-3 mb-5">
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
         <div className="rounded-xl border border-stone-200 bg-stone-50/60 p-3 text-center">
           <div className="text-[11px] text-stone-500">電容量 C</div>
           <div className="text-base sm:text-lg font-bold font-mono text-stone-900 mt-0.5">
@@ -139,6 +139,12 @@ export const CapacitorDielectricSimulator: React.FC = () => {
           <div className="text-[11px] text-stone-500">極板電壓 V</div>
           <div className="text-base sm:text-lg font-bold font-mono text-sky-700 mt-0.5">
             {metrics.voltageV.toFixed(1)} V
+          </div>
+        </div>
+        <div className="rounded-xl border border-stone-200 bg-stone-50/60 p-3 text-center">
+          <div className="text-[11px] text-stone-500">極板電荷 Q</div>
+          <div className="text-base sm:text-lg font-bold font-mono text-emerald-700 mt-0.5">
+            {metrics.chargeUc.toFixed(3)} μC
           </div>
         </div>
         <div className="rounded-xl border border-stone-200 bg-stone-50/60 p-3 text-center">

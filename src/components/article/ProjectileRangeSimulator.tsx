@@ -226,7 +226,7 @@ export const ProjectileRangeSimulator: React.FC = () => {
       </div>
 
       <p className="text-[11px] text-stone-500 mt-3 leading-relaxed">
-        模型邊界：忽略空氣阻力、起落點同高且均勻重力加速度 g = 9.81 m/s² 之理想拋體模型；實際存在空氣阻力或起點較高時，最佳仰角通常低於 45°。
+        模型邊界：忽略空氣阻力、起落點同高且均勻重力加速度 g = 9.81 m/s² 之理想拋體模型；實際受空氣阻力、旋轉升力、發射速度與高度差影響時，最佳仰角未必為 45°。
       </p>
     </div>
   );
