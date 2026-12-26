@@ -1,0 +1,69 @@
+---
+id: "art-hall-effect-carriers"
+slug: "hall-effect-transverse-voltage-carriers"
+version: 1
+publishedDate: "2026-12-26"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "transverse_field_probe"
+format: "depth"
+formatBadgeText: "電磁學與凝態物理"
+title: "電流流過磁場時為何會在側邊長出橫向電壓？霍爾效應與載子正負號判定"
+subtitle: "從洛倫茲力平衡推導霍爾電壓 V_H = IB/(nqt)，看懂為何半導體感測器比純銅靈敏數百萬倍"
+summary: "當電流 I 垂直穿過均勻磁場 B 時，載子受洛倫茲力偏轉並在導體兩側累積電荷，建立橫向霍爾電場直到電力與磁力平衡，產生霍爾電壓 V_H = IB/(nqt)。以電流 1.00 A、厚度 1.00 mm、磁場 0.50 T 為例，載子濃度高達 8.47×10²⁸ m⁻³ 的純銅僅產生約 0.037 μV，而濃度 1.00×10²² m⁻³ 的摻雜矽片則可達 312.1 mV。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "霍爾效應"
+  - "洛倫茲力"
+  - "載子濃度"
+  - "半導體感測器"
+  - "電磁學"
+difficultyLevel: "intermediate"
+interactiveComponent: "HallEffectSimulator"
+interactiveType: "hall_effect_transverse"
+estimatedReadTimeMinutes: 9
+leadParagraph: "只看電線兩端的電阻，你無法分辨電流究竟是負電的電子往左跑，還是正電的電洞往右跑。但只要對通電薄片加上垂直磁場，薄片左右兩側立刻會冒出可量測的橫向電壓，其正負號直接揭露了主要載子的電性。"
+quoteLead: "霍爾電壓與載子濃度 n 成反比——這正是為何手機指南針與無刷馬達裡的磁場感測器選用半導體，而非導電最好的純銅。"
+authors:
+  - name: "MIRARI 電磁學與凝態組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 洛倫茲力平衡與霍爾電壓公式
+
+考慮一片寬度為 $w$、厚度為 $t$ 的矩形薄片，沿長度方向通入穩定電流 $I$，並施加垂直於片面的均勻磁場 $B$。在單一載子、均勻漂移速度的理想模型下，電流與載子濃度 $n$、單一載子電量 $q$ 及平均漂移速度 $v_d$ 滿足 $I = n |q| v_d w t$。當載子受磁洛倫茲力 $q(\mathbf{v}_d \times \mathbf{B})$ 偏向薄片一側時，兩側累積的異號電荷會建立橫向霍爾電場 $E_H$；待達到穩態平衡，橫向電力與磁力抵消（$|q|E_H = |q|v_d B$），橫向霍爾電壓大小為：
+
+$$
+|V_H| = E_H w = v_d B w = \frac{I B}{n |q| t}
+$$
+
+值得注意的是，對相同方向的外加電流 $I$ 與磁場 $B$，正載子（電洞）與負載子（電子）的漂移方向相反，但受磁力偏轉卻指向薄片的同一側，因此兩者累積出的橫向電位極性恰好相反。這讓霍爾量測成為區分 $n$ 型與 $p$ 型半導體的標準工具。
+
+## 2. 純銅與摻雜矽片的定量對照
+
+固定通過薄片的電流 $I = 1.00\ \mathrm{A}$、片厚 $t = 1.00\ \mathrm{mm}$（$1.00 \times 10^{-3}\ \mathrm{m}$）、基本電荷 $|q| = 1.602176634 \times 10^{-19}\ \mathrm{C}$，代入單一載子霍爾公式：
+
+- **純銅（$n = 8.47 \times 10^{28}\ \mathrm{m^{-3}}$，$B = 0.50\ \mathrm{T}$）**：$|V_H| \approx 0.037\ \mathrm{\mu V}$，訊號極其微弱，難以直接作為小型磁場感測元件。
+- **摻雜矽（$n = 1.00 \times 10^{22}\ \mathrm{m^{-3}}$，$B = 0.50\ \mathrm{T}$）**：$|V_H| = 312.1\ \mathrm{mV}$，比相同幾何與磁場下的純銅高出超過八百萬倍。
+- **摻雜矽加倍磁場（$n = 1.00 \times 10^{22}\ \mathrm{m^{-3}}$，$B = 1.00\ \mathrm{T}$）**：$|V_H| = 624.2\ \mathrm{mV}$，與磁場強度呈嚴格線性正比。
+- **重摻雜矽（$n = 1.00 \times 10^{23}\ \mathrm{m^{-3}}$，$B = 0.50\ \mathrm{T}$）**：載子濃度增為十倍時，$|V_H|$ 降為十分之一，即 $31.21\ \mathrm{mV}$。
+
+## 3. 互動實驗：調整磁場與載子濃度觀察霍爾電壓
+
+在下方模擬器中，你可以切換 $n$ 型電子與 $p$ 型電洞，調整磁場強度 $B$ 與半導體載子濃度 $n$，觀察霍爾電壓 $V_H$ 的正負極性與線性變化。
+
+<InteractiveExperiment id="HallEffectSimulator" />
+
+## 4. 模型邊界：雙載子補償與幾何效應
+
+上述公式假設單一種類載子、均勻空間分布且長寬比足夠大以忽略電極短路效應。真實本徵半導體或部分金屬同時存在電子與電洞兩種載子，實際霍爾係數須由兩者的濃度與遷移率加權決定；此外，在極低溫與強磁場下的二維電子氣中，霍爾電阻還會出現平台狀的量子霍爾效應。

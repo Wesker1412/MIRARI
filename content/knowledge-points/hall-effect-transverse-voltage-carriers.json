@@ -1,0 +1,33 @@
+{
+  "articleId": "art-hall-effect-carriers",
+  "slug": "hall-effect-transverse-voltage-carriers",
+  "title": "電流流過磁場時為何會在側邊長出橫向電壓？霍爾效應與載子正負號判定",
+  "knowledgePoints": [
+    {
+      "id": "kp-hall-1",
+      "label": "霍爾電壓極性判定載子正負號",
+      "suggestedQuestion": "為什麼只要加上垂直磁場，就能從橫向電壓正負號區分電子與電洞？",
+      "keywords": [
+        "霍爾效應",
+        "洛倫茲力",
+        "載子極性",
+        "半導體"
+      ],
+      "plainExplanation": "對相同方向的電流與磁場，正載子（電洞）與負載子（電子）漂移方向相反，受磁力偏轉卻指向薄片同一側，因此兩側累積的橫向霍爾電壓極性恰好相反。",
+      "anchorSentenceId": "sent-67a289e2"
+    },
+    {
+      "id": "kp-hall-2",
+      "label": "載子濃度反比與半導體感測優勢",
+      "suggestedQuestion": "為什麼霍爾磁場感測器通常用半導體，而不用導電更好的純銅？",
+      "keywords": [
+        "載子濃度",
+        "霍爾感測器",
+        "純銅",
+        "摻雜矽"
+      ],
+      "plainExplanation": "霍爾電壓 |V_H| = IB/(n|q|t) 與載子濃度 n 成反比；摻雜矽的載子濃度遠低於純銅，在相同電流與磁場下霍爾電壓可比純銅高出超過八百萬倍。",
+      "anchorSentenceId": "sent-67f07f00"
+    }
+  ]
+}

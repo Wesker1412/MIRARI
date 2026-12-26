@@ -165,6 +165,9 @@ import { RlcResonanceSimulator } from '../article/RlcResonanceSimulator';
 import { CyclotronMotionSimulator } from '../article/CyclotronMotionSimulator';
 import { AngularMomentumSimulator } from '../article/AngularMomentumSimulator';
 import { InverseSquareLightSimulator } from '../article/InverseSquareLightSimulator';
+import { HallEffectSimulator } from '../article/HallEffectSimulator';
+import { ProjectileRangeSimulator } from '../article/ProjectileRangeSimulator';
+import { CapacitorDielectricSimulator } from '../article/CapacitorDielectricSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1914,6 +1917,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['平方反比定律', '輻照度', '太陽常數', '點光源模型'],
     component: InverseSquareLightSimulator,
+  },
+  HallEffectSimulator: {
+    id: 'HallEffectSimulator',
+    nameZh: '霍爾電壓與載子極性互動模擬器',
+    descriptionZh: '固定 I=1.00 A、t=1.00 mm，切換 n 型／p 型載子並調整磁場 B 與載子濃度 n，對照純銅（0.037 μV）與摻雜矽（312.1 mV）之霍爾電壓落差。',
+    parameters: [],
+    keyConcepts: ['霍爾效應', '洛倫茲力', '載子濃度', '半導體感測器'],
+    component: HallEffectSimulator,
+  },
+  ProjectileRangeSimulator: {
+    id: 'ProjectileRangeSimulator',
+    nameZh: '無阻力平地斜拋軌跡與互補角模擬器',
+    descriptionZh: '於 g=9.81 m/s²、v₀=20.0 m/s 下對照 30°／45°／60°／75° 拋物線軌跡，直觀驗證 45° 最大射程（40.77 m）與互補角同落點（35.31 m）。',
+    parameters: [],
+    keyConcepts: ['斜拋運動', '最大射程', '互補仰角', '拋物線軌跡'],
+    component: ProjectileRangeSimulator,
+  },
+  CapacitorDielectricSimulator: {
+    id: 'CapacitorDielectricSimulator',
+    nameZh: '平行板電容器介電質能量模擬器',
+    descriptionZh: '以 C₀=10.0 nF、V₀=100.0 V（U₀=50.00 μJ）對照接電源定電壓（U=κU₀）與斷電源定電荷（U=U₀/κ）插入介電質後的能量變化。',
+    parameters: [],
+    keyConcepts: ['平行板電容器', '介電質', '靜電能', '邊界條件'],
+    component: CapacitorDielectricSimulator,
   },
 };
 

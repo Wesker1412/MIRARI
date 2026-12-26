@@ -1,0 +1,69 @@
+---
+id: "art-projectile-optimal-angle"
+slug: "projectile-motion-optimal-launch-angle"
+version: 1
+publishedDate: "2026-12-26"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "trajectory_symmetry_tradeoff"
+format: "depth"
+formatBadgeText: "古典力學"
+title: "無空氣阻力平地斜拋為何在 45° 射程最遠，30° 與 60° 落點又剛好相同？斜拋運動"
+subtitle: "從水平等速與鉛直勻加速分解推導 R = v₀²sin(2θ)/g，對照互補仰角的高度與滯空時間"
+summary: "在忽略空氣阻力且起落點同高的均勻重力場模型下，初速 v₀、仰角 θ 的斜拋水平射程為 R = v₀²sin(2θ)/g，於 θ = 45° 達最大值；由於 sin(2θ) = sin(2(90°−θ))，互補角 30° 與 60° 具有完全相同的水平射程。以 v₀ = 20.0 m/s、g = 9.81 m/s² 為例，45° 射程 40.77 m，30° 與 60° 皆為 35.31 m，但最高點高度分別為 5.10 m 與 15.29 m。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "斜拋運動"
+  - "拋物線軌跡"
+  - "最大射程"
+  - "互補仰角"
+  - "古典力學"
+difficultyLevel: "intro"
+interactiveComponent: "ProjectileRangeSimulator"
+interactiveType: "projectile_optimal_range"
+estimatedReadTimeMinutes: 9
+leadParagraph: "在平坦草地上丟出一顆球，仰角太低球很快就落地，仰角太高球又只顧著往上衝而飛不遠。在不計空氣阻力的理想模型中，這場「水平速度」與「滯空時間」的拔河恰好在 45° 達到最佳平衡。"
+quoteLead: "射程取決於水平速度 cosθ 與滯空時間 sinθ 的乘積——兩者在 45° 取得最大乘積，也讓每一對加起來 90° 的互補角共享同一個落點。"
+authors:
+  - name: "MIRARI 古典力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kleppner-2013"
+    citation: "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139013963"
+    url: "https://doi.org/10.1017/CBO9781139013963"
+  - id: "ref-morin-2008"
+    citation: "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press."
+    doi: "10.1017/CBO9780511808951"
+    url: "https://doi.org/10.1017/CBO9780511808951"
+---
+
+## 1. 運動獨立性與 45° 最大射程
+
+在均勻重力加速度 $g$、忽略空氣阻力且起落點位於同一水平面的理想模型下，斜拋運動可分解為水平等速運動 $x(t) = (v_0 \cos\theta)t$ 與鉛直勻加速運動 $y(t) = (v_0 \sin\theta)t - \frac{1}{2}gt^2$。令 $y(T) = 0$ 解出總滯空時間 $T = 2v_0 \sin\theta / g$，代入水平位移即得射程 $R$ 與最大高度 $H$：
+
+$$
+R = \frac{v_0^2 \sin(2\theta)}{g}, \qquad H = \frac{v_0^2 \sin^2\theta}{2g}
+$$
+
+因為正弦函數 $\sin(2\theta)$ 在 $2\theta = 90^\circ$（即 $\theta = 45^\circ$）時達到最大值 $1$，同高平地理想斜拋的最大射程必出現在 $45^\circ$；同時因為 $\sin(2(90^\circ - \theta)) = \sin(180^\circ - 2\theta) = \sin(2\theta)$，任何一對互補仰角（如 $30^\circ$ 與 $60^\circ$）在相同初速下都會落在同一距離，只是高拋路徑飛得更高、滯空更久。
+
+## 2. 固定初速 20.0 m/s 的四組仰角對照
+
+取標準教學初速 $v_0 = 20.0\ \mathrm{m/s}$ 與重力加速度 $g = 9.81\ \mathrm{m/s^2}$：
+
+- **低拋互補角（$\theta = 30^\circ$）**：射程 $R = 35.31\ \mathrm{m}$，最大高度 $H = 5.10\ \mathrm{m}$，滯空時間 $T = 2.04\ \mathrm{s}$。
+- **最佳射程角（$\theta = 45^\circ$）**：射程達最大值 $R = 40.77\ \mathrm{m}$，最大高度 $H = 10.19\ \mathrm{m}$，滯空時間 $T = 2.88\ \mathrm{s}$。
+- **高拋互補角（$\theta = 60^\circ$）**：射程同為 $R = 35.31\ \mathrm{m}$，但最大高度增為三倍達 $H = 15.29\ \mathrm{m}$，滯空時間拉長至 $T = 3.53\ \mathrm{s}$。
+- **陡峭高拋（$\theta = 75^\circ$）**：射程縮短至 $R = 20.39\ \mathrm{m}$，最大高度達 $H = 19.02\ \mathrm{m}$，滯空時間 $T = 3.94\ \mathrm{s}$。
+
+## 3. 互動實驗：比較仰角與互補角拋物線軌跡
+
+在下方模擬器中，你可以切換 $30^\circ$、$45^\circ$、$60^\circ$、$75^\circ$ 預設或滑動仰角 $\theta$ 與初速 $v_0$，同步觀察實線軌跡與虛線互補角軌跡如何交會於同一落點。
+
+<InteractiveExperiment id="ProjectileRangeSimulator" />
+
+## 4. 模型邊界：空氣阻力與起落點高度差
+
+上述 $45^\circ$ 最佳角與互補角對稱性僅嚴格成立於真空、平地且無自轉的理想模型。真實球類或鉛球運動中，空氣阻力會隨速度平方快速消耗水平動能，使最佳發射仰角通常低於 $45^\circ$；此外，若起點高於落點（例如站立投擲鉛球），幾何高度差也會使最佳仰角略低於 $45^\circ$。

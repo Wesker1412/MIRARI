@@ -4045,6 +4045,39 @@
     ]
   },
   {
+    "articleId": "art-hall-effect-carriers",
+    "slug": "hall-effect-transverse-voltage-carriers",
+    "title": "電流流過磁場時為何會在側邊長出橫向電壓？霍爾效應與載子正負號判定",
+    "knowledgePoints": [
+      {
+        "id": "kp-hall-1",
+        "label": "霍爾電壓極性判定載子正負號",
+        "suggestedQuestion": "為什麼只要加上垂直磁場，就能從橫向電壓正負號區分電子與電洞？",
+        "keywords": [
+          "霍爾效應",
+          "洛倫茲力",
+          "載子極性",
+          "半導體"
+        ],
+        "plainExplanation": "對相同方向的電流與磁場，正載子（電洞）與負載子（電子）漂移方向相反，受磁力偏轉卻指向薄片同一側，因此兩側累積的橫向霍爾電壓極性恰好相反。",
+        "anchorSentenceId": "sent-67a289e2"
+      },
+      {
+        "id": "kp-hall-2",
+        "label": "載子濃度反比與半導體感測優勢",
+        "suggestedQuestion": "為什麼霍爾磁場感測器通常用半導體，而不用導電更好的純銅？",
+        "keywords": [
+          "載子濃度",
+          "霍爾感測器",
+          "純銅",
+          "摻雜矽"
+        ],
+        "plainExplanation": "霍爾電壓 |V_H| = IB/(n|q|t) 與載子濃度 n 成反比；摻雜矽的載子濃度遠低於純銅，在相同電流與磁場下霍爾電壓可比純銅高出超過八百萬倍。",
+        "anchorSentenceId": "sent-67f07f00"
+      }
+    ]
+  },
+  {
     "articleId": "art-hardy-weinberg-equilibrium",
     "slug": "hardy-weinberg-equilibrium-allele-frequency",
     "title": "為何顯性等位基因不會隨世代把隱性等位基因「淘汰光」？哈代－溫伯格平衡與異型合子屏蔽",
@@ -6668,6 +6701,39 @@
     ]
   },
   {
+    "articleId": "art-capacitor-dielectric-energy",
+    "slug": "parallel-plate-capacitor-dielectric-energy",
+    "title": "往電容器裡插入絕緣介電質，儲存能量為何有時變多、有時反而變少？定電壓與定電荷對照",
+    "knowledgePoints": [
+      {
+        "id": "kp-capacitor-1",
+        "label": "定電荷插入介電質的能量下降機制",
+        "suggestedQuestion": "斷開電源後插入介電質，電容器儲存的靜電能為什麼反而變少？",
+        "keywords": [
+          "定電荷",
+          "介電質",
+          "靜電能",
+          "邊緣電場"
+        ],
+        "plainExplanation": "斷開電源時總電荷 Q₀ 守恆，邊緣電場會對極化介電質施以向內吸引力將其拉入縫隙並作正機械功，因此內部靜電能降至 U₀/κ，電壓降至 V₀/κ。",
+        "anchorSentenceId": "sent-e24f5a38"
+      },
+      {
+        "id": "kp-capacitor-2",
+        "label": "定電壓插入介電質的電池作功分配",
+        "suggestedQuestion": "持續接在電池上插入介電質時，增加的靜電能從哪裡來？",
+        "keywords": [
+          "定電壓",
+          "電池作功",
+          "平行板電容器",
+          "邊界條件"
+        ],
+        "plainExplanation": "維持定電壓 V₀ 時電容放大迫使電池額外送出電荷，電池共作功 2(κ−1)U₀，其中一半轉為電容器增加的靜電能 (κ−1)U₀，另一半對應機械功與電路損耗。",
+        "anchorSentenceId": "sent-ac9d954a"
+      }
+    ]
+  },
+  {
     "articleId": "art-parker-alfven-surface",
     "slug": "parker-solar-probe-alfven-surface",
     "title": "觸碰太陽的無形海岸線：帕克太陽探測器如何跨入阿爾文臨界表面？",
@@ -6824,6 +6890,39 @@
         ],
         "plainExplanation": "Millikan（1916）在超高真空中刮除金屬表面氧化層並量測不同頻率下的遏止電位 V₀(ν)，發現所有金屬的數據都落在平行直線上，截距取決於功函數 -φ/e，而斜率恆為普適常數 h/e ≈ 4.136×10⁻¹⁵ V·s，直接證實愛因斯坦光電方程。",
         "anchorSentenceId": "sent-e8eb7f6b"
+      }
+    ]
+  },
+  {
+    "articleId": "art-projectile-optimal-angle",
+    "slug": "projectile-motion-optimal-launch-angle",
+    "title": "無空氣阻力平地斜拋為何在 45° 射程最遠，30° 與 60° 落點又剛好相同？斜拋運動",
+    "knowledgePoints": [
+      {
+        "id": "kp-projectile-1",
+        "label": "45° 最大射程與互補仰角對稱性",
+        "suggestedQuestion": "為什麼無阻力平地斜拋在 45° 飛最遠，且 30° 與 60° 會落在同一距離？",
+        "keywords": [
+          "斜拋運動",
+          "最大射程",
+          "互補仰角",
+          "拋物線"
+        ],
+        "plainExplanation": "理想斜拋射程 R = v₀²sin(2θ)/g 在 θ = 45° 時使 sin(2θ) 達最大值 1；且因 sin(2(90°−θ)) = sin(2θ)，互補角如 30° 與 60° 具有相同水平射程。",
+        "anchorSentenceId": "sent-a71af907"
+      },
+      {
+        "id": "kp-projectile-2",
+        "label": "空氣阻力與高度差的模型邊界",
+        "suggestedQuestion": "真實丟球或擲鉛球時，45° 仍然是飛最遠的發射角度嗎？",
+        "keywords": [
+          "空氣阻力",
+          "發射高度",
+          "模型邊界",
+          "古典力學"
+        ],
+        "plainExplanation": "真實球類與鉛球受空氣阻力消耗水平動能，且起點常高於落點，這兩項因素都會使實際最佳發射仰角低於 45°。",
+        "anchorSentenceId": "sent-4d378527"
       }
     ]
   },
