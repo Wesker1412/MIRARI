@@ -30423,6 +30423,164 @@
       "contextNote": "四、理想層流模型的適用邊界 · 第 1 段"
     }
   ],
+  "art-hall-effect-carriers": [
+    {
+      "sentenceId": "sent-fc6c1984",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-1-634b78",
+      "sectionTitle": "1. 洛倫茲力平衡與霍爾電壓公式",
+      "paragraphIndex": 0,
+      "exactQuote": "考慮一片寬度為 $w$（沿 $y$ 軸）、厚度為 $t$（沿 $z$ 軸）的矩形薄片，沿 $+x$ 方向通入穩定電流 $I$，並施加沿 $+z$ 方向垂直於片面的均勻磁場 $B$。",
+      "charStart": 0,
+      "charEnd": 90,
+      "contentHash": "fc6c1984954230d76630ba103f8d9b81224839653d0025f86690a13e4230b148",
+      "contextNote": "1. 洛倫茲力平衡與霍爾電壓公式 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-bd1a4681",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-1-634b78",
+      "sectionTitle": "1. 洛倫茲力平衡與霍爾電壓公式",
+      "paragraphIndex": 0,
+      "exactQuote": "在單一主導載子、均勻漂移速度的理想模型下，電流與載子濃度 $n$、單一載子電量 $q$ 及平均漂移速度 $v_d$ 滿足 $I = n |q| v_d w t$。",
+      "charStart": 91,
+      "charEnd": 172,
+      "contentHash": "bd1a4681726bab0ba0adfaeecd290f53a014444f00e6e0f6ba0275d68c72575a",
+      "contextNote": "1. 洛倫茲力平衡與霍爾電壓公式 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-abb86587",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-1-634b78",
+      "sectionTitle": "1. 洛倫茲力平衡與霍爾電壓公式",
+      "paragraphIndex": 0,
+      "exactQuote": "當載子受磁洛倫茲力 $q(\\mathbf{v}_d \\times \\mathbf{B})$ 偏向薄片一側時，兩側累積的異號電荷會建立橫向霍爾電場 $E_H$；待達到穩態平衡，橫向電力與磁力抵消（$|q|E_H = |q|v_d B$），以 $V_H = V(-y) - V(+y)$ 定義橫向霍爾電壓時：",
+      "charStart": 173,
+      "charEnd": 325,
+      "contentHash": "abb865879784b4237f651cbd2d2293d186b17d6bc21664ac2433ffcea0afea07",
+      "contextNote": "1. 洛倫茲力平衡與霍爾電壓公式 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-81d0f166",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-1-634b78",
+      "sectionTitle": "1. 洛倫茲力平衡與霍爾電壓公式",
+      "paragraphIndex": 2,
+      "exactQuote": "若接線極性對調或磁場方向翻轉，量測到的 $V_H$ 符號也會隨之反轉。",
+      "charStart": 651,
+      "charEnd": 686,
+      "contentHash": "81d0f1669f694a0ff06109c968e20056cfd844a98a6474d0c1fcdb81dd6441bc",
+      "contextNote": "1. 洛倫茲力平衡與霍爾電壓公式 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-ab3c5d62",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-1-634b78",
+      "sectionTitle": "1. 洛倫茲力平衡與霍爾電壓公式",
+      "paragraphIndex": 2,
+      "exactQuote": "在上述固定座標與單一主導載子近似下，正載子（電洞，$q = +e$）與負載子（電子，$q = -e$）漂移方向相反，但受磁力偏轉指向同一側，因此橫向電壓符號恰好相反，成為區分 $n$ 型與 $p$ 型半導體的標準工具（但不可直接套用於同時含多載子補償的金屬或本徵半導體）。",
+      "charStart": 687,
+      "charEnd": 823,
+      "contentHash": "ab3c5d629fb5b29535a44ede800c03d164e33dd73cd15b7221c776f0de77306e",
+      "contextNote": "1. 洛倫茲力平衡與霍爾電壓公式 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-0eb48b10",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-2-41ab9e",
+      "sectionTitle": "2. 純銅與摻雜矽片的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "固定通過薄片的電流 $I = 1.00\\ \\mathrm{A}$、片厚 $t = 1.00\\ \\mathrm{mm}$（$1.00 \\times 10^{-3}\\ \\mathrm{m}$）、基本電荷 $|q| = 1.602176634 \\times 10^{-19}\\ \\mathrm{C}$，代入單一載子霍爾公式：",
+      "charStart": 997,
+      "charEnd": 1156,
+      "contentHash": "0eb48b1047c96d5378933557b7b93feeb60a3c6546e3c2566b4df0865ac7361f",
+      "contextNote": "2. 純銅與摻雜矽片的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-8ebeb6dc",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-2-41ab9e",
+      "sectionTitle": "2. 純銅與摻雜矽片的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **純銅（$n = 8.47 \\times 10^{28}\\ \\mathrm{m^{-3}}$，$B = 0.50\\ \\mathrm{T}$）**：$|V_H| \\approx 0.037\\ \\mathrm{\\mu V}$，訊號極其微弱，難以直接作為小型磁場感測元件。",
+      "charStart": 1318,
+      "charEnd": 1454,
+      "contentHash": "8ebeb6dca62f4c4b000cba8f186440d8309f1f0fb99fb53fafd1ca84fad54d5e",
+      "contextNote": "2. 純銅與摻雜矽片的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-67f07f00",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-2-41ab9e",
+      "sectionTitle": "2. 純銅與摻雜矽片的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **摻雜矽（$n = 1.00 \\times 10^{22}\\ \\mathrm{m^{-3}}$，$B = 0.50\\ \\mathrm{T}$）**：$|V_H| = 312.1\\ \\mathrm{mV}$，比相同幾何與磁場下的純銅高出超過八百萬倍。",
+      "charStart": 1455,
+      "charEnd": 1582,
+      "contentHash": "67f07f00fdcde0fc70f75b19aecd236bd4df3489b0db6ebdfb9a2f85a562a728",
+      "contextNote": "2. 純銅與摻雜矽片的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-d327c7cc",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-2-41ab9e",
+      "sectionTitle": "2. 純銅與摻雜矽片的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **摻雜矽加倍磁場（$n = 1.00 \\times 10^{22}\\ \\mathrm{m^{-3}}$，$B = 1.00\\ \\mathrm{T}$）**：$|V_H| = 624.2\\ \\mathrm{mV}$，與磁場強度呈嚴格線性正比。",
+      "charStart": 1583,
+      "charEnd": 1706,
+      "contentHash": "d327c7cca126de8d382ce59ee36f862636524e0b1adc35e1f8fd4463ac471ed7",
+      "contextNote": "2. 純銅與摻雜矽片的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-5fe2adbb",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-2-41ab9e",
+      "sectionTitle": "2. 純銅與摻雜矽片的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **重摻雜矽（$n = 1.00 \\times 10^{23}\\ \\mathrm{m^{-3}}$，$B = 0.50\\ \\mathrm{T}$）**：載子濃度增為十倍時，$|V_H|$ 降為十分之一，即 $31.21\\ \\mathrm{mV}$。",
+      "charStart": 1707,
+      "charEnd": 1833,
+      "contentHash": "5fe2adbb5595e5210bd0611cc8dd9395113dc4d8804c676de04b762b35b2a57f",
+      "contextNote": "2. 純銅與摻雜矽片的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-fa2ff589",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-3-b2a74b",
+      "sectionTitle": "3. 互動實驗：調整磁場與載子濃度觀察霍爾電壓",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換 $n$ 型電子與 $p$ 型電洞，調整磁場強度 $B$ 與半導體載子濃度 $n$，觀察霍爾電壓 $V_H$ 的正負極性與線性變化。",
+      "charStart": 2351,
+      "charEnd": 2430,
+      "contentHash": "fa2ff589da5133265aa804a4061ff0c94d9900b214140bdc789646e9a1a97db8",
+      "contextNote": "3. 互動實驗：調整磁場與載子濃度觀察霍爾電壓 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-6cd38e4d",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-4-0efb49",
+      "sectionTitle": "4. 模型邊界：雙載子補償與幾何效應",
+      "paragraphIndex": 0,
+      "exactQuote": "上述公式假設單一種類載子、均勻空間分布且長寬比足夠大以忽略電極短路效應。",
+      "charStart": 2512,
+      "charEnd": 2548,
+      "contentHash": "6cd38e4d9071ac43e265c44711574c1934386bd016e9169f22b085e010e1c0f0",
+      "contextNote": "4. 模型邊界：雙載子補償與幾何效應 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-70801848",
+      "articleId": "art-hall-effect-carriers",
+      "sectionId": "sec-4-0efb49",
+      "sectionTitle": "4. 模型邊界：雙載子補償與幾何效應",
+      "paragraphIndex": 0,
+      "exactQuote": "真實本徵半導體或部分金屬同時存在電子與電洞兩種載子，實際霍爾係數須由兩者的濃度與遷移率加權決定；此外，在極低溫與強磁場下的二維電子氣中，霍爾電阻還會出現平台狀的量子霍爾效應。",
+      "charStart": 2549,
+      "charEnd": 2636,
+      "contentHash": "708018484ec251dd76bbb63e0f767734507333d008a56560944255088334c432",
+      "contextNote": "4. 模型邊界：雙載子補償與幾何效應 · 第 1 段"
+    }
+  ],
   "art-hardy-weinberg-equilibrium": [
     {
       "sentenceId": "sent-9b0e72bc",
@@ -51791,6 +51949,152 @@
       "contextNote": "4. 模型邊界：濃溶液非理想性與離子活度 · 第 1 段"
     }
   ],
+  "art-capacitor-dielectric-energy": [
+    {
+      "sentenceId": "sent-22abfdf9",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-1-27d01b",
+      "sectionTitle": "1. 介電質極化與兩種電路邊界條件",
+      "paragraphIndex": 0,
+      "exactQuote": "將相對介電常數（介電係數）為 $\\kappa > 1$ 的均勻線性絕緣板完全填滿平行板電容器極板間隙時，外電場使介電質內部產生極化束縛電荷，削弱相同自由電荷下的淨電場，使電容量由真空（或近似空氣）時的 $C_0 = \\varepsilon_0 A / d$ 放大為 $C = \\kappa C_0$。",
+      "charStart": 0,
+      "charEnd": 150,
+      "contentHash": "22abfdf957ee1f04eb1e9d5a73f7e350386e381db6c1b65220c5f47470839359",
+      "contextNote": "1. 介電質極化與兩種電路邊界條件 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-0b4fe628",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-1-27d01b",
+      "sectionTitle": "1. 介電質極化與兩種電路邊界條件",
+      "paragraphIndex": 0,
+      "exactQuote": "但儲存靜電能 $U$ 的演變在兩種操作下截然相反：",
+      "charStart": 151,
+      "charEnd": 176,
+      "contentHash": "0b4fe6287906d12da63943a0f15360d5860daba8e3b6a715555b9732ce491840",
+      "contextNote": "1. 介電質極化與兩種電路邊界條件 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-e24f5a38",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-1-27d01b",
+      "sectionTitle": "1. 介電質極化與兩種電路邊界條件",
+      "paragraphIndex": 2,
+      "exactQuote": "- **定電荷（先斷開電源，$Q = Q_0$ 守恆）**：極板間邊緣電場會對極化介電質施以向內的吸引力，將介電板拉入縫隙並對外界作正機械功，因此電容器內部的靜電能反而減少至 $U_0 / \\kappa$，極板電壓也降至 $V_0 / \\kappa$。",
+      "charStart": 354,
+      "charEnd": 480,
+      "contentHash": "e24f5a38abcd61f7d548dab1fad2ad17d9fb5da3fadc191a6aaf2a702d71ff59",
+      "contextNote": "1. 介電質極化與兩種電路邊界條件 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-b4b20d46",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-1-27d01b",
+      "sectionTitle": "1. 介電質極化與兩種電路邊界條件",
+      "paragraphIndex": 2,
+      "exactQuote": "- **定電壓（持續連接電池，$V = V_0$ 固定）**：電容放大迫使電池額外送出 $\\Delta Q = (\\kappa - 1) C_0 V_0$ 的電荷，電池共作功 $W_{\\mathrm{bat}} = \\Delta Q \\cdot V_0 = 2(\\kappa - 1) U_0$；在理想緩慢無耗散過程中，其中一半轉為電容器增加的靜電能 $(\\kappa - 1)U_0$，另一半對應拉入介電質所作的機械功（實際過程亦可能伴隨電路耗散）。",
+      "charStart": 481,
+      "charEnd": 707,
+      "contentHash": "b4b20d46125ca09b89dadf2ca32e7bbeac0c75809fb1abf7c2afd47dce5dffe6",
+      "contextNote": "1. 介電質極化與兩種電路邊界條件 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-f914242d",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-2-a25ca3",
+      "sectionTitle": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "取初始真空電容 $C_0 = 10.0\\ \\mathrm{nF}$、初始電壓 $V_0 = 100.0\\ \\mathrm{V}$，對應初始電荷 $Q_0 = 1.000\\ \\mathrm{\\mu C}$、初始靜電能 $U_0 = 50.00\\ \\mathrm{\\mu J}$：",
+      "charStart": 1063,
+      "charEnd": 1201,
+      "contentHash": "f914242d8131d864c1e2d27825789ed6453f40b73446ba5c0463197dae1fe4a0",
+      "contextNote": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-4ac1d5e8",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-2-a25ca3",
+      "sectionTitle": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **真空基準（$\\kappa = 1.0$）**：$C = 10.0\\ \\mathrm{nF}$，兩種模式皆為 $U = 50.00\\ \\mathrm{\\mu J}$。",
+      "charStart": 1342,
+      "charEnd": 1428,
+      "contentHash": "4ac1d5e85ce013f16bc41b882d7a249fd9cb3411dc5a4ecffc0c29036030b626",
+      "contextNote": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-978be008",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-2-a25ca3",
+      "sectionTitle": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **聚乙烯類介電質（$\\kappa = 2.0$）**：$C = 20.0\\ \\mathrm{nF}$；定電壓下 $U = 100.00\\ \\mathrm{\\mu J}$，定電荷下 $V = 50.0\\ \\mathrm{V}$、$U = 25.00\\ \\mathrm{\\mu J}$。",
+      "charStart": 1429,
+      "charEnd": 1573,
+      "contentHash": "978be008c40e56e6fe89ab19e78034126a8413f34581b98bb862ff5930f7b359",
+      "contextNote": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-79a62554",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-2-a25ca3",
+      "sectionTitle": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **石英／玻璃類介電質（$\\kappa = 4.0$）**：$C = 40.0\\ \\mathrm{nF}$；定電壓下 $U = 200.00\\ \\mathrm{\\mu J}$，定電荷下 $V = 25.0\\ \\mathrm{V}$、$U = 12.50\\ \\mathrm{\\mu J}$。",
+      "charStart": 1574,
+      "charEnd": 1720,
+      "contentHash": "79a62554e02b8b0b946eda75fa85786fc1280ecef18d1559fdd837ffcce5f419",
+      "contextNote": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-441b85f5",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-2-a25ca3",
+      "sectionTitle": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **雲母類介電質（$\\kappa = 6.0$）**：$C = 60.0\\ \\mathrm{nF}$；定電壓下 $U = 300.00\\ \\mathrm{\\mu J}$，定電荷下 $V = 16.7\\ \\mathrm{V}$、$U = 8.33\\ \\mathrm{\\mu J}$。",
+      "charStart": 1721,
+      "charEnd": 1863,
+      "contentHash": "441b85f59e2f5378cd7ac5056ade657c57a905cf5726fbd02e1640a78ee85b87",
+      "contextNote": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-2e3a3b87",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-3-07f588",
+      "sectionTitle": "3. 互動實驗：切換定電壓與定電荷比較能量曲線",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換「定電壓（接電源）」與「定電荷（斷電源）」模式並調整介電常數 $\\kappa$，即時觀察兩條截然相反的能量曲線與電壓／電荷變化。",
+      "charStart": 2387,
+      "charEnd": 2464,
+      "contentHash": "2e3a3b87744f86c226cffc4591d240bbc181e0ca4da454e51d3b1b305093f07a",
+      "contextNote": "3. 互動實驗：切換定電壓與定電荷比較能量曲線 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-0bf30573",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-4-687271",
+      "sectionTitle": "4. 模型邊界：線性無損耗介電質與崩潰電場",
+      "paragraphIndex": 0,
+      "exactQuote": "上述公式假設均勻、各向同性、線性無損耗介電質且忽略極板邊緣場效應（僅在極板面積遠大於間距平方時精確成立）。",
+      "charStart": 2544,
+      "charEnd": 2597,
+      "contentHash": "0bf30573dbb0510bd0f819bc30ba89daa128e180998ead9d7dc1dbac1ddab132",
+      "contextNote": "4. 模型邊界：線性無損耗介電質與崩潰電場 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-e3e7ccd7",
+      "articleId": "art-capacitor-dielectric-energy",
+      "sectionId": "sec-4-687271",
+      "sectionTitle": "4. 模型邊界：線性無損耗介電質與崩潰電場",
+      "paragraphIndex": 0,
+      "exactQuote": "真實介電材料若承受的內部電場強度超過材料的介電強度（單位 $\\mathrm{V/m}$），便會發生絕緣擊穿，且高頻交流下還會伴隨介電損耗發熱。",
+      "charStart": 2598,
+      "charEnd": 2669,
+      "contentHash": "e3e7ccd7eaecfe45f89f08bcf932f9e9f8410e2d947ac60520dc0159aa641b9d",
+      "contextNote": "4. 模型邊界：線性無損耗介電質與崩潰電場 · 第 1 段"
+    }
+  ],
   "art-parker-alfven-surface": [
     {
       "sentenceId": "sent-cfe2298b",
@@ -53403,6 +53707,140 @@
       "charEnd": 5078,
       "contentHash": "41a1caf1c2247c9c692baf91822dc2346427027a8a7d0a0bbe93a23a837c8ea7",
       "contextNote": "四、單光子線性模型的適用邊界 · 第 1 段"
+    }
+  ],
+  "art-projectile-optimal-angle": [
+    {
+      "sentenceId": "sent-0c0a60c7",
+      "articleId": "art-projectile-optimal-angle",
+      "sectionId": "sec-1-2bb833",
+      "sectionTitle": "1. 運動獨立性與 45° 最大射程",
+      "paragraphIndex": 0,
+      "exactQuote": "在均勻重力加速度 $g$、忽略空氣阻力且起落點位於同一水平面的理想模型下，斜拋運動可分解為水平等速運動 $x(t) = (v_0 \\cos\\theta)t$ 與鉛直勻加速運動 $y(t) = (v_0 \\sin\\theta)t - \\frac{1}{2}gt^2$。",
+      "charStart": 0,
+      "charEnd": 133,
+      "contentHash": "0c0a60c7dc0a07c65e2b10b02cb519bd50c671c1566232605b8a19ec1db9cd8b",
+      "contextNote": "1. 運動獨立性與 45° 最大射程 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-63401bcc",
+      "articleId": "art-projectile-optimal-angle",
+      "sectionId": "sec-1-2bb833",
+      "sectionTitle": "1. 運動獨立性與 45° 最大射程",
+      "paragraphIndex": 0,
+      "exactQuote": "令 $y(T) = 0$ 解出總滯空時間 $T = 2v_0 \\sin\\theta / g$，代入水平位移即得射程 $R$ 與最大高度 $H$：",
+      "charStart": 134,
+      "charEnd": 206,
+      "contentHash": "63401bccc7b8e435e87bb022e685dfebec44d7a9d4432a22803ffd14b1cf060e",
+      "contextNote": "1. 運動獨立性與 45° 最大射程 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-a71af907",
+      "articleId": "art-projectile-optimal-angle",
+      "sectionId": "sec-1-2bb833",
+      "sectionTitle": "1. 運動獨立性與 45° 最大射程",
+      "paragraphIndex": 2,
+      "exactQuote": "因為正弦函數 $\\sin(2\\theta)$ 在 $2\\theta = 90^\\circ$（即 $\\theta = 45^\\circ$）時達到最大值 $1$，同高平地理想斜拋的最大射程必出現在 $45^\\circ$；同時因為 $\\sin(2(90^\\circ - \\theta)) = \\sin(180^\\circ - 2\\theta) = \\sin(2\\theta)$，任何一對互補仰角（如 $30^\\circ$ 與 $60^\\circ$）在相同初速下都會落在同一距離，只是高拋路徑飛得更高、滯空更久。",
+      "charStart": 414,
+      "charEnd": 666,
+      "contentHash": "a71af907f1596f4e3870a1fe6e3a32027c85117cf9e1c42132189f6d8007cdcc",
+      "contextNote": "1. 運動獨立性與 45° 最大射程 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-eb699e88",
+      "articleId": "art-projectile-optimal-angle",
+      "sectionId": "sec-2-a63d3f",
+      "sectionTitle": "2. 固定初速 20.0 m/s 的四組仰角對照",
+      "paragraphIndex": 0,
+      "exactQuote": "取標準教學初速 $v_0 = 20.0\\ \\mathrm{m/s}$ 與重力加速度 $g = 9.81\\ \\mathrm{m/s^2}$：",
+      "charStart": 921,
+      "charEnd": 990,
+      "contentHash": "eb699e8818ab0001083c2a31742ff28fb86130d32fa13291ffa0e8a61c845993",
+      "contextNote": "2. 固定初速 20.0 m/s 的四組仰角對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-dc8a46a0",
+      "articleId": "art-projectile-optimal-angle",
+      "sectionId": "sec-2-a63d3f",
+      "sectionTitle": "2. 固定初速 20.0 m/s 的四組仰角對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **低拋互補角（$\\theta = 30^\\circ$）**：射程 $R = 35.31\\ \\mathrm{m}$，最大高度 $H = 5.10\\ \\mathrm{m}$，滯空時間 $T = 2.04\\ \\mathrm{s}$。",
+      "charStart": 1062,
+      "charEnd": 1178,
+      "contentHash": "dc8a46a093bcb34932f9acf020e4769e09f2af9a36154a3d89b21f4bcf5a0f77",
+      "contextNote": "2. 固定初速 20.0 m/s 的四組仰角對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-bc2f1858",
+      "articleId": "art-projectile-optimal-angle",
+      "sectionId": "sec-2-a63d3f",
+      "sectionTitle": "2. 固定初速 20.0 m/s 的四組仰角對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **最佳射程角（$\\theta = 45^\\circ$）**：射程達最大值 $R = 40.77\\ \\mathrm{m}$，最大高度 $H = 10.19\\ \\mathrm{m}$，滯空時間 $T = 2.88\\ \\mathrm{s}$。",
+      "charStart": 1179,
+      "charEnd": 1300,
+      "contentHash": "bc2f185852b6dd20791af4461c192021f6e3672301902f9a204e066dc16facfd",
+      "contextNote": "2. 固定初速 20.0 m/s 的四組仰角對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-ad389ecb",
+      "articleId": "art-projectile-optimal-angle",
+      "sectionId": "sec-2-a63d3f",
+      "sectionTitle": "2. 固定初速 20.0 m/s 的四組仰角對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **高拋互補角（$\\theta = 60^\\circ$）**：射程同為 $R = 35.31\\ \\mathrm{m}$，但最大高度增為三倍達 $H = 15.29\\ \\mathrm{m}$，滯空時間拉長至 $T = 3.53\\ \\mathrm{s}$。",
+      "charStart": 1301,
+      "charEnd": 1429,
+      "contentHash": "ad389ecb90e3c00f8164e5210b7ace080d448176a41d2f5735f4ea1b03504145",
+      "contextNote": "2. 固定初速 20.0 m/s 的四組仰角對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-1b011107",
+      "articleId": "art-projectile-optimal-angle",
+      "sectionId": "sec-2-a63d3f",
+      "sectionTitle": "2. 固定初速 20.0 m/s 的四組仰角對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **陡峭高拋（$\\theta = 75^\\circ$）**：射程縮短至 $R = 20.39\\ \\mathrm{m}$，最大高度達 $H = 19.02\\ \\mathrm{m}$，滯空時間 $T = 3.94\\ \\mathrm{s}$。",
+      "charStart": 1430,
+      "charEnd": 1550,
+      "contentHash": "1b011107746ec789296dd3c6b5169f2a0e0a3d079bb9707548baedc1492eea4c",
+      "contextNote": "2. 固定初速 20.0 m/s 的四組仰角對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-947f6c24",
+      "articleId": "art-projectile-optimal-angle",
+      "sectionId": "sec-3-3d9f02",
+      "sectionTitle": "3. 互動實驗：比較仰角與互補角拋物線軌跡",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換 $30^\\circ$、$45^\\circ$、$60^\\circ$、$75^\\circ$ 預設或滑動仰角 $\\theta$ 與初速 $v_0$，同步觀察實線軌跡與虛線互補角軌跡如何交會於同一落點。",
+      "charStart": 2041,
+      "charEnd": 2152,
+      "contentHash": "947f6c24643d69127713b15ac32872ae28f043dc7d7846490b864e0234e62414",
+      "contextNote": "3. 互動實驗：比較仰角與互補角拋物線軌跡 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-b6ef30ef",
+      "articleId": "art-projectile-optimal-angle",
+      "sectionId": "sec-4-5023c4",
+      "sectionTitle": "4. 模型邊界：空氣阻力與起落點高度差",
+      "paragraphIndex": 0,
+      "exactQuote": "上述 $45^\\circ$ 最佳角與互補角對稱性僅嚴格成立於真空、平地且無自轉的理想模型。",
+      "charStart": 2266,
+      "charEnd": 2311,
+      "contentHash": "b6ef30ef26a3bab71d7495d4fb7f61c922503952b07879dcf0604d43c6aa9200",
+      "contextNote": "4. 模型邊界：空氣阻力與起落點高度差 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c0d6d782",
+      "articleId": "art-projectile-optimal-angle",
+      "sectionId": "sec-4-5023c4",
+      "sectionTitle": "4. 模型邊界：空氣阻力與起落點高度差",
+      "paragraphIndex": 0,
+      "exactQuote": "在常見的二次空氣阻力模型近似下，阻力隨速度平方消耗水平動能；此外，真實球類或鉛球運動還受旋轉升力（馬格努斯效應）、發射速度與起落點高度差等因素影響，實際最佳發射仰角未必為 $45^\\circ$，並非所有球類皆遵守單一通則。",
+      "charStart": 2312,
+      "charEnd": 2423,
+      "contentHash": "c0d6d78231b0688e7bfffb7da5f7306bf658adef42fddddd82772bcfcbf418c1",
+      "contextNote": "4. 模型邊界：空氣阻力與起落點高度差 · 第 1 段"
     }
   ],
   "art-pta-gravitational-waves": [

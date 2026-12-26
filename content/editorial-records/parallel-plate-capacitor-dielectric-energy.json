@@ -1,0 +1,96 @@
+{
+  "articleId": "art-capacitor-dielectric-energy",
+  "slug": "parallel-plate-capacitor-dielectric-energy",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-26T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "標準大學電磁學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139012973，確認介電質插入平行板電容器時定電壓與定電荷能量分析。"
+        },
+        "verifiedClaims": [
+          "完全填滿均勻線性介電質使電容放大為 κC₀；定電壓下靜電能增為 κU₀，定電荷下則降為 U₀/κ"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "U = ½CV² 與 U = Q²/(2C) 在不同電路邊界條件下的能量演化"
+          ],
+          "empiricalFindings": [
+            "邊緣電場對極化介電質施以向內吸引力，使定電荷下儲存靜電能轉為機械功"
+          ],
+          "hypothesesAndModels": [
+            "均勻線性無損耗介電質與忽略邊緣場之理想平行板模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "標準大學電動力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108333511，確認介電質受力與電池作功分配。"
+        },
+        "verifiedClaims": [
+          "定電壓插入介電質時，電池作功 2(κ−1)U₀ 中一半儲為電容器靜電能增量，另一半對應機械功與電路損耗"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "極化束縛電荷削弱淨電場並提升電容量"
+          ],
+          "empiricalFindings": [
+            "實際介電材料受限於崩潰電場強度與高頻介電損耗"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 C₀=10.0 nF、V₀=100.0 V 同步繪製定電壓與定電荷兩條能量曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "U_{\\mathrm{const\\text{-}V}} = \\frac{1}{2}(\\kappa C_0)V_0^2, \\quad U_{\\mathrm{const\\text{-}Q}} = \\frac{Q_0^2}{2(\\kappa C_0)}",
+        "unitConsistency": "F·V² = C²/F = J，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "C = κC₀; 定電壓 U = κU₀; 定電荷 V = V₀/κ, U = U₀/κ",
+      "numericalMethod": "解析精算：C₀=10.0 nF、V₀=100.0 V（U₀=50.00 μJ）下，κ=2.0 得 100.00 / 25.00 μJ；κ=4.0 得 200.00 / 12.50 μJ；κ=6.0 得 300.00 / 8.33 μJ",
+      "modelAssumptionsAndLimits": "均勻線性無損耗介電質完全填滿平行板間隙，未計入邊緣場修正與介電崩潰"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "拔不拔電池的直覺反差 -> 兩種邊界條件能量公式 -> 四組 κ 定量對照 -> 互動雙曲線模擬器 -> 崩潰電場與介電損耗邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "相對介電常數（Relative Permittivity, κ）",
+        "intuitiveExplanation": "衡量絕緣材料在外電場下極化削弱內部淨電場的能力，使相同幾何電容器的儲電能力放大 κ 倍"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "往電容器裡插入絕緣介電質，儲存能量為何在接電源時變多、斷電源時反而變少？",
+    "interactiveRole": "CapacitorDielectricSimulator 同步呈現定電壓線性上升與定電荷反比下降兩條能量曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "清楚交代電池作功 2(κ−1)U₀ 的能量去向與定電荷下介電質受向內吸引力的物理機制"
+  ],
+  "unconfirmedLimits": [
+    "未納入非線性鐵電材料、極板邊緣場效應與高頻介電損耗"
+  ]
+}

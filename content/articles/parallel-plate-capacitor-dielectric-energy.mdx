@@ -1,0 +1,70 @@
+---
+id: "art-capacitor-dielectric-energy"
+slug: "parallel-plate-capacitor-dielectric-energy"
+version: 1
+publishedDate: "2026-12-26"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "boundary_condition_contrast"
+format: "depth"
+formatBadgeText: "電磁學"
+title: "往電容器裡插入絕緣介電質，儲存能量為何有時變多、有時反而變少？定電壓與定電荷對照"
+subtitle: "比較接電源（定電壓 U = ½CV²）與斷電源（定電荷 U = Q²/(2C)）兩種邊界條件下的能量去向"
+summary: "在平行板電容器間插入相對介電常數為 κ 的均勻線性介電質時，電容量放大為 C = κC₀。然而儲存靜電能的變化完全取決於電路邊界條件：若持續接在定電壓源 V₀（U = ½CV₀²），能量放大為 κ 倍；若先斷開電源維持定電荷 Q₀（U = Q₀²/(2C)），能量反而縮小為 1/κ 倍。以 C₀ = 10.0 nF、V₀ = 100.0 V（U₀ = 50.00 μJ）與 κ = 4.0 為例，定電壓下增至 200.00 μJ，定電荷下則降至 12.50 μJ。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "平行板電容器"
+  - "介電質"
+  - "靜電能"
+  - "邊界條件"
+  - "電磁學"
+difficultyLevel: "intermediate"
+interactiveComponent: "CapacitorDielectricSimulator"
+interactiveType: "capacitor_dielectric_energy"
+estimatedReadTimeMinutes: 9
+leadParagraph: "在相同極板幾何下，將均勻線性絕緣介電質（κ > 1）完整填滿平行板電容器的縫隙時，電容量會放大為 κ 倍；但如果問「電容器裡儲存的能量是變多還是變少？」，答案卻完全取決於你當時有沒有把電池拔掉。"
+quoteLead: "同一個物理動作插入介電質，接上電池時能量放大 κ 倍，拔掉電池時能量縮小為 1/κ——邊界條件決定了能量流向。"
+authors:
+  - name: "MIRARI 電磁學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 介電質極化與兩種電路邊界條件
+
+將相對介電常數（介電係數）為 $\kappa > 1$ 的均勻線性絕緣板完全填滿平行板電容器極板間隙時，外電場使介電質內部產生極化束縛電荷，削弱相同自由電荷下的淨電場，使電容量由真空（或近似空氣）時的 $C_0 = \varepsilon_0 A / d$ 放大為 $C = \kappa C_0$。但儲存靜電能 $U$ 的演變在兩種操作下截然相反：
+
+$$
+U_{\mathrm{const\text{-}V}} = \frac{1}{2} (\kappa C_0) V_0^2 = \kappa U_0, \qquad U_{\mathrm{const\text{-}Q}} = \frac{Q_0^2}{2(\kappa C_0)} = \frac{U_0}{\kappa}
+$$
+
+- **定電荷（先斷開電源，$Q = Q_0$ 守恆）**：極板間邊緣電場會對極化介電質施以向內的吸引力，將介電板拉入縫隙並對外界作正機械功，因此電容器內部的靜電能反而減少至 $U_0 / \kappa$，極板電壓也降至 $V_0 / \kappa$。
+- **定電壓（持續連接電池，$V = V_0$ 固定）**：電容放大迫使電池額外送出 $\Delta Q = (\kappa - 1) C_0 V_0$ 的電荷，電池共作功 $W_{\mathrm{bat}} = \Delta Q \cdot V_0 = 2(\kappa - 1) U_0$；在理想緩慢無耗散過程中，其中一半轉為電容器增加的靜電能 $(\kappa - 1)U_0$，另一半對應拉入介電質所作的機械功（實際過程亦可能伴隨電路耗散）。
+
+## 2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照
+
+取初始真空電容 $C_0 = 10.0\ \mathrm{nF}$、初始電壓 $V_0 = 100.0\ \mathrm{V}$，對應初始電荷 $Q_0 = 1.000\ \mathrm{\mu C}$、初始靜電能 $U_0 = 50.00\ \mathrm{\mu J}$：
+
+- **真空基準（$\kappa = 1.0$）**：$C = 10.0\ \mathrm{nF}$，兩種模式皆為 $U = 50.00\ \mathrm{\mu J}$。
+- **聚乙烯類介電質（$\kappa = 2.0$）**：$C = 20.0\ \mathrm{nF}$；定電壓下 $U = 100.00\ \mathrm{\mu J}$，定電荷下 $V = 50.0\ \mathrm{V}$、$U = 25.00\ \mathrm{\mu J}$。
+- **石英／玻璃類介電質（$\kappa = 4.0$）**：$C = 40.0\ \mathrm{nF}$；定電壓下 $U = 200.00\ \mathrm{\mu J}$，定電荷下 $V = 25.0\ \mathrm{V}$、$U = 12.50\ \mathrm{\mu J}$。
+- **雲母類介電質（$\kappa = 6.0$）**：$C = 60.0\ \mathrm{nF}$；定電壓下 $U = 300.00\ \mathrm{\mu J}$，定電荷下 $V = 16.7\ \mathrm{V}$、$U = 8.33\ \mathrm{\mu J}$。
+
+## 3. 互動實驗：切換定電壓與定電荷比較能量曲線
+
+在下方模擬器中，你可以切換「定電壓（接電源）」與「定電荷（斷電源）」模式並調整介電常數 $\kappa$，即時觀察兩條截然相反的能量曲線與電壓／電荷變化。
+
+<InteractiveExperiment id="CapacitorDielectricSimulator" />
+
+## 4. 模型邊界：線性無損耗介電質與崩潰電場
+
+上述公式假設均勻、各向同性、線性無損耗介電質且忽略極板邊緣場效應（僅在極板面積遠大於間距平方時精確成立）。真實介電材料若承受的內部電場強度超過材料的介電強度（單位 $\mathrm{V/m}$），便會發生絕緣擊穿，且高頻交流下還會伴隨介電損耗發熱。

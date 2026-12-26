@@ -1,0 +1,96 @@
+{
+  "articleId": "art-projectile-optimal-angle",
+  "slug": "projectile-motion-optimal-launch-angle",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-26T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "peerReviewStatus": "標準大學力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Daniel Kleppner & Robert Kolenkow",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139013963，確認二維拋體運動分解與射程推導。"
+        },
+        "verifiedClaims": [
+          "在無空氣阻力且起落點同高的均勻重力場中，斜拋射程 R = v₀²sin(2θ)/g 於 45° 最大，且互補角具有相同射程"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "水平等速與鉛直勻加速的運動獨立性"
+          ],
+          "empiricalFindings": [
+            "實際存在空氣阻力或起點高於落點時，最佳投擲仰角通常低於 45°"
+          ],
+          "hypothesesAndModels": [
+            "無空氣阻力、無自轉且起落點同高的理想拋體模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "peerReviewStatus": "標準大學古典力學教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Crossref / Cambridge University Press DOI: 10.1017/CBO9780511808951，確認拋體最佳仰角與空氣阻力影響。"
+        },
+        "verifiedClaims": [
+          "互補仰角 θ 與 90°−θ 在無阻力平地斜拋中擁有相同水平射程，但最大高度與滯空時間不同"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "sin(2θ) = sin(2(90°−θ)) 的幾何對稱性"
+          ],
+          "empiricalFindings": [
+            "高拋路徑滯空時間較長、最高點較高"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 v₀=20.0 m/s、g=9.81 m/s² 同步繪製主軌跡與互補角軌跡"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "R = \\frac{v_0^2 \\sin(2\\theta)}{g}, \\quad H = \\frac{v_0^2 \\sin^2\\theta}{2g}",
+        "unitConsistency": "(m/s)²/(m/s²) = m，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "R = v₀²sin(2θ)/g, H = v₀²sin²θ/(2g), T = 2v₀sinθ/g",
+      "numericalMethod": "解析精算：v₀=20.0 m/s、g=9.81 m/s² 下，30° 得 R=35.31 m/H=5.10 m/T=2.04 s；45° 得 40.77 m/10.19 m/2.88 s；60° 得 35.31 m/15.29 m/3.53 s；75° 得 20.39 m/19.02 m/3.94 s",
+      "modelAssumptionsAndLimits": "無空氣阻力、起落點同高、忽略地球曲率與科氏力之理想模型"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "水平速度與滯空時間權衡 -> 運動分解與 45° 極值 -> 四組仰角定量對照 -> 互動雙軌跡模擬器 -> 空氣阻力與高度差邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "互補仰角（Complementary Launch Angles）",
+        "intuitiveExplanation": "相加等於 90° 的兩個發射角度（如 30° 與 60°），在無阻力平地斜拋下會落在完全相同的水平距離"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "無空氣阻力平地斜拋為何在 45° 射程最遠，30° 與 60° 落點又剛好相同？",
+    "interactiveRole": "ProjectileRangeSimulator 同步繪製仰角 θ 與互補角 90°−θ 拋物線軌跡"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確限定 45° 與互補角對稱性於無空氣阻力且起落點同高之理想模型，說明真實阻力與高度差使最佳角低於 45°"
+  ],
+  "unconfirmedLimits": [
+    "未納入二次空氣阻力、馬格努斯自轉升力與起落點高度差"
+  ]
+}

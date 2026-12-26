@@ -658,7 +658,7 @@
       }
     ],
     "totalWordCount": 4967,
-    "lastIndexedAt": "2026-12-25T02:13:23.660Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.497Z"
   },
   {
     "id": "art-acoustic-beat-frequency",
@@ -901,7 +901,7 @@
       }
     ],
     "totalWordCount": 1189,
-    "lastIndexedAt": "2026-12-25T02:13:23.664Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.502Z"
   },
   {
     "id": "art-acoustic-doppler-shift",
@@ -1240,7 +1240,7 @@
       }
     ],
     "totalWordCount": 2168,
-    "lastIndexedAt": "2026-12-25T02:13:23.665Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.503Z"
   },
   {
     "id": "art-acoustic-pipe-resonance",
@@ -1486,7 +1486,7 @@
       }
     ],
     "totalWordCount": 1190,
-    "lastIndexedAt": "2026-12-25T02:13:23.669Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.506Z"
   },
   {
     "id": "art-neuron-action-potential",
@@ -1928,7 +1928,7 @@
       }
     ],
     "totalWordCount": 1930,
-    "lastIndexedAt": "2026-12-25T02:13:23.670Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.508Z"
   },
   {
     "id": "art-active-matter-vicsek",
@@ -2804,7 +2804,7 @@
       }
     ],
     "totalWordCount": 6268,
-    "lastIndexedAt": "2026-12-25T02:13:23.673Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.511Z"
   },
   {
     "id": "art-altermagnetism-spin-splitting",
@@ -3558,7 +3558,7 @@
       }
     ],
     "totalWordCount": 5790,
-    "lastIndexedAt": "2026-12-25T02:13:23.679Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.517Z"
   },
   {
     "id": "art-ambient-nickelate-superconductivity",
@@ -4221,7 +4221,7 @@
       }
     ],
     "totalWordCount": 5606,
-    "lastIndexedAt": "2026-12-25T02:13:23.683Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.520Z"
   },
   {
     "id": "art-amoc-tipping-fovs",
@@ -4964,7 +4964,7 @@
       }
     ],
     "totalWordCount": 4961,
-    "lastIndexedAt": "2026-12-25T02:13:23.686Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.523Z"
   },
   {
     "id": "art-amygdala-memory-encoding",
@@ -5500,7 +5500,7 @@
       }
     ],
     "totalWordCount": 2692,
-    "lastIndexedAt": "2026-12-25T02:13:23.689Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.526Z"
   },
   {
     "id": "art-anderson-localization",
@@ -6156,7 +6156,7 @@
       }
     ],
     "totalWordCount": 4276,
-    "lastIndexedAt": "2026-12-25T02:13:23.691Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.528Z"
   },
   {
     "id": "art-angular-momentum-skater",
@@ -6212,7 +6212,7 @@
         "url": "https://fermi.gsfc.nasa.gov/science/eteu/pulsars/"
       }
     ],
-    "contentHash": "efa6b85930dc61cb8e1980cbc798f920e9c2858cbc2ba2b5a15b896518ce7a7b",
+    "contentHash": "eb9e37db998ef4b272c307f847259424c1bc55dd10e7342eae4ca51736691f49",
     "sections": [
       {
         "id": "sec-1-d52aee",
@@ -6406,7 +6406,7 @@
       }
     ],
     "totalWordCount": 1335,
-    "lastIndexedAt": "2026-12-25T02:13:23.693Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.531Z"
   },
   {
     "id": "art-archimedes-iceberg-buoyancy",
@@ -6674,7 +6674,7 @@
       }
     ],
     "totalWordCount": 1247,
-    "lastIndexedAt": "2026-12-25T02:13:23.695Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.532Z"
   },
   {
     "id": "art-arrhenius-activation-energy",
@@ -6968,7 +6968,7 @@
       }
     ],
     "totalWordCount": 2506,
-    "lastIndexedAt": "2026-12-25T02:13:23.696Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.533Z"
   },
   {
     "id": "art-atp-synthase-rotary",
@@ -7650,7 +7650,7 @@
       }
     ],
     "totalWordCount": 3670,
-    "lastIndexedAt": "2026-12-25T02:13:23.700Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.536Z"
   },
   {
     "id": "art-attosecond-hhg",
@@ -8274,7 +8274,7 @@
       }
     ],
     "totalWordCount": 4727,
-    "lastIndexedAt": "2026-12-25T02:13:23.701Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.538Z"
   },
   {
     "id": "art-bacterial-chemotaxis",
@@ -9312,7 +9312,7 @@
       }
     ],
     "totalWordCount": 7882,
-    "lastIndexedAt": "2026-12-25T02:13:23.704Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.542Z"
   },
   {
     "id": "art-barometric-scale-height",
@@ -9566,7 +9566,7 @@
       }
     ],
     "totalWordCount": 1109,
-    "lastIndexedAt": "2026-12-25T02:13:23.708Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.545Z"
   },
   {
     "id": "art-bb84-quantum-key-distribution",
@@ -10113,7 +10113,7 @@
       }
     ],
     "totalWordCount": 3704,
-    "lastIndexedAt": "2026-12-25T02:13:23.710Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.547Z"
   },
   {
     "id": "art-bcs-superconductivity",
@@ -10901,7 +10901,7 @@
       }
     ],
     "totalWordCount": 4019,
-    "lastIndexedAt": "2026-12-25T02:13:23.713Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.550Z"
   },
   {
     "id": "art-beer-lambert-spectrophotometry",
@@ -11220,7 +11220,7 @@
       }
     ],
     "totalWordCount": 2520,
-    "lastIndexedAt": "2026-12-25T02:13:23.715Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.552Z"
   },
   {
     "id": "art-bell-inequality-entanglement",
@@ -11960,7 +11960,7 @@
       }
     ],
     "totalWordCount": 4130,
-    "lastIndexedAt": "2026-12-25T02:13:23.719Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.556Z"
   },
   {
     "id": "art-bz-chemical-oscillator",
@@ -12481,7 +12481,7 @@
       }
     ],
     "totalWordCount": 3103,
-    "lastIndexedAt": "2026-12-25T02:13:23.721Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.558Z"
   },
   {
     "id": "art-bernoulli-venturi-pressure",
@@ -12829,7 +12829,7 @@
       }
     ],
     "totalWordCount": 2609,
-    "lastIndexedAt": "2026-12-25T02:13:23.723Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.560Z"
   },
   {
     "id": "art-biomolecular-condensates",
@@ -13631,7 +13631,7 @@
       }
     ],
     "totalWordCount": 5300,
-    "lastIndexedAt": "2026-12-25T02:13:23.726Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.563Z"
   },
   {
     "id": "art-biomolecular-diffusion-af3",
@@ -14104,7 +14104,7 @@
       }
     ],
     "totalWordCount": 3276,
-    "lastIndexedAt": "2026-12-25T02:13:23.728Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.568Z"
   },
   {
     "id": "art-bismuth-sulfide-photovoltaics",
@@ -14736,7 +14736,7 @@
       }
     ],
     "totalWordCount": 2919,
-    "lastIndexedAt": "2026-12-25T02:13:23.729Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.572Z"
   },
   {
     "id": "art-blackbody-planck-quantum",
@@ -15457,7 +15457,7 @@
       }
     ],
     "totalWordCount": 5352,
-    "lastIndexedAt": "2026-12-25T02:13:23.731Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.575Z"
   },
   {
     "id": "art-boson-sampling-quantum",
@@ -16173,7 +16173,7 @@
       }
     ],
     "totalWordCount": 3703,
-    "lastIndexedAt": "2026-12-25T02:13:23.734Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.580Z"
   },
   {
     "id": "art-brachistochrone-variational",
@@ -16924,7 +16924,7 @@
       }
     ],
     "totalWordCount": 4608,
-    "lastIndexedAt": "2026-12-25T02:13:23.738Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.585Z"
   },
   {
     "id": "art-bragg-diffraction-xray",
@@ -17368,7 +17368,7 @@
       }
     ],
     "totalWordCount": 3085,
-    "lastIndexedAt": "2026-12-25T02:13:23.740Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.588Z"
   },
   {
     "id": "art-brewster-angle-fresnel",
@@ -17763,7 +17763,7 @@
       }
     ],
     "totalWordCount": 2882,
-    "lastIndexedAt": "2026-12-25T02:13:23.742Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.591Z"
   },
   {
     "id": "art-bridge-rna-is110",
@@ -18625,7 +18625,7 @@
       }
     ],
     "totalWordCount": 6060,
-    "lastIndexedAt": "2026-12-25T02:13:23.744Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.595Z"
   },
   {
     "id": "art-brownian-ratchet-motors",
@@ -19330,7 +19330,7 @@
       }
     ],
     "totalWordCount": 3332,
-    "lastIndexedAt": "2026-12-25T02:13:23.747Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.603Z"
   },
   {
     "id": "art-car-t-immunology",
@@ -19906,7 +19906,7 @@
       }
     ],
     "totalWordCount": 3087,
-    "lastIndexedAt": "2026-12-25T02:13:23.748Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.606Z"
   },
   {
     "id": "art-carnot-cycle-efficiency",
@@ -20238,7 +20238,7 @@
       }
     ],
     "totalWordCount": 2258,
-    "lastIndexedAt": "2026-12-25T02:13:23.750Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.611Z"
   },
   {
     "id": "art-casimir-vacuum-force",
@@ -20811,7 +20811,7 @@
       }
     ],
     "totalWordCount": 3944,
-    "lastIndexedAt": "2026-12-25T02:13:23.755Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.618Z"
   },
   {
     "id": "art-cellular-automata-universality",
@@ -21451,7 +21451,7 @@
       }
     ],
     "totalWordCount": 4616,
-    "lastIndexedAt": "2026-12-25T02:13:23.757Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.620Z"
   },
   {
     "id": "art-central-limit-theorem-galton",
@@ -21878,7 +21878,7 @@
       }
     ],
     "totalWordCount": 2968,
-    "lastIndexedAt": "2026-12-25T02:13:23.759Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.622Z"
   },
   {
     "id": "art-chandrasekhar-limit",
@@ -22598,7 +22598,7 @@
       }
     ],
     "totalWordCount": 3556,
-    "lastIndexedAt": "2026-12-25T02:13:23.760Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.627Z"
   },
   {
     "id": "art-chaos-double-pendulum",
@@ -23121,7 +23121,7 @@
       }
     ],
     "totalWordCount": 2065,
-    "lastIndexedAt": "2026-12-25T02:13:23.762Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.630Z"
   },
   {
     "id": "art-cherenkov-radiation",
@@ -23802,7 +23802,7 @@
       }
     ],
     "totalWordCount": 4353,
-    "lastIndexedAt": "2026-12-25T02:13:23.764Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.632Z"
   },
   {
     "id": "art-chladni-vibrating-plate-modes",
@@ -24200,7 +24200,7 @@
       }
     ],
     "totalWordCount": 3252,
-    "lastIndexedAt": "2026-12-25T02:13:23.766Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.634Z"
   },
   {
     "id": "art-circadian-feedback-oscillator",
@@ -24735,7 +24735,7 @@
       }
     ],
     "totalWordCount": 3671,
-    "lastIndexedAt": "2026-12-25T02:13:23.767Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.637Z"
   },
   {
     "id": "art-clausius-clapeyron-phase-boiling",
@@ -25146,7 +25146,7 @@
       }
     ],
     "totalWordCount": 3841,
-    "lastIndexedAt": "2026-12-25T02:13:23.769Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.639Z"
   },
   {
     "id": "art-compressed-sensing-l1",
@@ -26073,7 +26073,7 @@
       }
     ],
     "totalWordCount": 6694,
-    "lastIndexedAt": "2026-12-25T02:13:23.772Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.644Z"
   },
   {
     "id": "art-compton-scattering-photon",
@@ -26379,7 +26379,7 @@
       }
     ],
     "totalWordCount": 2831,
-    "lastIndexedAt": "2026-12-25T02:13:23.775Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.649Z"
   },
   {
     "id": "art-coriolis-geostrophic",
@@ -27052,7 +27052,7 @@
       }
     ],
     "totalWordCount": 3371,
-    "lastIndexedAt": "2026-12-25T02:13:23.776Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.651Z"
   },
   {
     "id": "art-crispr-prime-editing",
@@ -28162,7 +28162,7 @@
       }
     ],
     "totalWordCount": 5882,
-    "lastIndexedAt": "2026-12-25T02:13:23.779Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.655Z"
   },
   {
     "id": "art-cyclotron-lorentz-motion",
@@ -28213,7 +28213,7 @@
         "url": "https://doi.org/10.1017/9781108333511"
       }
     ],
-    "contentHash": "9148f3558c364792474ecda008d88865e3b7af3adce90b96212b66fa85e06faf",
+    "contentHash": "6759c1a79cfb30f0d6c2b90fc1342ec8770efbcc9f5aba51a7ad9968763ed87a",
     "sections": [
       {
         "id": "sec-1-814fc2",
@@ -28391,7 +28391,7 @@
       }
     ],
     "totalWordCount": 1096,
-    "lastIndexedAt": "2026-12-25T02:13:23.782Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.663Z"
   },
   {
     "id": "art-damped-harmonic-oscillator",
@@ -28708,7 +28708,7 @@
       }
     ],
     "totalWordCount": 2111,
-    "lastIndexedAt": "2026-12-25T02:13:23.783Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.664Z"
   },
   {
     "id": "art-de-broglie-electron-microscopy",
@@ -28977,7 +28977,7 @@
       }
     ],
     "totalWordCount": 1925,
-    "lastIndexedAt": "2026-12-25T02:13:23.784Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.666Z"
   },
   {
     "id": "art-decibel-sound-intensity",
@@ -29245,7 +29245,7 @@
       }
     ],
     "totalWordCount": 1337,
-    "lastIndexedAt": "2026-12-25T02:13:23.785Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.669Z"
   },
   {
     "id": "art-desi-bao-dark-energy",
@@ -29867,7 +29867,7 @@
       }
     ],
     "totalWordCount": 4769,
-    "lastIndexedAt": "2026-12-25T02:13:23.786Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.672Z"
   },
   {
     "id": "art-diffraction-grating",
@@ -30111,7 +30111,7 @@
       }
     ],
     "totalWordCount": 1234,
-    "lastIndexedAt": "2026-12-25T02:13:23.791Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.683Z"
   },
   {
     "id": "art-donnan-osmosis",
@@ -30767,7 +30767,7 @@
       }
     ],
     "totalWordCount": 4846,
-    "lastIndexedAt": "2026-12-25T02:13:23.792Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.684Z"
   },
   {
     "id": "art-drosophila-connectome-flywire",
@@ -31411,7 +31411,7 @@
       }
     ],
     "totalWordCount": 4740,
-    "lastIndexedAt": "2026-12-25T02:13:23.794Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.687Z"
   },
   {
     "id": "art-earth-inner-core-backtracking",
@@ -32283,7 +32283,7 @@
       }
     ],
     "totalWordCount": 6116,
-    "lastIndexedAt": "2026-12-25T02:13:23.796Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.689Z"
   },
   {
     "id": "art-entorhinal-grid-cells",
@@ -32791,7 +32791,7 @@
       }
     ],
     "totalWordCount": 2970,
-    "lastIndexedAt": "2026-12-25T02:13:23.798Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.695Z"
   },
   {
     "id": "art-escape-velocity-gravity",
@@ -33072,7 +33072,7 @@
       }
     ],
     "totalWordCount": 1179,
-    "lastIndexedAt": "2026-12-25T02:13:23.799Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.698Z"
   },
   {
     "id": "art-eht-polarization-magnetic-fields",
@@ -33871,7 +33871,7 @@
       }
     ],
     "totalWordCount": 4301,
-    "lastIndexedAt": "2026-12-25T02:13:23.800Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.701Z"
   },
   {
     "id": "art-faraday-eddy-current",
@@ -34170,7 +34170,7 @@
       }
     ],
     "totalWordCount": 1551,
-    "lastIndexedAt": "2026-12-25T02:13:23.801Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.706Z"
   },
   {
     "id": "art-faraday-parametric-waves",
@@ -34860,7 +34860,7 @@
       }
     ],
     "totalWordCount": 4638,
-    "lastIndexedAt": "2026-12-25T02:13:23.803Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.713Z"
   },
   {
     "id": "art-faraday-electrolysis-stoichiometry",
@@ -35090,7 +35090,7 @@
       }
     ],
     "totalWordCount": 1767,
-    "lastIndexedAt": "2026-12-25T02:13:23.805Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.717Z"
   },
   {
     "id": "art-feynman-path-integral",
@@ -35688,7 +35688,7 @@
       }
     ],
     "totalWordCount": 4351,
-    "lastIndexedAt": "2026-12-25T02:13:23.806Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.719Z"
   },
   {
     "id": "art-ficks-law-diffusion-msd",
@@ -35957,7 +35957,7 @@
       }
     ],
     "totalWordCount": 2178,
-    "lastIndexedAt": "2026-12-25T02:13:23.809Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.722Z"
   },
   {
     "id": "art-fourier-heat-conduction",
@@ -36198,7 +36198,7 @@
       }
     ],
     "totalWordCount": 1135,
-    "lastIndexedAt": "2026-12-25T02:13:23.810Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.723Z"
   },
   {
     "id": "art-fput-recurrence",
@@ -36799,7 +36799,7 @@
       }
     ],
     "totalWordCount": 4128,
-    "lastIndexedAt": "2026-12-25T02:13:23.811Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.727Z"
   },
   {
     "id": "art-gencast-diffusion-weather",
@@ -37459,7 +37459,7 @@
       }
     ],
     "totalWordCount": 5405,
-    "lastIndexedAt": "2026-12-25T02:13:23.814Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.731Z"
   },
   {
     "id": "art-gibbs-fourier-overshoot",
@@ -38134,7 +38134,7 @@
       }
     ],
     "totalWordCount": 4390,
-    "lastIndexedAt": "2026-12-25T02:13:23.816Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.736Z"
   },
   {
     "id": "art-glymphatic-sleep-waves",
@@ -38765,7 +38765,7 @@
       }
     ],
     "totalWordCount": 4765,
-    "lastIndexedAt": "2026-12-25T02:13:23.821Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.745Z"
   },
   {
     "id": "art-gravitational-waves-kerr",
@@ -39378,7 +39378,7 @@
       }
     ],
     "totalWordCount": 3547,
-    "lastIndexedAt": "2026-12-25T02:13:23.822Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.748Z"
   },
   {
     "id": "art-gw230529-mass-gap",
@@ -40090,7 +40090,7 @@
       }
     ],
     "totalWordCount": 5188,
-    "lastIndexedAt": "2026-12-25T02:13:23.825Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.750Z"
   },
   {
     "id": "art-hagen-poiseuille-laminar-flow",
@@ -40385,7 +40385,272 @@
       }
     ],
     "totalWordCount": 2232,
-    "lastIndexedAt": "2026-12-25T02:13:23.827Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.753Z"
+  },
+  {
+    "id": "art-hall-effect-carriers",
+    "slug": "hall-effect-transverse-voltage-carriers",
+    "version": 1,
+    "publishedDate": "2026-12-26",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "transverse_field_probe",
+    "format": "depth",
+    "formatBadgeText": "電磁學與凝態物理",
+    "title": "電流流過磁場時為何會在側邊長出橫向電壓？霍爾效應與載子正負號判定",
+    "subtitle": "從洛倫茲力平衡推導霍爾電壓 V_H = IB/(nqt)，看懂為何半導體感測器比純銅靈敏數百萬倍",
+    "summary": "當電流 I 垂直穿過均勻磁場 B 時，載子受洛倫茲力偏轉並在導體兩側累積電荷，建立橫向霍爾電場直到電力與磁力平衡，產生霍爾電壓 V_H = IB/(nqt)。以電流 1.00 A、厚度 1.00 mm、磁場 0.50 T 為例，載子濃度高達 8.47×10²⁸ m⁻³ 的純銅僅產生約 0.037 μV，而濃度 1.00×10²² m⁻³ 的摻雜矽片則可達 312.1 mV。",
+    "topicIds": [
+      "topic-electromagnetism"
+    ],
+    "tags": [
+      "霍爾效應",
+      "洛倫茲力",
+      "載子濃度",
+      "半導體感測器",
+      "電磁學"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "HallEffectSimulator",
+    "interactiveType": "hall_effect_transverse",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "只看電線兩端的電阻，你無法分辨電流究竟是負電的電子往左跑，還是正電的電洞往右跑。但只要對通電薄片加上垂直磁場，薄片左右兩側立刻會冒出可量測的橫向電壓，其正負號直接揭露了主要載子的電性。",
+    "quoteLead": "霍爾電壓與載子濃度 n 成反比——這正是為何無刷馬達轉子位置偵測與汽車輪速感測器等霍爾感測元件選用半導體，而非導電最好的純銅。",
+    "authors": [
+      {
+        "name": "MIRARI 電磁學與凝態組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "url": "https://doi.org/10.1017/CBO9781139012973"
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "url": "https://doi.org/10.1017/9781108333511"
+      }
+    ],
+    "contentHash": "dbd5d1dc6fa6ec37e942945627bf995b1ab582a390d903e51318803c21a762dd",
+    "sections": [
+      {
+        "id": "sec-1-634b78",
+        "title": "1. 洛倫茲力平衡與霍爾電壓公式",
+        "level": 2,
+        "paragraphs": [
+          "考慮一片寬度為 $w$（沿 $y$ 軸）、厚度為 $t$（沿 $z$ 軸）的矩形薄片，沿 $+x$ 方向通入穩定電流 $I$，並施加沿 $+z$ 方向垂直於片面的均勻磁場 $B$。在單一主導載子、均勻漂移速度的理想模型下，電流與載子濃度 $n$、單一載子電量 $q$ 及平均漂移速度 $v_d$ 滿足 $I = n |q| v_d w t$。當載子受磁洛倫茲力 $q(\\mathbf{v}_d \\times \\mathbf{B})$ 偏向薄片一側時，兩側累積的異號電荷會建立橫向霍爾電場 $E_H$；待達到穩態平衡，橫向電力與磁力抵消（$|q|E_H = |q|v_d B$），以 $V_H = V(-y) - V(+y)$ 定義橫向霍爾電壓時：",
+          "$$\nV_H = \\frac{I B}{n q t}\n$$",
+          "若接線極性對調或磁場方向翻轉，量測到的 $V_H$ 符號也會隨之反轉。在上述固定座標與單一主導載子近似下，正載子（電洞，$q = +e$）與負載子（電子，$q = -e$）漂移方向相反，但受磁力偏轉指向同一側，因此橫向電壓符號恰好相反，成為區分 $n$ 型與 $p$ 型半導體的標準工具（但不可直接套用於同時含多載子補償的金屬或本徵半導體）。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-fc6c1984",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-1-634b78",
+            "sectionTitle": "1. 洛倫茲力平衡與霍爾電壓公式",
+            "paragraphIndex": 0,
+            "exactQuote": "考慮一片寬度為 $w$（沿 $y$ 軸）、厚度為 $t$（沿 $z$ 軸）的矩形薄片，沿 $+x$ 方向通入穩定電流 $I$，並施加沿 $+z$ 方向垂直於片面的均勻磁場 $B$。",
+            "charStart": 0,
+            "charEnd": 90,
+            "contentHash": "fc6c1984954230d76630ba103f8d9b81224839653d0025f86690a13e4230b148",
+            "contextNote": "1. 洛倫茲力平衡與霍爾電壓公式 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-bd1a4681",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-1-634b78",
+            "sectionTitle": "1. 洛倫茲力平衡與霍爾電壓公式",
+            "paragraphIndex": 0,
+            "exactQuote": "在單一主導載子、均勻漂移速度的理想模型下，電流與載子濃度 $n$、單一載子電量 $q$ 及平均漂移速度 $v_d$ 滿足 $I = n |q| v_d w t$。",
+            "charStart": 91,
+            "charEnd": 172,
+            "contentHash": "bd1a4681726bab0ba0adfaeecd290f53a014444f00e6e0f6ba0275d68c72575a",
+            "contextNote": "1. 洛倫茲力平衡與霍爾電壓公式 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-abb86587",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-1-634b78",
+            "sectionTitle": "1. 洛倫茲力平衡與霍爾電壓公式",
+            "paragraphIndex": 0,
+            "exactQuote": "當載子受磁洛倫茲力 $q(\\mathbf{v}_d \\times \\mathbf{B})$ 偏向薄片一側時，兩側累積的異號電荷會建立橫向霍爾電場 $E_H$；待達到穩態平衡，橫向電力與磁力抵消（$|q|E_H = |q|v_d B$），以 $V_H = V(-y) - V(+y)$ 定義橫向霍爾電壓時：",
+            "charStart": 173,
+            "charEnd": 325,
+            "contentHash": "abb865879784b4237f651cbd2d2293d186b17d6bc21664ac2433ffcea0afea07",
+            "contextNote": "1. 洛倫茲力平衡與霍爾電壓公式 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-81d0f166",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-1-634b78",
+            "sectionTitle": "1. 洛倫茲力平衡與霍爾電壓公式",
+            "paragraphIndex": 2,
+            "exactQuote": "若接線極性對調或磁場方向翻轉，量測到的 $V_H$ 符號也會隨之反轉。",
+            "charStart": 651,
+            "charEnd": 686,
+            "contentHash": "81d0f1669f694a0ff06109c968e20056cfd844a98a6474d0c1fcdb81dd6441bc",
+            "contextNote": "1. 洛倫茲力平衡與霍爾電壓公式 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-ab3c5d62",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-1-634b78",
+            "sectionTitle": "1. 洛倫茲力平衡與霍爾電壓公式",
+            "paragraphIndex": 2,
+            "exactQuote": "在上述固定座標與單一主導載子近似下，正載子（電洞，$q = +e$）與負載子（電子，$q = -e$）漂移方向相反，但受磁力偏轉指向同一側，因此橫向電壓符號恰好相反，成為區分 $n$ 型與 $p$ 型半導體的標準工具（但不可直接套用於同時含多載子補償的金屬或本徵半導體）。",
+            "charStart": 687,
+            "charEnd": 823,
+            "contentHash": "ab3c5d629fb5b29535a44ede800c03d164e33dd73cd15b7221c776f0de77306e",
+            "contextNote": "1. 洛倫茲力平衡與霍爾電壓公式 · 第 3 段"
+          }
+        ],
+        "formulas": [
+          "$$\nV_H = \\frac{I B}{n q t}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-41ab9e",
+        "title": "2. 純銅與摻雜矽片的定量對照",
+        "level": 2,
+        "paragraphs": [
+          "固定通過薄片的電流 $I = 1.00\\ \\mathrm{A}$、片厚 $t = 1.00\\ \\mathrm{mm}$（$1.00 \\times 10^{-3}\\ \\mathrm{m}$）、基本電荷 $|q| = 1.602176634 \\times 10^{-19}\\ \\mathrm{C}$，代入單一載子霍爾公式：",
+          "- **純銅（$n = 8.47 \\times 10^{28}\\ \\mathrm{m^{-3}}$，$B = 0.50\\ \\mathrm{T}$）**：$|V_H| \\approx 0.037\\ \\mathrm{\\mu V}$，訊號極其微弱，難以直接作為小型磁場感測元件。\n- **摻雜矽（$n = 1.00 \\times 10^{22}\\ \\mathrm{m^{-3}}$，$B = 0.50\\ \\mathrm{T}$）**：$|V_H| = 312.1\\ \\mathrm{mV}$，比相同幾何與磁場下的純銅高出超過八百萬倍。\n- **摻雜矽加倍磁場（$n = 1.00 \\times 10^{22}\\ \\mathrm{m^{-3}}$，$B = 1.00\\ \\mathrm{T}$）**：$|V_H| = 624.2\\ \\mathrm{mV}$，與磁場強度呈嚴格線性正比。\n- **重摻雜矽（$n = 1.00 \\times 10^{23}\\ \\mathrm{m^{-3}}$，$B = 0.50\\ \\mathrm{T}$）**：載子濃度增為十倍時，$|V_H|$ 降為十分之一，即 $31.21\\ \\mathrm{mV}$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-0eb48b10",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-2-41ab9e",
+            "sectionTitle": "2. 純銅與摻雜矽片的定量對照",
+            "paragraphIndex": 0,
+            "exactQuote": "固定通過薄片的電流 $I = 1.00\\ \\mathrm{A}$、片厚 $t = 1.00\\ \\mathrm{mm}$（$1.00 \\times 10^{-3}\\ \\mathrm{m}$）、基本電荷 $|q| = 1.602176634 \\times 10^{-19}\\ \\mathrm{C}$，代入單一載子霍爾公式：",
+            "charStart": 997,
+            "charEnd": 1156,
+            "contentHash": "0eb48b1047c96d5378933557b7b93feeb60a3c6546e3c2566b4df0865ac7361f",
+            "contextNote": "2. 純銅與摻雜矽片的定量對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-8ebeb6dc",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-2-41ab9e",
+            "sectionTitle": "2. 純銅與摻雜矽片的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **純銅（$n = 8.47 \\times 10^{28}\\ \\mathrm{m^{-3}}$，$B = 0.50\\ \\mathrm{T}$）**：$|V_H| \\approx 0.037\\ \\mathrm{\\mu V}$，訊號極其微弱，難以直接作為小型磁場感測元件。",
+            "charStart": 1318,
+            "charEnd": 1454,
+            "contentHash": "8ebeb6dca62f4c4b000cba8f186440d8309f1f0fb99fb53fafd1ca84fad54d5e",
+            "contextNote": "2. 純銅與摻雜矽片的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-67f07f00",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-2-41ab9e",
+            "sectionTitle": "2. 純銅與摻雜矽片的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **摻雜矽（$n = 1.00 \\times 10^{22}\\ \\mathrm{m^{-3}}$，$B = 0.50\\ \\mathrm{T}$）**：$|V_H| = 312.1\\ \\mathrm{mV}$，比相同幾何與磁場下的純銅高出超過八百萬倍。",
+            "charStart": 1455,
+            "charEnd": 1582,
+            "contentHash": "67f07f00fdcde0fc70f75b19aecd236bd4df3489b0db6ebdfb9a2f85a562a728",
+            "contextNote": "2. 純銅與摻雜矽片的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-d327c7cc",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-2-41ab9e",
+            "sectionTitle": "2. 純銅與摻雜矽片的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **摻雜矽加倍磁場（$n = 1.00 \\times 10^{22}\\ \\mathrm{m^{-3}}$，$B = 1.00\\ \\mathrm{T}$）**：$|V_H| = 624.2\\ \\mathrm{mV}$，與磁場強度呈嚴格線性正比。",
+            "charStart": 1583,
+            "charEnd": 1706,
+            "contentHash": "d327c7cca126de8d382ce59ee36f862636524e0b1adc35e1f8fd4463ac471ed7",
+            "contextNote": "2. 純銅與摻雜矽片的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-5fe2adbb",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-2-41ab9e",
+            "sectionTitle": "2. 純銅與摻雜矽片的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **重摻雜矽（$n = 1.00 \\times 10^{23}\\ \\mathrm{m^{-3}}$，$B = 0.50\\ \\mathrm{T}$）**：載子濃度增為十倍時，$|V_H|$ 降為十分之一，即 $31.21\\ \\mathrm{mV}$。",
+            "charStart": 1707,
+            "charEnd": 1833,
+            "contentHash": "5fe2adbb5595e5210bd0611cc8dd9395113dc4d8804c676de04b762b35b2a57f",
+            "contextNote": "2. 純銅與摻雜矽片的定量對照 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-b2a74b",
+        "title": "3. 互動實驗：調整磁場與載子濃度觀察霍爾電壓",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以切換 $n$ 型電子與 $p$ 型電洞，調整磁場強度 $B$ 與半導體載子濃度 $n$，觀察霍爾電壓 $V_H$ 的正負極性與線性變化。",
+          "<InteractiveExperiment id=\"HallEffectSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-fa2ff589",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-3-b2a74b",
+            "sectionTitle": "3. 互動實驗：調整磁場與載子濃度觀察霍爾電壓",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以切換 $n$ 型電子與 $p$ 型電洞，調整磁場強度 $B$ 與半導體載子濃度 $n$，觀察霍爾電壓 $V_H$ 的正負極性與線性變化。",
+            "charStart": 2351,
+            "charEnd": 2430,
+            "contentHash": "fa2ff589da5133265aa804a4061ff0c94d9900b214140bdc789646e9a1a97db8",
+            "contextNote": "3. 互動實驗：調整磁場與載子濃度觀察霍爾電壓 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "HallEffectSimulator"
+      },
+      {
+        "id": "sec-4-0efb49",
+        "title": "4. 模型邊界：雙載子補償與幾何效應",
+        "level": 2,
+        "paragraphs": [
+          "上述公式假設單一種類載子、均勻空間分布且長寬比足夠大以忽略電極短路效應。真實本徵半導體或部分金屬同時存在電子與電洞兩種載子，實際霍爾係數須由兩者的濃度與遷移率加權決定；此外，在極低溫與強磁場下的二維電子氣中，霍爾電阻還會出現平台狀的量子霍爾效應。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-6cd38e4d",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-4-0efb49",
+            "sectionTitle": "4. 模型邊界：雙載子補償與幾何效應",
+            "paragraphIndex": 0,
+            "exactQuote": "上述公式假設單一種類載子、均勻空間分布且長寬比足夠大以忽略電極短路效應。",
+            "charStart": 2512,
+            "charEnd": 2548,
+            "contentHash": "6cd38e4d9071ac43e265c44711574c1934386bd016e9169f22b085e010e1c0f0",
+            "contextNote": "4. 模型邊界：雙載子補償與幾何效應 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-70801848",
+            "articleId": "art-hall-effect-carriers",
+            "sectionId": "sec-4-0efb49",
+            "sectionTitle": "4. 模型邊界：雙載子補償與幾何效應",
+            "paragraphIndex": 0,
+            "exactQuote": "真實本徵半導體或部分金屬同時存在電子與電洞兩種載子，實際霍爾係數須由兩者的濃度與遷移率加權決定；此外，在極低溫與強磁場下的二維電子氣中，霍爾電阻還會出現平台狀的量子霍爾效應。",
+            "charStart": 2549,
+            "charEnd": 2636,
+            "contentHash": "708018484ec251dd76bbb63e0f767734507333d008a56560944255088334c432",
+            "contextNote": "4. 模型邊界：雙載子補償與幾何效應 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1390,
+    "lastIndexedAt": "2026-12-26T02:05:56.754Z"
   },
   {
     "id": "art-hardy-weinberg-equilibrium",
@@ -40753,7 +41018,7 @@
       }
     ],
     "totalWordCount": 2344,
-    "lastIndexedAt": "2026-12-25T02:13:23.828Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.756Z"
   },
   {
     "id": "art-hawk-dove-ess",
@@ -41754,7 +42019,7 @@
       }
     ],
     "totalWordCount": 2689,
-    "lastIndexedAt": "2026-12-25T02:13:23.829Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.758Z"
   },
   {
     "id": "art-henderson-hasselbalch-buffer",
@@ -42049,7 +42314,7 @@
       }
     ],
     "totalWordCount": 2195,
-    "lastIndexedAt": "2026-12-25T02:13:23.830Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.760Z"
   },
   {
     "id": "art-henrys-law-gas-solubility",
@@ -42363,7 +42628,7 @@
       }
     ],
     "totalWordCount": 2797,
-    "lastIndexedAt": "2026-12-25T02:13:23.831Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.761Z"
   },
   {
     "id": "art-hofstadter-butterfly",
@@ -43038,7 +43303,7 @@
       }
     ],
     "totalWordCount": 4279,
-    "lastIndexedAt": "2026-12-25T02:13:23.833Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.764Z"
   },
   {
     "id": "art-hohmann-transfer-orbit",
@@ -43373,7 +43638,7 @@
       }
     ],
     "totalWordCount": 2963,
-    "lastIndexedAt": "2026-12-25T02:13:23.835Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.768Z"
   },
   {
     "id": "art-hookes-law-springs",
@@ -43646,7 +43911,7 @@
       }
     ],
     "totalWordCount": 1329,
-    "lastIndexedAt": "2026-12-25T02:13:23.836Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.770Z"
   },
   {
     "id": "art-hydrogen-balmer-rydberg",
@@ -43901,7 +44166,7 @@
       }
     ],
     "totalWordCount": 1477,
-    "lastIndexedAt": "2026-12-25T02:13:23.837Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.771Z"
   },
   {
     "id": "art-ideal-transformer",
@@ -44169,7 +44434,7 @@
       }
     ],
     "totalWordCount": 1353,
-    "lastIndexedAt": "2026-12-25T02:13:23.838Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.772Z"
   },
   {
     "id": "art-insect-flight-lev",
@@ -45269,7 +45534,7 @@
       }
     ],
     "totalWordCount": 6968,
-    "lastIndexedAt": "2026-12-25T02:13:23.844Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.775Z"
   },
   {
     "id": "art-inverse-square-irradiance",
@@ -45331,7 +45596,7 @@
         "url": "https://science.nasa.gov/mission/juno/"
       }
     ],
-    "contentHash": "40c60282ea4e551a2e7464dde675a0afc4bf3f7dab9a381a314269755db6bd2c",
+    "contentHash": "42bce1b954857978bbbc9e440bd07d95d1f2343f8dabea4146bcf8dd2eb041cc",
     "sections": [
       {
         "id": "sec-1-effe95",
@@ -45558,7 +45823,7 @@
       }
     ],
     "totalWordCount": 1154,
-    "lastIndexedAt": "2026-12-25T02:13:23.847Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.778Z"
   },
   {
     "id": "art-ising-2d-criticality",
@@ -46242,7 +46507,7 @@
       }
     ],
     "totalWordCount": 4728,
-    "lastIndexedAt": "2026-12-25T02:13:23.848Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.780Z"
   },
   {
     "id": "art-joule-high-voltage-transmission",
@@ -46509,7 +46774,7 @@
       }
     ],
     "totalWordCount": 1815,
-    "lastIndexedAt": "2026-12-25T02:13:23.851Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.782Z"
   },
   {
     "id": "art-jwst-cosmos-web-lensing",
@@ -47161,7 +47426,7 @@
       }
     ],
     "totalWordCount": 3591,
-    "lastIndexedAt": "2026-12-25T02:13:23.853Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.784Z"
   },
   {
     "id": "art-jwst-jades-gs-z14",
@@ -47830,7 +48095,7 @@
       }
     ],
     "totalWordCount": 5781,
-    "lastIndexedAt": "2026-12-25T02:13:23.861Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.793Z"
   },
   {
     "id": "art-karman-vortex-street",
@@ -48459,7 +48724,7 @@
       }
     ],
     "totalWordCount": 4293,
-    "lastIndexedAt": "2026-12-25T02:13:23.864Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.796Z"
   },
   {
     "id": "art-katrin-neutrino-mass",
@@ -49128,7 +49393,7 @@
       }
     ],
     "totalWordCount": 4910,
-    "lastIndexedAt": "2026-12-25T02:13:23.866Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.799Z"
   },
   {
     "id": "art-kdv-soliton",
@@ -49785,7 +50050,7 @@
       }
     ],
     "totalWordCount": 4300,
-    "lastIndexedAt": "2026-12-25T02:13:23.868Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.801Z"
   },
   {
     "id": "art-keplers-third-law-period",
@@ -50042,7 +50307,7 @@
       }
     ],
     "totalWordCount": 1966,
-    "lastIndexedAt": "2026-12-25T02:13:23.875Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.803Z"
   },
   {
     "id": "art-kimura-neutral-evolution",
@@ -50908,7 +51173,7 @@
       }
     ],
     "totalWordCount": 4314,
-    "lastIndexedAt": "2026-12-25T02:13:23.877Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.806Z"
   },
   {
     "id": "art-kpz-surface-growth",
@@ -51680,7 +51945,7 @@
       }
     ],
     "totalWordCount": 5510,
-    "lastIndexedAt": "2026-12-25T02:13:23.879Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.811Z"
   },
   {
     "id": "art-kuramoto-synchronization",
@@ -52403,7 +52668,7 @@
       }
     ],
     "totalWordCount": 4597,
-    "lastIndexedAt": "2026-12-25T02:13:23.882Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.814Z"
   },
   {
     "id": "art-lagrange-points-cr3bp",
@@ -53365,7 +53630,7 @@
       }
     ],
     "totalWordCount": 6839,
-    "lastIndexedAt": "2026-12-25T02:13:23.885Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.818Z"
   },
   {
     "id": "art-laser-doppler-cooling",
@@ -54020,7 +54285,7 @@
       }
     ],
     "totalWordCount": 4289,
-    "lastIndexedAt": "2026-12-25T02:13:23.888Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.821Z"
   },
   {
     "id": "art-levinthal-paradox-funnel",
@@ -54831,7 +55096,7 @@
       }
     ],
     "totalWordCount": 3540,
-    "lastIndexedAt": "2026-12-25T02:13:23.891Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.824Z"
   },
   {
     "id": "art-lotka-volterra-cycles",
@@ -55942,7 +56207,7 @@
       }
     ],
     "totalWordCount": 7093,
-    "lastIndexedAt": "2026-12-25T02:13:23.894Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.827Z"
   },
   {
     "id": "art-magic-angle-graphene",
@@ -56798,7 +57063,7 @@
       }
     ],
     "totalWordCount": 4149,
-    "lastIndexedAt": "2026-12-25T02:13:23.910Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.861Z"
   },
   {
     "id": "art-magnetic-reconnection",
@@ -57417,7 +57682,7 @@
       }
     ],
     "totalWordCount": 4044,
-    "lastIndexedAt": "2026-12-25T02:13:23.912Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.864Z"
   },
   {
     "id": "art-malus-three-polarizer",
@@ -57725,7 +57990,7 @@
       }
     ],
     "totalWordCount": 1913,
-    "lastIndexedAt": "2026-12-25T02:13:23.914Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.866Z"
   },
   {
     "id": "art-marangoni-tears-of-wine",
@@ -58265,7 +58530,7 @@
       }
     ],
     "totalWordCount": 4374,
-    "lastIndexedAt": "2026-12-25T02:13:23.915Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.867Z"
   },
   {
     "id": "art-marcus-inverted-region",
@@ -59546,7 +59811,7 @@
       }
     ],
     "totalWordCount": 10066,
-    "lastIndexedAt": "2026-12-25T02:13:23.918Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.871Z"
   },
   {
     "id": "art-maxwells-demon-entropy",
@@ -60182,7 +60447,7 @@
       }
     ],
     "totalWordCount": 2262,
-    "lastIndexedAt": "2026-12-25T02:13:23.922Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.878Z"
   },
   {
     "id": "art-mcmc-metropolis-hastings",
@@ -60834,7 +61099,7 @@
       }
     ],
     "totalWordCount": 4778,
-    "lastIndexedAt": "2026-12-25T02:13:23.924Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.879Z"
   },
   {
     "id": "art-cof-carbon-capture",
@@ -61498,7 +61763,7 @@
       }
     ],
     "totalWordCount": 4885,
-    "lastIndexedAt": "2026-12-25T02:13:23.926Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.882Z"
   },
   {
     "id": "art-michaelis-menten-hill",
@@ -62194,7 +62459,7 @@
       }
     ],
     "totalWordCount": 5522,
-    "lastIndexedAt": "2026-12-25T02:13:23.928Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.885Z"
   },
   {
     "id": "art-microrna-threshold-dynamics",
@@ -62812,7 +63077,7 @@
       }
     ],
     "totalWordCount": 4553,
-    "lastIndexedAt": "2026-12-25T02:13:23.930Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.887Z"
   },
   {
     "id": "art-milankovitch-ice-age-pacemaker",
@@ -63237,7 +63502,7 @@
       }
     ],
     "totalWordCount": 3202,
-    "lastIndexedAt": "2026-12-25T02:13:23.932Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.889Z"
   },
   {
     "id": "art-muon-g-2-discrepancy",
@@ -64466,7 +64731,7 @@
       }
     ],
     "totalWordCount": 8188,
-    "lastIndexedAt": "2026-12-25T02:13:23.934Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.892Z"
   },
   {
     "id": "art-muon-time-dilation-relativity",
@@ -64900,7 +65165,7 @@
       }
     ],
     "totalWordCount": 3156,
-    "lastIndexedAt": "2026-12-25T02:13:23.937Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.898Z"
   },
   {
     "id": "art-nernst-ghk-resting-potential",
@@ -65308,7 +65573,7 @@
       }
     ],
     "totalWordCount": 3820,
-    "lastIndexedAt": "2026-12-25T02:13:23.941Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.899Z"
   },
   {
     "id": "art-neutral-atom-logical-qubits",
@@ -65878,7 +66143,7 @@
       }
     ],
     "totalWordCount": 3921,
-    "lastIndexedAt": "2026-12-25T02:13:23.943Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.901Z"
   },
   {
     "id": "art-newtons-cooling-law",
@@ -66123,7 +66388,7 @@
       }
     ],
     "totalWordCount": 1296,
-    "lastIndexedAt": "2026-12-25T02:13:23.944Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.902Z"
   },
   {
     "id": "art-nif-inertial-ignition",
@@ -66841,7 +67106,7 @@
       }
     ],
     "totalWordCount": 5091,
-    "lastIndexedAt": "2026-12-25T02:13:23.945Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.904Z"
   },
   {
     "id": "art-optical-tweezers-dna",
@@ -67377,7 +67642,7 @@
       }
     ],
     "totalWordCount": 3839,
-    "lastIndexedAt": "2026-12-25T02:13:23.948Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.907Z"
   },
   {
     "id": "art-orbital-resonance-tidal-heating",
@@ -68028,7 +68293,7 @@
       }
     ],
     "totalWordCount": 4020,
-    "lastIndexedAt": "2026-12-25T02:13:23.950Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.910Z"
   },
   {
     "id": "art-osmotic-vant-hoff",
@@ -68305,7 +68570,260 @@
       }
     ],
     "totalWordCount": 1279,
-    "lastIndexedAt": "2026-12-25T02:13:23.952Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.913Z"
+  },
+  {
+    "id": "art-capacitor-dielectric-energy",
+    "slug": "parallel-plate-capacitor-dielectric-energy",
+    "version": 1,
+    "publishedDate": "2026-12-26",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "boundary_condition_contrast",
+    "format": "depth",
+    "formatBadgeText": "電磁學",
+    "title": "往電容器裡插入絕緣介電質，儲存能量為何有時變多、有時反而變少？定電壓與定電荷對照",
+    "subtitle": "比較接電源（定電壓 U = ½CV²）與斷電源（定電荷 U = Q²/(2C)）兩種邊界條件下的能量去向",
+    "summary": "在平行板電容器間插入相對介電常數為 κ 的均勻線性介電質時，電容量放大為 C = κC₀。然而儲存靜電能的變化完全取決於電路邊界條件：若持續接在定電壓源 V₀（U = ½CV₀²），能量放大為 κ 倍；若先斷開電源維持定電荷 Q₀（U = Q₀²/(2C)），能量反而縮小為 1/κ 倍。以 C₀ = 10.0 nF、V₀ = 100.0 V（U₀ = 50.00 μJ）與 κ = 4.0 為例，定電壓下增至 200.00 μJ，定電荷下則降至 12.50 μJ。",
+    "topicIds": [
+      "topic-electromagnetism"
+    ],
+    "tags": [
+      "平行板電容器",
+      "介電質",
+      "靜電能",
+      "邊界條件",
+      "電磁學"
+    ],
+    "difficultyLevel": "intermediate",
+    "interactiveComponent": "CapacitorDielectricSimulator",
+    "interactiveType": "capacitor_dielectric_energy",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "在相同極板幾何下，將均勻線性絕緣介電質（κ > 1）完整填滿平行板電容器的縫隙時，電容量會放大為 κ 倍；但如果問「電容器裡儲存的能量是變多還是變少？」，答案卻完全取決於你當時有沒有把電池拔掉。",
+    "quoteLead": "同一個物理動作插入介電質，接上電池時能量放大 κ 倍，拔掉電池時能量縮小為 1/κ——邊界條件決定了能量流向。",
+    "authors": [
+      {
+        "name": "MIRARI 電磁學組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "url": "https://doi.org/10.1017/CBO9781139012973"
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "url": "https://doi.org/10.1017/9781108333511"
+      }
+    ],
+    "contentHash": "6545e5c089c175ce8f9fddc739062f4f8a8a52bb3523758630bd9b0cb651180e",
+    "sections": [
+      {
+        "id": "sec-1-27d01b",
+        "title": "1. 介電質極化與兩種電路邊界條件",
+        "level": 2,
+        "paragraphs": [
+          "將相對介電常數（介電係數）為 $\\kappa > 1$ 的均勻線性絕緣板完全填滿平行板電容器極板間隙時，外電場使介電質內部產生極化束縛電荷，削弱相同自由電荷下的淨電場，使電容量由真空（或近似空氣）時的 $C_0 = \\varepsilon_0 A / d$ 放大為 $C = \\kappa C_0$。但儲存靜電能 $U$ 的演變在兩種操作下截然相反：",
+          "$$\nU_{\\mathrm{const\\text{-}V}} = \\frac{1}{2} (\\kappa C_0) V_0^2 = \\kappa U_0, \\qquad U_{\\mathrm{const\\text{-}Q}} = \\frac{Q_0^2}{2(\\kappa C_0)} = \\frac{U_0}{\\kappa}\n$$",
+          "- **定電荷（先斷開電源，$Q = Q_0$ 守恆）**：極板間邊緣電場會對極化介電質施以向內的吸引力，將介電板拉入縫隙並對外界作正機械功，因此電容器內部的靜電能反而減少至 $U_0 / \\kappa$，極板電壓也降至 $V_0 / \\kappa$。\n- **定電壓（持續連接電池，$V = V_0$ 固定）**：電容放大迫使電池額外送出 $\\Delta Q = (\\kappa - 1) C_0 V_0$ 的電荷，電池共作功 $W_{\\mathrm{bat}} = \\Delta Q \\cdot V_0 = 2(\\kappa - 1) U_0$；在理想緩慢無耗散過程中，其中一半轉為電容器增加的靜電能 $(\\kappa - 1)U_0$，另一半對應拉入介電質所作的機械功（實際過程亦可能伴隨電路耗散）。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-22abfdf9",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-1-27d01b",
+            "sectionTitle": "1. 介電質極化與兩種電路邊界條件",
+            "paragraphIndex": 0,
+            "exactQuote": "將相對介電常數（介電係數）為 $\\kappa > 1$ 的均勻線性絕緣板完全填滿平行板電容器極板間隙時，外電場使介電質內部產生極化束縛電荷，削弱相同自由電荷下的淨電場，使電容量由真空（或近似空氣）時的 $C_0 = \\varepsilon_0 A / d$ 放大為 $C = \\kappa C_0$。",
+            "charStart": 0,
+            "charEnd": 150,
+            "contentHash": "22abfdf957ee1f04eb1e9d5a73f7e350386e381db6c1b65220c5f47470839359",
+            "contextNote": "1. 介電質極化與兩種電路邊界條件 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-0b4fe628",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-1-27d01b",
+            "sectionTitle": "1. 介電質極化與兩種電路邊界條件",
+            "paragraphIndex": 0,
+            "exactQuote": "但儲存靜電能 $U$ 的演變在兩種操作下截然相反：",
+            "charStart": 151,
+            "charEnd": 176,
+            "contentHash": "0b4fe6287906d12da63943a0f15360d5860daba8e3b6a715555b9732ce491840",
+            "contextNote": "1. 介電質極化與兩種電路邊界條件 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-e24f5a38",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-1-27d01b",
+            "sectionTitle": "1. 介電質極化與兩種電路邊界條件",
+            "paragraphIndex": 2,
+            "exactQuote": "- **定電荷（先斷開電源，$Q = Q_0$ 守恆）**：極板間邊緣電場會對極化介電質施以向內的吸引力，將介電板拉入縫隙並對外界作正機械功，因此電容器內部的靜電能反而減少至 $U_0 / \\kappa$，極板電壓也降至 $V_0 / \\kappa$。",
+            "charStart": 354,
+            "charEnd": 480,
+            "contentHash": "e24f5a38abcd61f7d548dab1fad2ad17d9fb5da3fadc191a6aaf2a702d71ff59",
+            "contextNote": "1. 介電質極化與兩種電路邊界條件 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-b4b20d46",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-1-27d01b",
+            "sectionTitle": "1. 介電質極化與兩種電路邊界條件",
+            "paragraphIndex": 2,
+            "exactQuote": "- **定電壓（持續連接電池，$V = V_0$ 固定）**：電容放大迫使電池額外送出 $\\Delta Q = (\\kappa - 1) C_0 V_0$ 的電荷，電池共作功 $W_{\\mathrm{bat}} = \\Delta Q \\cdot V_0 = 2(\\kappa - 1) U_0$；在理想緩慢無耗散過程中，其中一半轉為電容器增加的靜電能 $(\\kappa - 1)U_0$，另一半對應拉入介電質所作的機械功（實際過程亦可能伴隨電路耗散）。",
+            "charStart": 481,
+            "charEnd": 707,
+            "contentHash": "b4b20d46125ca09b89dadf2ca32e7bbeac0c75809fb1abf7c2afd47dce5dffe6",
+            "contextNote": "1. 介電質極化與兩種電路邊界條件 · 第 3 段"
+          }
+        ],
+        "formulas": [
+          "$$\nU_{\\mathrm{const\\text{-}V}} = \\frac{1}{2} (\\kappa C_0) V_0^2 = \\kappa U_0, \\qquad U_{\\mathrm{const\\text{-}Q}} = \\frac{Q_0^2}{2(\\kappa C_0)} = \\frac{U_0}{\\kappa}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-a25ca3",
+        "title": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照",
+        "level": 2,
+        "paragraphs": [
+          "取初始真空電容 $C_0 = 10.0\\ \\mathrm{nF}$、初始電壓 $V_0 = 100.0\\ \\mathrm{V}$，對應初始電荷 $Q_0 = 1.000\\ \\mathrm{\\mu C}$、初始靜電能 $U_0 = 50.00\\ \\mathrm{\\mu J}$：",
+          "- **真空基準（$\\kappa = 1.0$）**：$C = 10.0\\ \\mathrm{nF}$，兩種模式皆為 $U = 50.00\\ \\mathrm{\\mu J}$。\n- **聚乙烯類介電質（$\\kappa = 2.0$）**：$C = 20.0\\ \\mathrm{nF}$；定電壓下 $U = 100.00\\ \\mathrm{\\mu J}$，定電荷下 $V = 50.0\\ \\mathrm{V}$、$U = 25.00\\ \\mathrm{\\mu J}$。\n- **石英／玻璃類介電質（$\\kappa = 4.0$）**：$C = 40.0\\ \\mathrm{nF}$；定電壓下 $U = 200.00\\ \\mathrm{\\mu J}$，定電荷下 $V = 25.0\\ \\mathrm{V}$、$U = 12.50\\ \\mathrm{\\mu J}$。\n- **雲母類介電質（$\\kappa = 6.0$）**：$C = 60.0\\ \\mathrm{nF}$；定電壓下 $U = 300.00\\ \\mathrm{\\mu J}$，定電荷下 $V = 16.7\\ \\mathrm{V}$、$U = 8.33\\ \\mathrm{\\mu J}$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-f914242d",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-2-a25ca3",
+            "sectionTitle": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照",
+            "paragraphIndex": 0,
+            "exactQuote": "取初始真空電容 $C_0 = 10.0\\ \\mathrm{nF}$、初始電壓 $V_0 = 100.0\\ \\mathrm{V}$，對應初始電荷 $Q_0 = 1.000\\ \\mathrm{\\mu C}$、初始靜電能 $U_0 = 50.00\\ \\mathrm{\\mu J}$：",
+            "charStart": 1063,
+            "charEnd": 1201,
+            "contentHash": "f914242d8131d864c1e2d27825789ed6453f40b73446ba5c0463197dae1fe4a0",
+            "contextNote": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-4ac1d5e8",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-2-a25ca3",
+            "sectionTitle": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **真空基準（$\\kappa = 1.0$）**：$C = 10.0\\ \\mathrm{nF}$，兩種模式皆為 $U = 50.00\\ \\mathrm{\\mu J}$。",
+            "charStart": 1342,
+            "charEnd": 1428,
+            "contentHash": "4ac1d5e85ce013f16bc41b882d7a249fd9cb3411dc5a4ecffc0c29036030b626",
+            "contextNote": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-978be008",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-2-a25ca3",
+            "sectionTitle": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **聚乙烯類介電質（$\\kappa = 2.0$）**：$C = 20.0\\ \\mathrm{nF}$；定電壓下 $U = 100.00\\ \\mathrm{\\mu J}$，定電荷下 $V = 50.0\\ \\mathrm{V}$、$U = 25.00\\ \\mathrm{\\mu J}$。",
+            "charStart": 1429,
+            "charEnd": 1573,
+            "contentHash": "978be008c40e56e6fe89ab19e78034126a8413f34581b98bb862ff5930f7b359",
+            "contextNote": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-79a62554",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-2-a25ca3",
+            "sectionTitle": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **石英／玻璃類介電質（$\\kappa = 4.0$）**：$C = 40.0\\ \\mathrm{nF}$；定電壓下 $U = 200.00\\ \\mathrm{\\mu J}$，定電荷下 $V = 25.0\\ \\mathrm{V}$、$U = 12.50\\ \\mathrm{\\mu J}$。",
+            "charStart": 1574,
+            "charEnd": 1720,
+            "contentHash": "79a62554e02b8b0b946eda75fa85786fc1280ecef18d1559fdd837ffcce5f419",
+            "contextNote": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-441b85f5",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-2-a25ca3",
+            "sectionTitle": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **雲母類介電質（$\\kappa = 6.0$）**：$C = 60.0\\ \\mathrm{nF}$；定電壓下 $U = 300.00\\ \\mathrm{\\mu J}$，定電荷下 $V = 16.7\\ \\mathrm{V}$、$U = 8.33\\ \\mathrm{\\mu J}$。",
+            "charStart": 1721,
+            "charEnd": 1863,
+            "contentHash": "441b85f59e2f5378cd7ac5056ade657c57a905cf5726fbd02e1640a78ee85b87",
+            "contextNote": "2. C₀ = 10.0 nF、V₀ = 100.0 V 的定量對照 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-07f588",
+        "title": "3. 互動實驗：切換定電壓與定電荷比較能量曲線",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以切換「定電壓（接電源）」與「定電荷（斷電源）」模式並調整介電常數 $\\kappa$，即時觀察兩條截然相反的能量曲線與電壓／電荷變化。",
+          "<InteractiveExperiment id=\"CapacitorDielectricSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-2e3a3b87",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-3-07f588",
+            "sectionTitle": "3. 互動實驗：切換定電壓與定電荷比較能量曲線",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以切換「定電壓（接電源）」與「定電荷（斷電源）」模式並調整介電常數 $\\kappa$，即時觀察兩條截然相反的能量曲線與電壓／電荷變化。",
+            "charStart": 2387,
+            "charEnd": 2464,
+            "contentHash": "2e3a3b87744f86c226cffc4591d240bbc181e0ca4da454e51d3b1b305093f07a",
+            "contextNote": "3. 互動實驗：切換定電壓與定電荷比較能量曲線 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "CapacitorDielectricSimulator"
+      },
+      {
+        "id": "sec-4-687271",
+        "title": "4. 模型邊界：線性無損耗介電質與崩潰電場",
+        "level": 2,
+        "paragraphs": [
+          "上述公式假設均勻、各向同性、線性無損耗介電質且忽略極板邊緣場效應（僅在極板面積遠大於間距平方時精確成立）。真實介電材料若承受的內部電場強度超過材料的介電強度（單位 $\\mathrm{V/m}$），便會發生絕緣擊穿，且高頻交流下還會伴隨介電損耗發熱。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-0bf30573",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-4-687271",
+            "sectionTitle": "4. 模型邊界：線性無損耗介電質與崩潰電場",
+            "paragraphIndex": 0,
+            "exactQuote": "上述公式假設均勻、各向同性、線性無損耗介電質且忽略極板邊緣場效應（僅在極板面積遠大於間距平方時精確成立）。",
+            "charStart": 2544,
+            "charEnd": 2597,
+            "contentHash": "0bf30573dbb0510bd0f819bc30ba89daa128e180998ead9d7dc1dbac1ddab132",
+            "contextNote": "4. 模型邊界：線性無損耗介電質與崩潰電場 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-e3e7ccd7",
+            "articleId": "art-capacitor-dielectric-energy",
+            "sectionId": "sec-4-687271",
+            "sectionTitle": "4. 模型邊界：線性無損耗介電質與崩潰電場",
+            "paragraphIndex": 0,
+            "exactQuote": "真實介電材料若承受的內部電場強度超過材料的介電強度（單位 $\\mathrm{V/m}$），便會發生絕緣擊穿，且高頻交流下還會伴隨介電損耗發熱。",
+            "charStart": 2598,
+            "charEnd": 2669,
+            "contentHash": "e3e7ccd7eaecfe45f89f08bcf932f9e9f8410e2d947ac60520dc0159aa641b9d",
+            "contextNote": "4. 模型邊界：線性無損耗介電質與崩潰電場 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1540,
+    "lastIndexedAt": "2026-12-26T02:05:56.915Z"
   },
   {
     "id": "art-parker-alfven-surface",
@@ -68916,7 +69434,7 @@
       }
     ],
     "totalWordCount": 4070,
-    "lastIndexedAt": "2026-12-25T02:13:23.953Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.916Z"
   },
   {
     "id": "art-percolation-phase-transition",
@@ -70057,7 +70575,7 @@
       }
     ],
     "totalWordCount": 5617,
-    "lastIndexedAt": "2026-12-25T02:13:23.956Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.919Z"
   },
   {
     "id": "art-photoelectric-einstein-photon",
@@ -70413,7 +70931,248 @@
       }
     ],
     "totalWordCount": 2706,
-    "lastIndexedAt": "2026-12-25T02:13:23.959Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.922Z"
+  },
+  {
+    "id": "art-projectile-optimal-angle",
+    "slug": "projectile-motion-optimal-launch-angle",
+    "version": 1,
+    "publishedDate": "2026-12-26",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "trajectory_symmetry_tradeoff",
+    "format": "depth",
+    "formatBadgeText": "古典力學",
+    "title": "無空氣阻力平地斜拋為何在 45° 射程最遠，30° 與 60° 落點又剛好相同？斜拋運動",
+    "subtitle": "從水平等速與鉛直勻加速分解推導 R = v₀²sin(2θ)/g，對照互補仰角的高度與滯空時間",
+    "summary": "在忽略空氣阻力且起落點同高的均勻重力場模型下，初速 v₀、仰角 θ 的斜拋水平射程為 R = v₀²sin(2θ)/g，於 θ = 45° 達最大值；由於 sin(2θ) = sin(2(90°−θ))，互補角 30° 與 60° 具有完全相同的水平射程。以 v₀ = 20.0 m/s、g = 9.81 m/s² 為例，45° 射程 40.77 m，30° 與 60° 皆為 35.31 m，但最高點高度分別為 5.10 m 與 15.29 m。",
+    "topicIds": [
+      "topic-classical-mechanics"
+    ],
+    "tags": [
+      "斜拋運動",
+      "拋物線軌跡",
+      "最大射程",
+      "互補仰角",
+      "古典力學"
+    ],
+    "difficultyLevel": "intro",
+    "interactiveComponent": "ProjectileRangeSimulator",
+    "interactiveType": "projectile_optimal_range",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "在平坦草地上丟出一顆球，仰角太低球很快就落地，仰角太高球又只顧著往上衝而飛不遠。在不計空氣阻力的理想模型中，這場「水平速度」與「滯空時間」的拔河恰好在 45° 達到最佳平衡。",
+    "quoteLead": "射程取決於水平速度 cosθ 與滯空時間 sinθ 的乘積——兩者在 45° 取得最大乘積，也讓每一對加起來 90° 的互補角共享同一個落點。",
+    "authors": [
+      {
+        "name": "MIRARI 古典力學組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "url": "https://doi.org/10.1017/CBO9781139013963"
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "url": "https://doi.org/10.1017/CBO9780511808951"
+      }
+    ],
+    "contentHash": "28edc1acc79775c10a65477aefa361dd59eb7388ab5a2f24abfcb3fb97c75011",
+    "sections": [
+      {
+        "id": "sec-1-2bb833",
+        "title": "1. 運動獨立性與 45° 最大射程",
+        "level": 2,
+        "paragraphs": [
+          "在均勻重力加速度 $g$、忽略空氣阻力且起落點位於同一水平面的理想模型下，斜拋運動可分解為水平等速運動 $x(t) = (v_0 \\cos\\theta)t$ 與鉛直勻加速運動 $y(t) = (v_0 \\sin\\theta)t - \\frac{1}{2}gt^2$。令 $y(T) = 0$ 解出總滯空時間 $T = 2v_0 \\sin\\theta / g$，代入水平位移即得射程 $R$ 與最大高度 $H$：",
+          "$$\nR = \\frac{v_0^2 \\sin(2\\theta)}{g}, \\qquad H = \\frac{v_0^2 \\sin^2\\theta}{2g}\n$$",
+          "因為正弦函數 $\\sin(2\\theta)$ 在 $2\\theta = 90^\\circ$（即 $\\theta = 45^\\circ$）時達到最大值 $1$，同高平地理想斜拋的最大射程必出現在 $45^\\circ$；同時因為 $\\sin(2(90^\\circ - \\theta)) = \\sin(180^\\circ - 2\\theta) = \\sin(2\\theta)$，任何一對互補仰角（如 $30^\\circ$ 與 $60^\\circ$）在相同初速下都會落在同一距離，只是高拋路徑飛得更高、滯空更久。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-0c0a60c7",
+            "articleId": "art-projectile-optimal-angle",
+            "sectionId": "sec-1-2bb833",
+            "sectionTitle": "1. 運動獨立性與 45° 最大射程",
+            "paragraphIndex": 0,
+            "exactQuote": "在均勻重力加速度 $g$、忽略空氣阻力且起落點位於同一水平面的理想模型下，斜拋運動可分解為水平等速運動 $x(t) = (v_0 \\cos\\theta)t$ 與鉛直勻加速運動 $y(t) = (v_0 \\sin\\theta)t - \\frac{1}{2}gt^2$。",
+            "charStart": 0,
+            "charEnd": 133,
+            "contentHash": "0c0a60c7dc0a07c65e2b10b02cb519bd50c671c1566232605b8a19ec1db9cd8b",
+            "contextNote": "1. 運動獨立性與 45° 最大射程 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-63401bcc",
+            "articleId": "art-projectile-optimal-angle",
+            "sectionId": "sec-1-2bb833",
+            "sectionTitle": "1. 運動獨立性與 45° 最大射程",
+            "paragraphIndex": 0,
+            "exactQuote": "令 $y(T) = 0$ 解出總滯空時間 $T = 2v_0 \\sin\\theta / g$，代入水平位移即得射程 $R$ 與最大高度 $H$：",
+            "charStart": 134,
+            "charEnd": 206,
+            "contentHash": "63401bccc7b8e435e87bb022e685dfebec44d7a9d4432a22803ffd14b1cf060e",
+            "contextNote": "1. 運動獨立性與 45° 最大射程 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-a71af907",
+            "articleId": "art-projectile-optimal-angle",
+            "sectionId": "sec-1-2bb833",
+            "sectionTitle": "1. 運動獨立性與 45° 最大射程",
+            "paragraphIndex": 2,
+            "exactQuote": "因為正弦函數 $\\sin(2\\theta)$ 在 $2\\theta = 90^\\circ$（即 $\\theta = 45^\\circ$）時達到最大值 $1$，同高平地理想斜拋的最大射程必出現在 $45^\\circ$；同時因為 $\\sin(2(90^\\circ - \\theta)) = \\sin(180^\\circ - 2\\theta) = \\sin(2\\theta)$，任何一對互補仰角（如 $30^\\circ$ 與 $60^\\circ$）在相同初速下都會落在同一距離，只是高拋路徑飛得更高、滯空更久。",
+            "charStart": 414,
+            "charEnd": 666,
+            "contentHash": "a71af907f1596f4e3870a1fe6e3a32027c85117cf9e1c42132189f6d8007cdcc",
+            "contextNote": "1. 運動獨立性與 45° 最大射程 · 第 3 段"
+          }
+        ],
+        "formulas": [
+          "$$\nR = \\frac{v_0^2 \\sin(2\\theta)}{g}, \\qquad H = \\frac{v_0^2 \\sin^2\\theta}{2g}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-a63d3f",
+        "title": "2. 固定初速 20.0 m/s 的四組仰角對照",
+        "level": 2,
+        "paragraphs": [
+          "取標準教學初速 $v_0 = 20.0\\ \\mathrm{m/s}$ 與重力加速度 $g = 9.81\\ \\mathrm{m/s^2}$：",
+          "- **低拋互補角（$\\theta = 30^\\circ$）**：射程 $R = 35.31\\ \\mathrm{m}$，最大高度 $H = 5.10\\ \\mathrm{m}$，滯空時間 $T = 2.04\\ \\mathrm{s}$。\n- **最佳射程角（$\\theta = 45^\\circ$）**：射程達最大值 $R = 40.77\\ \\mathrm{m}$，最大高度 $H = 10.19\\ \\mathrm{m}$，滯空時間 $T = 2.88\\ \\mathrm{s}$。\n- **高拋互補角（$\\theta = 60^\\circ$）**：射程同為 $R = 35.31\\ \\mathrm{m}$，但最大高度增為三倍達 $H = 15.29\\ \\mathrm{m}$，滯空時間拉長至 $T = 3.53\\ \\mathrm{s}$。\n- **陡峭高拋（$\\theta = 75^\\circ$）**：射程縮短至 $R = 20.39\\ \\mathrm{m}$，最大高度達 $H = 19.02\\ \\mathrm{m}$，滯空時間 $T = 3.94\\ \\mathrm{s}$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-eb699e88",
+            "articleId": "art-projectile-optimal-angle",
+            "sectionId": "sec-2-a63d3f",
+            "sectionTitle": "2. 固定初速 20.0 m/s 的四組仰角對照",
+            "paragraphIndex": 0,
+            "exactQuote": "取標準教學初速 $v_0 = 20.0\\ \\mathrm{m/s}$ 與重力加速度 $g = 9.81\\ \\mathrm{m/s^2}$：",
+            "charStart": 921,
+            "charEnd": 990,
+            "contentHash": "eb699e8818ab0001083c2a31742ff28fb86130d32fa13291ffa0e8a61c845993",
+            "contextNote": "2. 固定初速 20.0 m/s 的四組仰角對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-dc8a46a0",
+            "articleId": "art-projectile-optimal-angle",
+            "sectionId": "sec-2-a63d3f",
+            "sectionTitle": "2. 固定初速 20.0 m/s 的四組仰角對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **低拋互補角（$\\theta = 30^\\circ$）**：射程 $R = 35.31\\ \\mathrm{m}$，最大高度 $H = 5.10\\ \\mathrm{m}$，滯空時間 $T = 2.04\\ \\mathrm{s}$。",
+            "charStart": 1062,
+            "charEnd": 1178,
+            "contentHash": "dc8a46a093bcb34932f9acf020e4769e09f2af9a36154a3d89b21f4bcf5a0f77",
+            "contextNote": "2. 固定初速 20.0 m/s 的四組仰角對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-bc2f1858",
+            "articleId": "art-projectile-optimal-angle",
+            "sectionId": "sec-2-a63d3f",
+            "sectionTitle": "2. 固定初速 20.0 m/s 的四組仰角對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **最佳射程角（$\\theta = 45^\\circ$）**：射程達最大值 $R = 40.77\\ \\mathrm{m}$，最大高度 $H = 10.19\\ \\mathrm{m}$，滯空時間 $T = 2.88\\ \\mathrm{s}$。",
+            "charStart": 1179,
+            "charEnd": 1300,
+            "contentHash": "bc2f185852b6dd20791af4461c192021f6e3672301902f9a204e066dc16facfd",
+            "contextNote": "2. 固定初速 20.0 m/s 的四組仰角對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-ad389ecb",
+            "articleId": "art-projectile-optimal-angle",
+            "sectionId": "sec-2-a63d3f",
+            "sectionTitle": "2. 固定初速 20.0 m/s 的四組仰角對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **高拋互補角（$\\theta = 60^\\circ$）**：射程同為 $R = 35.31\\ \\mathrm{m}$，但最大高度增為三倍達 $H = 15.29\\ \\mathrm{m}$，滯空時間拉長至 $T = 3.53\\ \\mathrm{s}$。",
+            "charStart": 1301,
+            "charEnd": 1429,
+            "contentHash": "ad389ecb90e3c00f8164e5210b7ace080d448176a41d2f5735f4ea1b03504145",
+            "contextNote": "2. 固定初速 20.0 m/s 的四組仰角對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-1b011107",
+            "articleId": "art-projectile-optimal-angle",
+            "sectionId": "sec-2-a63d3f",
+            "sectionTitle": "2. 固定初速 20.0 m/s 的四組仰角對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **陡峭高拋（$\\theta = 75^\\circ$）**：射程縮短至 $R = 20.39\\ \\mathrm{m}$，最大高度達 $H = 19.02\\ \\mathrm{m}$，滯空時間 $T = 3.94\\ \\mathrm{s}$。",
+            "charStart": 1430,
+            "charEnd": 1550,
+            "contentHash": "1b011107746ec789296dd3c6b5169f2a0e0a3d079bb9707548baedc1492eea4c",
+            "contextNote": "2. 固定初速 20.0 m/s 的四組仰角對照 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-3d9f02",
+        "title": "3. 互動實驗：比較仰角與互補角拋物線軌跡",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以切換 $30^\\circ$、$45^\\circ$、$60^\\circ$、$75^\\circ$ 預設或滑動仰角 $\\theta$ 與初速 $v_0$，同步觀察實線軌跡與虛線互補角軌跡如何交會於同一落點。",
+          "<InteractiveExperiment id=\"ProjectileRangeSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-947f6c24",
+            "articleId": "art-projectile-optimal-angle",
+            "sectionId": "sec-3-3d9f02",
+            "sectionTitle": "3. 互動實驗：比較仰角與互補角拋物線軌跡",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以切換 $30^\\circ$、$45^\\circ$、$60^\\circ$、$75^\\circ$ 預設或滑動仰角 $\\theta$ 與初速 $v_0$，同步觀察實線軌跡與虛線互補角軌跡如何交會於同一落點。",
+            "charStart": 2041,
+            "charEnd": 2152,
+            "contentHash": "947f6c24643d69127713b15ac32872ae28f043dc7d7846490b864e0234e62414",
+            "contextNote": "3. 互動實驗：比較仰角與互補角拋物線軌跡 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "ProjectileRangeSimulator"
+      },
+      {
+        "id": "sec-4-5023c4",
+        "title": "4. 模型邊界：空氣阻力與起落點高度差",
+        "level": 2,
+        "paragraphs": [
+          "上述 $45^\\circ$ 最佳角與互補角對稱性僅嚴格成立於真空、平地且無自轉的理想模型。在常見的二次空氣阻力模型近似下，阻力隨速度平方消耗水平動能；此外，真實球類或鉛球運動還受旋轉升力（馬格努斯效應）、發射速度與起落點高度差等因素影響，實際最佳發射仰角未必為 $45^\\circ$，並非所有球類皆遵守單一通則。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-b6ef30ef",
+            "articleId": "art-projectile-optimal-angle",
+            "sectionId": "sec-4-5023c4",
+            "sectionTitle": "4. 模型邊界：空氣阻力與起落點高度差",
+            "paragraphIndex": 0,
+            "exactQuote": "上述 $45^\\circ$ 最佳角與互補角對稱性僅嚴格成立於真空、平地且無自轉的理想模型。",
+            "charStart": 2266,
+            "charEnd": 2311,
+            "contentHash": "b6ef30ef26a3bab71d7495d4fb7f61c922503952b07879dcf0604d43c6aa9200",
+            "contextNote": "4. 模型邊界：空氣阻力與起落點高度差 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-c0d6d782",
+            "articleId": "art-projectile-optimal-angle",
+            "sectionId": "sec-4-5023c4",
+            "sectionTitle": "4. 模型邊界：空氣阻力與起落點高度差",
+            "paragraphIndex": 0,
+            "exactQuote": "在常見的二次空氣阻力模型近似下，阻力隨速度平方消耗水平動能；此外，真實球類或鉛球運動還受旋轉升力（馬格努斯效應）、發射速度與起落點高度差等因素影響，實際最佳發射仰角未必為 $45^\\circ$，並非所有球類皆遵守單一通則。",
+            "charStart": 2312,
+            "charEnd": 2423,
+            "contentHash": "c0d6d78231b0688e7bfffb7da5f7306bf658adef42fddddd82772bcfcbf418c1",
+            "contextNote": "4. 模型邊界：空氣阻力與起落點高度差 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1359,
+    "lastIndexedAt": "2026-12-26T02:05:56.925Z"
   },
   {
     "id": "art-pta-gravitational-waves",
@@ -71166,7 +71925,7 @@
       }
     ],
     "totalWordCount": 5713,
-    "lastIndexedAt": "2026-12-25T02:13:23.961Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.930Z"
   },
   {
     "id": "art-purcell-scallop-stokes",
@@ -71995,7 +72754,7 @@
       }
     ],
     "totalWordCount": 5748,
-    "lastIndexedAt": "2026-12-25T02:13:23.965Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.934Z"
   },
   {
     "id": "art-quantum-surface-code",
@@ -72637,7 +73396,7 @@
       }
     ],
     "totalWordCount": 3633,
-    "lastIndexedAt": "2026-12-25T02:13:23.968Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.938Z"
   },
   {
     "id": "art-quantum-hall-anyons",
@@ -73510,7 +74269,7 @@
       }
     ],
     "totalWordCount": 4789,
-    "lastIndexedAt": "2026-12-25T02:13:23.970Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.941Z"
   },
   {
     "id": "art-quantum-mpemba-effect",
@@ -74251,7 +75010,7 @@
       }
     ],
     "totalWordCount": 5733,
-    "lastIndexedAt": "2026-12-25T02:13:23.973Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.944Z"
   },
   {
     "id": "art-quantum-tunneling-stm",
@@ -75079,7 +75838,7 @@
       }
     ],
     "totalWordCount": 4935,
-    "lastIndexedAt": "2026-12-25T02:13:23.976Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.948Z"
   },
   {
     "id": "art-quasicrystals-aperiodic",
@@ -76134,7 +76893,7 @@
       }
     ],
     "totalWordCount": 7567,
-    "lastIndexedAt": "2026-12-25T02:13:23.982Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.952Z"
   },
   {
     "id": "art-radiocarbon-dating-libby",
@@ -76455,7 +77214,7 @@
       }
     ],
     "totalWordCount": 2683,
-    "lastIndexedAt": "2026-12-25T02:13:23.985Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.956Z"
   },
   {
     "id": "art-rayleigh-scattering-sky",
@@ -76685,7 +77444,7 @@
       }
     ],
     "totalWordCount": 1227,
-    "lastIndexedAt": "2026-12-25T02:13:23.990Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.962Z"
   },
   {
     "id": "art-rc-circuit-time-constant",
@@ -76966,7 +77725,7 @@
       }
     ],
     "totalWordCount": 1956,
-    "lastIndexedAt": "2026-12-25T02:13:23.991Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.963Z"
   },
   {
     "id": "art-rfdiffusion-protein-design",
@@ -77701,7 +78460,7 @@
       }
     ],
     "totalWordCount": 5187,
-    "lastIndexedAt": "2026-12-25T02:13:23.992Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.964Z"
   },
   {
     "id": "art-rna-world-ribozyme",
@@ -78350,7 +79109,7 @@
       }
     ],
     "totalWordCount": 3321,
-    "lastIndexedAt": "2026-12-25T02:13:23.994Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.967Z"
   },
   {
     "id": "art-rutherford-scattering",
@@ -79026,7 +79785,7 @@
       }
     ],
     "totalWordCount": 5207,
-    "lastIndexedAt": "2026-12-25T02:13:23.996Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.970Z"
   },
   {
     "id": "art-sandpile-soc",
@@ -79517,7 +80276,7 @@
       }
     ],
     "totalWordCount": 3590,
-    "lastIndexedAt": "2026-12-25T02:13:23.998Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.972Z"
   },
   {
     "id": "art-series-rlc-resonance",
@@ -79749,7 +80508,7 @@
       }
     ],
     "totalWordCount": 1334,
-    "lastIndexedAt": "2026-12-25T02:13:23.999Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.974Z"
   },
   {
     "id": "art-shannon-channel-capacity",
@@ -80400,7 +81159,7 @@
       }
     ],
     "totalWordCount": 4470,
-    "lastIndexedAt": "2026-12-25T02:13:24.001Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.976Z"
   },
   {
     "id": "art-shear-thickening-jamming",
@@ -80990,7 +81749,7 @@
       }
     ],
     "totalWordCount": 4621,
-    "lastIndexedAt": "2026-12-25T02:13:24.003Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.978Z"
   },
   {
     "id": "art-simple-pendulum-period",
@@ -81258,7 +82017,7 @@
       }
     ],
     "totalWordCount": 1159,
-    "lastIndexedAt": "2026-12-25T02:13:24.005Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.981Z"
   },
   {
     "id": "art-sonoluminescence-sbsl",
@@ -82280,7 +83039,7 @@
       }
     ],
     "totalWordCount": 7202,
-    "lastIndexedAt": "2026-12-25T02:13:24.007Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.983Z"
   },
   {
     "id": "art-single-slit-diffraction",
@@ -82549,7 +83308,7 @@
       }
     ],
     "totalWordCount": 2002,
-    "lastIndexedAt": "2026-12-25T02:13:24.010Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.987Z"
   },
   {
     "id": "art-sir-epidemic-herd-immunity",
@@ -83088,7 +83847,7 @@
       }
     ],
     "totalWordCount": 3939,
-    "lastIndexedAt": "2026-12-25T02:13:24.011Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.988Z"
   },
   {
     "id": "art-snell-total-internal-reflection",
@@ -83418,7 +84177,7 @@
       }
     ],
     "totalWordCount": 2373,
-    "lastIndexedAt": "2026-12-25T02:13:24.012Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.991Z"
   },
   {
     "id": "art-snn-neuromorphic-compute",
@@ -84038,7 +84797,7 @@
       }
     ],
     "totalWordCount": 3713,
-    "lastIndexedAt": "2026-12-25T02:13:24.013Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.994Z"
   },
   {
     "id": "art-stefan-boltzmann-planetary-temp",
@@ -84379,7 +85138,7 @@
       }
     ],
     "totalWordCount": 2468,
-    "lastIndexedAt": "2026-12-25T02:13:24.016Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.997Z"
   },
   {
     "id": "art-stellar-parallax-parsec",
@@ -84638,7 +85397,7 @@
       }
     ],
     "totalWordCount": 1258,
-    "lastIndexedAt": "2026-12-25T02:13:24.017Z"
+    "lastIndexedAt": "2026-12-26T02:05:56.999Z"
   },
   {
     "id": "art-stochastic-resonance-kramers",
@@ -85598,7 +86357,7 @@
       }
     ],
     "totalWordCount": 6903,
-    "lastIndexedAt": "2026-12-25T02:13:24.021Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.001Z"
   },
   {
     "id": "art-stokes-terminal-settling",
@@ -85879,7 +86638,7 @@
       }
     ],
     "totalWordCount": 2306,
-    "lastIndexedAt": "2026-12-25T02:13:24.025Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.004Z"
   },
   {
     "id": "art-supershear-earthquake-rupture",
@@ -86433,7 +87192,7 @@
       }
     ],
     "totalWordCount": 3511,
-    "lastIndexedAt": "2026-12-25T02:13:24.026Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.005Z"
   },
   {
     "id": "art-thermoelectric-zt",
@@ -87268,7 +88027,7 @@
       }
     ],
     "totalWordCount": 6005,
-    "lastIndexedAt": "2026-12-25T02:13:24.029Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.011Z"
   },
   {
     "id": "art-thin-film-antireflective",
@@ -87599,7 +88358,7 @@
       }
     ],
     "totalWordCount": 1497,
-    "lastIndexedAt": "2026-12-25T02:13:24.031Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.014Z"
   },
   {
     "id": "art-thin-lens-equation",
@@ -87841,7 +88600,7 @@
       }
     ],
     "totalWordCount": 1155,
-    "lastIndexedAt": "2026-12-25T02:13:24.032Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.016Z"
   },
   {
     "id": "art-thorium-nuclear-clock",
@@ -88424,7 +89183,7 @@
       }
     ],
     "totalWordCount": 3193,
-    "lastIndexedAt": "2026-12-25T02:13:24.033Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.017Z"
   },
   {
     "id": "art-tokamak-elm-instability",
@@ -89261,7 +90020,7 @@
       }
     ],
     "totalWordCount": 2669,
-    "lastIndexedAt": "2026-12-25T02:13:24.035Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.019Z"
   },
   {
     "id": "art-topological-insulators-edge",
@@ -89968,7 +90727,7 @@
       }
     ],
     "totalWordCount": 4049,
-    "lastIndexedAt": "2026-12-25T02:13:24.037Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.021Z"
   },
   {
     "id": "art-torricelli-efflux",
@@ -90212,7 +90971,7 @@
       }
     ],
     "totalWordCount": 1072,
-    "lastIndexedAt": "2026-12-25T02:13:24.038Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.024Z"
   },
   {
     "id": "art-tsiolkovsky-rocket-equation",
@@ -90507,7 +91266,7 @@
       }
     ],
     "totalWordCount": 1690,
-    "lastIndexedAt": "2026-12-25T02:13:24.039Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.026Z"
   },
   {
     "id": "art-turbulence-kolmogorov-cascade",
@@ -91341,7 +92100,7 @@
       }
     ],
     "totalWordCount": 4164,
-    "lastIndexedAt": "2026-12-25T02:13:24.041Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.029Z"
   },
   {
     "id": "art-turing-reaction-diffusion",
@@ -92248,7 +93007,7 @@
       }
     ],
     "totalWordCount": 3346,
-    "lastIndexedAt": "2026-12-25T02:13:24.044Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.032Z"
   },
   {
     "id": "art-wheatstone-bridge-null",
@@ -92517,7 +93276,7 @@
       }
     ],
     "totalWordCount": 1016,
-    "lastIndexedAt": "2026-12-25T02:13:24.046Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.035Z"
   },
   {
     "id": "art-exoplanet-transit",
@@ -93046,7 +93805,7 @@
       }
     ],
     "totalWordCount": 1679,
-    "lastIndexedAt": "2026-12-25T02:13:24.047Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.036Z"
   },
   {
     "id": "art-wiens-displacement-law",
@@ -93300,7 +94059,7 @@
       }
     ],
     "totalWordCount": 1201,
-    "lastIndexedAt": "2026-12-25T02:13:24.048Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.038Z"
   },
   {
     "id": "art-mammoth-chromoglass",
@@ -94102,7 +94861,7 @@
       }
     ],
     "totalWordCount": 5153,
-    "lastIndexedAt": "2026-12-25T02:13:24.050Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.039Z"
   },
   {
     "id": "art-young-laplace-bubble-pressure",
@@ -94434,6 +95193,6 @@
       }
     ],
     "totalWordCount": 2169,
-    "lastIndexedAt": "2026-12-25T02:13:24.056Z"
+    "lastIndexedAt": "2026-12-26T02:05:57.050Z"
   }
 ]

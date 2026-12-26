@@ -1,0 +1,96 @@
+{
+  "articleId": "art-hall-effect-carriers",
+  "slug": "hall-effect-transverse-voltage-carriers",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-26T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "標準大學電磁學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139012973，確認古典霍爾效應與載子正負極性判定。"
+        },
+        "verifiedClaims": [
+          "在單一載子均勻漂移模型中，穩態霍爾電壓滿足 |V_H| = IB/(n|q|t)，且極性由載子電性決定"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "洛倫茲力與橫向霍爾電場平衡推導 V_H = IB/(nqt)"
+          ],
+          "empiricalFindings": [
+            "半導體載子濃度遠低於金屬，故在相同電流與磁場下霍爾電壓高出數個數量級"
+          ],
+          "hypothesesAndModels": [
+            "單一載子、均勻分布且忽略幾何短路效應之理想模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "標準大學電動力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108333511，確認磁洛倫茲力與電流密度關係。"
+        },
+        "verifiedClaims": [
+          "磁洛倫茲力對相反電性載子產生相同方向的側向偏轉，導致橫向電位極性相反"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "霍爾量測可用於區分 n 型與 p 型半導體"
+          ],
+          "empiricalFindings": [
+            "本徵半導體與多載子金屬需計入電子與電洞的遷移率加權補償"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 I=1.00 A、t=1.00 mm 呈現 n/p 單載子理想輸出"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "|V_H| = \\frac{I B}{n |q| t}",
+        "unitConsistency": "(A·T)/(m⁻³·C·m) = (C/s · kg/(C·s))/(m⁻²·C) = kg·m²/(C·s²) = V，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "V_H = ±IB/(n|q|t)",
+      "numericalMethod": "解析精算：I=1.00 A、t=1.00 mm、B=0.50 T 下，純銅 (8.47×10²⁸) 為 0.037 μV，摻雜矽 (10²²) 為 312.1 mV；B=1.00 T 為 624.2 mV；10²³ 為 31.21 mV",
+      "modelAssumptionsAndLimits": "單一載子均勻漂移模型，未計入雙載子補償、電極短路幾何因子與低溫量子霍爾效應"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "載子電性判別問題 -> 洛倫茲力與橫向電場平衡 -> 純銅與摻雜矽定量對照 -> 互動模擬器 -> 雙載子與量子霍爾邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "霍爾效應（Hall Effect）",
+        "intuitiveExplanation": "電流垂直通過磁場時，載子受磁力偏轉而在導體兩側累積電荷、建立橫向電壓的現象"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "電流流過磁場時為何會在側邊長出橫向電壓，並能藉此分辨正負載子？",
+    "interactiveRole": "HallEffectSimulator 切換 n/p 載子並繪製 |V_H| 隨磁場 B 的線性曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確限定單一載子均勻漂移模型，並說明雙載子補償與量子霍爾效應邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入雙載子遷移率加權補償、樣品長寬比幾何修正與低溫量子霍爾效應"
+  ]
+}

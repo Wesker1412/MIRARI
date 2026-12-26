@@ -1,0 +1,33 @@
+{
+  "articleId": "art-capacitor-dielectric-energy",
+  "slug": "parallel-plate-capacitor-dielectric-energy",
+  "title": "往電容器裡插入絕緣介電質，儲存能量為何有時變多、有時反而變少？定電壓與定電荷對照",
+  "knowledgePoints": [
+    {
+      "id": "kp-capacitor-1",
+      "label": "定電荷插入介電質的能量下降機制",
+      "suggestedQuestion": "斷開電源後插入介電質，電容器儲存的靜電能為什麼反而變少？",
+      "keywords": [
+        "定電荷",
+        "介電質",
+        "靜電能",
+        "邊緣電場"
+      ],
+      "plainExplanation": "斷開電源時總電荷 Q₀ 守恆，邊緣電場會對極化介電質施以向內吸引力將其拉入縫隙並作正機械功，因此內部靜電能降至 U₀/κ，電壓降至 V₀/κ。",
+      "anchorSentenceId": "sent-e24f5a38"
+    },
+    {
+      "id": "kp-capacitor-2",
+      "label": "定電壓插入介電質的電池作功分配",
+      "suggestedQuestion": "持續接在電池上插入介電質時，增加的靜電能從哪裡來？",
+      "keywords": [
+        "定電壓",
+        "電池作功",
+        "平行板電容器",
+        "邊界條件"
+      ],
+      "plainExplanation": "維持定電壓 V₀ 時電容放大迫使電池額外送出電荷並共作功 2(κ−1)U₀；在理想緩慢無耗散過程中，一半轉為電容器靜電能增量 (κ−1)U₀，另一半對應拉入介電質的機械功（實際可含電路耗散）。",
+      "anchorSentenceId": "sent-b4b20d46"
+    }
+  ]
+}
