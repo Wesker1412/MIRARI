@@ -1,0 +1,96 @@
+{
+  "articleId": "art-solenoid-ampere-field",
+  "slug": "solenoid-magnetic-field-ampere-law",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-27T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "標準大學電磁學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139012973，確認安培環路定律與長直螺線管內部磁場推導。"
+        },
+        "verifiedClaims": [
+          "在無限長空心理想螺線管模型中，管內均勻磁場 B = μ₀nI 與管徑無關，僅取決於單位長度匝數 n 與電流 I"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "安培環路定律導出 B = μ₀nI"
+          ],
+          "empiricalFindings": [
+            "均勻密繞空心且 L ≫ R 的長線圈端面軸心磁場約為中段的一半"
+          ],
+          "hypothesesAndModels": [
+            "無限長空心螺線管均勻磁場模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "標準大學電動力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108333511，確認長直螺線管邊界條件與鐵芯磁滯非線性。"
+        },
+        "verifiedClaims": [
+          "插入鐵磁性鐵芯會引入磁滯與磁飽和等非線性效應，不再單純與電流呈線性正比"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "空心長螺線管與鐵芯電磁鐵的線性差異"
+          ],
+          "empiricalFindings": [
+            "等乘積 nI 在理想空心螺線管產生相同管內磁場"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 μ₀ = 4π×10⁻⁷ T·m/A 呈現 500–4000 匝/m 與 0.5–5.0 A 輸出"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "B = \\mu_0 n I",
+        "unitConsistency": "(T·m/A)·(m⁻¹)·A = T，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "B = μ₀ n I",
+      "numericalMethod": "解析精算：(1000,1.0) → 1.257 mT；(1000,5.0) → 6.283 mT；(2000,5.0) 與 (4000,2.5) 皆為 12.566 mT",
+      "modelAssumptionsAndLimits": "無限長空心螺線管模型，未納入有限長端點發散與鐵芯磁飽和"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "管徑無關的反直覺現象 -> 安培環路推導 -> 四組定量與等乘積對照 -> 互動模擬器 -> 端點與鐵芯邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "安培環路定律（Ampère's Circuital Law）",
+        "intuitiveExplanation": "沿封閉路徑累積的磁場線積分正比於穿過該迴路的淨電流總和"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "長直螺線管把電線繞得再寬，內部磁場為何竟然與管徑無關？",
+    "interactiveRole": "SolenoidFieldSimulator 繪製管內磁場 B 隨電流 I 的線性曲線並即時顯示安匝密度 nI"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "說明管徑雖不改變理想管內磁場強度 B，但仍會改變總磁通量 Φ=BA 與導線總長度，並交代端點減半與鐵芯非線性"
+  ],
+  "unconfirmedLimits": [
+    "未納入有限長螺線管精確軸向分布與鐵磁性鐵芯磁滯曲線"
+  ]
+}

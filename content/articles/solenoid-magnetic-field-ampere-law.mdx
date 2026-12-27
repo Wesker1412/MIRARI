@@ -1,0 +1,69 @@
+---
+id: "art-solenoid-ampere-field"
+slug: "solenoid-magnetic-field-ampere-law"
+version: 1
+publishedDate: "2026-12-27"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "symmetry_field_uniformity"
+format: "depth"
+formatBadgeText: "電磁學"
+title: "長直螺線管把電線繞得再寬，內部磁場為何竟然與管徑無關？安培定律與 B = μ₀nI"
+subtitle: "從安培環路定律推導理想長螺線管內部均勻磁場，看懂匝密度 n 與電流 I 如何決定磁場強度"
+summary: "在長度遠大於直徑的理想空心長直螺線管模型下，由安培環路定律可得管內遠離端點處的磁場強度為 B = μ₀nI，只取決於單位長度匝數 n 與電流 I，與螺線管截面積或半徑無關。以真空磁導率 μ₀ ≈ 4π×10⁻⁷ T·m/A 為例，n = 1,000 匝/m、I = 1.0 A 時 B = 1.257 mT；I = 5.0 A 升至 6.283 mT；n = 2,000 匝/m、I = 5.0 A 或 n = 4,000 匝/m、I = 2.5 A 皆得 12.566 mT。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "螺線管"
+  - "安培定律"
+  - "均勻磁場"
+  - "電磁鐵"
+  - "電磁學"
+difficultyLevel: "intro"
+interactiveComponent: "SolenoidFieldSimulator"
+interactiveType: "solenoid_magnetic_field"
+estimatedReadTimeMinutes: 9
+leadParagraph: "把導線緊密繞成圓筒狀的螺線管，通上電流就能在管內製造幾乎均勻的磁場。令人意外的是，只要螺線管夠長且單位長度的繞線密度 n 不變，無論管子直徑繞成原子筆細還是水桶粗，內部中央的磁場強度在理想模型下竟然完全相同。"
+quoteLead: "安培環路只數穿過單位長度的電流總和 nI——這讓理想長螺線管內部的磁場強度與管徑無關，也成為實驗室製造均勻磁場的標準結構。"
+authors:
+  - name: "MIRARI 電磁學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 安培環路定律與管徑無關的均勻磁場
+
+考慮一根均勻密繞、空心且長度 $L$ 遠大於半徑 $R$（長細幾何近似 $L \gg R$）的理想長直螺線管，每單位長度密繞 $n = N/L$ 匝導線並通以穩定直流電流 $I$。在遠離兩端開口的中段區域，由對稱性可知管內磁場沿軸向均勻分布，管外磁場趨近於零。取一個長為 $\ell$、一邊位於管內軸向、對邊位於管外的矩形安培環路，環路所包圍的總電流為 $I_{\mathrm{enc}} = n \ell I$。代入安培環路定律 $\oint \mathbf{B}\cdot d\mathbf{l} = \mu_0 I_{\mathrm{enc}}$，即得管內磁場大小：
+
+$$
+B = \mu_0 n I
+$$
+
+公式中並未出現螺線管半徑 $R$ 或截面積 $A$：只要維持單位長度匝數 $n$ 與電流 $I$ 不變，管內磁場強度在無限長理想近似下便與管徑無關（但管徑越大、總磁通量 $\Phi = BA$ 與繞線所需總導線長度仍會相應增加）。
+
+## 2. 空心長螺線管的定量對照
+
+取真空磁導率約值 $\mu_0 \approx 4\pi \times 10^{-7}\ \mathrm{T\cdot m/A}$，比較四組匝密度 $n$ 與電流 $I$ 組合：
+
+- **基準組合（$n = 1{,}000\ \mathrm{m^{-1}}$，$I = 1.0\ \mathrm{A}$）**：$B = 1.257\ \mathrm{mT}$。
+- **電流增為五倍（$n = 1{,}000\ \mathrm{m^{-1}}$，$I = 5.0\ \mathrm{A}$）**：$B = 6.283\ \mathrm{mT}$，與電流成嚴格線性正比。
+- **高匝密強流（$n = 2{,}000\ \mathrm{m^{-1}}$，$I = 5.0\ \mathrm{A}$）**：$B = 12.566\ \mathrm{mT}$。
+- **加倍匝密、電流減半（$n = 4{,}000\ \mathrm{m^{-1}}$，$I = 2.5\ \mathrm{A}$）**：因乘積 $nI = 10{,}000\ \mathrm{A/m}$ 相同，管內磁場同為 $B = 12.566\ \mathrm{mT}$。
+
+## 3. 互動實驗：調整匝密度與電流觀察磁場強度
+
+在下方模擬器中，你可以切換四組預設或滑動單位長度匝數 $n$ 與電流 $I$，即時觀察空心長螺線管內部磁場 $B = \mu_0 n I$ 的線性變化與等乘積對照。
+
+<InteractiveExperiment id="SolenoidFieldSimulator" />
+
+## 4. 模型邊界：有限長度端點效應與鐵芯非線性
+
+上述 $B = \mu_0 n I$ 嚴格成立於無限長空心螺線管。在均勻密繞、空心且 $L \gg R$ 的長線圈近似下，端面軸心處的磁場約為中段的一半（$\approx \frac{1}{2}\mu_0 n I$），但不能泛稱所有有限長線圈的整個開口處皆恰好減半；此外，若在管內插入鐵磁性鐵芯，磁場雖可大幅增強，但會伴隨磁滯與磁飽和非線性效應，不再單純與電流呈線性正比。

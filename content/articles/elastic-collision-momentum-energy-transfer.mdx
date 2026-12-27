@@ -1,0 +1,69 @@
+---
+id: "art-elastic-collision-transfer"
+slug: "elastic-collision-momentum-energy-transfer"
+version: 1
+publishedDate: "2026-12-27"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "mass_ratio_energy_matching"
+format: "depth"
+formatBadgeText: "古典力學"
+title: "撞球正面撞擊時為何等質量才能把動能 100% 交給對方？一維彈性碰撞與質量比"
+subtitle: "從動量與動能守恆推導 f_E = 4m₁m₂/(m₁+m₂)²，看懂為何太輕或太重都難以完全傳遞能量"
+summary: "在一維無摩擦完全彈性正面碰撞模型中，質量 m₁ 以初速 v₁ 撞擊靜止的 m₂，由動量與動能守恆可得碰撞後速度 v₁' = ((m₁−m₂)/(m₁+m₂))v₁ 與 v₂' = (2m₁/(m₁+m₂))v₁，傳遞給靜止球體的動能比例為 f_E = 4m₁m₂/(m₁+m₂)²。以 m₁ = 1.0 kg、v₁ = 10.0 m/s 為例，等質量（m₂/m₁ = 1.0）時傳遞 100.00% 動能，m₂/m₁ = 0.2 僅傳遞 55.56%，m₂/m₁ = 4.0 為 64.00%，m₂/m₁ = 10.0 降至 33.06%。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "彈性碰撞"
+  - "動量守恆"
+  - "動能傳遞"
+  - "質量比"
+  - "古典力學"
+difficultyLevel: "intro"
+interactiveComponent: "ElasticCollisionSimulator"
+interactiveType: "elastic_collision_1d"
+estimatedReadTimeMinutes: 9
+leadParagraph: "打撞球時，母球正面撞上靜止的目標球，母球常會在原地瞬間停住，把整股衝勁完整交給目標球；但若換成拿乒乓球去撞保齡球，在理想質量懸殊時乒乓球只會近乎原速彈回，幾乎傳不進多少能量。決定能量交接效率的關鍵，正是兩者的質量比。"
+quoteLead: "只有在目標原本靜止且質量完全匹配（m₂ = m₁）時，一維理想彈性碰撞才能實現 100% 動能交接——無論對手太輕或太重，能量傳遞率都會迅速下滑。"
+authors:
+  - name: "MIRARI 古典力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kleppner-2013"
+    citation: "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139013963"
+    url: "https://doi.org/10.1017/CBO9781139013963"
+  - id: "ref-morin-2008"
+    citation: "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press."
+    doi: "10.1017/CBO9780511808951"
+    url: "https://doi.org/10.1017/CBO9780511808951"
+---
+
+## 1. 動量與動能雙守恆的解析解
+
+考慮一維無外力、無摩擦且無形變熱耗散的完全彈性正面碰撞：質量 $m_1$ 的入射物體以速度 $v_1$ 撞擊原本靜止（$v_2 = 0$）的質量 $m_2$。聯立動量守恆 $m_1 v_1 = m_1 v_1' + m_2 v_2'$ 與動能守恆 $\frac{1}{2}m_1 v_1^2 = \frac{1}{2}m_1 (v_1')^2 + \frac{1}{2}m_2 (v_2')^2$，可解出碰撞後兩者的速度以及傳遞給 $m_2$ 的動能占比 $f_E = K_2' / K_1$：
+
+$$
+v_1' = \frac{m_1 - m_2}{m_1 + m_2} v_1, \qquad v_2' = \frac{2m_1}{m_1 + m_2} v_1, \qquad f_E = \frac{4 m_1 m_2}{(m_1 + m_2)^2}
+$$
+
+由算幾不等式可知 $4m_1 m_2 \le (m_1 + m_2)^2$，等號僅在 $m_1 = m_2$ 時成立，此時 $v_1' = 0$、$v_2' = v_1$、$f_E = 100\%$。這也是為何在核反應爐慢化劑設計中，常使用含輕氫（質子質量與中子相近）的普通水來有效降低快中子動能。
+
+## 2. 固定初速 10.0 m/s 的四組質量比對照
+
+固定入射球 $m_1 = 1.0\ \mathrm{kg}$、初速 $v_1 = 10.0\ \mathrm{m/s}$，改變靜止目標球質量比 $m_2 / m_1$：
+
+- **重撞輕（$m_2/m_1 = 0.2$）**：$v_1' = +6.67\ \mathrm{m/s}$（繼續前進），$v_2' = +16.67\ \mathrm{m/s}$，能量傳遞率 $f_E = 55.56\%$。
+- **等質量匹配（$m_2/m_1 = 1.0$）**：$v_1' = 0.00\ \mathrm{m/s}$（原地靜止），$v_2' = +10.00\ \mathrm{m/s}$，能量傳遞率 $f_E = 100.00\%$。
+- **輕撞重（$m_2/m_1 = 4.0$）**：$v_1' = -6.00\ \mathrm{m/s}$（反向彈回），$v_2' = +4.00\ \mathrm{m/s}$，能量傳遞率 $f_E = 64.00\%$。
+- **極懸殊碰撞（$m_2/m_1 = 10.0$）**：$v_1' = -8.18\ \mathrm{m/s}$，$v_2' = +1.82\ \mathrm{m/s}$，能量傳遞率驟降至 $f_E = 33.06\%$。
+
+## 3. 互動實驗：調整質量比觀察速度交換與能量傳遞曲線
+
+在下方模擬器中，你可以切換四組質量比預設或滑動 $m_2/m_1$，即時觀察碰撞後速度 $v_1'$、$v_2'$ 與動能傳遞率 $f_E$ 曲線在 $m_2/m_1 = 1.0$ 處達到 $100\%$ 峰值。
+
+<InteractiveExperiment id="ElasticCollisionSimulator" />
+
+## 4. 模型邊界：恢復係數與非正面斜碰
+
+上述解析解假設恢復係數 $e = 1$（無聲熱與塑性形變損耗）且為純一維正面無旋轉碰撞。真實撞球與微觀碰撞中，若恢復係數 $e < 1$（非完全彈性碰撞），總動能會部分轉為熱與聲能；若為二維斜碰或帶有球體自轉滑動摩擦，則須同時考慮角度分量與角動量交換。

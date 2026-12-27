@@ -1,0 +1,33 @@
+{
+  "articleId": "art-solenoid-ampere-field",
+  "slug": "solenoid-magnetic-field-ampere-law",
+  "title": "長直螺線管把電線繞得再寬，內部磁場為何竟然與管徑無關？安培定律與 B = μ₀nI",
+  "knowledgePoints": [
+    {
+      "id": "kp-solenoid-1",
+      "label": "理想長螺線管磁場與管徑無關",
+      "suggestedQuestion": "為什麼只要單位長度匝數 n 與電流 I 不變，理想長螺線管內部磁場就與半徑無關？",
+      "keywords": [
+        "螺線管",
+        "安培定律",
+        "均勻磁場",
+        "安匝密度"
+      ],
+      "plainExplanation": "由安培環路定律導出 B = μ₀nI，公式中不含螺線管半徑 R；在無限長空心近似下管內磁場僅取決於單位長度匝數與電流乘積 nI（但管徑越大仍會增加總磁通量與導線長度）。",
+      "anchorSentenceId": "sent-ec18ff51"
+    },
+    {
+      "id": "kp-solenoid-2",
+      "label": "長線圈端面軸心近似與鐵芯非線性邊界",
+      "suggestedQuestion": "真實有限長螺線管兩端開口的磁場和中央一樣強嗎？",
+      "keywords": [
+        "端點效應",
+        "鐵芯",
+        "磁飽和",
+        "模型邊界"
+      ],
+      "plainExplanation": "在均勻密繞空心且 L ≫ R 的長線圈近似下，端面軸心處磁場約為中段的一半（≈ ½μ₀nI），不能泛稱所有有限長線圈整個開口處皆減半；插入鐵磁性鐵芯雖能增強磁場，但會出現磁滯與磁飽和非線性效應。",
+      "anchorSentenceId": "sent-c91f762b"
+    }
+  ]
+}
