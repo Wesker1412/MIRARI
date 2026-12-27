@@ -24489,15 +24489,15 @@
       "contextNote": "1. 動量與動能雙守恆的解析解 · 第 3 段"
     },
     {
-      "sentenceId": "sent-d20cfb00",
+      "sentenceId": "sent-27a3c77d",
       "articleId": "art-elastic-collision-transfer",
       "sectionId": "sec-1-f61f45",
       "sectionTitle": "1. 動量與動能雙守恆的解析解",
       "paragraphIndex": 2,
-      "exactQuote": "這也是為何在核反應爐慢化劑設計中，常使用含氫（質子質量與中子相近）的水或重水來有效降低快中子動能。",
+      "exactQuote": "這也是為何在核反應爐慢化劑設計中，常使用含輕氫（質子質量與中子相近）的普通水來有效降低快中子動能。",
       "charStart": 599,
       "charEnd": 648,
-      "contentHash": "d20cfb00f629edc02c52f7fe41475598e5c5ded7dc2445bef520629f0b25eaf2",
+      "contentHash": "27a3c77d87bdec3f2f640fb3f77e2cccdfb283cb38b30a2ab8bb0441eac22bc7",
       "contextNote": "1. 動量與動能雙守恆的解析解 · 第 3 段"
     },
     {
@@ -64043,15 +64043,15 @@
   ],
   "art-solenoid-ampere-field": [
     {
-      "sentenceId": "sent-b14a83f5",
+      "sentenceId": "sent-bff8b99b",
       "articleId": "art-solenoid-ampere-field",
       "sectionId": "sec-1-8f20d1",
       "sectionTitle": "1. 安培環路定律與管徑無關的均勻磁場",
       "paragraphIndex": 0,
-      "exactQuote": "考慮一根長度 $L$ 遠大於半徑 $R$ 的理想空心長直螺線管，每單位長度均勻密繞 $n = N/L$ 匝導線並通以穩定電流 $I$。",
+      "exactQuote": "考慮一根均勻密繞、空心且長度 $L$ 遠大於半徑 $R$（長細幾何近似 $L \\gg R$）的理想長直螺線管，每單位長度密繞 $n = N/L$ 匝導線並通以穩定直流電流 $I$。",
       "charStart": 0,
-      "charEnd": 67,
-      "contentHash": "b14a83f52476cc3447bb5dfd6b2dc3c3517397d66903c4af8f5250c0be790665",
+      "charEnd": 90,
+      "contentHash": "bff8b99b4ab22386d4f4217cc7d93928d5ba53d74312d253627d8387e8719e50",
       "contextNote": "1. 安培環路定律與管徑無關的均勻磁場 · 第 1 段"
     },
     {
@@ -64061,8 +64061,8 @@
       "sectionTitle": "1. 安培環路定律與管徑無關的均勻磁場",
       "paragraphIndex": 0,
       "exactQuote": "在遠離兩端開口的中段區域，由對稱性可知管內磁場沿軸向均勻分布，管外磁場趨近於零。",
-      "charStart": 68,
-      "charEnd": 108,
+      "charStart": 91,
+      "charEnd": 131,
       "contentHash": "4ab02745629728376e265ed13aeb2d13486438d6b9ae438688e74d45968c306d",
       "contextNote": "1. 安培環路定律與管徑無關的均勻磁場 · 第 1 段"
     },
@@ -64073,8 +64073,8 @@
       "sectionTitle": "1. 安培環路定律與管徑無關的均勻磁場",
       "paragraphIndex": 0,
       "exactQuote": "取一個長為 $\\ell$、一邊位於管內軸向、對邊位於管外的矩形安培環路，環路所包圍的總電流為 $I_{\\mathrm{enc}} = n \\ell I$。",
-      "charStart": 109,
-      "charEnd": 186,
+      "charStart": 132,
+      "charEnd": 209,
       "contentHash": "d583706af943f652decd48a94f47643043b63784537414b6fdc6b9472de007a1",
       "contextNote": "1. 安培環路定律與管徑無關的均勻磁場 · 第 1 段"
     },
@@ -64085,8 +64085,8 @@
       "sectionTitle": "1. 安培環路定律與管徑無關的均勻磁場",
       "paragraphIndex": 0,
       "exactQuote": "代入安培環路定律 $\\oint \\mathbf{B}\\cdot d\\mathbf{l} = \\mu_0 I_{\\mathrm{enc}}$，即得管內磁場大小：",
-      "charStart": 187,
-      "charEnd": 266,
+      "charStart": 210,
+      "charEnd": 289,
       "contentHash": "d9211a16689fe71ad98d005f08d83c2d1fce21db4ff9f54d549408739f7fd156",
       "contextNote": "1. 安培環路定律與管徑無關的均勻磁場 · 第 1 段"
     },
@@ -64097,21 +64097,21 @@
       "sectionTitle": "1. 安培環路定律與管徑無關的均勻磁場",
       "paragraphIndex": 2,
       "exactQuote": "公式中並未出現螺線管半徑 $R$ 或截面積 $A$：只要維持單位長度匝數 $n$ 與電流 $I$ 不變，管內磁場強度在無限長理想近似下便與管徑無關（但管徑越大、總磁通量 $\\Phi = BA$ 與繞線所需總導線長度仍會相應增加）。",
-      "charStart": 532,
-      "charEnd": 647,
+      "charStart": 578,
+      "charEnd": 693,
       "contentHash": "ec18ff514ef92404c45a4b68fd4615fa7607e5df36bf18708681243c89f35418",
       "contextNote": "1. 安培環路定律與管徑無關的均勻磁場 · 第 3 段"
     },
     {
-      "sentenceId": "sent-507e61f7",
+      "sentenceId": "sent-9fc14a82",
       "articleId": "art-solenoid-ampere-field",
       "sectionId": "sec-2-43f8ca",
       "sectionTitle": "2. 空心長螺線管的定量對照",
       "paragraphIndex": 0,
-      "exactQuote": "取真空磁導率 $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\cdot m/A}$，比較四組匝密度 $n$ 與電流 $I$ 組合：",
-      "charStart": 765,
-      "charEnd": 846,
-      "contentHash": "507e61f7ba9a86433680bfc4a93cb7d459c4e4ca150f3c8099682f48daa9318d",
+      "exactQuote": "取真空磁導率約值 $\\mu_0 \\approx 4\\pi \\times 10^{-7}\\ \\mathrm{T\\cdot m/A}$，比較四組匝密度 $n$ 與電流 $I$ 組合：",
+      "charStart": 811,
+      "charEnd": 900,
+      "contentHash": "9fc14a82ff504a40113d958bfa62a5d96e954ab6f385fae5d0b139b99293a48b",
       "contextNote": "2. 空心長螺線管的定量對照 · 第 1 段"
     },
     {
@@ -64121,8 +64121,8 @@
       "sectionTitle": "2. 空心長螺線管的定量對照",
       "paragraphIndex": 1,
       "exactQuote": "- **基準組合（$n = 1{,}000\\ \\mathrm{m^{-1}}$，$I = 1.0\\ \\mathrm{A}$）**：$B = 1.257\\ \\mathrm{mT}$。",
-      "charStart": 930,
-      "charEnd": 1020,
+      "charStart": 992,
+      "charEnd": 1082,
       "contentHash": "7f6645c1e6dd0f7ef33718a6b29380ca3a44953980ed9abad15478f4cc1babbb",
       "contextNote": "2. 空心長螺線管的定量對照 · 第 2 段"
     },
@@ -64133,8 +64133,8 @@
       "sectionTitle": "2. 空心長螺線管的定量對照",
       "paragraphIndex": 1,
       "exactQuote": "- **電流增為五倍（$n = 1{,}000\\ \\mathrm{m^{-1}}$，$I = 5.0\\ \\mathrm{A}$）**：$B = 6.283\\ \\mathrm{mT}$，與電流成嚴格線性正比。",
-      "charStart": 1021,
-      "charEnd": 1124,
+      "charStart": 1083,
+      "charEnd": 1186,
       "contentHash": "fc5d8b584fd795dbeffdee71d538a26ef5c6d5fbe7ae41b64b2121cf62e8d5ca",
       "contextNote": "2. 空心長螺線管的定量對照 · 第 2 段"
     },
@@ -64145,8 +64145,8 @@
       "sectionTitle": "2. 空心長螺線管的定量對照",
       "paragraphIndex": 1,
       "exactQuote": "- **高匝密強流（$n = 2{,}000\\ \\mathrm{m^{-1}}$，$I = 5.0\\ \\mathrm{A}$）**：$B = 12.566\\ \\mathrm{mT}$。",
-      "charStart": 1125,
-      "charEnd": 1217,
+      "charStart": 1187,
+      "charEnd": 1279,
       "contentHash": "2700eea19c6ba9f2a1fb43179a7a53d96a7130299263356f5d2e95ab1a2695de",
       "contextNote": "2. 空心長螺線管的定量對照 · 第 2 段"
     },
@@ -64157,8 +64157,8 @@
       "sectionTitle": "2. 空心長螺線管的定量對照",
       "paragraphIndex": 1,
       "exactQuote": "- **加倍匝密、電流減半（$n = 4{,}000\\ \\mathrm{m^{-1}}$，$I = 2.5\\ \\mathrm{A}$）**：因乘積 $nI = 10{,}000\\ \\mathrm{A/m}$ 相同，管內磁場同為 $B = 12.566\\ \\mathrm{mT}$。",
-      "charStart": 1218,
-      "charEnd": 1358,
+      "charStart": 1280,
+      "charEnd": 1420,
       "contentHash": "d528df765987b7bbce1a443afc522002f7b1a4c78f0bf11381eeddc6ddcc05ea",
       "contextNote": "2. 空心長螺線管的定量對照 · 第 2 段"
     },
@@ -64169,8 +64169,8 @@
       "sectionTitle": "3. 互動實驗：調整匝密度與電流觀察磁場強度",
       "paragraphIndex": 0,
       "exactQuote": "在下方模擬器中，你可以切換四組預設或滑動單位長度匝數 $n$ 與電流 $I$，即時觀察空心長螺線管內部磁場 $B = \\mu_0 n I$ 的線性變化與等乘積對照。",
-      "charStart": 1789,
-      "charEnd": 1871,
+      "charStart": 1851,
+      "charEnd": 1933,
       "contentHash": "45786b8e6fb26f24cb54bb957cc09548645a1c2173f33c7175f6a03604002365",
       "contextNote": "3. 互動實驗：調整匝密度與電流觀察磁場強度 · 第 1 段"
     },
@@ -64181,21 +64181,21 @@
       "sectionTitle": "4. 模型邊界：有限長度端點效應與鐵芯非線性",
       "paragraphIndex": 0,
       "exactQuote": "上述 $B = \\mu_0 n I$ 嚴格成立於無限長空心螺線管。",
-      "charStart": 1956,
-      "charEnd": 1989,
+      "charStart": 2018,
+      "charEnd": 2051,
       "contentHash": "f25ec6353e2a4936376e24d48b3738752388dd9a32ad2984cbfafcdfa6c9860f",
       "contextNote": "4. 模型邊界：有限長度端點效應與鐵芯非線性 · 第 1 段"
     },
     {
-      "sentenceId": "sent-b3a365ff",
+      "sentenceId": "sent-c91f762b",
       "articleId": "art-solenoid-ampere-field",
       "sectionId": "sec-4-4a95d7",
       "sectionTitle": "4. 模型邊界：有限長度端點效應與鐵芯非線性",
       "paragraphIndex": 0,
-      "exactQuote": "在有限長度的真實螺線管中，兩端開口處的磁場會因邊緣發散而減半（約為中段的一半 $\\frac{1}{2}\\mu_0 n I$）；此外，若在管內插入鐵磁性鐵芯，磁場雖可大幅增強，但會伴隨磁滯與磁飽和非線性效應，不再單純與電流呈線性正比。",
-      "charStart": 1990,
-      "charEnd": 2106,
-      "contentHash": "b3a365ffd4f1807a5defc58a90d553116ced0d2971eaebb8f2718152c469fb3a",
+      "exactQuote": "在均勻密繞、空心且 $L \\gg R$ 的長線圈近似下，端面軸心處的磁場約為中段的一半（$\\approx \\frac{1}{2}\\mu_0 n I$），但不能泛稱所有有限長線圈的整個開口處皆恰好減半；此外，若在管內插入鐵磁性鐵芯，磁場雖可大幅增強，但會伴隨磁滯與磁飽和非線性效應，不再單純與電流呈線性正比。",
+      "charStart": 2052,
+      "charEnd": 2205,
+      "contentHash": "c91f762b5e0a172d967e3036e548c612cf7571f3b38d074528258ebc63fd3c6a",
       "contextNote": "4. 模型邊界：有限長度端點效應與鐵芯非線性 · 第 1 段"
     }
   ],
@@ -66164,6 +66164,18 @@
       "charStart": 2071,
       "charEnd": 2185,
       "contentHash": "18e59b278cfdecc58d5122c48e694099de5df84f74fc4d86972548f99132ce47",
+      "contextNote": "4. 模型邊界：琴弦抗彎剛度與非諧性 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-2e3799ea",
+      "articleId": "art-stretched-string-harmonics",
+      "sectionId": "sec-4-118acc",
+      "sectionTitle": "4. 模型邊界：琴弦抗彎剛度與非諧性",
+      "paragraphIndex": 0,
+      "exactQuote": "此外，實際琴弦張力受弦材抗拉強度與樂器結構限制，過度拉伸會改變線密度甚至導致斷弦，本文數值為物理模型算例，並非實際調音操作建議。",
+      "charStart": 2186,
+      "charEnd": 2250,
+      "contentHash": "2e3799ea0bea6c5794e2ed59e3203e3bc441a033b9194318d4dae16767903a36",
       "contextNote": "4. 模型邊界：琴弦抗彎剛度與非諧性 · 第 1 段"
     }
   ],

@@ -143,7 +143,7 @@ export const SolenoidFieldSimulator: React.FC = () => {
           </div>
         </div>
         <div className="rounded-xl border border-stone-200 bg-stone-50/60 p-3 text-center">
-          <div className="text-[11px] text-stone-500">理想端點約值</div>
+          <div className="text-[11px] text-stone-500">長線圈端面軸心約值</div>
           <div className="text-base sm:text-lg font-bold font-mono text-sky-700 mt-0.5">
             {(metrics.bMt / 2).toFixed(3)} mT
           </div>
@@ -198,7 +198,7 @@ export const SolenoidFieldSimulator: React.FC = () => {
       </div>
 
       <p className="text-[11px] text-stone-500 mt-3 leading-relaxed">
-        模型邊界：無限長空心螺線管均勻近似（L ≫ R）；有限長真實螺線管兩端開口處磁場約為中段的一半，且插入鐵芯會引入磁滯與飽和非線性。
+        模型邊界：均勻密繞空心且 L ≫ R 的長細線圈近似（μ₀ ≈ 4π×10⁻⁷ T·m/A）；此近似下端面軸心磁場約為中段的一半，非所有有限長線圈整個開口處皆減半，且插入鐵芯會引入磁滯與飽和非線性。
       </p>
     </div>
   );

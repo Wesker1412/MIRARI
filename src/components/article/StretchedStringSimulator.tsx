@@ -148,7 +148,7 @@ export const StretchedStringSimulator: React.FC = () => {
       {/* Standing wave visual */}
       <div className="rounded-xl border border-stone-200 bg-stone-50/40 p-3">
         <div className="text-xs font-medium text-stone-600 mb-1 text-center">
-          兩端固定駐波包絡示意（n = {harmonicN}，共 {harmonicN + 1} 個波節）
+          兩端固定駐波的兩個相反相位極端瞬時形狀（n = {harmonicN}，共 {harmonicN + 1} 個波節）
         </div>
         <svg viewBox={`0 0 ${w} ${h}`} className="w-full h-auto">
           <line x1={padL} y1={midY} x2={w - padR} y2={midY} stroke="#d6d3d1" strokeWidth={1} strokeDasharray="4 3" />
