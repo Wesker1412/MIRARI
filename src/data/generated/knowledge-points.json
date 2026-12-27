@@ -3158,6 +3158,39 @@
     ]
   },
   {
+    "articleId": "art-elastic-collision-transfer",
+    "slug": "elastic-collision-momentum-energy-transfer",
+    "title": "撞球正面撞擊時為何等質量才能把動能 100% 交給對方？一維彈性碰撞與質量比",
+    "knowledgePoints": [
+      {
+        "id": "kp-collision-1",
+        "label": "等質量匹配的 100% 動能傳遞",
+        "suggestedQuestion": "為什麼一維完全彈性碰撞只有在兩球等質量時，才能把動能完全交給靜止球？",
+        "keywords": [
+          "彈性碰撞",
+          "動能傳遞",
+          "質量比",
+          "動量守恆"
+        ],
+        "plainExplanation": "由動量與動能守恆解得傳遞比例 f_E = 4m₁m₂/(m₁+m₂)²；依算幾不等式，僅在 m₁ = m₂ 時等號成立達 100%，此時入射球靜止、目標球帶走全部速度。",
+        "anchorSentenceId": "sent-3bafa98b"
+      },
+      {
+        "id": "kp-collision-2",
+        "label": "恢復係數與二維斜碰的模型邊界",
+        "suggestedQuestion": "真實撞球或物體碰撞都會嚴格滿足完全彈性一維公式嗎？",
+        "keywords": [
+          "恢復係數",
+          "非彈性碰撞",
+          "斜碰",
+          "模型邊界"
+        ],
+        "plainExplanation": "真實碰撞若恢復係數 e < 1 會將部分機械能轉為熱與聲能；若為二維偏心斜碰或帶有自轉滑動摩擦，則須同時考量角度分量與角動量交換。",
+        "anchorSentenceId": "sent-21378c33"
+      }
+    ]
+  },
+  {
     "articleId": "art-entorhinal-grid-cells",
     "slug": "entorhinal-grid-cells-spatial-map",
     "title": "大腦內建的六角測量網：內嗅皮層網格細胞與空間座標系",
@@ -8182,6 +8215,39 @@
     ]
   },
   {
+    "articleId": "art-solenoid-ampere-field",
+    "slug": "solenoid-magnetic-field-ampere-law",
+    "title": "長直螺線管把電線繞得再寬，內部磁場為何竟然與管徑無關？安培定律與 B = μ₀nI",
+    "knowledgePoints": [
+      {
+        "id": "kp-solenoid-1",
+        "label": "理想長螺線管磁場與管徑無關",
+        "suggestedQuestion": "為什麼只要單位長度匝數 n 與電流 I 不變，理想長螺線管內部磁場就與半徑無關？",
+        "keywords": [
+          "螺線管",
+          "安培定律",
+          "均勻磁場",
+          "安匝密度"
+        ],
+        "plainExplanation": "由安培環路定律導出 B = μ₀nI，公式中不含螺線管半徑 R；在無限長空心近似下管內磁場僅取決於單位長度匝數與電流乘積 nI（但管徑越大仍會增加總磁通量與導線長度）。",
+        "anchorSentenceId": "sent-ec18ff51"
+      },
+      {
+        "id": "kp-solenoid-2",
+        "label": "有限長端點減半與鐵芯非線性邊界",
+        "suggestedQuestion": "真實有限長螺線管兩端開口的磁場和中央一樣強嗎？",
+        "keywords": [
+          "端點效應",
+          "鐵芯",
+          "磁飽和",
+          "模型邊界"
+        ],
+        "plainExplanation": "有限長螺線管兩端開口處的磁場因邊緣發散約降為中段的一半（½μ₀nI）；插入鐵磁性鐵芯雖能增強磁場，但會出現磁滯與磁飽和非線性效應。",
+        "anchorSentenceId": "sent-b3a365ff"
+      }
+    ]
+  },
+  {
     "articleId": "art-snn-neuromorphic-compute",
     "slug": "spiking-neural-networks-neuromorphic",
     "title": "大腦的非同步脈衝革命：神經形態晶片如何以事件驅動破除馮紐曼瓶頸？",
@@ -8409,6 +8475,39 @@
         ],
         "plainExplanation": "當水滴達 30 μm 以上 (Re ≥ 0.1) 時須計入慣性阻力修正（108.23 mm/s 僅為史托克斯模型估計），但 50–100 μm 仍可視為近球形，毫米級大雨滴才明顯變形；次微米粒子則須加入坎寧安氣體滑移修正。",
         "anchorSentenceId": "sent-83462f81"
+      }
+    ]
+  },
+  {
+    "articleId": "art-stretched-string-harmonics",
+    "slug": "stretched-string-standing-wave-harmonics",
+    "title": "吉他弦想調高一個八度，張力為何必須拉成四倍？繃緊琴弦的駐波波速與泛音列",
+    "knowledgePoints": [
+      {
+        "id": "kp-string-1",
+        "label": "弦樂器音高與張力的平方根關係",
+        "suggestedQuestion": "為什麼把同一條吉他弦調高一個八度，張力必須增為四倍而不是兩倍？",
+        "keywords": [
+          "琴弦駐波",
+          "橫波波速",
+          "張力",
+          "八度音"
+        ],
+        "plainExplanation": "兩端固定理想琴弦的基頻 f₁ = (1/(2L))√(T/μ) 與張力 T 的平方根成正比；當弦長 L 與線密度 μ 不變時，頻率翻倍（高一個八度）須將張力放大為四倍。",
+        "anchorSentenceId": "sent-1fe9bd0b"
+      },
+      {
+        "id": "kp-string-2",
+        "label": "金屬弦抗彎剛度與非諧性邊界",
+        "suggestedQuestion": "真實鋼琴與吉他弦的高階泛音都是基頻的嚴格整數倍嗎？",
+        "keywords": [
+          "非諧性",
+          "抗彎剛度",
+          "伸展調音",
+          "模型邊界"
+        ],
+        "plainExplanation": "真實金屬琴弦具有有限的抗彎剛度，會使高階泛音頻率略高於嚴格整數倍（非諧性），這也是鋼琴高音區常採伸展調音的物理原因。",
+        "anchorSentenceId": "sent-18e59b27"
       }
     ]
   },

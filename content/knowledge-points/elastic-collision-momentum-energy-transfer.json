@@ -1,0 +1,33 @@
+{
+  "articleId": "art-elastic-collision-transfer",
+  "slug": "elastic-collision-momentum-energy-transfer",
+  "title": "撞球正面撞擊時為何等質量才能把動能 100% 交給對方？一維彈性碰撞與質量比",
+  "knowledgePoints": [
+    {
+      "id": "kp-collision-1",
+      "label": "等質量匹配的 100% 動能傳遞",
+      "suggestedQuestion": "為什麼一維完全彈性碰撞只有在兩球等質量時，才能把動能完全交給靜止球？",
+      "keywords": [
+        "彈性碰撞",
+        "動能傳遞",
+        "質量比",
+        "動量守恆"
+      ],
+      "plainExplanation": "由動量與動能守恆解得傳遞比例 f_E = 4m₁m₂/(m₁+m₂)²；依算幾不等式，僅在 m₁ = m₂ 時等號成立達 100%，此時入射球靜止、目標球帶走全部速度。",
+      "anchorSentenceId": "sent-3bafa98b"
+    },
+    {
+      "id": "kp-collision-2",
+      "label": "恢復係數與二維斜碰的模型邊界",
+      "suggestedQuestion": "真實撞球或物體碰撞都會嚴格滿足完全彈性一維公式嗎？",
+      "keywords": [
+        "恢復係數",
+        "非彈性碰撞",
+        "斜碰",
+        "模型邊界"
+      ],
+      "plainExplanation": "真實碰撞若恢復係數 e < 1 會將部分機械能轉為熱與聲能；若為二維偏心斜碰或帶有自轉滑動摩擦，則須同時考量角度分量與角動量交換。",
+      "anchorSentenceId": "sent-21378c33"
+    }
+  ]
+}

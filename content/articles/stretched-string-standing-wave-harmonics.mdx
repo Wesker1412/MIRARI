@@ -1,0 +1,69 @@
+---
+id: "art-stretched-string-harmonics"
+slug: "stretched-string-standing-wave-harmonics"
+version: 1
+publishedDate: "2026-12-27"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "tension_wave_speed_harmonics"
+format: "depth"
+formatBadgeText: "波動與聲學"
+title: "吉他弦想調高一個八度，張力為何必須拉成四倍？繃緊琴弦的駐波波速與泛音列"
+subtitle: "從橫波波速 v = √(T/μ) 與兩端固定駐波條件 f_n = nv/(2L) 推導音高與張力的平方根關係"
+summary: "在均勻柔軟、兩端固定的理想繃緊琴弦模型中，橫波波速為 v = √(T/μ)，第 n 階駐波頻率為 f_n = (n/(2L))√(T/μ)。因為頻率與張力 T 的平方根成正比，若弦長 L 與線密度 μ 不變，想讓基頻翻倍（升高一個八度）須將張力增為四倍。以 L = 0.650 m、μ = 1.00 g/m 為例，T = 36.0 N 時基頻 f₁ = 145.95 Hz；T = 144.0 N 時波速加倍至 379.5 m/s，基頻恰升為 291.90 Hz。"
+topicIds:
+  - "topic-waves-acoustics"
+tags:
+  - "琴弦駐波"
+  - "橫波波速"
+  - "泛音列"
+  - "聲學物理"
+  - "波動"
+difficultyLevel: "intro"
+interactiveComponent: "StretchedStringSimulator"
+interactiveType: "stretched_string_harmonics"
+estimatedReadTimeMinutes: 9
+leadParagraph: "替吉他或小提琴調音時，輕輕轉動弦鈕拉緊琴弦，音高就會往上攀升；但如果你想把同一條空弦的音高直接拉高整整一個八度（頻率變成兩倍），張力卻不是變成兩倍，而是必須拉成整整四倍。"
+quoteLead: "琴弦上的波速只隨張力的平方根 √T 成長——因此頻率翻倍的代價，是張力必須放大為四倍。"
+authors:
+  - name: "MIRARI 波動與聲學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kleppner-2013"
+    citation: "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139013963"
+    url: "https://doi.org/10.1017/CBO9781139013963"
+  - id: "ref-morin-2008"
+    citation: "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press."
+    doi: "10.1017/CBO9780511808951"
+    url: "https://doi.org/10.1017/CBO9780511808951"
+---
+
+## 1. 琴弦橫波波速與兩端固定駐波
+
+考慮一條長度為 $L$、單位長度質量（線密度）為 $\mu$、張力為 $T$ 且兩端完全固定不動的均勻理想柔軟琴弦。在小振幅近似下，琴弦上橫向位移滿足一維波動方程，波速為 $v = \sqrt{T/\mu}$。由於兩端皆為波節，弦長 $L$ 必須恰好容納整數個半波長（$L = n \lambda_n / 2$，$n = 1, 2, 3, \dots$），因此第 $n$ 階駐波（基頻與各次諧波）的頻率為：
+
+$$
+v = \sqrt{\frac{T}{\mu}}, \qquad f_n = \frac{n}{2L}\sqrt{\frac{T}{\mu}}
+$$
+
+這條公式一次解釋了弦樂器的三種調音與演奏機制：按品格縮短有效弦長 $L$ 可反比提高音高；低音弦繞上金屬絲增大線密度 $\mu$ 以降低音高；而轉動弦鈕改變張力 $T$ 時，頻率僅隨 $\sqrt{T}$ 變化，因此頻率增為兩倍需要四倍張力。
+
+## 2. 固定弦長 0.650 m、線密度 1.00 g/m 的定量對照
+
+取近似古典吉他有效弦長 $L = 0.650\ \mathrm{m}$、線密度 $\mu = 1.00\ \mathrm{g/m}$（$0.0010\ \mathrm{kg/m}$），比較四組張力 $T$：
+
+- **$T = 36.0\ \mathrm{N}$**：波速 $v = 189.7\ \mathrm{m/s}$，基頻 $f_1 = 145.95\ \mathrm{Hz}$，第二諧波 $f_2 = 291.90\ \mathrm{Hz}$。
+- **$T = 64.0\ \mathrm{N}$**：波速 $v = 253.0\ \mathrm{m/s}$，基頻 $f_1 = 194.60\ \mathrm{Hz}$，第二諧波 $f_2 = 389.20\ \mathrm{Hz}$。
+- **$T = 100.0\ \mathrm{N}$**：波速 $v = 316.2\ \mathrm{m/s}$，基頻 $f_1 = 243.25\ \mathrm{Hz}$，第二諧波 $f_2 = 486.50\ \mathrm{Hz}$。
+- **$T = 144.0\ \mathrm{N}$（張力為 36 N 的四倍）**：波速翻倍至 $v = 379.5\ \mathrm{m/s}$，基頻恰升為兩倍 $f_1 = 291.90\ \mathrm{Hz}$（剛好高出一個八度）。
+
+## 3. 互動實驗：調整張力與諧波階數觀察駐波波形
+
+在下方模擬器中，你可以切換四組張力預設與諧波階數 $n = 1\text{–}4$，或滑動張力 $T$，即時觀察橫波波速 $v$、駐波波節分布與頻率 $f_n$ 的平方根成長。
+
+<InteractiveExperiment id="StretchedStringSimulator" />
+
+## 4. 模型邊界：琴弦抗彎剛度與非諧性
+
+上述嚴格整數倍泛音列 $f_n = n f_1$ 假設琴弦完全柔軟且振幅極小。真實鋼琴與吉他金屬弦具有有限的抗彎剛度（stiffness），會使高階泛音頻率略高於嚴格整數倍（稱為非諧性，inharmonicity），這也是專業鋼琴調音師在高音區常採用「伸展調音（stretch tuning）」的物理原因。

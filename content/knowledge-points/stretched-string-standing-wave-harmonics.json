@@ -1,0 +1,33 @@
+{
+  "articleId": "art-stretched-string-harmonics",
+  "slug": "stretched-string-standing-wave-harmonics",
+  "title": "吉他弦想調高一個八度，張力為何必須拉成四倍？繃緊琴弦的駐波波速與泛音列",
+  "knowledgePoints": [
+    {
+      "id": "kp-string-1",
+      "label": "弦樂器音高與張力的平方根關係",
+      "suggestedQuestion": "為什麼把同一條吉他弦調高一個八度，張力必須增為四倍而不是兩倍？",
+      "keywords": [
+        "琴弦駐波",
+        "橫波波速",
+        "張力",
+        "八度音"
+      ],
+      "plainExplanation": "兩端固定理想琴弦的基頻 f₁ = (1/(2L))√(T/μ) 與張力 T 的平方根成正比；當弦長 L 與線密度 μ 不變時，頻率翻倍（高一個八度）須將張力放大為四倍。",
+      "anchorSentenceId": "sent-1fe9bd0b"
+    },
+    {
+      "id": "kp-string-2",
+      "label": "金屬弦抗彎剛度與非諧性邊界",
+      "suggestedQuestion": "真實鋼琴與吉他弦的高階泛音都是基頻的嚴格整數倍嗎？",
+      "keywords": [
+        "非諧性",
+        "抗彎剛度",
+        "伸展調音",
+        "模型邊界"
+      ],
+      "plainExplanation": "真實金屬琴弦具有有限的抗彎剛度，會使高階泛音頻率略高於嚴格整數倍（非諧性），這也是鋼琴高音區常採伸展調音的物理原因。",
+      "anchorSentenceId": "sent-18e59b27"
+    }
+  ]
+}

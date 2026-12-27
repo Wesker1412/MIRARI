@@ -168,6 +168,9 @@ import { InverseSquareLightSimulator } from '../article/InverseSquareLightSimula
 import { HallEffectSimulator } from '../article/HallEffectSimulator';
 import { ProjectileRangeSimulator } from '../article/ProjectileRangeSimulator';
 import { CapacitorDielectricSimulator } from '../article/CapacitorDielectricSimulator';
+import { SolenoidFieldSimulator } from '../article/SolenoidFieldSimulator';
+import { ElasticCollisionSimulator } from '../article/ElasticCollisionSimulator';
+import { StretchedStringSimulator } from '../article/StretchedStringSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1941,6 +1944,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['平行板電容器', '介電質', '靜電能', '邊界條件'],
     component: CapacitorDielectricSimulator,
+  },
+  SolenoidFieldSimulator: {
+    id: 'SolenoidFieldSimulator',
+    nameZh: '理想空心長螺線管磁場模擬器',
+    descriptionZh: '調整單位長度匝數 n 與電流 I，驗證空心長螺線管內部磁場 B=μ₀nI 與管徑無關且與安匝密度 nI 呈線性正比。',
+    parameters: [],
+    keyConcepts: ['螺線管', '安培定律', '均勻磁場', '安匝密度'],
+    component: SolenoidFieldSimulator,
+  },
+  ElasticCollisionSimulator: {
+    id: 'ElasticCollisionSimulator',
+    nameZh: '一維完全彈性碰撞模擬器',
+    descriptionZh: '固定入射速度 10.0 m/s 撞擊靜止球體，調整質量比 m₂/m₁ 觀察碰後速度與動能傳遞率 f_E 在 m₂/m₁=1.0 達 100% 峰值。',
+    parameters: [],
+    keyConcepts: ['彈性碰撞', '動量守恆', '動能傳遞', '質量比'],
+    component: ElasticCollisionSimulator,
+  },
+  StretchedStringSimulator: {
+    id: 'StretchedStringSimulator',
+    nameZh: '繃緊琴弦駐波與泛音模擬器',
+    descriptionZh: '以 L=0.650 m、μ=1.00 g/m 調整張力 T 與諧波階數 n，驗證張力增為四倍時波速與基頻恰升為兩倍。',
+    parameters: [],
+    keyConcepts: ['琴弦駐波', '橫波波速', '泛音列', '聲學物理'],
+    component: StretchedStringSimulator,
   },
 };
 

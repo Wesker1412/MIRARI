@@ -1,0 +1,96 @@
+{
+  "articleId": "art-elastic-collision-transfer",
+  "slug": "elastic-collision-momentum-energy-transfer",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-27T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "peerReviewStatus": "標準大學力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Daniel Kleppner & Robert Kolenkow",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139013963，確認一維彈性碰撞動量與動能守恆解析解。"
+        },
+        "verifiedClaims": [
+          "在一維無摩擦完全彈性正面碰撞中，動能傳遞比例 f_E = 4m₁m₂/(m₁+m₂)² 於等質量 m₁=m₂ 時達 100% 最大值"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "一維彈性碰撞速度與能量傳遞公式"
+          ],
+          "empiricalFindings": [
+            "等質量撞球正面碰撞幾乎完全交換速度；輕質慢化劑更有效減速快中子"
+          ],
+          "hypothesesAndModels": [
+            "恢復係數 e=1、無摩擦且純一維正面碰撞之理想模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "peerReviewStatus": "標準大學古典力學教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9780511808951，確認質量比與碰撞恢復係數分析。"
+        },
+        "verifiedClaims": [
+          "當目標質量遠大於或遠小於入射質量時，一維彈性碰撞的能量傳遞率顯著下降"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "算幾不等式保證 4m₁m₂/(m₁+m₂)² ≤ 1"
+          ],
+          "empiricalFindings": [
+            "非完全彈性碰撞（e<1）會將部分機械能轉為熱與聲能"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 v₁=10.0 m/s 呈現 m₂/m₁ = 0.2 至 10.0 之解析結果"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "f_E = \\frac{4 m_1 m_2}{(m_1 + m_2)^2}",
+        "unitConsistency": "kg²/kg² = 無因次比值，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "v₁' = ((1-r)/(1+r))v₁, v₂' = (2/(1+r))v₁, f_E = 4r/(1+r)²",
+      "numericalMethod": "解析精算：r=0.2 → +6.67/+16.67 m/s (55.56%)；r=1.0 → 0.00/+10.00 m/s (100.00%)；r=4.0 → -6.00/+4.00 m/s (64.00%)；r=10.0 → -8.18/+1.82 m/s (33.06%)",
+      "modelAssumptionsAndLimits": "一維無摩擦正面完全彈性碰撞（e=1），未計入形變耗散與旋轉"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "撞球停球與乒乓撞保齡球對比 -> 動量與動能雙守恆 -> 四組質量比對照 -> 互動模擬器 -> 恢復係數與斜碰邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "完全彈性碰撞（Elastic Collision）",
+        "intuitiveExplanation": "碰撞前後系統總動量與總動能皆完全守恆、沒有轉為熱或永久形變的理想碰撞"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "撞球正面撞擊時為何等質量才能把動能 100% 交給對方？",
+    "interactiveRole": "ElasticCollisionSimulator 繪製動能傳遞率 f_E 隨質量比 m₂/m₁ 變化的峰值曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確限定恢復係數 e=1 與一維正面無旋轉碰撞，並交代非完全彈性與二維斜碰邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入恢復係數 e<1 之非彈性耗散、球體自轉滑動摩擦與二維偏心斜碰"
+  ]
+}

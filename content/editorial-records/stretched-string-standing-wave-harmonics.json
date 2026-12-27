@@ -1,0 +1,96 @@
+{
+  "articleId": "art-stretched-string-harmonics",
+  "slug": "stretched-string-standing-wave-harmonics",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-27T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "peerReviewStatus": "標準大學力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Daniel Kleppner & Robert Kolenkow",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139013963，確認繃緊琴弦橫波波速 v=√(T/μ) 與駐波頻率。"
+        },
+        "verifiedClaims": [
+          "均勻柔軟兩端固定琴弦的橫波波速為 v = √(T/μ)，第 n 階駐波頻率為 f_n = (n/(2L))√(T/μ)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "波速與張力平方根成正比，故基頻翻倍需四倍張力"
+          ],
+          "empiricalFindings": [
+            "弦樂器透過弦長、線密度與張力三者共同決定音高"
+          ],
+          "hypothesesAndModels": [
+            "均勻柔軟、兩端固定且小振幅近似之理想琴弦模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "peerReviewStatus": "標準大學古典力學教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9780511808951，確認一維波動方程與簡正模駐波分析。"
+        },
+        "verifiedClaims": [
+          "兩端固定邊界條件限制弦長必須容納整數個半波長，形成整數倍泛音列"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "理想柔軟弦的整數倍泛音列 f_n = n f₁"
+          ],
+          "empiricalFindings": [
+            "真實金屬弦因抗彎剛度會產生高階泛音略高的非諧性"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 L=0.650 m、μ=1.00 g/m 呈現 T=16–160 N 與 n=1–4 駐波包絡"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "v = \\sqrt{\\frac{T}{\\mu}}, \\quad f_n = \\frac{n}{2L}\\sqrt{\\frac{T}{\\mu}}",
+        "unitConsistency": "√((kg·m/s²)/(kg/m)) = m/s；(m/s)/m = s⁻¹ = Hz，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "v = √(T/μ), f_n = n v / (2L)",
+      "numericalMethod": "解析精算：L=0.650 m、μ=1.00 g/m 下，T=36 N → 189.7 m/s, 145.95 Hz；T=64 N → 253.0 m/s, 194.60 Hz；T=100 N → 316.2 m/s, 243.25 Hz；T=144 N → 379.5 m/s, 291.90 Hz",
+      "modelAssumptionsAndLimits": "均勻柔軟、兩端固定且小振幅近似之理想琴弦，未計入抗彎剛度非諧性與空氣阻尼"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "調高八度需四倍張力 -> 波速與兩端固定駐波 -> 四組張力定量對照 -> 互動駐波模擬器 -> 抗彎剛度與非諧性邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "非諧性（Inharmonicity）",
+        "intuitiveExplanation": "真實金屬琴弦因具備抗彎剛度，使高階泛音頻率略高於理想整數倍的現象"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "吉他弦想調高一個八度，張力為何必須拉成四倍？",
+    "interactiveRole": "StretchedStringSimulator 同步呈現張力 T 對應的波速、第 n 諧波頻率與駐波波節包絡"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分理想柔軟弦的嚴格整數倍泛音與真實金屬弦的抗彎剛度非諧性"
+  ],
+  "unconfirmedLimits": [
+    "未納入金屬弦抗彎剛度、大振幅張力調變與琴橋耦合能量耗散"
+  ]
+}
