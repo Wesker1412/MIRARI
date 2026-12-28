@@ -7566,16 +7566,16 @@
     "knowledgePoints": [
       {
         "id": "kp-rc-lpf-1",
-        "label": "−3 dB 截止頻率與功率減半點",
-        "suggestedQuestion": "在 RC 低通濾波器的截止頻率 f_c 處，輸出電壓與功率會變成原本的幾倍？",
+        "label": "−3 dB 截止頻率與平方電壓比",
+        "suggestedQuestion": "在 RC 低通濾波器的截止頻率 f_c 處，輸出電壓與平方電壓比會變成原本的幾倍？",
         "keywords": [
           "RC低通濾波器",
           "截止頻率",
           "容抗",
           "分貝"
         ],
-        "plainExplanation": "在 f = f_c = 1/(2πRC) 時容抗 X_C 等於電阻 R，振幅比為 1/√2 ≈ 0.7071（−3.01 dB），對應輸出功率減半且相位落後輸入 45.0°。",
-        "anchorSentenceId": "sent-33075ab7"
+        "plainExplanation": "在 f = f_c = 1/(2πRC) 時容抗 X_C 等於電阻 R，振幅比為 1/√2 ≈ 0.7071，對應平方電壓比 |H|² = 1/2（約 −3.01 dB，於相同電阻性參考阻抗下才等效於半功率；理想無負載平均輸出實功率為零），相位滯後 45.0°。",
+        "anchorSentenceId": "sent-c5e937e1"
       },
       {
         "id": "kp-rc-lpf-2",
@@ -7724,7 +7724,7 @@
   {
     "articleId": "art-rolling-incline-race",
     "slug": "rolling-without-slipping-incline-race",
-    "title": "實心球、實心圓柱與空心圓環從斜面滾下，為何實心球總是先到終點？純滾動競賽",
+    "title": "同一斜面無打滑純滾動，均勻實心球為何比均勻實心圓柱與薄圓環先到終點？",
     "knowledgePoints": [
       {
         "id": "kp-rolling-1",
@@ -7736,8 +7736,8 @@
           "轉動慣量",
           "斜面競賽"
         ],
-        "plainExplanation": "純滾動加速度 a = g sinθ/(1+c) 中總質量 m 與半徑 R 完全消去，只取決於形狀係數 c = I/(mR²)；實心球（2/5）小於圓柱（1/2）與薄圓環（1），故最先到達。",
-        "anchorSentenceId": "sent-81d3a62f"
+        "plainExplanation": "在同一斜面無打滑純滾動下，加速度 a = g sinθ/(1+c) 與總質量及半徑無關，只取決於由質量分布與轉軸決定的形狀係數 c = I/(mR²)；均勻實心球（2/5）小於均勻實心圓柱（1/2）與均勻空心薄圓環（1），故最先到達。",
+        "anchorSentenceId": "sent-a7a0ab75"
       },
       {
         "id": "kp-rolling-2",

@@ -46,7 +46,7 @@ export const ElectricDipoleSimulator: React.FC = () => {
             單極（1/r²）與電偶極（1/r³）遠場衰減對照模擬器
           </h4>
           <p className="text-xs text-stone-500 mt-0.5">
-            以遠場參考距離 r₀（r ≫ d）處為 1.0000×，比較兩者隨距離倍率 r/r₀ 的衰減落差
+            沿固定方向、各自以遠場參考距離 r₀（r₀ ≫ d）處之 E(r₀) 歸一化（基準可不同），比較衰減倍率
           </p>
         </div>
         <button
@@ -120,7 +120,7 @@ export const ElectricDipoleSimulator: React.FC = () => {
           </div>
         </div>
         <div className="rounded-xl border border-stone-200 bg-stone-50/60 p-3 text-center">
-          <div className="text-[11px] text-stone-500">偶極／單極比</div>
+          <div className="text-[11px] text-stone-500">相對衰減比</div>
           <div className="text-base sm:text-lg font-bold font-mono text-stone-900 mt-0.5">
             {metrics.ratioDipoleToMono.toFixed(3)}×
           </div>

@@ -1,7 +1,7 @@
 {
   "articleId": "art-rolling-incline-race",
   "slug": "rolling-without-slipping-incline-race",
-  "title": "實心球、實心圓柱與空心圓環從斜面滾下，為何實心球總是先到終點？純滾動競賽",
+  "title": "同一斜面無打滑純滾動，均勻實心球為何比均勻實心圓柱與薄圓環先到終點？",
   "knowledgePoints": [
     {
       "id": "kp-rolling-1",
@@ -13,8 +13,8 @@
         "轉動慣量",
         "斜面競賽"
       ],
-      "plainExplanation": "純滾動加速度 a = g sinθ/(1+c) 中總質量 m 與半徑 R 完全消去，只取決於形狀係數 c = I/(mR²)；實心球（2/5）小於圓柱（1/2）與薄圓環（1），故最先到達。",
-      "anchorSentenceId": "sent-81d3a62f"
+      "plainExplanation": "在同一斜面無打滑純滾動下，加速度 a = g sinθ/(1+c) 與總質量及半徑無關，只取決於由質量分布與轉軸決定的形狀係數 c = I/(mR²)；均勻實心球（2/5）小於均勻實心圓柱（1/2）與均勻空心薄圓環（1），故最先到達。",
+      "anchorSentenceId": "sent-a7a0ab75"
     },
     {
       "id": "kp-rolling-2",

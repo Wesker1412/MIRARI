@@ -5,16 +5,16 @@
   "knowledgePoints": [
     {
       "id": "kp-rc-lpf-1",
-      "label": "−3 dB 截止頻率與功率減半點",
-      "suggestedQuestion": "在 RC 低通濾波器的截止頻率 f_c 處，輸出電壓與功率會變成原本的幾倍？",
+      "label": "−3 dB 截止頻率與平方電壓比",
+      "suggestedQuestion": "在 RC 低通濾波器的截止頻率 f_c 處，輸出電壓與平方電壓比會變成原本的幾倍？",
       "keywords": [
         "RC低通濾波器",
         "截止頻率",
         "容抗",
         "分貝"
       ],
-      "plainExplanation": "在 f = f_c = 1/(2πRC) 時容抗 X_C 等於電阻 R，振幅比為 1/√2 ≈ 0.7071（−3.01 dB），對應輸出功率減半且相位落後輸入 45.0°。",
-      "anchorSentenceId": "sent-33075ab7"
+      "plainExplanation": "在 f = f_c = 1/(2πRC) 時容抗 X_C 等於電阻 R，振幅比為 1/√2 ≈ 0.7071，對應平方電壓比 |H|² = 1/2（約 −3.01 dB，於相同電阻性參考阻抗下才等效於半功率；理想無負載平均輸出實功率為零），相位滯後 45.0°。",
+      "anchorSentenceId": "sent-c5e937e1"
     },
     {
       "id": "kp-rc-lpf-2",

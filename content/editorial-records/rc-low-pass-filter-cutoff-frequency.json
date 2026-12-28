@@ -79,7 +79,7 @@
     "technicalTermsDemystified": [
       {
         "term": "截止頻率（Cutoff Frequency, f_c）",
-        "intuitiveExplanation": "一階低通濾波器輸出功率降為輸入一半（振幅剩約 70.7%、−3.01 dB）的特徵頻率"
+        "intuitiveExplanation": "一階低通濾波器振幅降為 1/√2（平方電壓比 |H|² = 1/2、−3.01 dB，於相同電阻性參考阻抗下對應半功率）的特徵頻率"
       }
     ]
   },
