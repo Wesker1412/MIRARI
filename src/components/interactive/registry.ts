@@ -171,6 +171,9 @@ import { CapacitorDielectricSimulator } from '../article/CapacitorDielectricSimu
 import { SolenoidFieldSimulator } from '../article/SolenoidFieldSimulator';
 import { ElasticCollisionSimulator } from '../article/ElasticCollisionSimulator';
 import { StretchedStringSimulator } from '../article/StretchedStringSimulator';
+import { RcLowPassSimulator } from '../article/RcLowPassSimulator';
+import { ElectricDipoleSimulator } from '../article/ElectricDipoleSimulator';
+import { RollingInclineSimulator } from '../article/RollingInclineSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1968,6 +1971,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['琴弦駐波', '橫波波速', '泛音列', '聲學物理'],
     component: StretchedStringSimulator,
+  },
+  RcLowPassSimulator: {
+    id: 'RcLowPassSimulator',
+    nameZh: '一階 RC 低通濾波器頻率響應模擬器',
+    descriptionZh: '以 R=1.00 kΩ、C=100 nF（f_c=1,591.55 Hz）繪製波德增益圖，對照 0.1/1.0/2.0/10.0 f_c 的振幅增益、分貝衰減與相位滯後。',
+    parameters: [],
+    keyConcepts: ['RC低通濾波器', '截止頻率', '容抗', '分貝滾降'],
+    component: RcLowPassSimulator,
+  },
+  ElectricDipoleSimulator: {
+    id: 'ElectricDipoleSimulator',
+    nameZh: '單極與電偶極遠場衰減對照模擬器',
+    descriptionZh: '於遠場近似 r ≫ d 下對照點電荷 1/r² 與電偶極子 1/r³ 隨距離倍率 r/r₀ 的相對電場強度落差。',
+    parameters: [],
+    keyConcepts: ['電偶極子', '立方反比', '遠場近似', '庫侖定律'],
+    component: ElectricDipoleSimulator,
+  },
+  RollingInclineSimulator: {
+    id: 'RollingInclineSimulator',
+    nameZh: '斜面純滾動競賽模擬器',
+    descriptionZh: '於 L=5.00 m、g=9.81 m/s² 比較無摩擦滑塊、實心球、實心圓柱與空心薄圓環的質心加速度與抵達底部時間。',
+    parameters: [],
+    keyConcepts: ['純滾動', '轉動慣量', '斜面競賽', '能量守恆'],
+    component: RollingInclineSimulator,
   },
 };
 

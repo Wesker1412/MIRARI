@@ -1,0 +1,33 @@
+{
+  "articleId": "art-rolling-incline-race",
+  "slug": "rolling-without-slipping-incline-race",
+  "title": "實心球、實心圓柱與空心圓環從斜面滾下，為何實心球總是先到終點？純滾動競賽",
+  "knowledgePoints": [
+    {
+      "id": "kp-rolling-1",
+      "label": "形狀係數決定純滾動加速度順序",
+      "suggestedQuestion": "為什麼實心球從斜面滾下總是比實心圓柱和空心圓環更快到達底部？",
+      "keywords": [
+        "純滾動",
+        "形狀係數",
+        "轉動慣量",
+        "斜面競賽"
+      ],
+      "plainExplanation": "純滾動加速度 a = g sinθ/(1+c) 中總質量 m 與半徑 R 完全消去，只取決於形狀係數 c = I/(mR²)；實心球（2/5）小於圓柱（1/2）與薄圓環（1），故最先到達。",
+      "anchorSentenceId": "sent-81d3a62f"
+    },
+    {
+      "id": "kp-rolling-2",
+      "label": "維持純滾動無打滑的靜摩擦下限",
+      "suggestedQuestion": "不管斜面多陡或多光滑，剛體都能維持純滾動不打滑嗎？",
+      "keywords": [
+        "靜摩擦係數",
+        "純滾動條件",
+        "打滑耗散",
+        "模型邊界"
+      ],
+      "plainExplanation": "維持純滾動須滿足靜摩擦係數下限 μ_s ≥ (c/(1+c))tanθ；若斜面過陡或過滑，剛體會邊滑邊滾並伴隨動摩擦能量耗散。",
+      "anchorSentenceId": "sent-2fe88ddf"
+    }
+  ]
+}

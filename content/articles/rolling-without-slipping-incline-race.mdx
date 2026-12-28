@@ -1,0 +1,69 @@
+---
+id: "art-rolling-incline-race"
+slug: "rolling-without-slipping-incline-race"
+version: 1
+publishedDate: "2026-12-28"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "rotational_inertia_race"
+format: "depth"
+formatBadgeText: "古典力學"
+title: "實心球、實心圓柱與空心圓環從斜面滾下，為何實心球總是先到終點？純滾動競賽"
+subtitle: "從能量分配與無打滑條件推導 a = g sinθ / (1 + c)，看懂質量分布如何決定加速度"
+summary: "在無打滑純滾動、忽略空氣阻力與滾動阻力的理想斜面模型下，剛體沿傾角 θ 斜面向下滾動的質心加速度為 a = g sinθ / (1 + c)，其中形狀係數 c = I/(mR²) 只取決於質量分布，與總質量 m 及半徑 R 無關。以 θ = 30°、斜面長 5.00 m、g = 9.81 m/s² 為例，實心球（c = 2/5）加速度 3.504 m/s²、耗時 1.689 s 率先抵達，勝過實心圓柱（1.749 s）與空心薄圓環（2.019 s）。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "純滾動"
+  - "轉動慣量"
+  - "斜面競賽"
+  - "能量守恆"
+  - "古典力學"
+difficultyLevel: "intro"
+interactiveComponent: "RollingInclineSimulator"
+interactiveType: "rolling_incline_race"
+estimatedReadTimeMinutes: 9
+leadParagraph: "把一顆實心鋼球、一根實心木柱和一個空心金屬環並排放在斜坡頂端同時放手，誰會最先衝過終點線？答案既不看誰比較重，也不看誰比較大顆，而是完全取決於質量離中心有多近。"
+quoteLead: "重力位能必須同時分給質心平動與繞軸轉動——質量越集中在邊緣，被轉動分走的能量越多，滾得就越慢。"
+authors:
+  - name: "MIRARI 古典力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kleppner-2013"
+    citation: "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139013963"
+    url: "https://doi.org/10.1017/CBO9781139013963"
+  - id: "ref-morin-2008"
+    citation: "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press."
+    doi: "10.1017/CBO9780511808951"
+    url: "https://doi.org/10.1017/CBO9780511808951"
+---
+
+## 1. 純滾動條件與形狀係數 c
+
+考慮一個對稱剛體（轉動慣量寫為 $I = c m R^2$）從傾角 $\theta$ 的斜面上靜止釋放，並在整個過程中滿足純滾動無打滑條件（$v = \omega R$、$a = \alpha R$）。由於理想純滾動接觸點瞬時速度為零，靜摩擦力不作功，重力位能完全分配給質心平動動能 $\frac{1}{2}mv^2$ 與轉動動能 $\frac{1}{2}I\omega^2 = \frac{1}{2}c m v^2$。聯立牛頓運動定律或對能量守恆微分可得質心加速度：
+
+$$
+a = \frac{g \sin\theta}{1 + c}, \qquad c = \frac{I}{m R^2}
+$$
+
+公式中總質量 $m$ 與半徑 $R$ 完全約分消去：任何實心均勻球體（$c = 2/5$）在理想純滾動下都比任何實心圓柱（$c = 1/2$）更快，而兩者又都快過質量全集中在最外圈的空心薄圓環（$c = 1$）。
+
+## 2. 傾角 30°、斜面長 5.00 m 的定量對照
+
+取斜面傾角 $\theta = 30^\circ$、斜坡長度 $L = 5.00\ \mathrm{m}$、重力加速度 $g = 9.81\ \mathrm{m/s^2}$：
+
+- **無摩擦滑塊對照（$c = 0$，純平動）**：$a = 4.905\ \mathrm{m/s^2}$，到達底部時間 $t = 1.428\ \mathrm{s}$，末速 $v = 7.00\ \mathrm{m/s}$。
+- **實心球（$c = 2/5 = 0.4$）**：$a = 3.504\ \mathrm{m/s^2}$，耗時 $t = 1.689\ \mathrm{s}$，末速 $v = 5.92\ \mathrm{m/s}$。
+- **實心圓柱（$c = 1/2 = 0.5$）**：$a = 3.270\ \mathrm{m/s^2}$，耗時 $t = 1.749\ \mathrm{s}$，末速 $v = 5.72\ \mathrm{m/s}$。
+- **空心薄圓環（$c = 1.0$）**：$a = 2.452\ \mathrm{m/s^2}$，耗時 $t = 2.019\ \mathrm{s}$，末速 $v = 4.95\ \mathrm{m/s}$。
+
+## 3. 互動實驗：切換剛體形狀與斜面傾角觀察加速度
+
+在下方模擬器中，你可以切換無摩擦滑塊、實心球、實心圓柱與空心薄圓環，並調整斜面傾角 $\theta$，即時比較加速度 $a$、抵達時間 $t$ 與末速 $v$。
+
+<InteractiveExperiment id="RollingInclineSimulator" />
+
+## 4. 模型邊界：最大靜摩擦與滾動阻力
+
+上述結果要求斜面提供足夠的靜摩擦力以維持純滾動無打滑（所需靜摩擦係數下限為 $\mu_s \ge \frac{c}{1+c}\tan\theta$）；若斜面過於陡峭或光滑，物體將邊滑邊滾並伴隨動摩擦耗散。此外，真實輪胎與表面形變會帶來滾動阻力，空氣阻力也會使極輕球體偏離理想結果。

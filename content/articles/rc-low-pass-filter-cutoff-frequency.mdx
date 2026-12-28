@@ -1,0 +1,69 @@
+---
+id: "art-rc-lowpass-cutoff"
+slug: "rc-low-pass-filter-cutoff-frequency"
+version: 1
+publishedDate: "2026-12-28"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "frequency_domain_attenuation"
+format: "depth"
+formatBadgeText: "電磁學與電路"
+title: "一顆電阻加一顆電容為何能濾掉高頻雜訊？RC 低通濾波器與 −3 dB 截止頻率"
+subtitle: "從容抗 X_C = 1/(2πfC) 推導增益 |H(f)| = 1/√(1+(f/f_c)²)，看懂功率減半點與 −20 dB/十倍頻滾降"
+summary: "在無負載理想一階 RC 低通濾波器中，電容對高頻訊號的容抗 X_C = 1/(2πfC) 越小，越容易將高頻分量旁路至接地，使輸出與輸入電壓比為 |H(f)| = 1/√(1 + (f/f_c)²)，其中截止頻率 f_c = 1/(2πRC)。以 R = 1.00 kΩ、C = 100 nF（f_c = 1,591.55 Hz）為例，在 f = f_c 時振幅降為 0.7071 倍（−3.01 dB，功率減半）且相位滯後 45.0°；在 10f_c 時降至 0.0995 倍（−20.04 dB）。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "RC低通濾波器"
+  - "截止頻率"
+  - "容抗"
+  - "分貝滾降"
+  - "電路物理"
+difficultyLevel: "intro"
+interactiveComponent: "RcLowPassSimulator"
+interactiveType: "rc_low_pass_filter"
+estimatedReadTimeMinutes: 9
+leadParagraph: "音響分音器把低音送往重低音喇叭、感測器前端把高頻雜訊平滑掉，最經典的起點往往只有一顆電阻串聯一顆電容。這對看似簡單的組合，靠的正是電容對不同頻率呈現截然不同的交流阻抗。"
+quoteLead: "在截止頻率 f_c = 1/(2πRC) 處，輸出電壓並不是瞬間歸零，而是降為輸入的 1/√2 ≈ 70.7%（功率減半、−3.01 dB），超過後每增加十倍頻率約再衰減 20 dB。"
+authors:
+  - name: "MIRARI 電磁學與電路組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 容抗分壓與 −3 dB 截止頻率
+
+在理想串聯 RC 電路中，將正弦交流訊號 $V_{\mathrm{in}}$ 加於電阻 $R$ 與電容 $C$ 兩端，並從電容兩端取無負載輸出電壓 $V_{\mathrm{out}}$。電容對頻率 $f$ 的容抗為 $X_C = 1/(2\pi f C)$：頻率越低，容抗越大，電壓幾乎完整留在電容兩端；頻率越高，容抗越小，高頻訊號越容易經由電容旁路。由複數阻抗分壓可得振幅增益 $|H(f)|$ 與相位差 $\phi(f)$：
+
+$$
+f_c = \frac{1}{2\pi R C}, \qquad |H(f)| = \frac{1}{\sqrt{1 + (f/f_c)^2}}, \qquad \phi(f) = -\arctan\left(\frac{f}{f_c}\right)
+$$
+
+當輸入頻率恰好等於截止頻率 $f = f_c$ 時，容抗與電阻相等（$X_C = R$），振幅比為 $1/\sqrt{2} \approx 0.7071$，換算為分貝約 $-3.01\ \mathrm{dB}$（對應功率比 $|H|^2 = 1/2$），且輸出相位落後輸入 $45.0^\circ$。
+
+## 2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照
+
+取 $R = 1.00\ \mathrm{k\Omega}$、$C = 100\ \mathrm{nF}$，理想截止頻率 $f_c = 1{,}591.55\ \mathrm{Hz}$：
+
+- **通帶低頻（$f/f_c = 0.1$，$159.2\ \mathrm{Hz}$）**：$|H| = 0.9950$（$-0.04\ \mathrm{dB}$），相位 $-5.7^\circ$，訊號幾乎無衰減通過。
+- **截止頻率（$f/f_c = 1.0$，$1{,}591.5\ \mathrm{Hz}$）**：$|H| = 0.7071$（$-3.01\ \mathrm{dB}$），相位 $-45.0^\circ$，輸出功率減半。
+- **過渡帶（$f/f_c = 2.0$，$3{,}183.1\ \mathrm{Hz}$）**：$|H| = 0.4472$（$-6.99\ \mathrm{dB}$），相位 $-63.4^\circ$。
+- **阻帶十倍頻（$f/f_c = 10.0$，$15{,}915.5\ \mathrm{Hz}$）**：$|H| = 0.0995$（$-20.04\ \mathrm{dB}$），相位 $-84.3^\circ$，趨近 $-20\ \mathrm{dB}$/十倍頻滾降。
+
+## 3. 互動實驗：調整頻率比觀察增益與相位滯後
+
+在下方模擬器中，你可以切換四組頻率比預設或滑動 $f/f_c$，即時觀察振幅增益 $|H|$、分貝衰減與相位滯後的變化。
+
+<InteractiveExperiment id="RcLowPassSimulator" />
+
+## 4. 模型邊界：負載效應與真實元件寄生參數
+
+上述轉移函數假設理想無負載輸出（輸出端接無限大輸入阻抗）且電阻電容皆無寄生電感或等效串聯電阻（ESR）。實際電路中若後級負載電阻與 $R$ 同量級，會改變等效截止頻率與直流增益；在極高射頻段，電容引腳的寄生電感亦會使元件呈現自諧振而失去理想低通特性。

@@ -3191,6 +3191,39 @@
     ]
   },
   {
+    "articleId": "art-electric-dipole-cube",
+    "slug": "electric-dipole-field-inverse-cube",
+    "title": "電偶極子的電場為何比單一電荷衰減得更快？從 1/r² 到 1/r³ 的遠場抵消效應",
+    "knowledgePoints": [
+      {
+        "id": "kp-dipole-1",
+        "label": "遠場近似下偶極電場的 1/r³ 衰減",
+        "suggestedQuestion": "為什麼電偶極子在遠處的電場是隨 1/r³ 而不是 1/r² 衰減？",
+        "keywords": [
+          "電偶極子",
+          "立方反比",
+          "遠場近似",
+          "庫侖定律"
+        ],
+        "plainExplanation": "在 r ≫ d 的遠場條件下，正負等量電荷各自產生的 1/r² 首項彼此抵消，留下的領先項與 1/r³ 成正比，使場強隨距離拉遠衰減得比單一電荷更快。",
+        "anchorSentenceId": "sent-2edb0ea3"
+      },
+      {
+        "id": "kp-dipole-2",
+        "label": "近場精確疊加與振盪偶極輻射場邊界",
+        "suggestedQuestion": "所有距離下與所有偶極子都遵守靜電 1/r³ 衰減律嗎？",
+        "keywords": [
+          "近場修正",
+          "多極展開",
+          "電磁波輻射",
+          "模型邊界"
+        ],
+        "plainExplanation": "近場（r ~ d）須回到兩點電荷精確庫侖疊加；若偶極矩隨時間振盪（如無線電天線），遠處輻射區則改由 1/r 電磁波輻射場主導。",
+        "anchorSentenceId": "sent-ac3fdad7"
+      }
+    ]
+  },
+  {
     "articleId": "art-entorhinal-grid-cells",
     "slug": "entorhinal-grid-cells-spatial-map",
     "title": "大腦內建的六角測量網：內嗅皮層網格細胞與空間座標系",
@@ -7527,6 +7560,39 @@
     ]
   },
   {
+    "articleId": "art-rc-lowpass-cutoff",
+    "slug": "rc-low-pass-filter-cutoff-frequency",
+    "title": "一顆電阻加一顆電容為何能濾掉高頻雜訊？RC 低通濾波器與 −3 dB 截止頻率",
+    "knowledgePoints": [
+      {
+        "id": "kp-rc-lpf-1",
+        "label": "−3 dB 截止頻率與功率減半點",
+        "suggestedQuestion": "在 RC 低通濾波器的截止頻率 f_c 處，輸出電壓與功率會變成原本的幾倍？",
+        "keywords": [
+          "RC低通濾波器",
+          "截止頻率",
+          "容抗",
+          "分貝"
+        ],
+        "plainExplanation": "在 f = f_c = 1/(2πRC) 時容抗 X_C 等於電阻 R，振幅比為 1/√2 ≈ 0.7071（−3.01 dB），對應輸出功率減半且相位落後輸入 45.0°。",
+        "anchorSentenceId": "sent-33075ab7"
+      },
+      {
+        "id": "kp-rc-lpf-2",
+        "label": "負載效應與高頻寄生參數邊界",
+        "suggestedQuestion": "真實 RC 濾波器接上後級負載或在極高頻時，還會嚴格符合理想公式嗎？",
+        "keywords": [
+          "負載效應",
+          "寄生電感",
+          "自諧振",
+          "模型邊界"
+        ],
+        "plainExplanation": "若後級負載電阻與 R 同量級會改變等效截止頻率與直流增益；極高射頻段下電容引腳寄生電感也會導致自諧振而失去理想低通特性。",
+        "anchorSentenceId": "sent-d1eebf8b"
+      }
+    ]
+  },
+  {
     "articleId": "art-rfdiffusion-protein-design",
     "slug": "rfdiffusion-de-novo-protein-design",
     "title": "RFdiffusion 蛋白質從頭設計：從自然界億年演化的抽樣中解放結構空間",
@@ -7652,6 +7718,39 @@
         ],
         "plainExplanation": "現代所有活細胞用來合成蛋白質的生命工廠——核糖體，其核心催化中心（肽醯轉移酶活性口袋）在 18 埃範圍內完全找不到任何蛋白質氨基酸殘基，百分之百由 23S rRNA 核苷酸鏈折疊而成。這項晶體學突破證明蛋白質是古老核酶的產物，核糖體本身就是遠古 RNA 世界留存在現代生命體的活體化石。",
         "anchorSentenceId": "sent-6b56b523"
+      }
+    ]
+  },
+  {
+    "articleId": "art-rolling-incline-race",
+    "slug": "rolling-without-slipping-incline-race",
+    "title": "實心球、實心圓柱與空心圓環從斜面滾下，為何實心球總是先到終點？純滾動競賽",
+    "knowledgePoints": [
+      {
+        "id": "kp-rolling-1",
+        "label": "形狀係數決定純滾動加速度順序",
+        "suggestedQuestion": "為什麼實心球從斜面滾下總是比實心圓柱和空心圓環更快到達底部？",
+        "keywords": [
+          "純滾動",
+          "形狀係數",
+          "轉動慣量",
+          "斜面競賽"
+        ],
+        "plainExplanation": "純滾動加速度 a = g sinθ/(1+c) 中總質量 m 與半徑 R 完全消去，只取決於形狀係數 c = I/(mR²)；實心球（2/5）小於圓柱（1/2）與薄圓環（1），故最先到達。",
+        "anchorSentenceId": "sent-81d3a62f"
+      },
+      {
+        "id": "kp-rolling-2",
+        "label": "維持純滾動無打滑的靜摩擦下限",
+        "suggestedQuestion": "不管斜面多陡或多光滑，剛體都能維持純滾動不打滑嗎？",
+        "keywords": [
+          "靜摩擦係數",
+          "純滾動條件",
+          "打滑耗散",
+          "模型邊界"
+        ],
+        "plainExplanation": "維持純滾動須滿足靜摩擦係數下限 μ_s ≥ (c/(1+c))tanθ；若斜面過陡或過滑，剛體會邊滑邊滾並伴隨動摩擦能量耗散。",
+        "anchorSentenceId": "sent-2fe88ddf"
       }
     ]
   },

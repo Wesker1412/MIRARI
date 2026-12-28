@@ -1,0 +1,96 @@
+{
+  "articleId": "art-electric-dipole-cube",
+  "slug": "electric-dipole-field-inverse-cube",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-28T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "標準大學電磁學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139012973，確認靜電偶極子遠場 1/r³ 電場推導。"
+        },
+        "verifiedClaims": [
+          "在遠場近似（r ≫ d）下，靜電偶極子軸線與赤道面電場均隨 1/r³ 衰減，軸線場強為同距離赤道面的兩倍"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "正負等量電荷遠場首項 1/r² 抵消，領先項為 1/r³"
+          ],
+          "empiricalFindings": [
+            "極性分子間偶極交互作用隨距離衰減遠快於離子間庫侖力"
+          ],
+          "hypothesesAndModels": [
+            "靜電遠場近似（r ≫ d）理想點偶極模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "標準大學電動力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108333511，確認多極展開近場修正與振盪偶極子 1/r 輻射場邊界。"
+        },
+        "verifiedClaims": [
+          "近場（r ~ d）須用精確庫侖疊加，振盪偶極子在輻射區則由 1/r 電磁波場主導"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "靜電多極展開與動態輻射場的衰減階次差異"
+          ],
+          "empiricalFindings": [
+            "距離加倍時偶極場強降至 1/8，單極場強降至 1/4"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以遠場參考距離 r₀ 標準化對照 1/r² 與 1/r³ 曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "E_{\\mathrm{axis}} \\approx \\frac{2p}{4\\pi\\varepsilon_0 r^3}",
+        "unitConsistency": "(C·m)/((C²/(N·m²))·m³) = N/C = V/m，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "E_mono/E0 = (r0/r)², E_dipole/E0 = (r0/r)³",
+      "numericalMethod": "解析精算：r/r₀=1 → 1.0000/1.0000；2 → 0.2500/0.1250；3 → 0.1111/0.0370；4 → 0.0625/0.0156",
+      "modelAssumptionsAndLimits": "靜電遠場近似（r ≫ d），不適用近場高階多極區與振盪偶極輻射區"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "點電荷與電偶極子對比 -> 遠場首項抵消推導 1/r³ -> 四組距離倍率對照 -> 互動雙曲線模擬器 -> 近場與輻射場邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "電偶極矩（Electric Dipole Moment, p）",
+        "intuitiveExplanation": "衡量一對等量異號電荷分離程度的物理量，大小等於電量 q 乘以間距 d"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "電偶極子的電場為何比單一電荷衰減得更快，從 1/r² 變成 1/r³？",
+    "interactiveRole": "ElectricDipoleSimulator 同步繪製 1/r² 與 1/r³ 衰減曲線並輸出兩者即時比值"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確限定靜電遠場近似 r ≫ d，並區分近場精確疊加與振盪偶極子 1/r 輻射場"
+  ],
+  "unconfirmedLimits": [
+    "未納入近場 r ~ d 之高階四極／八極修正與時變電磁輻射場"
+  ]
+}

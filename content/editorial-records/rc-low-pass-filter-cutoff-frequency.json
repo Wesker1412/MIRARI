@@ -1,0 +1,96 @@
+{
+  "articleId": "art-rc-lowpass-cutoff",
+  "slug": "rc-low-pass-filter-cutoff-frequency",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-28T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "標準大學電磁學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139012973，確認交流 RC 電路複數阻抗分壓與 −3 dB 截止頻率推導。"
+        },
+        "verifiedClaims": [
+          "理想無負載一階 RC 低通濾波器之增益為 |H(f)| = 1/√(1+(f/f_c)²)，在 f_c = 1/(2πRC) 處增益為 1/√2（−3.01 dB）且相位滯後 45°"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "容抗 X_C = 1/(2πfC) 與一階 RC 低通轉移函數"
+          ],
+          "empiricalFindings": [
+            "超過截止頻率後，一階低通濾波器趨近 −20 dB/十倍頻滾降"
+          ],
+          "hypothesesAndModels": [
+            "無負載、無寄生電感與無等效串聯電阻的理想一階 RC 模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "標準大學電動力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108333511，確認交流電路相量與阻抗分析。"
+        },
+        "verifiedClaims": [
+          "後級負載阻抗與高頻寄生電感會使真實電路偏離理想一階 RC 低通響應"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "複數阻抗分壓與相位移 φ = −arctan(f/f_c)"
+          ],
+          "empiricalFindings": [
+            "實際高頻應用須考慮電容自諧振頻率與負載緩衝"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 R=1.00 kΩ、C=100 nF（f_c=1,591.55 Hz）呈現 0.1–10.0 f_c 響應"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "f_c = \\frac{1}{2\\pi R C}, \\quad |H(f)| = \\frac{1}{\\sqrt{1 + (f/f_c)^2}}",
+        "unitConsistency": "1/(Ω·F) = 1/s = Hz；|H| 為無因次電壓比，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "|H(f)| = 1/√(1+(f/f_c)²), dB = 20 log₁₀|H|, φ = −arctan(f/f_c)",
+      "numericalMethod": "解析精算：f/f_c=0.1 → 0.9950 (−0.04 dB, −5.7°)；1.0 → 0.7071 (−3.01 dB, −45.0°)；2.0 → 0.4472 (−6.99 dB, −63.4°)；10.0 → 0.0995 (−20.04 dB, −84.3°)",
+      "modelAssumptionsAndLimits": "理想無負載一階 RC 低通模型，未計入後級負載電阻與寄生電感／ESR"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "音響分音與濾噪問題 -> 容抗分壓與 −3 dB 截止點 -> 四組頻率對照 -> 互動波德圖模擬器 -> 負載與寄生參數邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "截止頻率（Cutoff Frequency, f_c）",
+        "intuitiveExplanation": "一階低通濾波器輸出功率降為輸入一半（振幅剩約 70.7%、−3.01 dB）的特徵頻率"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "一顆電阻加一顆電容為何能濾掉高頻雜訊，−3 dB 截止頻率又代表什麼？",
+    "interactiveRole": "RcLowPassSimulator 繪製對數頻率波德增益圖並即時輸出 |H|、dB 與相位滯後"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確限定無負載理想一階 RC 模型，交代負載阻抗與高頻自諧振寄生參數邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入後級有限輸入阻抗、電容 ESR 與高頻寄生電感自諧振"
+  ]
+}

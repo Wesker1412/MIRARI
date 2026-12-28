@@ -1,0 +1,69 @@
+---
+id: "art-electric-dipole-cube"
+slug: "electric-dipole-field-inverse-cube"
+version: 1
+publishedDate: "2026-12-28"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "multipole_cancellation_decay"
+format: "depth"
+formatBadgeText: "電磁學"
+title: "電偶極子的電場為何比單一電荷衰減得更快？從 1/r² 到 1/r³ 的遠場抵消效應"
+subtitle: "比較點電荷（1/r²）與理想電偶極子（1/r³）隨距離衰減的落差，看懂正負電荷成對抵消的物理"
+summary: "一對相距 d 的等量異號電荷 +q 與 −q 構成電偶極子（偶極矩 p = qd）。在距離遠大於電荷間距的遠場近似（r ≫ d）下，正負兩電荷產生的電場大部分彼此抵消，使淨電場不再遵循點電荷的 1/r²，而是按 1/r³ 急遽衰減。以 r = r₀ 為基準（1.0000×），距離加倍（2r₀）時點電荷剩 0.2500×，偶極子已跌至 0.1250×；距離四倍（4r₀）時點電荷剩 0.0625×，偶極子僅剩 0.0156×。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "電偶極子"
+  - "立方反比"
+  - "庫侖定律"
+  - "遠場近似"
+  - "電磁學"
+difficultyLevel: "intermediate"
+interactiveComponent: "ElectricDipoleSimulator"
+interactiveType: "electric_dipole_decay"
+estimatedReadTimeMinutes: 9
+leadParagraph: "單獨一顆正電荷的電場隨距離平方反比（1/r²）向外延伸；但只要在它旁邊放一顆等量的負電荷組成電中性的電偶極子，遠處感受到的電場立刻改以更陡峭的 1/r³ 迅速消失。"
+quoteLead: "距離越遠，正負兩電荷看起來越重合——這份越來越徹底的彼此抵消，正是偶極電場從 1/r² 變成 1/r³ 的幾何根源。"
+authors:
+  - name: "MIRARI 電磁學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 遠場近似下的 1/r³ 衰減
+
+考慮一對相距 $d$ 的點電荷 $+q$ 與 $-q$，定義電偶極矩大小 $p = qd$。在距離中心遠大於間距的遠場條件（$r \gg d$）下，沿偶極軸線方向上，較近電荷與較遠電荷的電場相減後，首項 $1/r^2$ 彼此抵消，留下的領先項與 $1/r^3$ 成正比；在赤道中垂面上亦同為 $1/r^3$，僅係數為軸線方向的一半：
+
+$$
+E_{\mathrm{axis}}(r) \approx \frac{1}{4\pi\varepsilon_0}\frac{2p}{r^3}, \qquad E_{\mathrm{eq}}(r) \approx \frac{1}{4\pi\varepsilon_0}\frac{p}{r^3} \qquad (r \gg d)
+$$
+
+這說明電中性分子（如水分子）雖然整體淨電荷為零，但在微觀距離內仍能透過偶極電場產生顯著的分子間交互作用；只是隨著距離拉遠，其作用力衰減得遠比離子間的庫侖力更快。
+
+## 2. 點電荷（1/r²）與電偶極子（1/r³）相對強度對照
+
+以遠場參考距離 $r_0$ 處的場強標準化為 $1.0000\times$，比較距離放大至 $2r_0$、$3r_0$ 與 $4r_0$ 時兩者的衰減倍率：
+
+- **參考距離（$r/r_0 = 1.0$）**：點電荷 $1.0000\times$，電偶極子 $1.0000\times$。
+- **距離加倍（$r/r_0 = 2.0$）**：點電荷降至 $0.2500\times$（$1/4$），電偶極子驟降至 $0.1250\times$（$1/8$）。
+- **距離三倍（$r/r_0 = 3.0$）**：點電荷降至 $0.1111\times$（$1/9$），電偶極子僅剩 $0.0370\times$（$1/27$）。
+- **距離四倍（$r/r_0 = 4.0$）**：點電荷降至 $0.0625\times$（$1/16$），電偶極子只剩 $0.0156\times$（$1/64$）。
+
+## 3. 互動實驗：對照 1/r² 與 1/r³ 的遠場衰減曲線
+
+在下方模擬器中，你可以切換四組距離倍率或滑動 $r/r_0$，同步比較單極子 $1/r^2$ 與偶極子 $1/r^3$ 的相對電場強度與兩者比值。
+
+<InteractiveExperiment id="ElectricDipoleSimulator" />
+
+## 4. 模型邊界：近場高階多極項與動態輻射場
+
+上述 $1/r^3$ 規律僅適用於靜電且滿足遠場條件（$r \gg d$）的區域。當觀測點靠近其中一顆電荷（$r \sim d$）時，必須回到兩顆點電荷的精確庫侖疊加（包含高階多極修正）；此外，若偶極矩隨時間振盪（如無線電天線），在更遠的輻射區會改由電磁波輻射場（$\propto 1/r$）主導。

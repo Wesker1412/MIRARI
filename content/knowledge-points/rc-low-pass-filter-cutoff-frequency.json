@@ -1,0 +1,33 @@
+{
+  "articleId": "art-rc-lowpass-cutoff",
+  "slug": "rc-low-pass-filter-cutoff-frequency",
+  "title": "一顆電阻加一顆電容為何能濾掉高頻雜訊？RC 低通濾波器與 −3 dB 截止頻率",
+  "knowledgePoints": [
+    {
+      "id": "kp-rc-lpf-1",
+      "label": "−3 dB 截止頻率與功率減半點",
+      "suggestedQuestion": "在 RC 低通濾波器的截止頻率 f_c 處，輸出電壓與功率會變成原本的幾倍？",
+      "keywords": [
+        "RC低通濾波器",
+        "截止頻率",
+        "容抗",
+        "分貝"
+      ],
+      "plainExplanation": "在 f = f_c = 1/(2πRC) 時容抗 X_C 等於電阻 R，振幅比為 1/√2 ≈ 0.7071（−3.01 dB），對應輸出功率減半且相位落後輸入 45.0°。",
+      "anchorSentenceId": "sent-33075ab7"
+    },
+    {
+      "id": "kp-rc-lpf-2",
+      "label": "負載效應與高頻寄生參數邊界",
+      "suggestedQuestion": "真實 RC 濾波器接上後級負載或在極高頻時，還會嚴格符合理想公式嗎？",
+      "keywords": [
+        "負載效應",
+        "寄生電感",
+        "自諧振",
+        "模型邊界"
+      ],
+      "plainExplanation": "若後級負載電阻與 R 同量級會改變等效截止頻率與直流增益；極高射頻段下電容引腳寄生電感也會導致自諧振而失去理想低通特性。",
+      "anchorSentenceId": "sent-d1eebf8b"
+    }
+  ]
+}
