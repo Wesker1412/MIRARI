@@ -1,0 +1,33 @@
+{
+  "articleId": "art-electric-dipole-cube",
+  "slug": "electric-dipole-field-inverse-cube",
+  "title": "電偶極子的電場為何比單一電荷衰減得更快？從 1/r² 到 1/r³ 的遠場抵消效應",
+  "knowledgePoints": [
+    {
+      "id": "kp-dipole-1",
+      "label": "遠場近似下偶極電場的 1/r³ 衰減",
+      "suggestedQuestion": "為什麼電偶極子在遠處的電場是隨 1/r³ 而不是 1/r² 衰減？",
+      "keywords": [
+        "電偶極子",
+        "立方反比",
+        "遠場近似",
+        "庫侖定律"
+      ],
+      "plainExplanation": "在 r ≫ d 的遠場條件下，正負等量電荷各自產生的 1/r² 首項彼此抵消，留下的領先項與 1/r³ 成正比，使場強隨距離拉遠衰減得比單一電荷更快。",
+      "anchorSentenceId": "sent-2edb0ea3"
+    },
+    {
+      "id": "kp-dipole-2",
+      "label": "近場精確疊加與振盪偶極輻射場邊界",
+      "suggestedQuestion": "所有距離下與所有偶極子都遵守靜電 1/r³ 衰減律嗎？",
+      "keywords": [
+        "近場修正",
+        "多極展開",
+        "電磁波輻射",
+        "模型邊界"
+      ],
+      "plainExplanation": "近場（r ~ d）須回到兩點電荷精確庫侖疊加；若偶極矩隨時間振盪（如無線電天線），遠處輻射區則改由 1/r 電磁波輻射場主導。",
+      "anchorSentenceId": "sent-ac3fdad7"
+    }
+  ]
+}

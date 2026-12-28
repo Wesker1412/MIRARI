@@ -1,0 +1,96 @@
+{
+  "articleId": "art-rolling-incline-race",
+  "slug": "rolling-without-slipping-incline-race",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-28T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "peerReviewStatus": "標準大學力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Daniel Kleppner & Robert Kolenkow",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139013963，確認純滾動無打滑加速度公式 a = g sinθ / (1 + I/(mR²))。"
+        },
+        "verifiedClaims": [
+          "在純滾動無打滑理想斜面模型中，質心加速度 a = g sinθ/(1+c) 只取決於形狀係數 c = I/(mR²)，與總質量及半徑無關"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "純滾動靜摩擦不做功，重力位能分配於平動與轉動動能"
+          ],
+          "empiricalFindings": [
+            "實心球（c=2/5）必快於實心圓柱（c=1/2）與空心薄圓環（c=1）"
+          ],
+          "hypothesesAndModels": [
+            "無打滑純滾動且忽略滾動阻力與空氣阻力之理想剛體模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "peerReviewStatus": "標準大學古典力學教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9780511808951，確認純滾動所需靜摩擦係數下限 μ_s ≥ (c/(1+c))tanθ。"
+        },
+        "verifiedClaims": [
+          "維持純滾動須滿足最大靜摩擦係數 μ_s ≥ (c/(1+c))tanθ，否則將發生打滑與動摩擦耗散"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "無打滑靜摩擦下限條件"
+          ],
+          "empiricalFindings": [
+            "斜面過陡或過滑時剛體會邊滑邊滾"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 L=5.00 m、g=9.81 m/s² 比較四種剛體加速度與抵達時間"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "a = \\frac{g \\sin\\theta}{1 + c}, \\quad c = \\frac{I}{m R^2}",
+        "unitConsistency": "(m/s²)/無因次 = m/s²，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "a = g sinθ/(1+c), t = √(2L/a), v = a t",
+      "numericalMethod": "解析精算：θ=30°、L=5.00 m 下，滑塊 4.905 m/s² (1.428 s)；實心球 3.504 m/s² (1.689 s)；實心圓柱 3.270 m/s² (1.749 s)；空心圓環 2.452 m/s² (2.019 s)",
+      "modelAssumptionsAndLimits": "理想剛體無打滑純滾動，未計入滾動阻力、空氣阻力與打滑耗散"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "三種剛體斜面競賽 -> 純滾動能量分配與形狀係數 c -> 30° 定量對照 -> 互動競賽模擬器 -> 靜摩擦下限與滾動阻力邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "形狀係數（c = I / mR²）",
+        "intuitiveExplanation": "描述剛體質量相對於轉軸的分散程度，數值越小代表質量越集中於中心、滾動加速越快"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "實心球、實心圓柱與空心圓環從斜面滾下，為何實心球總是先到終點？",
+    "interactiveRole": "RollingInclineSimulator 同步比較四種剛體的加速度長條圖、抵達時間與底部末速"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確交代純滾動所需靜摩擦係數下限 μ_s ≥ (c/(1+c))tanθ 與滾動阻力邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入邊滑邊滾動摩擦耗散、接觸面形變滾動阻力與空氣阻力"
+  ]
+}

@@ -24597,6 +24597,140 @@
       "contextNote": "4. 模型邊界：恢復係數與非正面斜碰 · 第 1 段"
     }
   ],
+  "art-electric-dipole-cube": [
+    {
+      "sentenceId": "sent-2f0525c5",
+      "articleId": "art-electric-dipole-cube",
+      "sectionId": "sec-1-c3ed66",
+      "sectionTitle": "1. 遠場近似下的 1/r³ 衰減",
+      "paragraphIndex": 0,
+      "exactQuote": "考慮一對相距 $d$ 的點電荷 $+q$ 與 $-q$，定義電偶極矩大小 $p = qd$。",
+      "charStart": 0,
+      "charEnd": 46,
+      "contentHash": "2f0525c545682515bc889ac291bc478e2caa6e3a5e5bcd73aea22e896e557453",
+      "contextNote": "1. 遠場近似下的 1/r³ 衰減 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-2edb0ea3",
+      "articleId": "art-electric-dipole-cube",
+      "sectionId": "sec-1-c3ed66",
+      "sectionTitle": "1. 遠場近似下的 1/r³ 衰減",
+      "paragraphIndex": 0,
+      "exactQuote": "在距離中心遠大於間距的遠場條件（$r \\gg d$）下，沿偶極軸線方向上，較近電荷與較遠電荷的電場相減後，首項 $1/r^2$ 彼此抵消，留下的領先項與 $1/r^3$ 成正比；在赤道中垂面上亦同為 $1/r^3$，僅係數為軸線方向的一半：",
+      "charStart": 47,
+      "charEnd": 167,
+      "contentHash": "2edb0ea395c7c1403113db57d83e6c597415ba683aaf469209e5958802833e8b",
+      "contextNote": "1. 遠場近似下的 1/r³ 衰減 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c9b03746",
+      "articleId": "art-electric-dipole-cube",
+      "sectionId": "sec-1-c3ed66",
+      "sectionTitle": "1. 遠場近似下的 1/r³ 衰減",
+      "paragraphIndex": 2,
+      "exactQuote": "這說明電中性分子（如水分子）雖然整體淨電荷為零，但在微觀距離內仍能透過偶極電場產生顯著交互作用；不過分子間作用力取決於電場梯度與偶極取向，不可將單一偶極電場的 $1/r^3$ 直接等同於分子間力的距離衰減律。",
+      "charStart": 336,
+      "charEnd": 440,
+      "contentHash": "c9b0374679787b3cdbb07c5d173464a4ab2bef1eef6e0f6b60699e402a091bb7",
+      "contextNote": "1. 遠場近似下的 1/r³ 衰減 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-74c0cd79",
+      "articleId": "art-electric-dipole-cube",
+      "sectionId": "sec-2-d3de88",
+      "sectionTitle": "2. 點電荷（1/r²）與電偶極子（1/r³）相對強度對照",
+      "paragraphIndex": 0,
+      "exactQuote": "沿固定方向，各自以遠場參考距離 $r_0 \\gg d$ 處的場強 $E(r_0)$ 歸一化為 $1.0000\\times$（兩者基準強度可各自不同），比較距離放大至 $2r_0$、$3r_0$ 與 $4r_0$ 時兩者的歸一化衰減倍率：",
+      "charStart": 547,
+      "charEnd": 665,
+      "contentHash": "74c0cd79940c2abecb4243edcef8a64f3c19022a53a504f7b9b6db0ada11201e",
+      "contextNote": "2. 點電荷（1/r²）與電偶極子（1/r³）相對強度對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-4c2a70b4",
+      "articleId": "art-electric-dipole-cube",
+      "sectionId": "sec-2-d3de88",
+      "sectionTitle": "2. 點電荷（1/r²）與電偶極子（1/r³）相對強度對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **參考距離（$r/r_0 = 1.0$）**：點電荷 $1.0000\\times$，電偶極子 $1.0000\\times$。",
+      "charStart": 786,
+      "charEnd": 851,
+      "contentHash": "4c2a70b40e5cf2dc28112e3647e241eee7b3ee8313b9d32621fa14f0b91c0a98",
+      "contextNote": "2. 點電荷（1/r²）與電偶極子（1/r³）相對強度對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-3494fb62",
+      "articleId": "art-electric-dipole-cube",
+      "sectionId": "sec-2-d3de88",
+      "sectionTitle": "2. 點電荷（1/r²）與電偶極子（1/r³）相對強度對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **距離加倍（$r/r_0 = 2.0$）**：點電荷降至 $0.2500\\times$（$1/4$），電偶極子驟降至 $0.1250\\times$（$1/8$）。",
+      "charStart": 852,
+      "charEnd": 936,
+      "contentHash": "3494fb62edc0f1845e7cfe5bfb262716050445ac9ceaed70e98124674daed93d",
+      "contextNote": "2. 點電荷（1/r²）與電偶極子（1/r³）相對強度對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-48d60537",
+      "articleId": "art-electric-dipole-cube",
+      "sectionId": "sec-2-d3de88",
+      "sectionTitle": "2. 點電荷（1/r²）與電偶極子（1/r³）相對強度對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **距離三倍（$r/r_0 = 3.0$）**：點電荷降至 $0.1111\\times$（$1/9$），電偶極子僅剩 $0.0370\\times$（$1/27$）。",
+      "charStart": 937,
+      "charEnd": 1021,
+      "contentHash": "48d60537efa48c5fa2cee05b30291d1269bba45d4821c87f6e601948562a0344",
+      "contextNote": "2. 點電荷（1/r²）與電偶極子（1/r³）相對強度對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-e16578a2",
+      "articleId": "art-electric-dipole-cube",
+      "sectionId": "sec-2-d3de88",
+      "sectionTitle": "2. 點電荷（1/r²）與電偶極子（1/r³）相對強度對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **距離四倍（$r/r_0 = 4.0$）**：點電荷降至 $0.0625\\times$（$1/16$），電偶極子只剩 $0.0156\\times$（$1/64$）。",
+      "charStart": 1022,
+      "charEnd": 1107,
+      "contentHash": "e16578a25d6a14f21266a9b595b1c511f6c8fc65e6dee1bca5474c8c8eba9054",
+      "contextNote": "2. 點電荷（1/r²）與電偶極子（1/r³）相對強度對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-28e154a3",
+      "articleId": "art-electric-dipole-cube",
+      "sectionId": "sec-3-2cad43",
+      "sectionTitle": "3. 互動實驗：對照 1/r² 與 1/r³ 的遠場衰減曲線",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換四組距離倍率或滑動 $r/r_0$，同步比較單極子 $1/r^2$ 與偶極子 $1/r^3$ 各自歸一化後的相對衰減倍率，以及兩者之相對衰減比 $1/(r/r_0)$。",
+      "charStart": 1431,
+      "charEnd": 1528,
+      "contentHash": "28e154a33adb05f90b86d5c17566932c7d3a3ab2af20f5783cb3499311777821",
+      "contextNote": "3. 互動實驗：對照 1/r² 與 1/r³ 的遠場衰減曲線 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-96f281ca",
+      "articleId": "art-electric-dipole-cube",
+      "sectionId": "sec-4-31d805",
+      "sectionTitle": "4. 模型邊界：近場高階多極項與動態輻射場",
+      "paragraphIndex": 0,
+      "exactQuote": "上述 $1/r^3$ 規律僅適用於靜電且滿足遠場條件（$r \\gg d$）的區域。",
+      "charStart": 1628,
+      "charEnd": 1669,
+      "contentHash": "96f281cafb731678df09e6f37bca7c8666cd7511229dd66857b4d9d0a04c4de9",
+      "contextNote": "4. 模型邊界：近場高階多極項與動態輻射場 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-ac3fdad7",
+      "articleId": "art-electric-dipole-cube",
+      "sectionId": "sec-4-31d805",
+      "sectionTitle": "4. 模型邊界：近場高階多極項與動態輻射場",
+      "paragraphIndex": 0,
+      "exactQuote": "當觀測點靠近其中一顆電荷（$r \\sim d$）時，必須回到兩顆點電荷的精確庫侖疊加（包含高階多極修正）；此外，若偶極矩隨時間振盪（如無線電天線），在更遠的輻射區會改由電磁波輻射場（$\\propto 1/r$）主導。",
+      "charStart": 1670,
+      "charEnd": 1778,
+      "contentHash": "ac3fdad750f61d2a29371d2b5fdbcaa0a2a2a844810cff308825896e087fc2cd",
+      "contextNote": "4. 模型邊界：近場高階多極項與動態輻射場 · 第 1 段"
+    }
+  ],
   "art-entorhinal-grid-cells": [
     {
       "sentenceId": "sent-0e09ec6b",
@@ -59133,6 +59267,152 @@
       "contextNote": "四、理想集總 RC 模型的適用邊界 · 第 1 段"
     }
   ],
+  "art-rc-lowpass-cutoff": [
+    {
+      "sentenceId": "sent-3a036d17",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-1-39c2df",
+      "sectionTitle": "1. 容抗分壓與 −3 dB 截止頻率",
+      "paragraphIndex": 0,
+      "exactQuote": "在理想串聯 RC 電路中，將正弦交流訊號 $V_{\\mathrm{in}}$ 加於電阻 $R$ 與電容 $C$ 兩端，並從電容兩端取無負載輸出電壓 $V_{\\mathrm{out}}$。",
+      "charStart": 0,
+      "charEnd": 93,
+      "contentHash": "3a036d175075995ff8f8954e450461bdf08b0043e87570b3d39c499b188d0b9f",
+      "contextNote": "1. 容抗分壓與 −3 dB 截止頻率 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-aa37150c",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-1-39c2df",
+      "sectionTitle": "1. 容抗分壓與 −3 dB 截止頻率",
+      "paragraphIndex": 0,
+      "exactQuote": "電容對頻率 $f$ 的容抗為 $X_C = 1/(2\\pi f C)$：頻率越低，容抗越大，電壓幾乎完整留在電容兩端；頻率越高，容抗越小，高頻訊號越容易經由電容旁路。",
+      "charStart": 94,
+      "charEnd": 177,
+      "contentHash": "aa37150c93fd6bbd5fb1603718a066ff21a76f2c9cbaea5d5c6ebfce507910c5",
+      "contextNote": "1. 容抗分壓與 −3 dB 截止頻率 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-31e8e048",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-1-39c2df",
+      "sectionTitle": "1. 容抗分壓與 −3 dB 截止頻率",
+      "paragraphIndex": 0,
+      "exactQuote": "由複數阻抗分壓可得振幅增益 $|H(f)|$ 與相位差 $\\phi(f)$：",
+      "charStart": 178,
+      "charEnd": 216,
+      "contentHash": "31e8e0487a79d53b361dafb3a9ccc3665f29eb7161b9a8c59e8ba22241670330",
+      "contextNote": "1. 容抗分壓與 −3 dB 截止頻率 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c5e937e1",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-1-39c2df",
+      "sectionTitle": "1. 容抗分壓與 −3 dB 截止頻率",
+      "paragraphIndex": 2,
+      "exactQuote": "當輸入頻率恰好等於截止頻率 $f = f_c$ 時，容抗與電阻相等（$X_C = R$），振幅比為 $1/\\sqrt{2} \\approx 0.7071$，對應平方電壓比 $|H|^2 = 1/2$（約 $-3.01\\ \\mathrm{dB}$，在相同電阻性參考阻抗下才等效於半功率比；理想無負載開路時平均輸出實功率為零），且輸出相位落後輸入 $45.0^\\circ$。",
+      "charStart": 433,
+      "charEnd": 618,
+      "contentHash": "c5e937e13807b3c2edb19e9a0e9bd567408365062e44dbb8c2299d745de40024",
+      "contextNote": "1. 容抗分壓與 −3 dB 截止頻率 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-46b3ea47",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-2-4c1dff",
+      "sectionTitle": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照",
+      "paragraphIndex": 0,
+      "exactQuote": "取 $R = 1.00\\ \\mathrm{k\\Omega}$、$C = 100\\ \\mathrm{nF}$，理想截止頻率 $f_c = 1{,}591.55\\ \\mathrm{Hz}$：",
+      "charStart": 806,
+      "charEnd": 899,
+      "contentHash": "46b3ea478aa47997e9b804eeabaf595948626ff16071eb7285cbcef3bd50f927",
+      "contextNote": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-b66bffa5",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-2-4c1dff",
+      "sectionTitle": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **通帶低頻（$f/f_c = 0.1$，$159.2\\ \\mathrm{Hz}$）**：$|H| = 0.9950$（$-0.04\\ \\mathrm{dB}$），相位 $-5.7^\\circ$，訊號幾乎無衰減通過。",
+      "charStart": 995,
+      "charEnd": 1105,
+      "contentHash": "b66bffa5cb5760416eeede628d1dd9cddbe4dac93f0d724016a209f44b652442",
+      "contextNote": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-30b434c0",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-2-4c1dff",
+      "sectionTitle": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **截止頻率（$f/f_c = 1.0$，$1{,}591.5\\ \\mathrm{Hz}$）**：$|H| = 0.7071$（$-3.01\\ \\mathrm{dB}$，平方電壓比 $|H|^2 = 1/2$），相位 $-45.0^\\circ$。",
+      "charStart": 1106,
+      "charEnd": 1231,
+      "contentHash": "30b434c0f44ff6cd5baaece44d6ea5daef938fe9abe2a190657cfb6f790a3ea8",
+      "contextNote": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-8ae88982",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-2-4c1dff",
+      "sectionTitle": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **過渡帶（$f/f_c = 2.0$，$3{,}183.1\\ \\mathrm{Hz}$）**：$|H| = 0.4472$（$-6.99\\ \\mathrm{dB}$），相位 $-63.4^\\circ$。",
+      "charStart": 1232,
+      "charEnd": 1336,
+      "contentHash": "8ae88982bed36812628c7b41c0500138d1ceb848174e7c16f3826f9989b22c02",
+      "contextNote": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-6720b7b6",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-2-4c1dff",
+      "sectionTitle": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **阻帶十倍頻（$f/f_c = 10.0$，$15{,}915.5\\ \\mathrm{Hz}$）**：$|H| = 0.0995$（$-20.04\\ \\mathrm{dB}$），相位 $-84.3^\\circ$，趨近 $-20\\ \\mathrm{dB}$/十倍頻滾降。",
+      "charStart": 1337,
+      "charEnd": 1474,
+      "contentHash": "6720b7b63acede7c60787215e289a45976f9b12363aac29c2c3f908baeba6bf9",
+      "contextNote": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-1d72b944",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-3-188a55",
+      "sectionTitle": "3. 互動實驗：調整頻率比觀察增益與相位滯後",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換四組頻率比預設或滑動 $f/f_c$，即時觀察振幅增益 $|H|$、分貝衰減與相位滯後的變化。",
+      "charStart": 1956,
+      "charEnd": 2016,
+      "contentHash": "1d72b94467307b906f1df4dcd6d5c26610cf86fee5547779624edecee3663269",
+      "contextNote": "3. 互動實驗：調整頻率比觀察增益與相位滯後 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-04bdbec6",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-4-06aa1b",
+      "sectionTitle": "4. 模型邊界：負載效應與真實元件寄生參數",
+      "paragraphIndex": 0,
+      "exactQuote": "上述轉移函數假設理想無負載輸出（輸出端接無限大輸入阻抗）且電阻電容皆無寄生電感或等效串聯電阻（ESR）。",
+      "charStart": 2079,
+      "charEnd": 2131,
+      "contentHash": "04bdbec6fd67b427efd311a0f6aa642ed7959b29d6450399bec2f6d374889f09",
+      "contextNote": "4. 模型邊界：負載效應與真實元件寄生參數 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-d1eebf8b",
+      "articleId": "art-rc-lowpass-cutoff",
+      "sectionId": "sec-4-06aa1b",
+      "sectionTitle": "4. 模型邊界：負載效應與真實元件寄生參數",
+      "paragraphIndex": 0,
+      "exactQuote": "實際電路中若後級負載電阻與 $R$ 同量級，會改變等效截止頻率與直流增益；在極高射頻段，電容引腳的寄生電感亦會使元件呈現自諧振而失去理想低通特性。",
+      "charStart": 2132,
+      "charEnd": 2205,
+      "contentHash": "d1eebf8b0d8bde5cdd6591c6e09fa40ce96bff1dd8b9edbf0b97baac916b0161",
+      "contextNote": "4. 模型邊界：負載效應與真實元件寄生參數 · 第 1 段"
+    }
+  ],
   "art-rfdiffusion-protein-design": [
     {
       "sentenceId": "sent-19444223",
@@ -60215,6 +60495,152 @@
       "charEnd": 6578,
       "contentHash": "b6baf539e31506a4bb21817c61d3645419bbd1b1b0a7a0c8d4e57af0ed7d4426",
       "contextNote": "六、科學邊界：化學脆弱性、副產物毒化與從 RNA 到 DNA 的演化跳躍 · 第 3 段"
+    }
+  ],
+  "art-rolling-incline-race": [
+    {
+      "sentenceId": "sent-039916d6",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-1-bcee1c",
+      "sectionTitle": "1. 純滾動條件與形狀係數 c",
+      "paragraphIndex": 0,
+      "exactQuote": "考慮一個對稱剛體（轉動慣量寫為 $I = c m R^2$）從傾角 $\\theta$ 的斜面上靜止釋放，並在整個過程中滿足純滾動無打滑條件（$v = \\omega R$、$a = \\alpha R$）。",
+      "charStart": 0,
+      "charEnd": 101,
+      "contentHash": "039916d665410e25ef94e78047a152dd78066825371f7864e7e79464018d6206",
+      "contextNote": "1. 純滾動條件與形狀係數 c · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-96f9539d",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-1-bcee1c",
+      "sectionTitle": "1. 純滾動條件與形狀係數 c",
+      "paragraphIndex": 0,
+      "exactQuote": "由於理想純滾動接觸點瞬時速度為零，靜摩擦力不作功，重力位能完全分配給質心平動動能 $\\frac{1}{2}mv^2$ 與轉動動能 $\\frac{1}{2}I\\omega^2 = \\frac{1}{2}c m v^2$。",
+      "charStart": 102,
+      "charEnd": 211,
+      "contentHash": "96f9539ddc99cf70c4a2de2d62f09777509ebaae34e9712780a6f523d977e2d1",
+      "contextNote": "1. 純滾動條件與形狀係數 c · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-f912647b",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-1-bcee1c",
+      "sectionTitle": "1. 純滾動條件與形狀係數 c",
+      "paragraphIndex": 0,
+      "exactQuote": "聯立牛頓運動定律或對能量守恆微分可得質心加速度：",
+      "charStart": 212,
+      "charEnd": 236,
+      "contentHash": "f912647b8298b30432de2671097c2bef21adeccd5c29b786f1196734e4f13e05",
+      "contextNote": "1. 純滾動條件與形狀係數 c · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-a7a0ab75",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-1-bcee1c",
+      "sectionTitle": "1. 純滾動條件與形狀係數 c",
+      "paragraphIndex": 2,
+      "exactQuote": "公式中總質量 $m$ 與半徑 $R$ 完全約分消去，質心加速度只取決於由質量分布與轉軸決定的形狀係數 $c$（並非所有實心物體都相同）：在理想純滾動下，均勻實心球（$c = 2/5$）快於均勻實心圓柱（$c = 1/2$），兩者皆快於質量集中在最外圈的均勻空心薄圓環（$c = 1$）。",
+      "charStart": 473,
+      "charEnd": 616,
+      "contentHash": "a7a0ab75365e9d2ffb141c8426c4dc41c430fdd600d5d2c7af07e4db7442e648",
+      "contextNote": "1. 純滾動條件與形狀係數 c · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-2a05b55d",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-2-3a5f3b",
+      "sectionTitle": "2. 傾角 30°、斜面長 5.00 m 的定量對照",
+      "paragraphIndex": 0,
+      "exactQuote": "取斜面傾角 $\\theta = 30^\\circ$、斜坡長度 $L = 5.00\\ \\mathrm{m}$、重力加速度 $g = 9.81\\ \\mathrm{m/s^2}$：",
+      "charStart": 762,
+      "charEnd": 849,
+      "contentHash": "2a05b55d2db0add6427187e223295027b3678a585c424685b4026465eaaacea1",
+      "contextNote": "2. 傾角 30°、斜面長 5.00 m 的定量對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-5c7fd51a",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-2-3a5f3b",
+      "sectionTitle": "2. 傾角 30°、斜面長 5.00 m 的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **無摩擦滑塊對照（$c = 0$，純平動）**：$a = 4.905\\ \\mathrm{m/s^2}$，到達底部時間 $t = 1.428\\ \\mathrm{s}$，末速 $v = 7.00\\ \\mathrm{m/s}$。",
+      "charStart": 939,
+      "charEnd": 1053,
+      "contentHash": "5c7fd51ae8a59a29149b4bdb48db2dc5ac200df157c66cab4af331551a460c2b",
+      "contextNote": "2. 傾角 30°、斜面長 5.00 m 的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-12a36232",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-2-3a5f3b",
+      "sectionTitle": "2. 傾角 30°、斜面長 5.00 m 的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **實心球（$c = 2/5 = 0.4$）**：$a = 3.504\\ \\mathrm{m/s^2}$，耗時 $t = 1.689\\ \\mathrm{s}$，末速 $v = 5.92\\ \\mathrm{m/s}$。",
+      "charStart": 1054,
+      "charEnd": 1164,
+      "contentHash": "12a362322a1394382090296857820f170f7014614237daddecfdd74eeeaf3af7",
+      "contextNote": "2. 傾角 30°、斜面長 5.00 m 的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-17013374",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-2-3a5f3b",
+      "sectionTitle": "2. 傾角 30°、斜面長 5.00 m 的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **實心圓柱（$c = 1/2 = 0.5$）**：$a = 3.270\\ \\mathrm{m/s^2}$，耗時 $t = 1.749\\ \\mathrm{s}$，末速 $v = 5.72\\ \\mathrm{m/s}$。",
+      "charStart": 1165,
+      "charEnd": 1276,
+      "contentHash": "170133743235de99081c5dccf219e3391268373cc649a0b259b2e2ef3c41e2a9",
+      "contextNote": "2. 傾角 30°、斜面長 5.00 m 的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-94505f86",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-2-3a5f3b",
+      "sectionTitle": "2. 傾角 30°、斜面長 5.00 m 的定量對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **空心薄圓環（$c = 1.0$）**：$a = 2.452\\ \\mathrm{m/s^2}$，耗時 $t = 2.019\\ \\mathrm{s}$，末速 $v = 4.95\\ \\mathrm{m/s}$。",
+      "charStart": 1277,
+      "charEnd": 1383,
+      "contentHash": "94505f864433385ec0c55546dcffe672d31598b0ee11d32ae3f4f8b4b1bfd7ea",
+      "contextNote": "2. 傾角 30°、斜面長 5.00 m 的定量對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-974f537e",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-3-71cf90",
+      "sectionTitle": "3. 互動實驗：切換剛體形狀與斜面傾角觀察加速度",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換無摩擦滑塊、實心球、實心圓柱與空心薄圓環，並調整斜面傾角 $\\theta$，即時比較加速度 $a$、抵達時間 $t$ 與末速 $v$。",
+      "charStart": 1830,
+      "charEnd": 1910,
+      "contentHash": "974f537e08a2b542b3087b763d1b3fee5652ce3b0ab2bf01fa5f107aa70dd146",
+      "contextNote": "3. 互動實驗：切換剛體形狀與斜面傾角觀察加速度 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-2fe88ddf",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-4-f8ab2e",
+      "sectionTitle": "4. 模型邊界：最大靜摩擦與滾動阻力",
+      "paragraphIndex": 0,
+      "exactQuote": "上述結果要求斜面提供足夠的靜摩擦力以維持純滾動無打滑（所需靜摩擦係數下限為 $\\mu_s \\ge \\frac{c}{1+c}\\tan\\theta$）；若斜面過於陡峭或光滑，物體將邊滑邊滾並伴隨動摩擦耗散。",
+      "charStart": 1993,
+      "charEnd": 2095,
+      "contentHash": "2fe88ddf65525482cf1da6158914ccd5ec63a68fb19c6d6ba01407f226b15063",
+      "contextNote": "4. 模型邊界：最大靜摩擦與滾動阻力 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-1649a18e",
+      "articleId": "art-rolling-incline-race",
+      "sectionId": "sec-4-f8ab2e",
+      "sectionTitle": "4. 模型邊界：最大靜摩擦與滾動阻力",
+      "paragraphIndex": 0,
+      "exactQuote": "此外，真實輪胎與表面形變會帶來滾動阻力，空氣阻力也會使極輕球體偏離理想結果。",
+      "charStart": 2096,
+      "charEnd": 2134,
+      "contentHash": "1649a18e9ffcf69beb230ee889c1034fae98a7740aa6c82a9818b4b8491fae87",
+      "contextNote": "4. 模型邊界：最大靜摩擦與滾動阻力 · 第 1 段"
     }
   ],
   "art-rutherford-scattering": [
