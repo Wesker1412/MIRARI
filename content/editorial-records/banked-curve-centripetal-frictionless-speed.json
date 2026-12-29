@@ -1,0 +1,96 @@
+{
+  "articleId": "art-banked-curve-speed",
+  "slug": "banked-curve-centripetal-frictionless-speed",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-29T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "peerReviewStatus": "標準大學力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Daniel Kleppner & Robert Kolenkow",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139013963，確認傾斜彎道正向力分解與 v = √(gR tanθ) 推導。"
+        },
+        "verifiedClaims": [
+          "在無側向靜摩擦的質點模型中，傾斜彎道設計速率 v = √(gR tanθ) 與車輛質量無關"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "正向力水平分量 N sinθ 提供向心力、鉛直分量 N cosθ 平衡重力"
+          ],
+          "empiricalFindings": [
+            "車速高於設計速率時需指向坡下的靜摩擦輔助，低於時則需指向坡上的靜摩擦"
+          ],
+          "hypothesesAndModels": [
+            "忽略空氣阻力、翻覆力矩與側向摩擦之質點模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "peerReviewStatus": "標準大學古典力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9780511808951，確認等速圓周運動牛頓定律應用。"
+        },
+        "verifiedClaims": [
+          "傾斜彎道可減少輪胎側向靜摩擦負擔，設計速率僅取決於 R、θ 與 g"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "圓周運動向心加速度 a_c = v²/R"
+          ],
+          "empiricalFindings": [
+            "真實公路因低速結冰防滑限制，傾角通常遠低於賽道"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 R=200 m、g=9.81 m/s² 呈現 2°–25° 設計速率曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "v_{\\mathrm{design}} = \\sqrt{g R \\tan\\theta}",
+        "unitConsistency": "√((m/s²)·m) = m/s，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "v = √(g R tanθ), a_c = v²/R",
+      "numericalMethod": "解析精算：R=200 m 下，5° → 13.10 m/s (47.2 km/h)；10° → 18.60 m/s (67.0 km/h)；15° → 22.93 m/s (82.5 km/h)；20° → 26.72 m/s (96.2 km/h)",
+      "modelAssumptionsAndLimits": "質點模型且側向靜摩擦為零，高傾角區間僅作物理教學算例"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "彎道外高內低現象 -> 正向力分解與設計速率 -> 四組傾角定量對照 -> 互動速率曲線模擬器 -> 公路傾角上限與側傾安全邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "無側向摩擦設計速率（Frictionless Banking Speed）",
+        "intuitiveExplanation": "僅靠傾斜路面正向力的水平分量即可維持等速圓周過彎、不需要輪胎側向靜摩擦輔助的特定車速"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "高速公路彎道為何要向內傾斜？向心力分解如何決定無側向摩擦設計速率？",
+    "interactiveRole": "BankedCurveSimulator 繪製設計時速隨內傾角 θ 的變化並顯示向心加速度"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分理想質點模型與實際公路低速防滑傾角上限，標示高傾角為教學算例"
+  ],
+  "unconfirmedLimits": [
+    "未納入車輛重心高度翻覆力矩、輪胎非線性側偏剛度與空氣動力下壓力"
+  ]
+}

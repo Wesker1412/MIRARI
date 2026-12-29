@@ -1,0 +1,33 @@
+{
+  "articleId": "art-banked-curve-speed",
+  "slug": "banked-curve-centripetal-frictionless-speed",
+  "title": "高速公路彎道為何要向內傾斜？向心力分解與無側向摩擦設計速率",
+  "knowledgePoints": [
+    {
+      "id": "kp-banked-1",
+      "label": "正向力水平分量提供向心力",
+      "suggestedQuestion": "傾斜彎道為什麼能讓車輛在特定速率下不靠輪胎側向靜摩擦也平穩過彎？",
+      "keywords": [
+        "傾斜彎道",
+        "向心力",
+        "正向力分解",
+        "設計速率"
+      ],
+      "plainExplanation": "在無側向靜摩擦條件下，路面正向力的鉛直分量 N cosθ 平衡重力，水平分量 N sinθ 提供向心力，導出與車輛質量無關的設計速率 v = √(g R tanθ)。",
+      "anchorSentenceId": "sent-5572305c"
+    },
+    {
+      "id": "kp-banked-2",
+      "label": "實際公路超高傾角上限邊界",
+      "suggestedQuestion": "既然傾角越大設計速率越高，為何一般公路彎道不會做得像賽車場一樣陡？",
+      "keywords": [
+        "公路工程",
+        "防滑安全",
+        "傾角上限",
+        "模型邊界"
+      ],
+      "plainExplanation": "真實公路工程須依當地氣候（如雪冰防滑需求）、設計車速與道路環境訂定最大超高傾角，通常遠低於賽道，且理想無摩擦速率不可等同實際道路安全速限。",
+      "anchorSentenceId": "sent-17970d52"
+    }
+  ]
+}

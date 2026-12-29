@@ -1,0 +1,69 @@
+---
+id: "art-atwood-pulley-tension"
+slug: "atwood-machine-pulley-tension-acceleration"
+version: 1
+publishedDate: "2026-12-29"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "coupled_mass_tension_bound"
+format: "depth"
+formatBadgeText: "古典力學"
+title: "理想滑輪兩側掛不同重物時，繩子張力為何介於兩者重量之間？阿特伍德機"
+subtitle: "從聯立牛頓第二定律推導 a = g(m₂−m₁)/(m₁+m₂) 與 T = 2m₁m₂g/(m₁+m₂)，看懂加速中的張力邊界"
+summary: "在無質量無摩擦定滑輪與不可伸長輕繩的理想阿特伍德機模型中，當右側較重物體 m₂ > m₁ 加速下降、左側 m₁ 加速上升時，系統加速度大小為 a = g(m₂−m₁)/(m₁+m₂)，繩子張力為 T = 2m₁m₂g/(m₁+m₂)（兩者重量的調和平均），恆滿足 m₁g < T < m₂g。以 m₁ = 2.00 kg（19.62 N）、g = 9.81 m/s² 為例，m₂ = 3.00 kg 時 a = 1.962 m/s²、T = 23.54 N；m₂ = 6.00 kg 時 a = 4.905 m/s²、T = 29.43 N。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "阿特伍德機"
+  - "牛頓第二定律"
+  - "繩張力"
+  - "定滑輪"
+  - "古典力學"
+difficultyLevel: "intro"
+interactiveComponent: "AtwoodMachineSimulator"
+interactiveType: "atwood_machine_pulley"
+estimatedReadTimeMinutes: 9
+leadParagraph: "在無質量無摩擦定滑輪與不可伸長輕繩的理想模型下，兩端分別掛上 2 公斤與 6 公斤的砝碼放手，繩子繃緊加速時張力既不是重的那一邊（58.86 N），也不是兩邊重量相加，而是 29.43 N——對任意兩個不同正質量，理想繩張力皆嚴格介於兩者重量之間（等質量平衡時則等於 m₁g = m₂g）。"
+quoteLead: "想讓輕物加速上升，張力必須大於 m₁g；想讓重物加速下降，張力又必須小於 m₂g——兩個條件合起來，把繩張力鎖死在兩者重量的調和平均。"
+authors:
+  - name: "MIRARI 古典力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kleppner-2013"
+    citation: "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139013963"
+    url: "https://doi.org/10.1017/CBO9781139013963"
+  - id: "ref-morin-2008"
+    citation: "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press."
+    doi: "10.1017/CBO9780511808951"
+    url: "https://doi.org/10.1017/CBO9780511808951"
+---
+
+## 1. 聯立運動方程與調和平均張力
+
+考慮無質量、無轉軸摩擦的理想定滑輪，跨過一條不可伸長且無質量的輕繩，兩端懸掛質量 $m_1$ 與 $m_2$（設 $m_2 \ge m_1$）。因繩不可伸長，兩物體具有相同加速度大小 $a$；因滑輪無質量無摩擦，兩側繩張力大小同為 $T$。對兩物體分別寫出牛頓第二定律：$T - m_1 g = m_1 a$ 與 $m_2 g - T = m_2 a$，聯立解得：
+
+$$
+a = \frac{m_2 - m_1}{m_1 + m_2} g, \qquad T = \frac{2 m_1 m_2}{m_1 + m_2} g
+$$
+
+當 $m_2 > m_1$ 時，$a > 0$，因此 $T = m_1(g+a) > m_1 g$ 且 $T = m_2(g-a) < m_2 g$。即便把 $m_2$ 增加到趨近無限大，張力也不會無限上升，而是被限制在 $2 m_1 g$ 上限（此時 $a \to g$，$m_1$ 以 $g$ 向上加速所需張力恰為 $2 m_1 g$）。
+
+## 2. 固定左側 m₁ = 2.00 kg 的四組右側質量對照
+
+固定左側 $m_1 = 2.00\ \mathrm{kg}$（$m_1 g = 19.62\ \mathrm{N}$）、重力加速度 $g = 9.81\ \mathrm{m/s^2}$：
+
+- **平衡對照（$m_2 = 2.00\ \mathrm{kg}$，$m_2 g = 19.62\ \mathrm{N}$）**：$a = 0.000\ \mathrm{m/s^2}$，$T = 19.62\ \mathrm{N}$。
+- **輕微失衡（$m_2 = 3.00\ \mathrm{kg}$，$m_2 g = 29.43\ \mathrm{N}$）**：$a = 1.962\ \mathrm{m/s^2}$，$T = 23.54\ \mathrm{N}$。
+- **兩倍質量（$m_2 = 4.00\ \mathrm{kg}$，$m_2 g = 39.24\ \mathrm{N}$）**：$a = 3.270\ \mathrm{m/s^2}$，$T = 26.16\ \mathrm{N}$。
+- **三倍質量（$m_2 = 6.00\ \mathrm{kg}$，$m_2 g = 58.86\ \mathrm{N}$）**：$a = 4.905\ \mathrm{m/s^2}$，$T = 29.43\ \mathrm{N}$（遠小於 $58.86\ \mathrm{N}$ 且低於上限 $2 m_1 g = 39.24\ \mathrm{N}$）。
+
+## 3. 互動實驗：調整右側質量觀察張力飽和上限
+
+在下方模擬器中，你可以切換四組 $m_2$ 預設或滑動 $m_2$（$2.0\text{–}10.0\ \mathrm{kg}$），即時觀察繩張力 $T$ 曲線如何漸近趨近上限 $2 m_1 g = 39.24\ \mathrm{N}$。
+
+<InteractiveExperiment id="AtwoodMachineSimulator" />
+
+## 4. 模型邊界：滑輪轉動慣量與繩子自身質量
+
+上述兩側張力相等的結論僅成立於無質量、無摩擦的理想滑輪與輕繩。若真實滑輪具有不可忽略的轉動慣量 $I$（半徑 $R$），在繩不在滑輪上打滑且轉軸無摩擦的條件下，兩側繩張力不再相等（差值 $T_2 - T_1 = I\alpha/R$ 用於驅動滑輪角加速），系統整體加速度會降為 $a = g(m_2 - m_1)/(m_1 + m_2 + I/R^2)$；此外，軸承摩擦與繩子自身質量也會改變瞬時加速度。

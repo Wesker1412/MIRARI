@@ -1,0 +1,69 @@
+---
+id: "art-banked-curve-speed"
+slug: "banked-curve-centripetal-frictionless-speed"
+version: 1
+publishedDate: "2026-12-29"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "force_decomposition_design"
+format: "depth"
+formatBadgeText: "古典力學"
+title: "高速公路彎道為何要向內傾斜？向心力分解與無側向摩擦設計速率"
+subtitle: "從傾斜路面正向力水平分量推導 v_design = √(g R tanθ)，看懂轉彎半徑與傾角如何分擔向心力"
+summary: "在忽略空氣阻力與側向輪胎摩擦的理想質點模型下，半徑 R、內傾角 θ 的傾斜彎道可僅靠路面正向力的水平分量提供等速圓周運動所需向心力，對應設計速率 v = √(g R tanθ)，與車輛質量無關。以半徑 R = 200 m、g = 9.81 m/s² 為例，傾角 5° 對應 13.10 m/s（47.2 km/h）、10° 為 18.60 m/s（67.0 km/h）、15° 為 22.93 m/s（82.5 km/h）、20° 為 26.72 m/s（96.2 km/h）。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "傾斜彎道"
+  - "向心力"
+  - "圓周運動"
+  - "正向力分解"
+  - "古典力學"
+difficultyLevel: "intro"
+interactiveComponent: "BankedCurveSimulator"
+interactiveType: "banked_curve_speed"
+estimatedReadTimeMinutes: 9
+leadParagraph: "許多賽車場與高速公路匝道的彎道路面設計成外側高、內側低。這不只是為了排水——當路面稍微向內傾斜，垂直於傾斜路面的正向力就會分出鉛直分量平衡重力，並分出一股指向圓心的水平分量，讓質點模型在特定理想速率下即使不靠輪胎側向靜摩擦也能維持圓周轉彎。"
+quoteLead: "傾斜彎道把原本全壓在輪胎側向靜摩擦上的向心力，改由路面正向力的水平分量 N sinθ 承擔——設計速率 √(g R tanθ) 對小客車與大貨車一視同仁。"
+authors:
+  - name: "MIRARI 古典力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kleppner-2013"
+    citation: "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139013963"
+    url: "https://doi.org/10.1017/CBO9781139013963"
+  - id: "ref-morin-2008"
+    citation: "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press."
+    doi: "10.1017/CBO9780511808951"
+    url: "https://doi.org/10.1017/CBO9780511808951"
+---
+
+## 1. 正向力分解與無側向摩擦設計速率
+
+考慮一輛質量為 $m$ 的質點模型車輛，以等速率 $v$ 沿曲率半徑為 $R$、向內傾斜角為 $\theta$ 的水平圓弧彎道行駛。若要求輪胎與路面之間不需要任何側向靜摩擦力（$f_s = 0$），則路面正向力 $N$ 的鉛直分量必須平衡重力（$N\cos\theta = mg$），而其水平分量必須恰好提供指向圓心的向心力（$N\sin\theta = mv^2/R$）。兩式相除消去 $m$ 與 $N$，即得無側向摩擦設計速率：
+
+$$
+v_{\mathrm{design}} = \sqrt{g R \tan\theta}
+$$
+
+由於車輛質量 $m$ 在推導中完全約分，這項設計速率只取決於彎道半徑 $R$、內傾角 $\theta$ 與重力加速度 $g$。當實際車速高於 $v_{\mathrm{design}}$ 時，車輛有向外滑出的趨勢，須靠指向坡下的側向靜摩擦輔助；低於 $v_{\mathrm{design}}$ 時，則有向內滑落的趨勢，須靠指向坡上的側向靜摩擦支撐。
+
+## 2. 彎道半徑 200 m 的四組內傾角對照
+
+固定彎道半徑 $R = 200\ \mathrm{m}$、重力加速度 $g = 9.81\ \mathrm{m/s^2}$：
+
+- **緩傾角（$\theta = 5^\circ$）**：$v_{\mathrm{design}} = 13.10\ \mathrm{m/s}$（約 $47.2\ \mathrm{km/h}$）。
+- **中等傾角（$\theta = 10^\circ$）**：$v_{\mathrm{design}} = 18.60\ \mathrm{m/s}$（約 $67.0\ \mathrm{km/h}$）。
+- **大傾角（$\theta = 15^\circ$）**：$v_{\mathrm{design}} = 22.93\ \mathrm{m/s}$（約 $82.5\ \mathrm{km/h}$）。
+- **賽道級傾角（$\theta = 20^\circ$）**：$v_{\mathrm{design}} = 26.72\ \mathrm{m/s}$（約 $96.2\ \mathrm{km/h}$）。
+
+## 3. 互動實驗：調整內傾角觀察設計速率曲線
+
+在下方模擬器中，你可以切換四組傾角預設或滑動 $\theta$（$2^\circ\text{–}25^\circ$），即時觀察無側向摩擦設計速率（$\mathrm{m/s}$ 與 $\mathrm{km/h}$）隨 $\sqrt{\tan\theta}$ 的變化。
+
+<InteractiveExperiment id="BankedCurveSimulator" />
+
+## 4. 模型邊界：實際公路傾角上限與側傾安全
+
+上述質點模型未計入車輛重心高度引起的翻覆力矩、輪胎橡膠非線性側偏特性與空氣下壓力。真實公路工程須依當地氣候（如雪冰防滑需求）、設計車速與道路環境訂定最大超高傾角，通常遠低於賽車場，且上述無摩擦理想速率不可等同於實際道路安全速限；本模擬器高傾角區間僅作物理教學算例。

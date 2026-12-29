@@ -174,6 +174,9 @@ import { StretchedStringSimulator } from '../article/StretchedStringSimulator';
 import { RcLowPassSimulator } from '../article/RcLowPassSimulator';
 import { ElectricDipoleSimulator } from '../article/ElectricDipoleSimulator';
 import { RollingInclineSimulator } from '../article/RollingInclineSimulator';
+import { VoltageDividerSimulator } from '../article/VoltageDividerSimulator';
+import { BankedCurveSimulator } from '../article/BankedCurveSimulator';
+import { AtwoodMachineSimulator } from '../article/AtwoodMachineSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -1995,6 +1998,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['純滾動', '轉動慣量', '斜面競賽', '能量守恆'],
     component: RollingInclineSimulator,
+  },
+  VoltageDividerSimulator: {
+    id: 'VoltageDividerSimulator',
+    nameZh: '分壓器負載效應模擬器',
+    descriptionZh: '固定 V_in=10.0 V、R₁=R₂=10.0 kΩ（V_th=5.00 V、R_th=5.0 kΩ），調整純電阻負載 R_L 觀察輸出電壓壓降。',
+    parameters: [],
+    keyConcepts: ['分壓器', '戴維寧等效電路', '負載效應', '輸入阻抗'],
+    component: VoltageDividerSimulator,
+  },
+  BankedCurveSimulator: {
+    id: 'BankedCurveSimulator',
+    nameZh: '傾斜彎道無側向摩擦設計速率模擬器',
+    descriptionZh: '固定彎道半徑 R=200 m、g=9.81 m/s²，調整路面內傾角 θ 觀察設計速率 √(g R tanθ) 與向心加速度變化。',
+    parameters: [],
+    keyConcepts: ['傾斜彎道', '向心力', '圓周運動', '正向力分解'],
+    component: BankedCurveSimulator,
+  },
+  AtwoodMachineSimulator: {
+    id: 'AtwoodMachineSimulator',
+    nameZh: '理想阿特伍德機模擬器',
+    descriptionZh: '固定左側 m₁=2.00 kg 調整右側質量 m₂，觀察加速度 a 趨近 g（9.81 m/s²），以及繩張力 T=2m₁m₂g/(m₁+m₂) 漸近趨近上限 2m₁g（39.24 N）。',
+    parameters: [],
+    keyConcepts: ['阿特伍德機', '牛頓第二定律', '繩張力', '定滑輪'],
+    component: AtwoodMachineSimulator,
   },
 };
 
