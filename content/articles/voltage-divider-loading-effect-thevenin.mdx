@@ -1,0 +1,69 @@
+---
+id: "art-voltage-divider-loading"
+slug: "voltage-divider-loading-effect-thevenin"
+version: 1
+publishedDate: "2026-12-29"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "thevenin_loading_contrast"
+format: "depth"
+formatBadgeText: "電磁學與電路"
+title: "兩顆相同電阻做出的 5 V 分壓器，一接上負載為何電壓立刻往下掉？戴維寧等效電阻"
+subtitle: "從並聯負載與戴維寧等效電路推導 V_out = V_th · R_L/(R_th + R_L)，看懂為何後級阻抗必須遠大於 R_th"
+summary: "在理想直流電阻分壓器中，空載輸出電壓為 V_th = V_in · R₂/(R₁ + R₂)，戴維寧等效電阻為 R_th = R₁ ∥ R₂。一旦接上負載電阻 R_L，實際輸出電壓會依 V_out = V_th · R_L/(R_th + R_L) 下降。以 V_in = 10.0 V、R₁ = R₂ = 10.0 kΩ（空載 5.00 V、R_th = 5.0 kΩ）為例，接上 R_L = 5.0 kΩ 時電壓掉半至 2.500 V，接上 10.0 kΩ 為 3.333 V，須達 100.0 kΩ 才維持 4.762 V。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "分壓器"
+  - "戴維寧等效電路"
+  - "負載效應"
+  - "輸入阻抗"
+  - "電路物理"
+difficultyLevel: "intro"
+interactiveComponent: "VoltageDividerSimulator"
+interactiveType: "voltage_divider_loading"
+estimatedReadTimeMinutes: 9
+leadParagraph: "用兩顆 10 kΩ 電阻把 10 V 電池分壓成 5 V，拿數位電表空載一量確實精準無誤；可是一旦把馬達、燈泡或低阻抗負載接上去，這 5 V 卻瞬間掉到只剩 2、3 伏特。問題不在電阻壞了，而在負載與下臂電阻並聯後徹底改寫了分壓比例。"
+quoteLead: "空載分壓器並不是理想穩壓源——它在負載眼中相當於一顆串聯著 R_th = R₁ ∥ R₂ 的電池，只有當 R_L ≫ R_th 時輸出電壓才接近空載值。"
+authors:
+  - name: "MIRARI 電磁學與電路組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 戴維寧等效電路與負載壓降
+
+在直流理想電阻網路中，輸入電壓 $V_{\mathrm{in}}$ 經由串聯電阻 $R_1$ 與 $R_2$ 分壓，空載時（$R_L \to \infty$）輸出電壓為 $V_{\mathrm{th}} = V_{\mathrm{in}} R_2 / (R_1 + R_2)$。依戴維寧定理，從輸出端往回看，整個分壓器等效於一個理想電壓源 $V_{\mathrm{th}}$ 串聯等效輸出電阻 $R_{\mathrm{th}} = R_1 R_2 / (R_1 + R_2)$。當輸出端接上純電阻負載 $R_L$ 時，負載上的實際電壓為：
+
+$$
+V_{\mathrm{out}} = V_{\mathrm{th}} \frac{R_L}{R_{\mathrm{th}} + R_L}, \qquad R_{\mathrm{th}} = \frac{R_1 R_2}{R_1 + R_2}
+$$
+
+這條式子清楚指出：若希望輸出壓降維持在 $5\%$ 以內，負載電阻至少須滿足 $R_L \ge 19\,R_{\mathrm{th}}$。這也是為何實務上只用電阻分壓提供高輸入阻抗的參考訊號（例如接至運算放大器緩衝級或微控制器 ADC），而不用來直接驅動大電流負載。
+
+## 2. 10.0 V、雙 10.0 kΩ 分壓器的四組負載對照
+
+固定理想直流輸入 $V_{\mathrm{in}} = 10.0\ \mathrm{V}$、$R_1 = R_2 = 10.0\ \mathrm{k\Omega}$（空載 $V_{\mathrm{th}} = 5.00\ \mathrm{V}$、$R_{\mathrm{th}} = 5.0\ \mathrm{k\Omega}$）：
+
+- **重載匹配（$R_L = 5.0\ \mathrm{k\Omega} = R_{\mathrm{th}}$）**：$V_{\mathrm{out}} = 2.500\ \mathrm{V}$，比空載下降 $50.0\%$。
+- **與下臂同阻（$R_L = 10.0\ \mathrm{k\Omega}$）**：$V_{\mathrm{out}} = 3.333\ \mathrm{V}$，比空載下降 $33.3\%$。
+- **十倍等效阻（$R_L = 50.0\ \mathrm{k\Omega}$）**：$V_{\mathrm{out}} = 4.545\ \mathrm{V}$，比空載下降 $9.1\%$。
+- **高阻輕載（$R_L = 100.0\ \mathrm{k\Omega}$）**：$V_{\mathrm{out}} = 4.762\ \mathrm{V}$，比空載僅下降 $4.8\%$。
+
+## 3. 互動實驗：調整負載電阻觀察輸出壓降
+
+在下方模擬器中，你可以切換四組負載預設或滑動 $R_L$，即時觀察輸出電壓 $V_{\mathrm{out}}$ 隨 $R_L / R_{\mathrm{th}}$ 趨近空載 $5.00\ \mathrm{V}$ 的飽和曲線。
+
+<InteractiveExperiment id="VoltageDividerSimulator" />
+
+## 4. 模型邊界：線性直流與電源內阻
+
+上述戴維寧等效推導假設線性定值電阻、理想零內阻輸入電源 $V_{\mathrm{in}}$ 且為穩態直流。若輸入電源具顯著內阻 $r_s$，則須將 $r_s$ 併入 $R_1$ 計算；若負載為非線性元件（如二極體或動態切換數位電路），則需以伏安特性曲線或瞬態模型求解，而非單一固定電阻 $R_L$。

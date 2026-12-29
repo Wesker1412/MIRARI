@@ -1,0 +1,96 @@
+{
+  "articleId": "art-voltage-divider-loading",
+  "slug": "voltage-divider-loading-effect-thevenin",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-29T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "標準大學電磁學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139012973，確認戴維寧等效電路與直流分壓器負載效應推導。"
+        },
+        "verifiedClaims": [
+          "直流電阻分壓器從輸出端等效於電壓源 V_th 串聯 R_th = R₁ ∥ R₂，接上負載 R_L 後輸出為 V_out = V_th · R_L/(R_th + R_L)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "戴維寧等效電阻決定分壓器帶載壓降幅度"
+          ],
+          "empiricalFindings": [
+            "當 R_L = R_th 時輸出電壓恰降為空載一半"
+          ],
+          "hypothesesAndModels": [
+            "線性直流定值電阻與零內阻理想電源模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "標準大學電動力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108333511，確認穩態直流歐姆電路與電源內阻模型。"
+        },
+        "verifiedClaims": [
+          "實務分壓器僅適合作為高輸入阻抗參考訊號，不適合直接驅動低阻抗負載"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "並聯負載降低等效下臂阻值"
+          ],
+          "empiricalFindings": [
+            "電源內阻須併入上臂電阻計算"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 V_in=10.0 V、R₁=R₂=10.0 kΩ 呈現 R_L = 1–100 kΩ 輸出曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "V_{\\mathrm{out}} = V_{\\mathrm{th}} \\frac{R_L}{R_{\\mathrm{th}} + R_L}",
+        "unitConsistency": "V · (Ω/Ω) = V，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "V_out = 5.0 * R_L / (5.0 + R_L)",
+      "numericalMethod": "解析精算：R_L=5 kΩ → 2.500 V (−50.0%)；10 kΩ → 3.333 V (−33.3%)；50 kΩ → 4.545 V (−9.1%)；100 kΩ → 4.762 V (−4.8%)",
+      "modelAssumptionsAndLimits": "線性定值電阻、理想零內阻直流電源與純電阻負載"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "空載 5V 接載壓降現象 -> 戴維寧等效電路 -> 四組負載定量對照 -> 互動飽和曲線模擬器 -> 電源內阻與非線性負載邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "戴維寧等效電阻（Thévenin Resistance, R_th）",
+        "intuitiveExplanation": "從電路輸出端往回看到的等效內阻，決定接上負載後輸出電壓會往下掉多少"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "兩顆相同電阻做出的 5 V 分壓器，一接上負載為何電壓立刻往下掉？",
+    "interactiveRole": "VoltageDividerSimulator 繪製 V_out 隨負載 R_L 趨近空載 5.00 V 的曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確限定線性直流定值電阻與零內阻輸入源，交代電源內阻與非線性負載邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入輸入電源有限內阻、非線性元件伏安特性與高頻雜散電容"
+  ]
+}

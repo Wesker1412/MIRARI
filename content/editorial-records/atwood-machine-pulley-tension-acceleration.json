@@ -1,0 +1,96 @@
+{
+  "articleId": "art-atwood-pulley-tension",
+  "slug": "atwood-machine-pulley-tension-acceleration",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-29T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "peerReviewStatus": "標準大學力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Daniel Kleppner & Robert Kolenkow",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139013963，確認理想阿特伍德機加速度與繩張力解析解。"
+        },
+        "verifiedClaims": [
+          "理想無質量滑輪阿特伍德機中，a = g(m₂−m₁)/(m₁+m₂) 且 T = 2m₁m₂g/(m₁+m₂)，張力恆介於 m₁g 與 m₂g 之間且受限於 2m₁g 上限"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "聯立牛頓第二定律導出調和平均張力"
+          ],
+          "empiricalFindings": [
+            "滑輪具有轉動慣量 I 時兩側張力不再相等，加速度降為 g(m₂−m₁)/(m₁+m₂+I/R²)"
+          ],
+          "hypothesesAndModels": [
+            "無質量無摩擦定滑輪與不可伸長輕繩理想模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "peerReviewStatus": "標準大學古典力學教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9780511808951，確認耦合滑輪系統張力漸近上限 2m₁g。"
+        },
+        "verifiedClaims": [
+          "當 m₂ → ∞ 時，理想阿特伍德機加速度趨近 g 且繩張力飽和趨近 2m₁g"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "極限檢驗（m₂ = m₁ 與 m₂ → ∞）驗證公式一致性"
+          ],
+          "empiricalFindings": [
+            "軸承摩擦與繩子質量會改變實際瞬時加速度"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 m₁=2.00 kg、g=9.81 m/s² 呈現 m₂ = 2.0–10.0 kg 曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "a = \\frac{m_2 - m_1}{m_1 + m_2} g, \\quad T = \\frac{2 m_1 m_2}{m_1 + m_2} g",
+        "unitConsistency": "無因次·(m/s²) = m/s²；(kg²/kg)·(m/s²) = N，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "a = g(m₂−m₁)/(m₁+m₂), T = 2m₁m₂g/(m₁+m₂)",
+      "numericalMethod": "解析精算：m₁=2.00 kg 下，m₂=2.0 → 0.000 m/s², 19.62 N；m₂=3.0 → 1.962 m/s², 23.54 N；m₂=4.0 → 3.270 m/s², 26.16 N；m₂=6.0 → 4.905 m/s², 29.43 N",
+      "modelAssumptionsAndLimits": "無質量無摩擦理想定滑輪與不可伸長輕繩，未計入滑輪轉動慣量 I 與軸承摩擦"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "張力夾在兩重量間的反直覺 -> 聯立牛頓第二定律與 2m₁g 上限 -> 四組質量對照 -> 互動漸近曲線模擬器 -> 滑輪轉動慣量與繩重邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "阿特伍德機（Atwood Machine）",
+        "intuitiveExplanation": "以一條跨過定滑輪的繩子連結兩個不同質量重物的經典力學裝置，用於研究恆定加速度與耦合張力"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "滑輪兩側掛不同重物時，繩子張力為何總是介於兩者重量之間？",
+    "interactiveRole": "AtwoodMachineSimulator 繪製繩張力 T 隨右側質量 m₂ 趨近 2m₁g 上限的曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分無質量滑輪兩側張力相等與有轉動慣量滑輪兩側張力不等的邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入滑輪轉動慣量 I、轉軸摩擦矩與繩子線密度變化"
+  ]
+}

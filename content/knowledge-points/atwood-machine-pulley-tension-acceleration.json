@@ -1,0 +1,33 @@
+{
+  "articleId": "art-atwood-pulley-tension",
+  "slug": "atwood-machine-pulley-tension-acceleration",
+  "title": "滑輪兩側掛不同重物時，繩子張力為何總是介於兩者重量之間？阿特伍德機",
+  "knowledgePoints": [
+    {
+      "id": "kp-atwood-1",
+      "label": "阿特伍德機張力的 2m₁g 飽和上限",
+      "suggestedQuestion": "把右側重物 m₂ 無限加重時，理想阿特伍德機的繩子張力會跟著無限變大嗎？",
+      "keywords": [
+        "阿特伍德機",
+        "繩張力",
+        "飽和上限",
+        "牛頓第二定律"
+      ],
+      "plainExplanation": "理想阿特伍德機張力 T = 2m₁m₂g/(m₁+m₂) 恆介於 m₁g 與 m₂g 之間；即使 m₂ 趨近無限大，加速度趨近 g，張力仍被限制在 2m₁g 上限。",
+      "anchorSentenceId": "sent-a23d3ef3"
+    },
+    {
+      "id": "kp-atwood-2",
+      "label": "滑輪轉動慣量對兩側張力的影響",
+      "suggestedQuestion": "如果定滑輪本身有不可忽略的質量與轉動慣量，兩側繩張力還會相等嗎？",
+      "keywords": [
+        "滑輪轉動慣量",
+        "張力差",
+        "角加速度",
+        "模型邊界"
+      ],
+      "plainExplanation": "若滑輪具轉動慣量 I（半徑 R），兩側張力不再相等（T₂ − T₁ = Iα/R 用於驅動滑輪轉動），整體加速度也會降為 g(m₂−m₁)/(m₁+m₂+I/R²)。",
+      "anchorSentenceId": "sent-3b9267b9"
+    }
+  ]
+}

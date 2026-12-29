@@ -1,0 +1,33 @@
+{
+  "articleId": "art-voltage-divider-loading",
+  "slug": "voltage-divider-loading-effect-thevenin",
+  "title": "兩顆相同電阻做出的 5 V 分壓器，一接上負載為何電壓立刻往下掉？戴維寧等效電阻",
+  "knowledgePoints": [
+    {
+      "id": "kp-divider-1",
+      "label": "戴維寧等效電阻與負載壓降",
+      "suggestedQuestion": "為什麼電阻分壓器接上負載後，輸出電壓會低於空載計算值？",
+      "keywords": [
+        "分壓器",
+        "戴維寧等效電路",
+        "負載效應",
+        "輸出電阻"
+      ],
+      "plainExplanation": "從輸出端看，分壓器等效於電壓源 V_th 串聯戴維寧等效電阻 R_th = R₁ ∥ R₂；接上負載 R_L 後輸出變為 V_th · R_L/(R_th + R_L)，當 R_L = R_th 時電壓直接掉半。",
+      "anchorSentenceId": "sent-e9c63aa0"
+    },
+    {
+      "id": "kp-divider-2",
+      "label": "分壓器的適用範圍與緩衝需求",
+      "suggestedQuestion": "實務電路中什麼情況適合用電阻分壓器，什麼情況不適合？",
+      "keywords": [
+        "高輸入阻抗",
+        "緩衝級",
+        "穩壓器",
+        "電路應用"
+      ],
+      "plainExplanation": "電阻分壓器適合提供高輸入阻抗參考訊號（如運算放大器緩衝級或微控制器 ADC），但不適合直接驅動低阻抗大電流負載。",
+      "anchorSentenceId": "sent-216ba2f0"
+    }
+  ]
+}

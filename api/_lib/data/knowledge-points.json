@@ -889,6 +889,39 @@
     ]
   },
   {
+    "articleId": "art-atwood-pulley-tension",
+    "slug": "atwood-machine-pulley-tension-acceleration",
+    "title": "滑輪兩側掛不同重物時，繩子張力為何總是介於兩者重量之間？阿特伍德機",
+    "knowledgePoints": [
+      {
+        "id": "kp-atwood-1",
+        "label": "阿特伍德機張力的 2m₁g 飽和上限",
+        "suggestedQuestion": "把右側重物 m₂ 無限加重時，理想阿特伍德機的繩子張力會跟著無限變大嗎？",
+        "keywords": [
+          "阿特伍德機",
+          "繩張力",
+          "飽和上限",
+          "牛頓第二定律"
+        ],
+        "plainExplanation": "理想阿特伍德機張力 T = 2m₁m₂g/(m₁+m₂) 恆介於 m₁g 與 m₂g 之間；即使 m₂ 趨近無限大，加速度趨近 g，張力仍被限制在 2m₁g 上限。",
+        "anchorSentenceId": "sent-a23d3ef3"
+      },
+      {
+        "id": "kp-atwood-2",
+        "label": "滑輪轉動慣量對兩側張力的影響",
+        "suggestedQuestion": "如果定滑輪本身有不可忽略的質量與轉動慣量，兩側繩張力還會相等嗎？",
+        "keywords": [
+          "滑輪轉動慣量",
+          "張力差",
+          "角加速度",
+          "模型邊界"
+        ],
+        "plainExplanation": "若滑輪具轉動慣量 I（半徑 R），兩側張力不再相等（T₂ − T₁ = Iα/R 用於驅動滑輪轉動），整體加速度也會降為 g(m₂−m₁)/(m₁+m₂+I/R²)。",
+        "anchorSentenceId": "sent-3b9267b9"
+      }
+    ]
+  },
+  {
     "articleId": "art-bacterial-chemotaxis",
     "slug": "bacterial-chemotaxis-temporal-memory",
     "title": "大腸桿菌的時間微積分：趨化性 Run-and-Tumble 演算法與精確適應",
@@ -976,6 +1009,39 @@
         ],
         "plainExplanation": "精確適應的歸零能力並非依賴某幾個酵素濃度恰好被精準微調到脆弱數值，而是直接內建於「CheB-P 僅去甲基化活性受體」這項積分回饋拓撲結構之中。只要甲基化位點尚未觸及飽和上限，無論細胞內各種輔助蛋白或配體總量如何波動數倍，網路都會自動將穩態活性推回固定目標點，展現了系統生物學中著名的結構強健性（Robustness）。",
         "anchorSentenceId": "sent-1147aeaa"
+      }
+    ]
+  },
+  {
+    "articleId": "art-banked-curve-speed",
+    "slug": "banked-curve-centripetal-frictionless-speed",
+    "title": "高速公路彎道為何要向內傾斜？向心力分解與無側向摩擦設計速率",
+    "knowledgePoints": [
+      {
+        "id": "kp-banked-1",
+        "label": "正向力水平分量提供向心力",
+        "suggestedQuestion": "傾斜彎道為什麼能讓車輛在特定速率下不靠輪胎側向靜摩擦也平穩過彎？",
+        "keywords": [
+          "傾斜彎道",
+          "向心力",
+          "正向力分解",
+          "設計速率"
+        ],
+        "plainExplanation": "在無側向靜摩擦條件下，路面正向力的鉛直分量 N cosθ 平衡重力，水平分量 N sinθ 提供向心力，導出與車輛質量無關的設計速率 v = √(g R tanθ)。",
+        "anchorSentenceId": "sent-5572305c"
+      },
+      {
+        "id": "kp-banked-2",
+        "label": "實際公路超高傾角上限邊界",
+        "suggestedQuestion": "既然傾角越大設計速率越高，為何一般公路彎道不會做得像賽車場一樣陡？",
+        "keywords": [
+          "公路工程",
+          "防滑安全",
+          "傾角上限",
+          "模型邊界"
+        ],
+        "plainExplanation": "真實公路須兼顧低速結冰路面防滑與行車舒適性，最大超高傾角通常遠低於賽道（常見約 6%–10% 坡度），高傾角區間僅作物理教學算例。",
+        "anchorSentenceId": "sent-46549c18"
       }
     ]
   },
@@ -9148,6 +9214,39 @@
         ],
         "plainExplanation": "1990 年 Castets 與 De Kepper 等人在連續補料的凝膠反應器中進行亞氯酸鹽-碘化物-丙二酸反應，澱粉指示劑讓碘物種移動變慢、拉開擴散比，首次拍到穩定靜止、具有固有波長的圖靈斑點。",
         "anchorSentenceId": "sent-c8cff9db"
+      }
+    ]
+  },
+  {
+    "articleId": "art-voltage-divider-loading",
+    "slug": "voltage-divider-loading-effect-thevenin",
+    "title": "兩顆相同電阻做出的 5 V 分壓器，一接上負載為何電壓立刻往下掉？戴維寧等效電阻",
+    "knowledgePoints": [
+      {
+        "id": "kp-divider-1",
+        "label": "戴維寧等效電阻與負載壓降",
+        "suggestedQuestion": "為什麼電阻分壓器接上負載後，輸出電壓會低於空載計算值？",
+        "keywords": [
+          "分壓器",
+          "戴維寧等效電路",
+          "負載效應",
+          "輸出電阻"
+        ],
+        "plainExplanation": "從輸出端看，分壓器等效於電壓源 V_th 串聯戴維寧等效電阻 R_th = R₁ ∥ R₂；接上負載 R_L 後輸出變為 V_th · R_L/(R_th + R_L)，當 R_L = R_th 時電壓直接掉半。",
+        "anchorSentenceId": "sent-e9c63aa0"
+      },
+      {
+        "id": "kp-divider-2",
+        "label": "分壓器的適用範圍與緩衝需求",
+        "suggestedQuestion": "實務電路中什麼情況適合用電阻分壓器，什麼情況不適合？",
+        "keywords": [
+          "高輸入阻抗",
+          "緩衝級",
+          "穩壓器",
+          "電路應用"
+        ],
+        "plainExplanation": "電阻分壓器適合提供高輸入阻抗參考訊號（如運算放大器緩衝級或微控制器 ADC），但不適合直接驅動低阻抗大電流負載。",
+        "anchorSentenceId": "sent-216ba2f0"
       }
     ]
   },
