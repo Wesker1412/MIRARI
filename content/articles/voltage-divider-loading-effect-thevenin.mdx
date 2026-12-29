@@ -10,7 +10,7 @@ format: "depth"
 formatBadgeText: "電磁學與電路"
 title: "兩顆相同電阻做出的 5 V 分壓器，一接上負載為何電壓立刻往下掉？戴維寧等效電阻"
 subtitle: "從並聯負載與戴維寧等效電路推導 V_out = V_th · R_L/(R_th + R_L)，看懂為何後級阻抗必須遠大於 R_th"
-summary: "在理想直流電阻分壓器中，空載輸出電壓為 V_th = V_in · R₂/(R₁ + R₂)，戴維寧等效電阻為 R_th = R₁ ∥ R₂。一旦接上負載電阻 R_L，實際輸出電壓會依 V_out = V_th · R_L/(R_th + R_L) 下降。以 V_in = 10.0 V、R₁ = R₂ = 10.0 kΩ（空載 5.00 V、R_th = 5.0 kΩ）為例，接上 R_L = 5.0 kΩ 時電壓掉半至 2.500 V，接上 10.0 kΩ 為 3.333 V，須達 100.0 kΩ 才維持 4.762 V。"
+summary: "在理想直流電阻分壓器中，空載輸出電壓為 V_th = V_in · R₂/(R₁ + R₂)，戴維寧等效電阻為 R_th = R₁ ∥ R₂。一旦接上負載電阻 R_L，實際輸出電壓會依 V_out = V_th · R_L/(R_th + R_L) 下降。以 V_in = 10.0 V、R₁ = R₂ = 10.0 kΩ（空載 5.00 V、R_th = 5.0 kΩ）為例，接上 R_L = 5.0 kΩ 時電壓掉半至 2.500 V，接上 10.0 kΩ 為 3.333 V；以 100.0 kΩ（高於 5% 壓降門檻 19R_th = 95.0 kΩ）為例則維持 4.762 V。"
 topicIds:
   - "topic-electromagnetism"
 tags:
@@ -23,7 +23,7 @@ difficultyLevel: "intro"
 interactiveComponent: "VoltageDividerSimulator"
 interactiveType: "voltage_divider_loading"
 estimatedReadTimeMinutes: 9
-leadParagraph: "用兩顆 10 kΩ 電阻把 10 V 電池分壓成 5 V，拿數位電表空載一量確實精準無誤；可是一旦把馬達、燈泡或低阻抗負載接上去，這 5 V 卻瞬間掉到只剩 2、3 伏特。問題不在電阻壞了，而在負載與下臂電阻並聯後徹底改寫了分壓比例。"
+leadParagraph: "用兩顆 10 kΩ 電阻把 10 V 電池分壓成理想空載 5.00 V，以高輸入阻抗數位電表近似空載量測時讀數確實接近 5 V；可是一旦接上 5 kΩ 或 10 kΩ 等較低阻值的純電阻負載，輸出便立刻掉到 2.50 V 或 3.33 V。問題不在電阻壞了，而在負載與下臂電阻並聯後改寫了分壓比例。"
 quoteLead: "空載分壓器並不是理想穩壓源——它在負載眼中相當於一顆串聯著 R_th = R₁ ∥ R₂ 的電池，只有當 R_L ≫ R_th 時輸出電壓才接近空載值。"
 authors:
   - name: "MIRARI 電磁學與電路組"

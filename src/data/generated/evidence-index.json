@@ -6333,15 +6333,15 @@
       "contextNote": "4. 模型邊界：滑輪轉動慣量與繩子自身質量 · 第 1 段"
     },
     {
-      "sentenceId": "sent-3b9267b9",
+      "sentenceId": "sent-0a98ad81",
       "articleId": "art-atwood-pulley-tension",
       "sectionId": "sec-4-eedc07",
       "sectionTitle": "4. 模型邊界：滑輪轉動慣量與繩子自身質量",
       "paragraphIndex": 0,
-      "exactQuote": "若真實滑輪具有不可忽略的轉動慣量 $I$（半徑 $R$），則兩側繩張力不再相等（差值 $T_2 - T_1 = I\\alpha/R$ 用於驅動滑輪角加速），系統整體加速度會降為 $a = g(m_2 - m_1)/(m_1 + m_2 + I/R^2)$；此外，軸承摩擦與繩子自身質量也會改變瞬時加速度。",
+      "exactQuote": "若真實滑輪具有不可忽略的轉動慣量 $I$（半徑 $R$），在繩不在滑輪上打滑且轉軸無摩擦的條件下，兩側繩張力不再相等（差值 $T_2 - T_1 = I\\alpha/R$ 用於驅動滑輪角加速），系統整體加速度會降為 $a = g(m_2 - m_1)/(m_1 + m_2 + I/R^2)$；此外，軸承摩擦與繩子自身質量也會改變瞬時加速度。",
       "charStart": 2252,
-      "charEnd": 2404,
-      "contentHash": "3b9267b9ac8d3faedd17f798933cb2bfbd64db60a96052ab9a658ddf336fce65",
+      "charEnd": 2423,
+      "contentHash": "0a98ad8134e84420668265242020000b170226c800d4816a07e7a1138fb55d86",
       "contextNote": "4. 模型邊界：滑輪轉動慣量與繩子自身質量 · 第 1 段"
     }
   ],
@@ -7357,15 +7357,15 @@
       "contextNote": "4. 模型邊界：實際公路傾角上限與側傾安全 · 第 1 段"
     },
     {
-      "sentenceId": "sent-46549c18",
+      "sentenceId": "sent-17970d52",
       "articleId": "art-banked-curve-speed",
       "sectionId": "sec-4-42aa3c",
       "sectionTitle": "4. 模型邊界：實際公路傾角上限與側傾安全",
       "paragraphIndex": 0,
-      "exactQuote": "真實公路工程基於低速結冰路面防滑與行車舒適性，最大超高傾角通常遠低於賽車場（一般公路常見上限約 $6\\%\\text{–}10\\%$ 坡度，約 $3.4^\\circ\\text{–}5.7^\\circ$），本模擬器高傾角區間僅作物理教學算例。",
+      "exactQuote": "真實公路工程須依當地氣候（如雪冰防滑需求）、設計車速與道路環境訂定最大超高傾角，通常遠低於賽車場，且上述無摩擦理想速率不可等同於實際道路安全速限；本模擬器高傾角區間僅作物理教學算例。",
       "charStart": 2036,
-      "charEnd": 2155,
-      "contentHash": "46549c188925f1f65f060ef58dc4c42e9b8046ca94bc907d65c5699928a8d763",
+      "charEnd": 2127,
+      "contentHash": "17970d529a04d6fede0046f0bec583bbf01e38ed6c316f179f4c93c0f7ca44b5",
       "contextNote": "4. 模型邊界：實際公路傾角上限與側傾安全 · 第 1 段"
     }
   ],

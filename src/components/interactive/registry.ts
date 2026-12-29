@@ -2018,7 +2018,7 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
   AtwoodMachineSimulator: {
     id: 'AtwoodMachineSimulator',
     nameZh: '理想阿特伍德機模擬器',
-    descriptionZh: '固定左側 m₁=2.00 kg 調整右側質量 m₂，觀察加速度與繩張力 T=2m₁m₂g/(m₁+m₂) 漸近趨近上限 2m₁g。',
+    descriptionZh: '固定左側 m₁=2.00 kg 調整右側質量 m₂，觀察加速度 a 趨近 g（9.81 m/s²），以及繩張力 T=2m₁m₂g/(m₁+m₂) 漸近趨近上限 2m₁g（39.24 N）。',
     parameters: [],
     keyConcepts: ['阿特伍德機', '牛頓第二定律', '繩張力', '定滑輪'],
     component: AtwoodMachineSimulator,

@@ -891,7 +891,7 @@
   {
     "articleId": "art-atwood-pulley-tension",
     "slug": "atwood-machine-pulley-tension-acceleration",
-    "title": "滑輪兩側掛不同重物時，繩子張力為何總是介於兩者重量之間？阿特伍德機",
+    "title": "理想滑輪兩側掛不同重物時，繩子張力為何介於兩者重量之間？阿特伍德機",
     "knowledgePoints": [
       {
         "id": "kp-atwood-1",
@@ -916,8 +916,8 @@
           "角加速度",
           "模型邊界"
         ],
-        "plainExplanation": "若滑輪具轉動慣量 I（半徑 R），兩側張力不再相等（T₂ − T₁ = Iα/R 用於驅動滑輪轉動），整體加速度也會降為 g(m₂−m₁)/(m₁+m₂+I/R²)。",
-        "anchorSentenceId": "sent-3b9267b9"
+        "plainExplanation": "若滑輪具轉動慣量 I（半徑 R），在繩不打滑且轉軸無摩擦條件下，兩側張力不再相等（T₂ − T₁ = Iα/R 用於驅動滑輪轉動），整體加速度降為 g(m₂−m₁)/(m₁+m₂+I/R²)。",
+        "anchorSentenceId": "sent-0a98ad81"
       }
     ]
   },
@@ -1040,8 +1040,8 @@
           "傾角上限",
           "模型邊界"
         ],
-        "plainExplanation": "真實公路須兼顧低速結冰路面防滑與行車舒適性，最大超高傾角通常遠低於賽道（常見約 6%–10% 坡度），高傾角區間僅作物理教學算例。",
-        "anchorSentenceId": "sent-46549c18"
+        "plainExplanation": "真實公路工程須依當地氣候（如雪冰防滑需求）、設計車速與道路環境訂定最大超高傾角，通常遠低於賽道，且理想無摩擦速率不可等同實際道路安全速限。",
+        "anchorSentenceId": "sent-17970d52"
       }
     ]
   },

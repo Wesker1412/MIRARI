@@ -49,7 +49,7 @@ export const AtwoodMachineSimulator: React.FC = () => {
             理想阿特伍德機模擬器（固定左側 m₁ = 2.00 kg、m₁g = 19.62 N）
           </h4>
           <p className="text-xs text-stone-500 mt-0.5">
-            調整右側質量 m₂，觀察加速度 a 與繩張力 T 如何漸近趨近上限 2m₁g = 39.24 N
+            調整右側質量 m₂，觀察加速度 a 趨近 g（9.81 m/s²），以及繩張力 T 漸近趨近上限 2m₁g = 39.24 N
           </p>
         </div>
         <button
