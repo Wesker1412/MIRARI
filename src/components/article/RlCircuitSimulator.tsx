@@ -186,7 +186,7 @@ export const RlCircuitSimulator: React.FC = () => {
       </div>
 
       <p className="text-[11px] text-stone-500 mt-3 leading-relaxed">
-        模型邊界：理想線性電感（無磁芯飽和）與定值總電阻 R；實務斷開電感迴路須配續流二極體防止高壓反衝。
+        模型邊界：理想線性電感（無磁芯飽和）與定值總電阻 R；直流感性負載於適當拓撲常採反向並聯續流二極體，或依電路選用合適箝位／吸收保護。
       </p>
     </div>
   );

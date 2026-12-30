@@ -2637,7 +2637,7 @@
   {
     "articleId": "art-conical-pendulum-height",
     "slug": "conical-pendulum-period-vertical-height",
-    "title": "錐動擺繞圈越快、擺角越大，為何週期只看垂直高度而不看擺長？錐動擺動力學",
+    "title": "固定擺長下錐動擺轉越快、擺角越大，為何理想週期只取決於垂直高度 h？錐動擺動力學",
     "knowledgePoints": [
       {
         "id": "kp-conical-1",
@@ -2649,8 +2649,8 @@
           "週期",
           "向心力"
         ],
-        "plainExplanation": "錐動擺週期 T = 2π√(L cosθ / g) = 2π√(h/g) 只取決於垂直高度 h；擺角增大時 h 縮小使週期縮短，而重力場中張力 mg/cosθ 在 θ → 90° 發散，故無法嚴格水平。",
-        "anchorSentenceId": "sent-a84f3431"
+        "plainExplanation": "固定 g 時理想錐動擺週期 T = 2π√(h/g) 只取決於垂直高度 h = L cosθ（固定擺角時擺長仍會改變 h 與週期）；固定擺長下擺角增大使 h 縮小、週期縮短，且僅受重力與張力的穩態理想模型下無法達 θ = 90°。",
+        "anchorSentenceId": "sent-318bb6f0"
       },
       {
         "id": "kp-conical-2",
@@ -6881,7 +6881,7 @@
           "磁場"
         ],
         "plainExplanation": "導線一產生環狀磁場 B₁ = μ₀I₁/(2πd)，導線二在此磁場中受安培力 F = I₂L × B₁；依右手定則，同向電流彼此吸引、反向電流彼此排斥。",
-        "anchorSentenceId": "sent-48acf957"
+        "anchorSentenceId": "sent-1bc30fd3"
       },
       {
         "id": "kp-parallel-2",
@@ -6893,8 +6893,8 @@
           "磁導率",
           "歷史標準"
         ],
-        "plainExplanation": "2019 年 SI 改以固定基本電荷 e 定義安培前，1 安培曾定義為兩條相距 1 m 的無限長平行細導線產生每公尺 2×10⁻⁷ N 磁力時的電流。",
-        "anchorSentenceId": "sent-4e6af8bb"
+        "plainExplanation": "2019 年 SI 改以固定基本電荷 e 定義安培前，1 安培曾定義為真空中相距 1 m、截面積可忽略的兩條無限長平行直導線通以相同恆定電流、每公尺產生 2×10⁻⁷ N 磁力時的電流；改制後 μ₀ 為實驗測定值。",
+        "anchorSentenceId": "sent-65ddbb4d"
       }
     ]
   },
@@ -7816,8 +7816,8 @@
           "時間常數",
           "磁場儲能"
         ],
-        "plainExplanation": "在 t = 0⁺ 瞬間電流為零、電感如同開路，全部電源電壓 V 落在電感上使初始上升斜率為 V/L；隨後電流按 1 − e^(−t/τ) 趨近 V/R，磁場儲能漸近 ½LI_max²。",
-        "anchorSentenceId": "sent-d078ae90"
+        "plainExplanation": "在初始電流 I(0) = 0 條件下，t = 0⁺ 瞬間電感如同開路；採被動符號約定時電感端電壓 V_L = +L(dI/dt)（與自感電動勢 −L(dI/dt) 符號相反），初始斜率為 V/L，隨後電流按 1 − e^(−t/τ) 趨近 V/R。",
+        "anchorSentenceId": "sent-f259e3cd"
       },
       {
         "id": "kp-rl-2",
@@ -7829,8 +7829,8 @@
           "繞組電阻",
           "模型邊界"
         ],
-        "plainExplanation": "真實線圈銅線電阻須併入總電阻 R；強行斷開通電電感迴路會因極大 −L(dI/dt) 產生高壓反衝尖峰，實務常並聯續流二極體提供洩放路徑。",
-        "anchorSentenceId": "sent-77f4a22c"
+        "plainExplanation": "真實線圈銅線電阻須併入總電阻 R；強行斷開通電電感迴路會因極大自感電動勢 −L(dI/dt) 產生高壓反衝，在直流感性負載適當拓撲中常採用反向並聯續流二極體或合適箝位／吸收保護。",
+        "anchorSentenceId": "sent-cfb1fd2a"
       }
     ]
   },

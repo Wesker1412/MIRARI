@@ -13,8 +13,8 @@
         "時間常數",
         "磁場儲能"
       ],
-      "plainExplanation": "在 t = 0⁺ 瞬間電流為零、電感如同開路，全部電源電壓 V 落在電感上使初始上升斜率為 V/L；隨後電流按 1 − e^(−t/τ) 趨近 V/R，磁場儲能漸近 ½LI_max²。",
-      "anchorSentenceId": "sent-d078ae90"
+      "plainExplanation": "在初始電流 I(0) = 0 條件下，t = 0⁺ 瞬間電感如同開路；採被動符號約定時電感端電壓 V_L = +L(dI/dt)（與自感電動勢 −L(dI/dt) 符號相反），初始斜率為 V/L，隨後電流按 1 − e^(−t/τ) 趨近 V/R。",
+      "anchorSentenceId": "sent-f259e3cd"
     },
     {
       "id": "kp-rl-2",
@@ -26,8 +26,8 @@
         "繞組電阻",
         "模型邊界"
       ],
-      "plainExplanation": "真實線圈銅線電阻須併入總電阻 R；強行斷開通電電感迴路會因極大 −L(dI/dt) 產生高壓反衝尖峰，實務常並聯續流二極體提供洩放路徑。",
-      "anchorSentenceId": "sent-77f4a22c"
+      "plainExplanation": "真實線圈銅線電阻須併入總電阻 R；強行斷開通電電感迴路會因極大自感電動勢 −L(dI/dt) 產生高壓反衝，在直流感性負載適當拓撲中常採用反向並聯續流二極體或合適箝位／吸收保護。",
+      "anchorSentenceId": "sent-cfb1fd2a"
     }
   ]
 }

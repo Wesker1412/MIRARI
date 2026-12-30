@@ -124,7 +124,7 @@ export const ParallelCurrentsSimulator: React.FC = () => {
       {/* Metrics */}
       <div className="grid grid-cols-3 gap-3 mb-5">
         <div className="rounded-xl border border-stone-200 bg-stone-50/60 p-3 text-center">
-          <div className="text-[11px] text-stone-500">單位長度磁力 F/L</div>
+          <div className="text-[11px] text-stone-500">單位長度磁力大小 |F|/L</div>
           <div className="text-base sm:text-lg font-bold font-mono text-amber-700 mt-0.5">
             {metrics.fPerMMn.toFixed(3)} mN/m
           </div>
@@ -146,7 +146,7 @@ export const ParallelCurrentsSimulator: React.FC = () => {
       {/* Plot */}
       <div className="rounded-xl border border-stone-200 bg-stone-50/40 p-3">
         <div className="text-xs font-medium text-stone-600 mb-1 text-center">
-          單位長度安培力 F/L（mN/m）隨間距 d（cm）反比衰減
+          單位長度安培力大小 |F|/L（mN/m）隨間距 d（cm）反比衰減
         </div>
         <svg viewBox={`0 0 ${w} ${h}`} className="w-full h-auto">
           <line x1={padL} y1={padT} x2={padL} y2={padT + plotH} stroke="#a8a29e" strokeWidth={1} />
