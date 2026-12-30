@@ -1,0 +1,33 @@
+{
+  "articleId": "art-conical-pendulum-height",
+  "slug": "conical-pendulum-period-vertical-height",
+  "title": "固定擺長下錐動擺轉越快、擺角越大，為何理想週期只取決於垂直高度 h？錐動擺動力學",
+  "knowledgePoints": [
+    {
+      "id": "kp-conical-1",
+      "label": "垂直高度決定週期與 90° 不可達極限",
+      "suggestedQuestion": "為什麼錐動擺轉越快週期越短，而且繩子永遠無法甩到完全水平？",
+      "keywords": [
+        "錐動擺",
+        "垂直高度",
+        "週期",
+        "向心力"
+      ],
+      "plainExplanation": "固定 g 時理想錐動擺週期 T = 2π√(h/g) 只取決於垂直高度 h = L cosθ（固定擺角時擺長仍會改變 h 與週期）；固定擺長下擺角增大使 h 縮小、週期縮短，且僅受重力與張力的穩態理想模型下無法達 θ = 90°。",
+      "anchorSentenceId": "sent-318bb6f0"
+    },
+    {
+      "id": "kp-conical-2",
+      "label": "空氣阻力與細繩抗拉強度邊界",
+      "suggestedQuestion": "真實錐動擺實驗與離心調速器受限於哪些物理條件？",
+      "keywords": [
+        "空氣阻力",
+        "抗拉強度",
+        "離心調速器",
+        "模型邊界"
+      ],
+      "plainExplanation": "真實空氣阻力會消耗動能使擺角緩慢縮小；此外，繩張力 T_s = mg/cosθ 隨擺角增大而急遽上升，實務運作受限於細繩或連桿的抗拉強度。",
+      "anchorSentenceId": "sent-fd488f51"
+    }
+  ]
+}

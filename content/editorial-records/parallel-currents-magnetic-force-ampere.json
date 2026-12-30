@@ -1,0 +1,96 @@
+{
+  "articleId": "art-parallel-currents-force",
+  "slug": "parallel-currents-magnetic-force-ampere",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-30T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "標準大學電磁學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139012973，確認兩條平行通電導線安培力 F/L = μ₀I₁I₂/(2πd) 與同向吸引方向。"
+        },
+        "verifiedClaims": [
+          "真空中兩條無限長平行細直導線每單位長度受力大小為 F/L = μ₀I₁I₂/(2πd)，同向電流相吸、反向電流相斥"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "安培定律與洛倫茲力結合導出平行電流磁力"
+          ],
+          "empiricalFindings": [
+            "2019 年 SI 改制前曾以此力定義 1 安培"
+          ],
+          "hypothesesAndModels": [
+            "真空、無限長細直導線與穩態直流模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "標準大學電動力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108333511，確認右手定則與平行電流作用力推導。"
+        },
+        "verifiedClaims": [
+          "導線一產生環狀磁場 B₁ = μ₀I₁/(2πd)，導線二受安培力 F = I₂L × B₁"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "叉積右手定則決定吸引與排斥方向"
+          ],
+          "empiricalFindings": [
+            "變電站母線大電流短路會產生顯著瞬時電動力"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 I₁=I₂=10.0 A、μ₀/(2π)≈2×10⁻⁷ N/A² 呈現 1.0–10.0 cm 曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}",
+        "unitConsistency": "(N/A²)·A²/m = N/m，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "F/L = 2×10⁻⁷ · I₁ I₂ / d",
+      "numericalMethod": "解析精算：I₁=I₂=10.0 A 下，d=1.0 cm → 2.000 mN/m；2.0 cm → 1.000 mN/m；5.0 cm → 0.400 mN/m；10.0 cm → 0.200 mN/m",
+      "modelAssumptionsAndLimits": "真空中無限長平行細直導線與穩態直流模型"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "電中性導線磁力反差 -> 長直導線磁場與安培力 -> 四組間距定量對照 -> 互動模擬器 -> 短路母線電動力邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "安培力（Ampère Force）",
+        "intuitiveExplanation": "通電導線在磁場中受到的磁力，使同向平行電流相吸、反向平行電流相斥"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "兩條平行通電導線為何同向相吸、反向相斥？",
+    "interactiveRole": "ParallelCurrentsSimulator 切換同向／反向並繪製 F/L 隨間距 d 的 1/d 反比曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分 2019 年前安培歷史定義與現行 SI 基本電荷定義，並限定無限長細直導線近似"
+  ],
+  "unconfirmedLimits": [
+    "未納入有限長度端點效應、導線截面非均勻集膚效應與周圍鐵磁介質"
+  ]
+}

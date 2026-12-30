@@ -1,0 +1,33 @@
+{
+  "articleId": "art-rl-inductor-time-constant",
+  "slug": "rl-circuit-inductor-time-constant",
+  "title": "電感電路接通電源時，電流為何無法瞬間跳到最大值？RL 時間常數 τ = L/R",
+  "knowledgePoints": [
+    {
+      "id": "kp-rl-1",
+      "label": "電感自感反電動勢與初始上升斜率",
+      "suggestedQuestion": "串聯 RL 電路剛接通電源的瞬間，電流和電感兩端電壓分別是多少？",
+      "keywords": [
+        "RL電路",
+        "自感電動勢",
+        "時間常數",
+        "磁場儲能"
+      ],
+      "plainExplanation": "在初始電流 I(0) = 0 條件下，t = 0⁺ 瞬間電感如同開路；採被動符號約定時電感端電壓 V_L = +L(dI/dt)（與自感電動勢 −L(dI/dt) 符號相反），初始斜率為 V/L，隨後電流按 1 − e^(−t/τ) 趨近 V/R。",
+      "anchorSentenceId": "sent-f259e3cd"
+    },
+    {
+      "id": "kp-rl-2",
+      "label": "線圈繞組電阻與續流二極體保護",
+      "suggestedQuestion": "為什麼通有大電流的電感電路不能直接硬斷開關？",
+      "keywords": [
+        "續流二極體",
+        "反衝電壓",
+        "繞組電阻",
+        "模型邊界"
+      ],
+      "plainExplanation": "真實線圈銅線電阻須併入總電阻 R；強行斷開通電電感迴路會因極大自感電動勢 −L(dI/dt) 產生高壓反衝，在直流感性負載適當拓撲中常採用反向並聯續流二極體或合適箝位／吸收保護。",
+      "anchorSentenceId": "sent-cfb1fd2a"
+    }
+  ]
+}

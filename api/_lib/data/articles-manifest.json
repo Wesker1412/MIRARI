@@ -658,7 +658,7 @@
       }
     ],
     "totalWordCount": 4967,
-    "lastIndexedAt": "2026-12-29T02:13:28.329Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.892Z"
   },
   {
     "id": "art-acoustic-beat-frequency",
@@ -901,7 +901,7 @@
       }
     ],
     "totalWordCount": 1189,
-    "lastIndexedAt": "2026-12-29T02:13:28.340Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.898Z"
   },
   {
     "id": "art-acoustic-doppler-shift",
@@ -1240,7 +1240,7 @@
       }
     ],
     "totalWordCount": 2168,
-    "lastIndexedAt": "2026-12-29T02:13:28.342Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.905Z"
   },
   {
     "id": "art-acoustic-pipe-resonance",
@@ -1486,7 +1486,7 @@
       }
     ],
     "totalWordCount": 1190,
-    "lastIndexedAt": "2026-12-29T02:13:28.345Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.907Z"
   },
   {
     "id": "art-neuron-action-potential",
@@ -1928,7 +1928,7 @@
       }
     ],
     "totalWordCount": 1930,
-    "lastIndexedAt": "2026-12-29T02:13:28.346Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.908Z"
   },
   {
     "id": "art-active-matter-vicsek",
@@ -2804,7 +2804,7 @@
       }
     ],
     "totalWordCount": 6268,
-    "lastIndexedAt": "2026-12-29T02:13:28.350Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.913Z"
   },
   {
     "id": "art-altermagnetism-spin-splitting",
@@ -3558,7 +3558,7 @@
       }
     ],
     "totalWordCount": 5790,
-    "lastIndexedAt": "2026-12-29T02:13:28.354Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.918Z"
   },
   {
     "id": "art-ambient-nickelate-superconductivity",
@@ -4221,7 +4221,7 @@
       }
     ],
     "totalWordCount": 5606,
-    "lastIndexedAt": "2026-12-29T02:13:28.358Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.923Z"
   },
   {
     "id": "art-amoc-tipping-fovs",
@@ -4964,7 +4964,7 @@
       }
     ],
     "totalWordCount": 4961,
-    "lastIndexedAt": "2026-12-29T02:13:28.360Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.927Z"
   },
   {
     "id": "art-amygdala-memory-encoding",
@@ -5500,7 +5500,7 @@
       }
     ],
     "totalWordCount": 2692,
-    "lastIndexedAt": "2026-12-29T02:13:28.363Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.930Z"
   },
   {
     "id": "art-anderson-localization",
@@ -6156,7 +6156,7 @@
       }
     ],
     "totalWordCount": 4276,
-    "lastIndexedAt": "2026-12-29T02:13:28.365Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.933Z"
   },
   {
     "id": "art-angular-momentum-skater",
@@ -6406,7 +6406,7 @@
       }
     ],
     "totalWordCount": 1335,
-    "lastIndexedAt": "2026-12-29T02:13:28.367Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.936Z"
   },
   {
     "id": "art-archimedes-iceberg-buoyancy",
@@ -6674,7 +6674,7 @@
       }
     ],
     "totalWordCount": 1247,
-    "lastIndexedAt": "2026-12-29T02:13:28.368Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.938Z"
   },
   {
     "id": "art-arrhenius-activation-energy",
@@ -6968,7 +6968,7 @@
       }
     ],
     "totalWordCount": 2506,
-    "lastIndexedAt": "2026-12-29T02:13:28.369Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.939Z"
   },
   {
     "id": "art-atp-synthase-rotary",
@@ -7650,7 +7650,7 @@
       }
     ],
     "totalWordCount": 3670,
-    "lastIndexedAt": "2026-12-29T02:13:28.372Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.943Z"
   },
   {
     "id": "art-attosecond-hhg",
@@ -8274,7 +8274,7 @@
       }
     ],
     "totalWordCount": 4727,
-    "lastIndexedAt": "2026-12-29T02:13:28.374Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.945Z"
   },
   {
     "id": "art-atwood-pulley-tension",
@@ -8325,7 +8325,7 @@
         "url": "https://doi.org/10.1017/CBO9780511808951"
       }
     ],
-    "contentHash": "0b1c466c5f3b4d8fc6bda460d6b61354e31f2989d8618ffc3fad4dafb2aa29c8",
+    "contentHash": "cda3ccb094338f77d2947a9294dfbd27a766d67cb444a7356c42e8d94c0ef7fd",
     "sections": [
       {
         "id": "sec-1-1eacdf",
@@ -8539,7 +8539,7 @@
       }
     ],
     "totalWordCount": 1340,
-    "lastIndexedAt": "2026-12-29T02:13:28.376Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.947Z"
   },
   {
     "id": "art-bacterial-chemotaxis",
@@ -9577,7 +9577,7 @@
       }
     ],
     "totalWordCount": 7882,
-    "lastIndexedAt": "2026-12-29T02:13:28.377Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.950Z"
   },
   {
     "id": "art-banked-curve-speed",
@@ -9628,7 +9628,7 @@
         "url": "https://doi.org/10.1017/CBO9780511808951"
       }
     ],
-    "contentHash": "86f5abead74863aa48023dc2eddd8e60688f7a286e51589b198f0ff5841ea764",
+    "contentHash": "b43caf15cd570e47d450358bd6e70a2bfb235a87eba97bb97d59300f4b058ba5",
     "sections": [
       {
         "id": "sec-1-c5de40",
@@ -9842,7 +9842,7 @@
       }
     ],
     "totalWordCount": 1219,
-    "lastIndexedAt": "2026-12-29T02:13:28.381Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.953Z"
   },
   {
     "id": "art-barometric-scale-height",
@@ -10096,7 +10096,7 @@
       }
     ],
     "totalWordCount": 1109,
-    "lastIndexedAt": "2026-12-29T02:13:28.381Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.954Z"
   },
   {
     "id": "art-bb84-quantum-key-distribution",
@@ -10643,7 +10643,7 @@
       }
     ],
     "totalWordCount": 3704,
-    "lastIndexedAt": "2026-12-29T02:13:28.383Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.957Z"
   },
   {
     "id": "art-bcs-superconductivity",
@@ -11431,7 +11431,7 @@
       }
     ],
     "totalWordCount": 4019,
-    "lastIndexedAt": "2026-12-29T02:13:28.390Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.961Z"
   },
   {
     "id": "art-beer-lambert-spectrophotometry",
@@ -11750,7 +11750,7 @@
       }
     ],
     "totalWordCount": 2520,
-    "lastIndexedAt": "2026-12-29T02:13:28.394Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.967Z"
   },
   {
     "id": "art-bell-inequality-entanglement",
@@ -12490,7 +12490,7 @@
       }
     ],
     "totalWordCount": 4130,
-    "lastIndexedAt": "2026-12-29T02:13:28.396Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.969Z"
   },
   {
     "id": "art-bz-chemical-oscillator",
@@ -13011,7 +13011,7 @@
       }
     ],
     "totalWordCount": 3103,
-    "lastIndexedAt": "2026-12-29T02:13:28.398Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.971Z"
   },
   {
     "id": "art-bernoulli-venturi-pressure",
@@ -13359,7 +13359,7 @@
       }
     ],
     "totalWordCount": 2609,
-    "lastIndexedAt": "2026-12-29T02:13:28.400Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.973Z"
   },
   {
     "id": "art-biomolecular-condensates",
@@ -14161,7 +14161,7 @@
       }
     ],
     "totalWordCount": 5300,
-    "lastIndexedAt": "2026-12-29T02:13:28.402Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.975Z"
   },
   {
     "id": "art-biomolecular-diffusion-af3",
@@ -14634,7 +14634,7 @@
       }
     ],
     "totalWordCount": 3276,
-    "lastIndexedAt": "2026-12-29T02:13:28.404Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.979Z"
   },
   {
     "id": "art-bismuth-sulfide-photovoltaics",
@@ -15266,7 +15266,7 @@
       }
     ],
     "totalWordCount": 2919,
-    "lastIndexedAt": "2026-12-29T02:13:28.406Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.980Z"
   },
   {
     "id": "art-blackbody-planck-quantum",
@@ -15987,7 +15987,7 @@
       }
     ],
     "totalWordCount": 5352,
-    "lastIndexedAt": "2026-12-29T02:13:28.407Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.982Z"
   },
   {
     "id": "art-boson-sampling-quantum",
@@ -16703,7 +16703,7 @@
       }
     ],
     "totalWordCount": 3703,
-    "lastIndexedAt": "2026-12-29T02:13:28.411Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.987Z"
   },
   {
     "id": "art-brachistochrone-variational",
@@ -17454,7 +17454,7 @@
       }
     ],
     "totalWordCount": 4608,
-    "lastIndexedAt": "2026-12-29T02:13:28.413Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.988Z"
   },
   {
     "id": "art-bragg-diffraction-xray",
@@ -17898,7 +17898,7 @@
       }
     ],
     "totalWordCount": 3085,
-    "lastIndexedAt": "2026-12-29T02:13:28.415Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.990Z"
   },
   {
     "id": "art-brewster-angle-fresnel",
@@ -18293,7 +18293,7 @@
       }
     ],
     "totalWordCount": 2882,
-    "lastIndexedAt": "2026-12-29T02:13:28.416Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.992Z"
   },
   {
     "id": "art-bridge-rna-is110",
@@ -19155,7 +19155,7 @@
       }
     ],
     "totalWordCount": 6060,
-    "lastIndexedAt": "2026-12-29T02:13:28.418Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.995Z"
   },
   {
     "id": "art-brownian-ratchet-motors",
@@ -19860,7 +19860,7 @@
       }
     ],
     "totalWordCount": 3332,
-    "lastIndexedAt": "2026-12-29T02:13:28.423Z"
+    "lastIndexedAt": "2026-12-30T02:16:32.999Z"
   },
   {
     "id": "art-car-t-immunology",
@@ -20436,7 +20436,7 @@
       }
     ],
     "totalWordCount": 3087,
-    "lastIndexedAt": "2026-12-29T02:13:28.429Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.003Z"
   },
   {
     "id": "art-carnot-cycle-efficiency",
@@ -20768,7 +20768,7 @@
       }
     ],
     "totalWordCount": 2258,
-    "lastIndexedAt": "2026-12-29T02:13:28.430Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.007Z"
   },
   {
     "id": "art-casimir-vacuum-force",
@@ -21341,7 +21341,7 @@
       }
     ],
     "totalWordCount": 3944,
-    "lastIndexedAt": "2026-12-29T02:13:28.431Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.009Z"
   },
   {
     "id": "art-cellular-automata-universality",
@@ -21981,7 +21981,7 @@
       }
     ],
     "totalWordCount": 4616,
-    "lastIndexedAt": "2026-12-29T02:13:28.433Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.012Z"
   },
   {
     "id": "art-central-limit-theorem-galton",
@@ -22408,7 +22408,7 @@
       }
     ],
     "totalWordCount": 2968,
-    "lastIndexedAt": "2026-12-29T02:13:28.435Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.014Z"
   },
   {
     "id": "art-chandrasekhar-limit",
@@ -23128,7 +23128,7 @@
       }
     ],
     "totalWordCount": 3556,
-    "lastIndexedAt": "2026-12-29T02:13:28.436Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.016Z"
   },
   {
     "id": "art-chaos-double-pendulum",
@@ -23651,7 +23651,7 @@
       }
     ],
     "totalWordCount": 2065,
-    "lastIndexedAt": "2026-12-29T02:13:28.437Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.018Z"
   },
   {
     "id": "art-cherenkov-radiation",
@@ -24332,7 +24332,7 @@
       }
     ],
     "totalWordCount": 4353,
-    "lastIndexedAt": "2026-12-29T02:13:28.439Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.020Z"
   },
   {
     "id": "art-chladni-vibrating-plate-modes",
@@ -24730,7 +24730,7 @@
       }
     ],
     "totalWordCount": 3252,
-    "lastIndexedAt": "2026-12-29T02:13:28.441Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.022Z"
   },
   {
     "id": "art-circadian-feedback-oscillator",
@@ -25265,7 +25265,7 @@
       }
     ],
     "totalWordCount": 3671,
-    "lastIndexedAt": "2026-12-29T02:13:28.443Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.023Z"
   },
   {
     "id": "art-clausius-clapeyron-phase-boiling",
@@ -25676,7 +25676,7 @@
       }
     ],
     "totalWordCount": 3841,
-    "lastIndexedAt": "2026-12-29T02:13:28.444Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.026Z"
   },
   {
     "id": "art-compressed-sensing-l1",
@@ -26603,7 +26603,7 @@
       }
     ],
     "totalWordCount": 6694,
-    "lastIndexedAt": "2026-12-29T02:13:28.446Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.028Z"
   },
   {
     "id": "art-compton-scattering-photon",
@@ -26909,7 +26909,272 @@
       }
     ],
     "totalWordCount": 2831,
-    "lastIndexedAt": "2026-12-29T02:13:28.449Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.032Z"
+  },
+  {
+    "id": "art-conical-pendulum-height",
+    "slug": "conical-pendulum-period-vertical-height",
+    "version": 1,
+    "publishedDate": "2026-12-30",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "vertical_projection_invariance",
+    "format": "depth",
+    "formatBadgeText": "古典力學",
+    "title": "固定擺長下錐動擺轉越快、擺角越大，為何理想週期只取決於垂直高度 h？錐動擺動力學",
+    "subtitle": "從張力分量平衡推導 T = 2π√(h/g)，看懂為何擺角 60° 時週期為 θ → 0° 極限的 1/√2",
+    "summary": "在無質量不可伸長細繩、忽略空氣阻力的理想錐動擺質點模型中，擺錘以等速率在水平圓軌道旋轉，繩張力鉛直分量平衡重力（T_s cosθ = mg）、水平分量提供向心力（T_s sinθ = mω² L sinθ），消去 sinθ 後可得週期 T = 2π√(L cosθ / g) = 2π√(h/g)，僅取決於懸點到旋轉平面的垂直高度 h。以 L = 1.00 m、g = 9.81 m/s² 為例，15° 時 T = 1.972 s，30° 為 1.867 s，45° 為 1.687 s，60° 為 1.419 s。",
+    "topicIds": [
+      "topic-classical-mechanics"
+    ],
+    "tags": [
+      "錐動擺",
+      "圓周運動",
+      "向心力",
+      "單擺週期",
+      "古典力學"
+    ],
+    "difficultyLevel": "intro",
+    "interactiveComponent": "ConicalPendulumSimulator",
+    "interactiveType": "conical_pendulum_period",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "拿一條固定長度的繩子綁著小重物在水平面上甩成圓錐形（錐動擺），甩得越快，繩子張開的角度就越大、旋轉平面越往上抬。在固定重力加速度 g 的理想穩態模型下，只要懸點到旋轉平面的垂直高度 h 相同，週期便完全相同（但若固定擺角，改變擺長仍會改變 h 與週期）。",
+    "quoteLead": "張力的水平分量與圓軌道半徑都恰好帶有 sinθ——兩者相消後，錐動擺週期 T = 2π√(h/g) 只剩下垂直高度 h 與重力加速度 g。",
+    "authors": [
+      {
+        "name": "MIRARI 古典力學組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "url": "https://doi.org/10.1017/CBO9781139013963"
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "url": "https://doi.org/10.1017/CBO9780511808951"
+      }
+    ],
+    "contentHash": "b7a1ce04205785910344838a6ec32c6c2f0a5a6d44ebc3a84ec31b50fa262b24",
+    "sections": [
+      {
+        "id": "sec-1-e52b62",
+        "title": "1. 張力分量平衡與垂直高度週期公式",
+        "level": 2,
+        "paragraphs": [
+          "考慮一條長度為 $L$ 的無質量不可伸長細繩，下端懸掛質量 $m$ 的質點，在忽略空氣阻力的均勻重力場中以固定擺角 $\\theta$（$0^\\circ < \\theta < 90^\\circ$）繞水平圓軌道（半徑 $r = L\\sin\\theta$）作等速圓周運動。繩張力 $T_s$ 的鉛直分量平衡重力（$T_s \\cos\\theta = mg$），水平分量提供向心力（$T_s \\sin\\theta = m \\omega^2 (L\\sin\\theta)$）。兩式相除並消去 $\\sin\\theta$，可得角速度 $\\omega = \\sqrt{g / (L\\cos\\theta)}$，因此旋轉週期為：",
+          "$$\nT = 2\\pi\\sqrt{\\frac{L\\cos\\theta}{g}} = 2\\pi\\sqrt{\\frac{h}{g}}, \\qquad v = \\sqrt{g L \\sin\\theta \\tan\\theta}\n$$",
+          "其中 $h = L\\cos\\theta$ 為懸點至圓周平面的垂直高度。當 $\\theta \\to 0^\\circ$ 時，$h \\to L$，週期恰趨近小角度平面單擺的極限 $2\\pi\\sqrt{L/g}$；而固定擺長下隨著轉速加快、$\\theta$ 增大，$h$ 縮小，週期 $T$ 也隨之縮短（且在僅受重力與繩張力的穩態理想模型下，擺角無法達到嚴格水平 $\\theta = 90^\\circ$，因 $T_s = mg/\\cos\\theta \\to \\infty$）。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-2f8f6148",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-1-e52b62",
+            "sectionTitle": "1. 張力分量平衡與垂直高度週期公式",
+            "paragraphIndex": 0,
+            "exactQuote": "考慮一條長度為 $L$ 的無質量不可伸長細繩，下端懸掛質量 $m$ 的質點，在忽略空氣阻力的均勻重力場中以固定擺角 $\\theta$（$0^\\circ < \\theta < 90^\\circ$）繞水平圓軌道（半徑 $r = L\\sin\\theta$）作等速圓周運動。",
+            "charStart": 0,
+            "charEnd": 133,
+            "contentHash": "2f8f6148ef3626708829388115b4af63da972947693fd5bd198055494cda9e8d",
+            "contextNote": "1. 張力分量平衡與垂直高度週期公式 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-5ff7a8b7",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-1-e52b62",
+            "sectionTitle": "1. 張力分量平衡與垂直高度週期公式",
+            "paragraphIndex": 0,
+            "exactQuote": "繩張力 $T_s$ 的鉛直分量平衡重力（$T_s \\cos\\theta = mg$），水平分量提供向心力（$T_s \\sin\\theta = m \\omega^2 (L\\sin\\theta)$）。",
+            "charStart": 134,
+            "charEnd": 232,
+            "contentHash": "5ff7a8b70d3ac765aa20da55bf01c8446be59c205cb655d9fe208ac87fed6d16",
+            "contextNote": "1. 張力分量平衡與垂直高度週期公式 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-d52b9cb4",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-1-e52b62",
+            "sectionTitle": "1. 張力分量平衡與垂直高度週期公式",
+            "paragraphIndex": 0,
+            "exactQuote": "兩式相除並消去 $\\sin\\theta$，可得角速度 $\\omega = \\sqrt{g / (L\\cos\\theta)}$，因此旋轉週期為：",
+            "charStart": 233,
+            "charEnd": 304,
+            "contentHash": "d52b9cb4396b9d3affa0169bfe0427249d5ee9d1befdb5263a43717305b38412",
+            "contextNote": "1. 張力分量平衡與垂直高度週期公式 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-c44e7ef8",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-1-e52b62",
+            "sectionTitle": "1. 張力分量平衡與垂直高度週期公式",
+            "paragraphIndex": 2,
+            "exactQuote": "其中 $h = L\\cos\\theta$ 為懸點至圓周平面的垂直高度。",
+            "charStart": 609,
+            "charEnd": 644,
+            "contentHash": "c44e7ef8b15891aad66b452906d59e366409e467f31cd2d1141252227f044d34",
+            "contextNote": "1. 張力分量平衡與垂直高度週期公式 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-318bb6f0",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-1-e52b62",
+            "sectionTitle": "1. 張力分量平衡與垂直高度週期公式",
+            "paragraphIndex": 2,
+            "exactQuote": "當 $\\theta \\to 0^\\circ$ 時，$h \\to L$，週期恰趨近小角度平面單擺的極限 $2\\pi\\sqrt{L/g}$；而固定擺長下隨著轉速加快、$\\theta$ 增大，$h$ 縮小，週期 $T$ 也隨之縮短（且在僅受重力與繩張力的穩態理想模型下，擺角無法達到嚴格水平 $\\theta = 90^\\circ$，因 $T_s = mg/\\cos\\theta \\to \\infty$）。",
+            "charStart": 645,
+            "charEnd": 844,
+            "contentHash": "318bb6f0301ace24106a8864ca1cd80e5e145643675cf91e122374914bdb29a4",
+            "contextNote": "1. 張力分量平衡與垂直高度週期公式 · 第 3 段"
+          }
+        ],
+        "formulas": [
+          "$$\nT = 2\\pi\\sqrt{\\frac{L\\cos\\theta}{g}} = 2\\pi\\sqrt{\\frac{h}{g}}, \\qquad v = \\sqrt{g L \\sin\\theta \\tan\\theta}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-dbd336",
+        "title": "2. 固定擺長 L = 1.00 m 的四組擺角對照",
+        "level": 2,
+        "paragraphs": [
+          "固定擺長 $L = 1.00\\ \\mathrm{m}$、重力加速度 $g = 9.81\\ \\mathrm{m/s^2}$：",
+          "- **小擺角（$\\theta = 15^\\circ$）**：垂直高度 $h = 0.966\\ \\mathrm{m}$，週期 $T = 1.972\\ \\mathrm{s}$，切線速率 $v = 0.82\\ \\mathrm{m/s}$。\n- **中等擺角（$\\theta = 30^\\circ$）**：垂直高度 $h = 0.866\\ \\mathrm{m}$，週期 $T = 1.867\\ \\mathrm{s}$，切線速率 $v = 1.68\\ \\mathrm{m/s}$。\n- **大擺角（$\\theta = 45^\\circ$）**：垂直高度 $h = 0.707\\ \\mathrm{m}$，週期 $T = 1.687\\ \\mathrm{s}$，切線速率 $v = 2.63\\ \\mathrm{m/s}$。\n- **高轉速擺角（$\\theta = 60^\\circ$）**：垂直高度 $h = 0.500\\ \\mathrm{m}$（縮半），週期 $T = 1.419\\ \\mathrm{s}$（為 $\\theta \\to 0^\\circ$ 極限的 $1/\\sqrt{2}$），切線速率 $v = 3.84\\ \\mathrm{m/s}$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-1974058d",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-2-dbd336",
+            "sectionTitle": "2. 固定擺長 L = 1.00 m 的四組擺角對照",
+            "paragraphIndex": 0,
+            "exactQuote": "固定擺長 $L = 1.00\\ \\mathrm{m}$、重力加速度 $g = 9.81\\ \\mathrm{m/s^2}$：",
+            "charStart": 1081,
+            "charEnd": 1142,
+            "contentHash": "1974058dc7b2189f05aa10dfb7e8118e278d97631d7b51ce8814d9fea60d77ba",
+            "contextNote": "2. 固定擺長 L = 1.00 m 的四組擺角對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-e7624bb1",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-2-dbd336",
+            "sectionTitle": "2. 固定擺長 L = 1.00 m 的四組擺角對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **小擺角（$\\theta = 15^\\circ$）**：垂直高度 $h = 0.966\\ \\mathrm{m}$，週期 $T = 1.972\\ \\mathrm{s}$，切線速率 $v = 0.82\\ \\mathrm{m/s}$。",
+            "charStart": 1206,
+            "charEnd": 1323,
+            "contentHash": "e7624bb140473b3e44206a9c1da3ee19afc95f837cc9c85439e82a29545b8b16",
+            "contextNote": "2. 固定擺長 L = 1.00 m 的四組擺角對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-8f954e63",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-2-dbd336",
+            "sectionTitle": "2. 固定擺長 L = 1.00 m 的四組擺角對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **中等擺角（$\\theta = 30^\\circ$）**：垂直高度 $h = 0.866\\ \\mathrm{m}$，週期 $T = 1.867\\ \\mathrm{s}$，切線速率 $v = 1.68\\ \\mathrm{m/s}$。",
+            "charStart": 1324,
+            "charEnd": 1442,
+            "contentHash": "8f954e63f800e2f54b60581d642bd7eeba41f717d1e3058402df918b6b992035",
+            "contextNote": "2. 固定擺長 L = 1.00 m 的四組擺角對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-768f949b",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-2-dbd336",
+            "sectionTitle": "2. 固定擺長 L = 1.00 m 的四組擺角對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **大擺角（$\\theta = 45^\\circ$）**：垂直高度 $h = 0.707\\ \\mathrm{m}$，週期 $T = 1.687\\ \\mathrm{s}$，切線速率 $v = 2.63\\ \\mathrm{m/s}$。",
+            "charStart": 1443,
+            "charEnd": 1560,
+            "contentHash": "768f949be93b9687da6004faad16a6f1df943882e66784d11d4ace9be8710803",
+            "contextNote": "2. 固定擺長 L = 1.00 m 的四組擺角對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-1187efd4",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-2-dbd336",
+            "sectionTitle": "2. 固定擺長 L = 1.00 m 的四組擺角對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **高轉速擺角（$\\theta = 60^\\circ$）**：垂直高度 $h = 0.500\\ \\mathrm{m}$（縮半），週期 $T = 1.419\\ \\mathrm{s}$（為 $\\theta \\to 0^\\circ$ 極限的 $1/\\sqrt{2}$），切線速率 $v = 3.84\\ \\mathrm{m/s}$。",
+            "charStart": 1561,
+            "charEnd": 1725,
+            "contentHash": "1187efd46651335ff2a65d1b06a467dd85aa818bc0d5b9e00943ab284c6abc70",
+            "contextNote": "2. 固定擺長 L = 1.00 m 的四組擺角對照 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-db4d17",
+        "title": "3. 互動實驗：調整擺角觀察週期縮短與速率上升",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以切換四組擺角預設或滑動 $\\theta$（$5^\\circ\\text{–}75^\\circ$），即時觀察垂直高度 $h$、旋轉週期 $T$ 與切線速率 $v$ 的聯動變化。",
+          "<InteractiveExperiment id=\"ConicalPendulumSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-6ca9d610",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-3-db4d17",
+            "sectionTitle": "3. 互動實驗：調整擺角觀察週期縮短與速率上升",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以切換四組擺角預設或滑動 $\\theta$（$5^\\circ\\text{–}75^\\circ$），即時觀察垂直高度 $h$、旋轉週期 $T$ 與切線速率 $v$ 的聯動變化。",
+            "charStart": 2247,
+            "charEnd": 2344,
+            "contentHash": "6ca9d61086f0f7edd38c1406841535fa1614d3b2e8bec458284b9083154bc1ce",
+            "contextNote": "3. 互動實驗：調整擺角觀察週期縮短與速率上升 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "ConicalPendulumSimulator"
+      },
+      {
+        "id": "sec-4-8b902b",
+        "title": "4. 模型邊界：空氣阻力與細繩抗拉極限",
+        "level": 2,
+        "paragraphs": [
+          "上述等速穩態解假設無空氣阻力、無懸點摩擦且細繩無質量不可伸長。真實實驗中空氣阻力會持續消耗動能使擺角緩慢縮小；此外，由於張力 $T_s = mg/\\cos\\theta$ 在 $\\theta$ 趨近 $90^\\circ$ 時急遽發散，實務擺角受限於細繩抗拉強度，這也是離心調速器（centrifugal governor）運作範圍的設計邊界。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-f6a1edb2",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-4-8b902b",
+            "sectionTitle": "4. 模型邊界：空氣阻力與細繩抗拉極限",
+            "paragraphIndex": 0,
+            "exactQuote": "上述等速穩態解假設無空氣阻力、無懸點摩擦且細繩無質量不可伸長。",
+            "charStart": 2444,
+            "charEnd": 2475,
+            "contentHash": "f6a1edb227b1785692e971814d46357723eb44ff4fe4d5fbd030f08557b94f0d",
+            "contextNote": "4. 模型邊界：空氣阻力與細繩抗拉極限 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-fd488f51",
+            "articleId": "art-conical-pendulum-height",
+            "sectionId": "sec-4-8b902b",
+            "sectionTitle": "4. 模型邊界：空氣阻力與細繩抗拉極限",
+            "paragraphIndex": 0,
+            "exactQuote": "真實實驗中空氣阻力會持續消耗動能使擺角緩慢縮小；此外，由於張力 $T_s = mg/\\cos\\theta$ 在 $\\theta$ 趨近 $90^\\circ$ 時急遽發散，實務擺角受限於細繩抗拉強度，這也是離心調速器（centrifugal governor）運作範圍的設計邊界。",
+            "charStart": 2476,
+            "charEnd": 2615,
+            "contentHash": "fd488f511986cd003bd34783d22c543095fbbe9834e5ba852154662710c33034",
+            "contextNote": "4. 模型邊界：空氣阻力與細繩抗拉極限 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1478,
+    "lastIndexedAt": "2026-12-30T02:16:33.034Z"
   },
   {
     "id": "art-coriolis-geostrophic",
@@ -27582,7 +27847,7 @@
       }
     ],
     "totalWordCount": 3371,
-    "lastIndexedAt": "2026-12-29T02:13:28.450Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.037Z"
   },
   {
     "id": "art-crispr-prime-editing",
@@ -28692,7 +28957,7 @@
       }
     ],
     "totalWordCount": 5882,
-    "lastIndexedAt": "2026-12-29T02:13:28.452Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.040Z"
   },
   {
     "id": "art-cyclotron-lorentz-motion",
@@ -28921,7 +29186,7 @@
       }
     ],
     "totalWordCount": 1096,
-    "lastIndexedAt": "2026-12-29T02:13:28.457Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.044Z"
   },
   {
     "id": "art-damped-harmonic-oscillator",
@@ -29238,7 +29503,7 @@
       }
     ],
     "totalWordCount": 2111,
-    "lastIndexedAt": "2026-12-29T02:13:28.458Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.046Z"
   },
   {
     "id": "art-de-broglie-electron-microscopy",
@@ -29507,7 +29772,7 @@
       }
     ],
     "totalWordCount": 1925,
-    "lastIndexedAt": "2026-12-29T02:13:28.459Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.048Z"
   },
   {
     "id": "art-decibel-sound-intensity",
@@ -29775,7 +30040,7 @@
       }
     ],
     "totalWordCount": 1337,
-    "lastIndexedAt": "2026-12-29T02:13:28.463Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.050Z"
   },
   {
     "id": "art-desi-bao-dark-energy",
@@ -30397,7 +30662,7 @@
       }
     ],
     "totalWordCount": 4769,
-    "lastIndexedAt": "2026-12-29T02:13:28.464Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.054Z"
   },
   {
     "id": "art-diffraction-grating",
@@ -30641,7 +30906,7 @@
       }
     ],
     "totalWordCount": 1234,
-    "lastIndexedAt": "2026-12-29T02:13:28.466Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.056Z"
   },
   {
     "id": "art-donnan-osmosis",
@@ -31297,7 +31562,7 @@
       }
     ],
     "totalWordCount": 4846,
-    "lastIndexedAt": "2026-12-29T02:13:28.467Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.058Z"
   },
   {
     "id": "art-drosophila-connectome-flywire",
@@ -31941,7 +32206,7 @@
       }
     ],
     "totalWordCount": 4740,
-    "lastIndexedAt": "2026-12-29T02:13:28.469Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.060Z"
   },
   {
     "id": "art-earth-inner-core-backtracking",
@@ -32813,7 +33078,7 @@
       }
     ],
     "totalWordCount": 6116,
-    "lastIndexedAt": "2026-12-29T02:13:28.472Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.063Z"
   },
   {
     "id": "art-elastic-collision-transfer",
@@ -33066,7 +33331,7 @@
       }
     ],
     "totalWordCount": 1291,
-    "lastIndexedAt": "2026-12-29T02:13:28.474Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.066Z"
   },
   {
     "id": "art-electric-dipole-cube",
@@ -33307,7 +33572,7 @@
       }
     ],
     "totalWordCount": 1195,
-    "lastIndexedAt": "2026-12-29T02:13:28.475Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.068Z"
   },
   {
     "id": "art-entorhinal-grid-cells",
@@ -33815,7 +34080,7 @@
       }
     ],
     "totalWordCount": 2970,
-    "lastIndexedAt": "2026-12-29T02:13:28.475Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.070Z"
   },
   {
     "id": "art-escape-velocity-gravity",
@@ -34096,7 +34361,7 @@
       }
     ],
     "totalWordCount": 1179,
-    "lastIndexedAt": "2026-12-29T02:13:28.477Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.073Z"
   },
   {
     "id": "art-eht-polarization-magnetic-fields",
@@ -34895,7 +35160,7 @@
       }
     ],
     "totalWordCount": 4301,
-    "lastIndexedAt": "2026-12-29T02:13:28.478Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.074Z"
   },
   {
     "id": "art-faraday-eddy-current",
@@ -35194,7 +35459,7 @@
       }
     ],
     "totalWordCount": 1551,
-    "lastIndexedAt": "2026-12-29T02:13:28.480Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.076Z"
   },
   {
     "id": "art-faraday-parametric-waves",
@@ -35884,7 +36149,7 @@
       }
     ],
     "totalWordCount": 4638,
-    "lastIndexedAt": "2026-12-29T02:13:28.481Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.078Z"
   },
   {
     "id": "art-faraday-electrolysis-stoichiometry",
@@ -36114,7 +36379,7 @@
       }
     ],
     "totalWordCount": 1767,
-    "lastIndexedAt": "2026-12-29T02:13:28.483Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.081Z"
   },
   {
     "id": "art-feynman-path-integral",
@@ -36712,7 +36977,7 @@
       }
     ],
     "totalWordCount": 4351,
-    "lastIndexedAt": "2026-12-29T02:13:28.485Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.083Z"
   },
   {
     "id": "art-ficks-law-diffusion-msd",
@@ -36981,7 +37246,7 @@
       }
     ],
     "totalWordCount": 2178,
-    "lastIndexedAt": "2026-12-29T02:13:28.487Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.086Z"
   },
   {
     "id": "art-fourier-heat-conduction",
@@ -37222,7 +37487,7 @@
       }
     ],
     "totalWordCount": 1135,
-    "lastIndexedAt": "2026-12-29T02:13:28.489Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.088Z"
   },
   {
     "id": "art-fput-recurrence",
@@ -37823,7 +38088,7 @@
       }
     ],
     "totalWordCount": 4128,
-    "lastIndexedAt": "2026-12-29T02:13:28.491Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.090Z"
   },
   {
     "id": "art-gencast-diffusion-weather",
@@ -38483,7 +38748,7 @@
       }
     ],
     "totalWordCount": 5405,
-    "lastIndexedAt": "2026-12-29T02:13:28.503Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.094Z"
   },
   {
     "id": "art-gibbs-fourier-overshoot",
@@ -39158,7 +39423,7 @@
       }
     ],
     "totalWordCount": 4390,
-    "lastIndexedAt": "2026-12-29T02:13:28.505Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.103Z"
   },
   {
     "id": "art-glymphatic-sleep-waves",
@@ -39789,7 +40054,7 @@
       }
     ],
     "totalWordCount": 4765,
-    "lastIndexedAt": "2026-12-29T02:13:28.507Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.106Z"
   },
   {
     "id": "art-gravitational-waves-kerr",
@@ -40402,7 +40667,7 @@
       }
     ],
     "totalWordCount": 3547,
-    "lastIndexedAt": "2026-12-29T02:13:28.509Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.108Z"
   },
   {
     "id": "art-gw230529-mass-gap",
@@ -41114,7 +41379,7 @@
       }
     ],
     "totalWordCount": 5188,
-    "lastIndexedAt": "2026-12-29T02:13:28.511Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.110Z"
   },
   {
     "id": "art-hagen-poiseuille-laminar-flow",
@@ -41409,7 +41674,7 @@
       }
     ],
     "totalWordCount": 2232,
-    "lastIndexedAt": "2026-12-29T02:13:28.513Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.112Z"
   },
   {
     "id": "art-hall-effect-carriers",
@@ -41674,7 +41939,7 @@
       }
     ],
     "totalWordCount": 1390,
-    "lastIndexedAt": "2026-12-29T02:13:28.514Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.114Z"
   },
   {
     "id": "art-hardy-weinberg-equilibrium",
@@ -42042,7 +42307,7 @@
       }
     ],
     "totalWordCount": 2344,
-    "lastIndexedAt": "2026-12-29T02:13:28.515Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.116Z"
   },
   {
     "id": "art-hawk-dove-ess",
@@ -43043,7 +43308,7 @@
       }
     ],
     "totalWordCount": 2689,
-    "lastIndexedAt": "2026-12-29T02:13:28.516Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.120Z"
   },
   {
     "id": "art-henderson-hasselbalch-buffer",
@@ -43338,7 +43603,7 @@
       }
     ],
     "totalWordCount": 2195,
-    "lastIndexedAt": "2026-12-29T02:13:28.518Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.122Z"
   },
   {
     "id": "art-henrys-law-gas-solubility",
@@ -43652,7 +43917,7 @@
       }
     ],
     "totalWordCount": 2797,
-    "lastIndexedAt": "2026-12-29T02:13:28.519Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.123Z"
   },
   {
     "id": "art-hofstadter-butterfly",
@@ -44327,7 +44592,7 @@
       }
     ],
     "totalWordCount": 4279,
-    "lastIndexedAt": "2026-12-29T02:13:28.520Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.125Z"
   },
   {
     "id": "art-hohmann-transfer-orbit",
@@ -44662,7 +44927,7 @@
       }
     ],
     "totalWordCount": 2963,
-    "lastIndexedAt": "2026-12-29T02:13:28.522Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.127Z"
   },
   {
     "id": "art-hookes-law-springs",
@@ -44935,7 +45200,7 @@
       }
     ],
     "totalWordCount": 1329,
-    "lastIndexedAt": "2026-12-29T02:13:28.523Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.128Z"
   },
   {
     "id": "art-hydrogen-balmer-rydberg",
@@ -45190,7 +45455,7 @@
       }
     ],
     "totalWordCount": 1477,
-    "lastIndexedAt": "2026-12-29T02:13:28.524Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.129Z"
   },
   {
     "id": "art-ideal-transformer",
@@ -45458,7 +45723,7 @@
       }
     ],
     "totalWordCount": 1353,
-    "lastIndexedAt": "2026-12-29T02:13:28.525Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.130Z"
   },
   {
     "id": "art-insect-flight-lev",
@@ -46558,7 +46823,7 @@
       }
     ],
     "totalWordCount": 6968,
-    "lastIndexedAt": "2026-12-29T02:13:28.526Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.131Z"
   },
   {
     "id": "art-inverse-square-irradiance",
@@ -46847,7 +47112,7 @@
       }
     ],
     "totalWordCount": 1154,
-    "lastIndexedAt": "2026-12-29T02:13:28.531Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.133Z"
   },
   {
     "id": "art-ising-2d-criticality",
@@ -47531,7 +47796,7 @@
       }
     ],
     "totalWordCount": 4728,
-    "lastIndexedAt": "2026-12-29T02:13:28.533Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.135Z"
   },
   {
     "id": "art-joule-high-voltage-transmission",
@@ -47798,7 +48063,7 @@
       }
     ],
     "totalWordCount": 1815,
-    "lastIndexedAt": "2026-12-29T02:13:28.535Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.143Z"
   },
   {
     "id": "art-jwst-cosmos-web-lensing",
@@ -48450,7 +48715,7 @@
       }
     ],
     "totalWordCount": 3591,
-    "lastIndexedAt": "2026-12-29T02:13:28.536Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.144Z"
   },
   {
     "id": "art-jwst-jades-gs-z14",
@@ -49119,7 +49384,7 @@
       }
     ],
     "totalWordCount": 5781,
-    "lastIndexedAt": "2026-12-29T02:13:28.538Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.147Z"
   },
   {
     "id": "art-karman-vortex-street",
@@ -49748,7 +50013,7 @@
       }
     ],
     "totalWordCount": 4293,
-    "lastIndexedAt": "2026-12-29T02:13:28.540Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.151Z"
   },
   {
     "id": "art-katrin-neutrino-mass",
@@ -50417,7 +50682,7 @@
       }
     ],
     "totalWordCount": 4910,
-    "lastIndexedAt": "2026-12-29T02:13:28.542Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.154Z"
   },
   {
     "id": "art-kdv-soliton",
@@ -51074,7 +51339,7 @@
       }
     ],
     "totalWordCount": 4300,
-    "lastIndexedAt": "2026-12-29T02:13:28.543Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.156Z"
   },
   {
     "id": "art-keplers-third-law-period",
@@ -51331,7 +51596,7 @@
       }
     ],
     "totalWordCount": 1966,
-    "lastIndexedAt": "2026-12-29T02:13:28.545Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.158Z"
   },
   {
     "id": "art-kimura-neutral-evolution",
@@ -52197,7 +52462,7 @@
       }
     ],
     "totalWordCount": 4314,
-    "lastIndexedAt": "2026-12-29T02:13:28.546Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.159Z"
   },
   {
     "id": "art-kpz-surface-growth",
@@ -52969,7 +53234,7 @@
       }
     ],
     "totalWordCount": 5510,
-    "lastIndexedAt": "2026-12-29T02:13:28.548Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.179Z"
   },
   {
     "id": "art-kuramoto-synchronization",
@@ -53692,7 +53957,7 @@
       }
     ],
     "totalWordCount": 4597,
-    "lastIndexedAt": "2026-12-29T02:13:28.551Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.182Z"
   },
   {
     "id": "art-lagrange-points-cr3bp",
@@ -54654,7 +54919,7 @@
       }
     ],
     "totalWordCount": 6839,
-    "lastIndexedAt": "2026-12-29T02:13:28.553Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.186Z"
   },
   {
     "id": "art-laser-doppler-cooling",
@@ -55309,7 +55574,7 @@
       }
     ],
     "totalWordCount": 4289,
-    "lastIndexedAt": "2026-12-29T02:13:28.569Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.188Z"
   },
   {
     "id": "art-levinthal-paradox-funnel",
@@ -56120,7 +56385,7 @@
       }
     ],
     "totalWordCount": 3540,
-    "lastIndexedAt": "2026-12-29T02:13:28.571Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.190Z"
   },
   {
     "id": "art-lotka-volterra-cycles",
@@ -57231,7 +57496,7 @@
       }
     ],
     "totalWordCount": 7093,
-    "lastIndexedAt": "2026-12-29T02:13:28.574Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.192Z"
   },
   {
     "id": "art-magic-angle-graphene",
@@ -58087,7 +58352,7 @@
       }
     ],
     "totalWordCount": 4149,
-    "lastIndexedAt": "2026-12-29T02:13:28.577Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.196Z"
   },
   {
     "id": "art-magnetic-reconnection",
@@ -58706,7 +58971,7 @@
       }
     ],
     "totalWordCount": 4044,
-    "lastIndexedAt": "2026-12-29T02:13:28.579Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.199Z"
   },
   {
     "id": "art-malus-three-polarizer",
@@ -59014,7 +59279,7 @@
       }
     ],
     "totalWordCount": 1913,
-    "lastIndexedAt": "2026-12-29T02:13:28.580Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.201Z"
   },
   {
     "id": "art-marangoni-tears-of-wine",
@@ -59554,7 +59819,7 @@
       }
     ],
     "totalWordCount": 4374,
-    "lastIndexedAt": "2026-12-29T02:13:28.581Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.203Z"
   },
   {
     "id": "art-marcus-inverted-region",
@@ -60835,7 +61100,7 @@
       }
     ],
     "totalWordCount": 10066,
-    "lastIndexedAt": "2026-12-29T02:13:28.584Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.207Z"
   },
   {
     "id": "art-maxwells-demon-entropy",
@@ -61471,7 +61736,7 @@
       }
     ],
     "totalWordCount": 2262,
-    "lastIndexedAt": "2026-12-29T02:13:28.587Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.211Z"
   },
   {
     "id": "art-mcmc-metropolis-hastings",
@@ -62123,7 +62388,7 @@
       }
     ],
     "totalWordCount": 4778,
-    "lastIndexedAt": "2026-12-29T02:13:28.588Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.212Z"
   },
   {
     "id": "art-cof-carbon-capture",
@@ -62787,7 +63052,7 @@
       }
     ],
     "totalWordCount": 4885,
-    "lastIndexedAt": "2026-12-29T02:13:28.590Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.216Z"
   },
   {
     "id": "art-michaelis-menten-hill",
@@ -63483,7 +63748,7 @@
       }
     ],
     "totalWordCount": 5522,
-    "lastIndexedAt": "2026-12-29T02:13:28.592Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.220Z"
   },
   {
     "id": "art-microrna-threshold-dynamics",
@@ -64101,7 +64366,7 @@
       }
     ],
     "totalWordCount": 4553,
-    "lastIndexedAt": "2026-12-29T02:13:28.594Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.223Z"
   },
   {
     "id": "art-milankovitch-ice-age-pacemaker",
@@ -64526,7 +64791,7 @@
       }
     ],
     "totalWordCount": 3202,
-    "lastIndexedAt": "2026-12-29T02:13:28.596Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.225Z"
   },
   {
     "id": "art-muon-g-2-discrepancy",
@@ -65755,7 +66020,7 @@
       }
     ],
     "totalWordCount": 8188,
-    "lastIndexedAt": "2026-12-29T02:13:28.598Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.229Z"
   },
   {
     "id": "art-muon-time-dilation-relativity",
@@ -66189,7 +66454,7 @@
       }
     ],
     "totalWordCount": 3156,
-    "lastIndexedAt": "2026-12-29T02:13:28.601Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.233Z"
   },
   {
     "id": "art-nernst-ghk-resting-potential",
@@ -66597,7 +66862,7 @@
       }
     ],
     "totalWordCount": 3820,
-    "lastIndexedAt": "2026-12-29T02:13:28.604Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.235Z"
   },
   {
     "id": "art-neutral-atom-logical-qubits",
@@ -67167,7 +67432,7 @@
       }
     ],
     "totalWordCount": 3921,
-    "lastIndexedAt": "2026-12-29T02:13:28.607Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.237Z"
   },
   {
     "id": "art-newtons-cooling-law",
@@ -67412,7 +67677,7 @@
       }
     ],
     "totalWordCount": 1296,
-    "lastIndexedAt": "2026-12-29T02:13:28.610Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.240Z"
   },
   {
     "id": "art-nif-inertial-ignition",
@@ -68130,7 +68395,7 @@
       }
     ],
     "totalWordCount": 5091,
-    "lastIndexedAt": "2026-12-29T02:13:28.611Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.241Z"
   },
   {
     "id": "art-optical-tweezers-dna",
@@ -68666,7 +68931,7 @@
       }
     ],
     "totalWordCount": 3839,
-    "lastIndexedAt": "2026-12-29T02:13:28.614Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.244Z"
   },
   {
     "id": "art-orbital-resonance-tidal-heating",
@@ -69317,7 +69582,7 @@
       }
     ],
     "totalWordCount": 4020,
-    "lastIndexedAt": "2026-12-29T02:13:28.616Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.246Z"
   },
   {
     "id": "art-osmotic-vant-hoff",
@@ -69594,7 +69859,277 @@
       }
     ],
     "totalWordCount": 1279,
-    "lastIndexedAt": "2026-12-29T02:13:28.618Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.249Z"
+  },
+  {
+    "id": "art-parallel-currents-force",
+    "slug": "parallel-currents-magnetic-force-ampere",
+    "version": 1,
+    "publishedDate": "2026-12-30",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "current_field_interaction",
+    "format": "depth",
+    "formatBadgeText": "電磁學",
+    "title": "兩條平行通電導線為何同向相吸、反向相斥？安培力與單位長度磁力",
+    "subtitle": "從長直導線磁場 B = μ₀I₁/(2πd) 與洛倫茲力推導 F/L = μ₀I₁I₂/(2πd)，看懂歷史安培定義的物理",
+    "summary": "在真空中兩條無限長平行細直導線相距 d、分別通以穩定直流電流 I₁ 與 I₂ 時，導線一在導線二處產生磁場 B₁ = μ₀I₁/(2πd)，使導線二每單位長度受力大小為 F/L = μ₀I₁I₂/(2πd)；同向電流彼此吸引，反向電流彼此排斥。以 μ₀/(2π) ≈ 2×10⁻⁷ N/A²、I₁ = I₂ = 10.0 A 為例，間距 1.0 cm 時 F/L = 2.000 mN/m，2.0 cm 為 1.000 mN/m，5.0 cm 為 0.400 mN/m，10.0 cm 為 0.200 mN/m。",
+    "topicIds": [
+      "topic-electromagnetism"
+    ],
+    "tags": [
+      "安培力",
+      "平行電流",
+      "磁場",
+      "右手定則",
+      "電磁學"
+    ],
+    "difficultyLevel": "intro",
+    "interactiveComponent": "ParallelCurrentsSimulator",
+    "interactiveType": "parallel_currents_force",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "在忽略導線表面電荷與外部電場的理想模型下，兩條並排通電導線之間主要表現出磁交互作用——通上穩定直流電流時，電流同向會彼此吸引，反向則互相排斥。",
+    "quoteLead": "靜止的同號電荷互相排斥，但並排同向奔跑的電流卻彼此吸引——這正是安培力定律，也曾是國際單位制定義 1 安培的歷史基準。",
+    "authors": [
+      {
+        "name": "MIRARI 電磁學組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "url": "https://doi.org/10.1017/CBO9781139012973"
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "url": "https://doi.org/10.1017/9781108333511"
+      },
+      {
+        "id": "ref-bipm-ampere",
+        "citation": "BIPM. (2019). \"SI Base Units: Ampere\" & CIPM 1946 Resolution 2.",
+        "url": "https://www.bipm.org/en/si-base-units/ampere"
+      }
+    ],
+    "contentHash": "fa44ae3c2f745e9fb2046a0fa8d05a3f5fa85cb9ffba58f4dccf53e9c03d1d87",
+    "sections": [
+      {
+        "id": "sec-1-4a116b",
+        "title": "1. 長直導線磁場與單位長度安培力",
+        "level": 2,
+        "paragraphs": [
+          "考慮真空中兩條無限長、截面積可忽略的平行細直導線，相距 $d$，分別通以大小為 $I_1, I_2 > 0$ 的穩定直流電流（電流同向或反向另由方向決定）。由安培定律可知，導線一在距離 $d$ 處產生的環狀磁場大小為 $B_1 = \\mu_0 I_1 / (2\\pi d)$，方向由右手安培定則決定且垂直於導線二。導線二上長度為 $L$ 的區段在此磁場中受到安培力 $\\mathbf{F} = I_2 \\mathbf{L} \\times \\mathbf{B}_1$，因此每單位長度所受磁力大小為：",
+          "$$\n\\frac{|F|}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}\n$$",
+          "依叉積右手定則判斷方向：當兩電流同向時，兩導線彼此吸引；當兩電流反向時，兩導線彼此排斥。2019 年國際單位制（SI）改以固定基本電荷 $e$ 定義安培前（BIPM CIPM 1946 Resolution 2），1 安培曾定義為：在真空中相距 $1\\ \\mathrm{m}$、截面積可忽略的兩條無限長平行直導線通以相同恆定電流，若每公尺產生 $2 \\times 10^{-7}\\ \\mathrm{N}$ 磁力，該電流即為 $1\\ \\mathrm{A}$；改制後 $\\mu_0$ 為實驗測定值，約值 $\\mu_0/(2\\pi) \\approx 2 \\times 10^{-7}\\ \\mathrm{N/A^2}$ 仍與現行測定值高度一致。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-fa0162c9",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-1-4a116b",
+            "sectionTitle": "1. 長直導線磁場與單位長度安培力",
+            "paragraphIndex": 0,
+            "exactQuote": "考慮真空中兩條無限長、截面積可忽略的平行細直導線，相距 $d$，分別通以大小為 $I_1, I_2 > 0$ 的穩定直流電流（電流同向或反向另由方向決定）。",
+            "charStart": 0,
+            "charEnd": 78,
+            "contentHash": "fa0162c975d59a70d916d4a5a0a160ac95289ba843cd56e59819bd911af926ff",
+            "contextNote": "1. 長直導線磁場與單位長度安培力 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-03c96805",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-1-4a116b",
+            "sectionTitle": "1. 長直導線磁場與單位長度安培力",
+            "paragraphIndex": 0,
+            "exactQuote": "由安培定律可知，導線一在距離 $d$ 處產生的環狀磁場大小為 $B_1 = \\mu_0 I_1 / (2\\pi d)$，方向由右手安培定則決定且垂直於導線二。",
+            "charStart": 79,
+            "charEnd": 158,
+            "contentHash": "03c968055aa20cde835467703c0fff3bb9c90e55923faae1ae40b3f6c10b7c48",
+            "contextNote": "1. 長直導線磁場與單位長度安培力 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-cb9fb3f7",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-1-4a116b",
+            "sectionTitle": "1. 長直導線磁場與單位長度安培力",
+            "paragraphIndex": 0,
+            "exactQuote": "導線二上長度為 $L$ 的區段在此磁場中受到安培力 $\\mathbf{F} = I_2 \\mathbf{L} \\times \\mathbf{B}_1$，因此每單位長度所受磁力大小為：",
+            "charStart": 159,
+            "charEnd": 250,
+            "contentHash": "cb9fb3f792543aef9fba7ae6134d640a1f1ce9c04b9e4f8e42a77f6959a04f2f",
+            "contextNote": "1. 長直導線磁場與單位長度安培力 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-1bc30fd3",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-1-4a116b",
+            "sectionTitle": "1. 長直導線磁場與單位長度安培力",
+            "paragraphIndex": 2,
+            "exactQuote": "依叉積右手定則判斷方向：當兩電流同向時，兩導線彼此吸引；當兩電流反向時，兩導線彼此排斥。",
+            "charStart": 501,
+            "charEnd": 545,
+            "contentHash": "1bc30fd344e836a9d6d56f4dd067128875d9574c8e8345ac4d8a0bab26480223",
+            "contextNote": "1. 長直導線磁場與單位長度安培力 · 第 3 段"
+          },
+          {
+            "sentenceId": "sent-65ddbb4d",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-1-4a116b",
+            "sectionTitle": "1. 長直導線磁場與單位長度安培力",
+            "paragraphIndex": 2,
+            "exactQuote": "2019 年國際單位制（SI）改以固定基本電荷 $e$ 定義安培前（BIPM CIPM 1946 Resolution 2），1 安培曾定義為：在真空中相距 $1\\ \\mathrm{m}$、截面積可忽略的兩條無限長平行直導線通以相同恆定電流，若每公尺產生 $2 \\times 10^{-7}\\ \\mathrm{N}$ 磁力，該電流即為 $1\\ \\mathrm{A}$；改制後 $\\mu_0$ 為實驗測定值，約值 $\\mu_0/(2\\pi) \\approx 2 \\times 10^{-7}\\ \\mathrm{N/A^2}$ 仍與現行測定值高度一致。",
+            "charStart": 546,
+            "charEnd": 820,
+            "contentHash": "65ddbb4da73abcc16ad66f9fc7e454dc14045ca3e4413674c72c46b030497e06",
+            "contextNote": "1. 長直導線磁場與單位長度安培力 · 第 3 段"
+          }
+        ],
+        "formulas": [
+          "$$\n\\frac{|F|}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-c18b66",
+        "title": "2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照",
+        "level": 2,
+        "paragraphs": [
+          "取 $\\mu_0 / (2\\pi) \\approx 2 \\times 10^{-7}\\ \\mathrm{N/A^2}$、$I_1 = I_2 = 10.0\\ \\mathrm{A}$：",
+          "- **近距（$d = 1.0\\ \\mathrm{cm}$）**：$F/L = 2.000\\ \\mathrm{mN/m}$。\n- **間距加倍（$d = 2.0\\ \\mathrm{cm}$）**：$F/L = 1.000\\ \\mathrm{mN/m}$（減半）。\n- **中等間距（$d = 5.0\\ \\mathrm{cm}$）**：$F/L = 0.400\\ \\mathrm{mN/m}$。\n- **遠距（$d = 10.0\\ \\mathrm{cm}$）**：$F/L = 0.200\\ \\mathrm{mN/m}$（隨 $1/d$ 反比衰減）。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-6ceb8942",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-2-c18b66",
+            "sectionTitle": "2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照",
+            "paragraphIndex": 0,
+            "exactQuote": "取 $\\mu_0 / (2\\pi) \\approx 2 \\times 10^{-7}\\ \\mathrm{N/A^2}$、$I_1 = I_2 = 10.0\\ \\mathrm{A}$：",
+            "charStart": 1141,
+            "charEnd": 1232,
+            "contentHash": "6ceb89426d1151f5ddc32ca0211bcbb28d99846b625964403deda69561b94af1",
+            "contextNote": "2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-b692ef77",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-2-c18b66",
+            "sectionTitle": "2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **近距（$d = 1.0\\ \\mathrm{cm}$）**：$F/L = 2.000\\ \\mathrm{mN/m}$。",
+            "charStart": 1326,
+            "charEnd": 1388,
+            "contentHash": "b692ef77cbc97ae4babf3dff2c548ca7f6d8c9fbbfae9c73989d80baf939cf81",
+            "contextNote": "2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-e5adb902",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-2-c18b66",
+            "sectionTitle": "2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **間距加倍（$d = 2.0\\ \\mathrm{cm}$）**：$F/L = 1.000\\ \\mathrm{mN/m}$（減半）。",
+            "charStart": 1389,
+            "charEnd": 1457,
+            "contentHash": "e5adb902790ebad2a708ed0e06115b4a36e4bcfd3954d411f01fc832345718ed",
+            "contextNote": "2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-c729b44c",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-2-c18b66",
+            "sectionTitle": "2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **中等間距（$d = 5.0\\ \\mathrm{cm}$）**：$F/L = 0.400\\ \\mathrm{mN/m}$。",
+            "charStart": 1458,
+            "charEnd": 1522,
+            "contentHash": "c729b44c86bdcd60dd975ff0c5c43a031854025841c78830c2906e59f09301e3",
+            "contextNote": "2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-c4fcd1f4",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-2-c18b66",
+            "sectionTitle": "2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **遠距（$d = 10.0\\ \\mathrm{cm}$）**：$F/L = 0.200\\ \\mathrm{mN/m}$（隨 $1/d$ 反比衰減）。",
+            "charStart": 1523,
+            "charEnd": 1600,
+            "contentHash": "c4fcd1f485eafc049b39797f1afe667d73b5ea92adfce8048a2da3880a1e16f3",
+            "contextNote": "2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-2e4a90",
+        "title": "3. 互動實驗：切換電流方向與調整間距觀察磁力",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以切換「同向（吸引）」與「反向（排斥）」，並調整導線間距 $d$，即時觀察單位長度磁力 $F/L$ 隨 $1/d$ 的反比衰減曲線。",
+          "<InteractiveExperiment id=\"ParallelCurrentsSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-3e33b82c",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-3-2e4a90",
+            "sectionTitle": "3. 互動實驗：切換電流方向與調整間距觀察磁力",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以切換「同向（吸引）」與「反向（排斥）」，並調整導線間距 $d$，即時觀察單位長度磁力 $F/L$ 隨 $1/d$ 的反比衰減曲線。",
+            "charStart": 1877,
+            "charEnd": 1953,
+            "contentHash": "3e33b82cd2a4b5710106cda76854c34fee50a7be047b6d9b6f1b89e9ac17b7a2",
+            "contextNote": "3. 互動實驗：切換電流方向與調整間距觀察磁力 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "ParallelCurrentsSimulator"
+      },
+      {
+        "id": "sec-4-e003a0",
+        "title": "4. 模型邊界：有限長度導線與短路大電流效應",
+        "level": 2,
+        "paragraphs": [
+          "上述公式假設無限長細直導線、均勻穩態直流且忽略周圍磁性介質。真實變電站匯流排在發生數萬安培瞬時短路時，於兩母線電流等幅且準靜態近似下因 $|F|/L \\propto I^2$，平行母線間會產生極大的瞬時電動力，工程設計須以高強度絕緣支撐架防止導線變形碰撞。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-08ce719e",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-4-e003a0",
+            "sectionTitle": "4. 模型邊界：有限長度導線與短路大電流效應",
+            "paragraphIndex": 0,
+            "exactQuote": "上述公式假設無限長細直導線、均勻穩態直流且忽略周圍磁性介質。",
+            "charStart": 2032,
+            "charEnd": 2062,
+            "contentHash": "08ce719e3f85e74c06273a9a50d6219fdeb431d4cc695c1e8bb5a7441c08eb56",
+            "contextNote": "4. 模型邊界：有限長度導線與短路大電流效應 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-5b30a8c0",
+            "articleId": "art-parallel-currents-force",
+            "sectionId": "sec-4-e003a0",
+            "sectionTitle": "4. 模型邊界：有限長度導線與短路大電流效應",
+            "paragraphIndex": 0,
+            "exactQuote": "真實變電站匯流排在發生數萬安培瞬時短路時，於兩母線電流等幅且準靜態近似下因 $|F|/L \\propto I^2$，平行母線間會產生極大的瞬時電動力，工程設計須以高強度絕緣支撐架防止導線變形碰撞。",
+            "charStart": 2063,
+            "charEnd": 2161,
+            "contentHash": "5b30a8c021e3bbfff83ab7df1e729b29e75bb6b70f528fe5ae5a3880cc7574d6",
+            "contextNote": "4. 模型邊界：有限長度導線與短路大電流效應 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1220,
+    "lastIndexedAt": "2026-12-30T02:16:33.251Z"
   },
   {
     "id": "art-capacitor-dielectric-energy",
@@ -69847,7 +70382,7 @@
       }
     ],
     "totalWordCount": 1540,
-    "lastIndexedAt": "2026-12-29T02:13:28.619Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.252Z"
   },
   {
     "id": "art-parker-alfven-surface",
@@ -70458,7 +70993,7 @@
       }
     ],
     "totalWordCount": 4070,
-    "lastIndexedAt": "2026-12-29T02:13:28.623Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.255Z"
   },
   {
     "id": "art-percolation-phase-transition",
@@ -71599,7 +72134,7 @@
       }
     ],
     "totalWordCount": 5617,
-    "lastIndexedAt": "2026-12-29T02:13:28.628Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.258Z"
   },
   {
     "id": "art-photoelectric-einstein-photon",
@@ -71955,7 +72490,7 @@
       }
     ],
     "totalWordCount": 2706,
-    "lastIndexedAt": "2026-12-29T02:13:28.630Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.261Z"
   },
   {
     "id": "art-projectile-optimal-angle",
@@ -72196,7 +72731,7 @@
       }
     ],
     "totalWordCount": 1359,
-    "lastIndexedAt": "2026-12-29T02:13:28.631Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.262Z"
   },
   {
     "id": "art-pta-gravitational-waves",
@@ -72949,7 +73484,7 @@
       }
     ],
     "totalWordCount": 5713,
-    "lastIndexedAt": "2026-12-29T02:13:28.633Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.264Z"
   },
   {
     "id": "art-purcell-scallop-stokes",
@@ -73778,7 +74313,7 @@
       }
     ],
     "totalWordCount": 5748,
-    "lastIndexedAt": "2026-12-29T02:13:28.635Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.267Z"
   },
   {
     "id": "art-quantum-surface-code",
@@ -74420,7 +74955,7 @@
       }
     ],
     "totalWordCount": 3633,
-    "lastIndexedAt": "2026-12-29T02:13:28.640Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.273Z"
   },
   {
     "id": "art-quantum-hall-anyons",
@@ -75293,7 +75828,7 @@
       }
     ],
     "totalWordCount": 4789,
-    "lastIndexedAt": "2026-12-29T02:13:28.643Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.275Z"
   },
   {
     "id": "art-quantum-mpemba-effect",
@@ -76034,7 +76569,7 @@
       }
     ],
     "totalWordCount": 5733,
-    "lastIndexedAt": "2026-12-29T02:13:28.645Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.277Z"
   },
   {
     "id": "art-quantum-tunneling-stm",
@@ -76862,7 +77397,7 @@
       }
     ],
     "totalWordCount": 4935,
-    "lastIndexedAt": "2026-12-29T02:13:28.652Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.280Z"
   },
   {
     "id": "art-quasicrystals-aperiodic",
@@ -77917,7 +78452,7 @@
       }
     ],
     "totalWordCount": 7567,
-    "lastIndexedAt": "2026-12-29T02:13:28.655Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.283Z"
   },
   {
     "id": "art-radiocarbon-dating-libby",
@@ -78238,7 +78773,7 @@
       }
     ],
     "totalWordCount": 2683,
-    "lastIndexedAt": "2026-12-29T02:13:28.658Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.286Z"
   },
   {
     "id": "art-rayleigh-scattering-sky",
@@ -78468,7 +79003,7 @@
       }
     ],
     "totalWordCount": 1227,
-    "lastIndexedAt": "2026-12-29T02:13:28.660Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.287Z"
   },
   {
     "id": "art-rc-circuit-time-constant",
@@ -78749,7 +79284,7 @@
       }
     ],
     "totalWordCount": 1956,
-    "lastIndexedAt": "2026-12-29T02:13:28.661Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.288Z"
   },
   {
     "id": "art-rc-lowpass-cutoff",
@@ -79002,7 +79537,7 @@
       }
     ],
     "totalWordCount": 1318,
-    "lastIndexedAt": "2026-12-29T02:13:28.662Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.290Z"
   },
   {
     "id": "art-rfdiffusion-protein-design",
@@ -79737,7 +80272,260 @@
       }
     ],
     "totalWordCount": 5187,
-    "lastIndexedAt": "2026-12-29T02:13:28.663Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.291Z"
+  },
+  {
+    "id": "art-rl-inductor-time-constant",
+    "slug": "rl-circuit-inductor-time-constant",
+    "version": 1,
+    "publishedDate": "2026-12-30",
+    "status": "published",
+    "editorialCategory": "scientific_principles",
+    "narrativeStyle": "inductive_inertia_growth",
+    "format": "depth",
+    "formatBadgeText": "電磁學與電路",
+    "title": "電感電路接通電源時，電流為何無法瞬間跳到最大值？RL 時間常數 τ = L/R",
+    "subtitle": "從自感反電動勢推導 I(t) = (V/R)(1 − e^(−t/τ))，看懂 1τ 達 63.2% 與 5τ 達 99.3% 的指數成長",
+    "summary": "在理想串聯 RL 直流電路中，接通定電壓源 V 的瞬間，電感器依楞次定律產生自感反電動勢 −L(dI/dt) 抵抗電流突變，使電流按 I(t) = (V/R)(1 − e^(−t/τ)) 指數上升，其中時間常數 τ = L/R。以 V = 12.0 V、R = 6.0 Ω（穩態電流 2.00 A）、L = 0.30 H（τ = 50.0 ms）為例，1τ 時電流達 1.264 A（63.2%），2τ 達 1.729 A（86.5%），3τ 達 1.900 A（95.0%），5τ 達 1.987 A（99.3%）。",
+    "topicIds": [
+      "topic-electromagnetism"
+    ],
+    "tags": [
+      "RL電路",
+      "電感器",
+      "時間常數",
+      "自感電動勢",
+      "電磁學"
+    ],
+    "difficultyLevel": "intro",
+    "interactiveComponent": "RlCircuitSimulator",
+    "interactiveType": "rl_circuit_growth",
+    "estimatedReadTimeMinutes": 9,
+    "leadParagraph": "純電阻電路一合上開關，電流幾乎立刻跳到 V/R；但若在迴路裡串進一顆電感線圈，電流卻像推著沉重飛輪一樣緩緩爬升。阻止電流瞬間突變的，正是電感器內部的自感反電動勢。",
+    "quoteLead": "電感 L 就像電流的慣性質量——時間常數 τ = L/R 越大，電流越抗拒突變，每經過 1τ 便完成剩餘差距的 63.2%。",
+    "authors": [
+      {
+        "name": "MIRARI 電磁學與電路組",
+        "role": "科學撰稿"
+      }
+    ],
+    "references": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "url": "https://doi.org/10.1017/CBO9781139012973"
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "url": "https://doi.org/10.1017/9781108333511"
+      }
+    ],
+    "contentHash": "5791a1346f1fee5e13f2b2779bc5213b640010af47915ac6e33bde60c1eb74cd",
+    "sections": [
+      {
+        "id": "sec-1-558a24",
+        "title": "1. 自感反電動勢與 RL 指數上升解",
+        "level": 2,
+        "paragraphs": [
+          "將理想直流電壓源 $V$、定值電阻 $R$ 與理想線性電感 $L$ 串聯，於 $t = 0$ 瞬間閉合開關（初始電流 $I(0) = 0$）。由克希荷夫迴路定律可得 $V - IR - L\\frac{dI}{dt} = 0$。定義特徵時間常數 $\\tau = L/R$ 與穩態上限電流 $I_{\\max} = V/R$，解此一階線性微分方程可得電流與電感兩端電壓隨時間之演化：",
+          "$$\nI(t) = \\frac{V}{R}\\left(1 - e^{-t/\\tau}\\right), \\qquad V_L(t) = V e^{-t/\\tau}, \\qquad \\tau = \\frac{L}{R}\n$$",
+          "在初始電流 $I(0) = 0$ 的條件下，$t = 0^+$ 瞬間電感如同開路；採被動符號約定時，電感兩端電壓為 $V_L(t) = +L(dI/dt)$（與自感電動勢 $\\mathcal{E}_L = -L(dI/dt)$ 符號相反），$t = 0^+$ 時全部電源電壓 $V$ 落在電感上使初始上升斜率為 $dI/dt = V/L$；隨著電流趨近 $V/R$，$dI/dt$ 與 $V_L(t)$ 同步指數衰減至零，磁場儲能則漸近趨近 $\\frac{1}{2}L I_{\\max}^2$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-12407e83",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-1-558a24",
+            "sectionTitle": "1. 自感反電動勢與 RL 指數上升解",
+            "paragraphIndex": 0,
+            "exactQuote": "將理想直流電壓源 $V$、定值電阻 $R$ 與理想線性電感 $L$ 串聯，於 $t = 0$ 瞬間閉合開關（初始電流 $I(0) = 0$）。",
+            "charStart": 0,
+            "charEnd": 71,
+            "contentHash": "12407e83f37e5b1ae940a44d03ba4d34e716dbdba6a802c47adf381860c0db89",
+            "contextNote": "1. 自感反電動勢與 RL 指數上升解 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-fd4d118c",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-1-558a24",
+            "sectionTitle": "1. 自感反電動勢與 RL 指數上升解",
+            "paragraphIndex": 0,
+            "exactQuote": "由克希荷夫迴路定律可得 $V - IR - L\\frac{dI}{dt} = 0$。",
+            "charStart": 72,
+            "charEnd": 114,
+            "contentHash": "fd4d118ced1dcd0157f8ea231523070eebbf844bf0e51f8f59ab82b53a47e914",
+            "contextNote": "1. 自感反電動勢與 RL 指數上升解 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-c497f168",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-1-558a24",
+            "sectionTitle": "1. 自感反電動勢與 RL 指數上升解",
+            "paragraphIndex": 0,
+            "exactQuote": "定義特徵時間常數 $\\tau = L/R$ 與穩態上限電流 $I_{\\max} = V/R$，解此一階線性微分方程可得電流與電感兩端電壓隨時間之演化：",
+            "charStart": 115,
+            "charEnd": 190,
+            "contentHash": "c497f1681ac696ea59449f90d16fbf4206f1c2df4af046f0d134bbef11a1f558",
+            "contextNote": "1. 自感反電動勢與 RL 指數上升解 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-f259e3cd",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-1-558a24",
+            "sectionTitle": "1. 自感反電動勢與 RL 指數上升解",
+            "paragraphIndex": 2,
+            "exactQuote": "在初始電流 $I(0) = 0$ 的條件下，$t = 0^+$ 瞬間電感如同開路；採被動符號約定時，電感兩端電壓為 $V_L(t) = +L(dI/dt)$（與自感電動勢 $\\mathcal{E}_L = -L(dI/dt)$ 符號相反），$t = 0^+$ 時全部電源電壓 $V$ 落在電感上使初始上升斜率為 $dI/dt = V/L$；隨著電流趨近 $V/R$，$dI/dt$ 與 $V_L(t)$ 同步指數衰減至零，磁場儲能則漸近趨近 $\\frac{1}{2}L I_{\\max}^2$。",
+            "charStart": 381,
+            "charEnd": 628,
+            "contentHash": "f259e3cde2b5ceac93bff59af052f980c46ddec02204dc959512cd60855bedcf",
+            "contextNote": "1. 自感反電動勢與 RL 指數上升解 · 第 3 段"
+          }
+        ],
+        "formulas": [
+          "$$\nI(t) = \\frac{V}{R}\\left(1 - e^{-t/\\tau}\\right), \\qquad V_L(t) = V e^{-t/\\tau}, \\qquad \\tau = \\frac{L}{R}\n$$"
+        ],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-2-07b192",
+        "title": "2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照",
+        "level": 2,
+        "paragraphs": [
+          "取 $V = 12.0\\ \\mathrm{V}$、$R = 6.0\\ \\mathrm{\\Omega}$（$I_{\\max} = 2.00\\ \\mathrm{A}$）、$L = 0.30\\ \\mathrm{H}$（時間常數 $\\tau = 0.050\\ \\mathrm{s} = 50.0\\ \\mathrm{ms}$）：",
+          "- **$t = 1\\tau$（$50.0\\ \\mathrm{ms}$）**：$I = 1.264\\ \\mathrm{A}$（$63.2\\%$），$V_L = 4.41\\ \\mathrm{V}$。\n- **$t = 2\\tau$（$100.0\\ \\mathrm{ms}$）**：$I = 1.729\\ \\mathrm{A}$（$86.5\\%$），$V_L = 1.62\\ \\mathrm{V}$。\n- **$t = 3\\tau$（$150.0\\ \\mathrm{ms}$）**：$I = 1.900\\ \\mathrm{A}$（$95.0\\%$），$V_L = 0.60\\ \\mathrm{V}$。\n- **$t = 5\\tau$（$250.0\\ \\mathrm{ms}$）**：$I = 1.987\\ \\mathrm{A}$（$99.3\\%$），已極接近穩態電流 $2.00\\ \\mathrm{A}$。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-38a4b3ce",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-2-07b192",
+            "sectionTitle": "2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照",
+            "paragraphIndex": 0,
+            "exactQuote": "取 $V = 12.0\\ \\mathrm{V}$、$R = 6.0\\ \\mathrm{\\Omega}$（$I_{\\max} = 2.00\\ \\mathrm{A}$）、$L = 0.30\\ \\mathrm{H}$（時間常數 $\\tau = 0.050\\ \\mathrm{s} = 50.0\\ \\mathrm{ms}$）：",
+            "charStart": 878,
+            "charEnd": 1037,
+            "contentHash": "38a4b3ce4c1bdabe2faf972ca5b3b69c1aa74276158165aff2677daf791a90eb",
+            "contextNote": "2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-d597f1d4",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-2-07b192",
+            "sectionTitle": "2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **$t = 1\\tau$（$50.0\\ \\mathrm{ms}$）**：$I = 1.264\\ \\mathrm{A}$（$63.2\\%$），$V_L = 4.41\\ \\mathrm{V}$。",
+            "charStart": 1199,
+            "charEnd": 1297,
+            "contentHash": "d597f1d4115d02d8dd323f8d34406b84d1da3c1f31d35616442946dc0b6a99a8",
+            "contextNote": "2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-7dfb7a61",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-2-07b192",
+            "sectionTitle": "2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **$t = 2\\tau$（$100.0\\ \\mathrm{ms}$）**：$I = 1.729\\ \\mathrm{A}$（$86.5\\%$），$V_L = 1.62\\ \\mathrm{V}$。",
+            "charStart": 1298,
+            "charEnd": 1397,
+            "contentHash": "7dfb7a617d497e2d90169aaeaad88c2bcab8e23bda02853ff08422f982303bf3",
+            "contextNote": "2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-ae6bfe6a",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-2-07b192",
+            "sectionTitle": "2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **$t = 3\\tau$（$150.0\\ \\mathrm{ms}$）**：$I = 1.900\\ \\mathrm{A}$（$95.0\\%$），$V_L = 0.60\\ \\mathrm{V}$。",
+            "charStart": 1398,
+            "charEnd": 1497,
+            "contentHash": "ae6bfe6ab659a0ef0ead5210f6afdedbb25a12d9a7870511c2bcadccfaa95f8a",
+            "contextNote": "2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照 · 第 2 段"
+          },
+          {
+            "sentenceId": "sent-5ed6038c",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-2-07b192",
+            "sectionTitle": "2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照",
+            "paragraphIndex": 1,
+            "exactQuote": "- **$t = 5\\tau$（$250.0\\ \\mathrm{ms}$）**：$I = 1.987\\ \\mathrm{A}$（$99.3\\%$），已極接近穩態電流 $2.00\\ \\mathrm{A}$。",
+            "charStart": 1498,
+            "charEnd": 1600,
+            "contentHash": "5ed6038cc2d292604bb77eedd65228f71836dd2a43f2ab9bf50e4f6d497ee5b2",
+            "contextNote": "2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照 · 第 2 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      },
+      {
+        "id": "sec-3-74ae3f",
+        "title": "3. 互動實驗：滑動時間觀察電流爬升與電感壓降",
+        "level": 2,
+        "paragraphs": [
+          "在下方模擬器中，你可以切換 $1\\tau$、$2\\tau$、$3\\tau$、$5\\tau$ 預設或滑動時間 $t$，即時觀察電流 $I(t)$ 的指數飽和曲線與電感電壓 $V_L(t)$ 的同步衰減。",
+          "<InteractiveExperiment id=\"RlCircuitSimulator\" />"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-88d6b43c",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-3-74ae3f",
+            "sectionTitle": "3. 互動實驗：滑動時間觀察電流爬升與電感壓降",
+            "paragraphIndex": 0,
+            "exactQuote": "在下方模擬器中，你可以切換 $1\\tau$、$2\\tau$、$3\\tau$、$5\\tau$ 預設或滑動時間 $t$，即時觀察電流 $I(t)$ 的指數飽和曲線與電感電壓 $V_L(t)$ 的同步衰減。",
+            "charStart": 2004,
+            "charEnd": 2104,
+            "contentHash": "88d6b43c15a3e13e468a5f85b4a1bf856f6c88a19ab9abf9e28df6d2bab22155",
+            "contextNote": "3. 互動實驗：滑動時間觀察電流爬升與電感壓降 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": "RlCircuitSimulator"
+      },
+      {
+        "id": "sec-4-90af43",
+        "title": "4. 模型邊界：線圈繞組電阻與斷開電弧保護",
+        "level": 2,
+        "paragraphs": [
+          "上述理想模型假設電感無自身繞組電阻、磁芯無飽和且開關瞬間閉合。真實電感線圈的銅線電阻須併入總電阻 $R$ 計算；此外，若在通有大電流的電感電路中強行斷開開關，極大的自感電動勢 $-L(dI/dt)$ 會產生高壓反衝尖峰，因此在直流感性負載的適當拓撲中常採用反向並聯續流二極體（flyback diode），或依電路需求選用合適的箝位／吸收保護元件提供安全洩放路徑。"
+        ],
+        "sentences": [
+          {
+            "sentenceId": "sent-d13f68b1",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-4-90af43",
+            "sectionTitle": "4. 模型邊界：線圈繞組電阻與斷開電弧保護",
+            "paragraphIndex": 0,
+            "exactQuote": "上述理想模型假設電感無自身繞組電阻、磁芯無飽和且開關瞬間閉合。",
+            "charStart": 2207,
+            "charEnd": 2238,
+            "contentHash": "d13f68b1b517f5dddc9db165c2132b32992a95a6e341bfb2ed9e31e803a23b25",
+            "contextNote": "4. 模型邊界：線圈繞組電阻與斷開電弧保護 · 第 1 段"
+          },
+          {
+            "sentenceId": "sent-cfb1fd2a",
+            "articleId": "art-rl-inductor-time-constant",
+            "sectionId": "sec-4-90af43",
+            "sectionTitle": "4. 模型邊界：線圈繞組電阻與斷開電弧保護",
+            "paragraphIndex": 0,
+            "exactQuote": "真實電感線圈的銅線電阻須併入總電阻 $R$ 計算；此外，若在通有大電流的電感電路中強行斷開開關，極大的自感電動勢 $-L(dI/dt)$ 會產生高壓反衝尖峰，因此在直流感性負載的適當拓撲中常採用反向並聯續流二極體（flyback diode），或依電路需求選用合適的箝位／吸收保護元件提供安全洩放路徑。",
+            "charStart": 2239,
+            "charEnd": 2390,
+            "contentHash": "cfb1fd2a7afc55a20848e2862af224ebaed2b082a26860171e28efe62ddf66af",
+            "contextNote": "4. 模型邊界：線圈繞組電阻與斷開電弧保護 · 第 1 段"
+          }
+        ],
+        "formulas": [],
+        "interactiveComponentId": null
+      }
+    ],
+    "totalWordCount": 1386,
+    "lastIndexedAt": "2026-12-30T02:16:33.294Z"
   },
   {
     "id": "art-rna-world-ribozyme",
@@ -80386,7 +81174,7 @@
       }
     ],
     "totalWordCount": 3321,
-    "lastIndexedAt": "2026-12-29T02:13:28.664Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.296Z"
   },
   {
     "id": "art-rolling-incline-race",
@@ -80639,7 +81427,7 @@
       }
     ],
     "totalWordCount": 1201,
-    "lastIndexedAt": "2026-12-29T02:13:28.666Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.298Z"
   },
   {
     "id": "art-rutherford-scattering",
@@ -81315,7 +82103,7 @@
       }
     ],
     "totalWordCount": 5207,
-    "lastIndexedAt": "2026-12-29T02:13:28.667Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.300Z"
   },
   {
     "id": "art-sandpile-soc",
@@ -81806,7 +82594,7 @@
       }
     ],
     "totalWordCount": 3590,
-    "lastIndexedAt": "2026-12-29T02:13:28.669Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.302Z"
   },
   {
     "id": "art-series-rlc-resonance",
@@ -82038,7 +82826,7 @@
       }
     ],
     "totalWordCount": 1334,
-    "lastIndexedAt": "2026-12-29T02:13:28.671Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.305Z"
   },
   {
     "id": "art-shannon-channel-capacity",
@@ -82689,7 +83477,7 @@
       }
     ],
     "totalWordCount": 4470,
-    "lastIndexedAt": "2026-12-29T02:13:28.672Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.307Z"
   },
   {
     "id": "art-shear-thickening-jamming",
@@ -83279,7 +84067,7 @@
       }
     ],
     "totalWordCount": 4621,
-    "lastIndexedAt": "2026-12-29T02:13:28.674Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.309Z"
   },
   {
     "id": "art-simple-pendulum-period",
@@ -83547,7 +84335,7 @@
       }
     ],
     "totalWordCount": 1159,
-    "lastIndexedAt": "2026-12-29T02:13:28.676Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.312Z"
   },
   {
     "id": "art-sonoluminescence-sbsl",
@@ -84569,7 +85357,7 @@
       }
     ],
     "totalWordCount": 7202,
-    "lastIndexedAt": "2026-12-29T02:13:28.678Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.313Z"
   },
   {
     "id": "art-single-slit-diffraction",
@@ -84838,7 +85626,7 @@
       }
     ],
     "totalWordCount": 2002,
-    "lastIndexedAt": "2026-12-29T02:13:28.681Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.317Z"
   },
   {
     "id": "art-sir-epidemic-herd-immunity",
@@ -85377,7 +86165,7 @@
       }
     ],
     "totalWordCount": 3939,
-    "lastIndexedAt": "2026-12-29T02:13:28.682Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.319Z"
   },
   {
     "id": "art-snell-total-internal-reflection",
@@ -85707,7 +86495,7 @@
       }
     ],
     "totalWordCount": 2373,
-    "lastIndexedAt": "2026-12-29T02:13:28.684Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.321Z"
   },
   {
     "id": "art-solenoid-ampere-field",
@@ -85972,7 +86760,7 @@
       }
     ],
     "totalWordCount": 1215,
-    "lastIndexedAt": "2026-12-29T02:13:28.687Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.322Z"
   },
   {
     "id": "art-snn-neuromorphic-compute",
@@ -86592,7 +87380,7 @@
       }
     ],
     "totalWordCount": 3713,
-    "lastIndexedAt": "2026-12-29T02:13:28.690Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.323Z"
   },
   {
     "id": "art-stefan-boltzmann-planetary-temp",
@@ -86933,7 +87721,7 @@
       }
     ],
     "totalWordCount": 2468,
-    "lastIndexedAt": "2026-12-29T02:13:28.692Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.326Z"
   },
   {
     "id": "art-stellar-parallax-parsec",
@@ -87192,7 +87980,7 @@
       }
     ],
     "totalWordCount": 1258,
-    "lastIndexedAt": "2026-12-29T02:13:28.693Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.328Z"
   },
   {
     "id": "art-stochastic-resonance-kramers",
@@ -88152,7 +88940,7 @@
       }
     ],
     "totalWordCount": 6903,
-    "lastIndexedAt": "2026-12-29T02:13:28.695Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.331Z"
   },
   {
     "id": "art-stokes-terminal-settling",
@@ -88433,7 +89221,7 @@
       }
     ],
     "totalWordCount": 2306,
-    "lastIndexedAt": "2026-12-29T02:13:28.697Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.334Z"
   },
   {
     "id": "art-stretched-string-harmonics",
@@ -88698,7 +89486,7 @@
       }
     ],
     "totalWordCount": 1318,
-    "lastIndexedAt": "2026-12-29T02:13:28.698Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.335Z"
   },
   {
     "id": "art-supershear-earthquake-rupture",
@@ -89252,7 +90040,7 @@
       }
     ],
     "totalWordCount": 3511,
-    "lastIndexedAt": "2026-12-29T02:13:28.700Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.336Z"
   },
   {
     "id": "art-thermoelectric-zt",
@@ -90087,7 +90875,7 @@
       }
     ],
     "totalWordCount": 6005,
-    "lastIndexedAt": "2026-12-29T02:13:28.702Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.338Z"
   },
   {
     "id": "art-thin-film-antireflective",
@@ -90418,7 +91206,7 @@
       }
     ],
     "totalWordCount": 1497,
-    "lastIndexedAt": "2026-12-29T02:13:28.706Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.347Z"
   },
   {
     "id": "art-thin-lens-equation",
@@ -90660,7 +91448,7 @@
       }
     ],
     "totalWordCount": 1155,
-    "lastIndexedAt": "2026-12-29T02:13:28.707Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.348Z"
   },
   {
     "id": "art-thorium-nuclear-clock",
@@ -91243,7 +92031,7 @@
       }
     ],
     "totalWordCount": 3193,
-    "lastIndexedAt": "2026-12-29T02:13:28.708Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.349Z"
   },
   {
     "id": "art-tokamak-elm-instability",
@@ -92080,7 +92868,7 @@
       }
     ],
     "totalWordCount": 2669,
-    "lastIndexedAt": "2026-12-29T02:13:28.710Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.351Z"
   },
   {
     "id": "art-topological-insulators-edge",
@@ -92787,7 +93575,7 @@
       }
     ],
     "totalWordCount": 4049,
-    "lastIndexedAt": "2026-12-29T02:13:28.712Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.353Z"
   },
   {
     "id": "art-torricelli-efflux",
@@ -93031,7 +93819,7 @@
       }
     ],
     "totalWordCount": 1072,
-    "lastIndexedAt": "2026-12-29T02:13:28.719Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.356Z"
   },
   {
     "id": "art-tsiolkovsky-rocket-equation",
@@ -93326,7 +94114,7 @@
       }
     ],
     "totalWordCount": 1690,
-    "lastIndexedAt": "2026-12-29T02:13:28.720Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.357Z"
   },
   {
     "id": "art-turbulence-kolmogorov-cascade",
@@ -94160,7 +94948,7 @@
       }
     ],
     "totalWordCount": 4164,
-    "lastIndexedAt": "2026-12-29T02:13:28.722Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.358Z"
   },
   {
     "id": "art-turing-reaction-diffusion",
@@ -95067,7 +95855,7 @@
       }
     ],
     "totalWordCount": 3346,
-    "lastIndexedAt": "2026-12-29T02:13:28.724Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.361Z"
   },
   {
     "id": "art-voltage-divider-loading",
@@ -95118,7 +95906,7 @@
         "url": "https://doi.org/10.1017/9781108333511"
       }
     ],
-    "contentHash": "d44b727f30193d1751171f6c626965826c7eba309d8f72628fdd46dcc4e3ed6d",
+    "contentHash": "77ada8179e5cf9ec0448993ac307b9da9982002489485b741a5bdd1c89ede13e",
     "sections": [
       {
         "id": "sec-1-eefccd",
@@ -95332,7 +96120,7 @@
       }
     ],
     "totalWordCount": 1381,
-    "lastIndexedAt": "2026-12-29T02:13:28.725Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.362Z"
   },
   {
     "id": "art-wheatstone-bridge-null",
@@ -95601,7 +96389,7 @@
       }
     ],
     "totalWordCount": 1016,
-    "lastIndexedAt": "2026-12-29T02:13:28.726Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.364Z"
   },
   {
     "id": "art-exoplanet-transit",
@@ -96130,7 +96918,7 @@
       }
     ],
     "totalWordCount": 1679,
-    "lastIndexedAt": "2026-12-29T02:13:28.727Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.365Z"
   },
   {
     "id": "art-wiens-displacement-law",
@@ -96384,7 +97172,7 @@
       }
     ],
     "totalWordCount": 1201,
-    "lastIndexedAt": "2026-12-29T02:13:28.728Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.366Z"
   },
   {
     "id": "art-mammoth-chromoglass",
@@ -97186,7 +97974,7 @@
       }
     ],
     "totalWordCount": 5153,
-    "lastIndexedAt": "2026-12-29T02:13:28.729Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.368Z"
   },
   {
     "id": "art-young-laplace-bubble-pressure",
@@ -97518,6 +98306,6 @@
       }
     ],
     "totalWordCount": 2169,
-    "lastIndexedAt": "2026-12-29T02:13:28.730Z"
+    "lastIndexedAt": "2026-12-30T02:16:33.371Z"
   }
 ]

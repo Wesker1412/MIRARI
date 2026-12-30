@@ -1,0 +1,69 @@
+---
+id: "art-conical-pendulum-height"
+slug: "conical-pendulum-period-vertical-height"
+version: 1
+publishedDate: "2026-12-30"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "vertical_projection_invariance"
+format: "depth"
+formatBadgeText: "古典力學"
+title: "固定擺長下錐動擺轉越快、擺角越大，為何理想週期只取決於垂直高度 h？錐動擺動力學"
+subtitle: "從張力分量平衡推導 T = 2π√(h/g)，看懂為何擺角 60° 時週期為 θ → 0° 極限的 1/√2"
+summary: "在無質量不可伸長細繩、忽略空氣阻力的理想錐動擺質點模型中，擺錘以等速率在水平圓軌道旋轉，繩張力鉛直分量平衡重力（T_s cosθ = mg）、水平分量提供向心力（T_s sinθ = mω² L sinθ），消去 sinθ 後可得週期 T = 2π√(L cosθ / g) = 2π√(h/g)，僅取決於懸點到旋轉平面的垂直高度 h。以 L = 1.00 m、g = 9.81 m/s² 為例，15° 時 T = 1.972 s，30° 為 1.867 s，45° 為 1.687 s，60° 為 1.419 s。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "錐動擺"
+  - "圓周運動"
+  - "向心力"
+  - "單擺週期"
+  - "古典力學"
+difficultyLevel: "intro"
+interactiveComponent: "ConicalPendulumSimulator"
+interactiveType: "conical_pendulum_period"
+estimatedReadTimeMinutes: 9
+leadParagraph: "拿一條固定長度的繩子綁著小重物在水平面上甩成圓錐形（錐動擺），甩得越快，繩子張開的角度就越大、旋轉平面越往上抬。在固定重力加速度 g 的理想穩態模型下，只要懸點到旋轉平面的垂直高度 h 相同，週期便完全相同（但若固定擺角，改變擺長仍會改變 h 與週期）。"
+quoteLead: "張力的水平分量與圓軌道半徑都恰好帶有 sinθ——兩者相消後，錐動擺週期 T = 2π√(h/g) 只剩下垂直高度 h 與重力加速度 g。"
+authors:
+  - name: "MIRARI 古典力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kleppner-2013"
+    citation: "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139013963"
+    url: "https://doi.org/10.1017/CBO9781139013963"
+  - id: "ref-morin-2008"
+    citation: "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press."
+    doi: "10.1017/CBO9780511808951"
+    url: "https://doi.org/10.1017/CBO9780511808951"
+---
+
+## 1. 張力分量平衡與垂直高度週期公式
+
+考慮一條長度為 $L$ 的無質量不可伸長細繩，下端懸掛質量 $m$ 的質點，在忽略空氣阻力的均勻重力場中以固定擺角 $\theta$（$0^\circ < \theta < 90^\circ$）繞水平圓軌道（半徑 $r = L\sin\theta$）作等速圓周運動。繩張力 $T_s$ 的鉛直分量平衡重力（$T_s \cos\theta = mg$），水平分量提供向心力（$T_s \sin\theta = m \omega^2 (L\sin\theta)$）。兩式相除並消去 $\sin\theta$，可得角速度 $\omega = \sqrt{g / (L\cos\theta)}$，因此旋轉週期為：
+
+$$
+T = 2\pi\sqrt{\frac{L\cos\theta}{g}} = 2\pi\sqrt{\frac{h}{g}}, \qquad v = \sqrt{g L \sin\theta \tan\theta}
+$$
+
+其中 $h = L\cos\theta$ 為懸點至圓周平面的垂直高度。當 $\theta \to 0^\circ$ 時，$h \to L$，週期恰趨近小角度平面單擺的極限 $2\pi\sqrt{L/g}$；而固定擺長下隨著轉速加快、$\theta$ 增大，$h$ 縮小，週期 $T$ 也隨之縮短（且在僅受重力與繩張力的穩態理想模型下，擺角無法達到嚴格水平 $\theta = 90^\circ$，因 $T_s = mg/\cos\theta \to \infty$）。
+
+## 2. 固定擺長 L = 1.00 m 的四組擺角對照
+
+固定擺長 $L = 1.00\ \mathrm{m}$、重力加速度 $g = 9.81\ \mathrm{m/s^2}$：
+
+- **小擺角（$\theta = 15^\circ$）**：垂直高度 $h = 0.966\ \mathrm{m}$，週期 $T = 1.972\ \mathrm{s}$，切線速率 $v = 0.82\ \mathrm{m/s}$。
+- **中等擺角（$\theta = 30^\circ$）**：垂直高度 $h = 0.866\ \mathrm{m}$，週期 $T = 1.867\ \mathrm{s}$，切線速率 $v = 1.68\ \mathrm{m/s}$。
+- **大擺角（$\theta = 45^\circ$）**：垂直高度 $h = 0.707\ \mathrm{m}$，週期 $T = 1.687\ \mathrm{s}$，切線速率 $v = 2.63\ \mathrm{m/s}$。
+- **高轉速擺角（$\theta = 60^\circ$）**：垂直高度 $h = 0.500\ \mathrm{m}$（縮半），週期 $T = 1.419\ \mathrm{s}$（為 $\theta \to 0^\circ$ 極限的 $1/\sqrt{2}$），切線速率 $v = 3.84\ \mathrm{m/s}$。
+
+## 3. 互動實驗：調整擺角觀察週期縮短與速率上升
+
+在下方模擬器中，你可以切換四組擺角預設或滑動 $\theta$（$5^\circ\text{–}75^\circ$），即時觀察垂直高度 $h$、旋轉週期 $T$ 與切線速率 $v$ 的聯動變化。
+
+<InteractiveExperiment id="ConicalPendulumSimulator" />
+
+## 4. 模型邊界：空氣阻力與細繩抗拉極限
+
+上述等速穩態解假設無空氣阻力、無懸點摩擦且細繩無質量不可伸長。真實實驗中空氣阻力會持續消耗動能使擺角緩慢縮小；此外，由於張力 $T_s = mg/\cos\theta$ 在 $\theta$ 趨近 $90^\circ$ 時急遽發散，實務擺角受限於細繩抗拉強度，這也是離心調速器（centrifugal governor）運作範圍的設計邊界。
