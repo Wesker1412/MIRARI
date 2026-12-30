@@ -1,0 +1,69 @@
+---
+id: "art-rl-inductor-time-constant"
+slug: "rl-circuit-inductor-time-constant"
+version: 1
+publishedDate: "2026-12-30"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "inductive_inertia_growth"
+format: "depth"
+formatBadgeText: "電磁學與電路"
+title: "電感電路接通電源時，電流為何無法瞬間跳到最大值？RL 時間常數 τ = L/R"
+subtitle: "從自感反電動勢推導 I(t) = (V/R)(1 − e^(−t/τ))，看懂 1τ 達 63.2% 與 5τ 達 99.3% 的指數成長"
+summary: "在理想串聯 RL 直流電路中，接通定電壓源 V 的瞬間，電感器依冷次定律產生自感反電動勢 −L(dI/dt) 抵抗電流突變，使電流按 I(t) = (V/R)(1 − e^(−t/τ)) 指數上升，其中時間常數 τ = L/R。以 V = 12.0 V、R = 6.0 Ω（穩態電流 2.00 A）、L = 0.30 H（τ = 50.0 ms）為例，1τ 時電流達 1.264 A（63.2%），2τ 達 1.729 A（86.5%），3τ 達 1.900 A（95.0%），5τ 達 1.987 A（99.3%）。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "RL電路"
+  - "電感器"
+  - "時間常數"
+  - "自感電動勢"
+  - "電磁學"
+difficultyLevel: "intro"
+interactiveComponent: "RlCircuitSimulator"
+interactiveType: "rl_circuit_growth"
+estimatedReadTimeMinutes: 9
+leadParagraph: "純電阻電路一合上開關，電流幾乎立刻跳到 V/R；但若在迴路裡串進一顆電感線圈，電流卻像推著沉重飛輪一樣緩緩爬升。阻止電流瞬間突變的，正是電感器內部的自感反電動勢。"
+quoteLead: "電感 L 就像電流的慣性質量——時間常數 τ = L/R 越大，電流越抗拒突變，每經過 1τ 便完成剩餘差距的 63.2%。"
+authors:
+  - name: "MIRARI 電磁學與電路組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 自感反電動勢與 RL 指數上升解
+
+將理想直流電壓源 $V$、定值電阻 $R$ 與理想線性電感 $L$ 串聯，於 $t = 0$ 瞬間閉合開關（初始電流 $I(0) = 0$）。由克希荷夫迴路定律可得 $V - IR - L\frac{dI}{dt} = 0$。定義特徵時間常數 $\tau = L/R$ 與穩態上限電流 $I_{\max} = V/R$，解此一階線性微分方程可得電流與電感兩端電壓隨時間之演化：
+
+$$
+I(t) = \frac{V}{R}\left(1 - e^{-t/\tau}\right), \qquad V_L(t) = V e^{-t/\tau}, \qquad \tau = \frac{L}{R}
+$$
+
+在 $t = 0^+$ 瞬間，電感如同開路，全部電源電壓 $V$ 落在電感上使初始上升斜率為 $dI/dt = V/L$；隨著電流趨近 $V/R$，$dI/dt$ 與 $V_L(t)$ 同步指數衰減至零，磁場儲能則漸近趨近 $\frac{1}{2}L I_{\max}^2$。
+
+## 2. V = 12.0 V、R = 6.0 Ω、L = 0.30 H 的定量對照
+
+取 $V = 12.0\ \mathrm{V}$、$R = 6.0\ \mathrm{\Omega}$（$I_{\max} = 2.00\ \mathrm{A}$）、$L = 0.30\ \mathrm{H}$（時間常數 $\tau = 0.050\ \mathrm{s} = 50.0\ \mathrm{ms}$）：
+
+- **$t = 1\tau$（$50.0\ \mathrm{ms}$）**：$I = 1.264\ \mathrm{A}$（$63.2\%$），$V_L = 4.41\ \mathrm{V}$。
+- **$t = 2\tau$（$100.0\ \mathrm{ms}$）**：$I = 1.729\ \mathrm{A}$（$86.5\%$），$V_L = 1.62\ \mathrm{V}$。
+- **$t = 3\tau$（$150.0\ \mathrm{ms}$）**：$I = 1.900\ \mathrm{A}$（$95.0\%$），$V_L = 0.60\ \mathrm{V}$。
+- **$t = 5\tau$（$250.0\ \mathrm{ms}$）**：$I = 1.987\ \mathrm{A}$（$99.3\%$），已極接近穩態電流 $2.00\ \mathrm{A}$。
+
+## 3. 互動實驗：滑動時間觀察電流爬升與電感壓降
+
+在下方模擬器中，你可以切換 $1\tau$、$2\tau$、$3\tau$、$5\tau$ 預設或滑動時間 $t$，即時觀察電流 $I(t)$ 的指數飽和曲線與電感電壓 $V_L(t)$ 的同步衰減。
+
+<InteractiveExperiment id="RlCircuitSimulator" />
+
+## 4. 模型邊界：線圈繞組電阻與斷開電弧保護
+
+上述理想模型假設電感無自身繞組電阻、磁芯無飽和且開關瞬間閉合。真實電感線圈的銅線電阻須併入總電阻 $R$ 計算；此外，若在通有大電流的電感電路中強行斷開開關，極大的 $-L(dI/dt)$ 會產生高壓反衝尖峰（飛輪效應），因此實務電路常並聯續流二極體（flyback diode）提供安全洩放路徑。

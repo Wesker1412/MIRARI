@@ -1,0 +1,33 @@
+{
+  "articleId": "art-parallel-currents-force",
+  "slug": "parallel-currents-magnetic-force-ampere",
+  "title": "兩條平行通電導線為何同向相吸、反向相斥？安培力與單位長度磁力",
+  "knowledgePoints": [
+    {
+      "id": "kp-parallel-1",
+      "label": "平行電流同向相吸與反向相斥",
+      "suggestedQuestion": "為什麼兩條並排的通電導線，電流同向時會互相吸引、反向時會互相排斥？",
+      "keywords": [
+        "安培力",
+        "平行電流",
+        "右手定則",
+        "磁場"
+      ],
+      "plainExplanation": "導線一產生環狀磁場 B₁ = μ₀I₁/(2πd)，導線二在此磁場中受安培力 F = I₂L × B₁；依右手定則，同向電流彼此吸引、反向電流彼此排斥。",
+      "anchorSentenceId": "sent-48acf957"
+    },
+    {
+      "id": "kp-parallel-2",
+      "label": "安培的歷史磁力定義與 SI 演變",
+      "suggestedQuestion": "平行通電導線的磁力公式和國際單位制「安培」的定義有什麼關係？",
+      "keywords": [
+        "安培定義",
+        "國際單位制",
+        "磁導率",
+        "歷史標準"
+      ],
+      "plainExplanation": "2019 年 SI 改以固定基本電荷 e 定義安培前，1 安培曾定義為兩條相距 1 m 的無限長平行細導線產生每公尺 2×10⁻⁷ N 磁力時的電流。",
+      "anchorSentenceId": "sent-4e6af8bb"
+    }
+  ]
+}

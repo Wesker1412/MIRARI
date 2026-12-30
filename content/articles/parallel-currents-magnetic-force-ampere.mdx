@@ -1,0 +1,69 @@
+---
+id: "art-parallel-currents-force"
+slug: "parallel-currents-magnetic-force-ampere"
+version: 1
+publishedDate: "2026-12-30"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "current_field_interaction"
+format: "depth"
+formatBadgeText: "電磁學"
+title: "兩條平行通電導線為何同向相吸、反向相斥？安培力與單位長度磁力"
+subtitle: "從長直導線磁場 B = μ₀I₁/(2πd) 與洛倫茲力推導 F/L = μ₀I₁I₂/(2πd)，看懂歷史安培定義的物理"
+summary: "在真空中兩條無限長平行細直導線相距 d、分別通以穩定直流電流 I₁ 與 I₂ 時，導線一在導線二處產生磁場 B₁ = μ₀I₁/(2πd)，使導線二每單位長度受力大小為 F/L = μ₀I₁I₂/(2πd)；同向電流彼此吸引，反向電流彼此排斥。以 μ₀/(2π) ≈ 2×10⁻⁷ N/A²、I₁ = I₂ = 10.0 A 為例，間距 1.0 cm 時 F/L = 2.000 mN/m，2.0 cm 為 1.000 mN/m，5.0 cm 為 0.400 mN/m，10.0 cm 為 0.200 mN/m。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "安培力"
+  - "平行電流"
+  - "磁場"
+  - "右手定則"
+  - "電磁學"
+difficultyLevel: "intro"
+interactiveComponent: "ParallelCurrentsSimulator"
+interactiveType: "parallel_currents_force"
+estimatedReadTimeMinutes: 9
+leadParagraph: "兩條並排的電線本身都是電中性的，彼此之間沒有靜電吸引或排斥；但只要同時通上直流電流，它們立刻會產生磁力——電流同向時彼此靠近吸引，反向時則互相推開排斥。"
+quoteLead: "靜止的同號電荷互相排斥，但並排同向奔跑的電流卻彼此吸引——這正是安培力定律，也曾是國際單位制定義 1 安培的歷史基準。"
+authors:
+  - name: "MIRARI 電磁學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 長直導線磁場與單位長度安培力
+
+考慮真空中兩條無限長、截面積可忽略的平行細直導線，相距 $d$，分別通以穩定直流電流 $I_1$ 與 $I_2$。由安培定律可知，導線一在距離 $d$ 處產生的環狀磁場大小為 $B_1 = \mu_0 I_1 / (2\pi d)$，方向由右手安培定則決定且垂直於導線二。導線二上長度為 $L$ 的區段在此磁場中受到安培力 $\mathbf{F} = I_2 \mathbf{L} \times \mathbf{B}_1$，因此每單位長度所受磁力大小為：
+
+$$
+\frac{F}{L} = \frac{\mu_0 I_1 I_2}{2\pi d}
+$$
+
+依叉積右手定則判斷方向：當 $I_1$ 與 $I_2$ 同向時，兩導線彼此吸引；當 $I_1$ 與 $I_2$ 反向時，兩導線彼此排斥。2019 年國際單位制（SI）改以固定基本電荷 $e$ 定義安培前，1 安培即曾定義為兩條相距 $1\ \mathrm{m}$ 的無限長平行細導線產生每公尺 $2 \times 10^{-7}\ \mathrm{N}$ 磁力時的電流。
+
+## 2. 固定電流 I₁ = I₂ = 10.0 A 的四組間距對照
+
+取 $\mu_0 / (2\pi) \approx 2 \times 10^{-7}\ \mathrm{N/A^2}$、$I_1 = I_2 = 10.0\ \mathrm{A}$：
+
+- **近距（$d = 1.0\ \mathrm{cm}$）**：$F/L = 2.000\ \mathrm{mN/m}$。
+- **間距加倍（$d = 2.0\ \mathrm{cm}$）**：$F/L = 1.000\ \mathrm{mN/m}$（減半）。
+- **中等間距（$d = 5.0\ \mathrm{cm}$）**：$F/L = 0.400\ \mathrm{mN/m}$。
+- **遠距（$d = 10.0\ \mathrm{cm}$）**：$F/L = 0.200\ \mathrm{mN/m}$（隨 $1/d$ 反比衰減）。
+
+## 3. 互動實驗：切換電流方向與調整間距觀察磁力
+
+在下方模擬器中，你可以切換「同向（吸引）」與「反向（排斥）」，並調整導線間距 $d$，即時觀察單位長度磁力 $F/L$ 隨 $1/d$ 的反比衰減曲線。
+
+<InteractiveExperiment id="ParallelCurrentsSimulator" />
+
+## 4. 模型邊界：有限長度導線與短路大電流效應
+
+上述公式假設無限長細直導線、均勻穩態直流且忽略周圍磁性介質。真實變電站匯流排在發生數萬安培瞬時短路時，因 $F/L \propto I^2$，平行母線間會產生極大的瞬時電動力，工程設計須以高強度絕緣支撐架防止導線變形碰撞。

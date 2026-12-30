@@ -1,0 +1,96 @@
+{
+  "articleId": "art-conical-pendulum-height",
+  "slug": "conical-pendulum-period-vertical-height",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-30T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "peerReviewStatus": "標準大學力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Daniel Kleppner & Robert Kolenkow",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139013963，確認錐動擺張力分解與週期 T = 2π√(L cosθ / g)。"
+        },
+        "verifiedClaims": [
+          "理想錐動擺週期 T = 2π√(h/g) 僅取決於懸點至旋轉平面的垂直高度 h = L cosθ，且 θ 無法在重力場中達 90°"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "張力鉛直分量平衡重力、水平分量提供向心力，消去 sinθ 後只剩垂直高度 h"
+          ],
+          "empiricalFindings": [
+            "擺角增至 60° 時垂直高度縮半，週期降為小角度極限的 1/√2"
+          ],
+          "hypothesesAndModels": [
+            "無質量不可伸長細繩與忽略空氣阻力之理想質點模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "peerReviewStatus": "標準大學古典力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9780511808951，確認圓錐擺切線速率與張力發散極限。"
+        },
+        "verifiedClaims": [
+          "當 θ 趨近 90° 時繩張力 T_s = mg/cosθ 發散，實務擺角受限於細繩抗拉強度"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "小角度極限下錐動擺週期趨近平面單擺 2π√(L/g)"
+          ],
+          "empiricalFindings": [
+            "離心調速器利用轉速與垂直高度的單調關係進行機械調速"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 L=1.00 m、g=9.81 m/s² 呈現 5°–75° 週期曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "T = 2\\pi\\sqrt{\\frac{h}{g}}, \\quad h = L\\cos\\theta",
+        "unitConsistency": "√(m/(m/s²)) = s，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "h = L cosθ, T = 2π√(h/g), v = √(g L sinθ tanθ)",
+      "numericalMethod": "解析精算：L=1.00 m 下，15° → h=0.966 m, T=1.972 s, v=0.82 m/s；30° → 0.866 m, 1.867 s, 1.68 m/s；45° → 0.707 m, 1.687 s, 2.63 m/s；60° → 0.500 m, 1.419 s, 3.84 m/s",
+      "modelAssumptionsAndLimits": "無質量不可伸長細繩、無空氣阻力之理想質點模型"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "不同擺長同高度同週期現象 -> 張力分量平衡推導 -> 四組擺角對照 -> 互動週期模擬器 -> 空氣阻力與抗拉強度邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "錐動擺（Conical Pendulum）",
+        "intuitiveExplanation": "擺錘在水平面上作等速圓周運動、擺繩在空間中掃出圓錐面的理想力學系統"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "錐動擺繞圈越快、擺角越大，為何週期只看垂直高度而不看擺長？",
+    "interactiveRole": "ConicalPendulumSimulator 繪製旋轉週期 T 隨擺角 θ 縮短的曲線並同步輸出 h 與 v"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確說明 θ=90° 在重力場中不可達成（張力發散），並交代空氣阻力與抗拉強度邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入空氣阻力阻尼、懸點摩擦與有限擺繩質量"
+  ]
+}

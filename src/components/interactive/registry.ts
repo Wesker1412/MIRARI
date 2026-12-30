@@ -177,6 +177,9 @@ import { RollingInclineSimulator } from '../article/RollingInclineSimulator';
 import { VoltageDividerSimulator } from '../article/VoltageDividerSimulator';
 import { BankedCurveSimulator } from '../article/BankedCurveSimulator';
 import { AtwoodMachineSimulator } from '../article/AtwoodMachineSimulator';
+import { ParallelCurrentsSimulator } from '../article/ParallelCurrentsSimulator';
+import { RlCircuitSimulator } from '../article/RlCircuitSimulator';
+import { ConicalPendulumSimulator } from '../article/ConicalPendulumSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -2022,6 +2025,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['阿特伍德機', '牛頓第二定律', '繩張力', '定滑輪'],
     component: AtwoodMachineSimulator,
+  },
+  ParallelCurrentsSimulator: {
+    id: 'ParallelCurrentsSimulator',
+    nameZh: '平行通電導線安培力模擬器',
+    descriptionZh: '固定 I₁=I₂=10.0 A 切換同向吸引與反向排斥並調整間距 d，觀察 F/L = μ₀I₁I₂/(2πd) 的 1/d 衰減。',
+    parameters: [],
+    keyConcepts: ['安培力', '平行電流', '磁場', '右手定則'],
+    component: ParallelCurrentsSimulator,
+  },
+  RlCircuitSimulator: {
+    id: 'RlCircuitSimulator',
+    nameZh: '串聯 RL 電路電流爬升模擬器',
+    descriptionZh: '固定 V=12.0 V、R=6.0 Ω、L=0.30 H（τ=50.0 ms），觀察電流於 1τ/2τ/3τ/5τ 的指數爬升與電感電壓衰減。',
+    parameters: [],
+    keyConcepts: ['RL電路', '電感器', '時間常數', '自感電動勢'],
+    component: RlCircuitSimulator,
+  },
+  ConicalPendulumSimulator: {
+    id: 'ConicalPendulumSimulator',
+    nameZh: '理想錐動擺週期與垂直高度模擬器',
+    descriptionZh: '固定 L=1.00 m、g=9.81 m/s²，調整擺角 θ 觀察垂直高度 h=L cosθ、週期 T=2π√(h/g) 與切線速率變化。',
+    parameters: [],
+    keyConcepts: ['錐動擺', '圓周運動', '向心力', '單擺週期'],
+    component: ConicalPendulumSimulator,
   },
 };
 

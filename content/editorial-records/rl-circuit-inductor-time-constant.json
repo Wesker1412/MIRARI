@@ -1,0 +1,96 @@
+{
+  "articleId": "art-rl-inductor-time-constant",
+  "slug": "rl-circuit-inductor-time-constant",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-30T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "標準大學電磁學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139012973，確認串聯 RL 電路時間常數 τ = L/R 與指數上升解。"
+        },
+        "verifiedClaims": [
+          "理想串聯 RL 直流電路閉合後，電流按 I(t) = (V/R)(1 − e^(−t/τ)) 上升，電感電壓按 V_L(t) = V e^(−t/τ) 衰減"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "自感反電動勢 −L(dI/dt) 抵抗電流突變，定義時間常數 τ = L/R"
+          ],
+          "empiricalFindings": [
+            "經 1τ 達穩態 63.2%，經 5τ 達 99.3%"
+          ],
+          "hypothesesAndModels": [
+            "理想線性電感（無磁芯飽和）與定值總電阻模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "標準大學電動力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108333511，確認法拉第感應、自感儲能 ½LI² 與斷開反衝效應。"
+        },
+        "verifiedClaims": [
+          "強行斷開通電電感迴路會因極大 −L(dI/dt) 產生高壓反衝，實務常配續流二極體保護"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "磁場儲能 ½LI² 與初始斜率 dI/dt = V/L"
+          ],
+          "empiricalFindings": [
+            "真實線圈銅線繞組電阻須併入總電阻 R"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 V=12.0 V、R=6.0 Ω、L=0.30 H（τ=50.0 ms）呈現 0–250 ms 曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "I(t) = \\frac{V}{R}(1 - e^{-t/\\tau}), \\quad \\tau = \\frac{L}{R}",
+        "unitConsistency": "H/Ω = (V·s/A)/(V/A) = s，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "I(t) = 2.00(1 − e^(−t/50ms)), V_L(t) = 12.0 e^(−t/50ms)",
+      "numericalMethod": "解析精算：1τ → 1.264 A (63.2%)；2τ → 1.729 A (86.5%)；3τ → 1.900 A (95.0%)；5τ → 1.987 A (99.3%)",
+      "modelAssumptionsAndLimits": "理想線性無飽和電感與定值總電阻，未納入雜散電容與開關電弧"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "電流無法突變的直覺 -> 自感反電動勢與 τ=L/R -> 1τ至5τ定量對照 -> 互動指數模擬器 -> 繞組電阻與續流保護邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "時間常數（Time Constant, τ = L/R）",
+        "intuitiveExplanation": "描述串聯 RL 電路電流爬升快慢的特徵時間，每經過一個 τ，電流與穩態值的剩餘差距縮為 1/e（約 36.8%）"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "電感電路接通電源時，電流為何無法瞬間跳到最大值？",
+    "interactiveRole": "RlCircuitSimulator 繪製 I(t) 爬升曲線並同步顯示穩態達成率與電感電壓 V_L(t)"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確交代線圈銅線電阻併入總電阻 R 與斷開續流保護之工程邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入鐵芯磁飽和非線性電感、線圈匝間雜散電容與開關接觸電弧"
+  ]
+}
