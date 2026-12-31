@@ -180,6 +180,9 @@ import { AtwoodMachineSimulator } from '../article/AtwoodMachineSimulator';
 import { ParallelCurrentsSimulator } from '../article/ParallelCurrentsSimulator';
 import { RlCircuitSimulator } from '../article/RlCircuitSimulator';
 import { ConicalPendulumSimulator } from '../article/ConicalPendulumSimulator';
+import { MotionalEmfSimulator } from '../article/MotionalEmfSimulator';
+import { EllipticalOrbitSimulator } from '../article/EllipticalOrbitSimulator';
+import { LcOscillatorSimulator } from '../article/LcOscillatorSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -2049,6 +2052,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['錐動擺', '圓周運動', '向心力', '單擺週期'],
     component: ConicalPendulumSimulator,
+  },
+  MotionalEmfSimulator: {
+    id: 'MotionalEmfSimulator',
+    nameZh: '滑軌動生電動勢與功率模擬器',
+    descriptionZh: '固定 B=0.50 T、L=0.40 m、R=2.0 Ω 調整拉動速率 v，驗證 |ℰ|=BLv、安培阻力與機械／熱功率 P=B²L²v²/R。',
+    parameters: [],
+    keyConcepts: ['動生電動勢', '法拉第感應', '楞次定律', '能量守恆'],
+    component: MotionalEmfSimulator,
+  },
+  EllipticalOrbitSimulator: {
+    id: 'EllipticalOrbitSimulator',
+    nameZh: '橢圓軌道近日／遠日點速率模擬器',
+    descriptionZh: '固定半長軸 a=1.00 AU（v_circ=29.78 km/s）調整離心率 e，對照近日點 v_p 與遠日點 v_a 速率比 (1+e)/(1−e)。',
+    parameters: [],
+    keyConcepts: ['活力公式', '克卜勒第二定律', '橢圓軌道', '離心率'],
+    component: EllipticalOrbitSimulator,
+  },
+  LcOscillatorSimulator: {
+    id: 'LcOscillatorSimulator',
+    nameZh: '理想無阻尼 LC 振盪器模擬器',
+    descriptionZh: '固定 L=1.00 mH 調整電容 C（10–1,000 nF），觀察諧振頻率 f₀=1/(2π√(LC)) 隨 1/√C 下降與振盪週期變化。',
+    parameters: [],
+    keyConcepts: ['LC振盪器', '諧振頻率', '電場能', '磁場能'],
+    component: LcOscillatorSimulator,
   },
 };
 

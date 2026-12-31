@@ -1,0 +1,33 @@
+{
+  "articleId": "art-lc-free-oscillator",
+  "slug": "lc-oscillator-electromagnetic-energy-exchange",
+  "title": "電感與電容並聯為何會讓電荷來回振盪？LC 諧振頻率與電場磁場能量交換",
+  "knowledgePoints": [
+    {
+      "id": "kp-lc-1",
+      "label": "電場能與磁場能的週期性互換",
+      "suggestedQuestion": "在理想 LC 振盪器裡，能量是如何於電容器與電感器之間轉換的？",
+      "keywords": [
+        "LC振盪器",
+        "電場能",
+        "磁場能",
+        "諧振頻率"
+      ],
+      "plainExplanation": "在初始充電且 I(0) = 0 的理想無阻尼 LC 迴路中，電荷／電壓與電流相差四分之一振盪週期（90°），電場能 U_E ∝ cos² 與磁場能 U_B ∝ sin² 各自以 2f₀ 重複、彼此反相，每隔 T/4 完成一次互換。",
+      "anchorSentenceId": "sent-e4453908"
+    },
+    {
+      "id": "kp-lc-2",
+      "label": "阻尼耗散與主動回饋補能邊界",
+      "suggestedQuestion": "真實 LC 迴路能像理想模型一樣永遠等幅振盪下去嗎？",
+      "keywords": [
+        "阻尼衰減",
+        "主動回饋",
+        "收音機本振",
+        "模型邊界"
+      ],
+      "plainExplanation": "常係數欠阻尼 RLC 迴路呈指數包絡衰減、阻尼過大則不振盪；維持等幅振盪須靠適當能量補充機制（如主動放大回饋電路）逐週期補足損耗。",
+      "anchorSentenceId": "sent-8cc0794e"
+    }
+  ]
+}

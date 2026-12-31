@@ -1,0 +1,70 @@
+---
+id: "art-elliptical-vis-viva"
+slug: "elliptical-orbit-vis-viva-perihelion-speed"
+version: 1
+publishedDate: "2026-12-31"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "orbital_speed_eccentricity_contrast"
+format: "depth"
+formatBadgeText: "天體力學"
+title: "行星在近日點為何跑得比遠日點更快？活力公式與橢圓軌道離心率"
+subtitle: "從機械能與角動量守恆推導 v_p/v_a = (1+e)/(1−e)，比較不同離心率軌道的近日與遠日速率"
+summary: "在中心天體質量遠大於行星（M ≫ m）的二體萬有引力 GM 近似下，橢圓軌道瞬時速率滿足活力公式 v² = GM(2/r − 1/a)，近日點與遠日點速率比為 v_p/v_a = (1+e)/(1−e)。固定太陽質量與半長軸 a = 1.00 AU（對應圓軌道基準速率 29.78 km/s）並調整離心率 e 時，地球同離心率算例（e = 0.017）下近日 30.29 km/s、遠日 29.28 km/s（比值 1.035）；e = 0.206 時達 36.70 vs 24.16 km/s（1.519×）；e = 0.600 時達 59.56 vs 14.89 km/s（4.000×）。"
+topicIds:
+  - "topic-astrophysics-cosmology"
+  - "topic-classical-mechanics"
+tags:
+  - "活力公式"
+  - "克卜勒第二定律"
+  - "橢圓軌道"
+  - "離心率"
+  - "天體力學"
+difficultyLevel: "intro"
+interactiveComponent: "EllipticalOrbitSimulator"
+interactiveType: "elliptical_orbit_vis_viva"
+estimatedReadTimeMinutes: 9
+leadParagraph: "行星與彗星繞著太陽公轉時並不是等速前進：當它墜向最靠近太陽的近日點時，重力位能轉化為動能使它全力衝刺；爬回遙遠的遠日點時，速度又明顯放慢。軌道越扁（離心率 e 越大），快慢落差就越劇烈。"
+quoteLead: "在二體克卜勒橢圓軌道中，近日與遠日點的速率比精確等於 (1+e)/(1−e)——當離心率 e = 0.600 時，近日點衝刺速度是遠日點的整整四倍。"
+authors:
+  - name: "MIRARI 天體力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-carroll-2017"
+    citation: "Carroll, B. W., & Ostlie, D. A. (2017). An Introduction to Modern Astrophysics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/9781108380980"
+    url: "https://doi.org/10.1017/9781108380980"
+  - id: "ref-morin-2008"
+    citation: "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press."
+    doi: "10.1017/CBO9780511808951"
+    url: "https://doi.org/10.1017/CBO9780511808951"
+---
+
+## 1. 活力公式與近日／遠日點速率比
+
+在中心天體質量 $M$ 遠大於行星質量 $m$ 的 $GM$ 近似下（一般二體相對運動須用標準重力參數 $\mu = G(M+m)$），比機械能 $\mathcal{E} = \frac{1}{2}v^2 - GM/r = -GM/(2a)$ 守恆，直接給出描述橢圓軌道任意日距 $r$ 處速率的活力公式（vis-viva equation）。代入近日點距離 $r_p = a(1-e)$ 與遠日點距離 $r_a = a(1+e)$，並以同半長軸圓軌道速率 $v_{\mathrm{circ}} = \sqrt{GM/a}$ 表示：
+
+$$
+v^2 = GM\left(\frac{2}{r} - \frac{1}{a}\right), \qquad v_p = v_{\mathrm{circ}}\sqrt{\frac{1+e}{1-e}}, \qquad v_a = v_{\mathrm{circ}}\sqrt{\frac{1-e}{1+e}}, \qquad \frac{v_p}{v_a} = \frac{1+e}{1-e}
+$$
+
+這同時與克卜勒第二定律（單位時間掃過相同面積，即比角動量 $r_p v_p = r_a v_a$ 守恆）完全一致：距離縮短為 $(1-e)/(1+e)$ 倍，速率便精確放大為 $(1+e)/(1-e)$ 倍。
+
+## 2. 固定半長軸 a = 1.00 AU 的四組離心率對照
+
+固定中心太陽質量與半長軸 $a = 1.00\ \mathrm{AU}$（對應圓軌道基準速率 $v_{\mathrm{circ}} = 29.78\ \mathrm{km/s}$），比較四組離心率 $e$ 的教學算例：
+
+- **正圓極限（$e = 0.000$，無獨特近日／遠日點）**：全軌道等速 $29.78\ \mathrm{km/s}$，速率比 $1.000\times$。
+- **地球同離心率算例（$e = 0.017$）**：$v_p = 30.29\ \mathrm{km/s}$，$v_a = 29.28\ \mathrm{km/s}$，速率比 $1.035\times$。
+- **水星同離心率算例（$e = 0.206$，固定 $a = 1.00\ \mathrm{AU}$）**：$v_p = 36.70\ \mathrm{km/s}$，$v_a = 24.16\ \mathrm{km/s}$，速率比 $1.519\times$。
+- **高離心率算例（$e = 0.600$）**：$v_p = 59.56\ \mathrm{km/s}$，$v_a = 14.89\ \mathrm{km/s}$，速率比達 $4.000\times$。
+
+## 3. 互動實驗：調整軌道離心率觀察近日與遠日速率
+
+在下方模擬器中，你可以切換四組離心率預設或滑動 $e$（$0.000\text{–}0.700$），即時觀察近日點速率 $v_p$ 急遽上升與遠日點速率 $v_a$ 下降的分化曲線。
+
+<InteractiveExperiment id="EllipticalOrbitSimulator" />
+
+## 4. 模型邊界：行星攝動與廣義相對論進動
+
+上述封閉橢圓解嚴格成立於真空中兩個質點（或球對稱且不重疊天體）的牛頓萬有引力問題。真實太陽系中，其他行星（特別是木星）的重力攝動會使軌道離心率與半長軸緩慢演變；對靠近太陽的水星而言，廣義相對論時空彎曲亦會帶來每世紀約 $43''$ 的近日點額外進動。

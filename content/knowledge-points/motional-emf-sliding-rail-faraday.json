@@ -1,0 +1,33 @@
+{
+  "articleId": "art-motional-emf-rail",
+  "slug": "motional-emf-sliding-rail-faraday",
+  "title": "金屬棒在磁場滑軌上等速滑動，為何速率加倍阻力加倍、消耗功率卻變四倍？動生電動勢",
+  "knowledgePoints": [
+    {
+      "id": "kp-motional-1",
+      "label": "動生電動勢與機械／焦耳熱功率守恆",
+      "suggestedQuestion": "為什麼把磁場滑軌上的金屬棒拉快兩倍，消耗的電功率會變成四倍？",
+      "keywords": [
+        "動生電動勢",
+        "法拉第感應",
+        "安培阻力",
+        "能量守恆"
+      ],
+      "plainExplanation": "磁洛倫茲力對單一自由電荷不做功；在固定 B、L、R 且忽略自感與機械摩擦的理想準靜態等速滑動下，外力輸入機械功率 Fv 與電阻焦耳熱功率 I²R 恆等，皆與速率平方 v² 成正比。",
+      "anchorSentenceId": "sent-f18dd20d"
+    },
+    {
+      "id": "kp-motional-2",
+      "label": "迴路自感與滑動接觸摩擦邊界",
+      "suggestedQuestion": "真實滑軌發電實驗在劇烈加速時，還會完全符合靜態 |ℰ| = BLv 結果嗎？",
+      "keywords": [
+        "迴路自感",
+        "接觸電阻",
+        "滑動摩擦",
+        "模型邊界"
+      ],
+      "plainExplanation": "劇烈加速或迴路面積急遽變化時，迴路自身自感電動勢會延遲電流建立；此外，實際軌道接觸電阻與機械滑動摩擦亦會額外消耗能量。",
+      "anchorSentenceId": "sent-9d011075"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "articleId": "art-lc-free-oscillator",
+  "slug": "lc-oscillator-electromagnetic-energy-exchange",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-31T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "標準大學電磁學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell & David J. Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139012973，確認無阻尼理想 LC 迴路諧振頻率 f₀ = 1/(2π√(LC))。"
+        },
+        "verifiedClaims": [
+          "理想無阻尼 LC 迴路中電荷與電流以 f₀ = 1/(2π√(LC)) 振盪，電場能 ½CV² 與磁場能 ½LI² 各以 2f₀ 重複、每隔 T/4 互換，總電磁能守恆"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "LC 迴路微分方程與無阻尼彈簧振子數學同構"
+          ],
+          "empiricalFindings": [
+            "固定電感 L 時，電容 C 增為四倍使諧振頻率減半"
+          ],
+          "hypothesesAndModels": [
+            "無電阻、無介電損耗與無輻射損耗的理想 LC 模型"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "標準大學電動力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108333511，確認電磁儲能互換與阻尼耗散邊界。"
+        },
+        "verifiedClaims": [
+          "常係數欠阻尼 RLC 迴路振幅呈指數衰減（阻尼過大則不振盪），維持等幅振盪須靠適當能量補充機制（如主動回饋電路）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "電荷／電壓與電流相差四分之一週期（90°）；電場能 U_E ∝ cos² 與磁場能 U_B ∝ sin² 各自以 2f₀ 重複、彼此反相，每 T/4 完成互換"
+          ],
+          "empiricalFindings": [
+            "收音機本振與時脈電路須靠適當能量補充機制（如主動放大回饋）維持等幅振盪"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 L=1.00 mH 呈現 C = 10–1,000 nF 之 f₀ 與特徵阻抗 √(L/C)"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "f_0 = \\frac{1}{2\\pi\\sqrt{LC}}, \\quad T = 2\\pi\\sqrt{LC}",
+        "unitConsistency": "1/√(H·F) = 1/s = Hz，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "f₀ = 1/(2π√(LC)), T = 1/f₀, Z = √(L/C)",
+      "numericalMethod": "解析精算：L=1.00 mH 下，C=10 nF → 50.329 kHz (19.87 μs)；100 nF → 15.915 kHz (62.83 μs)；400 nF → 7.958 kHz (125.66 μs)；1,000 nF → 5.033 kHz (198.69 μs)",
+      "modelAssumptionsAndLimits": "無電阻、無介電與輻射損耗之理想 LC 迴路模型"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "充飽電容接電感反向充電 -> 簡諧方程與 f₀=1/(2π√(LC)) -> 四組電容對照 -> 互動頻率模擬器 -> 阻尼與主動回饋邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "LC 諧振頻率（Resonant Frequency, f₀）",
+        "intuitiveExplanation": "理想無阻尼 LC 迴路中電荷與電流每秒完成的完整振盪次數（電場能與磁場能各以 2f₀ 重複、每 T/4 互換一次）"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "電感與電容並聯為何會讓電荷來回振盪？",
+    "interactiveRole": "LcOscillatorSimulator 繪製 f₀ 隨電容 C 按 1/√C 下降的曲線並同步顯示週期 T 與特徵阻抗"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分理想無阻尼自由振盪與真實電路須靠主動回饋補償電阻與輻射耗散"
+  ],
+  "unconfirmedLimits": [
+    "未納入線圈銅損電阻、電容介電損耗與高頻電磁輻射阻尼"
+  ]
+}

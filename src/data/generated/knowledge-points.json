@@ -3323,6 +3323,39 @@
     ]
   },
   {
+    "articleId": "art-elliptical-vis-viva",
+    "slug": "elliptical-orbit-vis-viva-perihelion-speed",
+    "title": "行星在近日點為何跑得比遠日點更快？活力公式與橢圓軌道離心率",
+    "knowledgePoints": [
+      {
+        "id": "kp-visviva-1",
+        "label": "克卜勒面積速率守恆與近日／遠日速率比",
+        "suggestedQuestion": "橢圓軌道離心率 e 如何直接決定近日點與遠日點的速率比？",
+        "keywords": [
+          "活力公式",
+          "克卜勒第二定律",
+          "離心率",
+          "角動量守恆"
+        ],
+        "plainExplanation": "由比角動量守恆 r_p v_p = r_a v_a 與近日／遠日距離 a(1∓e)，可得二體克卜勒橢圓軌道速率比精確為 v_p/v_a = (1+e)/(1−e)。",
+        "anchorSentenceId": "sent-e0c38ed3"
+      },
+      {
+        "id": "kp-visviva-2",
+        "label": "多體攝動與廣義相對論近日點進動",
+        "suggestedQuestion": "真實太陽系行星軌道是永遠封閉不變的牛頓橢圓嗎？",
+        "keywords": [
+          "行星攝動",
+          "廣義相對論",
+          "水星進動",
+          "模型邊界"
+        ],
+        "plainExplanation": "真實太陽系受其他行星（特別是木星）重力攝動使軌道參數緩慢演變；靠近太陽的水星更受廣義相對論時空彎曲影響，產生每世紀約 43″ 的額外近日點進動。",
+        "anchorSentenceId": "sent-a0f9101d"
+      }
+    ]
+  },
+  {
     "articleId": "art-entorhinal-grid-cells",
     "slug": "entorhinal-grid-cells-spatial-map",
     "title": "大腦內建的六角測量網：內嗅皮層網格細胞與空間座標系",
@@ -5551,6 +5584,39 @@
     ]
   },
   {
+    "articleId": "art-lc-free-oscillator",
+    "slug": "lc-oscillator-electromagnetic-energy-exchange",
+    "title": "電感與電容並聯為何會讓電荷來回振盪？LC 諧振頻率與電場磁場能量交換",
+    "knowledgePoints": [
+      {
+        "id": "kp-lc-1",
+        "label": "電場能與磁場能的週期性互換",
+        "suggestedQuestion": "在理想 LC 振盪器裡，能量是如何於電容器與電感器之間轉換的？",
+        "keywords": [
+          "LC振盪器",
+          "電場能",
+          "磁場能",
+          "諧振頻率"
+        ],
+        "plainExplanation": "在初始充電且 I(0) = 0 的理想無阻尼 LC 迴路中，電荷／電壓與電流相差四分之一振盪週期（90°），電場能 U_E ∝ cos² 與磁場能 U_B ∝ sin² 各自以 2f₀ 重複、彼此反相，每隔 T/4 完成一次互換。",
+        "anchorSentenceId": "sent-e4453908"
+      },
+      {
+        "id": "kp-lc-2",
+        "label": "阻尼耗散與主動回饋補能邊界",
+        "suggestedQuestion": "真實 LC 迴路能像理想模型一樣永遠等幅振盪下去嗎？",
+        "keywords": [
+          "阻尼衰減",
+          "主動回饋",
+          "收音機本振",
+          "模型邊界"
+        ],
+        "plainExplanation": "常係數欠阻尼 RLC 迴路呈指數包絡衰減、阻尼過大則不振盪；維持等幅振盪須靠適當能量補充機制（如主動放大回饋電路）逐週期補足損耗。",
+        "anchorSentenceId": "sent-8cc0794e"
+      }
+    ]
+  },
+  {
     "articleId": "art-levinthal-paradox-funnel",
     "slug": "levinthal-paradox-protein-folding-funnel",
     "title": "走出高維迷宮：萊文索爾佯謬與蛋白質折疊的自由能漏斗",
@@ -6406,6 +6472,39 @@
         ],
         "plainExplanation": "偏心率雖幾乎不改變年均總日射，卻能調控歲差振幅，並透過冰蓋動力學、反照率與深海碳循環的非線性正反饋放大成 10 萬年鋸齒狀大循環。此外，自然軌道變化以數萬年為單位運作，而現代人為溫室氣體在兩百年內將 CO₂ 推升逾 420 ppm，其強迫速率遠超自然軌道降溫。",
         "anchorSentenceId": "sent-ec990613"
+      }
+    ]
+  },
+  {
+    "articleId": "art-motional-emf-rail",
+    "slug": "motional-emf-sliding-rail-faraday",
+    "title": "金屬棒在磁場滑軌上等速滑動，為何速率加倍阻力加倍、消耗功率卻變四倍？動生電動勢",
+    "knowledgePoints": [
+      {
+        "id": "kp-motional-1",
+        "label": "動生電動勢與機械／焦耳熱功率守恆",
+        "suggestedQuestion": "為什麼把磁場滑軌上的金屬棒拉快兩倍，消耗的電功率會變成四倍？",
+        "keywords": [
+          "動生電動勢",
+          "法拉第感應",
+          "安培阻力",
+          "能量守恆"
+        ],
+        "plainExplanation": "磁洛倫茲力對單一自由電荷不做功；在固定 B、L、R 且忽略自感與機械摩擦的理想準靜態等速滑動下，外力輸入機械功率 Fv 與電阻焦耳熱功率 I²R 恆等，皆與速率平方 v² 成正比。",
+        "anchorSentenceId": "sent-f18dd20d"
+      },
+      {
+        "id": "kp-motional-2",
+        "label": "迴路自感與滑動接觸摩擦邊界",
+        "suggestedQuestion": "真實滑軌發電實驗在劇烈加速時，還會完全符合靜態 |ℰ| = BLv 結果嗎？",
+        "keywords": [
+          "迴路自感",
+          "接觸電阻",
+          "滑動摩擦",
+          "模型邊界"
+        ],
+        "plainExplanation": "劇烈加速或迴路面積急遽變化時，迴路自身自感電動勢會延遲電流建立；此外，實際軌道接觸電阻與機械滑動摩擦亦會額外消耗能量。",
+        "anchorSentenceId": "sent-9d011075"
       }
     ]
   },

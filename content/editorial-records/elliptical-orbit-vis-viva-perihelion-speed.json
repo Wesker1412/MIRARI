@@ -1,0 +1,96 @@
+{
+  "articleId": "art-elliptical-vis-viva",
+  "slug": "elliptical-orbit-vis-viva-perihelion-speed",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2026-12-31T09:05:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-carroll-2017",
+        "citation": "Carroll, B. W., & Ostlie, D. A. (2017). An Introduction to Modern Astrophysics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108380980",
+        "peerReviewStatus": "標準現代天文物理學教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Bradley W. Carroll & Dale A. Ostlie",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108380980，確認活力公式 v² = GM(2/r − 1/a) 與近日／遠日點速率比。"
+        },
+        "verifiedClaims": [
+          "在二體克卜勒橢圓軌道中，v_p/v_a = (1+e)/(1−e)，與角動量守恆 r_p v_p = r_a v_a 一致"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "活力公式與克卜勒第二定律面積速率守恆"
+          ],
+          "empiricalFindings": [
+            "水星近日點受行星攝動外，廣義相對論額外貢獻每世紀約 43″ 進動"
+          ],
+          "hypothesesAndModels": [
+            "固定 a = 1.00 AU（v_circ = 29.78 km/s）之二體牛頓教學對照"
+          ]
+        }
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "peerReviewStatus": "標準大學古典力學經典教科書（Cambridge University Press）",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9780511808951，確認中心力場能量與角動量守恆推導。"
+        },
+        "verifiedClaims": [
+          "比機械能守恆與比角動量守恆共同決定橢圓軌道近日與遠日點速率"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "近日點 r_p = a(1−e) 與遠日點 r_a = a(1+e)"
+          ],
+          "empiricalFindings": [
+            "離心率越大，近日點與遠日點速率分化越劇烈"
+          ],
+          "hypothesesAndModels": [
+            "模擬器以 a=1.00 AU 呈現 e = 0.000–0.700 曲線"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "v_p = v_{\\mathrm{circ}}\\sqrt{\\frac{1+e}{1-e}}, \\quad \\frac{v_p}{v_a} = \\frac{1+e}{1-e}",
+        "unitConsistency": "km/s · 無因次 = km/s，因次完全一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "v_p = 29.78√((1+e)/(1-e)), v_a = 29.78√((1-e)/(1+e))",
+      "numericalMethod": "解析精算：e=0 → 29.78/29.78 (1.000×)；0.017 → 30.29/29.28 (1.035×)；0.206 → 36.70/24.16 (1.519×)；0.600 → 59.56/14.89 (4.000×)",
+      "modelAssumptionsAndLimits": "二體牛頓萬有引力理想克卜勒模型，固定 a=1.00 AU 作離心率對照"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "近日衝刺與遠日放慢 -> 活力公式與面積速率守恆 -> 四組離心率對照 -> 互動雙曲線模擬器 -> 行星攝動與相對論進動邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "離心率（Eccentricity, e）",
+        "intuitiveExplanation": "衡量橢圓軌道扁平程度的無因次參數，e = 0 為正圓，越接近 1 軌道越扁長"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "行星在近日點為何跑得比遠日點更快，離心率如何決定兩者速率比？",
+    "interactiveRole": "EllipticalOrbitSimulator 同步繪製近日點 v_p 與遠日點 v_a 隨離心率 e 的分化曲線"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確標示 e=0.206 為固定 a=1.00 AU 的水星同離心率教學算例，避免與水星實際半長軸速率混淆"
+  ],
+  "unconfirmedLimits": [
+    "未納入多體行星重力攝動與廣義相對論時空彎曲進動"
+  ]
+}

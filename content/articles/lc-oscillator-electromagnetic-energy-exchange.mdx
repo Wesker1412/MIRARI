@@ -1,0 +1,69 @@
+---
+id: "art-lc-free-oscillator"
+slug: "lc-oscillator-electromagnetic-energy-exchange"
+version: 1
+publishedDate: "2026-12-31"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "electromagnetic_harmonic_exchange"
+format: "depth"
+formatBadgeText: "電磁學與電路"
+title: "電感與電容並聯為何會讓電荷來回振盪？LC 諧振頻率與電場磁場能量交換"
+subtitle: "從無阻尼理想 LC 迴路推導 f₀ = 1/(2π√(LC))，看懂電容器電場能與電感器磁場能的週期互換"
+summary: "在無電阻、無輻射損耗的理想 LC 迴路中，充好電的電容器透過電感器放電時，電場儲能 ½CV² 與磁場儲能 ½LI² 週期性來回轉換，形成角頻率 ω₀ = 1/√(LC)、頻率 f₀ = 1/(2π√(LC)) 的簡諧電磁振盪。固定 L = 1.00 mH 時，C = 10 nF 對應 f₀ = 50.329 kHz（週期 19.87 μs）；C = 100 nF 對應 15.915 kHz（62.83 μs）；C = 400 nF 減半至 7.958 kHz（125.66 μs）；C = 1,000 nF 對應 5.033 kHz（198.69 μs）。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "LC振盪器"
+  - "諧振頻率"
+  - "電場能"
+  - "磁場能"
+  - "電磁學"
+difficultyLevel: "intro"
+interactiveComponent: "LcOscillatorSimulator"
+interactiveType: "lc_oscillator_exchange"
+estimatedReadTimeMinutes: 9
+leadParagraph: "把一顆充飽電的電容器直接接到一顆電感線圈上，電容器放完電的那一瞬間，電流非但沒有停下來，反而衝到最高峰並幫電容器反向充電。這對元件在電路中扮演的角色，正好對應力學裡的彈簧與質量塊。"
+quoteLead: "電容儲存電場能、電感儲存磁場能——在理想無阻尼 LC 迴路中，電荷與電流以 f₀ = 1/(2π√(LC)) 振盪，電場能與磁場能各以 2f₀ 重複、每隔 T/4 接力互換。"
+authors:
+  - name: "MIRARI 電磁學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 電場能與磁場能的簡諧互換
+
+在忽略所有電阻與電磁輻射損耗的理想封閉 LC 迴路中，設初始電容已充電至 $q(0) = q_0$ 且初始電流 $I(0) = 0$，電流 $I(t) = dq/dt$。由克希荷夫迴路定律 $L\frac{d^2 q}{dt^2} + \frac{q}{C} = 0$，這在數學上與無阻尼彈簧振子完全同構，其自然諧振頻率 $f_0$ 與週期 $T$ 為：
+
+$$
+f_0 = \frac{1}{2\pi\sqrt{LC}}, \qquad T = 2\pi\sqrt{LC}, \qquad U_{\mathrm{total}} = \frac{q^2}{2C} + \frac{1}{2}L I^2 = \mathrm{const.}
+$$
+
+電荷 $q(t) \propto \cos(\omega_0 t)$（或電壓 $V$）與電流 $I(t) \propto -\sin(\omega_0 t)$ 相差四分之一振盪週期（$90^\circ$），而電場能 $U_E \propto \cos^2(\omega_0 t)$ 與磁場能 $U_B \propto \sin^2(\omega_0 t)$ 各自以 $2f_0$ 重複、彼此反相（相差能量週期的一半），每隔 $T/4$ 完成一次能量互換。因為 $f_0 \propto 1/\sqrt{C}$，若固定電感 $L$ 並將電容 $C$ 增為四倍，諧振頻率便減半、週期增倍。
+
+## 2. 固定電感 L = 1.00 mH 的四組電容對照
+
+固定理想電感 $L = 1.00\ \mathrm{mH}$（$1.00 \times 10^{-3}\ \mathrm{H}$），改變並聯電容 $C$：
+
+- **$C = 10\ \mathrm{nF}$**：$f_0 = 50.329\ \mathrm{kHz}$，振盪週期 $T = 19.87\ \mathrm{\mu s}$。
+- **$C = 100\ \mathrm{nF}$**：$f_0 = 15.915\ \mathrm{kHz}$，振盪週期 $T = 62.83\ \mathrm{\mu s}$。
+- **$C = 400\ \mathrm{nF}$（電容為 100 nF 的四倍）**：$f_0 = 7.958\ \mathrm{kHz}$（恰減半），週期 $T = 125.66\ \mathrm{\mu s}$（增倍）。
+- **$C = 1{,}000\ \mathrm{nF}$（$1.0\ \mathrm{\mu F}$）**：$f_0 = 5.033\ \mathrm{kHz}$，振盪週期 $T = 198.69\ \mathrm{\mu s}$。
+
+## 3. 互動實驗：調整電容觀察諧振頻率與週期
+
+在下方模擬器中，你可以切換四組電容預設或滑動 $C$（$10\text{–}1{,}000\ \mathrm{nF}$），即時觀察諧振頻率 $f_0$ 隨 $1/\sqrt{C}$ 下降與振盪週期 $T$ 的變化。
+
+<InteractiveExperiment id="LcOscillatorSimulator" />
+
+## 4. 模型邊界：線圈電阻阻尼與主動回饋補能
+
+真實 LC 迴路不可避免地存在線圈銅線電阻、介電損耗與高頻電磁輻射：在常係數欠阻尼 RLC 條件下，自由振盪振幅會呈指數包絡衰減；若阻尼過大（臨界阻尼或過阻尼）則不再振盪。若要在收音機本振或時脈電路中維持等幅連續振盪，須透過適當的能量補充機制（如主動放大回饋電路）逐週期補足消耗的能量。

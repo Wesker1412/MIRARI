@@ -1,0 +1,69 @@
+---
+id: "art-motional-emf-rail"
+slug: "motional-emf-sliding-rail-faraday"
+version: 1
+publishedDate: "2026-12-31"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "energy_conservation_electromagnetism"
+format: "depth"
+formatBadgeText: "電磁學"
+title: "金屬棒在磁場滑軌上等速滑動，為何速率加倍阻力加倍、消耗功率卻變四倍？動生電動勢"
+subtitle: "從法拉第電磁感應推導 |ℰ| = BLv 與磁阻尼力 F = B²L²v/R，驗證機械輸入功率恆等於焦耳熱功率"
+summary: "在固定垂直均勻靜磁場 B、寬度 L 與總電阻 R，且忽略自感與機械摩擦的理想閉合滑軌準靜態等速模型中，導體棒以等速 v 滑動會產生動生電動勢 |ℰ| = BLv 與感應電流 I = BLv/R，受反向安培阻力 F = B²L²v/R，外力維持等速所需機械功率 Fv = B²L²v²/R 等於電阻焦耳熱功率 I²R。以 B = 0.50 T、L = 0.40 m、R = 2.0 Ω 為例，v = 1.0 m/s 時 |ℰ| = 0.20 V、P = 0.020 W；v = 2.0 m/s 時 P 增為四倍達 0.080 W。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "動生電動勢"
+  - "法拉第感應"
+  - "楞次定律"
+  - "能量守恆"
+  - "電磁學"
+difficultyLevel: "intro"
+interactiveComponent: "MotionalEmfSimulator"
+interactiveType: "motional_emf_rail"
+estimatedReadTimeMinutes: 9
+leadParagraph: "在固定垂直均勻靜磁場 B、滑軌寬度 L 與迴路電阻 R，且忽略自感與機械摩擦的理想閉合滑軌模型下，以等速拉動金屬棒會感受到與速率成正比的安培阻力——速率加倍時阻力加倍，外力維持等速所需功率則變為四倍，在準靜態穩態下轉化為電阻焦耳熱。"
+quoteLead: "磁洛倫茲力對單一自由電荷不做功，它只是能量轉換的樞紐——在理想準靜態等速模型中，外力克服安培阻力所作的機械功率精確等於電阻消耗功率 I²R。"
+authors:
+  - name: "MIRARI 電磁學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 動生電動勢與機械／電功率守恆
+
+考慮無自感、無機械摩擦的理想 U 形導體滑軌，寬度為 $L$，迴路總電阻集中為定值 $R$，整體置於垂直於滑軌平面的均勻靜磁場 $B$ 中。當導體棒以恆定速率 $v$ 垂直於磁場方向滑動時，迴路包圍的磁通量以 $d\Phi_B/dt = BLv$ 速率變化。由法拉第電磁感應定律與歐姆定律，感應電動勢大小 $|\mathcal{E}|$、電流大小 $I$、安培阻力大小 $F$（方向依楞次定律反抗滑動）與功率 $P$ 分別為：
+
+$$
+|\mathcal{E}| = B L v, \qquad I = \frac{B L v}{R}, \qquad F = B I L = \frac{B^2 L^2 v}{R}, \qquad P = F v = I^2 R = \frac{B^2 L^2 v^2}{R}
+$$
+
+磁洛倫茲力對單一自由電荷不做功；在忽略自感與機械摩擦的準靜態等速條件下，外力維持等速所輸入的機械功率 $Fv$ 與電阻消耗的焦耳熱功率 $I^2 R$ 在數學上恆等，且與速率平方 $v^2$ 成正比。這正是線性電磁發電機與渦電流制動的基本能量轉換原理。
+
+## 2. B = 0.50 T、L = 0.40 m、R = 2.0 Ω 的四組速率對照
+
+固定 $B = 0.50\ \mathrm{T}$、$L = 0.40\ \mathrm{m}$、$R = 2.0\ \mathrm{\Omega}$：
+
+- **$v = 1.0\ \mathrm{m/s}$**：$|\mathcal{E}| = 0.20\ \mathrm{V}$，$I = 0.10\ \mathrm{A}$，$F = 0.020\ \mathrm{N}$，$P = 0.020\ \mathrm{W}$。
+- **$v = 2.0\ \mathrm{m/s}$（速率加倍）**：$|\mathcal{E}| = 0.40\ \mathrm{V}$，$I = 0.20\ \mathrm{A}$，$F = 0.040\ \mathrm{N}$，$P = 0.080\ \mathrm{W}$（四倍）。
+- **$v = 5.0\ \mathrm{m/s}$**：$|\mathcal{E}| = 1.00\ \mathrm{V}$，$I = 0.50\ \mathrm{A}$，$F = 0.100\ \mathrm{N}$，$P = 0.500\ \mathrm{W}$。
+- **$v = 10.0\ \mathrm{m/s}$**：$|\mathcal{E}| = 2.00\ \mathrm{V}$，$I = 1.00\ \mathrm{A}$，$F = 0.200\ \mathrm{N}$，$P = 2.000\ \mathrm{W}$。
+
+## 3. 互動實驗：調整拉動速率觀察電動勢與功率平方律
+
+在下方模擬器中，你可以切換四組速率預設或滑動 $v$（$0.5\text{–}10.0\ \mathrm{m/s}$），即時觀察電動勢 $|\mathcal{E}|$、安培阻力 $F$ 的線性成長，以及消耗功率 $P \propto v^2$ 的拋物線曲線。
+
+<InteractiveExperiment id="MotionalEmfSimulator" />
+
+## 4. 模型邊界：迴路自感與滑動接觸電阻
+
+上述準靜態解忽略迴路自身的自感 $L_{\mathrm{self}}$、滑軌與導體棒間的接觸摩擦及接觸電阻。若導體棒劇烈加速或迴路面積急遽變化，自感電動勢會延遲電流建立；此外，實際軌道與接觸點亦會額外消耗機械摩擦功。
