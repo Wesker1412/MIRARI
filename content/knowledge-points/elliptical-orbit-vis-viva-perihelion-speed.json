@@ -1,0 +1,33 @@
+{
+  "articleId": "art-elliptical-vis-viva",
+  "slug": "elliptical-orbit-vis-viva-perihelion-speed",
+  "title": "行星在近日點為何跑得比遠日點更快？活力公式與橢圓軌道離心率",
+  "knowledgePoints": [
+    {
+      "id": "kp-visviva-1",
+      "label": "克卜勒面積速率守恆與近日／遠日速率比",
+      "suggestedQuestion": "橢圓軌道離心率 e 如何直接決定近日點與遠日點的速率比？",
+      "keywords": [
+        "活力公式",
+        "克卜勒第二定律",
+        "離心率",
+        "角動量守恆"
+      ],
+      "plainExplanation": "由比角動量守恆 r_p v_p = r_a v_a 與近日／遠日距離 a(1∓e)，可得二體克卜勒橢圓軌道速率比精確為 v_p/v_a = (1+e)/(1−e)。",
+      "anchorSentenceId": "sent-e0c38ed3"
+    },
+    {
+      "id": "kp-visviva-2",
+      "label": "多體攝動與廣義相對論近日點進動",
+      "suggestedQuestion": "真實太陽系行星軌道是永遠封閉不變的牛頓橢圓嗎？",
+      "keywords": [
+        "行星攝動",
+        "廣義相對論",
+        "水星進動",
+        "模型邊界"
+      ],
+      "plainExplanation": "真實太陽系受其他行星（特別是木星）重力攝動使軌道參數緩慢演變；靠近太陽的水星更受廣義相對論時空彎曲影響，產生每世紀約 43″ 的額外近日點進動。",
+      "anchorSentenceId": "sent-a0f9101d"
+    }
+  ]
+}
