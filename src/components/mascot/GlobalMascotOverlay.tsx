@@ -533,7 +533,14 @@ export const GlobalMascotOverlay: React.FC<GlobalMascotOverlayProps> = ({
       }
     } catch {
       if (currentHomeId !== activeHomeRequestIdRef.current) return;
-      const rec = queryMockAIRecommendation(queryStr);
+      const rec = await queryMockAIRecommendation(queryStr).catch(() => ({
+        query: queryStr,
+        curatorReply: '目前暫時無法完成檢索，請稍後再試。',
+        recommendedArticles: [],
+        suggestedTags: [],
+        matchLevel: 'none' as const,
+      }));
+      if (currentHomeId !== activeHomeRequestIdRef.current) return;
       setHomeRecResult(rec);
       setIsSearchingHome(false);
       setMascotState('idle');
@@ -633,10 +640,22 @@ export const GlobalMascotOverlay: React.FC<GlobalMascotOverlayProps> = ({
         return;
       }
 
-      const fallback = searchArticleEvidence(
+      const fallback = await searchArticleEvidence(
         trimmedQuery,
         requestArticleId
-      );
+      ).catch((): EvidenceSearchResult => ({
+        query: trimmedQuery,
+        answer: '目前暫時無法完成檢索，請稍後再試。',
+        confidence: 0,
+        evidence: null,
+        matchedKnowledgePoint: null,
+      }));
+      if (
+        currentRequestId !== activeArticleRequestIdRef.current ||
+        requestArticleId !== activeArticleIdRef.current
+      ) {
+        return;
+      }
       setIsSearchingArticle(false);
       setArticleEvidenceResult(fallback);
 

@@ -1,14 +1,39 @@
-import searchIndexRaw from '../data/generated/search-index.json';
-import articlesManifestRaw from '../data/generated/articles-manifest.json';
+import { ARTICLES } from '../data/articles';
+import { createLocalSearchEntry, type LocalSearchEntry } from '../data/localSearchCorpus.js';
 import { TOPICS } from '../data/topics';
 import { isArticlePublished } from '../utils/date';
 import { getSearchSubject, getSubjectMatch } from '../utils/searchSubject';
-import type { Article, AIRecommendation, SearchIndexEntry } from '../types';
+import type { Article, AIRecommendation } from '../types';
 
-const SEARCH_INDEX: SearchIndexEntry[] = searchIndexRaw as unknown as SearchIndexEntry[];
-const ARTICLES_MAP: Map<string, Article> = new Map(
-  (articlesManifestRaw as unknown as Article[]).map((a) => [a.id, a])
-);
+const ARTICLES_MAP: Map<string, Article> = new Map(ARTICLES.map((a) => [a.id, a]));
+let localSearchIndex: Promise<LocalSearchEntry[]> | undefined;
+
+async function buildLocalSearchIndex(): Promise<LocalSearchEntry[]> {
+  const index: LocalSearchEntry[] = [];
+  let chunkStart = performance.now();
+  for (const article of ARTICLES) {
+    // A future or unpublished article has no public body at build time.
+    if (article.status !== 'published' || !article.sections.length) continue;
+    index.push(createLocalSearchEntry(article));
+    // Yield regularly so the waiting indicator, scrolling and input remain
+    // responsive on slow devices. The promise is shared by concurrent queries.
+    if (performance.now() - chunkStart >= 8) {
+      await new Promise<void>((resolve) => setTimeout(resolve, 0));
+      chunkStart = performance.now();
+    }
+  }
+  return index;
+}
+
+function getLocalSearchIndex(): Promise<LocalSearchEntry[]> {
+  if (!localSearchIndex) {
+    localSearchIndex = buildLocalSearchIndex().catch((error) => {
+      localSearchIndex = undefined;
+      throw error;
+    });
+  }
+  return localSearchIndex;
+}
 
 // Stopwords for search queries
 const STOPWORDS = new Set([
@@ -87,7 +112,7 @@ export function isAdversarialOrOffTopic(query: string): boolean {
  * 結合 TF-IDF / BM25 權重、主題關聯、發布狀態及編輯精選加權，
  * 支援任意繁體中文查詢與未來自動擴充之文章庫。
  */
-export function queryDataDrivenRecommendation(query: string): AIRecommendation {
+export async function queryDataDrivenRecommendation(query: string): Promise<AIRecommendation> {
   if (isAdversarialOrOffTopic(query)) {
     return {
       query,
@@ -116,12 +141,12 @@ export function queryDataDrivenRecommendation(query: string): AIRecommendation {
   }
 
   // Score each article in search index
-  const scoredEntries: Array<{ entry: SearchIndexEntry; score: number }> = [];
+  const scoredEntries: Array<{ entry: LocalSearchEntry; score: number }> = [];
 
-  for (const entry of SEARCH_INDEX) {
+  for (const entry of await getLocalSearchIndex()) {
     const article = ARTICLES_MAP.get(entry.articleId);
     if (!article || !isArticlePublished(article)) continue;
-    const entryTokenSet = new Set(entry.tokens);
+    const entryTokenSet = entry.tokens;
     let score = 0;
     let matchedTokensCount = 0;
 
