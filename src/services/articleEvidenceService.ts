@@ -1,4 +1,4 @@
-import evidenceIndexRaw from '../data/generated/evidence-index.json';
+import { findArticleSentence } from '../data/localSearchCorpus.js';
 import type { SentenceEvidence, EvidenceSearchResult, ArticleKnowledgePoint } from '../types';
 import { getArticleKnowledgeConfig } from '../data/articleKnowledgeBase';
 import { getArticleById, getArticleBySlug } from '../data/articles';
@@ -6,11 +6,6 @@ import { isArticlePublished } from '../utils/date';
 import { queryDataDrivenRecommendation } from './unifiedSearchService';
 
 export type { EvidenceSearchResult };
-
-const EVIDENCE_INDEX: Record<string, SentenceEvidence[]> = evidenceIndexRaw as Record<
-  string,
-  SentenceEvidence[]
->;
 
 // Stopwords for questions
 const QUESTION_STOPWORDS = new Set([
@@ -68,10 +63,10 @@ function tokenizeQuery(text: string): string[] {
  * 3. 移除原文直接摘錄與虛構信心百分比。
  * 4. 無可靠知識點對應時，誠實告知讀者，杜絕假問答拼湊。
  */
-export function searchArticleEvidence(
+export async function searchArticleEvidence(
   query: string,
   articleIdOrSlug?: string
-): EvidenceSearchResult {
+): Promise<EvidenceSearchResult> {
   if (!articleIdOrSlug) {
     return {
       query,
@@ -169,7 +164,7 @@ export function searchArticleEvidence(
   if (!bestKP || highestScore < 20) {
     // 【單篇伴讀 → 全站文章推薦自動銜接（本機降級）】
     // 當前文章無足夠依據時，嘗試比對站內其他專題
-    const localRec = queryDataDrivenRecommendation(trimmedQuery);
+    const localRec = await queryDataDrivenRecommendation(trimmedQuery);
     const otherArticles = (localRec.recommendedArticles || []).filter(
       (a) => a.id !== config.articleId && a.slug !== articleIdOrSlug
     );
@@ -200,11 +195,10 @@ export function searchArticleEvidence(
   }
 
   // 取得目標原文錨點句子（若未設定或找不到對應句子，嚴格維持 null，禁止降級至文章第一句）
-  const articleSentences = EVIDENCE_INDEX[config.articleId] || [];
   let targetSentence: SentenceEvidence | null = null;
 
   if (bestKP.anchorSentenceId) {
-    targetSentence = articleSentences.find((s) => s.sentenceId === bestKP.anchorSentenceId) || null;
+    targetSentence = findArticleSentence(targetArticle, bestKP.anchorSentenceId);
   }
 
   return {

@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ARTICLES } from '../../data/articles';
 import { TOPICS, getTopicArticleCount } from '../../data/topics';
@@ -25,6 +25,8 @@ export const ExplorePage: React.FC = () => {
   const [query, setQuery] = useState<string>('');
   const [activeSearchResult, setActiveSearchResult] = useState<AIRecommendation | null>(null);
   const [isSearching, setIsSearching] = useState<boolean>(false);
+  const activeSearchRequest = useRef(0);
+  useEffect(() => () => { activeSearchRequest.current++; }, []);
 
   // Topic filter state
   const [selectedTopicId, setSelectedTopicId] = useState<string | null>(null);
@@ -48,20 +50,29 @@ export const ExplorePage: React.FC = () => {
 
   // Execute search (Phase 4 AI RAG Search with server-side Gate)
   const handleExecuteSearch = async (searchQuery: string) => {
+    const requestId = ++activeSearchRequest.current;
     const trimmed = searchQuery.trim();
     if (!trimmed) {
       setActiveSearchResult(null);
+      setIsSearching(false);
       return;
     }
     setIsSearching(true);
     setQuery(trimmed);
     try {
       const result = await queryAISearch(trimmed);
-      setActiveSearchResult(result);
+      if (requestId === activeSearchRequest.current) setActiveSearchResult(result);
     } catch {
-      setActiveSearchResult(queryDataDrivenRecommendation(trimmed));
+      const fallback = await queryDataDrivenRecommendation(trimmed).catch(() => ({
+        query: trimmed,
+        curatorReply: '目前暫時無法完成檢索，請稍後再試。',
+        recommendedArticles: [],
+        suggestedTags: [],
+        matchLevel: 'none' as const,
+      }));
+      if (requestId === activeSearchRequest.current) setActiveSearchResult(fallback);
     } finally {
-      setIsSearching(false);
+      if (requestId === activeSearchRequest.current) setIsSearching(false);
     }
   };
 
@@ -117,7 +128,9 @@ export const ExplorePage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => {
+                    activeSearchRequest.current++;
                     setQuery('');
+                    setIsSearching(false);
                     setActiveSearchResult(null);
                   }}
                   className="px-2 text-xs text-mirari-dim hover:text-mirari-ink mr-1 font-sans"
@@ -177,7 +190,11 @@ export const ExplorePage: React.FC = () => {
               </div>
 
               <button
-                onClick={() => setActiveSearchResult(null)}
+                onClick={() => {
+                  activeSearchRequest.current++;
+                  setIsSearching(false);
+                  setActiveSearchResult(null);
+                }}
                 className="text-xs text-mirari-dim hover:text-mirari-ink font-sans underline"
               >
                 收起結果
