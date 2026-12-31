@@ -1,5 +1,5 @@
 import { ARTICLES } from '../data/articles';
-import { createLocalSearchEntry, type LocalSearchEntry } from '../data/localSearchCorpus.js';
+import { createLocalSearchEntry, hasPublishedBody, type LocalSearchEntry } from '../data/localSearchCorpus.js';
 import { TOPICS } from '../data/topics';
 import { isArticlePublished } from '../utils/date';
 import { getSearchSubject, getSubjectMatch } from '../utils/searchSubject';
@@ -13,12 +13,21 @@ async function buildLocalSearchIndex(): Promise<LocalSearchEntry[]> {
   let chunkStart = performance.now();
   for (const article of ARTICLES) {
     // A future or unpublished article has no public body at build time.
-    if (article.status !== 'published' || !article.sections.length) continue;
+    if (!hasPublishedBody(article)) continue;
     index.push(createLocalSearchEntry(article));
     // Yield regularly so the waiting indicator, scrolling and input remain
     // responsive on slow devices. The promise is shared by concurrent queries.
-    if (performance.now() - chunkStart >= 8) {
-      await new Promise<void>((resolve) => setTimeout(resolve, 0));
+    if (performance.now() - chunkStart >= 16) {
+      await new Promise<void>((resolve) => {
+        // A posted task yields without the nested-timer minimum delay.
+        const channel = new MessageChannel();
+        channel.port1.onmessage = () => {
+          channel.port1.close();
+          channel.port2.close();
+          resolve();
+        };
+        channel.port2.postMessage(null);
+      });
       chunkStart = performance.now();
     }
   }
@@ -146,12 +155,11 @@ export async function queryDataDrivenRecommendation(query: string): Promise<AIRe
   for (const entry of await getLocalSearchIndex()) {
     const article = ARTICLES_MAP.get(entry.articleId);
     if (!article || !isArticlePublished(article)) continue;
-    const entryTokenSet = entry.tokens;
     let score = 0;
     let matchedTokensCount = 0;
 
     for (const q of queryTokens) {
-      if (entryTokenSet.has(q)) {
+      if (entry.hasToken(q)) {
         matchedTokensCount++;
         const weight = q.length >= 3 ? 4.0 : q.length >= 2 ? 2.5 : 0.8;
         score += weight;

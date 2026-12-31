@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useRef } from 'react';
+import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ARTICLES } from '../../data/articles';
 import { TOPICS, getTopicArticleCount } from '../../data/topics';
@@ -26,6 +26,7 @@ export const ExplorePage: React.FC = () => {
   const [activeSearchResult, setActiveSearchResult] = useState<AIRecommendation | null>(null);
   const [isSearching, setIsSearching] = useState<boolean>(false);
   const activeSearchRequest = useRef(0);
+  useEffect(() => () => { activeSearchRequest.current++; }, []);
 
   // Topic filter state
   const [selectedTopicId, setSelectedTopicId] = useState<string | null>(null);

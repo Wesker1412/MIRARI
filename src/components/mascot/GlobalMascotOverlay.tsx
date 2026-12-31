@@ -370,6 +370,8 @@ export const GlobalMascotOverlay: React.FC<GlobalMascotOverlayProps> = ({
 
   // ─── Daily Home Greeting & Explore Panel ─────────────────────────
   useEffect(() => {
+    activeHomeRequestIdRef.current++;
+    setIsSearchingHome(false);
     if (currentView !== 'home') setShowHomeGreeting(false);
     if (currentView === 'home') {
       setIsPanelOpen(false);
@@ -407,6 +409,7 @@ export const GlobalMascotOverlay: React.FC<GlobalMascotOverlayProps> = ({
     setArticleDialogue([]);
     setIsSearchingArticle(false);
     setIsMobileExpandedAnswer(false);
+    if (currentArticle) setMascotState('idle');
     onClearHighlight();
   }, [currentArticle?.id, onClearHighlight]);
 
@@ -527,7 +530,9 @@ export const GlobalMascotOverlay: React.FC<GlobalMascotOverlayProps> = ({
       setIsSearchingHome(false);
       if (rec.recommendedArticles.length > 0) {
         setMascotState('excited');
-        setTimeout(() => setMascotState('idle'), 2000);
+        setTimeout(() => {
+          if (currentHomeId === activeHomeRequestIdRef.current) setMascotState('idle');
+        }, 2000);
       } else {
         setMascotState('idle');
       }
@@ -591,7 +596,7 @@ export const GlobalMascotOverlay: React.FC<GlobalMascotOverlayProps> = ({
       // 防止非同步舊答案覆蓋：若有新問題發出或讀者已切換至其他文章，直接拋棄過期結果
       if (
         currentRequestId !== activeArticleRequestIdRef.current ||
-        requestArticleId !== (currentArticle?.id || currentArticle?.slug)
+        requestArticleId !== activeArticleIdRef.current
       ) {
         return;
       }
@@ -635,7 +640,7 @@ export const GlobalMascotOverlay: React.FC<GlobalMascotOverlayProps> = ({
       // 異常降級同樣防止舊請求覆蓋當前文章
       if (
         currentRequestId !== activeArticleRequestIdRef.current ||
-        requestArticleId !== (currentArticle?.id || currentArticle?.slug)
+        requestArticleId !== activeArticleIdRef.current
       ) {
         return;
       }
