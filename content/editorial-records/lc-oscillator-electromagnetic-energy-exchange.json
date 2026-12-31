@@ -18,7 +18,7 @@
           "auditNotes": "核對 Cambridge University Press DOI: 10.1017/CBO9781139012973，確認無阻尼理想 LC 迴路諧振頻率 f₀ = 1/(2π√(LC))。"
         },
         "verifiedClaims": [
-          "理想無阻尼 LC 迴路中電場能 ½CV² 與磁場能 ½LI² 以頻率 f₀ = 1/(2π√(LC)) 週期互換，總電磁能守恆"
+          "理想無阻尼 LC 迴路中電荷與電流以 f₀ = 1/(2π√(LC)) 振盪，電場能 ½CV² 與磁場能 ½LI² 各以 2f₀ 重複、每隔 T/4 互換，總電磁能守恆"
         ],
         "distinctions": {
           "establishedKnowledge": [
@@ -43,14 +43,14 @@
           "auditNotes": "核對 Cambridge University Press DOI: 10.1017/9781108333511，確認電磁儲能互換與阻尼耗散邊界。"
         },
         "verifiedClaims": [
-          "真實 LC 迴路因線圈電阻與輻射損耗呈指數衰減，維持等幅振盪須加入主動回饋補能"
+          "常係數欠阻尼 RLC 迴路振幅呈指數衰減（阻尼過大則不振盪），維持等幅振盪須靠適當能量補充機制（如主動回饋電路）"
         ],
         "distinctions": {
           "establishedKnowledge": [
             "電荷／電壓與電流相差四分之一週期（90°）；電場能 U_E ∝ cos² 與磁場能 U_B ∝ sin² 各自以 2f₀ 重複、彼此反相，每 T/4 完成互換"
           ],
           "empiricalFindings": [
-            "收音機本振與時脈電路需電晶體等主動回饋維持等幅振盪"
+            "收音機本振與時脈電路須靠適當能量補充機制（如主動放大回饋）維持等幅振盪"
           ],
           "hypothesesAndModels": [
             "模擬器以 L=1.00 mH 呈現 C = 10–1,000 nF 之 f₀ 與特徵阻抗 √(L/C)"

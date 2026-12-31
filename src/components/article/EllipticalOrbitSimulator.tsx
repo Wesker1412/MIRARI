@@ -64,8 +64,8 @@ export const EllipticalOrbitSimulator: React.FC = () => {
       {/* Presets */}
       <div className="flex flex-wrap gap-2 mb-4">
         {[
-          { label: '正圓 (e = 0.000)', e: 0.0 },
-          { label: '地球 (e = 0.017)', e: 0.017 },
+          { label: '正圓極限 (e = 0.000)', e: 0.0 },
+          { label: '地球同離心率 (e = 0.017)', e: 0.017 },
           { label: '水星同離心率 (e = 0.206)', e: 0.206 },
           { label: '高離心率 (e = 0.600)', e: 0.6 },
         ].map((p) => (
@@ -178,7 +178,7 @@ export const EllipticalOrbitSimulator: React.FC = () => {
       </div>
 
       <p className="text-[11px] text-stone-500 mt-3 leading-relaxed">
-        模型邊界：二體牛頓萬有引力理想克卜勒模型（固定 a = 1.00 AU 作離心率對照，未計入行星攝動與相對論進動）。
+        模型邊界：中心質量 M ≫ m 之二體牛頓萬有引力 GM 近似（固定太陽質量與 a = 1.00 AU 作離心率對照，e = 0 為無獨特近日／遠日點之正圓極限）。
       </p>
     </div>
   );
