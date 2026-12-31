@@ -47,7 +47,7 @@
         ],
         "distinctions": {
           "establishedKnowledge": [
-            "電場能與磁場能相位差 90°"
+            "電荷／電壓與電流相差四分之一週期（90°）；電場能 U_E ∝ cos² 與磁場能 U_B ∝ sin² 各自以 2f₀ 重複、彼此反相，每 T/4 完成互換"
           ],
           "empiricalFindings": [
             "收音機本振與時脈電路需電晶體等主動回饋維持等幅振盪"
@@ -79,7 +79,7 @@
     "technicalTermsDemystified": [
       {
         "term": "LC 諧振頻率（Resonant Frequency, f₀）",
-        "intuitiveExplanation": "電容器電場能與電感器磁場能在理想無阻尼迴路中每秒完成完整互換的次數"
+        "intuitiveExplanation": "理想無阻尼 LC 迴路中電荷與電流每秒完成的完整振盪次數（電場能與磁場能各以 2f₀ 重複、每 T/4 互換一次）"
       }
     ]
   },

@@ -1,7 +1,7 @@
 {
   "articleId": "art-motional-emf-rail",
   "slug": "motional-emf-sliding-rail-faraday",
-  "title": "金屬棒在磁場滑軌上等速滑動，為何拉得越快阻力越大、消耗功率還變四倍？動生電動勢",
+  "title": "金屬棒在磁場滑軌上等速滑動，為何速率加倍阻力加倍、消耗功率卻變四倍？動生電動勢",
   "knowledgePoints": [
     {
       "id": "kp-motional-1",
@@ -13,8 +13,8 @@
         "安培阻力",
         "能量守恆"
       ],
-      "plainExplanation": "導體棒等速滑動產生動生電動勢 |ℰ| = BLv 與反向安培阻力 F = B²L²v/R；外力輸入機械功率 Fv 與電阻焦耳熱功率 I²R 恆等，皆與速率平方 v² 成正比。",
-      "anchorSentenceId": "sent-60ecbd6a"
+      "plainExplanation": "磁洛倫茲力對單一自由電荷不做功；在固定 B、L、R 且忽略自感與機械摩擦的理想準靜態等速滑動下，外力輸入機械功率 Fv 與電阻焦耳熱功率 I²R 恆等，皆與速率平方 v² 成正比。",
+      "anchorSentenceId": "sent-f18dd20d"
     },
     {
       "id": "kp-motional-2",

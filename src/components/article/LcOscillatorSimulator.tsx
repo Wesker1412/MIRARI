@@ -175,7 +175,7 @@ export const LcOscillatorSimulator: React.FC = () => {
       </div>
 
       <p className="text-[11px] text-stone-500 mt-3 leading-relaxed">
-        模型邊界：理想無電阻、無輻射損耗 LC 迴路；真實電路須靠主動回饋補償電阻與輻射耗散以維持等幅振盪。
+        模型邊界：初始充電且 I(0)=0 之理想無阻尼 LC 迴路；常係數欠阻尼 RLC 呈指數衰減、阻尼過大不振盪，等幅振盪須適當能量補充。
       </p>
     </div>
   );

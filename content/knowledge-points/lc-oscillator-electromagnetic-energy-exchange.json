@@ -13,8 +13,8 @@
         "磁場能",
         "諧振頻率"
       ],
-      "plainExplanation": "電容電壓最大時電流為零、能量全儲於電場；四分之一週期後電壓歸零、電流達峰值、能量全轉為電感磁場能，兩者以 f₀ = 1/(2π√(LC)) 週期互換。",
-      "anchorSentenceId": "sent-ea1b302f"
+      "plainExplanation": "在初始充電且 I(0) = 0 的理想無阻尼 LC 迴路中，電荷／電壓與電流相差四分之一振盪週期（90°），電場能 U_E ∝ cos² 與磁場能 U_B ∝ sin² 各自以 2f₀ 重複、彼此反相，每隔 T/4 完成一次互換。",
+      "anchorSentenceId": "sent-e4453908"
     },
     {
       "id": "kp-lc-2",
@@ -26,8 +26,8 @@
         "收音機本振",
         "模型邊界"
       ],
-      "plainExplanation": "真實 LC 迴路因線圈電阻、介電與輻射損耗會指數衰減；實務振盪器須加入電晶體等主動放大回饋電路，逐週期補足消耗能量以維持等幅振盪。",
-      "anchorSentenceId": "sent-8e3f024e"
+      "plainExplanation": "常係數欠阻尼 RLC 迴路呈指數包絡衰減、阻尼過大則不振盪；維持等幅振盪須靠適當能量補充機制（如主動放大回饋電路）逐週期補足損耗。",
+      "anchorSentenceId": "sent-8cc0794e"
     }
   ]
 }
