@@ -1,7 +1,7 @@
 {
   "articleId": "art-rc-highpass-cutoff",
   "slug": "rc-high-pass-filter-cutoff-frequency",
-  "title": "把電容和電阻位置對調，為何就能擋住直流、只放高頻通過？RC 高通濾波器",
+  "title": "把電容和電阻位置對調，為何能阻隔直流並讓低頻逐漸衰減、高頻漸近通過？RC 高通濾波器",
   "knowledgePoints": [
     {
       "id": "kp-rc-hpf-1",
@@ -13,8 +13,8 @@
         "平方電壓比",
         "相位超前"
       ],
-      "plainExplanation": "在截止頻率 f_c = 1/(2πRC) 時，電容容抗剛好等於電阻值，理想無負載輸出振幅為輸入的 1/√2 ≈ 0.7071 倍（平方電壓比 1/2，約 −3.01 dB），且輸出相位超前輸入 +45.0°。",
-      "anchorSentenceId": "sent-c76e05d0"
+      "plainExplanation": "在理想電壓源驅動且無外接負載的截止頻率 f_c = 1/(2πRC) 處，電容容抗剛好等於電阻值，輸出振幅為輸入的 1/√2 ≈ 0.7071 倍（平方電壓比 1/2，約 −3.01 dB），對 f > 0 的相位公式在 f_c 處給出超前 +45.0°；電阻 R 本身在交流電流下仍消耗熱能。",
+      "anchorSentenceId": "sent-31d0c5d7"
     },
     {
       "id": "kp-rc-hpf-2",

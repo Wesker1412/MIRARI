@@ -186,7 +186,7 @@ export const PhysicalPendulumSimulator: React.FC = () => {
       </div>
 
       <p className="text-[11px] text-stone-500 mt-3 leading-relaxed">
-        模型邊界：一維均勻剛體細棒、小角度簡諧近似與無摩擦轉軸；d → 0 時週期發散趨近無窮大。
+        模型邊界：一維均勻剛體細棒繞垂直於擺動平面之無摩擦水平軸作小角度簡諧擺動；d → 0⁺ 時週期發散，d = 0 時無重力恢復力矩與小角度振盪。
       </p>
     </div>
   );

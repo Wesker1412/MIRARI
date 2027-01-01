@@ -18,8 +18,8 @@
           "auditNotes": "核實 Cambridge University Press (2013), DOI: 10.1017/CBO9781139012973；確認交流複數阻抗與串聯 RC 電路相量分析。"
         },
         "verifiedClaims": [
-          "理想無負載一階 RC 高通濾波器之振幅轉移函數為 |H(f)| = (f/f_c)/sqrt(1 + (f/f_c)^2)，相位超前 φ = arctan(f_c/f)",
-          "於截止頻率 f_c = 1/(2πRC) 處，|H| = 1/sqrt(2) ≈ 0.7071，對應平方電壓比 |H|^2 = 1/2（約 −3.01 dB）與相位超前 +45.0°"
+          "理想電壓源驅動且無外接並聯負載之一階 RC 高通濾波器，振幅轉移函數為 |H(f)| = (f/f_c)/sqrt(1 + (f/f_c)^2)，相位超前 φ(f) = +arctan(f_c/f) 僅適用於 f > 0（直流零輸出相位未定義，f → 0⁺ 趨近 +90°）",
+          "於截止頻率 f_c = 1/(2πRC) 處，|H| = 1/sqrt(2) ≈ 0.7071，對應平方電壓比 |H|^2 = 1/2（約 −3.01 dB）與相位超前 +45.0°；無外接負載時送往外接負載平均輸出實功率為零，但電阻 R 本身在交流電流下仍消耗熱能"
         ],
         "distinctions": {
           "establishedKnowledge": [
@@ -90,7 +90,7 @@
     ]
   },
   "aestheticsAndNarrative": {
-    "coreQuestion": "把電容和電阻位置對調，為何就能擋住直流、只放高頻通過？",
+    "coreQuestion": "把電容和電阻位置對調，為何能阻隔直流並讓低頻逐漸衰減、高頻漸近通過？",
     "interactiveRole": "RcHighPassSimulator 繪製對數頻率比與振幅增益曲線，讓讀者透過四組預設與滑桿即時核對 |H|、分貝值與相位超前角"
   },
   "issuesIdentifiedAndCorrected": [

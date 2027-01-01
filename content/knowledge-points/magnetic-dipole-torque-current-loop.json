@@ -1,7 +1,7 @@
 {
   "articleId": "art-magnetic-dipole-torque",
   "slug": "magnetic-dipole-torque-current-loop",
-  "title": "通電矩形線圈放進均勻磁場為何會自動轉動？磁偶極矩與磁力矩 τ = μB sinθ",
+  "title": "通電矩形線圈放進均勻磁場為何會受到轉動力矩？磁偶極矩與磁力矩 τ = μB sinθ",
   "knowledgePoints": [
     {
       "id": "kp-mag-torque-1",
@@ -13,8 +13,8 @@
         "最大力矩",
         "穩定平衡"
       ],
-      "plainExplanation": "當磁偶極矩方向與磁場垂直（θ = 90°，即線圈平面平行磁場）時力臂最大，磁力矩達最大值 μB；當 θ = 0° 時力矩歸零且磁偶極位能最低，為穩定平衡位置。",
-      "anchorSentenceId": "sent-4e5f3504"
+      "plainExplanation": "當磁偶極矩方向與磁場垂直（θ = 90°，即線圈平面平行磁場）時力臂最大，磁力矩達最大值 μB；θ = 0° 與 180° 力矩皆為零，前者位能最低為穩定平衡，後者為不穩定平衡。",
+      "anchorSentenceId": "sent-cb2bfd83"
     },
     {
       "id": "kp-mag-torque-2",
@@ -26,8 +26,8 @@
         "磁場梯度",
         "反電動勢"
       ],
-      "plainExplanation": "淨磁力為零僅成立於均勻靜磁場；若磁場在空間中存在梯度，磁偶極子還會額外受到淨平移力 F = ∇(μ·B)。",
-      "anchorSentenceId": "sent-500cf8ab"
+      "plainExplanation": "均勻靜磁場中閉合線圈淨磁力必為零，但非均勻場不一定都有非零淨力；F = ∇(μ·B) 限定小尺寸迴圈、固定磁矩且磁場緩慢變化的磁偶極近似。",
+      "anchorSentenceId": "sent-6c426f43"
     }
   ]
 }

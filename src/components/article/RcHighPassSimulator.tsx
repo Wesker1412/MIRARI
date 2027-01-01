@@ -177,7 +177,7 @@ export const RcHighPassSimulator: React.FC = () => {
       </div>
 
       <p className="text-[11px] text-stone-500 mt-3 leading-relaxed">
-        模型邊界：理想無負載一階 RC 高通濾波器，忽略後級並聯負載阻抗與元件寄生電感／ESR。
+        模型邊界：理想電壓源驅動且無外接並聯負載之一階 RC 高通濾波器（電阻 R 本身在交流電流下仍耗能），相位公式僅適用 f &gt; 0；忽略後級負載與寄生電感／ESR。
       </p>
     </div>
   );

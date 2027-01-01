@@ -175,7 +175,7 @@ export const MagneticTorqueSimulator: React.FC = () => {
       </div>
 
       <p className="text-[11px] text-stone-500 mt-3 leading-relaxed">
-        模型邊界：均勻靜磁場中之剛性平面線圈（淨磁力為零）；非均勻磁場會額外產生梯度淨力 ∇(μ·B)。
+        模型邊界：均勻靜磁場中之剛性平面閉合線圈（淨磁力必為零，0° 與 180° 力矩皆為零）；非均勻場在小迴圈緩變場磁偶極近似下才以 ∇(μ·B) 估算梯度力。
       </p>
     </div>
   );

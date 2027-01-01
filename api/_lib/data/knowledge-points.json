@@ -5795,7 +5795,7 @@
   {
     "articleId": "art-magnetic-dipole-torque",
     "slug": "magnetic-dipole-torque-current-loop",
-    "title": "通電矩形線圈放進均勻磁場為何會自動轉動？磁偶極矩與磁力矩 τ = μB sinθ",
+    "title": "通電矩形線圈放進均勻磁場為何會受到轉動力矩？磁偶極矩與磁力矩 τ = μB sinθ",
     "knowledgePoints": [
       {
         "id": "kp-mag-torque-1",
@@ -5807,8 +5807,8 @@
           "最大力矩",
           "穩定平衡"
         ],
-        "plainExplanation": "當磁偶極矩方向與磁場垂直（θ = 90°，即線圈平面平行磁場）時力臂最大，磁力矩達最大值 μB；當 θ = 0° 時力矩歸零且磁偶極位能最低，為穩定平衡位置。",
-        "anchorSentenceId": "sent-4e5f3504"
+        "plainExplanation": "當磁偶極矩方向與磁場垂直（θ = 90°，即線圈平面平行磁場）時力臂最大，磁力矩達最大值 μB；θ = 0° 與 180° 力矩皆為零，前者位能最低為穩定平衡，後者為不穩定平衡。",
+        "anchorSentenceId": "sent-cb2bfd83"
       },
       {
         "id": "kp-mag-torque-2",
@@ -5820,8 +5820,8 @@
           "磁場梯度",
           "反電動勢"
         ],
-        "plainExplanation": "淨磁力為零僅成立於均勻靜磁場；若磁場在空間中存在梯度，磁偶極子還會額外受到淨平移力 F = ∇(μ·B)。",
-        "anchorSentenceId": "sent-500cf8ab"
+        "plainExplanation": "均勻靜磁場中閉合線圈淨磁力必為零，但非均勻場不一定都有非零淨力；F = ∇(μ·B) 限定小尺寸迴圈、固定磁矩且磁場緩慢變化的磁偶極近似。",
+        "anchorSentenceId": "sent-6c426f43"
       }
     ]
   },
@@ -7251,8 +7251,8 @@
           "質心",
           "恢復力矩"
         ],
-        "plainExplanation": "由算幾不等式可得轉軸距質心 d = L/√12 ≈ 0.289 L 時有效擺長達最小值 0.577 L（週期最快）；若繼續逼近質心，恢復力矩趨近於零，週期反而會拉長並發散。",
-        "anchorSentenceId": "sent-ca521e3b"
+        "plainExplanation": "由算幾不等式可得轉軸距質心 d = L/√12 ≈ 0.289 L 時有效擺長達最小值 0.577 L（週期最快）；越過此極小值後繼續將轉軸移向質心，週期平滑增加，d → 0⁺ 時發散，而 d = 0 時重力恢復力矩為零、無重力小角度振盪。",
+        "anchorSentenceId": "sent-23998c55"
       }
     ]
   },
@@ -7859,7 +7859,7 @@
   {
     "articleId": "art-rc-highpass-cutoff",
     "slug": "rc-high-pass-filter-cutoff-frequency",
-    "title": "把電容和電阻位置對調，為何就能擋住直流、只放高頻通過？RC 高通濾波器",
+    "title": "把電容和電阻位置對調，為何能阻隔直流並讓低頻逐漸衰減、高頻漸近通過？RC 高通濾波器",
     "knowledgePoints": [
       {
         "id": "kp-rc-hpf-1",
@@ -7871,8 +7871,8 @@
           "平方電壓比",
           "相位超前"
         ],
-        "plainExplanation": "在截止頻率 f_c = 1/(2πRC) 時，電容容抗剛好等於電阻值，理想無負載輸出振幅為輸入的 1/√2 ≈ 0.7071 倍（平方電壓比 1/2，約 −3.01 dB），且輸出相位超前輸入 +45.0°。",
-        "anchorSentenceId": "sent-c76e05d0"
+        "plainExplanation": "在理想電壓源驅動且無外接負載的截止頻率 f_c = 1/(2πRC) 處，電容容抗剛好等於電阻值，輸出振幅為輸入的 1/√2 ≈ 0.7071 倍（平方電壓比 1/2，約 −3.01 dB），對 f > 0 的相位公式在 f_c 處給出超前 +45.0°；電阻 R 本身在交流電流下仍消耗熱能。",
+        "anchorSentenceId": "sent-31d0c5d7"
       },
       {
         "id": "kp-rc-hpf-2",
