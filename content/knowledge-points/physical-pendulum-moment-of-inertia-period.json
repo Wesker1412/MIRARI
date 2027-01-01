@@ -1,0 +1,33 @@
+{
+  "articleId": "art-physical-pendulum-rod",
+  "slug": "physical-pendulum-moment-of-inertia-period",
+  "title": "均勻細長木棒從一端擺動，為何小角度週期比同長單擺更快？物理擺與有效擺長",
+  "knowledgePoints": [
+    {
+      "id": "kp-phys-pend-1",
+      "label": "端點懸掛的有效擺長 2L/3",
+      "suggestedQuestion": "均勻細長木棒從一端懸掛時，有效擺長與小角度週期為何比同長單擺更短？",
+      "keywords": [
+        "物理擺",
+        "有效擺長",
+        "平行軸定理",
+        "小角度週期"
+      ],
+      "plainExplanation": "均勻細棒質量均勻分布而非全集中於底端，從一端懸掛時有效擺長為 2L/3；對 1.00 m 木棒而言有效擺長僅 0.667 m，小角度週期為 1.638 s，快於同長理想單擺的 2.006 s。",
+      "anchorSentenceId": "sent-1660b548"
+    },
+    {
+      "id": "kp-phys-pend-2",
+      "label": "最短週期極值與靠近質心發散",
+      "suggestedQuestion": "把細棒的轉軸移到哪裡會擺得最快？如果再靠近質心會發生什麼事？",
+      "keywords": [
+        "最短週期",
+        "算幾不等式",
+        "質心",
+        "恢復力矩"
+      ],
+      "plainExplanation": "由算幾不等式可得轉軸距質心 d = L/√12 ≈ 0.289 L 時有效擺長達最小值 0.577 L（週期最快）；越過此極小值後繼續將轉軸移向質心，週期平滑增加，d → 0⁺ 時發散，而 d = 0 時重力恢復力矩為零、無重力小角度振盪。",
+      "anchorSentenceId": "sent-23998c55"
+    }
+  ]
+}
