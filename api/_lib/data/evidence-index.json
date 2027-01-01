@@ -44185,6 +44185,164 @@
       "contextNote": "莫爾物理新紀元：從量子幾何到拓撲陳數 · 第 3 段"
     }
   ],
+  "art-magnetic-dipole-torque": [
+    {
+      "sentenceId": "sent-a0191dc3",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-1-2b0c60",
+      "sectionTitle": "1. 磁偶極矩、力偶與位能",
+      "paragraphIndex": 0,
+      "exactQuote": "考慮一個匝數為 $N$、截面積為 $A$、通以穩定直流電流 $I$ 的剛性平面線圈，定義其磁偶極矩大小為 $\\mu = N I A$，方向依右手定則垂直於線圈平面。",
+      "charStart": 0,
+      "charEnd": 82,
+      "contentHash": "a0191dc3696440cc52feac7d397ace3b415846cd413db79834c61e55734e084d",
+      "contextNote": "1. 磁偶極矩、力偶與位能 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-66e60abb",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-1-2b0c60",
+      "sectionTitle": "1. 磁偶極矩、力偶與位能",
+      "paragraphIndex": 0,
+      "exactQuote": "當此線圈置於均勻靜磁場 $\\mathbf{B}$ 中時，線圈所受淨磁力為零，但對邊所受等大反向的安培力會形成力偶 $\\boldsymbol{\\tau} = \\boldsymbol{\\mu} \\times \\mathbf{B}$。",
+      "charStart": 83,
+      "charEnd": 197,
+      "contentHash": "66e60abb09c7ebdfb7caadfa8cc8aa3c74423db39bc362ff6e6fa500aa8101fc",
+      "contextNote": "1. 磁偶極矩、力偶與位能 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-1b07855c",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-1-2b0c60",
+      "sectionTitle": "1. 磁偶極矩、力偶與位能",
+      "paragraphIndex": 0,
+      "exactQuote": "設 $\\theta$ 為 $\\boldsymbol{\\mu}$ 與 $\\mathbf{B}$ 的夾角，力矩大小與磁偶極位能（採 $\\theta = 90^\\circ$ 為位能零點）分別為：",
+      "charStart": 198,
+      "charEnd": 292,
+      "contentHash": "1b07855c1e200b96ee0e8e6e871f1753f440df38b4e6979e04c93795f2801bd1",
+      "contextNote": "1. 磁偶極矩、力偶與位能 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-4e5f3504",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-1-2b0c60",
+      "sectionTitle": "1. 磁偶極矩、力偶與位能",
+      "paragraphIndex": 2,
+      "exactQuote": "當 $\\theta = 90^\\circ$（線圈平面平行於磁場）時力臂最大，磁力矩達最大值 $\\tau_{\\max} = \\mu B$；當 $\\theta = 0^\\circ$ 時力矩歸零且位能最低（$U = -\\mu B$），為穩定平衡。",
+      "charStart": 585,
+      "charEnd": 705,
+      "contentHash": "4e5f350446de2d20f9657a7777685d12f0215acdbd34b1b54f244c68c8d5b0c0",
+      "contextNote": "1. 磁偶極矩、力偶與位能 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-02155247",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-1-2b0c60",
+      "sectionTitle": "1. 磁偶極矩、力偶與位能",
+      "paragraphIndex": 2,
+      "exactQuote": "這也是直流馬達必須配設換向器（或電子換相）在越過平衡點時翻轉電流方向，才能持續朝同一方向旋轉的原因。",
+      "charStart": 706,
+      "charEnd": 756,
+      "contentHash": "02155247e951136dc4516415dfbd15d659d0c0a2a84af7a695bd6ff595a01d2a",
+      "contextNote": "1. 磁偶極矩、力偶與位能 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-c90f35a1",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-2-3ef350",
+      "sectionTitle": "2. μ = 2.00 A·m²、B = 0.25 T 的四組夾角對照",
+      "paragraphIndex": 0,
+      "exactQuote": "固定 $N = 100$ 匝、$I = 2.0\\ \\mathrm{A}$、$A = 0.010\\ \\mathrm{m^2}$（$\\mu = 2.00\\ \\mathrm{A\\cdot m^2}$）與均勻磁場 $B = 0.25\\ \\mathrm{T}$（最大力矩 $0.500\\ \\mathrm{N\\cdot m}$）：",
+      "charStart": 929,
+      "charEnd": 1088,
+      "contentHash": "c90f35a1319fa6f8317c61ef8726ef9c3518f10baba30db6e1ebdab0c80e709a",
+      "contextNote": "2. μ = 2.00 A·m²、B = 0.25 T 的四組夾角對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-fd2cf18b",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-2-3ef350",
+      "sectionTitle": "2. μ = 2.00 A·m²、B = 0.25 T 的四組夾角對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **穩定平衡（$\\theta = 0^\\circ$）**：$\\tau = 0.000\\ \\mathrm{N\\cdot m}$，$U = -0.500\\ \\mathrm{J}$。",
+      "charStart": 1250,
+      "charEnd": 1340,
+      "contentHash": "fd2cf18b489abf804b02c8699ab275d7699a78c91ff4705e1ee7188467ecd6e7",
+      "contextNote": "2. μ = 2.00 A·m²、B = 0.25 T 的四組夾角對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-ab3ce352",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-2-3ef350",
+      "sectionTitle": "2. μ = 2.00 A·m²、B = 0.25 T 的四組夾角對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **小夾角（$\\theta = 30^\\circ$）**：$\\tau = 0.250\\ \\mathrm{N\\cdot m}$（最大值的一半），$U = -0.433\\ \\mathrm{J}$。",
+      "charStart": 1341,
+      "charEnd": 1439,
+      "contentHash": "ab3ce352ef253f9f43029dac26518289d843e633b07a4aa2931b951b85e04620",
+      "contextNote": "2. μ = 2.00 A·m²、B = 0.25 T 的四組夾角對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-a0f14dfe",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-2-3ef350",
+      "sectionTitle": "2. μ = 2.00 A·m²、B = 0.25 T 的四組夾角對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **大夾角（$\\theta = 60^\\circ$）**：$\\tau = 0.433\\ \\mathrm{N\\cdot m}$，$U = -0.250\\ \\mathrm{J}$。",
+      "charStart": 1440,
+      "charEnd": 1530,
+      "contentHash": "a0f14dfeb8e2a03c69b0719494bb2e029844d209652abafa3581d8241d407091",
+      "contextNote": "2. μ = 2.00 A·m²、B = 0.25 T 的四組夾角對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-fe9e3ec7",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-2-3ef350",
+      "sectionTitle": "2. μ = 2.00 A·m²、B = 0.25 T 的四組夾角對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **最大力矩（$\\theta = 90^\\circ$）**：$\\tau = 0.500\\ \\mathrm{N\\cdot m}$，$U = 0.000\\ \\mathrm{J}$。",
+      "charStart": 1531,
+      "charEnd": 1621,
+      "contentHash": "fe9e3ec78ef0598e76ef831866e893b85f6af232861ebdb570893955f0f4cec7",
+      "contextNote": "2. μ = 2.00 A·m²、B = 0.25 T 的四組夾角對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-c4d69a3c",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-3-9a22e4",
+      "sectionTitle": "3. 互動實驗：旋轉線圈夾角觀察磁力矩與位能",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換四組夾角預設或滑動 $\\theta$（$0^\\circ\\text{–}180^\\circ$），即時觀察磁力矩 $\\tau = \\mu B \\sin\\theta$ 與位能 $U = -\\mu B \\cos\\theta$ 的變化。",
+      "charStart": 1995,
+      "charEnd": 2121,
+      "contentHash": "c4d69a3c35cb4523cb40ed899b57f8c63ac0c18c7f2b3ddda4cd4e1543884ac4",
+      "contextNote": "3. 互動實驗：旋轉線圈夾角觀察磁力矩與位能 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-500cf8ab",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-4-b87836",
+      "sectionTitle": "4. 模型邊界：非均勻磁場淨力與反電動勢",
+      "paragraphIndex": 0,
+      "exactQuote": "上述淨磁力為零的結論僅成立於均勻靜磁場；若磁場在空間中存在梯度，磁偶極子還會額外受到淨平移力 $\\mathbf{F} = \\nabla(\\boldsymbol{\\mu}\\cdot\\mathbf{B})$。",
+      "charStart": 2250,
+      "charEnd": 2352,
+      "contentHash": "500cf8ab389d8698d00b8acbebe85090edadfb648bb8766323fddb054d84dbd8",
+      "contextNote": "4. 模型邊界：非均勻磁場淨力與反電動勢 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-7e0aef79",
+      "articleId": "art-magnetic-dipole-torque",
+      "sectionId": "sec-4-b87836",
+      "sectionTitle": "4. 模型邊界：非均勻磁場淨力與反電動勢",
+      "paragraphIndex": 0,
+      "exactQuote": "此外，實際馬達線圈旋轉時會產生感應反電動勢，使穩態電流低於靜止堵轉電流。",
+      "charStart": 2353,
+      "charEnd": 2389,
+      "contentHash": "7e0aef79ae2ae3e50bcb23c4184c376dc0743ccffb55f43643a0af96929b2179",
+      "contextNote": "4. 模型邊界：非均勻磁場淨力與反電動勢 · 第 1 段"
+    }
+  ],
   "art-magnetic-reconnection": [
     {
       "sentenceId": "sent-30e6da41",
@@ -55059,6 +55217,152 @@
       "contextNote": "四、單光子線性模型的適用邊界 · 第 1 段"
     }
   ],
+  "art-physical-pendulum-rod": [
+    {
+      "sentenceId": "sent-25c3ea2a",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-1-e93b40",
+      "sectionTitle": "1. 平行軸定理與有效擺長 L_eff",
+      "paragraphIndex": 0,
+      "exactQuote": "考慮一根質量為 $m$、長度為 $L$ 的均勻細長剛體棒，繞距離質心為 $d$（$0 < d \\le L/2$）的無摩擦水平固定軸作小角度擺動。",
+      "charStart": 0,
+      "charEnd": 72,
+      "contentHash": "25c3ea2a7adea670be62539ab3273e3da4057ecbcb74b77934264c34bc5d090a",
+      "contextNote": "1. 平行軸定理與有效擺長 L_eff · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-3e5306e9",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-1-e93b40",
+      "sectionTitle": "1. 平行軸定理與有效擺長 L_eff",
+      "paragraphIndex": 0,
+      "exactQuote": "由平行軸定理，木棒對轉軸的轉動慣量為 $I = \\frac{1}{12}mL^2 + md^2$。",
+      "charStart": 73,
+      "charEnd": 122,
+      "contentHash": "3e5306e9bec8b21dfb37cf9dfbbe6b34b94d17dd696d6376424614f2617d56b3",
+      "contextNote": "1. 平行軸定理與有效擺長 L_eff · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-957ce8bb",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-1-e93b40",
+      "sectionTitle": "1. 平行軸定理與有效擺長 L_eff",
+      "paragraphIndex": 0,
+      "exactQuote": "在 $\\sin\\theta \\approx \\theta$ 的小角度簡諧近似下，恢復力矩 $\\tau = -mgd\\theta = I\\ddot{\\theta}$，給出週期 $T$ 與有效擺長 $L_{\\mathrm{eff}}$：",
+      "charStart": 123,
+      "charEnd": 239,
+      "contentHash": "957ce8bbf09c3d672abcf4010836b98bd6bd478d0e3a88db51e6094466aba5e8",
+      "contextNote": "1. 平行軸定理與有效擺長 L_eff · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-ca521e3b",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-1-e93b40",
+      "sectionTitle": "1. 平行軸定理與有效擺長 L_eff",
+      "paragraphIndex": 2,
+      "exactQuote": "由算幾不等式可知，$L_{\\mathrm{eff}}$ 在 $d = L/\\sqrt{12} \\approx 0.289\\,L$ 時達到最小值 $L/\\sqrt{3} \\approx 0.577\\,L$；若將轉軸繼續逼近質心（$d \\to 0$），恢復力矩趨近於零而轉動慣量維持有限，週期反而發散趨近無窮大。",
+      "charStart": 479,
+      "charEnd": 633,
+      "contentHash": "ca521e3bedfdd7d25c23985dfeab4bec1415d38486cc73aa0faf4abcfd1f6b37",
+      "contextNote": "1. 平行軸定理與有效擺長 L_eff · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-fc28fb48",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-2-5b3b3b",
+      "sectionTitle": "2. 長度 L = 1.00 m 均勻細棒的四組轉軸位置對照",
+      "paragraphIndex": 0,
+      "exactQuote": "固定棒長 $L = 1.00\\ \\mathrm{m}$、$g = 9.81\\ \\mathrm{m/s^2}$（同長 $1.00\\ \\mathrm{m}$ 理想單擺小角度週期為 $2.006\\ \\mathrm{s}$）：",
+      "charStart": 790,
+      "charEnd": 899,
+      "contentHash": "fc28fb48d4f835760d3cfb55e9059df27b8e12709615d18ce0a11c620ad4489c",
+      "contextNote": "2. 長度 L = 1.00 m 均勻細棒的四組轉軸位置對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-1660b548",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-2-5b3b3b",
+      "sectionTitle": "2. 長度 L = 1.00 m 均勻細棒的四組轉軸位置對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **端點懸掛（$d = 0.500\\ \\mathrm{m}$）**：$L_{\\mathrm{eff}} = 0.667\\ \\mathrm{m}$（$2L/3$），週期 $T = 1.638\\ \\mathrm{s}$。",
+      "charStart": 1011,
+      "charEnd": 1121,
+      "contentHash": "1660b54866932c93ce2c60a1a2983d95a52cee652c24c1b95bf1b5c09a65348a",
+      "contextNote": "2. 長度 L = 1.00 m 均勻細棒的四組轉軸位置對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-ce59e02a",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-2-5b3b3b",
+      "sectionTitle": "2. 長度 L = 1.00 m 均勻細棒的四組轉軸位置對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **偏外懸掛（$d = 0.400\\ \\mathrm{m}$）**：$L_{\\mathrm{eff}} = 0.608\\ \\mathrm{m}$，週期 $T = 1.565\\ \\mathrm{s}$。",
+      "charStart": 1122,
+      "charEnd": 1224,
+      "contentHash": "ce59e02a6ff5f08d7c293739d1e387f4d6610185599a8a03a2373ecf007f53ea",
+      "contextNote": "2. 長度 L = 1.00 m 均勻細棒的四組轉軸位置對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-9a7c96d7",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-2-5b3b3b",
+      "sectionTitle": "2. 長度 L = 1.00 m 均勻細棒的四組轉軸位置對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **最短週期極值（$d = 0.289\\ \\mathrm{m} \\approx L/\\sqrt{12}$）**：$L_{\\mathrm{eff}} = 0.577\\ \\mathrm{m}$，週期達最小值 $T = 1.524\\ \\mathrm{s}$。",
+      "charStart": 1225,
+      "charEnd": 1353,
+      "contentHash": "9a7c96d72b55c81d4a9679df19394d0cc8574cde6d7c903689767923fa22cd9b",
+      "contextNote": "2. 長度 L = 1.00 m 均勻細棒的四組轉軸位置對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-8a3c4657",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-2-5b3b3b",
+      "sectionTitle": "2. 長度 L = 1.00 m 均勻細棒的四組轉軸位置對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **靠近質心（$d = 0.150\\ \\mathrm{m}$）**：$L_{\\mathrm{eff}} = 0.706\\ \\mathrm{m}$，週期反而拉長至 $T = 1.685\\ \\mathrm{s}$。",
+      "charStart": 1354,
+      "charEnd": 1461,
+      "contentHash": "8a3c4657c181875e5122d2e7a7cf456b8d9ffe6e74d03e4f40035673dbfc1eac",
+      "contextNote": "2. 長度 L = 1.00 m 均勻細棒的四組轉軸位置對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-8174ee61",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-3-cf9e33",
+      "sectionTitle": "3. 互動實驗：移動轉軸位置觀察最短週期凹谷",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換四組轉軸位置或滑動 $d$（$0.10\\text{–}0.50\\ \\mathrm{m}$），即時觀察週期 $T$ 在 $d \\approx 0.289\\ \\mathrm{m}$ 處呈現明顯極小值凹谷。",
+      "charStart": 1914,
+      "charEnd": 2027,
+      "contentHash": "8174ee61e579677973c19d95f2427196e42ef532ba2e33740cf1258e6f3c24f3",
+      "contextNote": "3. 互動實驗：移動轉軸位置觀察最短週期凹谷 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-cd4e4e31",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-4-1dd452",
+      "sectionTitle": "4. 模型邊界：大振幅非線性與空氣阻尼",
+      "paragraphIndex": 0,
+      "exactQuote": "上述 $T = 2\\pi\\sqrt{L_{\\mathrm{eff}}/g}$ 僅成立於小角度簡諧近似、剛體無形變、轉軸無摩擦且忽略空氣阻力與浮力。",
+      "charStart": 2143,
+      "charEnd": 2216,
+      "contentHash": "cd4e4e317a5ced0910a8a67caacf21f6fb20e0cd076c837c7338491aab7d9eb0",
+      "contextNote": "4. 模型邊界：大振幅非線性與空氣阻尼 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-cd420f8f",
+      "articleId": "art-physical-pendulum-rod",
+      "sectionId": "sec-4-1dd452",
+      "sectionTitle": "4. 模型邊界：大振幅非線性與空氣阻尼",
+      "paragraphIndex": 0,
+      "exactQuote": "若擺角過大，週期會隨振幅增加而略微拉長；真實細棒的有限截面寬度也會使質心轉動慣量略大於理想一維細棒的 $mL^2/12$。",
+      "charStart": 2217,
+      "charEnd": 2278,
+      "contentHash": "cd420f8f23f6d41c7da378ff9daaa7263ddeabde6c35b5ee23a303e7e2e2c02c",
+      "contextNote": "4. 模型邊界：大振幅非線性與空氣阻尼 · 第 1 段"
+    }
+  ],
   "art-projectile-optimal-angle": [
     {
       "sentenceId": "sent-0c0a60c7",
@@ -60335,6 +60639,152 @@
       "charEnd": 3520,
       "contentHash": "5c68d578a8a1c493eae58655009c8f0c0b445279ada6d1769d66ea36ebcac88d",
       "contextNote": "四、理想集總 RC 模型的適用邊界 · 第 1 段"
+    }
+  ],
+  "art-rc-highpass-cutoff": [
+    {
+      "sentenceId": "sent-5073b396",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-1-8fb172",
+      "sectionTitle": "1. 容抗分壓與相位超前",
+      "paragraphIndex": 0,
+      "exactQuote": "在理想串聯 RC 高通電路中，正弦輸入 $V_{\\mathrm{in}}$ 經由電容 $C$ 與電阻 $R$ 串聯，並從電阻 $R$ 兩端取無負載輸出 $V_{\\mathrm{out}}$。",
+      "charStart": 0,
+      "charEnd": 95,
+      "contentHash": "5073b39618a145c1de106b601500592b50127d77b99995102750fde374eb2111",
+      "contextNote": "1. 容抗分壓與相位超前 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-6508f136",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-1-8fb172",
+      "sectionTitle": "1. 容抗分壓與相位超前",
+      "paragraphIndex": 0,
+      "exactQuote": "由於電容容抗 $X_C = 1/(2\\pi f C)$ 在直流（$f = 0$）時趨近無窮大而在高頻時趨近於零，直流與低頻壓降幾乎全落在電容上，高頻則幾乎完整出現在電阻兩端。",
+      "charStart": 96,
+      "charEnd": 183,
+      "contentHash": "6508f1366efe80f036730686cdf8ea63e2d9839b8d7fd7dde5ec063679a3b07c",
+      "contextNote": "1. 容抗分壓與相位超前 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-31e8e048",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-1-8fb172",
+      "sectionTitle": "1. 容抗分壓與相位超前",
+      "paragraphIndex": 0,
+      "exactQuote": "由複數阻抗分壓可得振幅增益 $|H(f)|$ 與相位差 $\\phi(f)$：",
+      "charStart": 184,
+      "charEnd": 222,
+      "contentHash": "31e8e0487a79d53b361dafb3a9ccc3665f29eb7161b9a8c59e8ba22241670330",
+      "contextNote": "1. 容抗分壓與相位超前 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-c76e05d0",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-1-8fb172",
+      "sectionTitle": "1. 容抗分壓與相位超前",
+      "paragraphIndex": 2,
+      "exactQuote": "在截止頻率 $f = f_c$ 時，$X_C = R$，振幅比為 $1/\\sqrt{2} \\approx 0.7071$，對應平方電壓比 $|H|^2 = 1/2$（約 $-3.01\\ \\mathrm{dB}$，在相同電阻性參考阻抗下對應半功率比；理想無負載開路端平均輸出實功率為零），且輸出相位超前輸入 $+45.0^\\circ$。",
+      "charStart": 445,
+      "charEnd": 612,
+      "contentHash": "c76e05d0564d73f75b463bb6b334ca6ab425bc81a9239986ff29acc55c987543",
+      "contextNote": "1. 容抗分壓與相位超前 · 第 3 段"
+    },
+    {
+      "sentenceId": "sent-46b3ea47",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-2-4c1dff",
+      "sectionTitle": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照",
+      "paragraphIndex": 0,
+      "exactQuote": "取 $R = 1.00\\ \\mathrm{k\\Omega}$、$C = 100\\ \\mathrm{nF}$，理想截止頻率 $f_c = 1{,}591.55\\ \\mathrm{Hz}$：",
+      "charStart": 782,
+      "charEnd": 875,
+      "contentHash": "46b3ea478aa47997e9b804eeabaf595948626ff16071eb7285cbcef3bd50f927",
+      "contextNote": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-2295b522",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-2-4c1dff",
+      "sectionTitle": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **阻帶十分之一倍頻（$f/f_c = 0.1$，$159.2\\ \\mathrm{Hz}$）**：$|H| = 0.0995$（$-20.04\\ \\mathrm{dB}$），相位超前 $+84.3^\\circ$。",
+      "charStart": 971,
+      "charEnd": 1079,
+      "contentHash": "2295b52243174732067b3f4e16dfe87d8628d674043149806529d6964236c9a5",
+      "contextNote": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-bbfe74c9",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-2-4c1dff",
+      "sectionTitle": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **過渡帶（$f/f_c = 0.5$，$795.8\\ \\mathrm{Hz}$）**：$|H| = 0.4472$（$-6.99\\ \\mathrm{dB}$），相位超前 $+63.4^\\circ$。",
+      "charStart": 1080,
+      "charEnd": 1182,
+      "contentHash": "bbfe74c9efecd0040dc9c61f13437451f0ca9179dc1536f9b277fde9764cd7f1",
+      "contextNote": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-acb0f858",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-2-4c1dff",
+      "sectionTitle": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **截止頻率（$f/f_c = 1.0$，$1{,}591.5\\ \\mathrm{Hz}$）**：$|H| = 0.7071$（$-3.01\\ \\mathrm{dB}$，平方電壓比 $1/2$），相位超前 $+45.0^\\circ$。",
+      "charStart": 1183,
+      "charEnd": 1302,
+      "contentHash": "acb0f85839e00c344664de78dca4f1eeca5dce52402fffc9ab3092d18f37981a",
+      "contextNote": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-50cdaacf",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-2-4c1dff",
+      "sectionTitle": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照",
+      "paragraphIndex": 1,
+      "exactQuote": "- **通帶高頻（$f/f_c = 10.0$，$15{,}915.5\\ \\mathrm{Hz}$）**：$|H| = 0.9950$（$-0.04\\ \\mathrm{dB}$），相位超前 $+5.7^\\circ$。",
+      "charStart": 1303,
+      "charEnd": 1411,
+      "contentHash": "50cdaacf2718d42b7bd175ba74d4a6132115060c96f3be3aef27fada1319e6cf",
+      "contextNote": "2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照 · 第 2 段"
+    },
+    {
+      "sentenceId": "sent-5cd57d03",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-3-817ff5",
+      "sectionTitle": "3. 互動實驗：調整頻率比觀察高通波德圖與相位超前",
+      "paragraphIndex": 0,
+      "exactQuote": "在下方模擬器中，你可以切換四組頻率比預設或滑動 $f/f_c$，即時觀察振幅增益 $|H|$、分貝增益與相位超前角 $\\phi$。",
+      "charStart": 1854,
+      "charEnd": 1919,
+      "contentHash": "5cd57d03efe034d9516ed883214b55a3052c541096e517802385720a650cd5a1",
+      "contextNote": "3. 互動實驗：調整頻率比觀察高通波德圖與相位超前 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-7cae280b",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-4-039411",
+      "sectionTitle": "4. 模型邊界：後級負載阻抗與高頻寄生參數",
+      "paragraphIndex": 0,
+      "exactQuote": "上述轉移函數假設理想無負載輸出（輸出端開路、無後級並聯負載）且元件無寄生電感或等效串聯電阻（ESR）。",
+      "charStart": 1987,
+      "charEnd": 2038,
+      "contentHash": "7cae280b89769be243a0449293111bf170d134cbde8283bea37fb9452cebe0b1",
+      "contextNote": "4. 模型邊界：後級負載阻抗與高頻寄生參數 · 第 1 段"
+    },
+    {
+      "sentenceId": "sent-4a1108d1",
+      "articleId": "art-rc-highpass-cutoff",
+      "sectionId": "sec-4-039411",
+      "sectionTitle": "4. 模型邊界：後級負載阻抗與高頻寄生參數",
+      "paragraphIndex": 0,
+      "exactQuote": "實際電路中若後級並聯負載電阻 $R_L$，等效電阻會降為 $R \\parallel R_L$ 而使截止頻率上移；在極高射頻段，電容寄生電感亦會限制高頻通帶表現。",
+      "charStart": 2039,
+      "charEnd": 2119,
+      "contentHash": "4a1108d120a685946762da994e10786172fa525bcdd4fdcc5e38b8c456e7f231",
+      "contextNote": "4. 模型邊界：後級負載阻抗與高頻寄生參數 · 第 1 段"
     }
   ],
   "art-rc-lowpass-cutoff": [

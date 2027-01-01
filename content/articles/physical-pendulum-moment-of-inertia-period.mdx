@@ -1,0 +1,69 @@
+---
+id: "art-physical-pendulum-rod"
+slug: "physical-pendulum-moment-of-inertia-period"
+version: 1
+publishedDate: "2027-01-01"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "distributed_mass_oscillation"
+format: "depth"
+formatBadgeText: "古典力學"
+title: "均勻細長木棒從一端擺動，為何小角度週期比同長單擺更快？物理擺與有效擺長"
+subtitle: "從平行軸定理推導 L_eff = (L²/12 + d²)/d，看懂為何最短週期不在端點而在 d = L/√12"
+summary: "在無摩擦水平固定軸、忽略空氣阻力的小角度簡諧近似下，剛體物理擺（複擺）的週期為 T = 2π√(I/(mgd)) = 2π√(L_eff/g)。對長度 L 的均勻細長剛體棒，若轉軸距質心 d，由平行軸定理得有效擺長 L_eff = (L²/12 + d²)/d。以 L = 1.00 m、g = 9.81 m/s² 為例，端點懸掛（d = 0.500 m）時 L_eff = 0.667 m、T = 1.638 s，快於同長 1.00 m 理想單擺（2.006 s）；在 d = L/√12 ≈ 0.289 m 處達最短週期 1.524 s。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "物理擺"
+  - "轉動慣量"
+  - "平行軸定理"
+  - "有效擺長"
+  - "古典力學"
+difficultyLevel: "intro"
+interactiveComponent: "PhysicalPendulumSimulator"
+interactiveType: "physical_pendulum_rod"
+estimatedReadTimeMinutes: 9
+leadParagraph: "把一根 1 公尺長的均勻細長木棒從頂端釘在牆上讓它小角度擺動，再在旁邊掛一顆擺長同樣是 1 公尺的理想單擺。放手後你會發現，木棒竟然比單擺擺得明顯更快——而且如果把釘子往質心方向移一點，它還會擺得更快，直到過了某個臨界點才又突然變慢。"
+quoteLead: "物理擺的小角度週期只看有效擺長 L_eff = I/(md)——均勻細棒端點懸掛時相當於 2/3 長度的單擺，而在 d = L/√12 處達到最短週期極值。"
+authors:
+  - name: "MIRARI 古典力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kleppner-2013"
+    citation: "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139013963"
+    url: "https://doi.org/10.1017/CBO9781139013963"
+  - id: "ref-morin-2008"
+    citation: "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press."
+    doi: "10.1017/CBO9780511808951"
+    url: "https://doi.org/10.1017/CBO9780511808951"
+---
+
+## 1. 平行軸定理與有效擺長 L_eff
+
+考慮一根質量為 $m$、長度為 $L$ 的均勻細長剛體棒，繞距離質心為 $d$（$0 < d \le L/2$）的無摩擦水平固定軸作小角度擺動。由平行軸定理，木棒對轉軸的轉動慣量為 $I = \frac{1}{12}mL^2 + md^2$。在 $\sin\theta \approx \theta$ 的小角度簡諧近似下，恢復力矩 $\tau = -mgd\theta = I\ddot{\theta}$，給出週期 $T$ 與有效擺長 $L_{\mathrm{eff}}$：
+
+$$
+T = 2\pi\sqrt{\frac{I}{mgd}} = 2\pi\sqrt{\frac{L_{\mathrm{eff}}}{g}}, \qquad L_{\mathrm{eff}} = \frac{L^2/12 + d^2}{d} = \frac{L^2}{12d} + d
+$$
+
+由算幾不等式可知，$L_{\mathrm{eff}}$ 在 $d = L/\sqrt{12} \approx 0.289\,L$ 時達到最小值 $L/\sqrt{3} \approx 0.577\,L$；若將轉軸繼續逼近質心（$d \to 0$），恢復力矩趨近於零而轉動慣量維持有限，週期反而發散趨近無窮大。
+
+## 2. 長度 L = 1.00 m 均勻細棒的四組轉軸位置對照
+
+固定棒長 $L = 1.00\ \mathrm{m}$、$g = 9.81\ \mathrm{m/s^2}$（同長 $1.00\ \mathrm{m}$ 理想單擺小角度週期為 $2.006\ \mathrm{s}$）：
+
+- **端點懸掛（$d = 0.500\ \mathrm{m}$）**：$L_{\mathrm{eff}} = 0.667\ \mathrm{m}$（$2L/3$），週期 $T = 1.638\ \mathrm{s}$。
+- **偏外懸掛（$d = 0.400\ \mathrm{m}$）**：$L_{\mathrm{eff}} = 0.608\ \mathrm{m}$，週期 $T = 1.565\ \mathrm{s}$。
+- **最短週期極值（$d = 0.289\ \mathrm{m} \approx L/\sqrt{12}$）**：$L_{\mathrm{eff}} = 0.577\ \mathrm{m}$，週期達最小值 $T = 1.524\ \mathrm{s}$。
+- **靠近質心（$d = 0.150\ \mathrm{m}$）**：$L_{\mathrm{eff}} = 0.706\ \mathrm{m}$，週期反而拉長至 $T = 1.685\ \mathrm{s}$。
+
+## 3. 互動實驗：移動轉軸位置觀察最短週期凹谷
+
+在下方模擬器中，你可以切換四組轉軸位置或滑動 $d$（$0.10\text{–}0.50\ \mathrm{m}$），即時觀察週期 $T$ 在 $d \approx 0.289\ \mathrm{m}$ 處呈現明顯極小值凹谷。
+
+<InteractiveExperiment id="PhysicalPendulumSimulator" />
+
+## 4. 模型邊界：大振幅非線性與空氣阻尼
+
+上述 $T = 2\pi\sqrt{L_{\mathrm{eff}}/g}$ 僅成立於小角度簡諧近似、剛體無形變、轉軸無摩擦且忽略空氣阻力與浮力。若擺角過大，週期會隨振幅增加而略微拉長；真實細棒的有限截面寬度也會使質心轉動慣量略大於理想一維細棒的 $mL^2/12$。

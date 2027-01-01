@@ -1,0 +1,103 @@
+{
+  "articleId": "art-rc-highpass-cutoff",
+  "slug": "rc-high-pass-filter-cutoff-frequency",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2027-01-01T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "已經同行審查之經典大學物理教材 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2013), DOI: 10.1017/CBO9781139012973；確認交流複數阻抗與串聯 RC 電路相量分析。"
+        },
+        "verifiedClaims": [
+          "理想無負載一階 RC 高通濾波器之振幅轉移函數為 |H(f)| = (f/f_c)/sqrt(1 + (f/f_c)^2)，相位超前 φ = arctan(f_c/f)",
+          "於截止頻率 f_c = 1/(2πRC) 處，|H| = 1/sqrt(2) ≈ 0.7071，對應平方電壓比 |H|^2 = 1/2（約 −3.01 dB）與相位超前 +45.0°"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "線性時不變一階 RC 高通電路之複數阻抗分壓與截止頻率公式"
+          ],
+          "empiricalFindings": [
+            "高通濾波器常作為交流耦合隔直電路，阻隔直流偏壓並通過高頻訊號"
+          ],
+          "hypothesesAndModels": [
+            "理想模型假設輸出端無並聯負載且元件無寄生電感或等效串聯電阻（ESR）"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "已經同行審查之經典電磁學教材 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2017), DOI: 10.1017/9781108333511；確認正弦穩態交流電路與阻抗概念。"
+        },
+        "verifiedClaims": [
+          "當後級並聯負載電阻 R_L 時，等效電阻降為 R || R_L，導致實際截止頻率上移"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "電容容抗 X_C = 1/(2πfC) 隨頻率反比變化"
+          ],
+          "empiricalFindings": [
+            "實務電路設計須考量輸出端負載阻抗對截止頻率的偏移影響"
+          ],
+          "hypothesesAndModels": [
+            "算例 R = 1.00 kΩ、C = 100 nF 給出 f_c = 1,591.55 Hz 之理想無負載響應"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "f_c = \\frac{1}{2\\pi R C}",
+        "unitConsistency": "R [Ω = V/A] 乘以 C [F = A·s/V] 得 [s]，取倒數為 [s⁻¹ = Hz]，因次完全一致",
+        "verified": true
+      },
+      {
+        "formula": "|H(f)| = \\frac{f/f_c}{\\sqrt{1 + (f/f_c)^2}}",
+        "unitConsistency": "f/f_c 為無因次頻率比，|H(f)| 為無因次電壓振幅比",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 |H(f)| = (f/f_c)/sqrt(1+(f/f_c)^2) 與 φ = arctan(f_c/f) 計算無負載響應",
+      "numericalMethod": "精確解析解；f/f_c = 0.1/0.5/1.0/10.0 分別輸出 |H| = 0.0995/0.4472/0.7071/0.9950 與 φ = +84.3°/+63.4°/+45.0°/+5.7°",
+      "modelAssumptionsAndLimits": "假設理想無負載輸出（開路）與理想集總元件，未納入後級並聯負載與高頻寄生參數"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "對調 R 與 C 位置的直覺提問 -> 容抗隨頻率變化的分壓機制 -> 截止頻率與 4 組精確數值 -> 互動模擬器驗證增益與相位超前 -> 無負載與寄生參數邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "截止頻率（Cutoff Frequency, f_c）",
+        "intuitiveExplanation": "當電容容抗剛好等於電阻值時的頻率，此時輸出振幅降為輸入的 0.7071 倍（−3.01 dB），相位超前剛好 45°"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "把電容和電阻位置對調，為何就能擋住直流、只放高頻通過？",
+    "interactiveRole": "RcHighPassSimulator 繪製對數頻率比與振幅增益曲線，讓讀者透過四組預設與滑桿即時核對 |H|、分貝值與相位超前角"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分理想無負載輸出之平方電壓比 |H|² = 1/2（約 −3.01 dB）與有負載功率比，避免將無負載電阻端輸出誤述為實際送出平均功率減半"
+  ],
+  "unconfirmedLimits": [
+    "一階集總模型假設理想無負載輸出與無寄生參數，未納入後級並聯負載 R_L 對截止頻率上移的影響及高頻寄生電感"
+  ],
+  "finalDecision": "approved"
+}

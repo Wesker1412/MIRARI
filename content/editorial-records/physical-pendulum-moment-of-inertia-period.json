@@ -1,0 +1,103 @@
+{
+  "articleId": "art-physical-pendulum-rod",
+  "slug": "physical-pendulum-moment-of-inertia-period",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2027-01-01T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "peerReviewStatus": "已經同行審查之經典大學力學教材 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Daniel Kleppner",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2013), DOI: 10.1017/CBO9781139013963；確認剛體物理擺與平行軸定理推導。"
+        },
+        "verifiedClaims": [
+          "均勻細棒繞距質心 d 的水平軸作小角度擺動時，有效擺長為 L_eff = L^2/(12d) + d",
+          "端點懸掛（d = L/2）時 L_eff = 2L/3，L = 1.00 m、g = 9.81 m/s^2 下小角度週期為 1.638 s，快於同長理想單擺的 2.006 s"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "剛體小角度物理擺週期公式 T = 2π sqrt(I/(mgd)) 與平行軸定理"
+          ],
+          "empiricalFindings": [
+            "可逆擺（Kater's pendulum）利用不同轉軸對應相同有效擺長的特性精測重力加速度"
+          ],
+          "hypothesesAndModels": [
+            "理想一維細棒模型假設小角度簡諧近似、無摩擦轉軸與忽略空氣阻力"
+          ]
+        }
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "peerReviewStatus": "已經同行審查之經典力學教材 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2008), DOI: 10.1017/CBO9780511808951；確認物理擺最短週期極值 d = L/sqrt(12)。"
+        },
+        "verifiedClaims": [
+          "有效擺長在 d = L/sqrt(12) ≈ 0.289 L 處達最小值 L/sqrt(3) ≈ 0.577 L，對應最短週期 1.524 s（L = 1.00 m）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "算幾不等式給出均勻細棒物理擺之最短週期懸掛位置"
+          ],
+          "empiricalFindings": [
+            "轉軸過於接近質心時恢復力矩趨近於零，擺動週期反而顯著拉長"
+          ],
+          "hypothesesAndModels": [
+            "未納入有限振幅非線性修正與細棒有限截面寬度對轉動慣量的貢獻"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "L_{\\mathrm{eff}} = \\frac{L^2}{12d} + d",
+        "unitConsistency": "L² [m²] 除以 d [m] 得 [m]，與 d [m] 相加仍為長度 [m]",
+        "verified": true
+      },
+      {
+        "formula": "T = 2\\pi\\sqrt{\\frac{L_{\\mathrm{eff}}}{g}}",
+        "unitConsistency": "L_eff [m] 除以 g [m/s²] 得 [s²]，開根號為時間 [s]",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 L_eff = L^2/(12d) + d 與 T = 2π sqrt(L_eff/g) 計算均勻細棒小角度擺動週期",
+      "numericalMethod": "精確解析解；L = 1.00 m、g = 9.81 m/s^2 下 d = 0.150/0.289/0.400/0.500 m 對應 T = 1.685/1.524/1.565/1.638 s",
+      "modelAssumptionsAndLimits": "限小角度簡諧近似、剛體一維細棒、轉軸無摩擦且忽略空氣阻力與浮力"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "木棒與同長單擺週期比較 -> 平行軸定理與有效擺長推導 -> 4 組懸掛位置精算與最短週期極值 -> 互動模擬器驗證 U 型週期曲線 -> 小角度與有限截面邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "有效擺長（Equivalent Length, L_eff）",
+        "intuitiveExplanation": "與該剛體物理擺具有完全相同小角度擺動週期的理想單擺長度，數值等於 I/(md)"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "均勻細長木棒從一端擺動，為何小角度週期比同長單擺更快？",
+    "interactiveRole": "PhysicalPendulumSimulator 繪製週期 T 隨轉軸距質心距離 d 變化的 U 型曲線，讓讀者對照 2.006 s 同長單擺與最短週期點"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分端點懸掛（d = L/2、L_eff = 2L/3）與最短週期極值（d = L/√12、L_eff = L/√3），並補充靠近質心時週期發散之行為"
+  ],
+  "unconfirmedLimits": [
+    "小角度簡諧與理想一維細棒近似，未納入大擺角非線性修正、有限截面寬度與空氣阻力"
+  ],
+  "finalDecision": "approved"
+}

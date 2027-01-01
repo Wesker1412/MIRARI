@@ -5793,6 +5793,39 @@
     ]
   },
   {
+    "articleId": "art-magnetic-dipole-torque",
+    "slug": "magnetic-dipole-torque-current-loop",
+    "title": "通電矩形線圈放進均勻磁場為何會自動轉動？磁偶極矩與磁力矩 τ = μB sinθ",
+    "knowledgePoints": [
+      {
+        "id": "kp-mag-torque-1",
+        "label": "均勻磁場中的磁力矩與最大力矩角",
+        "suggestedQuestion": "載流線圈在均勻磁場中何時磁力矩最大，何時達穩定平衡？",
+        "keywords": [
+          "磁偶極矩",
+          "磁力矩",
+          "最大力矩",
+          "穩定平衡"
+        ],
+        "plainExplanation": "當磁偶極矩方向與磁場垂直（θ = 90°，即線圈平面平行磁場）時力臂最大，磁力矩達最大值 μB；當 θ = 0° 時力矩歸零且磁偶極位能最低，為穩定平衡位置。",
+        "anchorSentenceId": "sent-4e5f3504"
+      },
+      {
+        "id": "kp-mag-torque-2",
+        "label": "均勻場淨磁力為零與場梯度平移力",
+        "suggestedQuestion": "載流線圈在磁場中永遠只會轉動而不會整體平移嗎？",
+        "keywords": [
+          "均勻磁場",
+          "淨磁力",
+          "磁場梯度",
+          "反電動勢"
+        ],
+        "plainExplanation": "淨磁力為零僅成立於均勻靜磁場；若磁場在空間中存在梯度，磁偶極子還會額外受到淨平移力 F = ∇(μ·B)。",
+        "anchorSentenceId": "sent-500cf8ab"
+      }
+    ]
+  },
+  {
     "articleId": "art-magnetic-reconnection",
     "slug": "magnetic-reconnection-sweet-parker-petschek",
     "title": "磁重聯（Magnetic Reconnection）：磁力線如何瞬間剪斷並引爆百萬度日冕閃焰？",
@@ -7191,6 +7224,39 @@
     ]
   },
   {
+    "articleId": "art-physical-pendulum-rod",
+    "slug": "physical-pendulum-moment-of-inertia-period",
+    "title": "均勻細長木棒從一端擺動，為何小角度週期比同長單擺更快？物理擺與有效擺長",
+    "knowledgePoints": [
+      {
+        "id": "kp-phys-pend-1",
+        "label": "端點懸掛的有效擺長 2L/3",
+        "suggestedQuestion": "均勻細長木棒從一端懸掛時，有效擺長與小角度週期為何比同長單擺更短？",
+        "keywords": [
+          "物理擺",
+          "有效擺長",
+          "平行軸定理",
+          "小角度週期"
+        ],
+        "plainExplanation": "均勻細棒質量均勻分布而非全集中於底端，從一端懸掛時有效擺長為 2L/3；對 1.00 m 木棒而言有效擺長僅 0.667 m，小角度週期為 1.638 s，快於同長理想單擺的 2.006 s。",
+        "anchorSentenceId": "sent-1660b548"
+      },
+      {
+        "id": "kp-phys-pend-2",
+        "label": "最短週期極值與靠近質心發散",
+        "suggestedQuestion": "把細棒的轉軸移到哪裡會擺得最快？如果再靠近質心會發生什麼事？",
+        "keywords": [
+          "最短週期",
+          "算幾不等式",
+          "質心",
+          "恢復力矩"
+        ],
+        "plainExplanation": "由算幾不等式可得轉軸距質心 d = L/√12 ≈ 0.289 L 時有效擺長達最小值 0.577 L（週期最快）；若繼續逼近質心，恢復力矩趨近於零，週期反而會拉長並發散。",
+        "anchorSentenceId": "sent-ca521e3b"
+      }
+    ]
+  },
+  {
     "articleId": "art-projectile-optimal-angle",
     "slug": "projectile-motion-optimal-launch-angle",
     "title": "無空氣阻力平地斜拋為何在 45° 射程最遠，30° 與 60° 落點又剛好相同？斜拋運動",
@@ -7787,6 +7853,39 @@
         ],
         "plainExplanation": "Hodgkin & Rushton（1946）以並聯 RC 模型定義神經膜時間常數 τ_m = R_m C_m，決定閾下突觸輸入的時間總和；但跨越閾值觸發電壓門控離子通道時須改用非線性模型。",
         "anchorSentenceId": "sent-a9d0c93e"
+      }
+    ]
+  },
+  {
+    "articleId": "art-rc-highpass-cutoff",
+    "slug": "rc-high-pass-filter-cutoff-frequency",
+    "title": "把電容和電阻位置對調，為何就能擋住直流、只放高頻通過？RC 高通濾波器",
+    "knowledgePoints": [
+      {
+        "id": "kp-rc-hpf-1",
+        "label": "高通截止頻率與 −3 dB 平方電壓比",
+        "suggestedQuestion": "在 RC 高通濾波器的截止頻率處，輸出電壓與相位各是多少？",
+        "keywords": [
+          "RC高通濾波器",
+          "截止頻率",
+          "平方電壓比",
+          "相位超前"
+        ],
+        "plainExplanation": "在截止頻率 f_c = 1/(2πRC) 時，電容容抗剛好等於電阻值，理想無負載輸出振幅為輸入的 1/√2 ≈ 0.7071 倍（平方電壓比 1/2，約 −3.01 dB），且輸出相位超前輸入 +45.0°。",
+        "anchorSentenceId": "sent-c76e05d0"
+      },
+      {
+        "id": "kp-rc-hpf-2",
+        "label": "無負載假設與後級負載效應",
+        "suggestedQuestion": "如果在 RC 高通濾波器的輸出端並聯後級負載電阻，截止頻率會怎麼變？",
+        "keywords": [
+          "無負載輸出",
+          "並聯負載",
+          "等效電阻",
+          "寄生電感"
+        ],
+        "plainExplanation": "標準轉移函數假設輸出端開路無負載；若後級並聯負載電阻 R_L，等效電阻會降為 R || R_L，使實際截止頻率上移。",
+        "anchorSentenceId": "sent-4a1108d1"
       }
     ]
   },

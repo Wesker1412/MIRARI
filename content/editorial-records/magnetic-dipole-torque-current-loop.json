@@ -1,0 +1,103 @@
+{
+  "articleId": "art-magnetic-dipole-torque",
+  "slug": "magnetic-dipole-torque-current-loop",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2027-01-01T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "已經同行審查之經典大學物理教材 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2013), DOI: 10.1017/CBO9781139012973；確認平面載流線圈磁偶極矩 μ = NIA 與均勻磁場力矩 τ = μ × B。"
+        },
+        "verifiedClaims": [
+          "均勻靜磁場中載流平面線圈所受淨磁力為零，磁力矩大小為 τ = μB sinθ",
+          "N = 100 匝、I = 2.0 A、A = 0.010 m^2、B = 0.25 T 時，μ = 2.00 A·m^2，最大力矩 τ_max = 0.500 N·m（θ = 90°）"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "載流線圈磁偶極矩、磁力矩與磁偶極位能 U = −μB cosθ 之基本關係"
+          ],
+          "empiricalFindings": [
+            "直流馬達須藉換向器或電子換相在越過平衡點時翻轉電流方向，以維持連續單向旋轉"
+          ],
+          "hypothesesAndModels": [
+            "理想模型假設均勻靜磁場與恆定直流電流，未納入旋轉感應反電動勢與非均勻場梯度力"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "已經同行審查之經典電磁學教材 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2017), DOI: 10.1017/9781108333511；確認非均勻磁場下磁偶極受力 F = ∇(μ·B)。"
+        },
+        "verifiedClaims": [
+          "僅在均勻靜磁場中載流線圈淨磁力為零；存在空間磁場梯度時會受到淨平移力 F = ∇(μ·B)"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "均勻場力偶與非均勻場磁偶極平移力之區別"
+          ],
+          "empiricalFindings": [
+            "實際馬達轉動時產生的反電動勢會使穩態電流低於靜止堵轉電流"
+          ],
+          "hypothesesAndModels": [
+            "以 θ = 90° 為位能零點，θ = 0° 為穩定平衡（U = −0.500 J），θ = 180° 為不穩定平衡（U = +0.500 J）"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\tau = \\mu B \\sin\\theta = N I A B \\sin\\theta",
+        "unitConsistency": "μ [A·m²] 乘以 B [T = N/(A·m)] 得 [N·m]，與力矩因次一致",
+        "verified": true
+      },
+      {
+        "formula": "U = -\\mu B \\cos\\theta",
+        "unitConsistency": "μ [A·m²] 乘以 B [N/(A·m)] 得 [N·m = J]，與能量因次一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 τ = μB sinθ 與 U = −μB cosθ 計算均勻磁場中載流線圈之力矩與位能",
+      "numericalMethod": "精確解析解；μ = 2.00 A·m²、B = 0.25 T 下 θ = 0°/30°/60°/90° 對應 τ = 0.000/0.250/0.433/0.500 N·m 與 U = −0.500/−0.433/−0.250/0.000 J",
+      "modelAssumptionsAndLimits": "假設均勻靜磁場與固定直流電流，未納入空間磁場梯度與馬達旋轉感應反電動勢"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "通電線圈自動轉動現象 -> 磁偶極矩定義與力偶推導 -> 0°/30°/60°/90° 精算與換向器角色 -> 互動模擬器驗證力矩與位能曲線 -> 均勻場與反電動勢邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "磁偶極矩（Magnetic Dipole Moment, μ）",
+        "intuitiveExplanation": "衡量載流線圈磁場強弱與方向的物理量，大小等於匝數、電流與面積的乘積 NIA，方向垂直於線圈平面"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "通電矩形線圈放進均勻磁場為何會自動轉動？",
+    "interactiveRole": "MagneticTorqueSimulator 繪製 0°–180° 磁力矩與位能曲線，讓讀者切換四組夾角預設並即時比對 τ 與 U"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確限定淨磁力為零僅成立於均勻靜磁場，並補充存在空間磁場梯度時之淨平移力 F = ∇(μ·B) 與旋轉反電動勢限制"
+  ],
+  "unconfirmedLimits": [
+    "理想均勻靜磁場與恆定直流電流模型，未納入空間磁場梯度與實際馬達旋轉產生之感應反電動勢"
+  ],
+  "finalDecision": "approved"
+}

@@ -183,6 +183,9 @@ import { ConicalPendulumSimulator } from '../article/ConicalPendulumSimulator';
 import { MotionalEmfSimulator } from '../article/MotionalEmfSimulator';
 import { EllipticalOrbitSimulator } from '../article/EllipticalOrbitSimulator';
 import { LcOscillatorSimulator } from '../article/LcOscillatorSimulator';
+import { RcHighPassSimulator } from '../article/RcHighPassSimulator';
+import { PhysicalPendulumSimulator } from '../article/PhysicalPendulumSimulator';
+import { MagneticTorqueSimulator } from '../article/MagneticTorqueSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -2076,6 +2079,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['LC振盪器', '諧振頻率', '電場能', '磁場能'],
     component: LcOscillatorSimulator,
+  },
+  RcHighPassSimulator: {
+    id: 'RcHighPassSimulator',
+    nameZh: '一階 RC 高通濾波器頻率響應模擬器',
+    descriptionZh: '固定 R=1.00 kΩ、C=100 nF（f_c=1,591.55 Hz），繪製高通波德增益圖並顯示振幅比、分貝衰減與相位超前角。',
+    parameters: [],
+    keyConcepts: ['RC高通濾波器', '截止頻率', '交流耦合', '相位超前'],
+    component: RcHighPassSimulator,
+  },
+  PhysicalPendulumSimulator: {
+    id: 'PhysicalPendulumSimulator',
+    nameZh: '均勻細棒物理擺模擬器',
+    descriptionZh: '固定棒長 L=1.00 m、g=9.81 m/s²，移動轉軸距質心距離 d 觀察有效擺長與小角度週期在 d ≈ 0.289 m 達最小值。',
+    parameters: [],
+    keyConcepts: ['物理擺', '轉動慣量', '平行軸定理', '有效擺長'],
+    component: PhysicalPendulumSimulator,
+  },
+  MagneticTorqueSimulator: {
+    id: 'MagneticTorqueSimulator',
+    nameZh: '通電線圈磁力矩與位能模擬器',
+    descriptionZh: '固定 μ=2.00 A·m²、B=0.25 T，調整夾角 θ 觀察磁力矩 τ=μB sinθ 與磁偶極位能 U=−μB cosθ 之變化。',
+    parameters: [],
+    keyConcepts: ['磁偶極矩', '磁力矩', '通電線圈', '直流馬達'],
+    component: MagneticTorqueSimulator,
   },
 };
 

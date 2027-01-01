@@ -1,0 +1,33 @@
+{
+  "articleId": "art-rc-highpass-cutoff",
+  "slug": "rc-high-pass-filter-cutoff-frequency",
+  "title": "把電容和電阻位置對調，為何就能擋住直流、只放高頻通過？RC 高通濾波器",
+  "knowledgePoints": [
+    {
+      "id": "kp-rc-hpf-1",
+      "label": "高通截止頻率與 −3 dB 平方電壓比",
+      "suggestedQuestion": "在 RC 高通濾波器的截止頻率處，輸出電壓與相位各是多少？",
+      "keywords": [
+        "RC高通濾波器",
+        "截止頻率",
+        "平方電壓比",
+        "相位超前"
+      ],
+      "plainExplanation": "在截止頻率 f_c = 1/(2πRC) 時，電容容抗剛好等於電阻值，理想無負載輸出振幅為輸入的 1/√2 ≈ 0.7071 倍（平方電壓比 1/2，約 −3.01 dB），且輸出相位超前輸入 +45.0°。",
+      "anchorSentenceId": "sent-c76e05d0"
+    },
+    {
+      "id": "kp-rc-hpf-2",
+      "label": "無負載假設與後級負載效應",
+      "suggestedQuestion": "如果在 RC 高通濾波器的輸出端並聯後級負載電阻，截止頻率會怎麼變？",
+      "keywords": [
+        "無負載輸出",
+        "並聯負載",
+        "等效電阻",
+        "寄生電感"
+      ],
+      "plainExplanation": "標準轉移函數假設輸出端開路無負載；若後級並聯負載電阻 R_L，等效電阻會降為 R || R_L，使實際截止頻率上移。",
+      "anchorSentenceId": "sent-4a1108d1"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+---
+id: "art-rc-highpass-cutoff"
+slug: "rc-high-pass-filter-cutoff-frequency"
+version: 1
+publishedDate: "2027-01-01"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "frequency_domain_highpass"
+format: "depth"
+formatBadgeText: "電磁學與電路"
+title: "把電容和電阻位置對調，為何就能擋住直流、只放高頻通過？RC 高通濾波器"
+subtitle: "從容抗分壓推導 |H(f)| = (f/f_c)/√(1+(f/f_c)²)，看懂 −3.01 dB 截止點與相位超前 +45°"
+summary: "在無負載理想一階 RC 高通濾波器中，訊號經串聯電容 C 後從電阻 R 兩端取輸出，因直流與低頻面對極大容量電抗 X_C = 1/(2πfC) 而被阻擋，輸出電壓比為 |H(f)| = (f/f_c)/√(1 + (f/f_c)²)，截止頻率 f_c = 1/(2πRC)。以 R = 1.00 kΩ、C = 100 nF（f_c = 1,591.55 Hz）為例，f = f_c 時振幅比 0.7071（平方電壓比 |H|² = 1/2、−3.01 dB，相位超前 +45.0°），f = 0.1 f_c 降至 0.0995（−20.04 dB）。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "RC高通濾波器"
+  - "截止頻率"
+  - "交流耦合"
+  - "相位超前"
+  - "電路物理"
+difficultyLevel: "intro"
+interactiveComponent: "RcHighPassSimulator"
+interactiveType: "rc_high_pass_filter"
+estimatedReadTimeMinutes: 9
+leadParagraph: "只把串聯的電阻與電容交換輸出位置——改從電阻兩端取輸出——整條電路的頻率性格就徹底翻轉：直流偏壓被電容完全擋下，低頻大幅衰減，高頻訊號卻能順暢通過。這正是音響高音分音與放大器交流耦合的經典起點。"
+quoteLead: "在無負載理想一階 RC 高通濾波器中，截止頻率 f_c = 1/(2πRC) 處振幅比為 1/√2（平方電壓比 1/2、−3.01 dB），且輸出相位超前輸入 +45.0°。"
+authors:
+  - name: "MIRARI 電磁學與電路組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 容抗分壓與相位超前
+
+在理想串聯 RC 高通電路中，正弦輸入 $V_{\mathrm{in}}$ 經由電容 $C$ 與電阻 $R$ 串聯，並從電阻 $R$ 兩端取無負載輸出 $V_{\mathrm{out}}$。由於電容容抗 $X_C = 1/(2\pi f C)$ 在直流（$f = 0$）時趨近無窮大而在高頻時趨近於零，直流與低頻壓降幾乎全落在電容上，高頻則幾乎完整出現在電阻兩端。由複數阻抗分壓可得振幅增益 $|H(f)|$ 與相位差 $\phi(f)$：
+
+$$
+f_c = \frac{1}{2\pi R C}, \qquad |H(f)| = \frac{f/f_c}{\sqrt{1 + (f/f_c)^2}}, \qquad \phi(f) = +\arctan\left(\frac{f_c}{f}\right)
+$$
+
+在截止頻率 $f = f_c$ 時，$X_C = R$，振幅比為 $1/\sqrt{2} \approx 0.7071$，對應平方電壓比 $|H|^2 = 1/2$（約 $-3.01\ \mathrm{dB}$，在相同電阻性參考阻抗下對應半功率比；理想無負載開路端平均輸出實功率為零），且輸出相位超前輸入 $+45.0^\circ$。
+
+## 2. R = 1.00 kΩ、C = 100 nF 的四組頻率對照
+
+取 $R = 1.00\ \mathrm{k\Omega}$、$C = 100\ \mathrm{nF}$，理想截止頻率 $f_c = 1{,}591.55\ \mathrm{Hz}$：
+
+- **阻帶十分之一倍頻（$f/f_c = 0.1$，$159.2\ \mathrm{Hz}$）**：$|H| = 0.0995$（$-20.04\ \mathrm{dB}$），相位超前 $+84.3^\circ$。
+- **過渡帶（$f/f_c = 0.5$，$795.8\ \mathrm{Hz}$）**：$|H| = 0.4472$（$-6.99\ \mathrm{dB}$），相位超前 $+63.4^\circ$。
+- **截止頻率（$f/f_c = 1.0$，$1{,}591.5\ \mathrm{Hz}$）**：$|H| = 0.7071$（$-3.01\ \mathrm{dB}$，平方電壓比 $1/2$），相位超前 $+45.0^\circ$。
+- **通帶高頻（$f/f_c = 10.0$，$15{,}915.5\ \mathrm{Hz}$）**：$|H| = 0.9950$（$-0.04\ \mathrm{dB}$），相位超前 $+5.7^\circ$。
+
+## 3. 互動實驗：調整頻率比觀察高通波德圖與相位超前
+
+在下方模擬器中，你可以切換四組頻率比預設或滑動 $f/f_c$，即時觀察振幅增益 $|H|$、分貝增益與相位超前角 $\phi$。
+
+<InteractiveExperiment id="RcHighPassSimulator" />
+
+## 4. 模型邊界：後級負載阻抗與高頻寄生參數
+
+上述轉移函數假設理想無負載輸出（輸出端開路、無後級並聯負載）且元件無寄生電感或等效串聯電阻（ESR）。實際電路中若後級並聯負載電阻 $R_L$，等效電阻會降為 $R \parallel R_L$ 而使截止頻率上移；在極高射頻段，電容寄生電感亦會限制高頻通帶表現。

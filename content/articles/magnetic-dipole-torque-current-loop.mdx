@@ -1,0 +1,69 @@
+---
+id: "art-magnetic-dipole-torque"
+slug: "magnetic-dipole-torque-current-loop"
+version: 1
+publishedDate: "2027-01-01"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "electromechanical_torque_alignment"
+format: "depth"
+formatBadgeText: "電磁學"
+title: "通電矩形線圈放進均勻磁場為何會自動轉動？磁偶極矩與磁力矩 τ = μB sinθ"
+subtitle: "從安培力偶推導磁力矩 τ = NIAB sinθ 與位能 U = −μB cosθ，看懂直流馬達旋轉的起點"
+summary: "在均勻靜磁場 B 中，匝數為 N、面積為 A、通以穩定直流電流 I 的剛性平面線圈所受淨磁力為零，但兩側邊受等大反向安培力形成力偶，產生磁力矩大小 τ = μB sinθ 與磁偶極位能 U = −μB cosθ，其中磁偶極矩 μ = NIA，θ 為 μ 與 B 之夾角。以 N = 100、I = 2.0 A、A = 0.010 m²（μ = 2.00 A·m²）、B = 0.25 T 為例，θ = 0° 時 τ = 0.000 N·m（穩定平衡 U = −0.500 J），30° 時 0.250 N·m，60° 時 0.433 N·m，90° 時達最大力矩 0.500 N·m。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "磁偶極矩"
+  - "磁力矩"
+  - "通電線圈"
+  - "直流馬達"
+  - "電磁學"
+difficultyLevel: "intro"
+interactiveComponent: "MagneticTorqueSimulator"
+interactiveType: "magnetic_dipole_torque"
+estimatedReadTimeMinutes: 9
+leadParagraph: "把一個通電矩形線圈放進均勻磁場裡，整組線圈不會往任何方向飛走（淨磁力為零），卻會像指南針一樣自動扭轉直到線圈法向量對齊磁場方向。這股由安培力偶產生的磁力矩，正是電動馬達與動圈式電流表的核心驅動力。"
+quoteLead: "均勻磁場對閉合通電線圈的淨力為零，但磁力矩 τ = μB sinθ 會把磁偶極矩 μ 拉向磁場方向，直到 θ = 0° 的最低位能穩定平衡。"
+authors:
+  - name: "MIRARI 電磁學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 磁偶極矩、力偶與位能
+
+考慮一個匝數為 $N$、截面積為 $A$、通以穩定直流電流 $I$ 的剛性平面線圈，定義其磁偶極矩大小為 $\mu = N I A$，方向依右手定則垂直於線圈平面。當此線圈置於均勻靜磁場 $\mathbf{B}$ 中時，線圈所受淨磁力為零，但對邊所受等大反向的安培力會形成力偶 $\boldsymbol{\tau} = \boldsymbol{\mu} \times \mathbf{B}$。設 $\theta$ 為 $\boldsymbol{\mu}$ 與 $\mathbf{B}$ 的夾角，力矩大小與磁偶極位能（採 $\theta = 90^\circ$ 為位能零點）分別為：
+
+$$
+\mu = N I A, \qquad \tau = \mu B \sin\theta, \qquad U = -\mu B \cos\theta
+$$
+
+當 $\theta = 90^\circ$（線圈平面平行於磁場）時力臂最大，磁力矩達最大值 $\tau_{\max} = \mu B$；當 $\theta = 0^\circ$ 時力矩歸零且位能最低（$U = -\mu B$），為穩定平衡。這也是直流馬達必須配設換向器（或電子換相）在越過平衡點時翻轉電流方向，才能持續朝同一方向旋轉的原因。
+
+## 2. μ = 2.00 A·m²、B = 0.25 T 的四組夾角對照
+
+固定 $N = 100$ 匝、$I = 2.0\ \mathrm{A}$、$A = 0.010\ \mathrm{m^2}$（$\mu = 2.00\ \mathrm{A\cdot m^2}$）與均勻磁場 $B = 0.25\ \mathrm{T}$（最大力矩 $0.500\ \mathrm{N\cdot m}$）：
+
+- **穩定平衡（$\theta = 0^\circ$）**：$\tau = 0.000\ \mathrm{N\cdot m}$，$U = -0.500\ \mathrm{J}$。
+- **小夾角（$\theta = 30^\circ$）**：$\tau = 0.250\ \mathrm{N\cdot m}$（最大值的一半），$U = -0.433\ \mathrm{J}$。
+- **大夾角（$\theta = 60^\circ$）**：$\tau = 0.433\ \mathrm{N\cdot m}$，$U = -0.250\ \mathrm{J}$。
+- **最大力矩（$\theta = 90^\circ$）**：$\tau = 0.500\ \mathrm{N\cdot m}$，$U = 0.000\ \mathrm{J}$。
+
+## 3. 互動實驗：旋轉線圈夾角觀察磁力矩與位能
+
+在下方模擬器中，你可以切換四組夾角預設或滑動 $\theta$（$0^\circ\text{–}180^\circ$），即時觀察磁力矩 $\tau = \mu B \sin\theta$ 與位能 $U = -\mu B \cos\theta$ 的變化。
+
+<InteractiveExperiment id="MagneticTorqueSimulator" />
+
+## 4. 模型邊界：非均勻磁場淨力與反電動勢
+
+上述淨磁力為零的結論僅成立於均勻靜磁場；若磁場在空間中存在梯度，磁偶極子還會額外受到淨平移力 $\mathbf{F} = \nabla(\boldsymbol{\mu}\cdot\mathbf{B})$。此外，實際馬達線圈旋轉時會產生感應反電動勢，使穩態電流低於靜止堵轉電流。
