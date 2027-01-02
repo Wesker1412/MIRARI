@@ -186,6 +186,9 @@ import { LcOscillatorSimulator } from '../article/LcOscillatorSimulator';
 import { RcHighPassSimulator } from '../article/RcHighPassSimulator';
 import { PhysicalPendulumSimulator } from '../article/PhysicalPendulumSimulator';
 import { MagneticTorqueSimulator } from '../article/MagneticTorqueSimulator';
+import { ConcaveMirrorSimulator } from '../article/ConcaveMirrorSimulator';
+import { InclineFrictionSimulator } from '../article/InclineFrictionSimulator';
+import { GaussSphereSimulator } from '../article/GaussSphereSimulator';
 
 export interface InteractiveParameterMeta {
   name: string;
@@ -2103,6 +2106,30 @@ export const INTERACTIVE_COMPONENTS: Record<string, InteractiveComponentMeta> = 
     parameters: [],
     keyConcepts: ['磁偶極矩', '磁力矩', '通電線圈', '直流馬達'],
     component: MagneticTorqueSimulator,
+  },
+  ConcaveMirrorSimulator: {
+    id: 'ConcaveMirrorSimulator',
+    nameZh: '近軸凹面鏡成像模擬器',
+    descriptionZh: '固定焦距 f = 20.0 cm，移動物距 d_o 觀察像距 d_i、橫向放大率 m 與焦點內外實像／虛像切換。',
+    parameters: [],
+    keyConcepts: ['凹面鏡', '面鏡成像公式', '實像與虛像', '近軸近似'],
+    component: ConcaveMirrorSimulator,
+  },
+  InclineFrictionSimulator: {
+    id: 'InclineFrictionSimulator',
+    nameZh: '斜面靜摩擦力與臨界角模擬器',
+    descriptionZh: '固定 m=2.00 kg、g=9.81 m/s²、μ_s=0.50，即時比較沿斜面下滑分量 mg sinθ 與最大靜摩擦力 μ_s mg cosθ 的交會臨界角。',
+    parameters: [],
+    keyConcepts: ['靜摩擦力', '斜面力學', '臨界角', '正向力'],
+    component: InclineFrictionSimulator,
+  },
+  GaussSphereSimulator: {
+    id: 'GaussSphereSimulator',
+    nameZh: '均勻帶電絕緣實心球電場模擬器',
+    descriptionZh: '以 R=0.10 m、Q=1.00 μC 為例，繪製球內線性成長（E ∝ r）與球外平方反比衰減（E ∝ 1/r²）的歸一化電場曲線。',
+    parameters: [],
+    keyConcepts: ['高斯定律', '球對稱電場', '絕緣帶電球', '平方反比律'],
+    component: GaussSphereSimulator,
   },
 };
 

@@ -1,0 +1,98 @@
+{
+  "articleId": "art-static-friction-incline",
+  "slug": "static-friction-incline-critical-angle",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2027-01-02T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-kleppner-2013",
+        "citation": "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139013963",
+        "peerReviewStatus": "已經同行審查之經典大學力學教材 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Daniel Kleppner",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2013), DOI: 10.1017/CBO9781139013963；確認靜摩擦不等式 f_s <= μ_s N 與斜面臨界滑動角。"
+        },
+        "verifiedClaims": [
+          "靜摩擦力為自我調節的約束力 0 <= f_s <= μ_s N，靜止時實際靜摩擦力為 mg sinθ 而非恆等於 μ_s N",
+          "理想斜面乾摩擦模型下臨界滑動角為 θ_c = arctan(μ_s)，與物體質量 m 及重力加速度 g 無關"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "Amontons–Coulomb 乾摩擦模型與斜面力平衡分解"
+          ],
+          "empiricalFindings": [
+            "對 m = 2.00 kg、g = 9.81 m/s^2、μ_s = 0.50，臨界角約 26.57°，10°/20°/26.5° 維持靜止而 35° 開始滑動"
+          ],
+          "hypothesesAndModels": [
+            "理想經驗模型忽略接觸面黏附、潤滑膜、空氣阻力與高重心物體的翻倒條件"
+          ]
+        }
+      },
+      {
+        "id": "ref-morin-2008",
+        "citation": "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press.",
+        "doi": "10.1017/CBO9780511808951",
+        "peerReviewStatus": "已經同行審查之經典力學教材 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David Morin",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2008), DOI: 10.1017/CBO9780511808951；確認斜面滑動與翻倒之幾何區分。"
+        },
+        "verifiedClaims": [
+          "若物體重心過高或底面過窄，可能在達到滑動臨界角前先發生翻倒"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "靜摩擦上限與動摩擦係數 μ_k 的區別"
+          ],
+          "empiricalFindings": [
+            "一旦開始滑動後，摩擦力通常轉由動摩擦係數 μ_k 描述"
+          ],
+          "hypothesesAndModels": [
+            "假設剛體扁平不翻倒且 μ_s 為定值"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "F_\\parallel = mg\\sin\\theta, \\quad f_{s,\\max} = \\mu_s mg\\cos\\theta, \\quad \\tan\\theta_c = \\mu_s",
+        "unitConsistency": "m [kg] 乘以 g [m/s²] 得力 [N]，μ_s 與三角函數皆無因次",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 F_∥ = mg sinθ 與 f_{s,max} = μ_s mg cosθ 比較是否超過滑動臨界角",
+      "numericalMethod": "精確解析解；m = 2.00 kg、μ_s = 0.50 下 θ = 10.0°/20.0°/26.5°/35.0° 對應 F_∥ = 3.41/6.71/8.75/11.25 N 與 f_{s,max} = 9.66/9.22/8.78/8.04 N",
+      "modelAssumptionsAndLimits": "Amontons–Coulomb 理想乾摩擦近似，忽略黏附、潤滑與翻倒"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "抬高斜坡與質量的直覺迷思 -> 力分解與靜摩擦不等式 -> 四組傾角精算 -> 互動模擬器觀察兩曲線交會 -> 乾摩擦經驗律與翻倒邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "臨界滑動角（Critical Angle of Repose / Slip, θ_c）",
+        "intuitiveExplanation": "沿斜面下滑重力分量剛好追上最大靜摩擦力時的傾角，滿足 tanθ_c = μ_s"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "斜坡緩慢抬高到哪個角度木塊才會開始滑動？",
+    "interactiveRole": "InclineFrictionSimulator 同步繪製 mg sinθ 與 μ_s mg cosθ 兩條曲線，讓讀者直觀看到 26.57° 交會臨界點"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分實際靜摩擦力 f_s = mg sinθ 與最大靜摩擦力上限 μ_s N，並標註翻倒條件與乾摩擦經驗模型邊界"
+  ],
+  "unconfirmedLimits": [
+    "未納入微觀黏附力、潤滑效應、空氣阻力與開始滑動後的動摩擦加速階段"
+  ],
+  "finalDecision": "approved"
+}

@@ -1,0 +1,33 @@
+{
+  "articleId": "art-gauss-law-charged-sphere",
+  "slug": "gauss-law-charged-sphere-field",
+  "title": "均勻帶電絕緣球內部的電場大小為何隨半徑線性上升、到球面才轉為遞減？高斯定律",
+  "knowledgePoints": [
+    {
+      "id": "kp-gauss-sphere-1",
+      "label": "球內線性成長與球外平方反比",
+      "suggestedQuestion": "為什麼均勻帶電絕緣球內部的電場會隨半徑 r 線性增加，而不是越靠近球心越強？",
+      "keywords": [
+        "高斯定律",
+        "球對稱電場",
+        "絕緣帶電球",
+        "平方反比律"
+      ],
+      "plainExplanation": "在真空中無外加場且 Q > 0 時，球內 r < R 的同心高斯面僅包圍半徑 r 以內的電荷 Q(r/R)³（外層球殼淨電場為零），除以球面積 4πr² 後得電場大小 E(r) ∝ r；球外 r ≥ R 包圍全部電荷 Q，電場大小轉為依 1/r² 遞減。",
+      "anchorSentenceId": "sent-c5f599ec"
+    },
+    {
+      "id": "kp-gauss-sphere-2",
+      "label": "絕緣體均勻體電荷與導體球之區別",
+      "suggestedQuestion": "如果把帶電絕緣實心球換成帶電導體實心球，內部電場還會隨 r 線性上升嗎？",
+      "keywords": [
+        "導體球",
+        "靜電平衡",
+        "表面電荷",
+        "邊界條件"
+      ],
+      "plainExplanation": "球內 E ∝ r 僅適用真空中體電荷均勻固定的絕緣球；靜電平衡下孤立且帶有淨電荷的理想導體實心球，自由電荷全數分布於外表面、內部電場處處為零，且電場在球面內外極限處發生不連續跳躍。",
+      "anchorSentenceId": "sent-1175257c"
+    }
+  ]
+}

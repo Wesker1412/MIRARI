@@ -1,0 +1,98 @@
+{
+  "articleId": "art-gauss-law-charged-sphere",
+  "slug": "gauss-law-charged-sphere-field",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2027-01-02T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-purcell-2013",
+        "citation": "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139012973",
+        "peerReviewStatus": "已經同行審查之經典大學物理教材 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Edward M. Purcell",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2013), DOI: 10.1017/CBO9781139012973；確認球對稱高斯定律與均勻帶電球內外電場推導。"
+        },
+        "verifiedClaims": [
+          "均勻帶電絕緣實心球內部（r < R）電場大小為 E(r) = E_R (r/R)，球心為零；球外（r >= R）為 E(r) = E_R (R/r)^2",
+          "R = 0.10 m、Q = 1.00 μC 時球面峰值 E_R ≈ 898.8 kN/C，r = 0.5R 為 449.4 kN/C，r = 2.0R 為 224.7 kN/C"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "高斯定律與均勻球殼對內部淨電場為零之對稱性質"
+          ],
+          "empiricalFindings": [
+            "球內線性成長與球外平方反比衰減在球面 r = R 處連續銜接並達峰值"
+          ],
+          "hypothesesAndModels": [
+            "僅適用真空中均勻體電荷分布之理想絕緣球，靜電平衡導體球內部電場為零且電荷分布於表面"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "已經同行審查之經典電磁學教材 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2017), DOI: 10.1017/9781108333511；確認絕緣體均勻體電荷與導體球表面電荷之電場差異。"
+        },
+        "verifiedClaims": [
+          "靜電平衡下孤立且帶有淨電荷的理想導體實心球內部電場為零，且電場在球面內外極限處發生不連續跳躍"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "絕緣體固定體電荷與導體自由電荷之邊界差異"
+          ],
+          "empiricalFindings": [
+            "球外電場等效於全電荷集中於球心的點電荷"
+          ],
+          "hypothesesAndModels": [
+            "忽略周圍介質極化與其他外部電荷干擾"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "E_R = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R^2}",
+        "unitConsistency": "k_e [N·m²/C²] 乘以 Q [C] 除以 R² [m²] 得 [N/C]，與電場強度因次一致",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 E/E_R = r/R（r < R）與 (R/r)^2（r >= R）計算均勻帶電絕緣球內外電場",
+      "numericalMethod": "精確解析解；r/R = 0.00/0.50/1.00/2.00 分別輸出 0.000/0.500/1.000/0.250 與 0.0/449.4/898.8/224.7 kN/C",
+      "modelAssumptionsAndLimits": "真空中均勻體電荷分布之理想絕緣實心球，未納入介質極化與外部電荷"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "點電荷發散與帶電球心歸零的對比 -> 同心球面高斯定律推導 -> 四組半徑精算 -> 互動模擬器觀察球面峰值轉折 -> 絕緣球與導體球邊界區別",
+    "technicalTermsDemystified": [
+      {
+        "term": "高斯面（Gaussian Surface）",
+        "intuitiveExplanation": "為了善用空間對稱性而想像出來的封閉曲面，穿過曲面的電通量只取決於曲面內部包圍的淨電荷"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "均勻帶電絕緣球內部的電場大小為何隨半徑線性上升、到球面才轉為遞減？",
+    "interactiveRole": "GaussSphereSimulator 繪製 r/R 從 0 到 3 的歸一化電場曲線，讓讀者直觀對比球內線性段與球外平方反比段"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確限定理想絕緣實心球之均勻體電荷模型，並區別靜電平衡導體球內部電場為零之情形"
+  ],
+  "unconfirmedLimits": [
+    "理想真空球對稱靜電模型，未納入介質極化與非均勻電荷分布"
+  ],
+  "finalDecision": "approved"
+}

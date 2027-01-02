@@ -1,0 +1,33 @@
+{
+  "articleId": "art-static-friction-incline",
+  "slug": "static-friction-incline-critical-angle",
+  "title": "斜坡緩慢抬高到哪個角度木塊才會開始滑動？靜摩擦力與臨界角 tanθ_c = μ_s",
+  "knowledgePoints": [
+    {
+      "id": "kp-incline-friction-1",
+      "label": "靜摩擦力的自我調節與臨界滑動角",
+      "suggestedQuestion": "靜止在斜面上的木塊，靜摩擦力總是等於 μ_s N 嗎？臨界角為何與質量無關？",
+      "keywords": [
+        "靜摩擦力",
+        "臨界角",
+        "斜面力學",
+        "正向力"
+      ],
+      "plainExplanation": "在 θ ≤ arctan(μ_s) 靜止狀態下，實際靜摩擦力是自我調節的約束力 f_s = mg sinθ（並非恆等於上限 μ_s N）；由於 mg 在平衡條件兩側消去，理想乾摩擦模型下的臨界角 tanθ_c = μ_s 與質量無關。",
+      "anchorSentenceId": "sent-c0a0ca0f"
+    },
+    {
+      "id": "kp-incline-friction-2",
+      "label": "乾摩擦經驗律與翻倒邊界",
+      "suggestedQuestion": "Amontons–Coulomb 乾摩擦模型有哪些適用限制？",
+      "keywords": [
+        "乾摩擦律",
+        "翻倒條件",
+        "動摩擦係數",
+        "模型邊界"
+      ],
+      "plainExplanation": "f_{s,max} = μ_s N 屬於巨觀經驗近似，忽略黏附力、潤滑膜與空氣阻力；若物體重心過高或底面過窄，也可能在達到滑動臨界角前先發生翻倒。",
+      "anchorSentenceId": "sent-2121a768"
+    }
+  ]
+}

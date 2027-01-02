@@ -1,0 +1,69 @@
+---
+id: "art-gauss-law-charged-sphere"
+slug: "gauss-law-charged-sphere-field"
+version: 1
+publishedDate: "2027-01-02"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "electromagnetism_symmetry_gauss"
+format: "depth"
+formatBadgeText: "電磁學"
+title: "均勻帶電絕緣球內部的電場大小為何隨半徑線性上升、到球面才轉為遞減？高斯定律"
+subtitle: "從球對稱高斯面推導真空中球內 E ∝ r 與球外 E ∝ 1/r²，看懂為何電場大小峰值出現在球面 r = R"
+summary: "在真空中且無外加電場時，依高斯定律與球對稱性，半徑為 R、總電荷為 Q（Q > 0）的均勻帶電絕緣實心球（體電荷密度 ρ 為常數），在球內（r < R）僅有半徑 r 以內的包圍電荷 Q_enc = Q(r/R)³ 對該處徑向電場有貢獻，因此電場大小 E(r) = E_R (r/R) 隨 r 線性增加（球心 r = 0 為零）；在球外（r ≥ R）包圍全部電荷 Q，電場大小 E(r) = E_R (R/r)² 依平方反比遞減，與同電量點電荷等效。以 R = 0.10 m、Q = 1.00 μC（球面峰值 E_R ≈ 898.8 kN/C）為例，r = 0.5R 時為 449.4 kN/C，r = 2.0R 時降至 224.7 kN/C。"
+topicIds:
+  - "topic-electromagnetism"
+tags:
+  - "高斯定律"
+  - "球對稱電場"
+  - "絕緣帶電球"
+  - "平方反比律"
+  - "電磁學"
+difficultyLevel: "intro"
+interactiveComponent: "GaussSphereSimulator"
+interactiveType: "gauss_law_charged_sphere"
+estimatedReadTimeMinutes: 9
+leadParagraph: "對真空中單一正點電荷而言，越靠近中心電場大小就越強，在中心處甚至發散；但如果把同樣的正電荷（Q > 0）均勻分布在一個孤立絕緣實心球內部（無外加電場），深入球體時電場大小不但沒有發散，反而一路線性減弱到球心歸零。高斯定律用一個同心球面，就解釋了為什麼球內線性上升、到球面轉為平方反比衰減，而峰值剛好落在球面上。"
+quoteLead: "在真空中無外加場時，均勻帶電絕緣實心球（Q > 0）的電場大小在球內隨半徑線性成長（E ∝ r），在球外轉為平方反比衰減（E ∝ 1/r²），球心為零而峰值恰好位於球面 r = R。"
+authors:
+  - name: "MIRARI 電磁學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-purcell-2013"
+    citation: "Purcell, E. M., & Morin, D. J. (2013). Electricity and Magnetism (3rd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139012973"
+    url: "https://doi.org/10.1017/CBO9781139012973"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 球對稱高斯面：球內線性與球外平方反比
+
+考慮一個半徑為 $R$、總電荷為 $Q$（$Q > 0$）且體電荷密度 $\rho = Q / (\frac{4}{3}\pi R^3)$ 均勻分布於全體積的理想絕緣實心球（置於真空中）。取半徑為 $r$ 的同心球面作為高斯面，由球對稱性可知電場沿徑向且在球面上大小均勻，高斯定律 $\oint \mathbf{E}\cdot d\mathbf{A} = Q_{\mathrm{enc}}/\varepsilon_0$ 給出：
+
+$$
+E(r) = \begin{cases} E_R \dfrac{r}{R}, & 0 \le r < R \\[6pt] E_R \dfrac{R^2}{r^2}, & r \ge R \end{cases}, \qquad E_R = \frac{1}{4\pi\varepsilon_0}\frac{Q}{R^2}
+$$
+
+在球內（$r < R$），高斯面只包圍半徑 $r$ 以內的電荷 $Q_{\mathrm{enc}} = Q(r/R)^3$（外層球殼對內部的淨電場恰為零），而球面積為 $4\pi r^2$，兩者相除得 $E(r) \propto r$；在球外（$r \ge R$），高斯面包圍全部電荷 $Q$，因此 $E(r) \propto 1/r^2$，與將全部電荷集中於球心的點電荷完全相同。電場在球面 $r = R$ 處連續並達到最大值 $E_R$。
+
+## 2. R = 0.10 m、Q = 1.00 μC 的四組半徑對照
+
+取 $R = 0.10\ \mathrm{m}$、$Q = 1.00\ \mu\mathrm{C}$ 與庫侖常數 $k_e = 1/(4\pi\varepsilon_0) \approx 8.98755 \times 10^9\ \mathrm{N\cdot m^2/C^2}$，球面電場峰值為 $E_R = 898.8\ \mathrm{kN/C}$：
+
+- **球心（$r/R = 0.00$）**：$E/E_R = 0.000$，$E = 0.0\ \mathrm{kN/C}$（對稱抵銷歸零）。
+- **球內一半半徑（$r/R = 0.50$）**：$E/E_R = 0.500$，$E = 449.4\ \mathrm{kN/C}$（僅包圍 $1/8$ 總電荷）。
+- **球面峰值（$r/R = 1.00$）**：$E/E_R = 1.000$，$E = 898.8\ \mathrm{kN/C}$（球內與球外兩段曲線在此連續銜接）。
+- **球外兩倍半徑（$r/R = 2.00$）**：$E/E_R = 0.250$，$E = 224.7\ \mathrm{kN/C}$（依平方反比降至峰值四分之一）。
+
+## 3. 互動實驗：由球心向外掃描 r/R 觀察電場分佈曲線
+
+在下方模擬器中，你可以切換四組位置預設或滑動無因次半徑 $r/R$（$0.00\text{–}3.00$），即時觀察球內線性段與球外平方反比段在 $r/R = 1.00$ 處的轉折峰值。
+
+<InteractiveExperiment id="GaussSphereSimulator" />
+
+## 4. 模型邊界：絕緣體均勻體電荷與導體球之區別
+
+上述球內 $E \propto r$ 僅適用於電荷均勻固定分布於體積內的理想絕緣球，且須置於真空中並忽略其他外部電荷（使用真空介電常數 $\varepsilon_0$）。若改為靜電平衡下孤立且帶有淨電荷的理想導體實心球，自由電荷會全數移至外表面，導致球內電場處處為零（$E = 0$），且電場在球面 $r = R$ 的內外極限處發生不連續跳躍（並非在表面取單一連續值）。
