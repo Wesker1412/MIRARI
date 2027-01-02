@@ -1,0 +1,69 @@
+---
+id: "art-static-friction-incline"
+slug: "static-friction-incline-critical-angle"
+version: 1
+publishedDate: "2027-01-02"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "mechanics_equilibrium_threshold"
+format: "depth"
+formatBadgeText: "古典力學"
+title: "斜坡緩慢抬高到哪個角度木塊才會開始滑動？靜摩擦力與臨界角 tanθ_c = μ_s"
+subtitle: "從 Amontons–Coulomb 乾摩擦模型推導臨界角 θ_c = arctan(μ_s)，看懂為何與木塊質量無關"
+summary: "在 Amontons–Coulomb 理想乾摩擦模型中，靜置於傾角 θ 斜面上的剛體木塊所受沿斜面下滑重力分量為 mg sinθ，正向力為 N = mg cosθ，最大靜摩擦力為 f_{s,max} = μ_s mg cosθ。靜止時實際靜摩擦力為自我調節的約束力 f_s = mg sinθ（不等於最大靜摩擦力），直到超過臨界角 θ_c = arctan(μ_s)（與質量 m 及重力加速度 g 無關）才開始滑動。以 m = 2.00 kg、g = 9.81 m/s²、μ_s = 0.50（θ_c ≈ 26.57°）為例，θ = 10.0° 時下滑分量 3.41 N 小於上限 9.66 N（靜止）；θ = 35.0° 時下滑分量 11.25 N 超過上限 8.04 N（滑動）。"
+topicIds:
+  - "topic-classical-mechanics"
+tags:
+  - "靜摩擦力"
+  - "斜面力學"
+  - "臨界角"
+  - "正向力"
+  - "古典力學"
+difficultyLevel: "intro"
+interactiveComponent: "InclineFrictionSimulator"
+interactiveType: "static_friction_incline"
+estimatedReadTimeMinutes: 9
+leadParagraph: "把一塊木塊放在木板上，慢慢把木板一端抬高。在還沒到達某個臨界傾角之前，木塊穩穩停在原地；一旦超過那個角度，木塊便開始向下滑動。直覺常以為較重的木塊會更早滑下去，但在理想乾摩擦模型下，質量在平衡條件裡恰好完全消去，臨界角只由靜摩擦係數 μ_s 決定。"
+quoteLead: "靜摩擦力不是固定不變的 μ_s N，而是隨外力自我調節、上限為 μ_s N 的約束力；在理想斜面模型中，木塊開始滑動的臨界角為 θ_c = arctan(μ_s)，與物體質量無關。"
+authors:
+  - name: "MIRARI 古典力學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-kleppner-2013"
+    citation: "Kleppner, D., & Kolenkow, R. (2013). An Introduction to Mechanics (2nd ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139013963"
+    url: "https://doi.org/10.1017/CBO9781139013963"
+  - id: "ref-morin-2008"
+    citation: "Morin, D. (2008). Introduction to Classical Mechanics: With Problems and Solutions. Cambridge University Press."
+    doi: "10.1017/CBO9780511808951"
+    url: "https://doi.org/10.1017/CBO9780511808951"
+---
+
+## 1. 靜摩擦力的自我調節與臨界角條件
+
+考慮一個質量為 $m$ 的剛體木塊靜置於傾角為 $\theta$ 的斜面上（假設木塊幾何扁平、不會先發生翻倒）。將重力 $mg$ 分解為沿斜面向下的分量 $F_\parallel = mg\sin\theta$ 與垂直斜面的分量 $mg\cos\theta$。垂直方向力平衡給出正向力 $N = mg\cos\theta$。依 Amontons–Coulomb 乾摩擦經驗模型，靜摩擦力大小 $f_s$ 滿足不等式 $0 \le f_s \le f_{s,\max} = \mu_s N$：
+
+$$
+F_\parallel = mg\sin\theta, \qquad f_{s,\max} = \mu_s mg\cos\theta, \qquad \tan\theta_c = \mu_s
+$$
+
+在 $\theta \le \theta_c = \arctan(\mu_s)$ 時，實際靜摩擦力只需恰好抵銷下滑分量，即 $f_s = mg\sin\theta$（而非永遠等於 $\mu_s N$）；當 $\theta > \theta_c$ 時，下滑分量超過最大靜摩擦力，木塊無法維持靜止而開始沿斜面下滑。由於 $mg$ 在不等式兩側同時出現，臨界角 $\theta_c$ 在此理想模型下與質量 $m$ 無關。
+
+## 2. m = 2.00 kg、μ_s = 0.50 的四組傾角對照
+
+固定 $m = 2.00\ \mathrm{kg}$、$g = 9.81\ \mathrm{m/s^2}$（重力 $19.62\ \mathrm{N}$）與靜摩擦係數 $\mu_s = 0.50$（臨界角 $\theta_c = \arctan(0.50) \approx 26.57^\circ$）：
+
+- **平緩斜坡（$\theta = 10.0^\circ$）**：$F_\parallel = 3.41\ \mathrm{N}$，$f_{s,\max} = 9.66\ \mathrm{N}$ → 靜止（實際 $f_s = 3.41\ \mathrm{N}$）。
+- **中等斜坡（$\theta = 20.0^\circ$）**：$F_\parallel = 6.71\ \mathrm{N}$，$f_{s,\max} = 9.22\ \mathrm{N}$ → 靜止（實際 $f_s = 6.71\ \mathrm{N}$）。
+- **臨界角前夕（$\theta = 26.5^\circ$）**：$F_\parallel = 8.75\ \mathrm{N}$，$f_{s,\max} = 8.78\ \mathrm{N}$ → 仍維持靜止，已逼近滑動上限。
+- **超過臨界角（$\theta = 35.0^\circ$）**：$F_\parallel = 11.25\ \mathrm{N}$，$f_{s,\max} = 8.04\ \mathrm{N}$ → 超過靜摩擦上限，開始滑動。
+
+## 3. 互動實驗：抬高斜面傾角觀察下滑力與最大靜摩擦交會點
+
+在下方模擬器中，你可以切換四組傾角預設或滑動傾角 $\theta$（$0.0^\circ\text{–}45.0^\circ$），即時比較沿斜面下滑分量 $mg\sin\theta$ 與最大靜摩擦力 $\mu_s mg\cos\theta$ 的交會臨界點。
+
+<InteractiveExperiment id="InclineFrictionSimulator" />
+
+## 4. 模型邊界：乾摩擦經驗律與翻倒條件
+
+Amontons–Coulomb 乾摩擦律（$f_{s,\max} = \mu_s N$ 且 $\mu_s$ 為常數）屬於巨觀經驗近似，忽略了接觸面黏附力、微觀形變、潤滑膜與空氣阻力；此外，若物體重心過高或底面過窄，可能在尚未達到滑動臨界角前便先發生翻倒（toppling）。一旦開始滑動後，摩擦力通常轉由動摩擦係數 $\mu_k$（一般 $\mu_k \le \mu_s$）描述。

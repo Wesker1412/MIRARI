@@ -1,0 +1,98 @@
+{
+  "articleId": "art-concave-mirror-imaging",
+  "slug": "concave-mirror-imaging-magnification",
+  "editorialCategory": "scientific_principles",
+  "version": 1,
+  "creationModel": "gemini-4-neon-low",
+  "editorialPassDate": "2027-01-02T09:00:00+08:00",
+  "scientificVerification": {
+    "primarySources": [
+      {
+        "id": "ref-born-wolf-1999",
+        "citation": "Born, M., & Wolf, E. (1999). Principles of Optics (7th ed.). Cambridge University Press.",
+        "doi": "10.1017/CBO9781139644181",
+        "peerReviewStatus": "已經同行審查之經典光學權威專著 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "Max Born",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (1999), DOI: 10.1017/CBO9781139644181；確認近軸球面面鏡公式 1/d_o + 1/d_i = 1/f 與球面像差限制。"
+        },
+        "verifiedClaims": [
+          "近軸球面凹面鏡焦距 f = R/2，物距與像距滿足 1/d_o + 1/d_i = 1/f，橫向放大率 m = −d_i/d_o",
+          "f = 20.0 cm 時，d_o = 60.0/40.0/30.0/10.0 cm 分別對應 d_i = +30.0/+40.0/+60.0/−20.0 cm 與 m = −0.50/−1.00/−2.00/+2.00×"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "近軸幾何光學面鏡成像公式與實像／虛像符號約定"
+          ],
+          "empiricalFindings": [
+            "物體位於焦點外形成可投影之倒立實像，位於焦點內則形成鏡後正立放大虛像"
+          ],
+          "hypothesesAndModels": [
+            "近軸小孔徑球面鏡近似，未納入大孔徑球面像差"
+          ]
+        }
+      },
+      {
+        "id": "ref-griffiths-2017",
+        "citation": "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press.",
+        "doi": "10.1017/9781108333511",
+        "peerReviewStatus": "已經同行審查之經典電磁學教材 (Cambridge University Press)",
+        "citationAudit": {
+          "verifiedFirstAuthor": "David J. Griffiths",
+          "originalPublicationPageVerified": true,
+          "auditNotes": "核實 Cambridge University Press (2017), DOI: 10.1017/9781108333511；確認光波反射定律與幾何光學極限。"
+        },
+        "verifiedClaims": [
+          "幾何光學反射定律為電磁波在波長遠小於鏡面曲率半徑時的短波極限"
+        ],
+        "distinctions": {
+          "establishedKnowledge": [
+            "反射定律與拋物面鏡消除軸上球面像差的原理"
+          ],
+          "empiricalFindings": [
+            "天文望遠鏡主鏡常採拋物面以避免大孔徑球面像差"
+          ],
+          "hypothesesAndModels": [
+            "忽略繞射極限與大孔徑球面像差"
+          ]
+        }
+      }
+    ],
+    "noFakeCitations": true,
+    "noFictionalReviewers": true,
+    "formulasAndUnits": [
+      {
+        "formula": "\\frac{1}{d_o} + \\frac{1}{d_i} = \\frac{1}{f}, \\quad m = -\\frac{d_i}{d_o}",
+        "unitConsistency": "d_o、d_i、f 皆為長度 [cm]，倒數為 [cm⁻¹]，放大率 m 無因次",
+        "verified": true
+      }
+    ],
+    "simulationValidation": {
+      "governingEquations": "以 d_i = d_o f / (d_o - f) 與 m = -d_i/d_o 計算近軸凹面鏡成像",
+      "numericalMethod": "精確解析解；f = 20.0 cm 下 d_o = 10.0/30.0/40.0/60.0 cm 對應 d_i = −20.0/+60.0/+40.0/+30.0 cm 與 m = +2.00/−2.00/−1.00/−0.50×",
+      "modelAssumptionsAndLimits": "近軸小孔徑球面鏡近似，d_o = f 時反射光平行無有限距離成像"
+    }
+  },
+  "readability": {
+    "language": "繁體中文",
+    "pedagogyProgression": "化妝鏡與投影實像對比 -> 近軸面鏡公式與符號約定 -> 四組物距精算 -> 互動模擬器觀察實像與虛像切換 -> 球面像差邊界",
+    "technicalTermsDemystified": [
+      {
+        "term": "球面像差（Spherical Aberration）",
+        "intuitiveExplanation": "大孔徑球面鏡外緣反射光與近軸反射光無法匯聚在同一焦點的幾何偏差"
+      }
+    ]
+  },
+  "aestheticsAndNarrative": {
+    "coreQuestion": "同一面凹面鏡為何湊近能當放大化妝鏡、退遠卻會在螢幕上投出倒立實像？",
+    "interactiveRole": "ConcaveMirrorSimulator 繪製放大率 m 隨物距 d_o 變化的雙支曲線，讓讀者切換四組物距即時檢視實像與虛像切換"
+  },
+  "issuesIdentifiedAndCorrected": [
+    "明確區分 d_o > f 倒立實像、d_o = f 平行光束與 0 < d_o < f 鏡後正立放大虛像，並標註近軸近似與球面像差限制"
+  ],
+  "unconfirmedLimits": [
+    "近軸小孔徑近似未納入大孔徑球面像差與離軸像差"
+  ],
+  "finalDecision": "approved"
+}

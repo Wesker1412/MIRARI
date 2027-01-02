@@ -1,0 +1,33 @@
+{
+  "articleId": "art-concave-mirror-imaging",
+  "slug": "concave-mirror-imaging-magnification",
+  "title": "同一面凹面鏡為何湊近能當放大化妝鏡、退遠卻會在螢幕上投出倒立實像？凹面鏡成像公式",
+  "knowledgePoints": [
+    {
+      "id": "kp-concave-mirror-1",
+      "label": "焦點內外的實像與虛像切換",
+      "suggestedQuestion": "物體在凹面鏡焦點外側、焦點處與焦點內側時，成像性質有什麼不同？",
+      "keywords": [
+        "凹面鏡",
+        "面鏡成像公式",
+        "倒立實像",
+        "正立放大虛像"
+      ],
+      "plainExplanation": "在近軸面鏡公式 1/d_o + 1/d_i = 1/f 下，d_o > f 時反射光在鏡前實際匯聚成倒立實像；d_o = f 時反射光互為平行光束、無有限距離實像；0 < d_o < f 時在鏡後形成正立放大虛像。",
+      "anchorSentenceId": "sent-ffc9bc58"
+    },
+    {
+      "id": "kp-concave-mirror-2",
+      "label": "近軸近似與球面像差限制",
+      "suggestedQuestion": "為什麼大口徑天文望遠鏡主鏡常用拋物面鏡，而不是球面凹面鏡？",
+      "keywords": [
+        "近軸近似",
+        "球面像差",
+        "拋物面鏡",
+        "模型邊界"
+      ],
+      "plainExplanation": "f = R/2 與面鏡公式僅成立於近軸小孔徑球面鏡；大孔徑球面鏡外緣反射光會比近軸光更早交會，產生球面像差，因此天文望遠鏡常採拋物面鏡。",
+      "anchorSentenceId": "sent-7e34b76b"
+    }
+  ]
+}

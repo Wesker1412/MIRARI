@@ -1,0 +1,69 @@
+---
+id: "art-concave-mirror-imaging"
+slug: "concave-mirror-imaging-magnification"
+version: 1
+publishedDate: "2027-01-02"
+status: "published"
+editorialCategory: "scientific_principles"
+narrativeStyle: "geometric_optics_mirror"
+format: "depth"
+formatBadgeText: "幾何光學"
+title: "同一面凹面鏡為何湊近能當放大化妝鏡、退遠卻會在螢幕上投出倒立實像？凹面鏡成像公式"
+subtitle: "從近軸反射幾何推導 1/d_o + 1/d_i = 1/f 與放大率 m = −d_i/d_o，看懂焦距內外的實像與虛像切換"
+summary: "在近軸光學近似下，曲率半徑為 R 的球面凹面鏡焦距為 f = R/2，物距 d_o 與像距 d_i 滿足高斯面鏡公式 1/d_o + 1/d_i = 1/f，橫向放大率為 m = −d_i/d_o。當物體位於焦點外（d_o > f）時反射光收斂成倒立實像（d_i > 0，可在適當位置以白紙承接）；當物體位於焦點內（0 < d_o < f）時反射光發散，反向延伸於鏡後形成正立放大虛像（d_i < 0）。以 f = 20.0 cm 為例，d_o = 60.0 cm 時 d_i = +30.0 cm（m = −0.50×）；d_o = 40.0 cm 時 d_i = +40.0 cm（m = −1.00×）；d_o = 10.0 cm 時 d_i = −20.0 cm（m = +2.00×）。"
+topicIds:
+  - "topic-optics"
+tags:
+  - "凹面鏡"
+  - "幾何光學"
+  - "面鏡成像公式"
+  - "實像與虛像"
+  - "近軸近似"
+difficultyLevel: "intro"
+interactiveComponent: "ConcaveMirrorSimulator"
+interactiveType: "concave_mirror_imaging"
+estimatedReadTimeMinutes: 9
+leadParagraph: "把手邊的凹面化妝鏡湊近臉部時，鏡子裡會出現正立放大的影像；但如果把同樣一面凹面鏡對準遠處窗景，並在鏡前適當距離放一張白紙，紙上反而會出現清晰的倒立縮小實像。控制這兩種截然不同行為的，正是物距與焦距之間的一條簡潔倒數關係。"
+quoteLead: "在近軸球面凹面鏡模型中，1/d_o + 1/d_i = 1/f 決定了像的位置：d_o > f 形成倒立實像，d_o = f 反射光呈平行光束，0 < d_o < f 則在鏡後形成正立放大虛像。"
+authors:
+  - name: "MIRARI 幾何光學組"
+    role: "科學撰稿"
+references:
+  - id: "ref-born-wolf-1999"
+    citation: "Born, M., & Wolf, E. (1999). Principles of Optics (7th ed.). Cambridge University Press."
+    doi: "10.1017/CBO9781139644181"
+    url: "https://doi.org/10.1017/CBO9781139644181"
+  - id: "ref-griffiths-2017"
+    citation: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
+    doi: "10.1017/9781108333511"
+    url: "https://doi.org/10.1017/9781108333511"
+---
+
+## 1. 近軸球面凹面鏡的成像公式與符號約定
+
+考慮一面曲率半徑為 $R$ 的球面凹面鏡，在近軸光學近似（光線與主軸夾角很小、$\sin\theta \approx \theta$）下，平行於主軸的入射光經鏡面反射後匯聚於焦距 $f = R/2$ 處。設實物位於鏡前距離 $d_o > 0$，採鏡前實像為正（$d_i > 0$）、鏡後虛像為負（$d_i < 0$）之標準符號約定，由反射定律與相似三角形可得面鏡成像公式與橫向放大率 $m$：
+
+$$
+\frac{1}{d_o} + \frac{1}{d_i} = \frac{1}{f}, \qquad d_i = \frac{d_o f}{d_o - f}, \qquad m = -\frac{d_i}{d_o}
+$$
+
+當 $d_o > f$ 時，$d_i > 0$ 且 $m < 0$，反射光在鏡前實際匯聚成倒立實像；當 $d_o = f$ 時，來自同一物點的反射光互為平行光束，無有限距離實像；當 $0 < d_o < f$ 時，$d_i < 0$ 且 $m > +1$，反射光發散，其反向延伸線在鏡後交會成正立放大虛像。
+
+## 2. 焦距 f = 20.0 cm 凹面鏡的四組物距對照
+
+固定凹面鏡焦距 $f = 20.0\ \mathrm{cm}$（對應曲率半徑 $R = 40.0\ \mathrm{cm}$）：
+
+- **遠於曲率中心（$d_o = 60.0\ \mathrm{cm} = 3f$）**：$d_i = +30.0\ \mathrm{cm}$，$m = -0.50\times$（倒立縮小實像）。
+- **曲率中心處（$d_o = 40.0\ \mathrm{cm} = 2f$）**：$d_i = +40.0\ \mathrm{cm}$，$m = -1.00\times$（倒立等大實像）。
+- **焦點與曲率中心之間（$d_o = 30.0\ \mathrm{cm} = 1.5f$）**：$d_i = +60.0\ \mathrm{cm}$，$m = -2.00\times$（倒立放大實像）。
+- **焦點以內（$d_o = 10.0\ \mathrm{cm} = 0.5f$）**：$d_i = -20.0\ \mathrm{cm}$，$m = +2.00\times$（鏡後正立放大虛像）。
+
+## 3. 互動實驗：移動物距觀察實像、虛像與放大率切換
+
+在下方模擬器中，你可以切換四組物距預設或滑動 $d_o$（$10.0\text{–}80.0\ \mathrm{cm}$），即時觀察像距 $d_i$、橫向放大率 $m$ 與成像性質的變化。
+
+<InteractiveExperiment id="ConcaveMirrorSimulator" />
+
+## 4. 模型邊界：近軸近似與球面像差
+
+上述 $f = R/2$ 與面鏡公式僅成立於近軸小孔徑球面鏡近似；當入射光距離主軸過遠（大孔徑球面鏡）時，外緣反射光會比近軸光更靠近鏡面交會，產生球面像差（spherical aberration），使焦點不再單一。天文望遠鏡主鏡因此常採用拋物面鏡以消除軸上平行光的球面像差。

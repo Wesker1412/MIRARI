@@ -2635,6 +2635,39 @@
     ]
   },
   {
+    "articleId": "art-concave-mirror-imaging",
+    "slug": "concave-mirror-imaging-magnification",
+    "title": "同一面凹面鏡為何湊近能當放大化妝鏡、退遠卻會在螢幕上投出倒立實像？凹面鏡成像公式",
+    "knowledgePoints": [
+      {
+        "id": "kp-concave-mirror-1",
+        "label": "焦點內外的實像與虛像切換",
+        "suggestedQuestion": "物體在凹面鏡焦點外側、焦點處與焦點內側時，成像性質有什麼不同？",
+        "keywords": [
+          "凹面鏡",
+          "面鏡成像公式",
+          "倒立實像",
+          "正立放大虛像"
+        ],
+        "plainExplanation": "在近軸面鏡公式 1/d_o + 1/d_i = 1/f 下，d_o > f 時反射光在鏡前實際匯聚成倒立實像；d_o = f 時反射光互為平行光束、無有限距離實像；0 < d_o < f 時在鏡後形成正立放大虛像。",
+        "anchorSentenceId": "sent-ffc9bc58"
+      },
+      {
+        "id": "kp-concave-mirror-2",
+        "label": "近軸近似與球面像差限制",
+        "suggestedQuestion": "為什麼大口徑天文望遠鏡主鏡常用拋物面鏡，而不是球面凹面鏡？",
+        "keywords": [
+          "近軸近似",
+          "球面像差",
+          "拋物面鏡",
+          "模型邊界"
+        ],
+        "plainExplanation": "f = R/2 與面鏡公式僅成立於近軸小孔徑球面鏡；大孔徑球面鏡外緣反射光會比近軸光更早交會，產生球面像差，因此天文望遠鏡常採拋物面鏡。",
+        "anchorSentenceId": "sent-7e34b76b"
+      }
+    ]
+  },
+  {
     "articleId": "art-conical-pendulum-height",
     "slug": "conical-pendulum-period-vertical-height",
     "title": "固定擺長下錐動擺轉越快、擺角越大，為何理想週期只取決於垂直高度 h？錐動擺動力學",
@@ -3840,6 +3873,39 @@
         ],
         "plainExplanation": "依 KAM 定理，弱非線性與低能量下相空間中的準週期不變環面不會立刻瓦解，故能維持 FPUT 回歸；唯有當非線性耦合強度或初始能量跨越臨界「隨機性門檻」時，共振重疊才會撕裂不變環面使系統進入混沌海，讓 32 階模態能量真正均分至 1/32 的熱平衡極限。",
         "anchorSentenceId": "sent-3e9b3acc"
+      }
+    ]
+  },
+  {
+    "articleId": "art-gauss-law-charged-sphere",
+    "slug": "gauss-law-charged-sphere-field",
+    "title": "均勻帶電絕緣球內部的電場為何隨半徑線性上升、到球面才反轉遞減？高斯定律",
+    "knowledgePoints": [
+      {
+        "id": "kp-gauss-sphere-1",
+        "label": "球內線性成長與球外平方反比",
+        "suggestedQuestion": "為什麼均勻帶電絕緣球內部的電場會隨半徑 r 線性增加，而不是越靠近球心越強？",
+        "keywords": [
+          "高斯定律",
+          "球對稱電場",
+          "絕緣帶電球",
+          "平方反比律"
+        ],
+        "plainExplanation": "在球內 r < R 處，同心高斯面僅包圍半徑 r 以內的電荷 Q(r/R)³（外層球殼淨電場為零），除以球面積 4πr² 後得 E(r) ∝ r；球外 r ≥ R 包圍全部電荷 Q，電場依 1/r² 遞減。",
+        "anchorSentenceId": "sent-c5f599ec"
+      },
+      {
+        "id": "kp-gauss-sphere-2",
+        "label": "絕緣體均勻體電荷與導體球之區別",
+        "suggestedQuestion": "如果把帶電絕緣實心球換成帶電導體實心球，內部電場還會隨 r 線性上升嗎？",
+        "keywords": [
+          "導體球",
+          "靜電平衡",
+          "表面電荷",
+          "邊界條件"
+        ],
+        "plainExplanation": "球內 E ∝ r 僅適用體電荷均勻固定的絕緣球；靜電平衡下的導體球自由電荷全數分布於外表面，內部電場處處為零。",
+        "anchorSentenceId": "sent-8d705ba3"
       }
     ]
   },
@@ -8761,6 +8827,39 @@
         ],
         "plainExplanation": "傳統馮紐曼架構運算核心與記憶體物理分離，數據搬移消耗超過 80% 電能。類腦晶片（如天機晶片與 Loihi）將神經突觸權重直接內嵌在分佈式神經核心內部，實現存算一體，核心間僅以非同步微包路由傳遞脈衝事件，從根本上瓦解了長期困擾計算機科學的記憶體牆。",
         "anchorSentenceId": "sent-bf38ebca"
+      }
+    ]
+  },
+  {
+    "articleId": "art-static-friction-incline",
+    "slug": "static-friction-incline-critical-angle",
+    "title": "斜坡緩慢抬高到哪個角度木塊才會開始滑動？靜摩擦力與臨界角 tanθ_c = μ_s",
+    "knowledgePoints": [
+      {
+        "id": "kp-incline-friction-1",
+        "label": "靜摩擦力的自我調節與臨界滑動角",
+        "suggestedQuestion": "靜止在斜面上的木塊，靜摩擦力總是等於 μ_s N 嗎？臨界角為何與質量無關？",
+        "keywords": [
+          "靜摩擦力",
+          "臨界角",
+          "斜面力學",
+          "正向力"
+        ],
+        "plainExplanation": "在 θ ≤ arctan(μ_s) 靜止狀態下，實際靜摩擦力是自我調節的約束力 f_s = mg sinθ（並非恆等於上限 μ_s N）；由於 mg 在平衡條件兩側消去，理想乾摩擦模型下的臨界角 tanθ_c = μ_s 與質量無關。",
+        "anchorSentenceId": "sent-c0a0ca0f"
+      },
+      {
+        "id": "kp-incline-friction-2",
+        "label": "乾摩擦經驗律與翻倒邊界",
+        "suggestedQuestion": "Amontons–Coulomb 乾摩擦模型有哪些適用限制？",
+        "keywords": [
+          "乾摩擦律",
+          "翻倒條件",
+          "動摩擦係數",
+          "模型邊界"
+        ],
+        "plainExplanation": "f_{s,max} = μ_s N 屬於巨觀經驗近似，忽略黏附力、潤滑膜與空氣阻力；若物體重心過高或底面過窄，也可能在達到滑動臨界角前先發生翻倒。",
+        "anchorSentenceId": "sent-2121a768"
       }
     ]
   },
