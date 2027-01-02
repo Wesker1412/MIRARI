@@ -105,8 +105,10 @@ export const ConcaveMirrorSimulator: React.FC = () => {
         />
         <div className="flex justify-between text-[11px] text-stone-400 mt-1 font-mono">
           <span>10.0 cm</span>
-          <span>20.0 cm（焦點 f）</span>
           <span>80.0 cm</span>
+        </div>
+        <div className="text-[11px] text-stone-500 mt-0.5">
+          焦點位置：d_o = 20.0 cm（來自同一物點的反射光呈平行光束，無有限距離成像）
         </div>
       </div>
 

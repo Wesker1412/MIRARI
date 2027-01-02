@@ -107,8 +107,10 @@ export const InclineFrictionSimulator: React.FC = () => {
         />
         <div className="flex justify-between text-[11px] text-stone-400 mt-1 font-mono">
           <span>0.0°</span>
-          <span>26.6°（臨界）</span>
           <span>45.0°</span>
+        </div>
+        <div className="text-[11px] text-stone-500 mt-0.5">
+          臨界滑動角：θ_c = arctan(0.50) ≈ 26.57°
         </div>
       </div>
 

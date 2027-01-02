@@ -98,8 +98,10 @@ export const GaussSphereSimulator: React.FC = () => {
         />
         <div className="flex justify-between text-[11px] text-stone-400 mt-1 font-mono">
           <span>0.00（球心）</span>
-          <span>1.00（球面）</span>
           <span>3.00</span>
+        </div>
+        <div className="text-[11px] text-stone-500 mt-0.5">
+          球面峰值位置：r/R = 1.00（由球內線性轉為球外平方反比遞減）
         </div>
       </div>
 
@@ -182,7 +184,7 @@ export const GaussSphereSimulator: React.FC = () => {
       </div>
 
       <p className="text-[11px] text-stone-500 mt-3 leading-relaxed">
-        模型邊界：真空中體電荷密度均勻之理想絕緣實心球（靜電平衡導體球內部電場為零，電荷全部分布於表面）。
+        模型邊界：真空中無外加場、體電荷密度均勻之理想絕緣實心球（Q &gt; 0）；孤立帶淨電荷的理想導體實心球內部電場為零，並在球面內外極限處不連續跳躍。
       </p>
     </div>
   );

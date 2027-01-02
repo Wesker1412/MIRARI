@@ -28831,27 +28831,27 @@
       "contextNote": "3. 互動實驗：由球心向外掃描 r/R 觀察電場分佈曲線 · 第 1 段"
     },
     {
-      "sentenceId": "sent-5c72d3f3",
+      "sentenceId": "sent-6ed9aff4",
       "articleId": "art-gauss-law-charged-sphere",
       "sectionId": "sec-4-1d8955",
       "sectionTitle": "4. 模型邊界：絕緣體均勻體電荷與導體球之區別",
       "paragraphIndex": 0,
-      "exactQuote": "上述球內 $E \\propto r$ 僅適用於電荷均勻固定分布於體積內的理想絕緣球（且置於真空或均勻介質中、忽略其他外部電荷）。",
+      "exactQuote": "上述球內 $E \\propto r$ 僅適用於電荷均勻固定分布於體積內的理想絕緣球，且須置於真空中並忽略其他外部電荷（使用真空介電常數 $\\varepsilon_0$）。",
       "charStart": 2085,
-      "charEnd": 2149,
-      "contentHash": "5c72d3f326944f39221d23305fc30c75278630f6c77d50f79e001a89bc792a0d",
+      "charEnd": 2170,
+      "contentHash": "6ed9aff4bc9d3e05228af614d9abded1b10b250fddaa78cb6b9f149f7006212b",
       "contextNote": "4. 模型邊界：絕緣體均勻體電荷與導體球之區別 · 第 1 段"
     },
     {
-      "sentenceId": "sent-8d705ba3",
+      "sentenceId": "sent-1175257c",
       "articleId": "art-gauss-law-charged-sphere",
       "sectionId": "sec-4-1d8955",
       "sectionTitle": "4. 模型邊界：絕緣體均勻體電荷與導體球之區別",
       "paragraphIndex": 0,
-      "exactQuote": "若改為靜電平衡下的導體實心球，自由電荷會全數移至外表面，導致球內電場處處為零（$E = 0$），並在球面 $r = R$ 處發生不連續跳躍。",
-      "charStart": 2150,
-      "charEnd": 2220,
-      "contentHash": "8d705ba3fae98c87aaa41de26a3bcee600d210853b0dcc5d605b3ba4aafa168d",
+      "exactQuote": "若改為靜電平衡下孤立且帶有淨電荷的理想導體實心球，自由電荷會全數移至外表面，導致球內電場處處為零（$E = 0$），且電場在球面 $r = R$ 的內外極限處發生不連續跳躍（並非在表面取單一連續值）。",
+      "charStart": 2171,
+      "charEnd": 2271,
+      "contentHash": "1175257cb5a47923f696c07247f79a9611f211425e68a210d1bbc5660d4131c6",
       "contextNote": "4. 模型邊界：絕緣體均勻體電荷與導體球之區別 · 第 1 段"
     }
   ],

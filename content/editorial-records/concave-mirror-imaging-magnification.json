@@ -71,7 +71,7 @@
     "simulationValidation": {
       "governingEquations": "以 d_i = d_o f / (d_o - f) 與 m = -d_i/d_o 計算近軸凹面鏡成像",
       "numericalMethod": "精確解析解；f = 20.0 cm 下 d_o = 10.0/30.0/40.0/60.0 cm 對應 d_i = −20.0/+60.0/+40.0/+30.0 cm 與 m = +2.00/−2.00/−1.00/−0.50×",
-      "modelAssumptionsAndLimits": "近軸小孔徑球面鏡近似，d_o = f 時反射光平行無有限距離成像"
+      "modelAssumptionsAndLimits": "近軸小孔徑球面鏡近似，d_o = f 時來自同一物點的反射光呈平行光束、無有限距離成像且不定義有限橫向放大率"
     }
   },
   "readability": {
@@ -89,7 +89,7 @@
     "interactiveRole": "ConcaveMirrorSimulator 繪製放大率 m 隨物距 d_o 變化的雙支曲線，讓讀者切換四組物距即時檢視實像與虛像切換"
   },
   "issuesIdentifiedAndCorrected": [
-    "明確區分 d_o > f 倒立實像、d_o = f 平行光束與 0 < d_o < f 鏡後正立放大虛像，並標註近軸近似與球面像差限制"
+    "明確區分 d_o > f 倒立實像、d_o = f 時來自同一物點之平行光束（無有限距離成像且不定義有限橫向放大率）與 0 < d_o < f 鏡後正立放大虛像，並標註近軸近似與球面像差限制"
   ],
   "unconfirmedLimits": [
     "近軸小孔徑近似未納入大孔徑球面像差與離軸像差"
